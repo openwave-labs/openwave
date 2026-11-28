@@ -32,7 +32,7 @@ $\lambda_1 \ge \lambda_2 \ge \lambda_3$ are the eigenvalues of $M$, $g_{12} = \l
 **The degree moment $D$ (read).** With $\hat n_{\mathrm{ref}}$ the direction field of $z = z_1 z_2$ (M5.56 § 1) with centers $(\pm d_c/2, 0, 0)$, no ladder and no core, the lift, the density of M5.54 § 1 and the moment are
 
 $$
-\tilde n = s \hat n , \qquad s = \operatorname{sgn}\big( \hat n \cdot \hat n_{\mathrm{ref}} + 10^{-12} \big) , \qquad b_a = \tilde n \cdot \big( \partial_b \tilde n \times \partial_c \tilde n \big) \ \text{(cyclic)} , \qquad \rho = \textstyle\sum_a \partial_a b_a
+\tilde n = s \hat n , \qquad s = \mathrm{sgn}\big( \hat n \cdot \hat n_{\mathrm{ref}} + 10^{-12} \big) , \qquad b_a = \tilde n \cdot \big( \partial_b \tilde n \times \partial_c \tilde n \big) \ \text{(cyclic)} , \qquad \rho = \textstyle\sum_a \partial_a b_a
 $$
 
 $$

@@ -19,7 +19,7 @@
 The static part is the action of [M5.42](m5_42_task_details.md) as coded in [`m5_42_eq42.py`](../scripts/m5_42_eq42.py), at J = 0, with κ = v = 1, δ = 0.05, L₁ = 0.03, c_k = 1 + δ^k, the mirror-averaged stencil:
 
 $$
-U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \operatorname{tr} M^k - c_k \big)^2 \Big]
+U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \mathrm{tr} \ M^k - c_k \big)^2 \Big]
 $$
 
 The time part is the form whose value on the twist is the inertia of M5.42: the rate of M in the L₁ term and in the time-space pairs of the commutator term, with the weights of the same stencil, and no rate in the potential:
@@ -70,7 +70,7 @@ The noise is Gaussian white noise from a seeded generator, smoothed by a Gaussia
 **The local wavenumber.** On a set B of nodes, with Δ_h the seven-point Laplacian:
 
 $$
-K^2(B, \omega) = - \frac{\sum_{x \in B} \operatorname{Re} \big( \bar a \quad \Delta_h a \big)}{\sum_{x \in B} \lvert a \rvert^2}
+K^2(B, \omega) = - \frac{\sum_{x \in B} \mathrm{Re} \big( \bar a \quad \Delta_h a \big)}{\sum_{x \in B} \lvert a \rvert^2}
 $$
 
 It is a property of the pattern of the wave alone and uses nothing of the action beyond the grid. A fit point is a pair (B, ω) with 1 ≤ K² ≤ 4/h² (a third of the band top of the grid): 16 at spacing 0.5, 64 at 0.25. Its radial share is ρ = Σ_B |r̂ · ∇a|² / Σ_B |∇a|², with central differences and r̂ taken from the center of the loop; K_r² = ρ K² and K_t² = (1 − ρ) K².
