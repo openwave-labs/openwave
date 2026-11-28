@@ -2,7 +2,7 @@
 
 > Rebuilt by [`archive_discussion.py`](../../../../../../dev_docs/utils/archive_discussion.py) on each run. One row per post, oldest first; an edited post lists one file per version. What the files are and how they are made: [`README.md`](README.md).
 
-Posts: 174. Files: 198. Latest post: 2026-11-27T21:20:25Z.
+Posts: 177. Files: 203. Latest post: 2026-11-28T19:04:15Z.
 
 No longer in the live thread at the last run: none.
 
@@ -181,4 +181,7 @@ No longer in the live thread at the last run: none.
 | 2026-11-27T01:15:14Z | xrodz | comment | [as posted](2026-11-27T011514Z_19937507_xrodz.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19937507) |
 | 2026-11-27T01:49:01Z | JarekDuda | comment | [as posted](2026-11-27T014901Z_19938140_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19938140) |
 | 2026-11-27T19:14:55Z | JarekDuda | comment | [as posted](2026-11-27T191455Z_19959770_JarekDuda.txt), [edited 2026-11-27T19:15:19Z](2026-11-27T191455Z_19959770_JarekDuda_edited-2026-11-27T191519Z.txt), [edited 2026-11-27T19:35:52Z](2026-11-27T191455Z_19959770_JarekDuda_edited-2026-11-27T193552Z.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19959770) |
-| 2026-11-27T21:20:25Z | xrodz | comment | [as posted](2026-11-27T212025Z_19961971_xrodz.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19961971) |
+| 2026-11-27T21:20:25Z | xrodz | comment | [as posted](2026-11-27T212025Z_19961971_xrodz.txt), [edited 2026-11-27T21:29:32Z](2026-11-27T212025Z_19961971_xrodz_edited-2026-11-27T212932Z.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19961971) |
+| 2026-11-28T04:06:25Z | JarekDuda | comment | [as posted](2026-11-28T040625Z_19968726_JarekDuda.txt), [edited 2026-11-28T04:11:00Z](2026-11-28T040625Z_19968726_JarekDuda_edited-2026-11-28T041100Z.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19968726) |
+| 2026-11-28T18:38:58Z | JarekDuda | comment | [as posted](2026-11-28T183858Z_19982654_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19982654) |
+| 2026-11-28T19:04:15Z | xrodz | comment | [as posted](2026-11-28T190415Z_19983049_xrodz.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19983049) |
