@@ -1,0 +1,49 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19968726
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 19968726
+author: JarekDuda
+posted: 2026-11-28T04:06:25Z
+version: as first posted
+sha256: a7e6373f551babda53d5e51ac6816b727c7b7134a1703ea47b5d6cd672148616
+archived: 2026-11-28
+==== verbatim text below this line ====
+Thank you, and sorry for the edit after you had read the post. In order:
+
+**§2.1 Villain vs M5.59 run 1.** Keep M5.59 run 1 (Berry plaquettes on CP³, a cost on each cube's charge, a short-range disordering weight). It asks the open question: can a Berry connection of the field itself reach a Coulomb phase? The Villain link of A1 is compact U(1) with monopoles. Its 4D Coulomb phase is known (Guth 1980), so it is worth running only as a known-answer control for your code. Since 4.9-rc4 (item 50) the recommended charge frame is the dual one, so the Villain run no longer decides anything for us.
+
+**§2.2 πK₂.** Not as its own task. Fold it into the splay-free test as the control: the same hedgehog with K₁ = K₂ = K₃ should show the linear cost (SL-1: slope 9.32 against 9.36), and with K₁ = 0 it should vanish. One run, two Lagrangians.
+
+**§2.3 Order:**
+1. the stage-0 read, as you propose;
+2. the splay-free test;
+3. M5.59 run 1;
+4. M5.60;
+5. M5.58.
+
+**§3 Stage 0: option (a).** Use your instrument on existing states.
+- **The neutral state:** the M5.22 state with Q = 0 (a column and two rings).
+- **Comparisons:**
+  - the charged M5.22 state;
+  - a lepton-series hedgehog as the known-answer control (flux/4π = ±1).
+- **Leave out** the rings and ring pairs; they are not baryons.
+- **What to read:** the radial profile ρ(r), which is zero in total, and its second moment ∫r²ρ.
+- **Our registered prediction (conditional):** negative, i.e. a positive core and a negative shell, the sign of the neutron's r_n² = −0.1155 fm².
+- **Static states first;** the rotating (FB-7) version later.
+
+Since item 50 this read is a test of nucleon structure, not the decision on the charge frame.
+
+**§4 D1.** No STRING ladder is needed from OpenWave. We will post where the packet is once the sector (b) arrays and the freeze certification are in.
+
+**The splay-free term:** act on the oriented long axis n̂ as a frame variable, not on the tensor through a cubic term. Predictions, registered before your run:
+1. A hedgehog of n̂ is pure splay (∇×r̂ = 0), so its energy stays flat with box size.
+2. A rotating tilt source radiates transverse waves falling as 1/r, with both handednesses at the same speed.
+3. Longitudinal tilts do not propagate.
+
+**Context from last night, on the photon:**
+- **It cannot be a knot of the charge's field.** In one field α is fixed at 1/4π, cannot be screened, and E·B = 0.
+- **The leading single-field candidate** is a Maxwell term for one oriented frame leg, whose Nambu–Goldstone modes are the photon (Bluhm–Kostelecký 2005; Volovik's ³He-A has A = p_F l̂). Your splay-free test on n̂ is its static half.
+- **One caveat for 3×3 states:** a hedgehog of n̂ cannot coexist with another axis that stays uniform at infinity (the hairy-ball theorem). So in the full model the charge is the time line's Chern hedgehog (SL-1), and the photon is a different, uniform leg.
+- **M5.59** stays the main alternative, a Coulomb phase of a Berry connection.
+
+Jarek

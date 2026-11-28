@@ -1,0 +1,31 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19982654
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 19982654
+author: JarekDuda
+posted: 2026-11-28T18:38:58Z
+version: as first posted
+sha256: 34db137e38857de40153844b09aed326a0e3bf7f37c17ea2c2ac77af932edc58
+archived: 2026-11-28
+==== verbatim text below this line ====
+Capstone v4.9 is on Zenodo: https://doi.org/10.5281/zenodo.23994958 (all versions). Page 1 is unchanged. Part I (pp. 2–11) writes the LdGS action term by term, giving for each term what it does and which experiment fixes it.
+
+What is new since 4.8:
+
+Light. A curvature photon needs a rank-four texture, which means eight target dimensions, for example Gr(2,4). A single director, or the twist of a spatial frame, is one Clebsch pair and forces E·B ≡ 0. A Lorentz frame has rank ≤ 2 near a field-free vacuum.
+On a regular rank-four chart the action is exactly Maxwell, provided it sees the texture only through f.
+On Gr(2,4) the Kähler contraction of 2108's commutator obeys this rule identically.
+The Frobenius contraction instead leaves a potential in the actions, with negative curvature on the trial texture.
+Charge. A driven finite core radiates 0.9986 of Larmor's power, and its inertial mass equals its field energy.
+Baryon. Reading the baryon off the spatial tensor's frame breaks isospin: f_π follows the gaps, at a ratio of at least 2:1. A meltable core lets B tunnel. So B has to sit on an exactly constrained SU(2).
+On the product Gr(2,4)×SU(2), light and a B=1 Skyrmion coexist in one action. This is a decoupled baseline, not yet a coupled theory.
+One field? In one coframe the B=1 winding can tilt into light directions. With the so(3) tilt it survives only if the charged frame's own rotations are stiff, k_P·w_P ≥ 9·k_s·κ_s. Otherwise it spreads into the light texture.
+Colour as the choice of axis. We compare Q8 line algebra with SU(3) in Lund-string terms, for fusion, reconnection and bundles. KEDR's R-ratio counts three equal channels. Whether crossings make junctions or just hang stays open.
+
+Three checks your stack could run directly:
+
+Tilt test. Relax a B=1 configuration with no quadratic stiffness on the light's directions. Does it tilt into the charge directions, and if it does, does it keep a finite size?
+Kähler vs Frobenius. Compare the two contractions on your own projector textures.
+Line crossing. A dynamic crossing of two different-class lines (finite speed, unequal gaps): do they form a bridge with two junctions, or just hang?
+
+Next is 4.10. 5.0 stays reserved for a native prediction confirmed on held-out data.
