@@ -2,6 +2,8 @@
 
 > Opened 2026-11-26 from the author's post on discussion #186 that releases capstone 4.7 ([discussioncomment-19930565](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19930565), 2026-11-26 18:48 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
+**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28.** Run 1 is its part C; run 2 is read on paper in its part B. This document stays as the record of the ask.
+
 ## TASK PLANNING (2026-11-26; opened, not staged: the plan is written and audited before any go)
 
 **Scope.** The post asks two runs of OpenWave, "if they fit your queue". Both sit in the coframe picture of capstone 4.7 (the DOI of all versions is [10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958); the post names items 29 to 33), and neither sits in the actions of the M5 record.
@@ -25,10 +27,12 @@ For run 2, item 33 states the cost in a round on a coframe quotient: a pion stif
 
 **The author's order (2026-11-27, [discussioncomment-19938140](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19938140)).** Asked which task to have first, the author puts run 1 first, as "the most decisive open question of the single-field picture": their own lattice shows "only a charge plasma and an ordered phase whose transverse flux reads as a Higgs (superconducting) state". Run 2 comes second, named a cheap replication. The held ladder of two rings ([M5.60](m5_60_task_details.md)) and the reads of [M5.58](m5_58_task_details.md) follow. The post says the capstone stands at 4.8-rc2, with an item 34 that "adds an effective-vortex layer"; that version was not read for this stub.
 
+**The author's answer of 2026-11-28 ([discussioncomment-19968726](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19968726)).** Asked whether the lattice of a dual U(1) link named with capstone 4.8 replaces run 1, the author keeps run 1, as the run that asks whether a Berry connection of the field itself can reach a Coulomb phase. The dual link in Villain form is compact U(1) with monopoles, whose Coulomb phase in four dimensions is known, so the author values it only as a known-answer control of the sampling code; the plan of run 1 decides whether it takes it as a control. Run 2 is not run as its own task: the author folds the linear cost into the splay-free test as its control, which is part B of [M5.62](m5_62_task_details.md). In the author's order run 1 comes third, after the read of [M5.61](m5_61_task_details.md) and the splay-free test.
+
 **Open at the plan.** Read in full first: items 29 to 33 of capstone 4.7 and its sections on the coframe. To be fixed by the plan, each with a known-answer control: the definitions of $z$, of the plaquette flux $f_{\square}$ and of the cube charge $q$ on the lattice; the sampler and how thermalization is shown (the agreement between hot and cold starts is itself one of the scores asked); the order parameter and the transverse flux as readers, with a case where each returns the other answer (independent lines, a free photon); the two sizes, the couplings and the range of the fugacity; for run 2, the configuration space, the sphere and the units that carry 136 MeV per fm, and whether the replication is a derivation, a numerical minimum, or both. Run 1 is a sampling of a lattice action, a method the M5 record does not hold: its parallel shape and cost are stated at the plan.
 
 **Definition of done.** Written with the plan.
 
-**Gating.** A plan with its audit, and the user's go.
+**Gating.** As part C of [M5.62](m5_62_task_details.md): the author's confirmation, a plan with its audit, and the user's go for that task.
 
 **Blindspot pass, consumers, research body.** Written with the plan.

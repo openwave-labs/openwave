@@ -2,6 +2,8 @@
 
 > Opened 2026-11-25 from the author's post on discussion #186 that releases capstone 4.6 ([discussioncomment-19899604](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19899604), 2026-11-25 19:31 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
+**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28 as a rung of its part E**, beside the line crossing asked with capstone 4.9, if the author confirms the three runs. This document stays as the record of the ask.
+
 ## TASK PLANNING (2026-11-25; opened, not staged: the plan is written and audited before any go)
 
 **Scope.** The post lists three runs asked of OpenWave, each with a prediction the author states as registered before anyone runs it. All three are dynamic runs on a kicked or rotating core, which is the ground of the lepton series ([M5.21.6](m5_21_6_task_details.md), [M5.21.10](m5_21_10_task_details.md), [M5.21.9](m5_21_9_task_details.md)), of the tracer of [M5.23.2](m5_23_2_task_details.md) and of the kicked neutron analog of [M5.22.2](m5_22_2_task_details.md).
@@ -22,6 +24,6 @@ The post names one more read as a bonus: the split of the energy between the ele
 
 **Definition of done.** Written with the plan.
 
-**Gating.** [M5.59](m5_59_task_details.md) and [M5.60](m5_60_task_details.md) first, by the order the author asked on 2026-11-27 ([thread record](m5_32_convo.md)); then a plan with its audit, and the user's go. The author's answer on the action and the states was given on 2026-11-26 (above).
+**Gating.** As a rung of part E of [M5.62](m5_62_task_details.md): the author's confirmation, a plan with its audit, and the user's go for that task. The author's answer on the action and the states was given on 2026-11-26 (above).
 
 **Blindspot pass, consumers, research body.** Written with the plan.

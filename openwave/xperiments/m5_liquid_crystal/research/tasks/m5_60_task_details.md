@@ -2,6 +2,8 @@
 
 > Opened 2026-11-27 from the author's answer to the results of [M5.57](m5_57_task_details.md) on discussion #186 ([discussioncomment-19938140](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19938140), 2026-11-27 01:49 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
+**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28 as its part D.** This document stays as the record of the ask.
+
 ## TASK PLANNING (2026-11-27; opened, not staged: the plan is written and audited before any go)
 
 **Scope.** [M5.57](m5_57_task_details.md) closed with neither of the author's two predictions scored: the control of its hold was not met, so no held ladder ran, and the free pair on larger boxes carried no label. The results post asked the author three questions; this task holds what their answer asks for the two rings. The action, the spacing parameter and the boxes are those of M5.57 unless the plan changes one and says so.
@@ -33,6 +35,6 @@ The author sets aside a hold on the fitted centers themselves, as not differenti
 
 **Definition of done.** Written with the plan.
 
-**Gating.** [M5.59](m5_59_task_details.md) first, by the order the author asked in the same post; then a plan with its audit, and the user's go.
+**Gating.** As part D of [M5.62](m5_62_task_details.md): the author's confirmation, a plan with its audit, and the user's go for that task.
 
 **Blindspot pass, consumers, research body.** Written with the plan.
