@@ -15,7 +15,7 @@
 In Enhanced Energy Wave Theory (EWT), gravity is a **boundary-emergent phenomenon** rather than a local interior field $G(r)$ defined inside the soliton core ($r < r_e$):
 
 * **Dominance of Outward Push-Out in the Interior ($x = r / r_e < 1$):** Inside the core radius $r_e$, outward Electromagnetic Core (EMC) push-out driven by $K_{WC} = 10$ interacting wave centers dominates the local medium dynamics, balanced against restoring medium equilibrium. Because outward push-out governs the interior—and asking for a local interior $G(r)$ inside the core is analogous to asking how a uniform statutory vacuum background $N_{\text{stat}}$ self-gravitates—no local gravitational coupling $G(r)$ or $\alpha_G(r)$ exists for $x < 1$ (represented as `NaN` on the radial grid).
-- **Boundary Emergence ($x \ge 1$) and the Role of $\sqrt{N_{\nu,\text{eff}}}$:** Gravity is treated in this note as emerging from the boundary $r = r_e$ outward rather than as a local interior field. In the engine's expressions,
+* **Boundary Emergence ($x \ge 1$) and the Role of $\sqrt{N_{\nu,\text{eff}}}$:** Gravity is treated in this note as emerging from the boundary $r = r_e$ outward rather than as a local interior field. In the engine's expressions,
   $$G_{\text{EWT}} = \left(\frac{G_{\text{Base}}}{A_\pi}\right)\left(\frac{1}{N_{\text{geom}} A_\pi}\right)^3 \left(\frac{1}{K_{WC}\sqrt{N_{\nu,\text{eff}}}}\right)$$
   and
   $$\alpha_G^{\text{EWT}} = \frac{\alpha_{\text{geom}}}{A_\pi^4 N_{\text{geom}}^3 K_{WC}\sqrt{N_{\nu,\text{eff}}}}$$
@@ -33,7 +33,7 @@ In Enhanced Energy Wave Theory (EWT), gravity is a **boundary-emergent phenomeno
 | `emc_wall_step` ($\Phi_{\text{onset}}(x) = w_{\text{jump}}$ for $x \ge 1$) | **Working hypothesis** | Models a Degraded EMC Wall producing an abrupt step jump at the boundary $x = 1$; **not derived** from BCC lattice equations. |
 | `monotonic_shell` ($\Phi_{\text{onset}}(x) = 1 - e^{-K_{WC}(x-1)}$) | **Working ansatz** | Phenomenological monotonic closure across $x \ge 1$ using $K_{WC}$ as the dimensionless inverse shell thickness; **not derived** from BCC lattice dynamics. |
 | `emc_wall_peak` ($\Phi_{\text{onset}}(x) = 1 - e^{-K_{WC}(x-1)} + \eta_{\text{wall}} K_{WC}(x-1)e^{-K_{WC}(x-1)}$) | **Working ansatz** | Phenomenological shell profile with a localized compression bump ($\eta_{\text{wall}} = 0.12$) near $x \sim 1$; **not derived** from BCC lattice dynamics. |
-| Surface-projection reading of $\sqrt{N_{\nu,\text{eff}}}$ (section 1) | **Interpretation, not derived** | The factor $\left(K_{WC}\sqrt{N_{\nu,\text{eff}}}\right)^{-1}$ is the engine's; no step here derives the exponent $1/2$ from a projection onto the shell at $r_e$. |
+| Reading of $\sqrt{N_{\nu,\text{eff}}}$ as a push-out/boundary coupling (section 1) | **Interpretation, not derived** | The factor $\left(K_{WC}\sqrt{N_{\nu,\text{eff}}}\right)^{-1}$ is the engine's, with $N_{\nu,\text{statutory}}$ the cube of a length ratio; no step here derives the exponent $1/2$ from a coupling at $r_e$. |
 
 ---
 
@@ -69,6 +69,6 @@ In Enhanced Energy Wave Theory (EWT), gravity is a **boundary-emergent phenomeno
 
 While M4.16 establishes post-hoc evaluations across onset ansatzes on engine invariants, moving the `Running coupling` cell beyond `🚧` toward partial validation (comparable to the M5 benchmark) requires:
 
-- **Equation-driven onset rather than a chosen $\Phi(x)$:** Compute the onset/variation from M4's own equations instead of prescribing $\Phi(x)$ as a chosen ansatz or hypothesis.
-- **Prescribed core is acceptable without a full interior solve:** A solved interior profile is not required; computing the coupling variation/onset from M4's equations on a prescribed core is sufficient to be evaluated against the M5 cell.
-- **Separate review of the resulting mark:** Whether that result earns `⚠️` or another mark is decided when the equation-computed onset output is reviewed.
+* **Equation-driven onset rather than a chosen $\Phi(x)$:** Compute the onset/variation from M4's own equations instead of prescribing $\Phi(x)$ as a chosen ansatz or hypothesis.
+* **Prescribed core is acceptable without a full interior solve:** A solved interior profile is not required; computing the coupling variation/onset from M4's equations on a prescribed core is sufficient to be evaluated against the M5 cell.
+* **Separate review of the resulting mark:** Whether that result earns `⚠️` or another mark is decided when the equation-computed onset output is reviewed.
