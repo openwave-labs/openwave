@@ -38,7 +38,7 @@ $$
 the energy is
 
 $$
-U = h^3 \sum_{n} \Big[ \kappa \sum_{a<b} \sum_{\sigma, \tau = \pm 1} \tfrac14 \chi_a^{\sigma}(n) \chi_b^{\tau}(n) \big\lVert [D_a^{\sigma} M(n), D_b^{\tau} M(n)] \big\rVert^2 + v s\big(M(n)\big) \Big] +
+U = h^3 \sum_{n} \Big[ \kappa \sum_{a \lt b} \sum_{\sigma, \tau = \pm 1} \tfrac14 \chi_a^{\sigma}(n) \chi_b^{\tau}(n) \big\lVert [D_a^{\sigma} M(n), D_b^{\tau} M(n)] \big\rVert^2 + v s\big(M(n)\big) \Big] +
 L_V h^3 \sum_{a=1}^{3} \sum_{n : \chi_a^{+}(n) = 1} w_a(n) \big\lVert D_a M(n) \big\rVert^2
 $$
 
