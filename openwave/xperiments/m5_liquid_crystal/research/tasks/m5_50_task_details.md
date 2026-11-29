@@ -30,7 +30,7 @@
 The action is that of [M5.42](m5_42_task_details.md) as coded in [`m5_42_eq42.py`](../scripts/m5_42_eq42.py), at J = 0, unchanged:
 
 $$
-U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \operatorname{tr} M^k - c_k \big)^2 \Big]
+U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \mathrm{tr} \ M^k - c_k \big)^2 \Big]
 $$
 
 with κ = v = 1, δ = 0.05, L₁ = 0.03, c_k = 1 + δ^k, the mirror-averaged stencil, the chart fixed, the faces held to the frame except where a chain is named free.
@@ -38,7 +38,7 @@ with κ = v = 1, δ = 0.05, L₁ = 0.03, c_k = 1 + δ^k, the mirror-averaged ste
 **The hold.** The potential density is zero in the vacuum and largest on the core of the line, where the two largest eigenvalues meet. Its square is taken as a density of the line, and the separation held is twice the mean distance of that density from its own center:
 
 $$
-u_n = \sum_{k=1}^{3} \big( \operatorname{tr} M_n^k - c_k \big)^2 , \qquad w_n = u_n^2 , \qquad \bar{x} = \frac{\sum_n w_n x_n}{\sum_n w_n}
+u_n = \sum_{k=1}^{3} \big( \mathrm{tr} \ M_n^k - c_k \big)^2 , \qquad w_n = u_n^2 , \qquad \bar{x} = \frac{\sum_n w_n x_n}{\sum_n w_n}
 $$
 
 $$
@@ -703,7 +703,7 @@ Not expected and found: K2 failing on the reader's plaquette granularity while c
 9. **Another action, posted during the run.** Every reading of this task is on the action of M5.42 with $\kappa = v = 1$, $\delta = 0.05$ and $L_1 = 0.03$. After the go the author posted on discussion #186 ([discussioncomment-19782482](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19782482); the row of 2026-11-20 19:28 UTC in the [thread record](m5_32_convo.md)) a relaxed ring on a different action, with a gradient term weighted by the potential's own density,
 
 $$
-L_V \, s(M) \, \lVert \nabla M \rVert^2 , \qquad s(M) = \sum_{k=1}^{3} \big( \operatorname{tr} M^k - c_k \big)^2 ,
+L_V \, s(M) \, \lVert \nabla M \rVert^2 , \qquad s(M) = \sum_{k=1}^{3} \big( \mathrm{tr} \ M^k - c_k \big)^2 ,
 $$
 
 at $L_V = 1$, $L_1 = 0$ and $\delta = 0$, and described the charge there as a half-disclination loop carrying the whole degree ($Q / 4\pi = 0.999$, with 93 to 96 percent within one unit of the line; the author's numbers, not checked in this task). No reading of this task was made on that action, no label or word printed here carries over to it, and the post changed nothing in the frozen plan.

@@ -2,7 +2,7 @@
 
 > Opened 2026-11-25 from the author's post on discussion #186 that releases capstone 4.6 ([discussioncomment-19899604](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19899604), 2026-11-25 19:31 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28 as a rung of its part E**, beside the line crossing asked with capstone 4.9, if the author confirms the three runs. This document stays as the record of the ask.
+**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28 as a rung of its part E**, beside the line crossing asked with capstone 4.9, if the author confirmed the three runs. **Out of that task since 2026-11-29**: asked label by label, the author struck the three runs from the batch, and the crossing is the only run of part E ([thread record](m5_32_convo.md)). This document stays as the record of the ask, on hold in the backlog.
 
 ## TASK PLANNING (2026-11-25; opened, not staged: the plan is written and audited before any go)
 
@@ -24,6 +24,6 @@ The post names one more read as a bonus: the split of the energy between the ele
 
 **Definition of done.** Written with the plan.
 
-**Gating.** As a rung of part E of [M5.62](m5_62_task_details.md): the author's confirmation, a plan with its audit, and the user's go for that task. The author's answer on the action and the states was given on 2026-11-26 (above).
+**Gating.** On hold in the backlog since 2026-11-29, when the author struck the three runs from [M5.62](m5_62_task_details.md): a later ask of the author, a plan with its audit, and the user's go. The author's answer on the action and the states was given on 2026-11-26 (above).
 
 **Blindspot pass, consumers, research body.** Written with the plan.

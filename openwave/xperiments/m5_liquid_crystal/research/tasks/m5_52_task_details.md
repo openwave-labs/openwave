@@ -79,7 +79,7 @@ $$
 
 The work of the source $\mathcal{W}(t)$ and the loss $\mathcal{L}(t)$, the two terms of the integral, are accumulated with the weights (1, 2, 2, 1)/6 of the four stages of each step.
 
-**The steady state at a frequency, to first order** (used by C12). With $M - M_0 = \operatorname{Re} \big( A e^{-i \omega t} \big)$ at the drive ω, H the Hessian of U at M₀ (∂T/∂M is of second order about rest) and $S = a_s g h^3 \mathcal{A}(M_0) \hat W$:
+**The steady state at a frequency, to first order** (used by C12). With $M - M_0 = \mathrm{Re} \big( A e^{-i \omega t} \big)$ at the drive ω, H the Hessian of U at M₀ (∂T/∂M is of second order about rest) and $S = a_s g h^3 \mathcal{A}(M_0) \hat W$:
 
 $$
 \big( \omega^2 + i \omega \gamma \big) h^3 \mathcal{A}(M_0) A = H A - i S
@@ -91,7 +91,7 @@ $$
 A_k(x, \omega) = \frac{2}{\sum_j w_j} \sum_{j = j_k}^{j_k + 627} w_j e^{i \omega t_j} \big( M(x, t_j) - M_0(x) \big) , \qquad w_j = \sin^2 \frac{\pi (j - j_k)}{628}
 $$
 
-with j₁ = 2100 and j₂ = 2728, so that $M - M_0 = \operatorname{Re}(A e^{-i \omega t})$ for a steady tone. Over whole periods of both tones the periodic Hann window returns a steady tone exactly and makes the two tones exactly orthogonal. From the end of the ramp, what remains of a free mode above γ/2 is $e^{-5.1}$ of its size at the start of window 1 and $e^{-7.0}$ at the start of window 2, so a transient that matters shows as a difference of the two windows (C10).
+with j₁ = 2100 and j₂ = 2728, so that $M - M_0 = \mathrm{Re}(A e^{-i \omega t})$ for a steady tone. Over whole periods of both tones the periodic Hann window returns a steady tone exactly and makes the two tones exactly orthogonal. From the end of the ramp, what remains of a free mode above γ/2 is $e^{-5.1}$ of its size at the start of window 1 and $e^{-7.0}$ at the start of window 2, so a transient that matters shows as a difference of the two windows (C10).
 
 ### 2. The jobs
 
@@ -134,7 +134,7 @@ $$
 The phase of K² does not depend on c. Where one local law holds over a piece, a pattern of any directions (standing, traveling or refracted) gives Z_i = K², and
 
 $$
-m^2_{\mathrm{read}} = \omega^2 - \omega \gamma \frac{\operatorname{Re} Z_i}{\operatorname{Im} Z_i} , \qquad c^2_{\mathrm{read}} = \frac{\omega \gamma}{\operatorname{Im} Z_i} , \qquad y_i = \omega^2 - m^2_{\mathrm{read}}
+m^2_{\mathrm{read}} = \omega^2 - \omega \gamma \frac{\mathrm{Re} \ Z_i}{\mathrm{Im} \ Z_i} , \qquad c^2_{\mathrm{read}} = \frac{\omega \gamma}{\mathrm{Im} \ Z_i} , \qquad y_i = \omega^2 - m^2_{\mathrm{read}}
 $$
 
 so the local cutoff is read without the speed. The ratio is exact for one local law. Where the waves of a piece travel at two speeds (M5.47 § 3), the cross terms of Z_i carry an error that grows as y/(ωγ) deep in a band: for three plane waves per piece at c² of 0.7 or 0.9, the 90th percentile of the error is 0.14 at y = ±0.5 and ω = 4, 1.35 at y = 6, and 2.2 at y = 14 and ω = 5.5 (a made-up input, C13 (b)). The binned damping term of the budget carries it (below, C11). In the vacuum the estimator is exact on the lattice: Δ_h is the operator of the lattice law of M5.47 § 1 (C9). The convention of § 1 gives Im Z_i > 0; a reversed sign shows in C9 and C13.

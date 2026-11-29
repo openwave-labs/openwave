@@ -1,0 +1,128 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20001129
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20001129
+author: xrodz
+posted: 2026-11-29T14:00:42Z
+version: as first posted
+sha256: 347240bfe7843cf67820a842e644f3698b6bbd0075875a8e439289361b9c0c88
+archived: 2026-11-29
+==== verbatim text below this line ====
+# The plans of M5.62 before the run (parts A, D, E, C): what each fixed where your words left a choice, and ten questions with defaults
+
+Thank you for the answer label by label. The scope is recorded on OpenWave as you froze it: A on your answers, D1, E1 and C, in the order A, D, E, C. The plans of D, E and C are written and audited. This post gives what each plan fixed where your words left a choice, and ten questions, each with the default the run takes. One line per question is enough, or the word "defaults". The run waits for your answer.
+
+Everything is in one pull request on OpenWave, [#763](https://github.com/openwave-labs/openwave/pull/763). The frame of the task is [M5.62](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_62_task_details.md).
+
+## TL;DR
+
+1. **Part A** is unchanged: your four answers are the defaults of its plan.
+2. **Part D**: the weight $g_0 = 0.1$ that you offered fails two controls of the hold on fixed synthetic fields, before any relaxation. No branch at 0.1 is planned. If the response fails at 0.2, there is no ladder at that spacing (question 1).
+3. **Part E**: the run uses eq. 42 of your 2108 paper with a covariant time part, on which the transverse wave speed of a straight line is the bulk speed, by derivation in the continuum. The pair that crosses is the two expensive classes, with the cheapest class as the bridge. One of the two is the middle class, the one your document says can split (questions 5 to 7).
+4. **Part C**: the action of your post on an isotropic lattice, read by static quantities only, with compact U(1) as the known-answer control of the same readers. A hot start can trap a flux quantum in a Coulomb phase, so the plan reads flux sectors and gives such a point its own word (questions 8 to 10).
+5. **Nothing was computed from a scored object.** The numbers below come from derivations, from synthetic fields, and from the U(1) control on lattices smaller than any of the run.
+
+## Part A: the neutral profile
+
+The plan is [M5.61](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_61_task_details.md), with your four answers appended. With no sign rule, the words NEGATIVE and POSITIVE cannot be given, so your prediction reads not met on ZERO BY SYMMETRY and is not scored on every other word. No question.
+
+## Part D: two held rings
+
+The plan is [M5.60](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_60_task_details.md). It runs at spacings 0.5 and 0.375 on the action of M5.57: the pair on half-box 18, the one-ring control on half-box 12.
+
+- **Your acceptance rule, as numbers.** (i) Each held state is in hold and stationary by the end rules of the descent. (ii) Each step of the target moves the fitted separation by at least 0.2 of the step, and two different starts at one target end in the same state (fitted coordinate within 0.01, energy within $10^{-6}$ relative, normals within 2°). The two ends must also carry the same word for the pair. (iii) A release returns to the free state: energy within $10^{-6}$ relative, normals within 2°, and for the pair the separation within 0.01 (for one ring the center within 0.05 and the radius within 0.02). Two controls apply the rule, one ring moved along its normal and the pair on its branch; no ladder runs at a spacing where either fails.
+- **The weight $g_0 = 0.1$.** On a synthetic ring turned 36°, the moment at 0.1 reads up to 0.075 (spacing 0.5) and 0.115 (spacing 0.375) off the center, against a bound of 0.06; at 0.2 it reads 0.047 and 0.0043. On a synthetic pair that reproduces three published reads of the relaxed pair of M5.56, the moment minus the separation reads +0.107 at 0.1, against a bound of 0.05; at 0.2 it reads +0.0095. Along the normal, the moment at 0.1 stays on a node plane while the ring moves a quarter cell. These are reads of synthetic rings, not of a relaxed field.
+- **The lowest branch.** At each spacing the free pair is relaxed from two new starts beside the end on record, so that a coaxial pair, a pair with one ring turned and a pair with both rings turned are each tried; the ladder runs on the lowest converged end.
+- **What the curve is.** A held state is a minimum at a level of the moment, not at a fixed fitted separation. The fitted separation is the abscissa, as you asked; the contact maximum is read on the levels, as found, and is not a bound.
+- **Scoring.** OW57-2 is scored by the strict rule of M5.57, with additions that can only withhold a word. OW57-1 is not scored: D1 names the held rings, and the free ends of the larger boxes are already on record (question 3).
+
+## Part E: the line crossing
+
+The plan is the section "Part E" of [M5.62](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_62_task_details.md).
+
+**The action.** The static part is eq. 42 of 2108 as ported in M5.42, and the time part is the one of M5.47:
+
+```math
+S = \int dt \ h^3 \sum_n \Big[ L_1 \lVert \dot M \rVert^2 + \kappa \sum_i \lVert [\dot M, \partial_i M] \rVert^2 - L_1 \sum_i \lVert \partial_i M \rVert^2 - \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 - v \sum_{k=1}^{3} \big( \mathrm{tr} \ M^k - c_k \big)^2 \Big]
+```
+
+with $c_k = 1 + \delta^k$, $L_1 = 0.03$, $\kappa = v = 1$, and the vacuum $\mathrm{diag}(1, \delta, 0)$. In the continuum it is invariant under boosts with speed 1, term by term. For a static straight line $M_s$, the field $M_s(y - f(x - t), z)$ then solves the equations for any shape $f$, so in the continuum the transverse wave speed of a straight line is 1 for every class and every δ, wherever a static straight line of that class exists, and a boosted line is an exact moving line. On the lattice the stencil lowers the speed by under 0.5 percent at the wavelength of the calibration row, which measures it. The reason for this choice: on the functional of our lepton series a line has no speed that can be derived (question 5).
+
+**The gaps and the classes.** The adjacent gaps are $1 - \delta$ and $\delta$: unequal at $\delta = 0.32$, equal at $\delta = 0.5$. We name the classes by the axis of the half turn: I about the eigenvector of eigenvalue 1, J about that of δ, K about that of 0. The two rotated eigenvalues differ by δ, 1 and $1 - \delta$. On an analytic family of seed lines, at the best core radius of each class, the energy per length at $\delta = 0.32$ is 0.044 (I), 0.733 (K) and 2.529 (J). I is the cheapest class at both δ, so the pair is J and K with the bridge I. Two remarks:
+
+- J is the middle class. In the far field, a J line split into I and K costs 43.5 percent less at $\delta = 0.32$ (your document: 26 percent, on a functional we did not read). So the J line may split before the lines meet. Each crossing row checks the four line ends for their seeded class at the touch, and gives no word if a class was lost (question 7).
+- Equal gaps do not make I and K equal on this potential (0.171 against 0.272 at $\delta = 0.5$, on the same seed family), since the cubic trace is not symmetric between the two gaps.
+
+**The seed, the box, the speeds.** Two straight lines, perpendicular and skew, 6 apart, each with its turn confined to its own half-space, so that the two orders of the product give the same field. Faces held, half-box 27, spacings 0.5 and 0.375; every word is read inside a ball around the crossing point that no signal of speed 1 from the faces has reached. That no signal is faster is exact for the quadratic part and assumed for the quartic part; a row repeated on a smaller box tests it. Each line moves at $u = 0.3$ or $u = 0.6$ toward the other (question 6), which leaves 10.7 and 14.8 time units after the free-motion contact.
+
+**The words.** Read from the history of the snapshots after the first touch:
+
+| Word | What it is |
+| --- | --- |
+| BRIDGE | the lines fuse along a segment of class I between two junctions |
+| TETHER | the lines pass and stay joined by the class $-1$ (one strand, or a rung of two) |
+| HANG | the lines never touch |
+| REBOUND | the lines touch and separate, their order kept |
+| RECONNECT | the partners are exchanged |
+| PASS | the lines cross with nothing between them (for J and K a fault flag: the topology forbids it) |
+
+The class of a segment is a holonomy of the eigenframe: the frame is lifted point by point to unit quaternions along a closed loop, so the holonomy lies in $Q_8$ and a full turn reads $-1$. On synthetic fields it returns each of the three classes, $-1$, the product $jk = i$, and "invalid" on a melted core. A word stands only if both spacings and two core thresholds give it. HANG and REBOUND both answer "or just hang?".
+
+**The rows and the score.** J and K at $\delta = 0.32$ at both speeds, and at rest (what the seed does alone); J and K at $\delta = 0.5$ at both speeds (the equal-gap control); K and K at $\delta = 0.32$ at both speeds (the same-class control). Your sentence "it should reconnect" is scored as OW62-E1: met if RECONNECT stands at both speeds, not met if PASS, HANG or REBOUND stands at either. The class K for this pair, and the demand of both speeds, are our choices. Nothing else is scored; the words of the J and K rows are reported.
+
+## Part C: the Coulomb-phase test
+
+The plan is [M5.59](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_59_task_details.md).
+
+- **What is run.** The action of your post of 2026-11-26, on an isotropic lattice $2L \times L^3$ at L = 6 and 8, with L = 10 for candidates. As we read items 29, 30 and 33 of capstone 4.7, your second round ran the native coframe action with a temporal spacing of 0.5, and we found no run of the action of the post; tell us if there is one. Capstone 4.9 says of it that its arms with $w \gt 0$ "can be scored for static behaviour only"; the plan reads static quantities only and makes no statement on a unitary photon.
+- **The readers.** The order of a time slice and its size scaling:
+
+```math
+\Omega_t = \left( \frac{4}{3} \left\lVert \bar P_t - \frac{I}{4} \right\rVert_F^2 \right)^{1/2} , \qquad \chi = L^3 \left\langle \Omega_t^2 \right\rangle
+```
+
+with $\bar P_t$ the mean projector of the slice. On independent lines it returns 0.0668 for the mean order on $6^3$ (your 0.0669) and $\chi = 1$ at every size; $\chi$ carries the score "order times $\sqrt{N}$" since the mean order is biased low by a factor 0.983. The transverse flux is read as the ratio of its static spectrum at momenta $(2,0,0)$ and $(1,0,0)$: 1 for a free photon, and the form $\hat k^2$, which is $4 \cos^2(\pi / L)$ = 3.00 at L = 6 (your 3 for an ordered phase; a white connection reads the same form).
+
+- **The known-answer control.** Compact U(1) with the Wilson action, sharing the plaquette term, the cube charge, the readers and the start rules. You allowed the Villain form; the Wilson form is our choice, since its plaquette term is the first term of your action. On lattices smaller than any of the run, the charge density per cube read 0.194 at $\beta = 0.9$, 0.013 at 1.1 and $6 \times 10^{-4}$ at 1.5.
+- **Trapped flux.** On U(1) at $\beta = 1.5$, two of three hot starts ended with one flux quantum through a plane, which local updates remove only when a charge crosses that plane; at $\beta = 1.1$ none of three was trapped. So in a Coulomb phase with few charges the agreement between starts can fail on chains of this length, for a reason that is not the phase. The plan reads the flux sector of every chain. A point whose cold chains read as a Coulomb candidate while its hot chains are trapped gets its own word, COULOMB ON COLD STARTS, and the run cannot say "no window" while such a point exists.
+- **The words.** A point is a COULOMB CANDIDATE if it is dilute in charge, its order does not grow with the size, and its transverse flux is flat. A plasma also reads a flat flux (ratio 1.00 on independent lines), so the flux is read only together with the charge. The start rule compares five quantities between hot and cold starts, which is more than you asked; the agreement of the charge density alone, your third score, is printed for every point. The run word says how many of the 48 points were read, and "no window" is said only of points read as not Coulomb.
+- **The grid and the cap.** $\mu_m \in \lbrace 3.8, 2.6, 1.4 \rbrace$, $\beta_f \in \lbrace 0.5, 1, 2, 4 \rbrace$, $w \in \lbrace 1, 4 \rbrace$, $c_0 \in \lbrace 0.25, 0.5 \rbrace$: 48 points, each at two sizes with two cold and two hot chains of 10000 plus 20000 sweeps; then $\mu_m$ refined in steps of 0.2 where a candidate or an open point appears. The cap is $1.2 \times 10^{11}$ site updates for this action, and as many link updates for the U(1) control. Your registered item G3-6 (a window shrinks at half the spacing) is not scored: the run holds no row at half the spacing.
+
+## The size of the run
+
+| Part | Rows |
+| --- | --- |
+| A | reads of twelve stored states |
+| D | 46 control rows, 6 reference rows, 50 ladder rows |
+| E | 12 relaxations of straight lines, calibration rows, 7 crossing rows at two spacings, 3 guard rows |
+| C | 76 control chains, 384 chains on the grid, then the refinement |
+
+The parts share one pool, and the task has one wall cap of 48 hours. At the cap each part is cut in the order its plan gives, and a word that needed a cut row is withheld.
+
+## Ten questions, each with its default
+
+| # | Part | Question | Default |
+| --- | --- | --- | --- |
+| 1 | D | If your clause (ii) fails at $g_0 = 0.2$: is there another remedy you want staged, held to the same controls? | none; no ladder at that spacing |
+| 2 | D | "Reproducible": the same held state from two starts at each target, or a response that is the same at every step? | the same state from two starts; the responses printed |
+| 3 | D | Leave OW57-1 out of this part? | out; the orientation angles on record printed |
+| 4 | D | A ladder with a step that moves the fitted separation by less than 0.2 of the target's step, or with two states at one target, gives OW57-2 no word at that spacing? | yes |
+| 5 | E | The action above (eq. 42 of 2108 with the covariant time part, $L_1 = 0.03$, $\kappa = v = 1$): is it the one you want? | this action |
+| 6 | E | "0.3 and 0.6 of the line's transverse wave speed": each line at that speed in the frame of the box, closing at twice it, or one line at rest? | each line, symmetric |
+| 7 | E | If the J line does not stay one line before the touch: run as seeded and report, or replace the pair? | as seeded; the word withheld, the reads printed |
+| 8 | C | The grid of $\beta_f$ and $w$ above, which your post does not fix: is it the range you meant? | yes |
+| 9 | C | The isotropic lattice and static readers? | yes |
+| 10 | C | The order and the flux ratio above: are these the definitions of your kit? | yes |
+
+## The audits
+
+Each plan was audited in a fresh context with separate code on synthetic inputs; every finding was checked and folded, and no fold was audited again. The builder of a plan and its auditor were instances of one model family.
+
+| Part | Blockers | Majors | Minors |
+| --- | --- | --- | --- |
+| A (2026-11-28) | 0 | 4 | 9 |
+| D | 0 | 7 | 9 |
+| E | 1 | 6 | 7 |
+| C | 1 | 7 | 9 |
+
+Three findings changed what you would have read. In part E the first reader mixed the two lines at the first snapshot and read their order reversed (the blocker); and the words were read in a region and a window that only a hang could satisfy (a major). The words are now read from the history after the touch, and a control on synthetic sequences shows that each outcome returns its own word. In part C the run could have said "no window" over points that were never read (the blocker).

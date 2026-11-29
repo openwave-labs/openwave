@@ -1,0 +1,103 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19983049
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 19983049
+author: xrodz
+posted: 2026-11-28T19:04:15Z
+version: edited 2026-11-28T19:19:22Z
+sha256: 702af6b20f2aadfb59cc4901e459becb380e902407b45690ef69be0953fb0c26
+archived: 2026-11-28
+==== verbatim text below this line ====
+# One consolidated run for your open asks (M5.62): please confirm, strike or change each part; the scope freezes at your answer
+
+Thank you for the answers of 04:06 UTC and for capstone 4.9. Since 2026-11-21 your posts, and four versions of the capstone, asked runs of OpenWave, and those sat on OpenWave as separate tasks. We propose to run them as one task, [M5.62](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_62_task_details.md): independent parts, one run, one results post. Before any of it starts we ask you to confirm, strike or change each part, including the parts of your order of 04:06 UTC: capstone 4.9 came after that order, and a frozen scope needs your yes on each line. The scope then freezes until the results post, and an ask that arrives later goes to the next batch.
+
+Capstone 4.9 was read for this in part: Part I, the passage on the splay-free candidate, the passage on the two contractions, and the tilt. Everything is in one pull request on OpenWave, [#762](https://github.com/openwave-labs/openwave/pull/762).
+
+## The parts
+
+| Part | What it is | From | State |
+| --- | --- | --- | --- |
+| A | The charge profile of the neutral state of M5.22 | your answer of 2026-11-28 | planned and audited; four questions below |
+| B | The splay-free term on $\hat n$ | capstone 4.8 | read on paper below; the run only if you still want it |
+| C | The Coulomb-phase test on $CP^3$ | capstone 4.7, run 1 | to plan |
+| D | Energies against a held separation | your answer of 2026-11-27; your post of 2026-11-21 | to plan |
+| E | Line dynamics | capstone 4.9, check 3; capstone 4.6 | to plan |
+| F | Kähler against Frobenius | capstone 4.9, check 2 | a question below |
+| none | The tilt test | capstone 4.9, check 1 | a question below |
+
+The run order would be A, D, E, C. That moves the Coulomb-phase test from third in your order, where you called it the most decisive open question, to last. The reason is ours: it is a sampling method the M5 record does not hold, so its size is not known before its plan, and a cap would then cut the part that started last. All parts report in one post, so the order changes what a cap cuts and not what you receive first. If you want it right after part A, say so (question C1).
+
+## Part A: the neutral profile
+
+The plan is [M5.61](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_61_task_details.md). Nothing was computed from a stored field (only file metadata was read); its numbers come from synthetic fields and from the seeds rebuilt from their formulas. Three points bear on how your prediction can be scored.
+
+1. **On record, the neutral state is a ring and an antiring.** The exact degree reads +1.0000 on the upper ring, −1.0000 on the lower ring and 0 on the column, with a dipole $p_z = +24.0$ ([M5.22.1 § 3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/findings/m5_22_1_note.md), at 32³; topological signs, in the convention of that run). It is a dipole along the axis, not a core inside a shell. These numbers were public before your prediction, so the read is not blind.
+2. **Its radial profile vanishes if the stored state kept the symmetry of its seed.** The functional, the seed and the pinned shell are symmetric under inversion, and on the seed the oriented long axis is even under it ($\sigma = +1$):
+
+```math
+M(-x) = M(x) \quad \text{and} \quad \hat n(-x) = \sigma \hat n(x) \quad \Longrightarrow \quad \rho(-x) = -\sigma \rho(x)
+```
+
+The density is then odd, so its average over every sphere about the center vanishes: $\rho(r) = 0$ at every $r$ and $\int r^2 \rho = 0$, while the dipole need not vanish. Whether the stored state kept that symmetry is the first read of the plan. If it did, "negative" cannot come out.
+
+3. **The far field offers two natural anchors for the sign, and they disagree.** Anchored at the top pole the charged seed reads +1, anchored at the bottom pole −1, and the neutral seed reads the same under both. So the two anchors give a neutral moment opposite signs relative to the proton's.
+
+The reader is the exact lattice degree on a closed surface around each core, with $M_2 = \sum_i q_i \langle r^2 \rangle_i$. The word of the neutral state is ZERO BY SYMMETRY, BELOW THE BAND, NEGATIVE, POSITIVE, "NONZERO, NO SIGN", or no label. As planned, your prediction (OW61-1) is met on NEGATIVE, not met on ZERO BY SYMMETRY or POSITIVE, and not scored otherwise. Under the defaults it cannot be "met": that needs both a sign rule from you and a state that broke the inversion symmetry.
+
+Capstone 4.9 now says that the neutron's measured $\langle r^2 \rangle$ of −0.116 fm² "is nearly the Foldy term (−0.127 fm²), so a smooth neutral texture is compatible with it; a positive core with a negative shell would need cores where the gap closes". The neutral state of M5.22 has such cores, its two rings. Question A1 is asked in that light.
+
+| # | Question | Default |
+| --- | --- | --- |
+| A1 | A profile that is zero by symmetry scores as not met by the plan's rule. Do you keep the prediction as registered, or restate it after 4.9? A restated prediction would not be blind: point 1 is public | not met, as planned |
+| A2 | Is there a rule of yours (an oriented frame, a pole) that ties the sign of an isolated neutral state to the proton's? | none: a nonzero moment reads NONZERO, NO SIGN |
+| A3 | The lepton control: the relaxed electron-branch hedgehog of our lepton ladder on the same functional, at 48³ and 32³? | yes |
+| A4 | The density: charges assigned to the cores, each read on a closed surface around that core alone? | yes |
+
+## Part B: the splay-free term, read on paper
+
+You asked a run here, second in your order: "One run, two Lagrangians". Before it is planned, this is what the term gives on paper. For $K \lvert \nabla \times \hat n \rvert^2$ on a unit vector, three identities (checked symbolically by two separate codes; not a run):
+
+```math
+\nabla \times \hat r = 0 , \qquad (\nabla \cdot \hat r)^2 = \frac{4}{r^2} , \qquad \lvert \nabla \hat r \rvert^2 = \frac{2}{r^2}
+```
+
+```math
+\lambda_1 = k^2 \quad (\delta \hat n \perp k_\perp) , \qquad \lambda_2 = k_\parallel^2 \quad (\delta \hat n \parallel k_\perp)
+```
+
+The second line gives the two modes of a small tilt $\delta \hat n \propto e^{i k \cdot x}$ of a uniform $\hat n_0$, with $k_\parallel$ the component of $k$ along $\hat n_0$ and $k_\perp$ the rest.
+
+- **On your prediction 1** (the hedgehog's energy flat with the box): with $K_1 = 0$ the hedgehog costs nothing at any radius. With three equal constants the cost is linear in the radius $R$: $16 \pi K R$ for $K \left[ (\nabla \cdot \hat n)^2 + \lvert \nabla \times \hat n \rvert^2 \right]$, and $8 \pi K R$ for $K \lvert \nabla \hat n \rvert^2$, which differs from it by the saddle-splay surface term. A lattice run would read only the residue of the discretization. Every curl-free unit field costs nothing as well, so the term alone holds no hedgehog in place.
+- **On your prediction 3** (longitudinal tilts do not propagate): for a kinetic term quadratic in $\partial_t \hat n$, the mode $\lambda_2$ has no restoring force for $k$ across $\hat n_0$.
+- **On your prediction 2** (both handednesses at one speed): the mode $\lambda_1$ has one phase speed in every direction, and the mode $\lambda_2$ that speed times $\lvert \cos \theta \rvert$, with $\theta$ the angle between $k$ and $\hat n_0$. The two share one speed along $\hat n_0$ only. This is the condition capstone 4.9 states: "A uniaxial director's two tilts give only one polarization across the director". The fall as $1/r$ was not derived.
+
+**B1.** These identities are not a score: the predictions were registered for a run. Do they settle the three for you, or do you want the run as asked (the two energies against the box, a driven source, plane waves of known speed)? We would not run it unless you say so.
+
+## Parts C, D and E: confirm each, or strike it
+
+**C1.** The Coulomb-phase test as you wrote it on 2026-11-26 (Berry plaquettes on $CP^3$, a cost on the charge of each cube, a short-range disordering weight; order times $\sqrt{N}$ across two sizes, the transverse flux, the charge density between starts): does it stand as written after 4.9? It is a sampling method our record does not hold, so we propose to run it last, with a cap on its sizes and sweeps fixed at its plan; say if you want it right after part A, as in your order.
+
+**D1.** The held ladder of two rings, with the acceptance rule of your answer of 2026-11-27 (each held state stationary, the fitted separation a monotone and reproducible function of the target, release back to the free state), on the lowest branch. It is fourth in your order of 04:06 UTC. In the same post you left rings out of the stage-0 read as "not baryons", and 4.9 came after: do you confirm it?
+
+**D2.** The ladder of two half-lines pinned on thin cylinders, with your rung T3 and the exit clause ([M5.53](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_53_task_details.md)). It is in neither order you gave on 2026-11-27 and 2026-11-28. It stays out unless you confirm it.
+
+**E1.** The line crossing of 4.9: two half-turn lines of different class of the biaxial $3 \times 3$ tensor, at a finite approach speed and with unequal gaps, read as a bridge with two junctions or as two lines that hang. Which two classes, which gaps (our $\delta$), and which speed do you want first? Default: the plan picks them and posts them with its controls.
+
+**E2.** The three runs asked with capstone 4.6 (the decay film with the axis class of each ejected filament, reconnection, clock locking at 1:3), on the action of the lepton series as you answered on 2026-11-26: they are fifth in your order of 04:06 UTC. Do you confirm them after 4.9, and in which order? Unless you do, the crossing is the only run of part E. That departs from your order, and it is our choice: a frozen scope carries only what you confirm now.
+
+## Part F and the tilt test: what they are on a real tensor
+
+**F1.** Our fields are real and symmetric, and capstone 4.9 states that $\mathrm{tr}(M [A, B]) = 0$ identically for real symmetric matrices, so that the real tensor cannot carry the Kähler term. On the projector of the oriented long axis taken as a point of $CP^1$ the two contractions coincide (we checked: the Frobenius one is twice the square of the Kähler one), and the Kähler form is half of $\hat n \cdot (\partial \hat n \times \partial \hat n)$, our charge instrument. So the comparison is empty on the stored textures unless a complex projector is built from them: which projector, and from which states? Default: no run.
+
+**T1.** The tilt test is set on a complex coframe that carries a B = 1 winding beside the light's directions. Our record holds no winding of that kind and no light directions. What is the configuration, and which directions are the light's, on a real $3 \times 3$ or $4 \times 4$ tensor? Default: no run.
+
+## Held, and not in this run
+
+Card C at zero spacing ([M5.43](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_43_task_details.md)), your rung T1 of 2026-11-23, and the rotating version of part A stay on hold unless you ask for one of them. No STRING ladder is planned, and the Villain link stays an optional control of the code of part C.
+
+## What we ask
+
+One line per label is enough: A1 to A4, B1, C1, D1, D2, E1, E2, F1, T1. A part you confirm is planned, audited, and its plan is posted on OpenWave before the run. A part you do not confirm stays out of this run. The questions of part A carry defaults, so that part can run on them.
+
+The plan of part A was audited in a fresh context with separate code on synthetic fields (no blocker, four majors, nine minors, all folded; the fold was not audited again). The builder of the plan and its auditor were instances of one model family.
