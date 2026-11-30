@@ -236,3 +236,172 @@ Expectations of the plan's drafter only; no script uses them; scored in the find
 **After capstone 4.9 (2026-11-28, appended; no rule above changes).** The author's post of 2026-11-28 18:38 UTC releases capstone 4.9 ([thread record](m5_32_convo.md)). Its Part I describes a one-field baryon as a tilted texture that is "neutral at every radius" and states: "The neutron's measured ⟨r²⟩ = −0.116 fm² is nearly the Foldy term (−0.127 fm²), so a smooth neutral texture is compatible with it; a positive core with a negative shell would need cores where the gap closes". OW61-1 was registered earlier the same day as a negative moment. Question 1 of § 6 (whether a profile that is zero by symmetry scores as not met) is put to the author in the light of this passage; the default stays as written until they answer. The passage is the author's statement (evidence, not resolution); the rest of the document was not read for this plan beyond the parts listed in [M5.62](m5_62_task_details.md).
 
 **The author's answers to the four questions of § 6 (2026-11-29, appended; no rule above changes).** The author answered on 2026-11-29 05:40 UTC ([thread record](m5_32_convo.md)), and each answer is the default of § 6. (1) "Keep the prediction as registered. If the read gives ZERO BY SYMMETRY, it scores as not met. We don't restate it after 4.9, since point 1 is public." (2) "No rule. A nonzero moment reads NONZERO, NO SIGN." The author adds that tying the sign of the neutral state to the proton's "needs the charge glued to the baryon's isospin rotation (Q = I₃ + B/2), and the present functional doesn't contain that" (the author's statement; evidence, not resolution). (3) "Yes, the electron-branch hedgehog control at 48³ and 32³." (4) "Yes, charges are assigned to cores, each read on a closed surface around that core alone." With no sign rule, the words NEGATIVE and POSITIVE cannot be given in this run, so OW61-1 cannot be scored as met: it is not met on ZERO BY SYMMETRY and not scored on every other word, as § 5 states. The plan runs as written, as part A of [M5.62](m5_62_task_details.md).
+
+## FINDINGS: part A of M5.62 (2026-11-30)
+
+> What the record holds. The nine controls of § 4 were met, C7 and C8 at the second try after two defects of the script were fixed (§ 15). Every stored state passed V1, V3, V5 and V6, and **every stored state failed V2**: the fields are not inversion-symmetric (largest entry 0.327 on the neutral state at $48^3$, 0.199 at $32^3$). Both neutral states resolved two ring boxes of charge +1 and −1, so $M_2 = 0$ and both read ZERO. By § 3, two ZERO reads with V2 failing give **BELOW THE BAND**, and **OW61-1 is not scored**. The charged and lepton states all read MET. Printed beside, not a read of the plan (§ 10): the stored neutral fields are symmetric, within $1.9 \times 10^{-7}$ at δ = 0.3, under the half-turn $(x, y, z) \to (-y, -x, -z)$, which maps the box of charge −1 onto the box of charge +1 and the low-gap node set onto itself. The zero is exact under a symmetry of the stored field that the plan's V2 does not test, so the outcome BELOW THE BAND is given by the plan's choice of the symmetry read (inversion), not by a small moment. The author's answer of 2026-11-29 said a read of ZERO BY SYMMETRY scores as not met; the frozen rule reaches that word through V2 alone.
+
+All numbers below are read from [`m5_61_summary.json`](../data/m5_61_summary.json), written by `m5_61_reads.py --summary` from the control and read records named in § 17. The choices the plan names as its own (the object-level density, $g_{12} \lt 0.2$, the dilation, the band 0.01, the anchors, the lepton state; § 8, blindspot table) are the plan's, not the author's; so are the readings this run took where the plan was silent (§ 15).
+
+### 9. The controls
+
+Each control ran on `m5_61_reads.py --selftest`, on synthetic fields only, at $48^3$ ($h = 1$) and $32^3$ ($h = 1.5$), before any stored file was opened. A control counted as met only if its listed failing input was run and failed.
+
+| Control | Result | Tries | Deciding Numbers |
+| --- | --- | --- | --- |
+| C1, the hedgehog | met | 2 (met at both) | $q_{\mathrm{tot}} = 1$, $q_{\mathrm{rest}} = 0$ in all four cases; tensor case at $48^3$: one box of 8 low-gap nodes, $M_2 = 0.75$; tensor at $32^3$ (smallest gap 0.241) and vector case at both: one point cell at the center, $M_2 = 0$; global flip: $M_2$ unchanged; per-cell degree: sum 1, one nonzero cell, $M_2 = 0$; $E \cdot \hat r \ r^2$: median deviation 0.24 and 0.53 percent, ninetieth percentile 0.73 and 1.66 percent; record's far cube 1.026 and 1.044. Failing inputs: without point objects at $32^3$ nothing is found and $q_{\mathrm{rest}} = 1$; the volume read gives $M_2$ = 3.54 ($48^3$) and 7.19 ($32^3$) |
+| C2, ordered pair | met | 2 (met at both) | $M_2$ = +144, −144, +100, −100 at $48^3$ (boxes) and +144, −144, +81, −81 at $32^3$ (point cells), each within $10^{-6}$; per-cell degree the same. Failing input, the volume read: ±138.83, ±95.15 ($48^3$), ±133.91, ±72.10 ($32^3$) |
+| C3, the global flip | met | 2 (met at both) | with the anchor, the flipped lift returns $M_2$ unchanged on all eight cases (pairs: ±144; ring pairs: 34.708, 12.708 at $48^3$, 33.750, 17.836 at $32^3$). Failing input, the anchor left out: every $M_2$ reverses its sign |
+| C4, a half-integer ring | met | 2 (met at both) | every loop of V5 reads −1 (smallest neighbor dot 0.935 and 0.928); one box, $q = +1$, $q_{\mathrm{rest}} = 0$; $M_2$ = 145.92 and 145.69 (within 2 percent of 144). Record's cube profile at $48^3$: −0.060, −0.211, −0.720 at half-widths 9, 10.5, 12. Failing input, threshold 0.1 at $32^3$: no object, 816 exterior conflicts, V6 fails |
+| C5, the symmetric pair | met | 2 (met at both) | $q = +1$ (upper), −1 (lower); both rings HALF; $M_2 = 0$; $S$ = 492.25 and 492.65; $p_z = 24.0$; zero exterior conflicts; symmetric cubes at most $1.3 \times 10^{-17}$. Failing input, the record's cube center: 0.672 ($48^3$) and 0.668 ($32^3$) at half-width 12 |
+| C6, asymmetric pairs | met | 2 (met at both) | NONZERO, positive under $A_{\mathrm{top}}$, at both spacings; lower ring at −10.5: $M_2$ = 34.71 and 33.75, $M_2 / S$ = 0.076 and 0.074; at −11.5: 12.71 and 17.84, ratio 0.027 and 0.038. Failing input, the record's cube profile: on the −10.5 pair at $32^3$ every value within $10^{-17}$ of 0; on the −11.5 pair 0.263 and 0.512 at half-width 12 |
+| C7, a column | met | 2 (not met at try 1) | (a) two boxes, $q = \pm 1$, $M_2 = 0$; (b) one box, $q = 0$: NOT RESOLVED. Failing input, (b) scored by the ZERO rule without the two-object clause: "ZERO, NO CHARGED OBJECT" |
+| C8, the seeds | met | 2 (not met at try 1) | inversion and $z$-mirror deviations at most $1.4 \times 10^{-15}$ (seed A: 0); $\sigma$ = +1 (neutral), −1 (charged, lepton, seed A); neutral ring INTEGER at $48^3$ (smallest dot 0.546), unread at $32^3$ (0.429); the neutral seed's axis segment INTEGER at both (0.890, 0.889); charged and lepton rings HALF; charged seed $q = +1$ under $A_{\mathrm{top}}$, −1 under $A_{\mathrm{bot}}$; lepton seed +1; seed A: one box, $q = +1$, $M_2$ = 3.321 and 1.688; the record's cube profiles of the census seed rows reproduced within $5 \times 10^{-16}$ with equal conflict counts (32, 1152, 2304 at $48^3$; 896, 512, 1024 at $32^3$); far cubes −1.0063 (charged) and −0.986 (lepton) at $48^3$. Failing input, the lift of `orient_v1` used for the exact degree: the charged seed's cell sum reads $8 \times 10^{-13}$, not 1 |
+| C9, merge and split | met | 2 (met at both) | two components, one box after step (ii), two boxes after step (iii), $q = \pm 1$, $M_2 = 0$, inversion maps the boxes to themselves; shifted pair: $M_2$ = −6.0 and −11.25. Failing input, step (iii) left out: one box, $q = 0$, NOT RESOLVED |
+
+Try 1 met C1 to C6 and C9 and did not meet C7 and C8, by two defects of the script (§ 15, item 1). The C1 volume read printed 3.54 and 7.19 against the plan-time 3.50 and 7.07, and the far cube 1.044 against 1.043 at $32^3$; these are printed beside, not checks, and the failing input fails with either value.
+
+### 10. The validity reads
+
+| State | V1 (shell) | V2 (inversion), largest and rms | V3 $\sigma$ | V4 | V5 | V6 | Validity |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| neutral, $48^3$, δ 0.3 | $3.0 \times 10^{-8}$ | **0.327**, 0.0268 | +1 | does not map | HALF, HALF | pass | V1 to V6 pass except V2 |
+| neutral, $32^3$, δ 0.3 | $3.0 \times 10^{-8}$ | **0.199**, 0.0053 | +1 | maps | HALF, HALF | pass | the same |
+| neutral, $32^3$, δ 0.2 | $3.0 \times 10^{-8}$ | **0.097**, 0.0025 | +1 | maps | HALF, HALF | pass | the same |
+| neutral, $32^3$, δ 0.1 | $3.0 \times 10^{-8}$ | **0.054**, 0.0014 | +1 | does not map | HALF, HALF | pass | the same |
+| neutral, $32^3$, returned (`_prt`) | $3.0 \times 10^{-8}$ | **0.199**, 0.0053 | +1 | maps | HALF, HALF | pass | the same |
+| charged (`_ext`), $48^3$ | $3.0 \times 10^{-8}$ | **0.377**, 0.0507 | −1 | maps | HALF | pass | the same |
+| charged, $48^3$ | $3.0 \times 10^{-8}$ | **0.316**, 0.0451 | −1 | maps | HALF | pass | the same |
+| charged, $32^3$ | $3.0 \times 10^{-8}$ | **0.075**, 0.0027 | −1 | maps | unread (0.343) | pass | the same |
+| lepton ladder A, $48^3$ | 0 | **0.239**, 0.0090 | −1 | maps | unread (0.038) | pass | the same |
+| lepton ladder A, $32^3$ | 0 | **0.107**, 0.0011 | −1 | maps | INTEGER | pass | the same |
+| census lepton, $48^3$ | $3.0 \times 10^{-8}$ | **0.029**, 0.0014 | −1 | does not map | HALF | pass | the same |
+| census lepton, $32^3$ | $3.0 \times 10^{-8}$ | **0.352**, 0.0322 | −1 | maps | HALF | pass | the same |
+
+V1 passed everywhere (bound $10^{-6}$); the stored `M0` of the plain census rows equals the rebuilt seed within $3.0 \times 10^{-8}$. **V2 failed everywhere** (bound $10^{-4}$), so identity (4) was not invoked and every word is read as computed. V3 equaled the seed's $\sigma$ everywhere. V4 is a validity read only where V2 passes, so it withheld nothing; where it reads "does not map", the boxes differ by one node under inversion (at $48^3$ on the neutral state each box spans $x$ 12 to 36 and $y$ 11 to 35, and inversion turns its $x$ range into 11 to 35). V6 passed everywhere: zero exterior conflicts, every box surface at $g_{12} \ge 0.2$ (smallest 0.2020), every box at least 6 nodes from the faces, every degree within $2.3 \times 10^{-16}$ of an integer, $q_{\mathrm{rest}}$ within $3 \times 10^{-16}$ of 0.
+
+**Printed beside V2, not a read of the plan.** The deviation is not confined to the cores: 54 to 77 percent of the nodes exceed $10^{-4}$, and the largest entry sits at a node of gap 0.61 to 0.92 on every state but one. The long axis itself breaks the symmetry: the largest change of $\hat n \hat n^{\mathsf T}$ under inversion on nodes with $g_{12} \ge 0.2$ is 0.347 on the neutral state at $48^3$ and 0.022 at $32^3$, and $g_{12}$ changes by up to 0.102 and 0.097. The $z$ mirror is not a symmetry of the stored fields either (largest entry 0.388 and 0.254 on the neutral states). The half-turn about the in-plane diagonal $x = -y$, $(x, y, z) \to (-y, -x, -z)$ with the tensor transformed as $R M(R^{-1} r) R^{\mathsf T}$, is a symmetry of the stored P-family fields to the measured tolerance: largest entry $1.8 \times 10^{-7}$ on the neutral state at $48^3$; $1.2 \times 10^{-7}$, $1.2 \times 10^{-7}$ and $6.0 \times 10^{-8}$ on the neutral states at $32^3$ with δ 0.3, 0.2 and 0.1; $1.6 \times 10^{-5}$ on the returned state, whose stored start (the parent state plus the noise kick) deviates by 0.116; $6.0 \times 10^{-8}$, $8.4 \times 10^{-7}$ and $1.8 \times 10^{-12}$ on the charged states (`_ext` and plain at $48^3$, $32^3$). The census lepton states (0.254, 0.334) and the ladder states (0.473, 0.690) do not hold it. On every P-family state the half-turn maps the low-gap node set (inner nodes, $g_{12} \lt 0.2$) onto itself, and on the neutral states it maps the box of charge −1 onto the box of charge +1. The plan's V2 tests inversion only.
+
+### 11. The reads and the words, state by state
+
+Charges under $A_{\mathrm{top}}$; under $A_{\mathrm{bot}}$ every charge, $M_2$ and $p_z$ is multiplied by $\sigma$ (+1 on the neutral states, −1 on the others).
+
+| State | Objects: $q$, $\langle r^2 \rangle$, $\langle z \rangle$, low-gap nodes | $q_{\mathrm{tot}}$ | $M_2$ | $S$ | $p_z$ | Word |
+| --- | --- | --- | --- | --- | --- | --- |
+| neutral, $48^3$ | box −1, 267.279, −12.607, 560; box +1, 267.279, +12.607, 560 | 0 | 0 | 534.557 | +25.214 | ZERO |
+| neutral, $32^3$ | box −1, 246.096, −11.709, 147; box +1, 246.096, +11.709, 147 | 0 | 0 | 492.191 | +23.418 | ZERO |
+| neutral, $32^3$, δ 0.2 | box −1, 197.166, −12.041, 91; box +1, 197.166, +12.041, 91 | 0 | 0 | 394.331 | +24.082 | ZERO (printed) |
+| neutral, $32^3$, δ 0.1 | box −1, 152.908, −11.738, 43; box +1, 152.908, +11.738, 43 | 0 | 0 | 305.817 | +23.477 | ZERO (printed) |
+| neutral, $32^3$, returned | identical to the $32^3$ δ 0.3 row | 0 | 0 | 492.191 | +23.418 | ZERO (printed) |
+| charged (`_ext`), $48^3$ | box +1, 124.586, 0.000, 536 | +1 | 124.586 | 124.586 | 0 | MET |
+| charged, $48^3$ | box +1, 119.115, 0.000, 570 | +1 | 119.115 | 119.115 | 0 | MET (printed) |
+| charged, $32^3$ | box +1, 74.734, 0.000, 86 | +1 | 74.734 | 74.734 | 0 | MET |
+| lepton ladder A, $48^3$ | box +1, 51.360, −0.402, 305 | +1 | 51.360 | 51.360 | −0.402 | MET |
+| lepton ladder A, $32^3$ | box +1, 95.535, 0.000, 138 | +1 | 95.535 | 95.535 | 0 | MET |
+| census lepton, $48^3$ | box +1, 111.463, +0.019, 567 | +1 | 111.463 | 111.463 | +0.019 | MET (printed) |
+| census lepton, $32^3$ | box +1, 112.780, −0.051, 163 | +1 | 112.780 | 112.780 | −0.051 | MET (printed) |
+
+No state needed a point object or a growth pass; step (iv) left the boxes of step (iii) unchanged everywhere. On each neutral state the two ring components lie at cylindrical radius 8.51 to 11.85 ($48^3$) and 9.06 to 11.86 ($32^3$), with no component on the axis, and the two low-gap node sets have the same count, the same $r^2$ range (206.75 to 342.75 at $48^3$, 204.19 to 303.19 at $32^3$) and the same mean $r^2$, so $M_2$ is 0 to the last digit and the ZERO rule ($\lvert M_2 \rvert \le 0.01 S$) holds with $M_2 = 0$. On every neutral state the half-turn of § 10 maps the box of charge −1 onto the box of charge +1 (at $48^3$: $x$ 12 to 36, $y$ 11 to 35, $z$ 8 to 14 onto $x$ 12 to 36, $y$ 11 to 35, $z$ 33 to 39) and the low-gap node set onto itself, so the two rings carry the same $r^2$ node for node (printed beside, not a read of the plan). For the charged and lepton states, $M_2 / q_{\mathrm{tot}}$, a charge radius squared that weights the charge by every low-gap node of its box, is printed beside: 124.59 and 119.11 ($48^3$), 74.73 ($32^3$) on the charged state; 51.36 and 95.54 on the ladder; 111.46 and 112.78 on the census lepton state.
+
+![The gap on the node plane y = +h/2 with the objects of the reader: the neutral and charged seeds, the neutral and charged states at both spacings, and the lepton control](../plots/m5_61_objects.png)
+
+![ρ(r) of the neutral state at both spacings, each ring's part beside the sum, and Q(< r) of the charged and lepton states](../plots/m5_61_rho.png)
+
+On the neutral states $\rho(r)$, the two ring charges spread over their low-gap nodes, cancels bin by bin at both spacings (the largest bin of the sum is below $10^{-16}$), and $Q(\lt r) = 0$ at every $r$; each ring alone spreads over $r$ from 14 to 19 ($48^3$) and 13.5 to 18 ($32^3$).
+
+**Printed beside, never a word.** (R4) The per-cell degree with the lift extended into the boxes sums to $q_{\mathrm{tot}}$ on every state, with no nonzero cell outside a box; inside the boxes it depends on that extension: on the neutral states 30 and 10 nonzero cells with $\sum D r^2$ below $3 \times 10^{-11}$ and $\sum D z$ = 34 and 27. (R6) At $g_{12} \lt 0.1$: the neutral state at $48^3$ reads two objects ±1 and $M_2 = 0$ (ZERO); the neutral states at $32^3$ find no object and fail V6 (1968 to 2070 conflicts); the charged states at $48^3$ read MET ($M_2$ 118.75 and 114.44); the charged state at $32^3$, both ladder states and the census lepton state at $32^3$ fail V6; the census lepton state at $48^3$ reads MET.
+
+### 12. The word of the neutral state
+
+| Read | $48^3$ | $32^3$ |
+| --- | --- | --- |
+| Word at one spacing | ZERO | ZERO |
+| V2 | fails (0.327) | fails (0.199) |
+| $M_2$ under $A_{\mathrm{top}}$ and $A_{\mathrm{bot}}$ | 0, 0 | 0, 0 |
+| $p_z$ under both anchors | +25.214 | +23.418 |
+
+**The neutral state reads BELOW THE BAND** (§ 3: both spacings read ZERO and V2 fails at either). The value of $M_2$ under both anchors is 0 at both spacings; it carries no sign. Printed beside: the δ trend at $32^3$ reads ZERO at δ = 0.3, 0.2 and 0.1, with ring radii shrinking (mean $\langle r^2 \rangle$ 246.1, 197.2, 152.9) and V2 failing at each (0.199, 0.097, 0.054); the state the census returned to after its 2 percent noise kick reads every object, charge and moment of the $32^3$ state (to the printed digits), and V2 fails on it with the same value, 0.1988.
+
+### 13. The record's readers (R5, V7)
+
+| State | Census Profile Reproduced (largest difference) | Record's Peak | Symmetric Cubes, Largest | Volume Moment ($A_{\mathrm{top}}$) | `orient_v1` Conflicts (census) | Share With $g_{12} \lt 0.2$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| neutral, $48^3$ | yes ($3.4 \times 10^{-9}$) | 0.370 at 12 | 0.030 | 1.387 | 1988 (1988) | 0.136 |
+| neutral, $32^3$ | yes ($4.5 \times 10^{-9}$) | 0.394 at 12 | 0.024 | −2.008 | 844 (844) | 0.130 |
+| neutral, δ 0.2, 0.1 | yes ($6.9 \times 10^{-9}$, $1.1 \times 10^{-8}$) | 0.435, 0.486 at 12 | 0.006, 0.019 | −1.295, 0.533 | 580, 258 (same) | 0.108, 0.120 |
+| charged (`_ext`), $48^3$ | yes ($1.6 \times 10^{-9}$) | −1.003 at 15 | 1.002 | −131.42 | 2016 (2016) | 0.075 |
+| charged, $32^3$ | yes ($6.8 \times 10^{-9}$) | −1.051 at 12 | 1.051 | −71.75 | 654 (654) | 0.034 |
+| lepton ladder A, $48^3$, $32^3$ | no census row | 1.031, 1.050 | 1.031, 1.052 | 40.15, 95.01 | 112, 150 | 0.60, 0.18 |
+| census lepton, $48^3$, $32^3$ | yes ($7.0 \times 10^{-9}$, $1.4 \times 10^{-9}$) | −1.009, −1.017 | 1.008, 1.016 | −117.33, −130.02 | 1918, 903 (same) | 0.081, 0.065 |
+
+Every census profile was reproduced from the stored single-precision fields within $1.2 \times 10^{-8}$ (bound $10^{-3}$), and every conflict count of `orient_v1` equals the census row's. On the neutral state the record's peak at half-width 12 falls to at most 0.030 ($48^3$) and 0.024 ($32^3$) on inversion-symmetric cubes. Of the nodes on the record's conflicting links, 13.6 percent ($48^3$) and 13.0 percent ($32^3$) of the neutral state's have $g_{12} \lt 0.2$; the rest sit on nodes of larger gap.
+
+![The record's centered-cube profile on the neutral state, recomputed from the stored field, against the census record and against inversion-symmetric cubes](../plots/m5_61_cubes.png)
+
+### 14. The scores
+
+| # | Prediction (the author's post of 2026-11-28 04:06 UTC) | Score | Deciding Numbers |
+| --- | --- | --- | --- |
+| OW61-1 | "Our registered prediction (conditional): negative, i.e. a positive core and a negative shell, the sign of the neutron's r_n² = −0.1155 fm²" | **not scored** | the neutral state reads BELOW THE BAND: ZERO at both spacings ($M_2 = 0$, $S$ = 534.557 and 492.191), V2 fails at both (0.327 and 0.199); § 5 scores BELOW THE BAND as not scored |
+
+Printed beside the score, as § 5 lists them. (a) The structure on record (M5.22.1 § 3: opposite unit charges on rings at mirror heights) was public before the prediction; this read returned that structure at both spacings ($q = \pm 1$, $p_z$ = +25.2 and +23.4). V2 failed, so the zero of $M_2$ was not forced by identity (4). Printed beside, not a read of the plan (§ 10): the stored neutral fields are symmetric under the half-turn $(x, y, z) \to (-y, -x, -z)$ within $1.9 \times 10^{-7}$ (δ = 0.3, both spacings), which maps the box of charge −1 onto the box of charge +1 and the low-gap node set onto itself, so the two rings carry the same $r^2$ node for node and $M_2 = \sum_i q_i \langle r^2 \rangle_i$ vanishes exactly; $\rho(r)$ reads at most $3.9 \times 10^{-17}$ ($48^3$) and $2.6 \times 10^{-17}$ ($32^3$) in any bin. (b) ZERO BY SYMMETRY was not given; BELOW THE BAND is not scored, since the band has no noise model behind it. (c) The density is the plan's object-level definition (limit 8). (d) The prediction is "conditional (the author's word)". (e) $p_z$ and the ring charges, under both anchors: +1 at $\langle z \rangle \gt 0$ and −1 at $\langle z \rangle \lt 0$, $p_z \gt 0$, the same under $A_{\mathrm{bot}}$ ($\sigma = +1$); they score nothing. (f) Two spacings at one δ give a trend, not a limit.
+
+**Context beside the score.** The zero is exact under a symmetry of the stored field (the half-turn of § 10) that the plan's V2 does not test, so the outcome BELOW THE BAND is given by the plan's choice of the symmetry read (inversion), not by a small moment. The author's answer of 2026-11-29 05:40 UTC ([thread record](m5_32_convo.md)) said: "If the read gives ZERO BY SYMMETRY, it scores as not met"; the frozen rule of § 3 reaches that word through V2 alone.
+
+| # | Expectation | Confidence | Outcome |
+| --- | --- | --- | --- |
+| X1 | V1 and V2 pass on both neutral states at δ = 0.3 | 85 percent | wrong: V2 fails at both (0.327, 0.199) |
+| X2 | the neutral state reads ZERO BY SYMMETRY | 80 percent | wrong: BELOW THE BAND |
+| X3 | each neutral state resolves two ring boxes with charges +1 and −1 | 70 percent | right |
+| X4 | V5 reads HALF around each ring of the neutral state | 55 percent | right (smallest dots 0.746, 0.898 at $48^3$; 0.736, 0.697 at $32^3$) |
+| X5 | the charged and both lepton states read MET at both spacings | 75 percent | right (scored on the charged word states, the ladder and the census lepton state, six reads) |
+| X6 | the record's cube profile on the neutral state at $48^3$ is reproduced (R5) and its peak at half-width 12 vanishes on symmetric cubes | 70 percent | right (largest difference $3.4 \times 10^{-9}$; symmetric cubes at most 0.030, under the 0.05 of the contradiction) |
+| X7 | the neutral state at $32^3$ reads a word other than NOT RESOLVED and NO WORD | 60 percent | right (ZERO) |
+
+### 15. Deviations from the plan
+
+1. **Two defects of the script, found at the controls' first try.** (a) The charges entering equation (3) were the raw exact degrees, which carry round-off ($M_2 = -1.3 \times 10^{-14}$ on C7 (b), from $q$ of order $10^{-16}$), so C7's failing input read NONZERO on noise instead of "ZERO, NO CHARGED OBJECT". Fixed: the charges entering (3) and the words are the nearest integers of the exact degrees when they lie within $10^{-6}$ of one (V6's tolerance; a degree farther from an integer fails V6), the raw values kept in the record. (b) C8 asks for the holonomy about the neutral seed's axis; the script read V5 only around low-gap components, and that axis holds no node with $g_{12} \lt 0.2$. Fixed: an axis-segment read for C8, with loops as for a component on the axis, at the node planes nearest 1/4, 1/2 and 3/4 of the $z$ range where $\hat n$ on the four axis-nearest node columns tilts from $\hat z$ by more than 0.1. All nine controls ran again as try 2; no threshold changed.
+2. The plan names `inversion_read` for identity (4); the script reads it with `inv_dev` (V2) and with the object map of `object_read` (V4).
+3. Readings of silent details, each logged before the controls ran: two boxes are separated by at least one node when, on at least one axis, one free node lies between them; step (iii) cuts at every qualifying plane, including those next to a box's own faces, so each kept box ends one node outside its low-gap nodes where the planes are clean (applied literally); "after three passes" of step (iv) is read as three evaluations of the lift (two growths at most), and the redo of step (ii) merges only pairs that involve a grown box (not exercised: no state or control needed a growth); a cell degree is nonzero above $10^{-6}$; $\sigma$ is the sign of the dot product of the two pole means; a V5 component is on the axis when it holds a node of the four axis-nearest node columns, and then takes axis loops only, at the node planes nearest 1/4, 1/2 and 3/4 of its $z$ extent; a component with no loop reads unread; the low-gap nodes of a box are all its nodes with $g_{12} \lt$ the threshold, whatever their component's size; V6's surface-gap check includes the corners of point cells; inversion-symmetric cubes are node cubes centered on the grid center with half-widths $(k + 1/2) h$; "0.000" in C5 is read as below $5 \times 10^{-4}$; C4's "one box" and C7 (a)'s "two boxes" are read as no other object. One reading was not listed when the words were given: every word rule of § 3 says "V1 to V6 pass", yet the words were given with V2 failing, following V2's own fail column ("the words are read as computed and the failure is printed beside them") and the BELOW THE BAND rule, which presupposes ZERO reads with V2 failing. Its cost: read the other way, every state would read NO WORD, MET would become NO WORD, X5 would be wrong, and OW61-1 would stay not scored.
+4. **Printed beside, not of the plan:** the diagnostics of V2's failure in § 10 (the share of nodes over the bound, where the largest entry sits, the change of the long-axis projector and of $g_{12}$ under inversion, the $z$-mirror deviation, the half-turn read with its map of the boxes and of the low-gap node set), written by the summary mode. No word uses them.
+5. The plots draw the boxes that cross the node plane $y = +h/2$ and the point cells there; the per-ring parts of $\rho(r)$ are drawn beside the sum, since the sum alone is round-off.
+6. The jobs ran as direct single-threaded processes, not through the task's launcher; nothing of part A was queued there.
+7. Smoke runs before the controls, on synthetic fields that are not inputs of a control at its grid, outputs discarded: a hedgehog at $16^3$, a pair and a ring pair at $24^3$, every control's code path at $24^3$ ($h = 2$) and $16^3$ ($h = 3$), one read of a pair at $48^3$ and $32^3$, and the stored-state reader on a seed written to a scratch file at $24^3$. No stored field was read before the controls were met.
+8. Corrected on 2026-11-30 after an independent audit and a numbers check of the same day: the lead paragraph and §§ 9, 10, 11, 14, 15 and 16 (the half-turn read added to the summary mode and printed beside the plan's reads, the summary JSON regenerated with no other value changed, the legend of the cube plot moved). No word, score or threshold changed.
+
+### 16. What this does not show
+
+The plan's limits, with what this run left of each. (1) Toy parameters of the census, no physical length, no number in fm. (2) One action, static states, fixed fields. (3) The far field is pinned, and V1 confirms the stored shell is the seed's to $3 \times 10^{-8}$. (4) The neutral state is the census's P family at s = −1, not the author's first neutron candidate. (5) The read is not blind. (6) The prediction is the author's and is conditional. (7) The rotating version (FB-7) is not in this task. (8) The density is the plan's object-level definition. (9) No sign rule ties the neutral moment to the proton's (the author, 2026-11-29: "No rule"). (10) Identity (4) was not invoked: V2 failed. The stored neutral fields hold the half-turn of § 10 (printed beside, not a read of the plan), which maps the low-gap nodes of one ring onto the other's; the plan's V2 tests inversion only. (11) The risk of no label at $32^3$ did not occur: the $32^3$ state resolved two rings and read ZERO.
+
+In this run the stored fields are not inversion-symmetric to $10^{-4}$, on the neutral, charged and lepton states alike, and the breaking reaches the long axis on nodes away from the cores; the record does not say what in the relaxations of M5.22 and M5.21.11 broke it. The two rings of the neutral state carry +1 above and −1 below at both spacings, and the moment the plan defines vanishes on them; the half-turn of § 10, measured on the stored field and printed beside the plan's reads, maps the ring of charge −1 onto the ring of charge +1 and the low-gap node set onto itself.
+
+Not computed (the plan's list, in full): the rotating version (FB-7); any relaxation or dynamics; the Berry-flux density of a time-like eigenvector and a complex line built from a stored tensor (options (b) and (c) of our post); the static 4 × 4 ends of M5.21.9; the full-frame electric field; the M5.22.1 states other than those of § 3; any number in physical units; any cell of the scorecard.
+
+### 17. Equation to code, and the local records
+
+| Term | Function | File |
+| --- | --- | --- |
+| (1) $E$, the dual curvature (printed reads) | `mermin_B` (unchanged) | [`m5_21_4_a_pair.py`](../scripts/m5_21_4_a_pair.py#L173) |
+| (2) $\Omega(a, b, c)$ | `_omega` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L120) |
+| (2) face solid angles, the fixed diagonal | `face_fluxes` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L127) |
+| (2) $Q_h$ per cell and on a box | `cell_degree`, `box_degree` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L142) |
+| The exterior lift (Prim's order) | `lift_prim` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L159) |
+| The anchors $A_{\mathrm{top}}$, $A_{\mathrm{bot}}$ and $\sigma$ | `pole_mean`, `anchor_sign`, in `object_read` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L224) |
+| The boxes, steps (ii) and (iii) | `merge_boxes`, `cut_boxes` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L250) |
+| V5, the holonomy | `holonomy`, `axis_segment_holonomy` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L384) |
+| Steps (i) and (iv), (3) $M_2$, $S$, $p_z$, V4, V6 | `object_read` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L438) |
+| $\rho(r)$, $Q(\lt r)$ | `radial_profile` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L624) |
+| R4, the per-cell degree | `full_cell_read` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L649) |
+| The words of § 3 | `word_neutral_one`, `word_charged_one`, `neutral_word` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L689) |
+| R5, the record's readers | `record_readers` (with `charge_profile` of [`m5_22_b_census.py`](../scripts/m5_22_b_census.py#L68), unchanged) | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L736) |
+| V7 | `orient_v1_conflict_share` (on `orient_v1`, unchanged) | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L763) |
+| (4), V2 | `inv_dev` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L842) |
+| V1 to V7, R1 to R6 on a stored state | `read_state` | [`m5_61_reads.py`](../scripts/m5_61_reads.py#L1236) |
+
+No heavy array was written. The local records stay in `checkpoints/m5_62/a/` (not tracked). Every command runs from the research folder with `python3 -I` and the thread variables set to 1.
+
+| Records | Script And Mode | Command |
+| --- | --- | --- |
+| `controls_try1.json`, `controls_try2.json` | `m5_61_reads.py`, the controls | `python3 -I scripts/m5_61_reads.py --selftest --try 2` (`--only C7,C8` to repeat some) |
+| `reads/<tag>_try1.json`, `end_read_try1.json` | `m5_61_reads.py`, the reads (needs the controls met) | `python3 -I scripts/m5_61_reads.py --read --try 1` |
+| `../data/m5_61_summary.json`, `../plots/m5_61_*.png` (tracked) | `m5_61_reads.py`, the summary | `python3 -I scripts/m5_61_reads.py --summary --try 1` |
