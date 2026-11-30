@@ -50,9 +50,23 @@ The author answered label by label on 2026-11-29 05:40 UTC ([discussioncomment-1
 
 **Definition of done.** The definition of done of each of the four plans, met or reported with the exact failing check; one findings section per part, in the document of its plan; one review for the task, in this document; the doc checker and the roadmap linter clean; one results post on discussion #186.
 
-**Gating.** (1) The plans posted to the author in one post, with the questions each plan leaves open (four in part D, three in part E, three in part C; every question carries the default the run takes), and the author's answer, or the user's ruling to run on the defaults; an answer that changes a rule is folded into its plan in a dated amendment before the go. (2) The user's go, one for all parts.
+**Gating.** (1) The plans posted to the author in one post, with the questions each plan leaves open (four in part D, three in part E, three in part C; every question carries the default the run takes), and the author's answer, or the user's ruling to run on the defaults; an answer that changes a rule is folded into its plan in a dated amendment before the go. (2) The user's go, one for all parts. Gate (1) was met on 2026-11-29 (§ The author's answer to the plans).
 
 **Limits of the task as a whole.** Four toy studies on three different actions: the functional of the M5.22 census (A), the action of M5.51 with the midpoint weight (D), the action of M5.42 with the time part of M5.47 (E), and the lattice action the author wrote on 2026-11-26 (C). No result of one transfers to another, and no cell of [`MODELS.md`](../../../../../MODELS.md) changes by this plan.
+
+### The author's answer to the plans (2026-11-29)
+
+The plans went to the author in one post on 2026-11-29 14:00 UTC ([discussioncomment-20001129](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20001129)) with ten questions, numbered in the post in the order of the parts: 1 to 4 for part D, 5 to 7 for part E (EQ1 to EQ3 of E.12), 8 to 10 for part C. The author answered the same day at 18:34 UTC ([discussioncomment-20006631](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20006631); [thread record](m5_32_convo.md)): "Defaults for all ten, with three remarks". Gate (1) of § The run as one job was met by that answer.
+
+| Remark | The author's words | What it does to the task |
+| --- | --- | --- |
+| Question 5 (EQ1, the action of part E) | "yes, this action. For this crossing test the small quadratic $L_1 = 0.03$ is fine." | the default; nothing changes |
+| Question 7 (EQ3, the middle class) | "as seeded, and report. A split of J is expected", and "Please print the holonomies of the pieces." | the default; one print is added to part E (E.16), with its control |
+| OW62-E1 | "keep it registered as stated." | the scoring table of E.10 is unchanged |
+
+Parts A, D and C are untouched: every question of [M5.60](m5_60_task_details.md) and of [M5.59](m5_59_task_details.md) takes its default, and the plan of [M5.61](m5_61_task_details.md) had its answers on 2026-11-29 05:40 UTC. No row, word, threshold or scoring rule of any plan changed; the one addition is a print, written in E.16 before the go.
+
+**What the answer adds, in the author's words (evidence, not resolution).** The post announces capstone 4.10, which was not read on OpenWave when this section was written (the post carries no address for it). On the action: its item 59 "finds that a quadratic gradient of the eigenvalues hurts the lepton masses + proton window, so for particle runs I would prefer eq. 42's quartic without $L_1$ where it can be avoided". That is a preference for later particle runs; part E is the crossing test, for which the author accepts $L_1 = 0.03$. On the middle class: "in a real frame the gaps add ($g_{13} = g_{12} + g_{23}$), so the middle class splits into the other two (capstone: −26 %; your 43.5 % on this potential)". On the crossing: the capstone "notes that our relaxations showed non-commuting lines hanging under tension (effective-models paper, Fig. 15), and that two once-linked lines must have commuting classes (the Hopf link group is Z²)", so that a crossing of J and K "leaves a −1 tether"; and "A HANG or TETHER word would therefore be informative, not only a miss."
 
 ### The proposal as put to the author (2026-11-28)
 
@@ -458,3 +472,247 @@ The drafter's expectations; no script uses them; scored in the findings.
 **Not computed.** The three runs of M5.58 (struck, E2); the 3D stack of M5.21.2b and the verified 4 × 4 Lagrangian; seeds with overlapping supports, where the product order matters; the pairs I / K and I / J; δ other than 0.32 and 0.5; offsets other than zero and angles other than 90 degrees; free or periodic faces; any read after the causal window; a relaxed seed for the pair; synthetic fields of real junctions; the document's native test and its 26 percent (their functional not read); the author's complex-frame note; any number in physical units; any cell of the scorecard.
 
 **The plan audit and its fold (2026-11-29).** An audit of the draft in a fresh context, with its own code on synthetic fields and no run of any row, found one blocker, six majors and seven minors; each was checked with plan-time code before the fold, and all were folded. The blocker: the slab reader of the axis tied across both lines at $t = 0$ (26 tied nodes at $h = 0.5$) and read the order reversed, so the axes are now tracked from the seeded points and the order read off-center (E.4 (e), W2). The majors: the read ball of radius 5 with one window at the end withheld BRIDGE and RECONNECT, so the words are read from the history of the snapshots in a causal ball that shrinks from 24, with continuations for junctions and lines that leave it, the box raised to $H = 27$ and the time after contact stated (E.4, E.5, E.9, W1); the tether read failed on real tethers and on rungs, so the junction algebra of the variants was worked out and the middle is read on a separating plane (E.3, E.4 (d), H7); CLASSES KEPT had no rule without contact, now the snapshot of least distance (E.9); a touch and rebound had no word, now REBOUND (E.9); node-level positions could not resolve the thresholds of M and D, now sub-node estimators with thresholds from S and W2; control C was coupled to the relaxation of J, now run on K only, the precondition deciding J (E.6). The minors: the seed-level energies and the frozen $r_s$ restated (E.1, E.5); the checks that could not fail given failing inputs or named prints (H4, H6, the distance to $Q_8$, P0); the cap that could not fire replaced by the task's wall cap and a consistent cut order (E.14); the spacings of R, P and M aligned with the crossing rows, now 0.5 and 0.375 everywhere (E.8); the statement on the stack of M5.21.2b corrected for $\varepsilon^*$ (E.1, EQ1); K for the same-class pair and both speeds for OW62-E1 named as the plan's choices (E.5, E.10, E.13); the reason against periodic faces restated by the commutators of $Q_8$ (E.5). Nothing was left unfolded. The fold was not audited again. The drafter of the plan and its auditor were instances of one model family, in separate contexts.
+
+### E.16 Amendment of 2026-11-29: the author's answer, and the print of the pieces
+
+Written after the author's answer of 2026-11-29 18:34 UTC (§ The author's answer to the plans) and before the go. The three questions of E.12 take their defaults: the action of E.2 (EQ1), each line at its speed in the frame of the box (EQ2), the pair run as seeded with the precondition of E.9 deciding (EQ3). No row, word, threshold, control or scoring rule of E.1 to E.15 changes. The amendment adds one print with its control, names the circle that one rule of E.9 left unnamed, and records how two sentences of the answer are read.
+
+**(j) The pieces of a line (a print, asked by the author: "Please print the holonomies of the pieces").** In each plane of (f) of every seeded line: the connected clusters of core nodes of that plane within 5.0 of the tracked point of (e), and the number of clusters of the plane farther out. For each cluster: its centroid, weighted as in (e); its label by (h); and its holonomy by (a), the element $h \in Q_8$ and its class, on the smallest valid circle among the radii 0.75, 1.0 and 1.5 about the centroid whose radius is below the distance to the nearest other cluster of the plane. A cluster with no such circle prints NOT RESOLVED with the read that failed. Beside the clusters: the distance between each pair of them, and the class on a circle about their common centroid whose radius is the largest distance of a cluster from it plus 1.5 (the line as a whole). The print is made for rows R at the end of the relaxation; for rows M and X0 at $t = 0$ and at every whole time to the end; for the other crossing rows at $t = 0$, at every whole time up to the reference snapshot of E.9, and at that snapshot. After the touch the strands on the separating plane are already printed with their classes by (d). The print enters no word and no score.
+
+**The circle of the SPLIT rule.** The calibration word SPLIT of E.9 asks for two clusters "with classes whose product is the seeded one" and names no circle for them. Those classes are the ones of print (j). A cluster that prints NOT RESOLVED gives no label, as E.9 already rules ("Otherwise no label"). This is the amendment's choice; its basis is control H8.
+
+**Control H8, the pieces (run with H1 to H7 on the task's script before any row; the rule of E.7 applies).**
+
+| Control | Input | The Answer It Must Return | An Input That Fails It | It Guards |
+| --- | --- | --- | --- | --- |
+| H8, the pieces | two parallel straight lines I and K with disjoint supports (product class J), 1.0 to 4.0 apart, core radius 0.6, at δ = 0.32 and 0.5 and at both spacings; one straight J line | at 1.5 apart or more: I and K on the circles of radius 0.75, valid, and J around both; on every circle of radius below the separation: the piece's own class or INVALID, never another class; the single line: one cluster, J at radius 0.75 (plan time: as stated in all four combinations of δ and spacing; at 1.0 apart the circles of radius 0.75 read I and K at δ = 0.32, $h = 0.5$ and INVALID on one piece or both in the other three) | a circle of radius 1.5 about one piece of a pair 1.0 apart at δ = 0.32: J, valid (it encloses both pieces); a circle of radius 1.0 or 1.5 across the other piece: INVALID | print (j) and the classes of the SPLIT rule |
+
+**What the control bounds.** On synthetic pieces of core radius 0.6, print (j) resolves two pieces from 1.5 apart; closer pieces can print NOT RESOLVED, and the class of the line as a whole is still read around both. The relaxed cores of the run may be wider; the print states each circle's radius, least gap and validity, so that a NOT RESOLVED is told from a class.
+
+**The sentence on the split, not scored.** "A split of J is expected" states an outcome and is recorded here with the author's reason (the gaps add, so the middle class splits into the other two). It is not scored: it came as a remark on a default, and it names no row, no time and no separation at which the split is to be seen, while the rows differ in exactly those (a relaxation with held faces, a line at rest for 19 time units, a line in motion). The calibration words of rows R, print (j) on every row that holds a J line, and the drafter's XE1 are reported beside it.
+
+**OW62-E1, kept as registered.** The table of E.10 stands: met if RECONNECT stands for S1 and for S2; not met if PASS, REBOUND or HANG stands for S1 or S2; not scored for anything else, which includes TETHER or BRIDGE standing for either row. The author's context (a crossing of J and K "leaves a −1 tether"; "A HANG or TETHER word would therefore be informative, not only a miss") is quoted beside the words of X1, X2, Q1 and Q2, which stay unscored as E.10 rules: the answer names it as context from capstone 4.10 and registers no prediction for those rows. The TETHER configuration of E.9 (the horizontal separating plane reads −1) is the reader for that statement, and W1 shows that TETHER and HANG are each reached by their own sequence.
+
+**The registered expectations of E.11 stand as written.** They were registered before the answer and are scored as registered.
+
+**Limits of this amendment.** It was written after the audit of the plan and was not audited. Its numbers come from one plan-time probe on synthetic fields, with the holonomy code of control H3; no row of E.8 was run.
+
+## FINDINGS OF PART E (2026-11-30)
+
+> What the record holds. The reader controls H1 to H8, P1, W1, W2 and S were met at the first try, each against its failing input. V was met at both $\delta$. **K4 and K5 were not met** on the J/K seed at $\delta = 0.32$ and $0.5$: at step 0.015 the drift of $E$ was $9.81 \times 10^{-2}$ and $1.60 \times 10^{-1}$ of the starting $T$, against a bound of $10^{-4}$, and the back run did not return. By the rule of E.7, a control not met gives no read from the instrument it guards, here the stepper. So **no dynamics row was queued** (P, P0, M and every crossing row of E.8 read "not run"), **every word of E.9 reads no label**, and **OW62-E1 is not scored**. The control path itself returns the record of M5.47 to the printed digits (E.18). The twelve rows R ended CONVERGED by the gate of E.8 (three with the optimizer message ABNORMAL, a reading listed in E.21): the I and K lines read INTACT at both $\delta$ and both spacings, and the J lines read no label at both, with class K on the circles of (f): a class named in the rank frame, which two eigenvalue branches exchange on a ring around the core (E.19).
+
+All numbers below come from [`m5_62_e_summary.json`](../data/m5_62_e_summary.json), which `m5_62_e_report.py` writes from the control records and the end files of the rows. E.13 names its own choices: the action, $L_1$, $d_0 = 3$, $r_s = 0.6$, the symmetric speed, the faces, the support construction, K for the same-class pair, both speeds for OW62-E1 and every threshold of E.9. These are the plan's choices, not the author's, as are the readings this part took where the plan was silent (E.21).
+
+### E.17 The controls
+
+| Control | Result | Tries | Deciding Numbers | Failing Input |
+| --- | --- | --- | --- | --- |
+| H1, one line | met | 1 | I, J, K around (radius 3) and 1 beside (radius 1.5), valid, at spacings 0.5 and 0.375; least gap 0.318 to 0.320, largest step 0.26 to 0.27 degrees | the frame without the sign choice: INVALID on all six, steps 34.2 to 119.7 degrees |
+| H2, a full turn | met | 1 | $-1$ about $e_1$ and about $e_3$, both spacings | the reader in SO(3) without the lift: 1 on all four |
+| H3, a product | met | 1 | J, K, and I around both (4 apart); two K lines: $-1$ in the same sense, 1 in opposite senses; both spacings | the two lines in one support: J around both and I around the J line (wrong classes, valid; largest neighbor jump 1.13) |
+| H4, float32 (print) | same classes | 1 | the three lines and both lines of the pair seed read the same class in float32 | none |
+| H5, a melted core | met | 1 | radius 0.3: INVALID (least gap 0.075 at 0.5 and 0.089 at 0.375, against 0.16) | the gap bound removed: K at both spacings |
+| H6, the seeds | met | 1 | J/K at 0.32 and 0.5, K/K at 0.32, both spacings: J (A at $x$ = 0 and 4), K (B at $y$ = 0 and $-4$), 1 (horizontal, radius 4, $z$ = 1.5); the two product orders identical (difference 0.0); the largest neighbor jump equal to that of the line seeded alone (J/K: 0.4031 at 0.5, 0.3310 at 0.375; K/K: 0.2741 and 0.2251) | the harmonic product: jump 1.361, the circle around A at $x = 0$ INVALID (step 81.6 degrees) |
+| H7, the separating plane | met | 1 | radius 3 and 5: $-1$ on the $-1$ line and on the rungs of two I, two J and two K (piercings 1, 2, 2, 2; the strands read I, I; J, J; K, K); I on the I line and on the J and K pair; 1 on two I of opposite senses; 1 above the J line along $x$; least gap 0.307 (plan time: 0.316 or more); both spacings | a circle around one strand of a rung: I |
+| H8, the pieces | met | 1 | from 1.5 apart: I and K on the circles of radius 0.75, valid, and J around both, at both $\delta$ and both spacings; no circle below the separation read another class; the single J line: one cluster, J at radius 0.75. At 1.0 apart the circles of radius 0.75 read I on the I piece and INVALID on the K piece, except at $\delta = 0.5$, spacing 0.375 (INVALID on both); plan time had I and K both read at $\delta = 0.32$, spacing 0.5, where the K piece reads INVALID here (INVALID is allowed by the answer) | 1.0 apart at $\delta = 0.32$: radius 1.5 about one piece reads J, valid; radius 1.0 across the other reads INVALID |
+| P1, pairing | met | 1 | H bridge: cross pairing, $m$ = 4.18 (plan time: 5.60); H tether: same-line pairing, $m$ = 0.99; X: $m$ = 0.00; two lines: two components with own ports; two L shapes: two components with mixed ports | the tether 1.6 long: $m$ = 0.00 |
+| W1, the words from the history | met | 1 | hang: HANG ($d_{\min}$ 3.58); approach to the end: APPROACHING; touch and rebound: REBOUND; bridge: BRIDGE; reconnection: RECONNECT; tether of one $-1$ line and of a rung of two I: TETHER, TETHER; pass: PASS; bridge then reconnection: no label, UNSETTLED | one window at the end of the read: no label on the bridge, the reconnection and the rebound (and HANG on the approach to the end) |
+| W2, the tracks | met | 1 | $d$ = 6.0000, order kept at $t = 0$ (J/K and K/K, both spacings); along the rebuilt approach from 6 to 2.1, the largest $\lvert d - d_{\mathrm{true}} \rvert$ is 0.117 at 0.5 and 0.084 at 0.375, order kept | the slab reader: 26 and 34 tied nodes at gap 0, the order read reversed at both spacings |
+| S, the estimators | met | 1 | line speed errors at 0.5: 1.13, 1.41, 0.38, 1.35 percent (J at $u$ = 0.3, K at 0.3, J at 0.6, K at 0.6); at 0.375: 0.35, 0.38, 0.58, 1.55 percent; pulse speed errors 0.0000 and 0.0000 at 0.5, 0.0001 and 0.0001 at 0.375 | the nearest node with a two-point slope: line errors up to 19.0 percent, pulse errors up to 0.025 |
+| K0 to K3 | met | 1 | on the J/K seed (half-width 8, $N$ = 33), both $\delta$: $U$ and force against `m5_42_eq42` to 0.0; $T = \tfrac12 I \Omega^2$ to $8.6 \times 10^{-16}$ and $5.9 \times 10^{-15}$; the gradients of $T$ ($\partial T / \partial \dot M$, $\partial T / \partial M$) to $2.16 \times 10^{-9}$ and $2.38 \times 10^{-9}$ of the largest entry ($\delta = 0.32$), $2.33 \times 10^{-9}$ and $1.79 \times 10^{-9}$ (0.5); $\mathcal{A}$ symmetric and positive (least eigenvalue 0.0600, largest 4.7786), solve residual $2.4 \times 10^{-15}$, the same digits at both $\delta$ | a force 1 percent off the gradient: relative force gap $1.0 \times 10^{-2}$ against $10^{-12}$ |
+| **K4** | **not met** | 1 | E1 on the J/K seed, drift over the starting $T$ at step 0.015: $9.81 \times 10^{-2}$ ($\delta = 0.32$) and $1.60 \times 10^{-1}$ (0.5), against $10^{-4}$; at 0.03: 2.76 and 4.31; ratio 28.1 and 27.0 (inside 12 to 48) | as K0 |
+| **K5** | **not met** | 1 | return over the displacement at the turn, step 0.015: 0.787 and 0.855, against 0.01; the return at 0.03 over the return at 0.015: 0.99 and 0.87, against at least 8 | as K0 |
+| V | met | 1 | worst gap of $\omega^2$ from $\hat k^2 + m^2$: 0.078 percent ($\delta = 0.32$) and 0.056 percent (0.5), bound 1 percent; masses of the coded Hessian 2.4601, 51.748, 495.92 and 3.5705, 43.341, 538.51, as in E.2 | the masses of $\delta = 0.05$ in the read of a short vacuum run at 0.32: worst gap 1064 percent |
+| C, M, B, D, T | not run | 0 | read from rows P, P0, M and the crossing rows, which K0 to K5 gate | |
+
+**The K3 digits at both $\delta$.** In the half-space $z \gt 0$ the J line of the seed is $R_J D' R_J^{\mathsf T}$ with $D' = \mathrm{diag}(\tfrac12 + \tfrac{w}{2}, \delta, \tfrac12 - \tfrac{w}{2})$ and $R_J$ a rotation about $e_2$, so $\delta$ enters there as the constant $\delta \, e_2 e_2^{\mathsf T}$, which no difference of $M$ sees; $\mathcal{A}$ is built from the differences only, and on $z \gt 0$ the two seeds give the same $\mathcal{A}$ to $2.5 \times 10^{-12}$ (checked), where its largest eigenvalue sits ($z = 3$, the J core). On $z \lt 0$ the K line's field depends on $\delta$ and so does $\mathcal{A}$ (they differ by up to 0.99); $U$ (K0) and the K2 errors differ between the two runs, which were made at their own $\delta$.
+
+**Why one try.** E.7 allows three tries, and between tries only a defect of the script may change. Without a defect, a second try of K4 and K5 could only repeat the same deterministic numbers. The search of E.18 found no defect, so no second try ran.
+
+### E.18 K4 and K5: the defect search and three prints (outside the plan)
+
+The coordinating session asked for these reads after K4 and K5 ended. They change no threshold, input or rule of the plan, and none of them is a row.
+
+**The known answer of the control path.** The functions of `m5_62_e_run.py --k` that compute K4 and K5 were run on the input of record of M5.47: the job E1 on B0a ($\delta = 0.05$, half-width 8, $N = 33$). The run used the same E1, the same steps 0.015 and 0.03, and the same definitions of the drift, the starting $T$, the return and the displacement at the turn.
+
+| Read | This Path | M5.47 § 8 |
+| --- | --- | --- |
+| K4 drift over the starting $T$, step 0.015 | $8.018 \times 10^{-8}$ | $8.02 \times 10^{-8}$ |
+| K4 drift over the starting $T$, step 0.03 | $2.415 \times 10^{-6}$ | $2.42 \times 10^{-6}$ |
+| K4 ratio | 30.13 | 30.1 |
+| K5 return over the turn, step 0.015 | $4.184 \times 10^{-6}$ | $4.18 \times 10^{-6}$ |
+| K5 gain, 0.03 against 0.015 | 29.56 | 29.6 |
+
+The evidence that the failure of K4 and K5 belongs to the input, the J/K seed, and not to the script: the path returns the record of M5.47 on its own input to the printed digits (table above); K0 to K3 are met on the J/K seed itself (E.17); and on the J/K seed the drift falls with the step at the order of the scheme (ratio 28.1 and 27.0 for a halving of the step).
+
+**Three prints.** These come from a rerun of the E1 of `--k` on the J/K seed (half-width 8, $N = 33$), with counters added.
+
+| Print | $\delta = 0.32$ | $\delta = 0.5$ |
+| --- | --- | --- |
+| (a) bad events (non-positive inertia matrix, non-finite value), forward and back, at steps 0.03 and 0.015 | 0, 0, 0, 0 | 0, 0, 0, 0 |
+| (b) the starting $T$ against $U(0)$ | 0.4847 against 48.467 (1.00 percent) | 0.4171 against 41.709 (1.00 percent) |
+| (b) at the turn, step 0.015: the fall of $U$, the rise of $T$ | 16.00, 15.96 (33.0 and 32.9 times the starting $T$) | 13.77, 13.71 (33.0 and 32.9 times) |
+| (b) the drift at step 0.015 against the energy released (the fall of $U$) | $3.0 \times 10^{-3}$ | $4.8 \times 10^{-3}$ |
+| (c) the largest return error at step 0.015, and where it sits | 0.722 at $(-5.5, -0.5, 3.0)$: 0.5 from the axis of line A (J), 8.1 from line B, 2.5 from the held shell | 0.763 at $(-4.5, -0.5, 3.0)$: 0.5 from line A, 7.5 from line B, 3.5 from the held shell |
+| (c) the least gap of the seed on the nodes | 0 on the axes (198 nodes below $g^*$); 0.070 at the node of (c) | 0 (66 nodes below $g^*$); 0.250 at the node of (c) |
+
+One sentence per print. (a) No node lost a positive inertia matrix and no value became non-finite. (b) The bound of K4 is $10^{-4}$ of a starting $T$ that is one percent of $U(0)$, and by the turn the seed converted about 33 times that $T$ into kinetic energy. (c) The largest return error sits next to the core of the J line, away from the faces.
+
+**The plan's own facts, side by side.** The control ran on the analytic J/K seed, as E.7 orders, with the starting $T$ of the control of M5.47 (one percent of $U(0)$). The drift bound of the crossing rows of E.8 is measured against their own $T(0)$, the kinetic energy of the moving pair, which this control does not measure. Nothing is said here about rows that did not run.
+
+### E.19 The rows
+
+| Row | How It Ended |
+| --- | --- |
+| R (twelve) | CONVERGED, all twelve (below) |
+| P, P0 (six) | not run: gated by K0 to K5 (E.7) |
+| M (thirteen, with the copy on $H = 22$) | not run: gated by K0 to K5 |
+| X1, X2, X0, Q1, Q2, S1, S2 at both spacings; X1h, X2h, X2b | not run: gated by K0 to K5 |
+
+The record uses "not run" for a row gated by a control that was not met: such a row was never queued, while CUT, the end word E.8 gives for "not run or stopped at the wall cap", names the wall cap, which no row of this part reached.
+
+**Rows R.** L-BFGS-B on `m5_42_eq42.Model` at $J = 0$, half-width 12, faces held at the analytic line along $x$, $r_s = 0.6$. CONVERGED means $\max \lvert \partial U / \partial m \rvert / h^3 \le 10^{-3}$ at the optimizer's end (the reading of E.21, item 12). The optimizer's message is RR (relative reduction of $F$) or AB (ABNORMAL). $T_a$ is the plan's value, $U$ of the slab $\lvert x \rvert \le 6$ over 12, with every plane of the slab at full weight, so that it spans 12.5 (spacing 0.5) or 12.375 (0.375) of length; $T_a / \ell$ is the energy per unit length (the trapezoid over the planes of the slab, end planes at half weight, over 12); $T_a$ reads 4.2 percent (spacing 0.5) and 3.1 percent (0.375) above $T_a / \ell$, so a comparison between the two spacings is read on $T_a / \ell$, not on $T_a$.
+
+| Row | $\delta$ | Spacing | End | Message | Iterations | Gate | $T_a$ | $T_a / \ell$ | $r_c$ | (f) Classes, $x = \pm 2$ | Word |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R-I32 | 0.32 | 0.5 | CONVERGED | AB | 286 | $1.7 \times 10^{-7}$ | 0.0334 | 0.0321 | 1.050 | I, I | INTACT |
+| R-J32 | 0.32 | 0.5 | CONVERGED | RR | 579 | $2.2 \times 10^{-6}$ | 0.4675 | 0.4488 | 0.339 | K, K | no label |
+| R-K32 | 0.32 | 0.5 | CONVERGED | RR | 336 | $4.3 \times 10^{-7}$ | 0.2911 | 0.2794 | 0.341 | K, K | INTACT |
+| R-I50 | 0.5 | 0.5 | CONVERGED | RR | 306 | $1.0 \times 10^{-7}$ | 0.0991 | 0.0952 | 1.021 | I, I | INTACT |
+| R-J50 | 0.5 | 0.5 | CONVERGED | RR | 509 | $4.8 \times 10^{-6}$ | 0.5149 | 0.4943 | 0.721 | K, K | no label |
+| R-K50 | 0.5 | 0.5 | CONVERGED | AB | 311 | $6.4 \times 10^{-8}$ | 0.1220 | 0.1172 | 0.794 | K, K | INTACT |
+| R-I32 | 0.32 | 0.375 | CONVERGED | RR | 302 | $1.0 \times 10^{-7}$ | 0.0331 | 0.0321 | 1.053 | I, I | INTACT |
+| R-J32 | 0.32 | 0.375 | CONVERGED | AB | 790 | $2.8 \times 10^{-6}$ | 0.4643 | 0.4502 | 0.337 | K, K | no label |
+| R-K32 | 0.32 | 0.375 | CONVERGED | RR | 403 | $3.8 \times 10^{-6}$ | 0.2895 | 0.2808 | 0.338 | K, K | INTACT |
+| R-I50 | 0.5 | 0.375 | CONVERGED | RR | 325 | $3.3 \times 10^{-7}$ | 0.0983 | 0.0953 | 1.025 | I, I | INTACT |
+| R-J50 | 0.5 | 0.375 | CONVERGED | RR | 701 | $9.5 \times 10^{-6}$ | 0.5109 | 0.4954 | 0.718 | K, K | no label |
+| R-K50 | 0.5 | 0.375 | CONVERGED | RR | 336 | $4.7 \times 10^{-7}$ | 0.1213 | 0.1176 | 0.787 | K, K | INTACT |
+
+**The words of rows R, by the rule of E.9.** The I and K lines read INTACT: one core component in the slab $\lvert x \rvert \le 6$, one core cluster near the track in each of its 25 (spacing 0.5) or 33 (0.375) planes, and the seeded class by (f) on both planes. The four J lines read no label. INTACT fails because the class by (f) is K, not J. SPLIT fails because, although each plane holds two core clusters within 5.0 of the track, their weighted centroids coincide (separation 0.00, not more than $2h$). The slab holds two core components. These words gate only row P, which K0 to K5 had already gated.
+
+**What the J lines are, as printed.** In the plane $x = 0$, the relaxed J line has a center where the two largest eigenvalues coincide ($-0.165$, 0.769, 0.769 at $\delta = 0.32$; $-0.097$, 0.809, 0.809 at 0.5). Around it lies a ring of core nodes where the two smallest eigenvalues come within $g^*$: at radius 3.9 to 5.3 for $\delta = 0.32$ (core nodes 3.91 to 5.26; the azimuthal mean of the least gap below $g^*$ from 3.88 to 5.28; at radius 4 the eigenvalues are 0.091, 0.224, 1.011) and at 2.6 to 3.8 for 0.5 (core nodes 2.65 to 3.77; the azimuthal mean from 2.64 to 3.78). Within radius 1.5, at $\delta = 0.32$, the profile of the least gap of the J line lies on that of the K line (largest difference 0.0054 at spacing 0.5 and 0.0064 at 0.375; figure below). At $\delta = 0.5$ it does not: the J profile lies above the K profile by up to 0.052 within radius 1.5 (0.329 against 0.301 at radius 1.0, spacing 0.5), and $r_c$ is 0.72 against 0.79. A print added at the build, not in the plan, reads the class on circles about the axis in the plane $x = 0$. At $\delta = 0.32$: K at radius 0.5 to 3, INVALID at 4 and 5 (on the ring). At $\delta = 0.5$: INVALID at 0.5, K at 1 to 2, INVALID at 3 (on the ring), J at 4 and 5. Both spacings read the same. On the I and K lines, the same circles read the seeded class from radius 1.5 (I) or from 0.5 or 1.0 (K) out to 5.
+
+**The eigenvalue branches across the ring (a print outside the plan, added at the review of the record).** Along the rays $+y$ and $+z$ from the axis in the plane $x = 0$ of each end field, the three eigenvalue branches were followed by continuity (from node to node, the eigenvector of largest absolute overlap with the previous node's; `branches` in `m5_62_e_report.py`, written into the summary). On R-J32 at spacing 0.5, the branch lowest at the center ($-0.165$) rises to the middle far-field value (0.319 at radius 9), and a branch that starts at 0.769 falls to 0.001; the two exchange rank between radius 4 (0.091 against 0.224) and radius 5 (0.211 against 0.105), on the ring. On R-J50 at 0.5 the same exchange falls between radius 3 (0.197 against 0.287) and radius 4 (0.408 against 0.083). On R-K32 at 0.5 the branch lowest at the center stays lowest ($-0.166$ at the center, $-0.001$ at radius 10), with no exchange; R-K50 likewise. Spacing 0.375 reads the same at the radii read (0, 3, 6, 9, 12). Inside the ring the eigenvalues of the J line equal those of the K line (radius 1: $-0.118$, 0.518, 0.940 against $-0.119$, 0.520, 0.939 at $\delta = 0.32$). The reader of (a) orders the eigenframe by the rank of the eigenvalues. On the relaxed J lines two branches exchange rank on the ring, so the class K that (f) and the circle profile print inside the ring is named in a frame whose rank labels differ from the far field's by that exchange, and it is not comparable with the seeded class. No control of E.7 holds a field of this kind (H5 holds a melted core only). The seed and the lattice are symmetric about the line's axis and the part has no random input, so nothing in the relaxation selects a direction in which a piece could leave the axis. The faces are held at the analytic J line.
+
+![Rows R at spacing 0.5: the plane x = 0 of the seed and of the end, the least gap and the middle eigenvalue (white: the core threshold g*)](../plots/m5_62_e_rows_R_050.png)
+
+![Rows R at spacing 0.375: the same cross-sections](../plots/m5_62_e_rows_R_0375.png)
+
+![Rows R: the azimuthal mean of the least gap against the radius in the plane x = 0, both spacings (g* black)](../plots/m5_62_e_rows_R_gap_profiles.png)
+
+**Print (j), the pieces of a line (E.16), on rows R at the end of the relaxation.** The planes $x = 2$ and $x = -2$ read the same on every row. No cluster lies farther out than 5.0. Elements are named by class, with the sign of the reader's lift.
+
+| Rows | Clusters Within 5.0 | Label (h) | Holonomy Of Each Piece | The Line As A Whole (Radius 1.5) |
+| --- | --- | --- | --- | --- |
+| R-I32, R-I50 (both spacings) | 1 | I | $+$I, on the circle of radius 1.5 (radius 0.75 and 1.0 INVALID) | I |
+| R-K32 (both spacings) | 1 | unlabelled | $-$K, radius 0.75 | K |
+| R-K50 (both spacings) | 1 | K | $-$K, radius 1.0 | K |
+| R-J32 (both spacings) | 2 (164 and 1 nodes at 0.5; 276 and 1 at 0.375), centroids 0.00 apart | unlabelled | NOT RESOLVED: no circle of radius 0.75, 1.0 or 1.5 is below the distance to the other cluster | K |
+| R-J50 (both spacings) | 2 (88 and 5 nodes at 0.5; 172 and 9 at 0.375), centroids 0.00 apart | K | NOT RESOLVED, for the same reason | K |
+
+### E.20 The words, the score, the expectations
+
+| Row | Word |
+| --- | --- |
+| X1, X2, X0, Q1, Q2, S1, S2 | no label: not run (K0 to K5 not met, so no read from the stepper, E.7) |
+
+**OW62-E1** ("Include a same-class pair as a control: it should reconnect.") is **not scored**. Because the rows did not run, neither RECONNECT nor any of PASS, REBOUND or HANG stands for S1 or S2.
+
+The two cases of the document (a bridge with two junctions, or lines that hang with no bridge) have no word beside them, and neither does the author's context of 2026-11-29 (a crossing of J and K "leaves a −1 tether"; "A HANG or TETHER word would therefore be informative, not only a miss"): X1, X2, Q1 and Q2 did not run.
+
+**The sentence on the split, not scored** (E.16): "A split of J is expected". As E.16 orders, these stand beside it: the calibration words of the J lines are no label at both $\delta$ and both spacings (not SPLIT, because the two clusters of each plane are concentric); print (j) reads them NOT RESOLVED; the class by (f) is K, a class named in the rank frame, which two eigenvalue branches exchange on a ring around the core (E.19); and XE1, below.
+
+Each expectation is scored by one rule, the letter of its own row of E.11 (its statement and its contradiction clause).
+
+| # | Expectation | Confidence | Outcome |
+| --- | --- | --- | --- |
+| XE1 | R reads SPLIT for J at $\delta = 0.32$ on at least one spacing | 60 percent | not met: no label at both spacings; its contradiction clause (INTACT on both) did not occur |
+| XE2 | control C met with the speed of P within 0.01 of 1 | 85 percent | not scored: no row ran (no speed of P exists for the statement or its contradiction clause) |
+| XE3 | X1 and X2 end with a word other than BRIDGE (no label included) | 65 percent | holds by its letter only: no row ran (X1 and X2 read no label) |
+| XE4 | no row reads PASS for J / K | 95 percent | holds by its letter only: no row ran |
+| XE5 | OW62-E1 is met | 50 percent | not met; contradicted by its letter (not scored counts as contradicted): no row ran |
+| XE6 | every crossing row ends COMPLETE at both spacings | 75 percent | not met by its letter only: no row ran; its contradiction clause (any DRIFT or NON-FINITE) did not occur |
+| XE7 | X1 or X2 reads CLASS LOST BEFORE CONTACT | 35 percent | not scored: no row ran (the precondition of its contradiction clause was never read) |
+
+**Not in these findings, because no row ran:** the closest approach against time, the core sets at the snapshots that establish a word, the energy series of the rows, and the field cross-sections of the crossing rows. The Definition of done of E.1 names these for the crossing rows.
+
+### E.21 Deviations
+
+1. The readers were debugged against the control inputs in smoke runs before try 1 of the reader controls. The outputs were discarded and never read for a word. No threshold changed.
+2. H1 to H7 ran at both spacings, 0.5 and 0.375 (the plan names none). A control counted as met only if met at both.
+3. H3's failing input ("a wall, an invalid read"). On the task's reader, the trilinear interpolation spreads the wall over one cell, so the read is a wrong class (valid), not INVALID. The lines of the failing input stand at $(0, -2)$ and $(0, 2)$, so that the outer line's branch cut crosses the circle off the pair's axis; on the axis the wall vanishes by symmetry. The control fails on this input.
+4. H6, "largest neighbor jump equal to one line's", was read as equal to within $10^{-9}$, relative to the larger of the two lines each seeded alone. The jump is the Frobenius norm of the difference of neighboring $3 \times 3$ matrices: the plan names no norm, and its plan-time values 0.131 and 0.900 use another one.
+5. E.4 (e): a plane with no core node within 1.0 of the previous point holds no point at that snapshot and keeps its previous point; a height is the mean over the planes that hold a point; $d$ needs both points in the planes 0. The seeded K core reaches $g^*$ only within about 0.31 of its axis, so at spacing 0.5 a moving K line is often not resolved by a node.
+6. E.4 (c): the overlap of the two geodesics is the longest run of nodes of one that lie within 1.0 (the radius of the tracker of (e)) of the other. Two shortest paths through a core tube several nodes wide need not share a node.
+7. S ran on two synthetic lines, J as line A and K as line B (the classes of rows M); the plan names one line.
+8. E.4 (j) and E.16: a cluster is within 5.0 when its weighted centroid is; the distance to the nearest other cluster is measured between weighted centroids.
+9. K0 to K5 were not met, so no dynamics row was queued, and every word of E.9 and the score of E.10 are withheld. This is the stricter reading of E.7, together with the rule that a control gating rows gates them in the queue.
+10. A defect of print (j) was fixed after rows R ended. The nearest other cluster was matched by position, so a cluster concentric with another had none; it is now matched by identity. The rows were not rerun: their end fields were re-read (`--reread-R`). No calibration word changed.
+11. Two prints were added at the build, outside the plan, and enter no word: the class on circles of radius 0.5 to 5 about the axis of each row R (E.19), and the defect search with its three prints (E.18), which the coordinating session asked for.
+12. The end words of rows R are read from the gate: E.8 gives "CONVERGED: $\max \lvert \partial U / \partial m \rvert / h^3 \le 10^{-3}$ at the optimizer's end; CAPPED at 10000 iterations; ABNORMAL at any other stop", read here as "any other stop" being a stop before the cap with the gate not met. Three rows ended with the optimizer's message ABNORMAL (a line search that could not lower $F$) with the gate met: R-I32 at spacing 0.5 (gate $1.7 \times 10^{-7}$, 286 iterations), R-J32 at 0.375 ($2.8 \times 10^{-6}$, 790) and R-K50 at 0.5 ($6.4 \times 10^{-8}$, 311); they read CONVERGED. Under the other reading (the message decides), the three end ABNORMAL, which E.13 gives no calibration word: R-I32 at 0.5 and R-K50 at 0.5 would lose INTACT, and R-J32 at 0.375 its print (j); nothing downstream changes, since rows P were already gated by K0 to K5.
+13. The SPLIT rule's "two clusters per plane more than $2h$ apart" was measured, for the word as for print (j), between the weighted centroids of the two clusters, which coincide on the J lines (0.00). Measured between their nearest nodes instead (checked), the two clusters are 3.69 to 3.91 apart ($\delta = 0.32$) and 2.06 to 2.24 apart (0.5) over the planes of the slab, more than $2h$; the word would still be no label, because SPLIT also asks for classes of the two clusters whose product is J, and the two clusters are concentric about the axis, where the circles of print (j) read NOT RESOLVED (centroid distance) or K about both (the circle profile of E.19 at radius 0.75 to 1.0), whose product is $\pm 1$, not J.
+14. 2026-11-30: the findings were corrected after an independent audit and a numbers check of 2026-11-30, in the lead blockquote, E.17 (K0 to K3, H7, H8, P1, the K3 digits), E.18 (the basis of the defect search; the side-by-side paragraph, whose multiples were removed), E.19 (the end words and messages, the two tensions, the J and K profiles, the ring extents, the word "not run"), E.20 (one rule for the expectations) and E.21 (items 12 to 14); the summary JSON was regenerated.
+15. 2026-11-30, added at the review of the record by the coordinating session, a print outside the plan entering no word or score: the eigenvalue branches followed by continuity along two rays of each relaxed J and K line (E.19), with the limit it backs carried into the lead blockquote, E.19, E.20 and E.22; the summary JSON was regenerated (`branches_R_outside_the_plan`).
+
+### E.22 What this does not show
+
+The limits of E.1 stand. The action is the plan's choice (E.2, EQ1), with toy parameters ($L_1 = 0.03$, $\kappa = v = 1$) on two spacings and no continuum limit. The run has one geometry, one seed construction and the real symmetric $3 \times 3$ tensor only, and nothing here is the evolution of the verified $4 \times 4$ Lagrangian. Beyond those limits, this run shows no dynamics at all. It did not read whether two lines of different class bridge, tether, hang or rebound under this action, whether a same-class pair reconnects, or the transverse speed of a relaxed line on the lattice. The failure of K4 and K5 is a statement about E1 on the analytic seed with the bounds of M5.47 (E.18); it says nothing about the drift of a crossing row, since none ran. The lines of rows R were relaxed with faces held at the analytic seed on half-width 12, so their words and prints are not statements about a free line. The class K read inside the ring of the relaxed J lines is named in the rank frame of the reader, which two eigenvalue branches exchange on that ring (E.19), and is not comparable with the seeded class; the relaxation, symmetric about the axis and without random input, selects no direction in which a piece could leave the axis.
+
+**Not computed** (from E.15, which stands): the runs of M5.58; the 3D stack of M5.21.2b and the $4 \times 4$ Lagrangian; seeds with overlapping supports; the pairs I / K and I / J; $\delta$ other than 0.32 and 0.5; other offsets and angles; free or periodic faces; any read after the causal window; a relaxed seed for the pair; synthetic fields of real junctions; the document's native test and its 26 percent; the author's complex-frame note; any number in physical units; any cell of the scorecard. Added by this run: every row of E.8 other than R, and the controls C, M, B, D and T.
+
+### E.23 Equation-to-code map (new code)
+
+| Term | Function | File |
+| --- | --- | --- |
+| $\theta_A$, $\theta_B$ of E.5 (half-spaces, image lines, contraction by $\gamma$) | `pair_M` | [`m5_62_e_seeds.py`](../scripts/m5_62_e_seeds.py) |
+| the core blend $D'$, $w = 1 - e^{-(r / r_s)^2}$ | `blend`, `weight` | `m5_62_e_seeds.py` |
+| $R_a = e^{\theta G_a}$, $M = R_A R_B D' R_B^{\mathsf T} R_A^{\mathsf T}$ | `rot`, `compose`, `pair_M` | `m5_62_e_seeds.py` |
+| the rate $[M(\tau) - M(-\tau)] / 2 \tau$ and the taper | `pair_state`, `taper` | `m5_62_e_seeds.py` |
+| the lines and strands of H1 to H8, the harmonic product | `line_M`, `strands_M`, `harmonic_product_M`, `calib_line_M` | `m5_62_e_seeds.py` |
+| (a) $q(F)$, the lift over $Q_8$, $h = q_0^{-1} q_N$, validity | `quat`, `_lift`, `holonomy` | [`m5_62_e_reads.py`](../scripts/m5_62_e_reads.py) |
+| (b) the core set (least adjacent gap below $g^*$), ports, components | `gaps_of`, `Snap`, `ports_and_components` | `m5_62_e_reads.py` |
+| (c) the pairing sums, $m = (s_2 - s_1)/2$, the middle | `geodesics`, `pairing` | `m5_62_e_reads.py` |
+| (d) the separating plane | `plane_read` | `m5_62_e_reads.py` |
+| (e) tracks, heights, $d$, order; (f); (h); (j) | `track_point`, `track_line`, `height`, `classes_f`, `label_h`, `pieces_j` | `m5_62_e_reads.py` |
+| the configurations and the words of E.9 | `configuration`, `history_word` | `m5_62_e_reads.py` |
+| (g) the speed estimators | `lsq_slope`, `moving_heights`, `line_speed`, `pulse_tracks`, `pulse_speed` | `m5_62_e_reads.py` |
+| K0 to K5 on the seed, E1, the defect search and its prints | `controls_k`, `run_e1`, `e1_of_record`, `e1_diag` | [`m5_62_e_run.py`](../scripts/m5_62_e_run.py) |
+| V (the vacuum job and its read) | `vacuum_v1` | `m5_62_e_run.py` |
+| rows R, the tension ($U$ of the slab over 12), $r_c$, the calibration words | `run_R`, `udens`, `u_slab`, `core_radius`, `calib_word` | `m5_62_e_run.py` |
+| the flag of P0 (unused: P0 did not run) | `FieldP0` | `m5_62_e_run.py` |
+| the dynamics rows and their reads (unused) | `run_dynamics`, `pulse_state`, `read_P`, `read_M`, `read_X` | `m5_62_e_run.py` |
+| the summary and the plots | `report`, `plots` | [`m5_62_e_report.py`](../scripts/m5_62_e_report.py) |
+
+The stepper, the action and the tracer's assembly are imported unchanged from `m5_47_evolve.py`, `m5_42_eq42.py` and `m5_23_2_tracer.py`.
+
+### E.24 Regeneration
+
+Run from the repository root, with one thread per process. The heavy arrays stay local, under `research/checkpoints/m5_62/e/`.
+
+| Output | Command |
+| --- | --- |
+| the reader controls | `python -I openwave/xperiments/m5_liquid_crystal/research/scripts/m5_62_e_reads.py --selftest --out <file>` |
+| K0 to K5, V | `python -I .../scripts/m5_62_e_run.py --k 0.32` (and 0.5); `--v 0.32` (and 0.5) |
+| the defect search and its prints | `python -I .../scripts/m5_62_e_run.py --e1-record`; `--e1-diag 0.32` (and 0.5) |
+| a row R (end field `rows/<row>/end.npz`, end file `rows/<row>.end.json`) | `python -I .../scripts/m5_62_e_run.py --row R-J32-050` (the twelve names: `--list`); remove an existing end file first |
+| the summary (with the branch print of E.19) and the plots | `python -I .../scripts/m5_62_e_report.py` |
+
+## INTERIM RECORD (2026-11-30): three parts ended, part D running, an interim post to the author
+
+The go was given on 2026-11-30 at 17:46 UTC, under the one wall cap of § The run as one job. Three parts ended that day; part D ran on. This section records the state at the interim post; the review of the task is written when part D ends.
+
+| Part | How It Ended | Words And Scores | Record |
+| --- | --- | --- | --- |
+| A | every control met; the plan's inversion read (V2) failed on all twelve stored states | the neutral state: ZERO at both spacings, BELOW THE BAND by the rule of the plan; OW61-1 not scored; printed beside, a half-turn symmetry of the stored fields that makes the zero exact | [M5.61](m5_61_task_details.md), findings §§ 9 to 17 |
+| D | running | none yet | [M5.60](m5_60_task_details.md) |
+| E | the reader controls and the vacuum control met; K4 and K5 of the stepper not met on the analytic seed, so no dynamics row was queued | every word of E.9: no label (not run); OW62-E1 not scored; twelve relaxed single lines read, with the print of the pieces | § Findings of part E above |
+| C | ten of twelve controls met; C10 and C11 not met at their first try, so no row of the grid ran | 48 of 48 points NOT RUN; the run word NOT READ; nothing scored | [M5.59](m5_59_task_details.md), findings §§ 12 to 19 |
+
+**The checks.** Each of the three records was checked before this section was written: a recomputation of its numbers with separate code on a different model, and an adversarial audit in a fresh context with a neutral brief. The audits found one blocker each in parts A and C (a sentence of the record, in both cases; no outcome) and none in part E; every finding was folded into the record, and the folds were read but not audited again. The builder and the auditor of a record were instances of one model family, in separate contexts.
+
+**The author's post of 2026-11-30.** While part D ran, the author released capstone 5.0 ([thread record](m5_32_convo.md)). Its two volumes were read on OpenWave that day for what bears on the four parts. The post and the record withdraw or change no request of this task; the record says in Part I that a dynamic crossing run decides between its two cases of a crossing, and lists the crossing of part E among its next gates (item 56); its base action carries no kinetic term of the frame ($Z \lVert \partial M \rVert^2$), a term the action of part E carries with a small weight ($L_1 = 0.03$), while the action of part D has $L_1 = 0$ and a gradient term weighted by the potential, zero in the vacuum; it still carries the lattice action of 2026-11-26 with its analysis of reflection positivity, and names a positive reference with independent temporal links; and the post adds three suggestions for outside runs (a gap-closing barrier, a comparison of two forms of the curvature term, a linking diagnostic), which were not filed as tasks when this section was written.
+
+**The user's rulings of 2026-11-30.** Part D runs on to its end or to the wall cap. No second try of the stage-0 controls of part C is taken: the reading of [M5.59](m5_59_task_details.md) § 16, item 4, stands, and the grid waits for the author's answer. The first findings and the questions below go to the author in one interim post on discussion #186 before the run ends; the results of part D follow in a later post. This departs from the one results post of § The run as one job, and is recorded as a deviation of the task.
+
+**The questions put to the author in the interim post.** (1) Part E: from which seed and on which action and time part the crossing should be planned again, the controls of the stepper not being met on the analytic seed, and the relaxed J line not being the seeded one. (2) Part C: whether the grid of the lattice action of 2026-11-26 is still wanted, and with which rule for the two controls that were not met, or whether the run is better spent on the positive reference the record names. (3) Part A: how the author reads the score of OW61-1 beside the half-turn symmetry. (4) Which of the three suggestions of the post of 2026-11-30 comes first after this task.
+

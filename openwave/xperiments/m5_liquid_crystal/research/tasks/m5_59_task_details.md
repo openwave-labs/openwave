@@ -309,3 +309,167 @@ Each question carries the default the run takes. The scope is frozen by the answ
 **Not computed.** Run 2 (struck, B1); the author's native coframe action and its anisotropic lattice; rows at half the spacing (G3-6); a photon pole, a dispersion, loop operators, flux quantization tests and the flux-period test FQ-1 of capstone 4.9; a global move between flux sectors; the Villain form of the U(1) control; the auxiliary-link form of $\mathrm{CP}^{N-1}$ that capstone 4.9 points to; any number in physical units; any cell of the scorecard.
 
 **The plan audit and its fold (2026-11-29).** A fresh-context audit of the draft found one blocker, seven majors and nine minors; each was checked against this file and the sources, and all were folded. The blocker: the run word said "no window" over points that were never read and when a line control failed, so "no window" is now said only of points read NOT COULOMB, the run word carries "n of 48 read", and every control gives NOT READ. The majors: a Coulomb point whose hot chains trap got its own point and run word, COULOMB ON COLD STARTS; TRAPPED was defined (one nonzero sector in 90 percent of the last-half reads, in the dilute regime only) with the synthetic control C12, after a plan-time read confirmed that plasma sectors fluctuate (48 of 100 Haar fields nonzero); the extensions and replacements moved to stage 1b, before the words that generate stage 2, and every cut case got a word; one queue rule, point by point with both sizes together; the U(1) cap was raised to hold three tries of stage 0; the five-quantity start rule was named as the plan's choice with its reason, and the round-2 sentence corrected to STARTS DISAGREE; the aligning control, which had no answer known beforehand, became the ungated expectation X7, leaving C6 as the control of ORDERED. The minors: item 25's values restated; the massive and white ratios recomputed with 400, 200 and 100 fields and stated against their exact forms (the earlier 2.18 and 3.42 were noise of 60 fields); the strong-coupling reference corrected to $u + 4u^5$ = 0.2459; the zero-sector basis restated for $2L \times L^3$ ($\pi^2 \beta_{\mathrm{eff}}$) with the RESTRICTED SECTOR note where it is a few units; the Wilson form named as the plan's choice; a seed rule for stage-2 points; what the U(1) rows must return, sub-word by sub-word; the wall cap moved to M5.62; a precision on $T_1(8)/T_1(6)$. Added at the coordinating session's request: the caching rule of § 2, with C1, C4 and C5 on the chains' kernel and a full recomputation of the caches at the end of every chain. The fold was not audited again. The drafter and the auditor were instances of one model family in separate contexts.
+
+**The author's answer to the three questions of § 9 (2026-11-29, appended; no rule above changes).** The questions reached the author in the post of 2026-11-29 14:00 UTC as questions 8 to 10 of ten. The author answered the same day at 18:34 UTC ([discussioncomment-20006631](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20006631); [thread record](m5_32_convo.md)): "Defaults for all ten, with three remarks". None of the three remarks is on this part, so each question of § 9 takes its default: the grid as planned (1); the isotropic lattice with static readers (2); the two definitions as written (3). The answer is recorded in [M5.62](m5_62_task_details.md).
+
+## FINDINGS: part C of M5.62 (2026-11-30)
+
+> What the record holds. The selftests C1 to C7 and C12 were met at the first try, each beside an input that fails it. Of the stage-0 controls, C8 and C9 were met and **C10 and C11 were not met** at their first try; no second try was run (§ 12; § 16, item 4). C11 guards the CP³ sampler (§ 4), so **no row of stage 1 ran**, stages 1b and 2 were not generated, every one of the 48 points reads NOT RUN, and the run word is **NOT READ**. Nothing is scored (§ 7). Of the expectations of § 8, X6 and X7 came out right, X1 and X8 wrong, and X2 to X5 are not scored.
+
+All numbers below are read from [`m5_62_c_summary.json`](../data/m5_62_c_summary.json), written by `m5_62_c_reads.py --summary` from the end files of the chains and from the two control records (the selftests and the stage-0 controls, both at try 1). The grid of couplings, the isotropic lattice, the five quantities of the start rule, the bands of § 6 and the Wilson form of the U(1) control are the plan's choices, not the author's; so are the readings this run took where the plan was silent (§ 16).
+
+### 12. The controls
+
+| Control | Result | Tries | Deciding Numbers | Failing Input And What It Read |
+| --- | --- | --- | --- | --- |
+| C1, the local change | met | 1 | 120 fields (20 Haar and 20 near-ordered on each of $3^4$, $4 \times 3^3$, $5 \times 4 \times 3^2$): largest $\lvert \Delta S_{\mathrm{local}} - \Delta S_{\mathrm{full}} \rvert$ $2.4 \times 10^{-13}$, relative $3.0 \times 10^{-16}$ | the last incident cube left out: relative $4.0 \times 10^{-3}$; the last incident plaquette left out: $5.2 \times 10^{-3}$; fails |
+| C2, integer charges | met | 1 | 122 fields (those of C1 and two at $12 \times 6^3$): largest distance of a charge (3) from an integer $4.4 \times 10^{-16}$; net charge of every orientation 0; the cached integer charges equal the rounded (3) on every field | one face with its sign reversed: distances up to 0.49999; fails |
+| C3, invariances | met | 1 | a phase per site, a global unitary, complex conjugation on the fields of C1: largest relative change of $S$ $1.6 \times 10^{-15}$ | $\mathrm{Re} \ u$ in the third term: relative change up to 1.52 under a phase per site; fails |
+| C4, balance on two sites | met | 1 | exact $\langle t \rangle$ = 0.247323 by quadrature; two chains of 400000 measured sweeps: $z$ = -0.57 and -0.11 on the mean, largest bin $\lvert z \rvert$ 1.83 and 2.42 | the drift proposal: $z$ = +11.98 on the mean, largest bin 8.04; fails |
+| C5, balance on a plaquette and a cube | met | 1 | plaquette: $z$ = +0.42 on $\langle \cos f \rangle$, +1.90 on $\langle t \rangle$; cube: +0.70, -0.99, and +0.24 on $\langle \lvert q \rvert \rangle$ (0.11786 against the reweighted 0.11772) | the drift proposal: $z$ from 10.3 to 37.8 in absolute value; fails |
+| C6, the order reader | met | 1 | $\chi$ of Haar lines 1.0008, 0.9961, 0.9877 at L = 6, 8, 10; a uniform line $L^3$ exactly; blocks of $2^4$: 7.98, 8.06, 8.14; the noisy line $\chi(8)/\chi(6)$ = 2.311 against 2.370 (2.5 percent) | the reader without the factor 4/3: Haar lines read 0.751, 0.747, 0.741; fails |
+| C7, the flux and charge readers | met | 1 | photon, noncompact: $R_{21}$ 0.935, 1.006, 1.025, compact: 1.044, 0.968, 0.886; $T_1(10)/T_1(6)$ 0.963 and 1.126; $\rho_m$ and $\Lambda_1$ zero; white: 3.07, 3.38, 3.33 against 3.00, 3.41, 3.62; massive: 1.78, 2.16, 2.46 against 1.80, 2.21, 2.55; uniform links: $\Lambda_1$ 0.52, 0.53, 0.51 and $\rho_m$ 0.4666, 0.4669, 0.4666 against 0.4668 for an isolated cube; Haar lines: 0.52, 0.51, 0.48 and 0.3853, 0.3848, 0.3852 against 0.3854; the identity (7) holds within $7 \times 10^{-14}$ | fluxes without the branch: uniform links and Haar lines read $\rho_m = 0$ and $\Lambda_1 \approx 10^{-31}$; fails |
+| C12, the sector reader | met | 1 | Haar lines and uniform links: no state ($\rho_m$ 0.386 and 0.467) and UNSETTLED without the gate (zero share 0.67 and 0.49); photon: ZERO (share 1.0); photon with the quantum: TRAPPED, $W_{01} = 1$ (share 1.0) | a rule on the last read alone: 33 and 51 percent of the plasma reads give a nonzero sector, read TRAPPED; fails |
+| C8, U(1) strong coupling | met | 1 | cold chains at β = 0.5: $\langle \cos f \rangle$ 0.24570 and 0.24574 at L = 6 and 8, against $u + 4u^5$ = 0.24585 | the sign of $\Delta S$ reversed: -0.24578; fails |
+| C9, U(1) weak coupling | met | 1 | cold chains at β = 4: $1 - \langle \cos f \rangle$ 0.06468 at both sizes, against $1/(4\beta)$ = 0.0625 | the sign reversed: $\langle \cos f \rangle$ = -0.9312; fails |
+| C10, U(1) phases | **not met** | 1 | β = 1.1 at L = 8: both hot chains TRAPPED, so the start rule is not met; β = 0.9: the start rule not met at L = 6, so PLASMA is withheld; β = 1.5 and $\kappa = 8$ met | fluxes without the branch at β = 0.9: $\rho_m = 0$, $\Lambda_1 \approx 10^{-31}$, not PLASMA; fails |
+| C11, the CP³ null row | **not met** | 1 | L = 6: $R_{21}$ 0.9975 ± 0.0063 against the synthetic Haar 1.0861 ± 0.0219 (3.9σ); L = 8 met | the drift proposal: $\chi$ = 2.181 and 2.180; fails |
+
+**C10, the failing checks.** The U(1) rows read as follows (the sub-words by the rules of §§ 5 and 6; per size, the state of the start rule):
+
+| Row | Start Rule (L = 6, L = 8) | Charge, Flux | $\rho_m$ (6, 8) | $\Lambda_1$ (6, 8) | $R_{21}$ (6, 8) | Required | Met |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| β = 0.5 (printed) | met, met | PLASMA, FLAT | 0.3447, 0.3447 | 0.506, 0.497 | 1.011, 0.995 | none | |
+| β = 0.9 | STARTS DISAGREE, met | withheld | 0.1946, 0.1946 | 0.46, 0.49 | 0.99, 1.00 | PLASMA | no |
+| β = 1.1 | met, every hot chain TRAPPED | DILUTE, FLAT (cold chains at L = 8) | 0.0130, 0.0131 | 0.038, 0.039 | 0.983, 1.004 | DILUTE, FLAT, start rule met | no |
+| β = 1.5 | met, met | DILUTE, FLAT | 0.00043, 0.00043 | 0.0017, 0.0017 | 0.991, 1.002 | DILUTE, FLAT, start rule met or hot chains TRAPPED | yes |
+| β = 4 (printed) | met, STARTS DISAGREE | withheld | 0, 0.0012 (hot) and 0 (cold) | 0, 0.0002 | 0.99, 0.99 to 1.02 | none | |
+| β = 1.5, $\kappa = 8$ | met, met | DILUTE, SCREENED | 0, 0 | 0, 0 | 2.324, 2.790 | DILUTE, SCREENED, start rule met or hot chains TRAPPED | yes |
+
+At β = 1.1 and L = 8 the two hot chains held the sectors $W_{01} = 1$ and $W_{02} = -1$ in every read of the last half, the two cold chains the zero sector; the cold chains alone read DILUTE and FLAT, with $T_1(8)/T_1(6)$ = 0.979 ± 0.011. The rule of C10 at β = 1.1 asks the start rule met, and does not allow trapped hot chains. At β = 0.9 and L = 6 every comparison between the starts agrees, and the two cold chains differ in $T(\vec k_2)$, 3.412 ± 0.032 against 3.551 ± 0.031 (3.1σ); the start rule asks the chains of one start to agree by the same 3σ rule, so the size reads STARTS DISAGREE and its sub-words are withheld. At L = 8 alone the row reads $\rho_m$ = 0.1946, which would give PLASMA by "at either size"; the record keeps the stricter reading (§ 16), and C10 is not met under either reading because of β = 1.1. At β = 1.5 two of the four hot chains at each size ended TRAPPED and the start rule was met on the other two; one cold chain at L = 8 ended DRIFTING and is not among the compared chains.
+
+**C11, the failing check.** On the null row the four chains at each size agree, and $\chi$ = 0.9997 ± 0.0003 at both sizes. The rule compares $\rho_m$, $R_{21}$ and $\Lambda_1$ with the synthetic Haar values of the selftest (C7, 400 fields at L = 6 and 200 at L = 8), with the two errors combined:
+
+| Size | Quantity | Null Row | Synthetic Haar (C7) | Within 3σ |
+| --- | --- | --- | --- | --- |
+| L = 6 | $\rho_m$ | 0.385400 ± 0.000020 | 0.38525 ± 0.00028 | yes |
+| L = 6 | $R_{21}$ | 0.9975 ± 0.0063 | 1.0861 ± 0.0219 | **no** (3.9σ) |
+| L = 6 | $\Lambda_1$ | 0.4950 ± 0.0040 | 0.5214 ± 0.0190 | yes |
+| L = 8 | $\rho_m$ | 0.385434 ± 0.000012 | 0.38481 ± 0.00024 | yes |
+| L = 8 | $R_{21}$ | 1.0024 ± 0.0064 | 1.0258 ± 0.0563 | yes |
+| L = 8 | $\Lambda_1$ | 0.4983 ± 0.0039 | 0.5125 ± 0.0254 | yes |
+
+Printed outside the plan, never a word: independent draws of the same synthetic set at higher counts read $R_{21}$ of Haar lines at L = 6 as 0.9955 ± 0.0047 on 12000 fields (this record), and, as independent draws at the review of the record, 1.0003 ± 0.0041 on 20000 fields and 0.988 ± 0.0067 on 6000; the null row (0.9975 ± 0.0063) agrees with them, the spread of a 400-field estimate is about 0.027 (30 blocks of 400 of this record's draw) against the jackknife error 0.0219 printed for the reference, and the deviation that fails C11 sits in the 400-field reference draw, which lies 3.9σ from 1 with its own error.
+
+![The controls C8 to C11 and the aligning row: the U(1) plaquette against its references, the charge density and the flux ratio of every U(1) chain (open marks: TRAPPED), the order of the null and aligning rows, and C11's comparison with the synthetic Haar values](../plots/m5_62_c_controls.png)
+
+**No second try.** Between tries only a defect of the script may change (§ 4). None was found: the failing checks of C10 are reads of the chains by the rules as written, and the failing check of C11 is a comparison with a reference computed by C7 as written. The chains are not redrawn at a new try (the seed of a chain, § 2, does not depend on the try); the C11 reference is: the selftest draws C7's synthetic sets from a generator seeded with the try number, and the stage-0 read loads the selftest record of its own try. This record does not count a redraw with no defect of the script fixed as a try (§ 16, item 4), and no second try was run. By the rule of § 4, a control not met means no read from the instrument it guards: C11 guards the CP³ sampler, so no CP³ row of stages 1, 1b and 2 runs; C10 guards the charge and flux sub-words, and by itself makes the run word NOT READ (§ 6).
+
+### 13. The rows
+
+**Stage 0** ran in full: 60 U(1) chains, 16 CP³ chains, and the eight chains of the failing inputs of C8 to C11 (§ 16, item 7); every process ended with exit code 0, and every CP³ chain passed the comparison of its caches with the full recomputation.
+
+| Row | L = 6 | L = 8 |
+| --- | --- | --- |
+| U(1) β = 0.5 | 4 EQUILIBRATED | 4 EQUILIBRATED |
+| U(1) β = 0.9 | 4 EQUILIBRATED | 4 EQUILIBRATED |
+| U(1) β = 1.1 | 3 EQUILIBRATED, 1 EQUILIBRATED TRAPPED (hot) | 2 EQUILIBRATED (cold), 2 EQUILIBRATED TRAPPED (hot) |
+| U(1) β = 1.5 | 4 EQUILIBRATED, 2 EQUILIBRATED TRAPPED (hot) | 3 EQUILIBRATED, 2 EQUILIBRATED TRAPPED (hot), 1 DRIFTING (cold) |
+| U(1) β = 4 | 3 EQUILIBRATED, 1 SHORT (hot), 1 EQUILIBRATED TRAPPED (hot), 1 DRIFTING TRAPPED (hot) | 4 EQUILIBRATED, 1 DRIFTING (hot), 1 DRIFTING TRAPPED (hot) |
+| U(1) β = 1.5, $\kappa = 8$ | 6 EQUILIBRATED | 6 EQUILIBRATED |
+| CP³ null row (C11) | 4 EQUILIBRATED | 4 EQUILIBRATED |
+| CP³ aligning row | 4 EQUILIBRATED | 3 EQUILIBRATED, 1 EQUILIBRATED TRAPPED (hot) |
+
+For two hot chains at β = 4 (L = 6 c5 and L = 8 c2, both DRIFTING TRAPPED) the automatic window of $\rho_m$ found no window of at least $6 \tau$ before half the series and stopped there, giving $\tau$ = 2222 and 2303; the numbers check's own window gives 1860 and 1873, and the end words do not change.
+
+**Stages 1, 1b and 2.** The 384 chains of stage 1 are NOT RUN, by the rule of § 4 (C11 not met: C1 to C5 and C11 guard the CP³ sampler). C10, also not met, guards the charge and flux sub-words and withholds no row. No extension, replacement or refinement was generated. Every one of the 48 points reads NOT RUN with that rule; none is CUT, since neither the cap in counts nor the wall cap stopped anything. The updates spent: $2.74 \times 10^9$ CP³ site updates and $4.07 \times 10^{10}$ U(1) link updates, against the caps of $1.2 \times 10^{11}$ each.
+
+![Cross-sections at $x_0 = 0$, $x_1 = 0$ on $16 \times 8^3$: the start of the hot chain c2 of the null row (a Haar field), the end of that chain, and the end of a cold chain of the aligning row; top, the overlap with the slice's leading direction; bottom, the flux $f_{23}$](../plots/m5_62_c_fields.png)
+
+### 14. The words
+
+**The points.** None was read: 48 of 48 read NOT RUN, by the rule of § 4 (C11 not met). No sub-word over the grid exists, so the grid plot of § 10 was not drawn (§ 16).
+
+**The run word: NOT READ**, by the rule of § 6 (a control of C1 to C12 not met after its try cap). It carries "0 of 48 read"; point words: NOT RUN 48; no ladder point; no RESTRICTED SECTOR note. C10 not met is by itself enough for this word; C11 not met is what withholds the rows. Printed outside the plan: the null row agrees with the Haar value at high count, and the deviation that fails C11 sits in the 400-field reference draw (§ 12).
+
+**Printed beside, never a word.** The aligning row ($\beta_f = \mu_m = 0$, $w = 20$, $c_0 = 1$), read by the point rules with the start rule met at both sizes: DILUTE, ORDERED and SCREENED, so it would read NOT COULOMB; on its cold chains alone $\chi$ = 173.20 at L = 6 and 408.87 at L = 8, $\chi(8)/\chi(6)$ = 2.3606 ± 0.0002 (512/216 = 2.370 for a uniform line), $\rho_m = 0$, $R_{21}$ 2.75 and 3.17. The step of the CP³ chains: 2.0 (clipped) with acceptance 1.0 on the null row, 0.093 with acceptance 0.50 on the aligning row.
+
+### 15. The scores
+
+**Nothing is scored** (§ 7): OW62-C1 (G3-6) is not scored, as the plan states (no row at half the spacing); OW62-C2, the plateau of $\chi$ across L = 6, 8 and 10, is a criterion printed beside candidates, and no point was read.
+
+| # | Expectation | Confidence | Outcome |
+| --- | --- | --- | --- |
+| X1 | C1 to C12 met, each at its first try | 70 percent | wrong: C10 and C11 not met |
+| X2 | no point of the grid reads COULOMB CANDIDATE | 75 percent | not scored (no point read) |
+| X3 | every point at $\mu_m$ = 3.8 that reaches the sub-words reads DILUTE | 80 percent | not scored (no point reached the sub-words) |
+| X4 | at $c_0$ = 0.5 and $\beta_f \ge 2$ the line reads ORDERED | 60 percent | not scored (no point read) |
+| X5 | at least a quarter of the 48 points read STARTS DISAGREE, NOT EQUILIBRATED, FLUX TRAPPED or COULOMB ON COLD STARTS | 55 percent | not scored (no point read) |
+| X6 | at least one U(1) row at β = 1.5 or 4 ends with a hot chain TRAPPED | 85 percent | right: seven hot chains, four at β = 1.5 and three at β = 4 |
+| X7 | the aligning row reads ORDERED on its cold chains | 50 percent | right: $\chi(8)/\chi(6)$ = 2.3606 ± 0.0002 |
+| X8 | the run word is NO WINDOW AMONG THE n POINTS READ, with n below 48 | 55 percent | wrong: the run word is NOT READ |
+
+### 16. Deviations from the plan
+
+1. **Readings of details the plan leaves silent** (none changes a threshold, a row or a rule): (a) $\eta$, "a standard complex Gaussian vector", has real and imaginary parts each of variance 1/2; (b) the sampler's caches hold the flux as the wrapped sum of the link phases, the form the plan states under (3), and its cube charges as integers from the plaquettes' branch integers; the full recomputation follows (2) and (3) literally, and the end of every chain compares the two; (c) a series of zero variance (for instance $\rho_m = 0$ on every sweep) has $\tau = 1/2$ and error 0; (d) the values of a set of chains: means averaged over the chains with error $\sqrt{\sum \sigma^2}/n$, each chain's error from its own autocorrelation time; $\chi$, $\Lambda_1$, $R_{21}$, $R_{31}$ and the connected $T$ by a jackknife that leaves out one of the 20 bins of one chain at a time (20 n estimates, each pooling every other bin of the set), which for a mean over chains equals the quadrature of the per-chain jackknife errors over the number of chains, within 2 percent (it is not a 20-bin jackknife that deletes bin j from every chain at once: on the C11 set at L = 6 that gives 0.0060, 0.0055 and 0.00038 for $R_{21}$, $\Lambda_1$ and $\chi$, against the printed 0.0063, 0.0040 and 0.00035; no verdict changes); ratios across sizes by propagation of the two errors; (e) "an error at most 0.10" of FLAT and SCREENED read as an absolute error on the ratio; (f) an extended chain would have been judged on all its measured sweeps (not exercised); (g) C7's "$\rho_m$ within 3σ of the selftest's own value": the reference is the density of an isolated cube with independent entries, from $10^6$ samples, which the lattice density of independent links or lines equals in expectation; (h) C12's sequences of 100 fields are read whole as the reads its rule sees; (i) in C1, 20 Haar and 20 near-ordered fields per lattice; (j) the start rule compares $T_1$ and $T_2$ as means of the per-read transverse part, and the sub-words read the connected $T$; (k) stage 0 was queued with the CP³ rows first (§ 5 orders stage 1 only); (l) C6's noisy line adds 0.5 times a complex Gaussian of variance 1 per real part, twice the variance of reading (a), which accounts for 2.311 against the plan-time 2.366 (the audit reads 2.305 with this noise and 2.357 with the sampler's); the control is met either way; (m) stage-0 chains that ended DRIFTING (β = 1.5 at L = 8, one cold chain; the β = 4 hot chains) were left out of the compared sets with no extension, since stage 1b extends stage-1 chains only.
+2. **The stricter reading of C10 at β = 0.9.** The sub-words are read only where the start rule compared chains at both sizes; at L = 6 it was not met, so PLASMA is withheld, although $\rho_m$ = 0.195 at L = 8 would give it "at either size". C10 is not met under either reading.
+3. **C11's reference.** The synthetic Haar value of $R_{21}$ at L = 6 from C7 (1.0861 ± 0.0219) lies 3.9σ from 1 with its own error (3.5σ from the 2000-field draw below). After the go, smoke draws of the same synthetic set with three other seeds gave 1.014, 0.988 and 1.019 (each ± 0.025), and 2000 fields gave 0.9996 ± 0.012. These draws were not part of the plan and no word uses them; the control was read against C7's value, as written.
+4. **No second try of C10 and C11; a reading.** The plan allows "a try cap of three: between tries only a defect of the script may change" (§ 4). For C10 nothing changes at a new try: the chains are not redrawn. The C11 reference is redrawn at each try (C7's generator is seeded with the try number), so a second try with no change of the script would compare the same chains with a new reference. This record does not take such a redraw, with no defect of the script fixed, as a try. The other reading yields: with the try-2 seed, C7 gives $R_{21}$ = 0.9959 ± 0.0303 at L = 6 and 0.9930 ± 0.0478 at L = 8 (recomputed with the run's own functions, written only to a separate local check file), against which C11 would be met at both sizes ($\rho_m$ and $\Lambda_1$ also within 3σ), stage 1 would be allowed by § 4, and the run word would stay NOT READ by C10, which uses no draw. No second try was run; whether one is taken is the user's ruling.
+5. **A crash of the stage-0 reader** (a dictionary built from a string) on its first call, before it wrote any read; fixed and rerun. The record of the stage-0 controls was then written a second time with added prints (per-start values, the failed agreements, each chain's values), with the same verdict code; both writes are try 1.
+6. **The row file** `m5_62_c_rows.json` was written after the go and before any chain ran; the plan has it written before the go.
+7. **The failing inputs of C8 to C11 ran as eight extra chains** at L = 6 (one cold and one hot each), with seeds by the rule of § 2 at $p$ = 990 to 993, outside the numbering of § 5; they count against the cap in counts. The failing input of C10 ("every row reads DILUTE") ran at β = 0.9 and L = 6 only, and was read as "not PLASMA" ($\rho_m = 0$, $\Lambda_1 \approx 10^{-31}$), not on every row.
+8. **Smoke runs after the go**, never read for a word: on $4 \times 3^3$, three sweeps at the couplings of C1; on $8 \times 4^3$ (not a size of the rows), chains of 1600 sweeps with end words computed, at the couplings of stage-1 points 20 ($\mu_m$ = 2.6, $\beta_f$ = 1, $w$ = 1, $c_0$ = 0.25) and 15 ($\mu_m$ = 3.8, $\beta_f$ = 4, $w$ = 4, $c_0$ = 0.5) and of U(1) at β = 1.1, the one at point 20 also extended by 20000 sweeps, kept locally in the part's smoke folder; and, for the speed of the kernel, 200 sweeps of one Haar field on $12 \times 6^3$ at the couplings of points 36 and 15, a field that is not a start of any chain. No chain of stage 1 ran.
+9. **The plots.** The grid plot of § 10 was not drawn (no point was read); a plot of field cross-sections, `m5_62_c_fields.png`, was added.
+10. **A read of C11's chains before the control read.** While stage 0 was running, the four C11 chains at L = 6 were read in a smoke script (a check of the start-rule code), and C7's synthetic Haar set was redrawn with other seeds (item 3), before stage 0 ended and before the formal read of the controls. Nothing was changed as a result: no code, threshold, reference or queue.
+11. **Corrected after review (2026-11-30).** These findings were corrected after an independent audit and a numbers check of 2026-11-30, both in fresh contexts. Changed: the lead paragraph; § 12 (the C10 table, the print beside C11, the paragraph on the second try); § 13 (the reason of the rows not run, the windows at β = 4); § 14; § 16 (items 1, 3, 4, 7, 8, 10 and this one); § 17. No control outcome, word or score changed, and no chain ran for the correction; the summary JSON was regenerated (the reason of each point, the rows files, the expectations not scored).
+
+### 17. What this does not show
+
+The plan's limits, stated before the run. (1) One lattice action, the post's, on an isotropic lattice; not the author's native coframe action, not its anisotropic lattice. (2) Two sizes, $12 \times 6^3$ and $16 \times 8^3$, and a third, $20 \times 10^3$, only for candidates; finite sizes give a trend, not a limit. (3) A finite grid of couplings: "no window in the scanned grid" is not "no Coulomb phase" of this action. (4) Static readers of a Euclidean ensemble: no photon pole, no dispersion, no real-time statement, and by the author's analysis no unitary reading of this action. (5) One lattice spacing; the author's G3-6 is not scored. (6) A screening mass below about 0.7 per spacing at L = 6 and 0.5 at L = 8 reads FLAT. (7) Local updates do not change flux sectors where charges are absent; the reading excludes trapped chains. (8) The thresholds of § 6 are the plan's.
+
+In this run none of the limits was reached: no CP³ row of the grid ran, so the record says nothing about the asked action at any point of § 5, neither a window nor its absence. What ran is the instrument: the kernels, the readers and the toys passed their selftests; the U(1) control returned DILUTE and FLAT at β = 1.1 and 1.5 and DILUTE and SCREENED with $\kappa = 8$, but at β = 1.1 and L = 8 both hot chains held a flux quantum, which C10's rule at that coupling does not allow; and the null row returned $\chi$ = 1 and the plasma's charge density, with a flux ratio 3.9σ from the synthetic reference it is compared with.
+
+Two limits of the instrument, as facts. Code paths that no control exercised: the extension of a chain, the generation of stages 1b and 2, CUT and CAPPED in the queue, FAILED, COULOMB ON COLD STARTS, RESTRICTED SECTOR, and the CP³ point word with extensions. The null row of C11 runs with every coupling zero and acceptance 1, so it exercises the proposal and the readers only; the Metropolis step on the four-dimensional lattice ran on the ungated aligning row, and on the toy lattices of C4 and C5.
+
+Not computed (the plan's list, in full): run 2 (struck, B1); the author's native coframe action and its anisotropic lattice; rows at half the spacing (G3-6); a photon pole, a dispersion, loop operators, flux quantization tests and the flux-period test FQ-1 of capstone 4.9; a global move between flux sectors; the Villain form of the U(1) control; the auxiliary-link form of $\mathrm{CP}^{N-1}$ that capstone 4.9 points to; any number in physical units; any cell of the scorecard. Added by this run: every row of stages 1, 1b and 2.
+
+### 18. Equation to code
+
+All new code, in [`../scripts/`](../scripts/).
+
+| Term | Function | File |
+| --- | --- | --- |
+| the lattice, its links, plaquettes (four links with signs) and cubes (six faces with signs) | `build_tables`, `lattice` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L47, L170 |
+| (2), the overlap and the flux, literally | `overlap`, `plaq_flux` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L423, L437 |
+| (3), the cube charge, literally | `cube_charge` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L454 |
+| (4), the action from the field | `action_full` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L466 |
+| the caches (link phase, $\lvert u \rvert^2$, branch integer, flux, $\cos f$, integer charge) | `init_caches` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L237 |
+| the local change of (4): 8 links, 24 plaquettes, 32 cubes | `cp3_local` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L265 |
+| the CP³ sweep and its Metropolis step | `cp3_sweep` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L314 |
+| (5), the U(1) link update | `u1_link_update` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L366 |
+| the U(1) fluxes and charges | `u1_flux` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L393 |
+| the end-of-chain comparison of the caches | `cache_check` | [`m5_62_c_lattice.py`](../scripts/m5_62_c_lattice.py) L497 |
+| (6), R1 | `order_read` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L53 |
+| R2 | `charge_read` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L89 |
+| (7) and (8), R3 | `static_ft`, `tl_per_read`, `tl_connected` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L94, L118, L128 |
+| (10), R4, and the sector state | `sector_read`, `sector_state`, `sector_rule` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L110, L237, L709 |
+| the errors ($\tau$ by automatic windowing, the jackknife) | `tau_int`, `series_stats`, `jackknife` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L145, L164, L188 |
+| the end words of § 5 | `end_word`, `quarter_test` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L267, L174 |
+| the start rule, the sub-words and the words of § 6 | `start_rule`, `subwords`, `point_word`, `summary` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L795, L846, L878, L1121 |
+| C1 to C7 and C12; C8 to C11 | `selftest`; `c8_c11_stage0` | [`m5_62_c_reads.py`](../scripts/m5_62_c_reads.py) L741, L950 |
+| one chain: starts, step rule, reads, checkpoint, stop flag, extension | `run` | [`m5_62_c_chain.py`](../scripts/m5_62_c_chain.py) L77 |
+| the row file, the seeds, the queue, stages 1b and 2 | `write_rows`, `seed`, `gen_1b`, `gen_2` | [`m5_62_c_queue.py`](../scripts/m5_62_c_queue.py) L75, L44, L242, L264 |
+
+### 19. The local arrays and how to regenerate them
+
+Every command runs from the repository root with `python3 -I` and the thread variables set to 1; R is `openwave/xperiments/m5_liquid_crystal/research`.
+
+| Arrays | Script And Mode | Command |
+| --- | --- | --- |
+| `R/data/m5_62_c_chains/<name>.npz` (the series of one chain: per sweep $\rho_m$ and its four orientations, $\langle \cos f \rangle$, $\Omega_t^2$ and $\Omega_t$, the acceptance; every 10 sweeps $\tilde B$ at the 12 images; every 100 sweeps the six $W$), gitignored | `m5_62_c_chain.py`, one chain of the row file | `python3 -I R/scripts/m5_62_c_chain.py <name>` (the 84 chains of stages 0 and 0f in `R/data/m5_62_c_rows.json`) |
+| the checkpoints and end files of the chains (local, in the task's checkpoint folder) | the same | the same |
+| `controls_selftest_try1.json`, `controls_stage0_try1.json` (local) | `m5_62_c_reads.py` | `python3 -I R/scripts/m5_62_c_reads.py --selftest --try 1`, then `--stage0 --try 1` after the chains |
+| `R/data/m5_62_c_summary.json`, `R/plots/m5_62_c_controls.png`, `R/plots/m5_62_c_fields.png` (tracked) | `m5_62_c_reads.py`, the summary | `python3 -I R/scripts/m5_62_c_reads.py --summary` |
+| `R/data/m5_62_c_rows.json` (tracked) | `m5_62_c_queue.py` | `python3 -I R/scripts/m5_62_c_queue.py --write-rows` |
+
+The chains ran from the launcher of M5.62 under its ceiling of 12 single-threaded processes, two of them part C's share.
