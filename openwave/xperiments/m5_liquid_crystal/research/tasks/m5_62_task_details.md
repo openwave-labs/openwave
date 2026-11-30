@@ -311,7 +311,7 @@ One rule for every control: a control not met after its try cap (three; between 
 | M, one moving line | rows M (E.8), both spacings | speed within 3 percent of $u$ over $0.5 \le t \le 2.5 / u$ (basis: S); the energy outside a tube of radius 3 about the axis at the end, as a share of $T(0)$, printed, flagged above 0.2 | lattice pinning that slows a line | the crossing rows of that class, δ, $u$ and spacing; if the J line of M reads SPLIT by (f), its row is reported and the crossing rows' precondition decides |
 | B, the box | X2 and its copy X2b on $H = 21$; M-K32-6 and its copy on $H = 22$ | in the causal ball, $\max \lvert \Delta M \rvert \le 10^{-6}$ for $t \le 13$ (X2b) and $t \le 10$ (M) | a signal faster than 1 from the faces | every crossing word |
 | D, the step | X1h and X2h (half the step) against X1 and X2 at $h = 0.5$ | drift at least 8 times smaller; the same word; $d_{\min}$ within 0.15 (basis: W2) | a drift that does not fall with the step | the words of X1 and X2 |
-| T, two thresholds | every crossing row, the core set at $g_*$ and at $0.7 g_*$ | the same word | a word set by the threshold | that row's word |
+| T, two thresholds | every crossing row, the core set at $`g_*`$ and at $`0.7 g_*`$ | the same word | a word set by the threshold | that row's word |
 
 H1 to H7, P1, W1, W2 and S run on the task's script before any row; K0 to K5 and V before any dynamics; C and M before the crossing rows; B, D and T are read from the rows.
 
@@ -365,7 +365,7 @@ Every threshold below is the plan's choice unless a basis is named. $r_c$ is the
 | TETHER | one component holding all ports of both lines; the order reversed; the horizontal separating plane reads −1, valid |
 | RECONNECT | every component with ports holds exactly one x port and one y port |
 | RECONNECT, CONTINUED | no component holds two ports of one line (the lines retracted, wholly or in part, out of the ball) |
-| APART, KEPT | two components, $\lbrace$x+, x−$\rbrace$ and $\lbrace$y+, y−$\rbrace$, the order kept |
+| APART, KEPT | two components, $\lbrace$ x+, x− $\rbrace$ and $\lbrace$ y+, y− $\rbrace$, the order kept |
 | APART, REVERSED | the same, the order reversed |
 
 **The words, read from the whole history.**
@@ -554,11 +554,11 @@ The evidence that the failure of K4 and K5 belongs to the input, the J/K seed, a
 | (b) at the turn, step 0.015: the fall of $U$, the rise of $T$ | 16.00, 15.96 (33.0 and 32.9 times the starting $T$) | 13.77, 13.71 (33.0 and 32.9 times) |
 | (b) the drift at step 0.015 against the energy released (the fall of $U$) | $3.0 \times 10^{-3}$ | $4.8 \times 10^{-3}$ |
 | (c) the largest return error at step 0.015, and where it sits | 0.722 at $(-5.5, -0.5, 3.0)$: 0.5 from the axis of line A (J), 8.1 from line B, 2.5 from the held shell | 0.763 at $(-4.5, -0.5, 3.0)$: 0.5 from line A, 7.5 from line B, 3.5 from the held shell |
-| (c) the least gap of the seed on the nodes | 0 on the axes (198 nodes below $g^*$); 0.070 at the node of (c) | 0 (66 nodes below $g^*$); 0.250 at the node of (c) |
+| (c) the least gap of the seed on the nodes | 0 on the axes (198 nodes below $`g^*`$); 0.070 at the node of (c) | 0 (66 nodes below $`g^*`$); 0.250 at the node of (c) |
 
 One sentence per print. (a) No node lost a positive inertia matrix and no value became non-finite. (b) The bound of K4 is $10^{-4}$ of a starting $T$ that is one percent of $U(0)$, and by the turn the seed converted about 33 times that $T$ into kinetic energy. (c) The largest return error sits next to the core of the J line, away from the faces.
 
-**The plan's own facts, side by side.** The control ran on the analytic J/K seed, as E.7 orders, with the starting $T$ of the control of M5.47 (one percent of $U(0)$). The drift bound of the crossing rows of E.8 is measured against their own $T(0)$, the kinetic energy of the moving pair, which this control does not measure. Nothing is said here about rows that did not run.
+**The plan's own facts, side by side.** The control ran on the analytic J/K seed, as E.7 orders, with the starting $T$ of the control of M5.47 (one percent of $`U(0)`$). The drift bound of the crossing rows of E.8 is measured against their own $T(0)$, the kinetic energy of the moving pair, which this control does not measure. Nothing is said here about rows that did not run.
 
 ### E.19 The rows
 
@@ -590,7 +590,7 @@ The record uses "not run" for a row gated by a control that was not met: such a 
 
 **The words of rows R, by the rule of E.9.** The I and K lines read INTACT: one core component in the slab $\lvert x \rvert \le 6$, one core cluster near the track in each of its 25 (spacing 0.5) or 33 (0.375) planes, and the seeded class by (f) on both planes. The four J lines read no label. INTACT fails because the class by (f) is K, not J. SPLIT fails because, although each plane holds two core clusters within 5.0 of the track, their weighted centroids coincide (separation 0.00, not more than $2h$). The slab holds two core components. These words gate only row P, which K0 to K5 had already gated.
 
-**What the J lines are, as printed.** In the plane $x = 0$, the relaxed J line has a center where the two largest eigenvalues coincide ($-0.165$, 0.769, 0.769 at $\delta = 0.32$; $-0.097$, 0.809, 0.809 at 0.5). Around it lies a ring of core nodes where the two smallest eigenvalues come within $g^*$: at radius 3.9 to 5.3 for $\delta = 0.32$ (core nodes 3.91 to 5.26; the azimuthal mean of the least gap below $g^*$ from 3.88 to 5.28; at radius 4 the eigenvalues are 0.091, 0.224, 1.011) and at 2.6 to 3.8 for 0.5 (core nodes 2.65 to 3.77; the azimuthal mean from 2.64 to 3.78). Within radius 1.5, at $\delta = 0.32$, the profile of the least gap of the J line lies on that of the K line (largest difference 0.0054 at spacing 0.5 and 0.0064 at 0.375; figure below). At $\delta = 0.5$ it does not: the J profile lies above the K profile by up to 0.052 within radius 1.5 (0.329 against 0.301 at radius 1.0, spacing 0.5), and $r_c$ is 0.72 against 0.79. A print added at the build, not in the plan, reads the class on circles about the axis in the plane $x = 0$. At $\delta = 0.32$: K at radius 0.5 to 3, INVALID at 4 and 5 (on the ring). At $\delta = 0.5$: INVALID at 0.5, K at 1 to 2, INVALID at 3 (on the ring), J at 4 and 5. Both spacings read the same. On the I and K lines, the same circles read the seeded class from radius 1.5 (I) or from 0.5 or 1.0 (K) out to 5.
+**What the J lines are, as printed.** In the plane $x = 0$, the relaxed J line has a center where the two largest eigenvalues coincide ($-0.165$, 0.769, 0.769 at $\delta = 0.32$; $-0.097$, 0.809, 0.809 at 0.5). Around it lies a ring of core nodes where the two smallest eigenvalues come within $`g^*`$: at radius 3.9 to 5.3 for $\delta = 0.32$ (core nodes 3.91 to 5.26; the azimuthal mean of the least gap below $`g^*`$ from 3.88 to 5.28; at radius 4 the eigenvalues are 0.091, 0.224, 1.011) and at 2.6 to 3.8 for 0.5 (core nodes 2.65 to 3.77; the azimuthal mean from 2.64 to 3.78). Within radius 1.5, at $\delta = 0.32$, the profile of the least gap of the J line lies on that of the K line (largest difference 0.0054 at spacing 0.5 and 0.0064 at 0.375; figure below). At $\delta = 0.5$ it does not: the J profile lies above the K profile by up to 0.052 within radius 1.5 (0.329 against 0.301 at radius 1.0, spacing 0.5), and $r_c$ is 0.72 against 0.79. A print added at the build, not in the plan, reads the class on circles about the axis in the plane $x = 0$. At $\delta = 0.32$: K at radius 0.5 to 3, INVALID at 4 and 5 (on the ring). At $\delta = 0.5$: INVALID at 0.5, K at 1 to 2, INVALID at 3 (on the ring), J at 4 and 5. Both spacings read the same. On the I and K lines, the same circles read the seeded class from radius 1.5 (I) or from 0.5 or 1.0 (K) out to 5.
 
 **The eigenvalue branches across the ring (a print outside the plan, added at the review of the record).** Along the rays $+y$ and $+z$ from the axis in the plane $x = 0$ of each end field, the three eigenvalue branches were followed by continuity (from node to node, the eigenvector of largest absolute overlap with the previous node's; `branches` in `m5_62_e_report.py`, written into the summary). On R-J32 at spacing 0.5, the branch lowest at the center ($-0.165$) rises to the middle far-field value (0.319 at radius 9), and a branch that starts at 0.769 falls to 0.001; the two exchange rank between radius 4 (0.091 against 0.224) and radius 5 (0.211 against 0.105), on the ring. On R-J50 at 0.5 the same exchange falls between radius 3 (0.197 against 0.287) and radius 4 (0.408 against 0.083). On R-K32 at 0.5 the branch lowest at the center stays lowest ($-0.166$ at the center, $-0.001$ at radius 10), with no exchange; R-K50 likewise. Spacing 0.375 reads the same at the radii read (0, 3, 6, 9, 12). Inside the ring the eigenvalues of the J line equal those of the K line (radius 1: $-0.118$, 0.518, 0.940 against $-0.119$, 0.520, 0.939 at $\delta = 0.32$). The reader of (a) orders the eigenframe by the rank of the eigenvalues. On the relaxed J lines two branches exchange rank on the ring, so the class K that (f) and the circle profile print inside the ring is named in a frame whose rank labels differ from the far field's by that exchange, and it is not comparable with the seeded class. No control of E.7 holds a field of this kind (H5 holds a melted core only). The seed and the lattice are symmetric about the line's axis and the part has no random input, so nothing in the relaxation selects a direction in which a piece could leave the axis. The faces are held at the analytic J line.
 
@@ -604,9 +604,9 @@ The record uses "not run" for a row gated by a control that was not met: such a 
 
 | Rows | Clusters Within 5.0 | Label (h) | Holonomy Of Each Piece | The Line As A Whole (Radius 1.5) |
 | --- | --- | --- | --- | --- |
-| R-I32, R-I50 (both spacings) | 1 | I | $+$I, on the circle of radius 1.5 (radius 0.75 and 1.0 INVALID) | I |
-| R-K32 (both spacings) | 1 | unlabelled | $-$K, radius 0.75 | K |
-| R-K50 (both spacings) | 1 | K | $-$K, radius 1.0 | K |
+| R-I32, R-I50 (both spacings) | 1 | I | $+\mathrm{I}$, on the circle of radius 1.5 (radius 0.75 and 1.0 INVALID) | I |
+| R-K32 (both spacings) | 1 | unlabelled | $-\mathrm{K}$, radius 0.75 | K |
+| R-K50 (both spacings) | 1 | K | $-\mathrm{K}$, radius 1.0 | K |
 | R-J32 (both spacings) | 2 (164 and 1 nodes at 0.5; 276 and 1 at 0.375), centroids 0.00 apart | unlabelled | NOT RESOLVED: no circle of radius 0.75, 1.0 or 1.5 is below the distance to the other cluster | K |
 | R-J50 (both spacings) | 2 (88 and 5 nodes at 0.5; 172 and 9 at 0.375), centroids 0.00 apart | K | NOT RESOLVED, for the same reason | K |
 
@@ -642,7 +642,7 @@ Each expectation is scored by one rule, the letter of its own row of E.11 (its s
 2. H1 to H7 ran at both spacings, 0.5 and 0.375 (the plan names none). A control counted as met only if met at both.
 3. H3's failing input ("a wall, an invalid read"). On the task's reader, the trilinear interpolation spreads the wall over one cell, so the read is a wrong class (valid), not INVALID. The lines of the failing input stand at $(0, -2)$ and $(0, 2)$, so that the outer line's branch cut crosses the circle off the pair's axis; on the axis the wall vanishes by symmetry. The control fails on this input.
 4. H6, "largest neighbor jump equal to one line's", was read as equal to within $10^{-9}$, relative to the larger of the two lines each seeded alone. The jump is the Frobenius norm of the difference of neighboring $3 \times 3$ matrices: the plan names no norm, and its plan-time values 0.131 and 0.900 use another one.
-5. E.4 (e): a plane with no core node within 1.0 of the previous point holds no point at that snapshot and keeps its previous point; a height is the mean over the planes that hold a point; $d$ needs both points in the planes 0. The seeded K core reaches $g^*$ only within about 0.31 of its axis, so at spacing 0.5 a moving K line is often not resolved by a node.
+5. E.4 (e): a plane with no core node within 1.0 of the previous point holds no point at that snapshot and keeps its previous point; a height is the mean over the planes that hold a point; $d$ needs both points in the planes 0. The seeded K core reaches $`g^*`$ only within about 0.31 of its axis, so at spacing 0.5 a moving K line is often not resolved by a node.
 6. E.4 (c): the overlap of the two geodesics is the longest run of nodes of one that lie within 1.0 (the radius of the tracker of (e)) of the other. Two shortest paths through a core tube several nodes wide need not share a node.
 7. S ran on two synthetic lines, J as line A and K as line B (the classes of rows M); the plan names one line.
 8. E.4 (j) and E.16: a cluster is within 5.0 when its weighted centroid is; the distance to the nearest other cluster is measured between weighted centroids.
@@ -670,7 +670,7 @@ The limits of E.1 stand. The action is the plan's choice (E.2, EQ1), with toy pa
 | the rate $[M(\tau) - M(-\tau)] / 2 \tau$ and the taper | `pair_state`, `taper` | `m5_62_e_seeds.py` |
 | the lines and strands of H1 to H8, the harmonic product | `line_M`, `strands_M`, `harmonic_product_M`, `calib_line_M` | `m5_62_e_seeds.py` |
 | (a) $q(F)$, the lift over $Q_8$, $h = q_0^{-1} q_N$, validity | `quat`, `_lift`, `holonomy` | [`m5_62_e_reads.py`](../scripts/m5_62_e_reads.py) |
-| (b) the core set (least adjacent gap below $g^*$), ports, components | `gaps_of`, `Snap`, `ports_and_components` | `m5_62_e_reads.py` |
+| (b) the core set (least adjacent gap below $`g^*`$), ports, components | `gaps_of`, `Snap`, `ports_and_components` | `m5_62_e_reads.py` |
 | (c) the pairing sums, $m = (s_2 - s_1)/2$, the middle | `geodesics`, `pairing` | `m5_62_e_reads.py` |
 | (d) the separating plane | `plane_read` | `m5_62_e_reads.py` |
 | (e) tracks, heights, $d$, order; (f); (h); (j) | `track_point`, `track_line`, `height`, `classes_f`, `label_h`, `pieces_j` | `m5_62_e_reads.py` |
@@ -714,5 +714,23 @@ The go was given on 2026-11-30 at 17:46 UTC, under the one wall cap of § The ru
 
 **The user's rulings of 2026-11-30.** Part D runs on to its end or to the wall cap. No second try of the stage-0 controls of part C is taken: the reading of [M5.59](m5_59_task_details.md) § 16, item 4, stands, and the grid waits for the author's answer. The first findings and the questions below go to the author in one interim post on discussion #186 before the run ends; the results of part D follow in a later post. This departs from the one results post of § The run as one job, and is recorded as a deviation of the task.
 
+**A repair of markup (2026-11-30).** After the interim landing, the pages of the three documents were read in a browser. Fourteen formulas showed as source, where the page had taken an underscore or an asterisk between two formulas for emphasis, or a dollar sign next to a letter, a quotation mark or a closing parenthesis for text: five in the plan of part E and its findings (the two thresholds of control T, the two sets of the word APART, KEPT, one energy in E.18, the core threshold in E.19, the signed classes of print (j)), two places in the plan of [M5.61](m5_61_task_details.md) (§ 1 and V5), and three in [M5.59](m5_59_task_details.md) (§ 3, C9 and § 16). Their markup was repaired; no symbol, number or word of a plan or of a finding changed.
+
 **The questions put to the author in the interim post.** (1) Part E: from which seed and on which action and time part the crossing should be planned again, the controls of the stepper not being met on the analytic seed, and the relaxed J line not being the seeded one. (2) Part C: whether the grid of the lattice action of 2026-11-26 is still wanted, and with which rule for the two controls that were not met, or whether the run is better spent on the positive reference the record names. (3) Part A: how the author reads the score of OW61-1 beside the half-turn symmetry. (4) Which of the three suggestions of the post of 2026-11-30 comes first after this task.
+
+**The author's answer to the interim post (2026-11-30 20:17 UTC; [thread record](m5_32_convo.md)).** "Thank you, and please keep part D running."
+
+| Question | The Author's Answer | What It Does |
+| --- | --- | --- |
+| 1 (a), the seed of the crossing | "Yes": a pair relaxed at rest, with the stepper's controls repeated on that seed | a new plan of the crossing, a later task |
+| 1 (b), what a J line is | "Yes": the relaxed J structure crossed with a K line and reported as such; "one cheap static row first: break the axial symmetry with a small seeded tilt and see whether a piece leaves the axis" | the same plan, with the static row first |
+| 1 (c), the action | "Yes": the action of M5.42 with $L_1 = 0.03$ and the time part of M5.47 | the same plan |
+| 1, added by the author | "Run at δ = 0.5," or with a finer spacing at δ = 0.32, "so that every core spans at least about two spacings" | the same plan; a limit of the reads of this run, below |
+| 2, the lattice | "Your amendment is fine with us"; public and dated before the rerun; "the static grid stands", after the barrier "if time is short" | an amendment of the plan of [M5.59](m5_59_task_details.md) before any rerun |
+| 3, the score of OW61-1 | "Keep the frozen \"not scored\". Beside it, record our reading: **not met.**" | recorded beside the score in [M5.61](m5_61_task_details.md) § 14 |
+| 4, after this task | "the gap-closing barrier first", with a form that can be coded on the real frame | a new task |
+
+**A limit of the reads of part E at δ = 0.32, from the author's answer (evidence, not resolution).** The author reports that on their lattice a line's core "costs nothing unless the lattice resolves it", and reads our table: "Your core radii at δ = 0.32 (0.34 for K and J) are below your spacing of 0.375", while the lines at δ = 0.5, with core radii from 0.72 to 1.03, "are resolved". The core radii are those of E.19 (0.34 at δ = 0.32 for the K and J lines, at spacings 0.5 and 0.375). The reads of the K and J lines at δ = 0.32 (their energies, their core radii, the equality of the J line's inner eigenvalues with the K line's) therefore carry this limit: their cores span less than one spacing in radius. The I lines, and every line at δ = 0.5, have core radii from 0.72 to 1.05. No word of this run changes by it; a new plan of the crossing takes the author's condition as a rule.
+
+**Also in the answer, not read or checked on OpenWave.** Two results of the author's side since capstone 5.0: that the complex four-line flag of 5.0 has no line defects, so that part E, on the real frame, "is therefore the 2108-relevant line work"; and that a smooth B = 1 texture of the real frame unwinds on their lattice through lines whose cores the lattice does not resolve. Their scripts are offered "on request"; none was requested or read.
 
