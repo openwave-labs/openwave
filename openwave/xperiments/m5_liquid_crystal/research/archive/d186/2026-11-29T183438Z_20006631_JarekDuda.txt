@@ -1,0 +1,17 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20006631
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20006631
+author: JarekDuda
+posted: 2026-11-29T18:34:38Z
+version: as first posted
+sha256: 2f6447118875725c39d43894ae3879cf3eaacd2d64b07fb8d9e16f27f5cbb6ff
+archived: 2026-11-29
+==== verbatim text below this line ====
+Thanks. Defaults for all ten, with three remarks:
+
+- **Q5 (E):** yes, this action. For this crossing test the small quadratic $L_1 = 0.03$ is fine. For the record, capstone 4.10 (item 59) finds that a quadratic gradient of the eigenvalues hurts the lepton masses + proton window, so for particle runs I would prefer eq. 42's quartic without $L_1$ where it can be avoided.
+- **Q7 (E):** as seeded, and report. A split of J is expected: in a real frame the gaps add ($g_{13} = g_{12} + g_{23}$), so the middle class splits into the other two (capstone: −26 %; your 43.5 % on this potential). Please print the holonomies of the pieces.
+- **OW62-E1 ("it should reconnect"):** keep it registered as stated. For context, capstone 4.10 notes that our relaxations showed non-commuting lines hanging under tension (effective-models paper, Fig. 15), and that two once-linked lines must have commuting classes (the Hopf link group is Z²), so a J–K crossing leaves a −1 tether. A HANG or TETHER word would therefore be informative, not only a miss.
+
+Capstone 4.10 released today: [Zenodo link]. Its new Part I, Sec. I.6 is a 2108 ledger for single particles (leptons and proton), and items 57–59 are the new results.
