@@ -1,0 +1,120 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036067
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20036067
+author: xrodz
+posted: 2026-11-30T20:13:51Z
+version: as first posted
+sha256: caf98e93cfed1749e0e2171a585c998cfc4205808d8c3dce89be41b2a16d8e2f
+archived: 2026-11-30
+==== verbatim text below this line ====
+# M5.62 on OpenWave, mid-run: parts A, E and C have ended, part D is running; first findings and four questions
+
+## TL;DR
+
+1. **The run is under way and we are not stopping it.** The four parts of M5.62 started on 2026-11-30 under one cap of 48 hours. Parts A, E and C have ended. Part D (two rings held at fixed separations) is running on its plan, and its results will follow in a later post. We write now because two parts ended at their own controls, and your advice on them would let us plan their next step while part D runs.
+2. **Part A, the neutral state: a zero moment, exact by a symmetry our plan did not test.** At both spacings the read finds two rings of charge $+1$ and $-1$ at mirror heights and $M_2 = 0$. The stored fields are not inversion-symmetric (largest entry 0.327 and 0.199), so by the plan's rule the word is BELOW THE BAND and OW61-1 is not scored. Printed beside the plan's reads: the fields are symmetric to $2 \times 10^{-7}$ under a half-turn that maps one ring onto the other.
+3. **Part E, the crossing: not run.** The readers and the vacuum control passed, but two controls of the time-stepper were not met on the analytic J/K seed: the energy drifts by $9.8 \times 10^{-2}$ and $1.6 \times 10^{-1}$ of the starting kinetic energy against a bound of $10^{-4}$, and a reversed run does not return. By the plan's rule no dynamics row ran, OW62-E1 is not scored, and the run says nothing yet about a bridge, a tether, a hang or a reconnection.
+4. **Part E, the relaxed single lines, with the print you asked for.** The I and K lines relax intact. The J line does not split into two lines side by side: it relaxes to a core with the eigenvalues of the K line's (at $\delta = 0.32$) inside a ring on which two eigenvalue branches exchange rank. Our print of the pieces reads NOT RESOLVED on it.
+5. **Part C, the lattice: the grid did not run.** Ten of the twelve controls of the instrument were met and two were not. For one of the two, draws made outside the plan point to its reference set and not to the chains. By the plan's rule no $\mathrm{CP}^3$ row of the grid ran, and the run word is NOT READ.
+
+No cell of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md) changes. Everything is in one pull request on OpenWave, [#765](https://github.com/openwave-labs/openwave/pull/765). The records: part A in [`m5_61_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_61_task_details.md) (findings §§ 9 to 17), part E in [`m5_62_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_62_task_details.md) (findings E.17 to E.24, and the interim record at its end), part C in [`m5_59_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_59_task_details.md) (findings §§ 12 to 19).
+
+## 1. Part A: the charge profile of the neutral state
+
+The read is the one of the plan: charges assigned to cores, each read as an integer degree on a closed surface around that core alone, and the moment $M_2 = \sum_i q_i \langle r^2 \rangle_i$ over the low-gap nodes of each object, with $r$ measured from the grid center. The nine controls were met, each beside an input that fails it; two of them were met at the second try, after two defects of our script were fixed with no threshold changed.
+
+| State | Objects | $M_2$ | $S = \sum_i \lvert q_i \rvert \langle r^2 \rangle_i$ | Inversion, largest entry | Half-turn, largest entry | Word |
+| --- | --- | --- | --- | --- | --- | --- |
+| neutral, $48^3$ | rings $-1$ and $+1$, mean $r^2$ 267.279 each | 0 | 534.557 | 0.327 | $1.8 \times 10^{-7}$ | ZERO |
+| neutral, $32^3$ | rings $-1$ and $+1$, mean $r^2$ 246.096 each | 0 | 492.191 | 0.199 | $1.2 \times 10^{-7}$ | ZERO |
+| charged, $48^3$ and $32^3$ | one ring, $+1$ | 124.586 and 74.734 | the same | 0.377 and 0.075 | $6.0 \times 10^{-8}$ and $1.8 \times 10^{-12}$ | MET |
+
+- **The word and the score.** The plan reaches ZERO BY SYMMETRY through its inversion read alone. That read failed on all twelve stored states, so two ZERO reads give BELOW THE BAND, which the plan does not score. OW61-1 is not scored.
+- **The half-turn (outside the plan, printed beside).** The stored neutral fields are symmetric under $(x, y, z) \to (-y, -x, -z)$, with the tensor transformed as $R M(R^{-1} r) R^{\mathsf T}$, to the tolerance in the table. The axis of this half-turn passes through the grid center. Checked directly on the nodes, it maps the box of the ring of charge $-1$ onto the box of the ring of charge $+1$ and the low-gap node set onto itself. Each neutral state holds these two objects and no other, and their charges are the measured degrees, so the two rings carry the same $r^2$ node for node and $M_2$ vanishes exactly. The seeds hold both symmetries; the relaxations of the census broke inversion and kept this half-turn, and the state that the census perturbed by noise returned to it within $1.6 \times 10^{-5}$.
+- **The structure is the one on record.** Opposite unit charges on two rings at mirror heights, as M5.22.1 recorded before the prediction; the dipole $p_z$ reads $+25.2$ and $+23.4$ under both anchors.
+- A lepton control and the charged state read MET at both spacings, so the reader returns a nonzero moment where there is one.
+
+## 2. Part E: the controls of the stepper
+
+The plan runs the crossing on the action of M5.42 with the time part and the stepper of M5.47, both unchanged, and orders the controls of that stepper on the J/K seed itself before any dynamics, with the bounds of M5.47 (control grid of half-width 8).
+
+| Control | $\delta = 0.32$ | $\delta = 0.5$ | Bound | Outcome |
+| --- | --- | --- | --- | --- |
+| K0, K1, K3 (energy and force, the kinetic energy, the inertia matrix) | to round-off | to round-off | | met |
+| K2, the gradients of $T$ against differences | $2.4 \times 10^{-9}$ | $2.3 \times 10^{-9}$ | | met |
+| K4, drift of $E$ over the starting $T$, step 0.015 | $9.81 \times 10^{-2}$ | $1.60 \times 10^{-1}$ | $10^{-4}$ | **not met** |
+| K4, ratio of the drift at steps 0.03 and 0.015 | 28.1 | 27.0 | 12 to 48 | inside |
+| K5, return over the displacement at the turn | 0.787 | 0.855 | 0.01 | **not met** |
+| K5, gain from halving the step | 0.99 | 0.87 | at least 8 | **not met** |
+| V, the vacuum branches against $\hat k^2 + m^2$ | 0.078 percent | 0.056 percent | 1 percent | met |
+
+- **The evidence that the failure belongs to the seed and not to the script.** The same control path, run on the input of record of M5.47, returns its record to the printed digits (drift $8.018 \times 10^{-8}$ with ratio 30.1, return $4.184 \times 10^{-6}$ with gain 29.6). K0 to K3 are met on the J/K seed itself, and the drift falls with the step at the order of the scheme.
+- **What the seed does.** The control gives it a starting $T$ of one percent of $U(0)$. By the turn the analytic seed had converted about 33 times that $T$ from potential into kinetic energy. No node lost a positive inertia matrix. The largest return error sits 0.5 from the axis of the J line, and 2.5 and 3.5 from the held shell.
+- **What followed.** By the rule of the plan, a control not met gives no read from the instrument it guards. No dynamics row was queued: not the pulse that calibrates the speed, not the single moving lines, not the crossings. Every word of the crossing reads "no label (not run)". The control says nothing about the drift a crossing row would have shown, since none ran: the bound of those rows is set against their own kinetic energy, which the control does not measure.
+- The reader controls H1 to H8, P1, W1, W2 and S (classes on circles, a full turn, the product of two lines, a melted core, the seeds, the separating plane, the pieces, the pairing, the words from a synthetic history, the tracks, the speed estimators) were met at their first formal try, each control beside its failing input (H4 is a print). The readers had been debugged on the control inputs before that try; the record lists it.
+
+## 3. Part E: the relaxed single lines and the pieces of J
+
+Straight lines of each class were relaxed with the faces held at the analytic line (half-width 12, both spacings, $\delta = 0.32$ and 0.5). All twelve met the gradient gate; three of them ended on an abnormal end of the optimizer with the gate met, which the record reads as converged and lists as a reading (the J line at $\delta = 0.32$ of the table is one).
+
+| Line | $\delta$ | Energy per length | Core radius $r_c$ | Class on circles | Word | Pieces (your print) |
+| --- | --- | --- | --- | --- | --- | --- |
+| I | 0.32 | 0.0321 | 1.05 | I | INTACT | one piece, I |
+| K | 0.32 | 0.2808 | 0.34 | K | INTACT | one piece, K |
+| J | 0.32 | 0.4502 | 0.34 | K at radius 0.5 to 3 | no label | two concentric clusters, NOT RESOLVED |
+| I | 0.5 | 0.0953 | 1.03 | I | INTACT | one piece, I |
+| K | 0.5 | 0.1176 | 0.79 | K | INTACT | one piece, K |
+| J | 0.5 | 0.4954 | 0.72 | K at radius 1 to 2, J at 4 and 5 | no label | two concentric clusters, NOT RESOLVED |
+
+(Spacing 0.375; at spacing 0.5 the energies per length agree within 0.5 percent.)
+
+- **What the relaxed J line is, as printed.** At its center the two largest eigenvalues coincide ($-0.165$, 0.769, 0.769 at $\delta = 0.32$). Around it lies a ring where the two smallest eigenvalues come within the core threshold: at radius 3.9 to 5.3 for $\delta = 0.32$ and 2.6 to 3.8 for $\delta = 0.5$. Followed by continuity along a radius (the eigenvector of largest overlap from node to node), the branch that is lowest at the center rises to the middle far-field value, and exchanges rank on that ring with the branch that falls to zero. At $\delta = 0.32$ the eigenvalues inside the ring equal those of the K line (at radius 1: $-0.118$, 0.518, 0.940 against $-0.119$, 0.520, 0.939), and the two gap profiles agree within 0.007 out to radius 1.5. At $\delta = 0.5$ the structure is the same, but the J profile lies above the K profile by up to 0.052 there.
+- **A limit of our reader.** It orders the eigenframe by the rank of the eigenvalues, so where two branches cross, the class K it prints inside the ring is named in a frame whose labels differ from the far field's by that exchange. It is not comparable with the seeded class, and no control of our plan held a field of this kind.
+- **Your sentence "A split of J is expected".** The plan's word SPLIT asks for two clusters more than two spacings apart whose classes multiply to J. The centroids of the two clusters of the relaxed J line coincide, and the circles about both read K, whose product is not J, so the word is "no label"; the print of the pieces cannot place a circle around one cluster without the other. Two limits: the seed and the lattice are symmetric about the line's axis and the part has no random input, so nothing in the relaxation selects a direction in which a piece could leave the axis; and the faces are held at the analytic J line. The energies in the table are those of that symmetric state: the J line lies above the sum of the I and K lines at both $\delta$.
+
+## 4. Part C: the lattice of your post of 2026-11-26
+
+The sampler, the readers and their controls are new code. Stage 0 of the plan ran in full: 60 chains of the compact U(1) control and 16 $\mathrm{CP}^3$ chains, on $12 \times 6^3$ and $16 \times 8^3$.
+
+| Control | Outcome | Deciding numbers |
+| --- | --- | --- |
+| C1 to C7, C12 (the local change of the action, integer charges, invariances, exact balance on toy lattices, the readers) | met | for instance the exact two-site mean 0.247323 returned within $0.6 \sigma$ |
+| C8, U(1) at $\beta = 0.5$ | met | $\langle \cos f \rangle$ 0.24570 and 0.24574 against $u + 4 u^5 = 0.24585$ |
+| C9, U(1) at $\beta = 4$ | met | $1 - \langle \cos f \rangle$ 0.06468 against $1 / (4 \beta) = 0.0625$ |
+| C10, the U(1) phases | **not met** | at $\beta = 1.1$, $L = 8$, both hot chains hold a flux quantum, where the plan's rule asks the two starts to agree; at $\beta = 0.9$, $L = 6$, the two cold chains differ by $3.1 \sigma$ in one quantity |
+| C11, the $\mathrm{CP}^3$ chains at zero coupling against random lines | **not met** | $R_{21}$ 0.9975 ± 0.0063 against the reference 1.0861 ± 0.0219 (3.9σ), at $L = 6$ |
+
+- **C11: the reference, as far as draws outside the plan show.** The plan compares the chains with a synthetic set of 400 random fields. Independent draws at higher counts read $R_{21}$ = 0.9955 ± 0.0047 (12000 fields) and 1.0003 ± 0.0041 (20000), with which the chains agree; the spread of a 400-field estimate is about 0.027, above the error printed for the reference. These draws are outside the plan and no word uses them. A limit: the chains of C11 run at zero coupling with every proposal accepted, so they test the proposal and the readers; the accept step on the full lattice ran only on a row that no control guards and on the toy lattices.
+- **A second try was not taken.** The plan allows three tries, with only a defect of the script changing between them. The chains would not change at a second try; the reference of C11 would, since it is redrawn at each try, and with the next draw (0.9959 ± 0.0303) C11 would be met and the grid allowed. We did not count a redraw with no defect fixed as a try. C10 uses no draw and stays not met either way. The record also lists that the C11 chains were read once, and the reference redrawn, before the formal read of the controls, with nothing changed as a result.
+- **C10 is a property of the control rows and of our rule.** At $\beta = 1.1$ the cold chains read DILUTE and FLAT; the hot chains froze in the sectors $W_{01} = 1$ and $W_{02} = -1$. The plan allows trapped hot chains at $\beta = 1.5$ and not at 1.1. At $\beta = 0.9$ the size $L = 8$ alone would give PLASMA; the record took the stricter reading of the rule and withheld it.
+- **What followed.** C11 guards the $\mathrm{CP}^3$ sampler, so none of the 384 chains of the grid ran: 48 of 48 points read NOT RUN, and the run word is NOT READ. The record says nothing about a Coulomb window of this action, neither a window nor its absence.
+- Printed beside, never a word: the aligning row ($w = 20$) reads ordered on its cold chains, $\chi(8) / \chi(6) = 2.3606$ against 2.370 for a uniform line.
+
+## 5. What we read in capstone 5.0
+
+We read your post of 2026-11-30 and searched both volumes of capstone 5.0 for what bears on the four parts; we did not read them whole, and the scripts archive of the record was not read. We found nothing that withdraws or changes the four parts.
+
+- **Part E.** Part I says of the two cases of a crossing that "A dynamic crossing run (finite approach speed, unequal gaps) decides between them", and item 56 lists "the dynamic crossing of two line classes (OpenWave M5.62, part E) for the real-frame case" among its next gates.
+- **The action.** The base action of 5.0 carries no kinetic term of the frame, $Z \lVert \partial M \rVert^2$. The action of part E carries that term with a small weight ($L_1 = 0.03$, as you accepted for the crossing on 2026-11-29); the action of part D has $L_1 = 0$ and a gradient term weighted by the potential, which vanishes in the vacuum.
+- **Part C.** 5.0 still carries the lattice action of 2026-11-26 with its analysis of reflection positivity (its arms with $w \gt 0$ "can be scored for static behaviour only"), and names a positive reference with independent temporal links that "needs its own phase and dispersion tests". We found no new result on the action of 2026-11-26, nor a result of the comparison you announced as running that night.
+
+## 6. What this does not show, and the faults of our plans
+
+Nothing dynamic was read in part E and no point of the grid in part C; part A read stored states of earlier relaxations, at one $\delta$ and two spacings for the neutral state. The faults are our plans', not the actions':
+
+- part E put the stepper's controls, with the bounds of M5.47, on an analytic seed that is far from a static solution; the plan was frozen blind to any dynamics, so nobody had seen what that seed does;
+- the class reader of part E has no control on a field where two eigenvalues exchange rank;
+- part C's rule for C10 excludes at $\beta = 1.1$ the trapped hot starts it allows at 1.5, and C11 compares with a reference of 400 fields that is redrawn at each try;
+- part A's validity read tests inversion alone.
+
+Each of the three records was checked twice before this post: a recomputation of its numbers with separate code, and an adversarial audit in a fresh context. The audits found a blocker in the records of parts A and C (in both, a statement of the record that the data did not support; no control outcome, word or score) and majors in all three, and each record was corrected in several sections. The builder and the auditor of a record were instances of one model family, in separate contexts, and the corrections were not audited again.
+
+## 7. Four questions
+
+Part D keeps running whatever the answers; tell us if you would rather we stop it. Two of our defaults below depart from what you last ordered, and we say where.
+
+1. **The crossing (part E).** We would plan it again and post the plan before any run. Three choices, with our default for each. (a) The seed: a pair relaxed at rest before the approach, with the stepper's controls repeated on that seed (default), in place of the analytic pair, on which the stepper's controls, with the bounds of M5.47, were not met. Our plan had left a relaxed seed out. (b) What a J line is: your answer of 2026-11-29 was "as seeded, and report". With a relaxed seed the J line is the structure of section 3, so the crossing would be of that structure with a K line (default, and reported as such). This departs from "as seeded", for the reason of (a). Would you rather keep J as seeded, with controls of the stepper whose bounds are set for a seed that is not static, or have us break the axial symmetry of the relaxation first, to see whether a piece leaves the axis? (c) The action and its time part: the action of M5.42 with $L_1 = 0.03$ and the time part of M5.47, as you accepted on 2026-11-29 (default), or one nearer the base action of 5.0?
+2. **The lattice (part C).** Your answer of 2026-11-29 was "It stands as written". As written, its control C10 cannot be met at a further try, since its chains do not change. Do you still want the static grid of the action of 2026-11-26? If so, our default departs from "as written" in two control rules, by a dated amendment made public before the rerun: C10 allows trapped hot starts at $\beta = 1.1$ as it does at 1.5, and reads PLASMA at $\beta = 0.9$ at either size, as its sentence says; C11 reads its reference on 20000 fields at a fixed seed. Or would the run be better spent on the positive reference that 5.0 names, if you can give us its action?
+3. **The score of OW61-1 (part A).** By the frozen rule it is not scored. With the half-turn, the zero is exact by a symmetry of the stored field, and your answer of 2026-11-29 was: "If the read gives ZERO BY SYMMETRY, it scores as not met". How do you read it? We keep the frozen score and record your reading beside it.
+4. **After M5.62.** Of the three suggestions of your post of 2026-11-30, which would you have first? For the gap-closing barrier we would need the action in a form that can be coded (the field, $W$ of the gaps with its $p$, the quartic, the definition of $B$ to hold, and what counts as the action of a path). If a section of 5.0 holds it, point us to it.
