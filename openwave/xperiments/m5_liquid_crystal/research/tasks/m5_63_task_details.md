@@ -966,3 +966,60 @@ Marked as the drafter's; no script uses them; scored by the letter of the rows.
 **Deviations.** None at the plan; anything forced off it takes the conservative option and is logged here.
 
 **Not computed.** A relaxation at δ = 0.4 at plan time, so the relaxed core radius at δ = 0.4 (interpolated only) and the basis of the gate of S.4 at δ = 0.4 (read on the stored J ends at 0.32 and 0.5 only); a third spacing; the symmetric step on the rows T, the K lines or the I lines; tilts of other forms or sizes; faces other than held; PIECE LEFT with a class other than I; any dynamics; any row of stage X.
+
+### S40.13 Amendment of 2026-12-01: the print of the box (written while the rows of S40.2 ran; frozen before its own rows)
+
+**Why.** The author's answer of 2026-12-01, 15:23 UTC ([discussioncomment-20057093](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20057093)), asks for one print at δ = 0.4: "the I line sits 4.7 from the core in a half-box of 12 with held faces, so that distance may be set by the box", and a second half-box, or the energy against the distance between the core and the line, "would tell a bound pair from a pair pushed apart until the faces stop it" (evidence, not resolution). This amendment adds rows and prints. It changes no word, no rule, no row and no script of S40.1 to S40.12, and the word at δ = 0.4 does not depend on it.
+
+**Not blind where it is not.** It was written after the ends of stage S at δ = 0.5 and 0.32 were known (the piece 4.67 to 4.76 and 5.64 to 5.72 from the core, S.14) and while the rows of S40.2 ran. It is blind to their outcome only in that nothing of them was read: no output, log or end of a row of S40.2 was opened for it.
+
+**The rows.** The tilted J line of S40.2 at δ = 0.4, spacing 0.3, ε = 0.1, and its untilted twin, each in two more half-boxes: **9** ($N$ = 61) and **18** ($N$ = 121), both with a node on the axis. The half-box 12 is read from T-J40-030-a and the reference twin of spacing 0.3 in S40.2, not rerun (R-J40-030-S where it was the reference, the energy print then marked as across two steps). Rows: T-J40-030-a-H09, R-J40-030-H09, T-J40-030-a-H18, R-J40-030-H18. Seeds by `row_seed` with the box's half-width: the tilt's factor $\cos^2(\pi x / 2H)$ stretches with the box along $x$ and vanishes on its end faces, its width 5 across the line is fixed, and $e_{\mathrm{sym}}$ of the seed is 0.0603 in all three boxes; at half-width 9 the tilt reaches 0.0039 rad at the lateral faces before they are held (0.0003 at 12). Faces, optimizer, end rule and continuation as the rows T of S40.2 (S40.3). **Why two boxes.** A larger box shows whether the piece moves out with the faces, a smaller one whether it is pressed in; with 12 between them, three points tell a distance that stays from one that follows the box or the faces. **No symmetric-step twin:** each box's twin passes the test of S40.2 or the energy print of that box reads "not printed (TWIN NOT SYMMETRIC)"; the distances need no twin, and two more rows, one at $N$ = 121, would serve a print.
+
+**A piece, for these prints.** A cluster other than the core cluster that meets the tests (1) to (3) of reader (k) (not enclosed, at least 1.0 from the core cluster's centroid, a class I, J or K on its circles), with no candidate radius: the radius 10 of (k) would drop a piece that the faces pushed out (at plan time, at half-width 18, an I line at 10.7 to 16.0 from the core reads as a piece, class I, under this rule). **Near a face.** A cluster within about 1.5 of a lateral face has no class: its circles of radius 0.75 and 1.0 are invalid there and the circle of 1.5 leaves the grid (control BX, first run, below). Such a cluster is not a piece; it is printed as "cluster at a face, no class" with its centroid, $d$, $a$ and $f$.
+
+**The prints** (each row at its end; read only on the grid planes, no interpolation).
+
+| Print | Definition |
+| --- | --- |
+| The planes of the reading | the grid planes nearest $x = kH/6$, $k = 0, \pm 1, \pm 2$, by index without repeats: $0, \pm 1.5, \pm 3.0$ (9); $0, \pm 2.1, \pm 3.9$ (12); $0, \pm 3.0, \pm 6.0$ (18); printed |
+| Per plane | the core cluster (most K-kind nodes, as (k)) and each piece: $d = \lVert c_{\mathrm{piece}} - c_{\mathrm{core}} \rVert$, $a = \lVert c \rVert$ (to the axis), $f = H - \max(\lvert c_y \rvert, \lvert c_z \rvert)$ (to the nearest lateral face), the piece's class |
+| $d_H$, $f_H$, $q_H$ | the means of $d$, of the piece's $f$, and of the core cluster's $a$ over the planes of the reading |
+| The bow (print) | the same per plane at $k = \pm 3, \pm 4, \pm 5$ as well, against $x / H$; a plateau is $d$ within 0.3 of $d_H$ on every plane of the reading |
+| The energy | $U_T - U_R$ in each box; per unit length on the middle half $\lvert x \rvert \le H/2$ (S.11's trapezoid, divided by $H$), comparable across boxes; also on S.11's slab $\lvert x \rvert \le 6$, comparable with stage S at half-width 12 only (at 9 that slab comes within 3 of the pinned end faces) |
+| Beside | reader (k) on its five planes (pieces, classes, the whole) with the window this box measured (below) in place of `WINDOW`; $r_c$ of the twin by (l). No word: RES is not read in the new boxes |
+
+**What depends on the half-width.** The distance prints do not (every cluster is read). In reader (k), the face margin of the whole ($H - 0.5$) and the candidate radius 10 set its window: measured at plan time on K (blend 0.85) at the origin and I (blend 1.25) at $(0, s)$, PIECE LEFT, I from 2.5 to 6.0 at half-width 9 and from 2.5 to 9.5 at 18.
+
+**Control BX** (before the rows; each part guards one print, and a part not met means no such print from that box). Plan-time answers, both new boxes and the box of 12 at spacing 0.3:
+
+| Part | Input | Answer, Tolerance | Failing Input |
+| --- | --- | --- | --- |
+| Distances | K at $(0, -1.5)$, I at $(0, s)$, $s$ from 2.0 to $H - 1.5$, and $s = H - 1$ | $d = s + 1.5$, $a = s$, $f = H - s$, each within 0.05 (plan time 0.003), for $s$ to $H - 1.5$; at $s = H - 1$ no piece, and the cluster printed as at a face with its centroid within 0.05 of $s$ | $d$ from the box axis: off by 1.5 |
+| The planes and $d_H$ | K at the origin, I at $(0, 3 + 2 \cos^2(\pi x / 2H))$, plane by plane | $d_H$ = the mean of that position over the planes of the reading, within 0.05 (plan time: read 4.7457, 4.7485, 4.7457 against 4.7464, 4.7501, 4.7464) | the plane $x = 0$ alone: 4.9976 |
+| The energy | the untilted seed | middle-half energy per length 2.5110, 2.5381, 2.5763 (H = 9, 12, 18), within $10^{-4}$ relative | divided by $2H$: half |
+| The window | as measured above | as above | at half-width 9 and 12, the whole read with no face margin (S40.5); at 18, where the candidate radius sets the edge, the candidate radius removed (not run at plan time) |
+
+**The readings** (not words; read only when both rows of every box ended CONVERGED, no row carries RESTART MOVED, every plane of the reading holds exactly one piece in every box, and $q_H$ agrees between the boxes within 0.3, else "not read" with the reason).
+
+| Reading | Rule | Basis |
+| --- | --- | --- |
+| UNCHANGED | $\lvert d_9 - d_{12} \rvert \le 0.3$ and $\lvert d_{18} - d_{12} \rvert \le 0.3$ | one spacing, the plan's; the construction reads $d$ within 0.003 and the record's spread over the planes of one end is 0.08 |
+| SCALES WITH THE BOX | $\lvert d_H / d_{12} - H / 12 \rvert \le 0.1$ for $H$ = 9 and 18 | none beyond separating it from the others |
+| FACE-SET | $\lvert f_9 - f_{12} \rvert \le 0.3$ and $\lvert f_{18} - f_{12} \rvert \le 0.3$; if at 9 a plane of the reading holds no piece apart from the core (a face-set piece would lie about 3 nearer it), read on 12 and 18 alone and said so | one spacing, the plan's. This is the outcome the author's sentence names: "pushed apart until the faces stop it" |
+| IN BETWEEN | none of the three | |
+
+**They cannot hold together where a piece can be read.** With $q_H$ fixed within 0.3, UNCHANGED and FACE-SET exclude each other (the box changes by 3 and 6, the bars allow 0.6); UNCHANGED and SCALES both hold only for $d_{12} \le 0.75$, below the least distance of a piece (1.0); SCALES and FACE-SET both hold only for $d_{12} \ge 9.0$, a piece within about 3 of the face at 12: there the reading is "not read (TWO READINGS)", with FACE-NEAR printed. **FACE-NEAR** (a flag): a piece within 2.0 of a lateral face in any box (about two core radii of the I line on record, 1.02 to 1.05).
+
+**A cluster at a face.** A box in which a plane of the reading holds a cluster at a face with no class, and no piece, gives "not read (CLUSTER AT A FACE)", with the distances of that cluster printed: a line driven to the face itself is seen and reported, and is not read as FACE-SET.
+
+**Ends and flags.** A row not CONVERGED, or flagged RESTART MOVED, prints its distances with its end word or flag beside and enters no reading. The energy print of a box needs both ends CONVERGED; otherwise it is printed in parentheses, a print only; a LOOSE twin that passes the symmetry test leaves it in parentheses and the distances unaffected.
+
+**The author's other option.** The energy at a held distance needs a hold, which no script of this task has: not computed. Two by-products are printed and decide nothing: $U$ against $d$ at the stops of each row stored by S40.3 (one to four points of one descent, none at a held distance), and the middle-half energy difference per length against $d_H$ over the three boxes (each point in its own box).
+
+**Code, queue, cap.** New files `m5_63_s40_box_run.py`, `m5_63_s40_box_reads.py` (the piece without radius, the prints, BX under `--selftest`) and `m5_63_s40_box_report.py` (`m5_63_s40_box_summary.json`), importing the s40 and stage S scripts unchanged; no existing script is edited. Queued on the launcher of M5.62 after the rows of S40.2 and the optional part, names `S63_3NN_<ROW>`, in the order T-J40-030-a-H18, T-J40-030-a-H09, R-J40-030-H18, R-J40-030-H09; four slots asked. Cap: 8 hours of wall time from the go of this amendment (the plan's). At the cap rows are cut from the end of the queue (the twins first, so the distances outlive the energies); a cut row reads CUT and what needed it is not printed or not read. A row at $N$ = 121 is a new class for this task (about 3.3 times the nodes of $N$ = 81).
+
+**Registered expectations of the drafter.** EX18: the reading is UNCHANGED, 45 percent (contradicted by any other reading or "not read"). EX19: both tilted rows in the new boxes end CONVERGED, 55 percent.
+
+**What it does not show.** One spacing, one tilt size, one δ; the end faces pin the bowed piece in every box, so SCALES WITH THE BOX does not tell the end faces from the lateral ones; no distance held fixed; no continuum limit; nothing at δ = 0.32 or 0.5.
+
+**Corrected before its commit (2026-12-01).** The first run of control BX, on its constructions alone, was made before this amendment was public and before any row of it. Its distances part was not met as first written ($s$ to $H - 1$: at $s = H - 1$ the cluster has no class within 1 of a face, in all three boxes), and the failing input of its window part did not fail at half-width 18 (the candidate radius, not the face margin, sets the edge there). The range of that part, the rule for a cluster at a face, the reading "not read (CLUSTER AT A FACE)" and the failing input at 18 were then written as they stand above. That run is try 1 of BX on record; BX under the text above is try 2. Nothing else of the amendment changed, and no relaxation had run.
