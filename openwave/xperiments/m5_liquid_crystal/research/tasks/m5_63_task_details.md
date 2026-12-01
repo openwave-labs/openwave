@@ -483,4 +483,212 @@ Four audits, three of the whole plan and one of stage S alone, each in a fresh c
 
 *The third audit*, on the reader of the crossing after the second fold, found two blockers, two majors and five minors, all in the dynamics, and reproduced the typing on all twelve stored ends. Blocker 1: reader (f) read B's class on a circle inside A's band (on the stored J ends at δ = 0.32, invalid for B within 4.75 of A). Blocker 2: the scoring of OW62-E1 hid misses (TETHER and BRIDGE not scored; a K/K bridge, of middle $-1$ or 1, unreadable). The fold split the plan into stage S (frozen) and stage X (not frozen); moved B's class planes outside A's ring by the relaxed ring's own radius (control F, valid on the stored ends with the ring 10 and 20 percent larger); corrected the physics (inside the ring A's core is named K and the K line J, their axes orthogonal: they do not commute, and RECONNECT on a J/K row is a flag; the ring carries no holonomy); restated the scoring with EQ4, departing from the table the author accepted; fixed APPROACHING on a breathing plateau; took the band out of RES (δ = 0.5 back to spacings 0.5 and 0.375); fed the ring read from tracks away from A's core; wrote $t_{\mathrm{read}}$ as the last snapshot read; and marked the bridge inside an intact ring at δ = 0.5 as not settled. One cell was refuted: a K/K reconnection whose corners separate at a quarter of the speed reads RECONNECT in this construction (S1, windows 12.25 and 13.0); and one cell was qualified: the quarter-speed pass of S2 opens at 9.5 when each line keeps a quarter of its own speed, later at a quarter of the closing speed. Stage X was not audited again.
 
-*The audit of stage S* (before its run) found one blocker, four majors and six minors. The blocker: RES, read on each row about the box axis, withheld PIECE LEFT whenever the core moved off the axis (a K core at −0.6 with an I piece at 2.4 reads $r_c$ = 0.0 about the axis). The fold reads RES on the untilted twins and the K lines, whose cores stay on the axis, and gives the result to the rows T of the same δ and spacing (H10 (6), read with RES applied). It also wrote out every construction and reader detail (H9, H10, RC, the grid planes with no interpolation, the weighted centroids, the core cluster chosen by its K-kind nodes, the hole test, the common centroid, the radial step and azimuths of $r_c$); rebuilt H10 (3) on a J line, whose failing input now fails, and set the shifts of H10 (5) so that its failing input fails at every spacing; tightened the gate to $10^{-5}$ (on the stored ends a leftover tilt raises the gate by 0.057 and 0.070 per radian, so $10^{-3}$ would have allowed a symmetry defect of 0.019 and an energy offset of $3 	imes 10^{-5}$ of $U$), with LOOSE for a row between the two gates; measured the window of a readable piece (2.0 to 9.0 from the core at δ = 0.32, 2.5 to 9.0 at δ = 0.5) and widened the candidates to 10 from the axis; restated the basis of the tilt (a conjugation that breaks the symmetry and lifts nothing); corrected the statement of the reader's bias, the failing input of H8 (at δ = 0.32), the term $2h$ (dropped), the spacings of the controls (those of the rows) and the status line. One claim was refuted: with core blend 0.6 the reader of $r_c$ reads 16.7 percent low at spacing 0.375 (ratio 0.83) and 7.1 percent at 0.3 (ratio 1.04), as the plan stated, not 7.1 at 0.375. Stage S was frozen after this fold. The fold forced two edits in stage X: X.3 names the center about which its RES is read, and X.6 states its own gate ($10^{-3}$, unchanged) instead of pointing to the tighter gate of stage S.
+*The audit of stage S* (before its run) found one blocker, four majors and six minors. The blocker: RES, read on each row about the box axis, withheld PIECE LEFT whenever the core moved off the axis (a K core at −0.6 with an I piece at 2.4 reads $r_c$ = 0.0 about the axis). The fold reads RES on the untilted twins and the K lines, whose cores stay on the axis, and gives the result to the rows T of the same δ and spacing (H10 (6), read with RES applied). It also wrote out every construction and reader detail (H9, H10, RC, the grid planes with no interpolation, the weighted centroids, the core cluster chosen by its K-kind nodes, the hole test, the common centroid, the radial step and azimuths of $r_c$); rebuilt H10 (3) on a J line, whose failing input now fails, and set the shifts of H10 (5) so that its failing input fails at every spacing; tightened the gate to $10^{-5}$ (on the stored ends a leftover tilt raises the gate by 0.057 and 0.070 per radian, so $10^{-3}$ would have allowed a symmetry defect of 0.019 and an energy offset of $3 \times 10^{-5}$ of $U$), with LOOSE for a row between the two gates; measured the window of a readable piece (2.0 to 9.0 from the core at δ = 0.32, 2.5 to 9.0 at δ = 0.5) and widened the candidates to 10 from the axis; restated the basis of the tilt (a conjugation that breaks the symmetry and lifts nothing); corrected the statement of the reader's bias, the failing input of H8 (at δ = 0.32), the term $2h$ (dropped), the spacings of the controls (those of the rows) and the status line. One claim was refuted: with core blend 0.6 the reader of $r_c$ reads 16.7 percent low at spacing 0.375 (ratio 0.83) and 7.1 percent at 0.3 (ratio 1.04), as the plan stated, not 7.1 at 0.375. Stage S was frozen after this fold. The fold forced two edits in stage X: X.3 names the center about which its RES is read, and X.6 states its own gate ($10^{-3}$, unchanged) instead of pointing to the tighter gate of stage S.
+
+## FINDINGS OF STAGE S (2026-11-30)
+
+> What the record holds. Every control of S.5 was met: H1, H5, H8, H9, H10 and RC at the first try, H10 (7) at the second, after one defect of the script was fixed; each failing input that the plan names made its control fail, two of them in another way or by a larger margin than the plan states (S.16). All twelve relaxations ended, none at a cap: five CONVERGED, seven LOOSE (the optimizer stopped with the gate between $10^{-5}$ and $1.31 \times 10^{-4}$). **At δ = 0.5 and spacing 0.5 both tilted rows read PIECE LEFT, class I**: in all five planes the K-like core moved 1.36 to 1.40 from the axis and one I piece lay 4.67 to 4.75 from it, the whole reading J, with $U$ 16.8 percent below the twin. At spacing 0.375 the row at ε = 0.1 reads the same, and the row at ε = 0.3 ended LOOSE (gate $2.25 \times 10^{-5}$) and reads no label. **The word at δ = 0.5 is no label** (the two spacings do not agree). At δ = 0.32 RES is met by S.3 ($r_c / h$ of 1.12 to 1.36; both twins ended LOOSE), every tilted row ended LOOSE and reads no label (LOOSE), and **the word at δ = 0.32 is no label**. EX1 and EX2 are contradicted; EX11 is borne out. The findings were corrected after an independent audit and a numbers check (S.16, item 14); no word of a row, a spacing or a δ changed.
+
+All numbers below are read from [`m5_63_s_summary.json`](../data/m5_63_s_summary.json), written by `m5_63_s_report.py` from the end files of the rows, and from the control records of `m5_63_s_reads.py --selftest`. The choices the plan names as its own (the tilt form, its width and two sizes, the gate, the threshold 1 of RES, the words of S.7 and their thresholds) are the plan's, not the author's; so are the readings this stage took where the plan was silent (S.16).
+
+### S.10 The controls
+
+The readers were developed on the constructions of S.5 at δ = 0.4 with every position shifted by 0.13; the first run on the inputs of S.5 was try 1. Every control ran at the spacings of the rows (δ = 0.5: 0.5 and 0.375; δ = 0.32: 0.3 and 0.25) on grids of half-width 12 with a node on the axis, before any row was queued.
+
+| Control | Result | Tries | Deciding Numbers | Failing Input, As Run |
+| --- | --- | --- | --- | --- |
+| H1, one line | met | 1 | I, J, K around (radius 3) and 1 beside (radius 1.5 at distance 3), valid, at all four spacings; least gap at least 0.319 on the circles around the line and 0.304 on those beside it (J, δ = 0.32, spacing 0.3), largest step 0.27 degrees | the frame without the sign choice: INVALID in 11 of 12 cases (steps 34 to 120 degrees); at δ = 0.32, spacing 0.3, the K line read I, valid (another way, S.16) |
+| H5, a melted core | met | 1 | INVALID on the circle of radius 0.3 at all four spacings (least gap 0.150 and 0.129 against 0.25; 0.049 and 0.060 against 0.16) | the gap bound removed: a class returned at all four (J at δ = 0.5, K at 0.32) |
+| H8, the pieces | met | 1 | from 1.5 apart, I and K on the circles of radius 0.75 and J around both, at all four spacings; the single J line: one cluster, J on the circle of radius 0.75 | at δ = 0.32, the pair 1.0 apart: the circle of radius 1.5 about the I line reads J, valid, at both spacings |
+| H9, a rank exchange | met | 1 | circles of radius 0.5 to 6 in steps of 0.5: at δ = 0.5, K at 0.5 and 1.0, INVALID 1.5 to 3.0, J from 3.5 (branches cross at 2.371); at δ = 0.32, K 0.5 to 2.0, INVALID 2.5 to 3.5, J from 4.0 (cross at 2.777); the same at both spacings | the plain analytic J line: J at every valid radius inside the crossing; radius 0.5 is INVALID (the core melts) at three spacings and reads J at δ = 0.5, spacing 0.5 |
+| H10, the static row | met | 1 | (1) SYMMETRIC HELD ($e_{\mathrm{sym}} = 0$ to rounding); (2) PIECE LEFT, I; (3) no label (the tube's cluster reads 1; ASYMMETRIC, NO PIECE); (4) no label at ε = 0.1 and 0.3 ($e_{\mathrm{sym}}$ 0.128 to 0.386); (5) no label; (6) PIECE LEFT, I, RES met on the twin ($r_c$ 0.797 and 0.791 at δ = 0.5; 0.327 and 0.330 at 0.32); at all four spacings. $e_{\mathrm{sym}}$ of the seed at ε = 0.1: 0.0500, 0.0502, 0.0684, 0.0683 | (3) a piece on its offset alone: PIECE LEFT; (5) core nearest the axis, no enclosure test: PIECE LEFT, K; (6) core nearest the axis: PIECE LEFT, K; RES about the box axis at δ = 0.32: $r_c$ 0.0 and 0.056 (spacing 0.3), 0.0 and 0.048 (0.25), UNRESOLVED |
+| H10 (7), the window | met | 2 | PIECE LEFT, I for $s$ = 2.5 to 9.0 at δ = 0.5 and 2.0 to 9.0 at 0.32, no label at every other $s$ from 1.0 to 10.5, at all four spacings | the plan names none; none run |
+| RC, the core radius | met | 1 | where the closed form is at least $h$: errors of $-7.1$ percent (K, δ = 0.32, spacing 0.3) and $-3.7$ (K, 0.25), at most 1.3 percent on the I lines and on K at δ = 0.5, spacing 0.375; at δ = 0.5, spacing 0.5, the closed form (0.4995) lies below $h$ and is not checked | the radius of the first node along $+y$ whose gap reaches $g_{\ast}$: off by 20 to 93 percent in five of six checked cases (the plan: up to 60) |
+
+Try 1 of H10 (7) was not met at δ = 0.5, $s$ = 9.5, at both spacings: the circle of the whole reached exactly 11.5 (0.5 from the faces) and was read. The rule says "within 0.5"; the comparison had been coded as strict. It was made inclusive, nothing else changed, and every control ran again on the final script (try 2): all met. The largest reach at δ = 0.5, $s$ = 9.5 equals 11.5 bit for bit at both spacings, so the outer edge of the window at δ = 0.5 rests on that equality.
+
+### S.11 The rows and how they ended
+
+L-BFGS-B on `m5_42_eq42.Model` at $J = 0$, half-width 12, $L_1 = 0.03$, $\kappa = v = 1$, the outer shell held at the untilted analytic line, memory 20, no restart. The gate is $\max \lvert \partial U / \partial m \rvert / h^3$ at the optimizer's stop. Every message of the twelve rows was "CONVERGENCE: RELATIVE REDUCTION OF F". The four rows named R at δ = 0.5 are the stored ends of part E, not rerun; their gates were recomputed here and agree with part E's, and their end files carry part E's messages: RELATIVE REDUCTION OF F for R-J50-050, R-J50-0375 and R-K50-0375, ABNORMAL for R-K50-050 (gate $6.4 \times 10^{-8}$, CONVERGED by S.4 whatever the message).
+
+| Row | δ | Spacing (N) | End | Gate | Iterations | $U$ Seed | $U$ End | Energy Per Length | $e_{\mathrm{sym}}$ Seed | $e_{\mathrm{sym}}$ End |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T-J50-050-a | 0.5 | 0.5 (49) | CONVERGED | $6.1 \times 10^{-6}$ | 1473 | 56.4281 | 11.882506 | 0.325856 | 0.0500 | 0.6581 |
+| T-J50-050-b | 0.5 | 0.5 (49) | CONVERGED | $3.5 \times 10^{-6}$ | 1429 | 56.5095 | 11.882506 | 0.325856 | 0.1526 | 0.6581 |
+| T-J50-0375-a | 0.5 | 0.375 (65) | CONVERGED | $5.0 \times 10^{-6}$ | 2405 | 59.5263 | 11.871579 | 0.326437 | 0.0502 | 0.6570 |
+| T-J50-0375-b | 0.5 | 0.375 (65) | LOOSE | $2.25 \times 10^{-5}$ | 2422 | 59.6083 | 11.871579 | 0.326437 | 0.1532 | 0.6570 |
+| R-J50-050 (stored) | 0.5 | 0.5 (49) | CONVERGED | $4.8 \times 10^{-6}$ | 509 | | 14.285071 | 0.494315 | | $1.3 \times 10^{-6}$ |
+| R-K50-050 (stored) | 0.5 | 0.5 (49) | CONVERGED | $6.4 \times 10^{-8}$ | 311 | | 2.915005 | 0.117154 | | |
+| R-J50-0375 (stored) | 0.5 | 0.375 (65) | CONVERGED | $9.5 \times 10^{-6}$ | 701 | | 14.278530 | 0.495362 | | $1.7 \times 10^{-6}$ |
+| R-K50-0375 (stored) | 0.5 | 0.375 (65) | CONVERGED | $4.7 \times 10^{-7}$ | 336 | | 2.918294 | 0.117580 | | |
+| R-J32-030 | 0.32 | 0.3 (81) | LOOSE | $1.00042 \times 10^{-5}$ | 1061 | 60.9142 | 13.158460 | 0.450840 | $1.7 \times 10^{-15}$ | $2.6 \times 10^{-6}$ |
+| R-K32-030 | 0.32 | 0.3 (81) | CONVERGED | $3.6 \times 10^{-6}$ | 492 | 17.2239 | 7.032942 | 0.281373 | | |
+| R-J32-025 | 0.32 | 0.25 (97) | LOOSE | $4.4 \times 10^{-5}$ | 1235 | 61.6236 | 13.139330 | 0.451185 | $5 \times 10^{-16}$ | $7.4 \times 10^{-6}$ |
+| R-K32-025 | 0.32 | 0.25 (97) | CONVERGED | $4.9 \times 10^{-6}$ | 624 | 17.3808 | 7.030909 | 0.281702 | | |
+| T-J32-030-a | 0.32 | 0.3 (81) | LOOSE | $1.82 \times 10^{-5}$ | 2782 | 60.9259 | 12.358177 | 0.392494 | 0.0684 | 0.4299 |
+| T-J32-030-b | 0.32 | 0.3 (81) | LOOSE | $1.31 \times 10^{-4}$ | 2672 | 61.0198 | 12.358177 | 0.392494 | 0.2051 | 0.4299 |
+| T-J32-025-a | 0.32 | 0.25 (97) | LOOSE | $3.25 \times 10^{-5}$ | 3791 | 61.6354 | 12.338873 | 0.392822 | 0.0683 | 0.4301 |
+| T-J32-025-b | 0.32 | 0.25 (97) | LOOSE | $1.45 \times 10^{-5}$ | 3920 | 61.7293 | 12.338873 | 0.392822 | 0.2049 | 0.4301 |
+
+The energy per length is the trapezoid over the planes of the slab $\lvert x \rvert \le 6$, end planes at half weight, over 12. $e_{\mathrm{sym}}$ measures the symmetry of the J line (S.3 (k)) and is left blank for the K lines. No row was cut, capped or relaunched. The two sizes of each tilted pair ended at the same $U$ (to $2 \times 10^{-11}$ at δ = 0.5, to $2.3 \times 10^{-10}$ at 0.32) and the same $e_{\mathrm{sym}}$ to $10^{-6}$. On every tilted row $e_{\mathrm{sym}}$ grew from its seed value (to 13.2 and 13.1 times it at ε = 0.1 and δ = 0.5, 6.3 times at δ = 0.32; 4.3 and 2.1 times at ε = 0.3) and never returned below 0.1 of it.
+
+**The untilted twins also left the symmetric state.** From seeds with $e_{\mathrm{sym}}$ of $1.7 \times 10^{-15}$ (R-J32-030) and $5 \times 10^{-16}$ (R-J32-025), the twins at δ = 0.32 reached 0.084 and 0.102 by iteration 100, above the 0.068 of the seed at ε = 0.1, and then decayed:
+
+| Iteration | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | End |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R-J32-030 | 0.0842 | 0.0403 | 0.0187 | 0.00399 | 0.00339 | $8.7 \times 10^{-4}$ | $2.2 \times 10^{-4}$ | $5.3 \times 10^{-5}$ | $1.2 \times 10^{-5}$ | $4.7 \times 10^{-6}$ | | | $2.6 \times 10^{-6}$ (1061) |
+| R-J32-025 | 0.102 | 0.0477 | 0.0317 | 0.0156 | 0.00444 | 0.00303 | 0.00133 | $3.8 \times 10^{-4}$ | $1.3 \times 10^{-4}$ | $4.7 \times 10^{-5}$ | $1.9 \times 10^{-5}$ | $9.2 \times 10^{-6}$ | $7.4 \times 10^{-6}$ (1235) |
+
+The optimizer steps along the gradient in the six stored components, in which each off-diagonal entry counts once while it enters the matrix twice. On the untilted seed the gradient of $U$ taken as a matrix keeps the J symmetry (defect $2.1 \times 10^{-15}$ at δ = 0.32, spacing 0.3; $1.4 \times 10^{-15}$ at δ = 0.5, spacing 0.5), while the six-component gradient does not (defect 0.118 and 0.188, against its largest entry 0.167 and 0.326; `step_symmetry_on_the_seed` in the summary, a read-only print on the seeds). So every relaxation of this stage, the twins included, is pushed off the symmetric state by the optimizer itself, and the seeded tilt is not the only thing that breaks the symmetry. Each twin is a symmetric end that recovered from a perturbation of order 0.1, not a relaxation protected by the symmetry. The stored twins at δ = 0.5 carry no history of the defect.
+
+![e_sym against the iteration, over its value on the row's seed, for the eight tilted rows (dashed: the threshold of SYMMETRIC HELD)](../plots/m5_63_s_esym.png)
+
+The cross-sections of every row in the five planes of reader (k), with the start (the seed at ε = 0.3, whose least gap equals the untilted line's, since the tilt is a conjugation) and the symmetry defect per node in the plane $x = 0$:
+
+![delta = 0.5, spacing 0.5: the least gap in the five planes of the seed and of the four ends, and the symmetry defect per node](../plots/m5_63_s_cross_50_050.png)
+
+![delta = 0.5, spacing 0.375: the same](../plots/m5_63_s_cross_50_0375.png)
+
+![delta = 0.32, spacing 0.3: the same](../plots/m5_63_s_cross_32_030.png)
+
+![delta = 0.32, spacing 0.25: the same](../plots/m5_63_s_cross_32_025.png)
+
+### S.12 RES, the core radius and the band
+
+Reader (l) in the plane $x = 0$ about the box axis. RES asks $r_c \ge h$ on the twin and on the K line (S.3); their ends are stated beside it (S.16, item 11).
+
+| δ | Spacing | Twin: $r_c$ ($r_c / h$), End | K Line: $r_c$ ($r_c / h$), End | Twin's Band, $R_{\mathrm{in}}$ To $R_{\mathrm{out}}$ (Width Over $2h$) | RES |
+| --- | --- | --- | --- | --- | --- |
+| 0.5 | 0.5 | 0.7205 (1.44), CONVERGED | 0.7945 (1.59), CONVERGED | 2.621 to 3.785 (1.16) | met |
+| 0.5 | 0.375 | 0.7183 (1.92), CONVERGED | 0.7873 (2.10), CONVERGED | 2.622 to 3.780 (1.54) | met |
+| 0.32 | 0.3 | 0.3366 (1.12), LOOSE | 0.3383 (1.13), CONVERGED | 3.858 to 5.278 (2.37) | met; the twin ended LOOSE, above the gate by $4.2 \times 10^{-10}$ |
+| 0.32 | 0.25 | 0.3379 (1.35), LOOSE | 0.3396 (1.36), CONVERGED | 3.857 to 5.275 (2.83) | met; the twin ended LOOSE |
+
+The K lines have no band. The $r_c$ of each row T about its core cluster's centroid in the plane $x = 0$: 0.7720 (T-J50-050, both sizes), 0.7678 (T-J50-0375, both), 0.3349 (T-J32-030, both), 0.3353 (T-J32-025, both); about the box axis the same rows read 0.0 (δ = 0.5) and 0.325, 0.326 (δ = 0.32).
+
+![The azimuthal mean of the least gap against the radius about the box axis, plane x = 0, for the twins and the K lines (g* solid, r = h dotted)](../plots/m5_63_s_gap_profiles.png)
+
+### S.13 The words
+
+**The rows T**, by the rule of S.7 (read by (k) at the end of a CONVERGED row where RES is met). Values in parentheses are prints from ends that give no word.
+
+| Row | End | RES | Pieces Per Plane | Piece Class | Whole | $e_{\mathrm{sym}}$ End Over Seed | Word |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T-J50-050-a | CONVERGED | met | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 13.16 | PIECE LEFT, I |
+| T-J50-050-b | CONVERGED | met | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 4.31 | PIECE LEFT, I |
+| T-J50-0375-a | CONVERGED | met | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 13.08 | PIECE LEFT, I |
+| T-J50-0375-b | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 4.29 | no label (LOOSE) |
+| T-J32-030-a | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 6.28 | no label (LOOSE) |
+| T-J32-030-b | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 2.10 | no label (LOOSE) |
+| T-J32-025-a | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 6.29 | no label (LOOSE) |
+| T-J32-025-b | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 2.10 | no label (LOOSE) |
+
+| δ | Spacing | Word At The Spacing | Rule |
+| --- | --- | --- | --- |
+| 0.5 | 0.5 | PIECE LEFT, I | both sizes PIECE LEFT with the same class |
+| 0.5 | 0.375 | no label | the size ε = 0.3 reads no label (LOOSE); S.7 names "otherwise" TILT-DEPENDENT (S.16, item 13) |
+| 0.32 | 0.3 | no label | both sizes read no label (LOOSE) |
+| 0.32 | 0.25 | no label | both sizes read no label (LOOSE) |
+
+**The word at δ = 0.5: no label** (the spacings read PIECE LEFT, I and no label; the word stands only if they agree). **The word at δ = 0.32: no label** (both spacings read no label). Beside each, unscored, as part E's amendment ruled (E.16): "A split of J is expected" (the author, 2026-11-29); it names no row, time or separation.
+
+**Beside it, for stage X** (S.7: at each δ and spacing, whether both tilted ends lie below the twin by more than $10^{-6}$ of the twin's $U$; only CONVERGED rows enter the comparison, so a spacing with a row that is not CONVERGED is not read). Values in parentheses involve a row that is not CONVERGED and are prints only.
+
+| δ | Spacing | $(U_T - U_R) / U_R$, ε = 0.1 And 0.3 | Per Length, ε = 0.1 And 0.3 | Read |
+| --- | --- | --- | --- | --- |
+| 0.5 | 0.5 | $-0.16819$, $-0.16819$ | $-0.34079$, $-0.34079$ | YES |
+| 0.5 | 0.375 | ($-0.16857$), ($-0.16857$) | ($-0.34101$), ($-0.34101$) | not read (LOOSE: the row at ε = 0.3) |
+| 0.32 | 0.3 | ($-0.06082$), ($-0.06082$) | ($-0.12942$), ($-0.12942$) | not read (LOOSE: both tilted rows and the twin) |
+| 0.32 | 0.25 | ($-0.06092$), ($-0.06092$) | ($-0.12935$), ($-0.12936$) | not read (LOOSE: both tilted rows and the twin) |
+
+The outcome for X.5 is the same whether these spacings read NO or not read: neither δ reads PIECE LEFT.
+
+### S.14 The prints
+
+**Per plane, reader (k).** On every tilted end the five planes read alike; the ranges below run over the planes.
+
+| Rows | Core Cluster: Distance From Axis (K-Kind Nodes) | CORE MOVED | Candidates: Distance From Core, Class, Enclosed (Nodes) | Ring |
+| --- | --- | --- | --- | --- |
+| T-J50-050-a, -b | 1.359 to 1.401, along $+y$ (7) | yes, every plane | one: 4.67 to 4.75, I, no (14, I kind); centroid at $y = -3.31$ to $-3.35$ | none |
+| T-J50-0375-a, -b | 1.395 to 1.432, along $+y$ (12 to 14) | yes, every plane | one: 4.69 to 4.76, I, no (21); $y = -3.30$ to $-3.33$ | none |
+| T-J32-030-a, -b | 0.104 to 0.108 (4) | no | one: 5.64 to 5.72, I, no (36 to 38); $y = -5.53$ to $-5.61$ | none |
+| T-J32-025-a, -b | 0.112 to 0.115 (6) | no | one: 5.65 to 5.72, I, no (51 to 56); $y = -5.54$ to $-5.60$ | none |
+| twins R-J (all four) | 0.000 (5 to 9) | no | the ring: 0.00 from the core, NOT READ, enclosed (88 to 640, I kind) | one |
+| K lines (all four) | 0.000 (5 to 13) | no | none | none |
+
+Every piece of the tilted ends lies inside the window of S.3 (k), with no ring to clear; the whole reads J, valid, on circles of radius 4.07 (T-J50-050), 4.20 (T-J50-0375), 4.60 to 4.63 (T-J32-030) and 4.57 to 4.76 (T-J32-025).
+
+**Print (j)** on the planes nearest $\pm 2$ (the two planes read alike on every row). Coordinates are $(y, z)$. Classes only: the sign of the element is not an invariant (it follows the column signs of the eigensolver and can differ between the two planes on one cluster); the class is the content.
+
+| Rows | Clusters (Nodes, K Kind) | Holonomy Of Each |
+| --- | --- | --- |
+| T-J50-050-a, -b | at $(-3.31, 0)$ (14, 0); at $(1.36, 0)$ (7, 7) | I on radius 1.5; K on radius 1.0 |
+| T-J50-0375-a, -b | at $(-3.30, 0)$ (21, 0); at $(1.39, 0)$ (14, 14) | I on radius 1.5; K on radius 1.0 |
+| T-J32-030-a, -b | at $(-5.53, 0)$ (38, 0); at $(0.10, 0)$ (4, 4) | I on radius 1.5; K on radius 0.75 |
+| T-J32-025-a, -b | at $(-5.54, 0)$ (51, 0); at $(0.11, 0)$ (6, 6) | I on radius 1.5; K on radius 0.75 |
+| R-J50-050, R-J50-0375 | the ring at the axis (88 and 172, 0); the core at the axis (5 and 9, all K kind) | ring NOT RESOLVED; core K on radius 0.75 |
+| R-J32-030, R-J32-025 | the ring (456 and 624, 0); the core (5, 5) | ring NOT RESOLVED; core K on radius 0.75 |
+| the K lines | one cluster at the axis | K on radius 1.0 (δ = 0.5) and 0.75 (δ = 0.32) |
+
+**Energies.** The tilted ends lie 16.8 percent (δ = 0.5) and 6.1 percent (δ = 0.32) of $U$ below their twins, and 34.1 and 12.9 percent below them per unit length. The figures at δ = 0.32 compare LOOSE ends with a LOOSE twin, and at δ = 0.5, spacing 0.375, one LOOSE end: they are prints and decide nothing. On the seeds of δ = 0.32 the tilt raised $U$ by 0.0117 (ε = 0.1) and 0.1056 (ε = 0.3) at spacing 0.3, and by 0.0117 and 0.1057 at 0.25.
+
+### S.15 The expectations
+
+Stage S carries no registered prediction of the author with a number or a probability (§ 1); "A split of J is expected" is quoted beside the words of S.13, unscored. The registered expectations of the drafter, by the letter of the rows:
+
+| # | Expectation | Confidence | Outcome | Score |
+| --- | --- | --- | --- | --- |
+| EX1 | the word at δ = 0.32 is PIECE LEFT | 40 percent | no label | contradicted |
+| EX2 | the word at δ = 0.5 is SYMMETRIC HELD | 45 percent | no label (one spacing PIECE LEFT, I) | contradicted |
+| EX11 | RES is met at spacing 0.3 at δ = 0.32 (on R-J32-030 and R-K32-030) | 55 percent | met by S.3: $r_c / h$ of 1.12 (R-J32-030, which ended LOOSE) and 1.13 (R-K32-030) | borne out |
+
+### S.16 Deviations
+
+1. The window and the ring clearance of S.3 (k) were read as properties of the reader, measured by H10 (7), not as extra filters of the word: the failing input of H10 (5) needs a reader without such a filter to read PIECE LEFT, K with a piece 1.0 to 1.5 from the core, and that failing reader changes only the core choice and the enclosure test. Each piece's window and ring clearance are printed (every piece of the tilted ends lies inside the window, with no ring). This was decided on the development inputs, before any control input was read.
+2. Two reasons for "no label" that S.7 does not name are coded where they would apply: PIECE CLASSES DIFFER and UNCLASSIFIED. Neither occurred.
+3. S.3 (k) does not say how a tie in the count of K-kind nodes is broken; the reader takes the tied cluster nearest the axis and prints the tie. No tie occurred.
+4. The inputs of H10 other than (6) were read with RES taken as met; only (6) says "read with RES applied".
+5. H1: the failing input failed in every case, and in one case in another way than the plan states: at δ = 0.32, spacing 0.3, the K line read without the sign choice returned I, valid, not INVALID.
+6. RC: the failing input was off by up to 93 percent (the K line at δ = 0.32, spacing 0.3: 0.6 against 0.311), more than the plan's "up to 60 percent"; one checked case (I, δ = 0.32, spacing 0.25: 0.5 against 0.4995) did not fail.
+7. The plan names no failing input for H10 (7); none was run, so that control was not shown able to fail.
+8. H10 (7) was not met at try 1: "within 0.5 of the box's faces" had been coded as strict, and at δ = 0.5, $s$ = 9.5, the whole's circle lay exactly 0.5 from the faces. The comparison was made inclusive (no threshold or input changed) and all controls ran again; try 2 met them all.
+9. The reads in a plane repeat the grid plane along $x$, so that no value is interpolated between planes (S.3, the planes); the class reader of part E is used unchanged.
+10. S.8 says the stage uses at most four slots. All twelve rows were queued after the controls, and the shared launcher lent idle slots to the stage: up to eight of its rows ran at once, inside the shared ceiling of twelve. No computation depends on the slot count.
+11. RES with a twin that ended LOOSE. A stricter reading was first applied: that a read on a row not CONVERGED does not decide RES. It was coded in the first version of `m5_63_s_report.py`, written before R-J32-030 ended; it was first applied, and logged as a deviation, after R-J32-030 had ended LOOSE and been read, and the report script was edited again after that end (the reason at a spacing, the plot limits). It gave RES not met at δ = 0.32, UNRESOLVED among the reasons of the four rows T there, and EX11 contradicted. S.3 says RES "is met if $r_c \ge h$ on both", and S.4 bars a row that is not CONVERGED from a word and from the energy comparison only; after the audit the letter was applied: RES is met at both spacings of δ = 0.32, with the LOOSE ends of the twins stated beside it (R-J32-030 above the gate by $4.2 \times 10^{-10}$), the rows T there read no label (LOOSE), and EX11 is borne out. No word of a row, a spacing or a δ changes by this.
+12. No row was rerun: the seven LOOSE ends are stops of the optimizer's own test, not faults of the code.
+13. The reason given at a spacing: S.7 gives "no label (TILT-DEPENDENT)" for every case other than the two words; where a size reads no label for its own end word, the record states that reason (LOOSE) and names TILT-DEPENDENT beside it at δ = 0.5, spacing 0.375. A reading; no word depends on it.
+14. 2026-11-30: the findings were corrected after an independent audit and a numbers check of 2026-11-30, in the lead blockquote, S.10 (H1, H9, H10 (7)), S.11 (the stored messages, the twins' history of the symmetry defect and the step of the optimizer), S.12, S.13 (the rows T at δ = 0.32, the reason at a spacing, the read for stage X), S.14 (print (j) by class, the energies), S.15 (EX11), S.16 (items 11, 13, 14) and S.17; the summary JSON was regenerated (RES by S.3, the read for stage X, the print `step_symmetry_on_the_seed`).
+
+### S.17 What this does not show
+
+The limits of S.1 stand. The action is that of S.2 with toy parameters on half-width 12 with the faces held, so a word holds on this lattice action and not in a continuum limit. The faces are held at the untilted analytic line, so a piece that leaves is a bowed piece between held ends, read here in five planes within $\lvert x \rvert \le 2$. One tilt form at two sizes was run, and the seeded tilt is not the only thing that breaks the symmetry: the optimizer's step in the six stored components does too, so the untilted twins left the symmetric state (defect up to 0.084 and 0.102) and returned to it (S.11); the twin is a symmetric end that recovered from a perturbation of order 0.1, not a relaxation protected by the symmetry. A relaxation by L-BFGS-B ends at a gradient gate, and seven of the twelve ends stopped above it, by the optimizer's relative-reduction test: those ends give no word, and what is printed of them is not a word. The one word given at a spacing, PIECE LEFT, I at δ = 0.5 and spacing 0.5, rests on two sizes that reached the same end ($U$ equal to $2 \times 10^{-11}$): the two seeds relaxed to one state, which does not show that this state is the only one a tilt reaches. A piece is read only inside the window of S.3 (k). The run reads no dynamics, no crossing and no free line. Not computed: tilts of other forms or sizes; faces other than held; δ other than 0.32 and 0.5; a piece outside the window of (k); any dynamics.
+
+### S.18 Equation-to-code map (new code)
+
+| Term | Function | File |
+| --- | --- | --- |
+| The static action $U$ and its gradient | `Model.evaluate`, `kernel` (unchanged) | [`m5_42_eq42.py`](../scripts/m5_42_eq42.py) |
+| The analytic line of class $a$ with core blend $r_s$ | `line_x` (on part E's `line_M`) | [`m5_63_s_seeds.py`](../scripts/m5_63_s_seeds.py) |
+| Two lines with disjoint supports, one blend each | `two_lines_x`, `k_and_i` | [`m5_63_s_seeds.py`](../scripts/m5_63_s_seeds.py) |
+| The tilted seed $M_T = R_t M_R R_t^{\mathsf T}$, $R_t = e^{\varepsilon b G_1}$, the held shell | `tilt_angle`, `tilted_M`, `row_seed` | [`m5_63_s_seeds.py`](../scripts/m5_63_s_seeds.py) |
+| The fields of H9 and of H10 (3), (4), (5) | `h9_M`, `h9_crossing_radius`, `tube_M`, `h9_turned_M` | [`m5_63_s_seeds.py`](../scripts/m5_63_s_seeds.py) |
+| The relaxation, the gate, the end words | `run_row`, `end_word` | [`m5_63_s_run.py`](../scripts/m5_63_s_run.py) |
+| The energy per length (trapezoid over $\lvert x \rvert \le 6$) | `energy_line` (density by part E's `udens`) | [`m5_63_s_run.py`](../scripts/m5_63_s_run.py) |
+| The class reader (a) | `holonomy` (unchanged), called by `hol_plane` | [`m5_62_e_reads.py`](../scripts/m5_62_e_reads.py), [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| Core nodes, K kind, clusters, weighted centroids | `node_gaps`, `clusters` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| Print (j) | `reader_j` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| Reader (k): the core cluster, candidates, pieces, the whole | `reader_k`, `read_planes` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| $e_{\mathrm{sym}} = \max_n \lVert F M(R x_n) F^{\mathsf T} - M(x_n) \rVert_F$ | `esym`, `frame_F` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| Reader (l), $r_c$, the band, RES | `gap_profile`, `reader_l`, `res_met` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+| The words of S.7 | `word_T` (a row), `combine` and `main` (a spacing, a δ, the read for stage X) | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py), [`m5_63_s_report.py`](../scripts/m5_63_s_report.py) |
+| The controls of S.5 | `c_h1`, `c_h5`, `c_h8`, `c_h9`, `c_h10`, `c_h10w`, `c_rc` | [`m5_63_s_reads.py`](../scripts/m5_63_s_reads.py) |
+
+### S.19 The local arrays and their regeneration
+
+The end fields and checkpoints stay local under `checkpoints/m5_63/s/` (not tracked); the stored ends of part E at δ = 0.5 are those of [M5.62](m5_62_task_details.md), E.24. Every command runs from the repository root with `R = openwave/xperiments/m5_liquid_crystal/research`, one thread per process.
+
+| Array | Command |
+| --- | --- |
+| `checkpoints/m5_63/s/rows/<row>/end.npz` (the end field and its axis) and `<row>.end.json`, for each of the twelve rows of S.6 | `python -I R/scripts/m5_63_s_run.py --row <row> --deadline <epoch>` |
+| the control record `checkpoints/m5_63/s/controls/selftest_try2.json` | `python -I R/scripts/m5_63_s_reads.py --selftest --out <file>` |
+| the reads `checkpoints/m5_63/s/reads/<row>.json`, the summary and the plots | `python -I R/scripts/m5_63_s_report.py` (it reuses the reads already written) |
