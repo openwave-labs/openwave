@@ -1,0 +1,7023 @@
+{
+ "task": "M5.62 part D (plan: M5.60)",
+ "controls": {
+  "C0": {
+   "file": "control_C0_try1.json",
+   "tries": 1,
+   "passed": true,
+   "chains": {
+    "t1_gtol": {
+     "want": "CONVERGED (a)",
+     "got": "CONVERGED (a)",
+     "passed": true,
+     "iterations": 463,
+     "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+     "restarts": [],
+     "gate": 7.9595987994464e-07,
+     "second_step": true,
+     "k5_queued": false
+    },
+    "t2_relred_new": {
+     "want": "CONVERGED (c)",
+     "got": "CONVERGED (c)",
+     "passed": true,
+     "iterations": 1363,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "restarts": [
+      463,
+      763,
+      1063
+     ],
+     "gate": 3.252668773737875e-07,
+     "second_step": true,
+     "k5_queued": false
+    },
+    "t3_relred_old": {
+     "want": "CONVERGED (c)",
+     "got": "CONVERGED (c)",
+     "passed": true,
+     "iterations": 1363,
+     "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+     "restarts": [
+      463,
+      763,
+      1063
+     ],
+     "gate": 3.252668773737875e-07,
+     "second_step": true,
+     "k5_queued": false
+    },
+    "t4_abn_step": {
+     "want": "CONVERGED (d)",
+     "got": "CONVERGED (d)",
+     "passed": true,
+     "iterations": 1363,
+     "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+     "restarts": [
+      463,
+      763,
+      1063
+     ],
+     "gate": 3.252668773737875e-07,
+     "second_step": true,
+     "k5_queued": true,
+     "k5": {
+      "end_state": "CONVERGED",
+      "iterations": 116,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "passed": true,
+      "k5_of_k5_queued": false
+     }
+    },
+    "t5_abn_nostep": {
+     "want": "STALLED (K5 not met (stalled))",
+     "got": "STALLED (K5 not met (stalled))",
+     "passed": true,
+     "iterations": 1363,
+     "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+     "restarts": [
+      463,
+      1363
+     ],
+     "gate": 3.252668773737875e-07,
+     "second_step": true,
+     "k5_queued": true,
+     "k5": {
+      "end_state": "STALLED",
+      "iterations": 116,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "passed": false,
+      "k5_of_k5_queued": false
+     }
+    },
+    "t6_abn_unconverged": {
+     "want": "STALLED",
+     "got": "STALLED",
+     "passed": true,
+     "iterations": 5,
+     "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+     "restarts": [
+      5
+     ],
+     "gate": 0.3182358438438162,
+     "second_step": null,
+     "k5_queued": false
+    },
+    "t7_cap": {
+     "want": "CAPPED",
+     "got": "CAPPED",
+     "passed": true,
+     "iterations": 30,
+     "message": "CUT BY THE ITERATION CAP (the callback count)",
+     "restarts": [],
+     "gate": 0.008907748041265168,
+     "second_step": null,
+     "k5_queued": false
+    }
+   },
+   "failing_input": {
+    "input": "a classifier that knows one spelling of the relative-reduction message, on t3's script",
+    "got": "STALLED",
+    "want_of_the_true_classifier": "CONVERGED (c)",
+    "fails_as_planned": true
+   },
+   "mock_queue": {
+    "first_tick_queued": 22,
+    "relaunched_once": [
+     "200_r012_C7H1d2_x2"
+    ],
+    "after_second_death": "DIED",
+    "dependent_of_a_not_run_queued": true,
+    "dependent_build": "not run: no source (row 14)",
+    "end": "PART_END",
+    "end_file": true,
+    "passed": true
+   }
+  },
+  "C1": {
+   "file": "control_C1_try2.json",
+   "tries": 2,
+   "passed": true,
+   "rows": [
+    {
+     "input": "seed d0 = 9 on P",
+     "Dp": 4.500108285398615,
+     "Dm": 4.500108285398616,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 15 on P",
+     "Dp": 7.500036427736988,
+     "Dm": 7.500036427736986,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 21 on P",
+     "Dp": 10.499964547237958,
+     "Dm": 10.499964547237962,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 9 on P375",
+     "Dp": 4.500157904200073,
+     "Dm": 4.500157904200074,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 15 on P375",
+     "Dp": 7.500053136499119,
+     "Dm": 7.500053136499122,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 21 on P375",
+     "Dp": 10.499948655003303,
+     "Dm": 10.4999486550033,
+     "passed": true
+    },
+    {
+     "input": "row 30",
+     "Dp": 12.766926892687742,
+     "Dm": 12.7669395691378,
+     "D": 25.533866461825543,
+     "s": 25.525370989099184,
+     "W_per_half": [
+      40.46817750853703,
+      40.46822412171367
+     ],
+     "passed": true
+    },
+    {
+     "input": "row 30 moved by 2 cells along x",
+     "dDp": 0.9999994289581959,
+     "dDm": -0.9999994122851597,
+     "passed": true
+    },
+    {
+     "input": "row 30 moved by 4 cells along y",
+     "dDp": -4.709209022735195e-09,
+     "dDm": -4.7095944921693444e-09,
+     "passed": true
+    }
+   ],
+   "failing_inputs": [
+    {
+     "input": "the weight not normalized, sum |x| w on the + half",
+     "value": 516.6542637318026,
+     "fails_as_planned": true
+    },
+    {
+     "input": "g0 = 0.3: the share clause",
+     "share": 0.9286158353840337,
+     "fails_as_planned": true
+    }
+   ]
+  },
+  "C2": {
+   "file": "control_C2_try2.json",
+   "tries": 2,
+   "passed": true,
+   "worst_error": 3.8127181689606715e-09,
+   "largest_analytic_entry": 0.053202201647179544,
+   "failing_input": {
+    "input": "the derivative of the normalization left out",
+    "worst_error": 2.544624155884452,
+    "fails_as_planned": true
+   }
+  },
+  "C3": {
+   "file": "control_C3_try2.json",
+   "tries": 2,
+   "passed": true,
+   "worst_step_error": 8.283832807674807e-06,
+   "total_change": 0.4999997157817404,
+   "failing_input": {
+    "input": "D_+ on the same path, its steps against the steps with the lift held fixed",
+    "worst_step_error": 0.11889509253434127,
+    "total_change": 0.4937507199428701,
+    "fails_as_planned": true
+   }
+  },
+  "C4": {
+   "file": "control_C4_try2.json",
+   "tries": 2,
+   "passed": true,
+   "rows": [
+    {
+     "input": "seed d0 = 9 on P",
+     "D": 9.08054887321531,
+     "Qp": 0.9991639881407272,
+     "Qm": 0.9991639881407272,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 15 on P",
+     "D": 15.036146034824345,
+     "Qp": 0.9991609895287774,
+     "Qm": 0.9991609895287773,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 21 on P",
+     "D": 21.006609067038806,
+     "Qp": 0.9989461152457655,
+     "Qm": 0.9989461152457655,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 9 on P375",
+     "D": 9.049099521540274,
+     "Qp": 0.9995479582194298,
+     "Qm": 0.9995479582194298,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 15 on P375",
+     "D": 15.022646602179917,
+     "Qp": 0.9995347364836774,
+     "Qm": 0.9995347364836775,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "seed d0 = 21 on P375",
+     "D": 21.00550588896361,
+     "Qp": 0.9994147780399969,
+     "Qm": 0.9994147780399968,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "row 30",
+     "D": 25.48209189651075,
+     "Qp": 0.9992154543963732,
+     "Qm": 0.9992154439113088,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "row 31",
+     "D": 25.482092229574786,
+     "Qp": 0.9992154401615557,
+     "Qm": 0.9992154544002874,
+     "in_regime": true,
+     "passed": true
+    },
+    {
+     "input": "row 33, d_c = 0.0",
+     "D": 7.694601266177134,
+     "Qp": 0.9652748178225815,
+     "Qm": 0.9698325851775701,
+     "in_regime": false,
+     "passed": true
+    },
+    {
+     "input": "row 33, d_c = 2.0",
+     "D": 7.681387374149082,
+     "Qp": 0.9654483295444368,
+     "Qm": 0.9695096033229993,
+     "in_regime": false,
+     "passed": true
+    },
+    {
+     "input": "row 33, d_c = 7.7",
+     "D": 7.6903806181246175,
+     "Qp": 0.9622471088277689,
+     "Qm": 0.9663071043638558,
+     "in_regime": false,
+     "passed": true
+    },
+    {
+     "input": "row 33, d_c = 12.0",
+     "D": 7.69283195279103,
+     "Qp": 0.9621890550720075,
+     "Qm": 0.9662490545164522,
+     "in_regime": false,
+     "passed": true
+    }
+   ],
+   "failing_inputs": [
+    {
+     "input": "the lift radial about each center, no half-turn for the - half",
+     "Qm": -0.4886468594824001,
+     "flips": 4319,
+     "fails_as_planned": true
+    }
+   ]
+  },
+  "C5": {
+   "file": "control_C5_try2.json",
+   "tries": 2,
+   "passed": true,
+   "C6": {
+    "passed": true,
+    "read": {
+     "word": "TWO RINGS",
+     "components": 2,
+     "RL": [
+      2.7459412759272284,
+      2.7459412759272293
+     ],
+     "circle_distance": 8.508117448145546
+    },
+    "failing_inputs": [
+     {
+      "input": "one ring",
+      "components": 1,
+      "word": "ONE OBJECT",
+      "fails_as_planned": true
+     },
+     {
+      "input": "two coaxial rings at (0, 0, +-1.25)",
+      "components": 2,
+      "sizes": [
+       136,
+       136
+      ],
+      "circle_distance": 2.500000000000436,
+      "word": "neither",
+      "fails_as_planned": true
+     }
+    ]
+   },
+   "C17_pair": {
+    "components": 2,
+    "sizes": [
+     132,
+     132
+    ]
+   }
+  },
+  "C6": {
+   "file": "control_C6_try2.json",
+   "tries": 2,
+   "passed": true,
+   "a_ring": [
+    {
+     "grid": "H1",
+     "passed": true,
+     "worst_fit_err": 0.003736833367883219,
+     "worst_transverse": 5.409157256273949e-15,
+     "worst_D1_err_at_half_cells": 0.00017781053970999938,
+     "gains": [
+      1.000235350145163,
+      0.99998154634544,
+      1.0004946459405872,
+      0.9997274331378514
+     ],
+     "slopes": {
+      "min": 0.12487908565783368,
+      "max": 2.4110991241120505
+     },
+     "fitted_steps": {
+      "min": 0.060169754469358905,
+      "max": 0.06578207289176707
+     }
+    },
+    {
+     "grid": "H2",
+     "passed": true,
+     "worst_fit_err": 0.0016064748054041011,
+     "worst_transverse": 1.0807405678609059e-12,
+     "worst_D1_err_at_half_cells": 5.977781382937586e-05,
+     "gains": [
+      1.0000988087597535,
+      1.00005962499732,
+      1.0001392296386968,
+      1.0000211847594287
+     ],
+     "slopes": {
+      "min": 0.5023254832345359,
+      "max": 1.5798850667673225
+     },
+     "fitted_steps": {
+      "min": 0.04587224952761204,
+      "max": 0.04828369500553988
+     }
+    }
+   ],
+   "a_pair": {
+    "passed": true,
+    "worst_err": 0.007473666733865514,
+    "fitted_steps": {
+     "min": 0.12033950894109324,
+     "max": 0.1315641457833614
+    }
+   },
+   "b": [
+    {
+     "grid": "H1",
+     "passed": true,
+     "worst_D1_err": 0.04689530321802182,
+     "normal_deg": [
+      35.99003431787056,
+      36.024974122363574
+     ]
+    },
+    {
+     "grid": "H2",
+     "passed": true,
+     "worst_D1_err": 0.004303281467158415,
+     "normal_deg": [
+      35.99511996545505,
+      35.99601577388759
+     ]
+    }
+   ],
+   "c": {
+    "passed": true,
+    "rows": [
+     {
+      "node": [
+       7.0,
+       0,
+       0
+      ],
+      "D1": 0.24339892111143668,
+      "dD1": 0.24339892111143668,
+      "fit_c": [
+       1.1107228702890347e-13,
+       -1.0079045027713475e-16,
+       -5.336836836355271e-16
+      ],
+      "gain": 0.0
+     },
+     {
+      "node": [
+       8.0,
+       0,
+       0
+      ],
+      "D1": 0.2781685224349859,
+      "dD1": 0.2781685224349859,
+      "fit_c": [
+       1.1107228702890347e-13,
+       -1.0079045027713475e-16,
+       -5.336836836355271e-16
+      ],
+      "gain": 0.0
+     },
+     {
+      "node": [
+       9.0,
+       0,
+       0
+      ],
+      "D1": 0.3129367612817964,
+      "dD1": 0.3129367612817964,
+      "fit_c": [
+       1.1107228702890347e-13,
+       -1.0079045027713475e-16,
+       -5.336836836355271e-16
+      ],
+      "gain": 0.0
+     }
+    ]
+   },
+   "failing_inputs": [
+    {
+     "input": "(b) at g0 = 0.1",
+     "grid": "H1",
+     "worst_D1_err": 0.07489142937815596,
+     "fails_as_planned": true
+    },
+    {
+     "input": "(b) at g0 = 0.1",
+     "grid": "H2",
+     "worst_D1_err": 0.11465218089381274,
+     "fails_as_planned": true
+    },
+    {
+     "input": "(c) itself, a reader that returned the moment's motion as the line's would read gain 1",
+     "gains": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "fails_as_planned": true
+    }
+   ]
+  }
+ },
+ "decisions": {
+  "R50": {
+   "name": "r002_B05h",
+   "source": "row:2",
+   "row": 2,
+   "end_word": "CONVERGED",
+   "rule": "a",
+   "k5": "met",
+   "eligible": true,
+   "U": 39.89868025029465,
+   "word": "TWO RINGS",
+   "Dprime": 25.533866203417503,
+   "s": 25.525370816610312,
+   "s_x": 25.525370809235497,
+   "theta": [
+    0.001338535747072145,
+    0.0013431607054244393
+   ],
+   "RL": [
+    2.959936736147492,
+    2.959936896884599
+   ],
+   "c": [
+    [
+     12.762680989766789,
+     0.00029602060449482575,
+     -1.0564960086158802e-05
+    ],
+    [
+     -12.762689819468708,
+     -0.0003169870746321991,
+     1.6108937696114883e-05
+    ]
+   ],
+   "nu": [
+    [
+     0.9999999997271118,
+     2.3297372100518313e-05,
+     1.734589742732614e-06
+    ],
+    [
+     0.9999999997252228,
+     2.3366154032498873e-05,
+     -1.8913865019108978e-06
+    ]
+   ],
+   "branch": "COAXIAL",
+   "candidates": [
+    {
+     "name": "m5_56:30",
+     "source": "m5_56:30",
+     "U": 39.89868025031762,
+     "word": "TWO RINGS",
+     "Dprime": 25.533866461825543,
+     "s": 25.525370989099184,
+     "s_x": 25.52537098265742,
+     "theta": [
+      0.0011877961503041817,
+      0.0009316822273893157
+     ],
+     "RL": [
+      2.959936787713834,
+      2.9599368392108274
+     ],
+     "c": [
+      [
+       12.7626808368507,
+       0.000292492703444359,
+       1.990579658180071e-05
+      ],
+      [
+       -12.762690145806719,
+       -0.0002809507274320623,
+       2.4317412981846577e-05
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999997851138,
+       2.0439201074918396e-05,
+       3.465760768240424e-06
+      ],
+      [
+       0.9999999998677912,
+       1.4158607155214128e-05,
+       -7.996961488821313e-06
+      ]
+     ],
+     "eligible": true,
+     "on_record": true
+    },
+    {
+     "name": "r001_B05t",
+     "source": "row:1",
+     "row": 1,
+     "end_word": "CONVERGED",
+     "rule": "a",
+     "k5": "met",
+     "eligible": true,
+     "U": 39.89868025120953,
+     "word": "TWO RINGS",
+     "Dprime": 25.533847240734204,
+     "s": 25.525356886626835,
+     "s_x": 25.525356878452527,
+     "theta": [
+      0.0014122905230946438,
+      0.001412269103421687
+     ],
+     "RL": [
+      2.9599367683967706,
+      2.9599367687617875
+     ],
+     "c": [
+      [
+       12.762678439122322,
+       0.0003229951724718992,
+       3.922571704441145e-05
+      ],
+      [
+       -12.762678439330205,
+       -0.00032299571432238474,
+       3.922277408607688e-05
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999996962105,
+       2.221968821368754e-05,
+       1.0670733863601298e-05
+      ],
+      [
+       0.9999999996962197,
+       2.2219110130332017e-05,
+       -1.0671080231304261e-05
+      ]
+     ]
+    },
+    {
+     "name": "r002_B05h",
+     "source": "row:2",
+     "row": 2,
+     "end_word": "CONVERGED",
+     "rule": "a",
+     "k5": "met",
+     "eligible": true,
+     "U": 39.89868025029465,
+     "word": "TWO RINGS",
+     "Dprime": 25.533866203417503,
+     "s": 25.525370816610312,
+     "s_x": 25.525370809235497,
+     "theta": [
+      0.001338535747072145,
+      0.0013431607054244393
+     ],
+     "RL": [
+      2.959936736147492,
+      2.959936896884599
+     ],
+     "c": [
+      [
+       12.762680989766789,
+       0.00029602060449482575,
+       -1.0564960086158802e-05
+      ],
+      [
+       -12.762689819468708,
+       -0.0003169870746321991,
+       1.6108937696114883e-05
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999997271118,
+       2.3297372100518313e-05,
+       1.734589742732614e-06
+      ],
+      [
+       0.9999999997252228,
+       2.3366154032498873e-05,
+       -1.8913865019108978e-06
+      ]
+     ]
+    }
+   ],
+   "one_state_with": [
+    "m5_56:30",
+    "r001_B05t"
+   ],
+   "lower_end_not_converged": false
+  },
+  "C7_0.5": "not met",
+  "gate_0.5": false,
+  "C7_0.375": "no label (FELL)",
+  "gate_0.375": false,
+  "R375": {
+   "name": "m5_57:r06_F375",
+   "source": "m5_57:r06_F375",
+   "U": 39.96319998567791,
+   "word": "TWO RINGS",
+   "Dprime": 24.838242255390476,
+   "s": 24.806754973390003,
+   "s_x": 24.788143361529862,
+   "theta": [
+    36.41443956027034,
+    36.41436354035834
+   ],
+   "RL": [
+    3.0451021584889784,
+    3.0451021910136102
+   ],
+   "c": [
+    [
+     12.394070923314892,
+     0.4803742560933915,
+     0.18224306148651728
+    ],
+    [
+     -12.394072438214968,
+     -0.4803759705795486,
+     0.18224379699037221
+    ]
+   ],
+   "nu": [
+    [
+     0.8047442196335058,
+     0.4047856478476946,
+     0.4342065410181909
+    ],
+    [
+     0.8047450072487606,
+     0.404784361352938,
+     -0.4342062805997702
+    ]
+   ],
+   "eligible": true,
+   "on_record": true,
+   "branch": "TURNED",
+   "candidates": [
+    {
+     "name": "m5_57:r06_F375",
+     "source": "m5_57:r06_F375",
+     "U": 39.96319998567791,
+     "word": "TWO RINGS",
+     "Dprime": 24.838242255390476,
+     "s": 24.806754973390003,
+     "s_x": 24.788143361529862,
+     "theta": [
+      36.41443956027034,
+      36.41436354035834
+     ],
+     "RL": [
+      3.0451021584889784,
+      3.0451021910136102
+     ],
+     "c": [
+      [
+       12.394070923314892,
+       0.4803742560933915,
+       0.18224306148651728
+      ],
+      [
+       -12.394072438214968,
+       -0.4803759705795486,
+       0.18224379699037221
+      ]
+     ],
+     "nu": [
+      [
+       0.8047442196335058,
+       0.4047856478476946,
+       0.4342065410181909
+      ],
+      [
+       0.8047450072487606,
+       0.404784361352938,
+       -0.4342062805997702
+      ]
+     ],
+     "eligible": true,
+     "on_record": true
+    },
+    {
+     "name": "r003_B375c",
+     "source": "row:3",
+     "row": 3,
+     "end_word": "STALLED",
+     "rule": null,
+     "k5": "met",
+     "eligible": false,
+     "U": 39.9631999867396,
+     "word": "TWO RINGS",
+     "Dprime": 24.838281792715698,
+     "s": 24.806787227450876,
+     "s_x": 24.788184870952875,
+     "theta": [
+      36.41347149313026,
+      36.4134247957814
+     ],
+     "RL": [
+      3.0451026464933064,
+      3.04510272219442
+     ],
+     "c": [
+      [
+       12.394092556981054,
+       0.4802528169184439,
+       0.18225152687911
+      ],
+      [
+       -12.39409231397182,
+       -0.4802592087615285,
+       0.18225416959446072
+      ]
+     ],
+     "nu": [
+      [
+       0.8047542493267883,
+       0.40476987535134473,
+       0.4342026556788139
+      ],
+      [
+       0.8047547331304874,
+       0.4047684668756474,
+       -0.43420307199191494
+      ]
+     ]
+    },
+    {
+     "name": "r004_B375h",
+     "source": "row:4",
+     "row": 4,
+     "end_word": "CONVERGED",
+     "rule": "a",
+     "k5": "not met (stalled)",
+     "eligible": false,
+     "U": 39.963199988578545,
+     "word": "TWO RINGS",
+     "Dprime": 24.838307913602186,
+     "s": 24.806802570521697,
+     "s_x": 24.788208357121594,
+     "theta": [
+      36.41242166481925,
+      36.41325018595183
+     ],
+     "RL": [
+      3.0451005574388166,
+      3.0451012154227914
+     ],
+     "c": [
+      [
+       12.394107188825535,
+       0.4801746305476806,
+       0.18225811683972803
+      ],
+      [
+       -12.394101168296059,
+       -0.4801275168168233,
+       0.18220775586712212
+      ]
+     ],
+     "nu": [
+      [
+       0.8047651258498668,
+       0.40475863797163014,
+       0.43419297230977744
+      ],
+      [
+       0.8047565421552467,
+       0.40476353975161233,
+       -0.4342043122149705
+      ]
+     ]
+    }
+   ],
+   "one_state_with": [],
+   "lower_end_not_converged": false
+  },
+  "C8_0.5": "not met",
+  "C8_0.375": "not met"
+ },
+ "starts": {},
+ "rows": {
+  "1": {
+   "row": 1,
+   "k5": false,
+   "name": "r001_B05t",
+   "grid": "P",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 7151,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.084415903010899e-07,
+   "gate_threshold": 0.001,
+   "torque": 1.9717592371010227e-07,
+   "U": 39.89868025120953,
+   "Dprime": 25.533847240734204,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62401,
+   "start": "M5.57 r06_F375 interpolated (order 3), faces reset",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.9368019127673506e-10,
+    "dDprime": 1.6784177788053967e-05,
+    "ds_or_dRL": 1.2540575628605666e-05,
+    "mu_free": {
+     "mu": 0.0002580555259841133,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.999998896153903,
+   "k5_state": "met",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 25.525356886626835,
+   "s_x": 25.525356878452527,
+   "theta": [
+    0.0014122905230946438,
+    0.001412269103421687
+   ],
+   "RL": [
+    2.9599367683967706,
+    2.9599367687617875
+   ],
+   "centers": [
+    [
+     12.762678439122322,
+     0.0003229951724718992,
+     3.922571704441145e-05
+    ],
+    [
+     -12.762678439330205,
+     -0.00032299571432238474,
+     3.922277408607688e-05
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999996962105,
+     2.221968821368754e-05,
+     1.0670733863601298e-05
+    ],
+    [
+     0.9999999996962197,
+     2.2219110130332017e-05,
+     -1.0671080231304261e-05
+    ]
+   ],
+   "offset": -4.3718806352899264e-10,
+   "D": 25.482088511794608,
+   "D_in_regime": true
+  },
+  "k5_1": {
+   "row": 1,
+   "k5": {
+    "values": {
+     "dU_rel": 1.3448020474982059e-11,
+     "dDprime": 8.350927696909594e-06,
+     "ds_or_dRL": 6.137754763102521e-06,
+     "mu_free": {
+      "mu": 2.7025892643603927e-05,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true,
+     "own_relaxation_converged": true
+    },
+    "passed": true
+   },
+   "name": "k5_r001_B05t",
+   "grid": "P",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 470,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.296271765794282e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.383334851231527e-07,
+   "U": 39.89868025067297,
+   "Dprime": 25.5338555916619,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62701,
+   "start": "K5 of row 1: its end with noise",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 4.0544456680891017e-11,
+    "dDprime": 4.132944322776666e-06,
+    "ds_or_dRL": 3.045347437335977e-06,
+    "mu_free": {
+     "mu": 2.4617610062302438e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988961538272,
+   "pair_word": "TWO RINGS",
+   "s": 25.525363024381598,
+   "s_x": 25.525363016655348,
+   "theta": [
+    0.0012857493794104903,
+    0.001224680785766076
+   ],
+   "RL": [
+    2.9599368356844518,
+    2.95993681374177
+   ],
+   "centers": [
+    [
+     12.762682101167242,
+     0.0003153124907073931,
+     3.87288719751075e-05
+    ],
+    [
+     -12.762680915488104,
+     -0.00031272402756006454,
+     3.7898178080482484e-05
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999997482106,
+     2.0980409859734685e-05,
+     7.962495454736932e-06
+    ],
+    [
+     0.9999999997715608,
+     1.952224750886535e-05,
+     -8.70403893077205e-06
+    ]
+   ],
+   "offset": 1.6107018616651203e-06,
+   "D": 25.48208994495084,
+   "D_in_regime": true
+  },
+  "2": {
+   "row": 2,
+   "k5": false,
+   "name": "r002_B05h",
+   "grid": "P",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 6759,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.53268105779803e-07,
+   "gate_threshold": 0.001,
+   "torque": 6.611161488030275e-07,
+   "U": 39.89868025029465,
+   "Dprime": 25.533866203417503,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62402,
+   "start": "hybrid: ('start', 1) at x > 0, ('s56', 30) at x <= 0, faces reset",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.545109678564472e-10,
+    "dDprime": 1.4041932715258554e-05,
+    "ds_or_dRL": 1.0144739174933193e-05,
+    "mu_free": {
+     "mu": 0.00025237269970005983,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988961543433,
+   "k5_state": "met",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 25.525370816610312,
+   "s_x": 25.525370809235497,
+   "theta": [
+    0.001338535747072145,
+    0.0013431607054244393
+   ],
+   "RL": [
+    2.959936736147492,
+    2.959936896884599
+   ],
+   "centers": [
+    [
+     12.762680989766789,
+     0.00029602060449482575,
+     -1.0564960086158802e-05
+    ],
+    [
+     -12.762689819468708,
+     -0.0003169870746321991,
+     1.6108937696114883e-05
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999997271118,
+     2.3297372100518313e-05,
+     1.734589742732614e-06
+    ],
+    [
+     0.9999999997252228,
+     2.3366154032498873e-05,
+     -1.8913865019108978e-06
+    ]
+   ],
+   "offset": -1.1994746593302352e-05,
+   "D": 25.482091870076857,
+   "D_in_regime": true
+  },
+  "k5_2": {
+   "row": 2,
+   "k5": {
+    "values": {
+     "dU_rel": 1.5281109710940655e-12,
+     "dDprime": 2.549963014075729e-07,
+     "ds_or_dRL": 1.893748731163214e-07,
+     "mu_free": {
+      "mu": 2.008859165840715e-05,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true,
+     "own_relaxation_converged": true
+    },
+    "passed": true
+   },
+   "name": "k5_r002_B05h",
+   "grid": "P",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 419,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.332785262748442e-07,
+   "gate_threshold": 0.001,
+   "torque": 1.2471824803356928e-07,
+   "U": 39.89868025023368,
+   "Dprime": 25.5338659484212,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62702,
+   "start": "K5 of row 2: its end with noise",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.3132385723888547e-11,
+    "dDprime": 4.399082058625936e-07,
+    "ds_or_dRL": 3.2441403874372554e-07,
+    "mu_free": {
+     "mu": 1.8223295589235233e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988961540496,
+   "pair_word": "TWO RINGS",
+   "s": 25.52537062723544,
+   "s_x": 25.525370620348113,
+   "theta": [
+    0.0013057702459467616,
+    0.0012399650686641713
+   ],
+   "RL": [
+    2.959936752396254,
+    2.9599369024183066
+   ],
+   "centers": [
+    [
+     12.762680367676454,
+     0.0002888028413430383,
+     -1.1728014098360485e-05
+    ],
+    [
+     -12.762690252671657,
+     -0.00030355836436274467,
+     1.4942857159284764e-05
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999997403082,
+     2.278578295556913e-05,
+     4.378697381499813e-07
+    ],
+    [
+     0.9999999997658233,
+     2.163543954073781e-05,
+     -5.110972155319874e-07
+    ]
+   ],
+   "offset": -1.3430138851688866e-05,
+   "D": 25.482091816559,
+   "D_in_regime": true
+  },
+  "3": {
+   "row": 3,
+   "k5": false,
+   "name": "r003_B375c",
+   "grid": "P375",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "STALLED",
+   "reason": null,
+   "word": "STALLED",
+   "rule": null,
+   "iterations": 17120,
+   "message": "ABNORMAL: ",
+   "restarts": [
+    17079,
+    17120
+   ],
+   "gate": 1.1791779431212666e-05,
+   "gate_threshold": 0.001,
+   "torque": 4.885623004830852e-06,
+   "U": 39.9631999867396,
+   "Dprime": 24.838281792715698,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": null,
+   "start": "M5.56 row 30 interpolated (order 3), faces reset",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.690684259259001e-10,
+    "dDprime": 2.2399110751081253e-05,
+    "ds_or_dRL": 7.776039115725553e-06,
+    "mu_free": {
+     "mu": 0.0001159825150989606,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988773870612,
+   "k5_state": "met",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 24.806787227450876,
+   "s_x": 24.788184870952875,
+   "theta": [
+    36.41347149313026,
+    36.4134247957814
+   ],
+   "RL": [
+    3.0451026464933064,
+    3.04510272219442
+   ],
+   "centers": [
+    [
+     12.394092556981054,
+     0.4802528169184439,
+     0.18225152687911
+    ],
+    [
+     -12.39409231397182,
+     -0.4802592087615285,
+     0.18225416959446072
+    ]
+   ],
+   "normals": [
+    [
+     0.8047542493267883,
+     0.40476987535134473,
+     0.4342026556788139
+    ],
+    [
+     0.8047547331304874,
+     0.4047684668756474,
+     -0.43420307199191494
+    ]
+   ],
+   "offset": 3.9842293908520787e-07,
+   "D": 24.816543226798025,
+   "D_in_regime": true
+  },
+  "k5_3": {
+   "row": 3,
+   "k5": {
+    "values": {
+     "dU_rel": 7.961187264982073e-12,
+     "dDprime": 4.543087133157542e-06,
+     "ds_or_dRL": 4.760648074864093e-06,
+     "mu_free": {
+      "mu": 1.730615021439732e-05,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true,
+     "own_relaxation_converged": true
+    },
+    "passed": true
+   },
+   "name": "k5_r003_B375c",
+   "grid": "P375",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 477,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 1.5494690374219367e-06,
+   "gate_threshold": 0.001,
+   "torque": 7.550846894826245e-07,
+   "U": 39.963199987057756,
+   "Dprime": 24.83828633580283,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62703,
+   "start": "K5 of row 3: its end with noise",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.2858958342576443e-10,
+    "dDprime": 8.670136004695905e-07,
+    "ds_or_dRL": 4.957032615493517e-07,
+    "mu_free": {
+     "mu": 2.7235849864087405e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988773877351,
+   "pair_word": "TWO RINGS",
+   "s": 24.80679198809895,
+   "s_x": 24.788189066534898,
+   "theta": [
+    36.413507938258505,
+    36.41350494371284
+   ],
+   "RL": [
+    3.0451024285854147,
+    3.0451025686687725
+   ],
+   "centers": [
+    [
+     12.394093889459159,
+     0.48025982737822087,
+     0.18225492447130578
+    ],
+    [
+     -12.39409517707574,
+     -0.4802668732033174,
+     0.18225476460737108
+    ]
+   ],
+   "normals": [
+    [
+     0.804753871739931,
+     0.40477000908954497,
+     0.43420323082773155
+    ],
+    [
+     0.8047539027646958,
+     0.40476897564753295,
+     -0.4342041367124885
+    ]
+   ],
+   "offset": -1.1430080739671666e-06,
+   "D": 24.816542545545996,
+   "D_in_regime": true
+  },
+  "4": {
+   "row": 4,
+   "k5": false,
+   "name": "r004_B375h",
+   "grid": "P375",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 12698,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 1.863795147187901e-06,
+   "gate_threshold": 0.001,
+   "torque": 8.029689299674308e-07,
+   "U": 39.963199988578545,
+   "Dprime": 24.838307913602186,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62404,
+   "start": "hybrid: ('e57', 'r06_F375') at x > 0, ('start', 3) at x <= 0, faces reset",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.2855761727669233e-10,
+    "dDprime": 6.764112608337314e-05,
+    "ds_or_dRL": 2.9860014105764776e-05,
+    "mu_free": {
+     "mu": 0.0001790039854748862,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988773842198,
+   "k5_state": "not met (stalled)",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 24.806802570521697,
+   "s_x": 24.788208357121594,
+   "theta": [
+    36.41242166481925,
+    36.41325018595183
+   ],
+   "RL": [
+    3.0451005574388166,
+    3.0451012154227914
+   ],
+   "centers": [
+    [
+     12.394107188825535,
+     0.4801746305476806,
+     0.18225811683972803
+    ],
+    [
+     -12.394101168296059,
+     -0.4801275168168233,
+     0.18220775586712212
+    ]
+   ],
+   "normals": [
+    [
+     0.8047651258498668,
+     0.40475863797163014,
+     0.43419297230977744
+    ],
+    [
+     0.8047565421552467,
+     0.40476353975161233,
+     -0.4342043122149705
+    ]
+   ],
+   "offset": 3.677396811951894e-06,
+   "D": 24.81659403305305,
+   "D_in_regime": true
+  },
+  "k5_4": {
+   "row": 4,
+   "k5": {
+    "values": {
+     "dU_rel": 8.053224753723498e-12,
+     "dDprime": 1.3366729945119005e-06,
+     "ds_or_dRL": 2.864664054413879e-06,
+     "mu_free": {
+      "mu": 1.596340491359993e-05,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true,
+     "own_relaxation_converged": false
+    },
+    "passed": false
+   },
+   "name": "k5_r004_B375h",
+   "grid": "P375",
+   "kind": "free",
+   "group": "branch",
+   "end_state": "STALLED",
+   "reason": null,
+   "word": "STALLED",
+   "rule": null,
+   "iterations": 572,
+   "message": "ABNORMAL: ",
+   "restarts": [
+    564,
+    567,
+    571
+   ],
+   "gate": 5.246746960846988e-06,
+   "gate_threshold": 0.001,
+   "torque": 1.8990350540885919e-06,
+   "U": 39.96319998825671,
+   "Dprime": 24.83830925027518,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62704,
+   "start": "K5 of row 4: its end with noise",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.3980729196561015e-07,
+    "dDprime": 2.040066540587304e-06,
+    "ds_or_dRL": 3.5123925670177414e-06,
+    "mu_free": {
+     "mu": 0.0005238330955765276,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988773848183,
+   "pair_word": "TWO RINGS",
+   "s": 24.80680543518575,
+   "s_x": 24.788210269529298,
+   "theta": [
+    36.412444253433826,
+    36.413070138605626
+   ],
+   "RL": [
+    3.0451006084033607,
+    3.0451008982719165
+   ],
+   "centers": [
+    [
+     12.394107868566248,
+     0.4801873566430155,
+     0.18225692947589606
+    ],
+    [
+     -12.39410240096305,
+     -0.4801394266166158,
+     0.18221090996845962
+    ]
+   ],
+   "normals": [
+    [
+     0.8047648918281706,
+     0.4047587986471393,
+     0.43419325627941
+    ],
+    [
+     0.8047584075069356,
+     0.40476214557818274,
+     -0.4342021545937413
+    ]
+   ],
+   "offset": 3.5942343998840443e-06,
+   "D": 24.816590998187092,
+   "D_in_regime": true
+  },
+  "5": {
+   "row": 5,
+   "k5": false,
+   "name": "r005_R375m2",
+   "grid": "P375",
+   "kind": "free",
+   "group": "merged",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 0,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 8.625228196359716e-07,
+   "gate_threshold": 0.001,
+   "torque": 5.13025516739739e-07,
+   "U": 40.22538811574515,
+   "Dprime": 8.554856089054244,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": null,
+   "start": "M5.57 k5_r07_M375",
+   "second_step": null,
+   "second_step_values": null,
+   "regime": true,
+   "share": 0.9999990419425194,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "ONE OBJECT",
+   "s": null,
+   "s_x": null,
+   "theta": null,
+   "RL": null,
+   "centers": null,
+   "normals": null,
+   "offset": 0.00010205078169533977,
+   "D": 7.92776801670928,
+   "D_in_regime": false,
+   "one_object": {
+    "nodes": 1620,
+    "centroid": [
+     7.918711779909354e-05,
+     2.6228766880991364e-06,
+     1.8035723910212924e-08
+    ],
+    "least_g12": 0.005653780060050462
+   },
+   "against_R375m": {
+    "values": {
+     "dU_rel": 0.0,
+     "dDprime": 0.0,
+     "ds_or_dRL": null,
+     "mu_free": {
+      "mu": 0.0,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true
+    },
+    "ok": true
+   }
+  },
+  "6": {
+   "row": 6,
+   "k5": false,
+   "name": "r006_R375mK5",
+   "grid": "P375",
+   "kind": "free",
+   "group": "merged",
+   "end_state": "STALLED",
+   "reason": null,
+   "word": "STALLED",
+   "rule": null,
+   "iterations": 433,
+   "message": "ABNORMAL: ",
+   "restarts": [
+    433
+   ],
+   "gate": 8.037576108479686e-06,
+   "gate_threshold": 0.001,
+   "torque": 3.2729122504493406e-06,
+   "U": 40.22538811601345,
+   "Dprime": 8.554858597762854,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62406,
+   "start": "M5.57 k5_r07_M375",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 6.193889845462763e-11,
+    "dDprime": 1.1714096981307875e-06,
+    "ds_or_dRL": null,
+    "mu_free": {
+     "mu": 2.478218989603207e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999990419429046,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "ONE OBJECT",
+   "s": null,
+   "s_x": null,
+   "theta": null,
+   "RL": null,
+   "centers": null,
+   "normals": null,
+   "offset": 9.874754773342431e-05,
+   "D": 7.927769228239712,
+   "D_in_regime": false,
+   "one_object": {
+    "nodes": 1620,
+    "centroid": [
+     7.680287176648867e-05,
+     4.120538351854086e-06,
+     -1.7414622099438069e-06
+    ],
+    "least_g12": 0.005653156649208069
+   },
+   "against_R375m": {
+    "values": {
+     "dU_rel": 6.6699978873430155e-12,
+     "dDprime": 2.508708609738619e-06,
+     "ds_or_dRL": null,
+     "mu_free": {
+      "mu": 2.073040861149681e-05,
+      "in_regime": true
+     }
+    },
+    "checks": {
+     "U": true,
+     "s_or_RL": true,
+     "Dprime": true,
+     "mu_free": true,
+     "word": true,
+     "own_relaxation_converged": false
+    },
+    "ok": true,
+    "passed": false
+   }
+  },
+  "11": {
+   "row": 11,
+   "k5": false,
+   "name": "r011_C7H1d1",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1257,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.974340037348324e-07,
+   "gate_threshold": 0.00025248860196988083,
+   "torque": 2.50806776775248e-07,
+   "U": 19.498964083258677,
+   "Dprime": 0.2496839429463801,
+   "target": 0.249999008330323,
+   "mu": 20.0,
+   "f": 0.00630130767885817,
+   "hold_energy": 9.926619615909234e-07,
+   "noise_seed": 62411,
+   "start": "M5.56 row 22",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.617635597168544e-08,
+    "dDprime": 1.250767242139128e-06,
+    "ds_or_dRL": 2.233363589621007e-06,
+    "mu_free": {
+     "mu": 0.0006697551188844878,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991722745237,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -4.666591475428456e-06,
+    0.24961002482047398,
+    3.399021448808225e-05
+   ],
+   "normal": [
+    1.9069515889568955e-05,
+    0.9999999997924843,
+    -7.1683394447949124e-06
+   ],
+   "RL": 2.940310716787156,
+   "one_ring": true
+  },
+  "15": {
+   "row": 15,
+   "k5": false,
+   "name": "r015_C7H1m1",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1155,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.338229853199671e-07,
+   "gate_threshold": 0.00025240080878102155,
+   "torque": 3.1228141173314256e-07,
+   "U": 19.498964083939626,
+   "Dprime": 0.24968404943379444,
+   "target": 0.249999008330323,
+   "mu": 20.0,
+   "f": 0.006299177930571553,
+   "hold_energy": 9.919910650249928e-07,
+   "noise_seed": 62415,
+   "start": "M5.56 row 22 moved by 0.25 along nu",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.5330629776766358e-07,
+    "dDprime": 5.268878384062647e-06,
+    "ds_or_dRL": 6.7747500254178306e-06,
+    "mu_free": {
+     "mu": 0.0009080899014567243,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.999999172274217,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -3.246988536624272e-06,
+    0.2496101590007088,
+    3.587537676814642e-05
+   ],
+   "normal": [
+    1.555352470940012e-05,
+    0.999999999868121,
+    -4.673937653197789e-06
+   ],
+   "RL": 2.940310858257611,
+   "one_ring": true
+  },
+  "12": {
+   "row": 12,
+   "k5": false,
+   "name": "r012_C7H1d2",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1395,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.507148450753955e-07,
+   "gate_threshold": 0.0007620535797368865,
+   "torque": 2.81537471789493e-07,
+   "U": 19.507300616936064,
+   "Dprime": 0.7490528246872704,
+   "target": 0.7499990083303231,
+   "mu": 20.0,
+   "f": 0.01892367286105312,
+   "hold_energy": 8.95263486380396e-06,
+   "noise_seed": 62412,
+   "start": "M5.56 row 22",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.5831469230297444e-07,
+    "dDprime": 2.206157428963351e-06,
+    "ds_or_dRL": 5.74318676331842e-05,
+    "mu_free": {
+     "mu": 0.0019500247225660513,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991743933895,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -1.5125705162284483e-05,
+    0.7488303423997607,
+    3.3499434106219523e-05
+   ],
+   "normal": [
+    3.4333126686884756e-05,
+    0.9999999993261413,
+    -1.2998232949240003e-05
+   ],
+   "RL": 2.940310083739863,
+   "one_ring": true
+  },
+  "16": {
+   "row": 16,
+   "k5": false,
+   "name": "r016_C7H1m2",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1317,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 4.436589994034161e-07,
+   "gate_threshold": 0.0007620653626920987,
+   "torque": 3.809749368116676e-07,
+   "U": 19.507300616105248,
+   "Dprime": 0.7490527832389309,
+   "target": 0.7499990083303231,
+   "mu": 20.0,
+   "f": 0.018924501827843887,
+   "hold_energy": 8.953419235801667e-06,
+   "noise_seed": 62416,
+   "start": "M5.56 row 22 moved by 0.75 along nu",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 6.70311341988139e-08,
+    "dDprime": 9.459767064123881e-07,
+    "ds_or_dRL": 1.1909777895002804e-05,
+    "mu_free": {
+     "mu": 0.000979781897608279,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991743919661,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -5.857006367296011e-06,
+    0.7488302963386796,
+    3.134863235756106e-05
+   ],
+   "normal": [
+    1.4596220044849013e-05,
+    0.9999999998653042,
+    -7.5061370607802454e-06
+   ],
+   "RL": 2.940310236943161,
+   "one_ring": true
+  },
+  "13": {
+   "row": 13,
+   "k5": false,
+   "name": "r013_C7H1d4",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 2046,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.629731733933961e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.1619592908875083e-07,
+   "U": 19.549151935772212,
+   "Dprime": 1.7477754560479932,
+   "target": 1.749999008330323,
+   "mu": 20.0,
+   "f": 0.044471045646594654,
+   "hold_energy": 4.9441847522537634e-05,
+   "noise_seed": 62413,
+   "start": "M5.56 row 22",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.8652414602324825e-12,
+    "dDprime": 7.791764677911317e-08,
+    "ds_or_dRL": 2.5493367594719984e-07,
+    "mu_free": {
+     "mu": 0.0005851225891522298,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991767200563,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    0.0002760515463582091,
+    1.7472527338533412,
+    9.561806581359958e-05
+   ],
+   "normal": [
+    -0.0003196856785339407,
+    0.9999999483874679,
+    -3.203324140782786e-05
+   ],
+   "RL": 2.940335251579612,
+   "one_ring": true
+  },
+  "17": {
+   "row": 17,
+   "k5": false,
+   "name": "r017_C7H1m4",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1498,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.56643163146677e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.5334597014828346e-07,
+   "U": 19.549151938110576,
+   "Dprime": 1.7477755235926808,
+   "target": 1.749999008330323,
+   "mu": 20.0,
+   "f": 0.04446969475284224,
+   "hold_energy": 4.943884378527411e-05,
+   "noise_seed": 62417,
+   "start": "M5.56 row 22 moved by 1.75 along nu",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.963830608189056e-07,
+    "dDprime": 1.4881912795416952e-06,
+    "ds_or_dRL": 3.61047662855718e-05,
+    "mu_free": {
+     "mu": 0.002867605141960904,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991771348621,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -1.693065480852735e-05,
+    1.7472528856448466,
+    3.2806908568527194e-05
+   ],
+   "normal": [
+    2.317149566994973e-05,
+    0.9999999995839487,
+    -1.7180936988713694e-05
+   ],
+   "RL": 2.940335116897657,
+   "one_ring": true
+  },
+  "14": {
+   "row": 14,
+   "k5": false,
+   "name": "r014_C7H1d6",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 4235,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.390460844272162e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.8941332332689815e-07,
+   "U": 19.624690136977105,
+   "Dprime": 2.7445839385294795,
+   "target": 2.749999008330323,
+   "mu": 20.0,
+   "f": 0.10830139601686994,
+   "hold_energy": 0.0002932298094800723,
+   "noise_seed": 62414,
+   "start": "M5.56 row 22",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.367992468776947e-10,
+    "dDprime": 3.205400580519324e-07,
+    "ds_or_dRL": 6.360086498347073e-06,
+    "mu_free": {
+     "mu": 0.00138518473422045,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991365522278,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    0.06674654364257904,
+    2.728538923924016,
+    0.050123816666888796
+   ],
+   "normal": [
+    0.11401056663391927,
+    -0.9927830588740509,
+    0.037193933759356895
+   ],
+   "RL": 2.940576976110455,
+   "one_ring": true
+  },
+  "18": {
+   "row": 18,
+   "k5": false,
+   "name": "r018_C7H1m6",
+   "grid": "H1",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1588,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 5.447898852657565e-07,
+   "gate_threshold": 0.001,
+   "torque": 1.5224815920781773e-07,
+   "U": 19.625315471200352,
+   "Dprime": 2.746450121101705,
+   "target": 2.749999008330323,
+   "mu": 20.0,
+   "f": 0.07097774457236028,
+   "hold_energy": 0.0001259460056144805,
+   "noise_seed": 62418,
+   "start": "M5.56 row 22 moved by 2.75 along nu",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.2938611737567385e-08,
+    "dDprime": 4.99100557327381e-07,
+    "ds_or_dRL": 1.9653810134911964e-08,
+    "mu_free": {
+     "mu": 0.00030734127541084423,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991785733874,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -5.05020388976938e-05,
+    2.7456183252135653,
+    2.5014935176692447e-05
+   ],
+   "normal": [
+    6.184309739021003e-05,
+    0.9999999979425999,
+    -1.703619120692302e-05
+   ],
+   "RL": 2.940510377922118,
+   "one_ring": true
+  },
+  "19": {
+   "row": 19,
+   "k5": false,
+   "name": "r019_C7H1r2",
+   "grid": "H1",
+   "kind": "release",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1908,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.245731798693033e-07,
+   "gate_threshold": 0.001,
+   "torque": 5.522697858597498e-07,
+   "U": 19.49792834239654,
+   "Dprime": 3.059375848552767e-05,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62419,
+   "start": "the end of row 12",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.0790318649700481e-07,
+    "dDprime": 0.0052248445036308915,
+    "ds_or_dRL": 9.019121311437672e-05,
+    "mu_free": {
+     "mu": 0.002315626981648068,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991673407983,
+   "k5_state": "not run",
+   "in_hold": null,
+   "center": [
+    -2.384825574300805e-07,
+    4.534479181258788e-05,
+    2.6758150261598143e-07
+   ],
+   "normal": [
+    4.7923201593818075e-06,
+    0.9999999999885114,
+    -1.0409978418781992e-07
+   ],
+   "RL": 2.9390514224380415,
+   "one_ring": true
+  },
+  "20": {
+   "row": 20,
+   "k5": false,
+   "name": "r020_C7H1r6",
+   "grid": "H1",
+   "kind": "release",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 2797,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 5.296215264821713e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.8585078379485033e-07,
+   "U": 19.497928343150306,
+   "Dprime": -4.453562086352782e-05,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62420,
+   "start": "the end of row 14",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.500139178491679e-09,
+    "dDprime": 0.0003546567182612073,
+    "ds_or_dRL": 1.4656298721771321e-05,
+    "mu_free": {
+     "mu": 0.0013597600019379368,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991673400384,
+   "k5_state": "not run",
+   "in_hold": null,
+   "center": [
+    2.638980657377581e-05,
+    -6.59992578923006e-05,
+    1.1668807156354542e-05
+   ],
+   "normal": [
+    0.00018665327421466888,
+    -0.9999999823211964,
+    2.276317793075997e-05
+   ],
+   "RL": 2.939054413639751,
+   "one_ring": true
+  },
+  "21": {
+   "row": 21,
+   "k5": false,
+   "name": "r021_C7H2d1",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.002251289129037917,
+   "gate_threshold": 0.001,
+   "torque": 0.0007366800916992253,
+   "U": 19.532766392927737,
+   "Dprime": 0.1871991675930781,
+   "target": 0.18749952643577827,
+   "mu": 20.0,
+   "f": 0.0060071768540037596,
+   "hold_energy": 9.021543438819626e-07,
+   "noise_seed": 62421,
+   "start": "M5.56 row 24",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 1.0509728798346885e-06,
+    "dDprime": 1.903649204687552e-05,
+    "ds_or_dRL": 0.00023556530703094936,
+    "mu_free": {
+     "mu": 0.010592502746746424,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991348398254,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.005846884198335334,
+    0.17862405404583392,
+    -0.00045572195001479846
+   ],
+   "normal": [
+    0.6228473019519086,
+    -0.6091231177783509,
+    0.490948333166749
+   ],
+   "RL": 3.0336339896807316,
+   "one_ring": true
+  },
+  "25": {
+   "row": 25,
+   "k5": false,
+   "name": "r025_C7H2m1",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 1432,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 1.6763398600445231e-06,
+   "gate_threshold": 0.00016709150519032096,
+   "torque": 9.13695183971815e-07,
+   "U": 19.557886019588622,
+   "Dprime": 0.18720009272506313,
+   "target": 0.18749952643577827,
+   "mu": 20.0,
+   "f": 0.005988674214302825,
+   "hold_energy": 8.966054711263888e-07,
+   "noise_seed": 62425,
+   "start": "M5.56 row 24 moved by 0.1875 along nu",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 6.044636624569222e-08,
+    "dDprime": 1.9989533618092192e-06,
+    "ds_or_dRL": 1.54315913336589e-06,
+    "mu_free": {
+     "mu": 0.0006120482303559958,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991356042923,
+   "k5_state": "not run",
+   "in_hold": true,
+   "center": [
+    -1.4632063783725184e-06,
+    0.18718525203305494,
+    1.7395416999948354e-05
+   ],
+   "normal": [
+    -1.1456857640597575e-05,
+    -0.9999999999309118,
+    2.630004659769689e-06
+   ],
+   "RL": 2.932798243901597,
+   "one_ring": true
+  },
+  "22": {
+   "row": 22,
+   "k5": false,
+   "name": "r022_C7H2d2",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.001201948372681982,
+   "gate_threshold": 0.001,
+   "torque": 0.00019402817095807168,
+   "U": 19.53727643478335,
+   "Dprime": 0.5616256939927425,
+   "target": 0.5624995264357783,
+   "mu": 20.0,
+   "f": 0.01747664886071476,
+   "hold_energy": 7.635831385018064e-06,
+   "noise_seed": 62422,
+   "start": "M5.56 row 24",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 3.850092456958443e-06,
+    "dDprime": 3.625308682686512e-05,
+    "ds_or_dRL": 0.0001701246460314998,
+    "mu_free": {
+     "mu": 0.0243832140805307,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991434824734,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.007858905557127363,
+    0.5343403147782858,
+    0.0034199639053738395
+   ],
+   "normal": [
+    0.6213793421291005,
+    -0.5999868808206004,
+    0.5038883368548762
+   ],
+   "RL": 3.0341347766832825,
+   "one_ring": true
+  },
+  "26": {
+   "row": 26,
+   "k5": false,
+   "name": "r026_C7H2m2",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.005599090960373661,
+   "gate_threshold": 0.001,
+   "torque": 0.0016452363592234175,
+   "U": 19.53747789658952,
+   "Dprime": 0.5615463444426736,
+   "target": 0.5624995264357783,
+   "mu": 20.0,
+   "f": 0.019063639862093584,
+   "hold_energy": 9.085559119790087e-06,
+   "noise_seed": 62426,
+   "start": "M5.56 row 24 moved by 0.5625 along nu",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 1.682238160205518e-05,
+    "dDprime": 2.3086337674893542e-05,
+    "ds_or_dRL": 0.0010985752421865946,
+    "mu_free": {
+     "mu": 0.04050486238495589,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991355137191,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    0.0042500810187898145,
+    0.5333030711029316,
+    0.010348405318569854
+   ],
+   "normal": [
+    0.6037547670350594,
+    -0.5941330552704861,
+    0.5314942087336407
+   ],
+   "RL": 3.0341635939644545,
+   "one_ring": true
+  },
+  "23": {
+   "row": 23,
+   "k5": false,
+   "name": "r023_C7H2d4",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.004129948360214869,
+   "gate_threshold": 0.001,
+   "torque": 0.0019707180285593925,
+   "U": 19.559772655385242,
+   "Dprime": 1.3104306772106695,
+   "target": 1.3124995264357784,
+   "mu": 20.0,
+   "f": 0.041376984502177194,
+   "hold_energy": 4.280137116233529e-05,
+   "noise_seed": 62423,
+   "start": "M5.56 row 24",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 8.52287573316346e-06,
+    "dDprime": 3.4875274496970476e-05,
+    "ds_or_dRL": 0.0011693949091848843,
+    "mu_free": {
+     "mu": 0.022271412116543727,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991374284656,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.038317387790414624,
+    1.2494432273279747,
+    -0.03409942742341695
+   ],
+   "normal": [
+    0.6133165029400146,
+    -0.6207273316133151,
+    0.4884060267949659
+   ],
+   "RL": 3.0336136041340507,
+   "one_ring": true
+  },
+  "27": {
+   "row": 27,
+   "k5": false,
+   "name": "r027_C7H2m4",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.0016557418317477127,
+   "gate_threshold": 0.001,
+   "torque": 0.0007900566206708232,
+   "U": 19.560049508418842,
+   "Dprime": 1.3104426663265296,
+   "target": 1.3124995264357784,
+   "mu": 20.0,
+   "f": 0.04113720218497541,
+   "hold_energy": 4.230673509018864e-05,
+   "noise_seed": 62427,
+   "start": "M5.56 row 24 moved by 1.3125 along nu",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 4.849604959877851e-05,
+    "dDprime": 2.7484887678230763e-05,
+    "ds_or_dRL": 0.002795274559480365,
+    "mu_free": {
+     "mu": 0.06798210988587318,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.999999131851632,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.04376389210799292,
+    1.2522715316860007,
+    -0.021513893415021003
+   ],
+   "normal": [
+    0.5881779363390149,
+    -0.6519586834300055,
+    0.4785358819401025
+   ],
+   "RL": 3.0330961062085873,
+   "one_ring": true
+  },
+  "24": {
+   "row": 24,
+   "k5": false,
+   "name": "r024_C7H2d6",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.004416611738090348,
+   "gate_threshold": 0.001,
+   "torque": 0.0006176803736830959,
+   "U": 19.600379142844602,
+   "Dprime": 2.059048948330955,
+   "target": 2.0624995264357784,
+   "mu": 20.0,
+   "f": 0.06901156209647041,
+   "hold_energy": 0.0001190648925748748,
+   "noise_seed": 62424,
+   "start": "M5.56 row 24",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 3.399656034241971e-05,
+    "dDprime": 0.00026624668581964883,
+    "ds_or_dRL": 0.004692683429808664,
+    "mu_free": {
+     "mu": 0.043540251072019275,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991321644782,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.038694396767156004,
+    1.9406142452558175,
+    0.0732449657119853
+   ],
+   "normal": [
+    -0.6023812380318816,
+    0.5764280406874016,
+    0.5521481304654224
+   ],
+   "RL": 3.0349960717005846,
+   "one_ring": true
+  },
+  "28": {
+   "row": 28,
+   "k5": false,
+   "name": "r028_C7H2m6",
+   "grid": "H2",
+   "kind": "held",
+   "group": "C7",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.008602083902311722,
+   "gate_threshold": 0.001,
+   "torque": 0.00290024332490596,
+   "U": 19.599734035408147,
+   "Dprime": 2.059066681803811,
+   "target": 2.0624995264357784,
+   "mu": 20.0,
+   "f": 0.0686568926393516,
+   "hold_energy": 0.0001178442226722863,
+   "noise_seed": 62428,
+   "start": "M5.56 row 24 moved by 2.0625 along nu",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 6.7872735377561e-06,
+    "dDprime": 5.4353238319482244e-05,
+    "ds_or_dRL": 0.0006148434025812222,
+    "mu_free": {
+     "mu": 0.02174832508007089,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999991336157119,
+   "k5_state": "not run",
+   "in_hold": false,
+   "center": [
+    -0.06111106603565451,
+    1.9423143035372596,
+    0.027514207769431913
+   ],
+   "normal": [
+    -0.6493598229087064,
+    0.5747741067363076,
+    0.4979623947824306
+   ],
+   "RL": 3.0370023914541897,
+   "one_ring": true
+  },
+  "29": {
+   "row": 29,
+   "k5": false,
+   "name": "r029_C7H2r2",
+   "grid": "H2",
+   "kind": "release",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 4003,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 1.3535705829310758e-06,
+   "gate_threshold": 0.001,
+   "torque": 6.603032862661682e-07,
+   "U": 19.53219797339538,
+   "Dprime": -9.037581080526016e-07,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62429,
+   "start": "the end of row 22",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 5.863511898240858e-10,
+    "dDprime": 7.068088007320174e-05,
+    "ds_or_dRL": 2.4802750209218516e-06,
+    "mu_free": {
+     "mu": 0.0003814280081766846,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.999999140609631,
+   "k5_state": "not run",
+   "in_hold": null,
+   "center": [
+    6.410968340513263e-05,
+    1.0073619735841104e-07,
+    4.524154241381569e-05
+   ],
+   "normal": [
+    0.6201846626498254,
+    -0.613991414431411,
+    0.4882474036986141
+   ],
+   "RL": 3.0338176057543875,
+   "one_ring": true
+  },
+  "30": {
+   "row": 30,
+   "k5": false,
+   "name": "r030_C7H2r6",
+   "grid": "H2",
+   "kind": "release",
+   "group": "C7",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 4750,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 1.5474708804569453e-06,
+   "gate_threshold": 0.001,
+   "torque": 7.68164521686203e-07,
+   "U": 19.532197973671572,
+   "Dprime": 2.2099892638982167e-05,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62430,
+   "start": "the end of row 24",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 6.40690056563642e-10,
+    "dDprime": 7.151483031025497e-05,
+    "ds_or_dRL": 3.1212131066382653e-06,
+    "mu_free": {
+     "mu": 0.0003901311276567262,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.999999140612004,
+   "k5_state": "not run",
+   "in_hold": null,
+   "center": [
+    -8.264473340578848e-06,
+    2.3192062920634402e-05,
+    -1.1628558273914727e-05
+   ],
+   "normal": [
+    -0.6140882645505055,
+    0.6200992760398434,
+    0.48823405370396966
+   ],
+   "RL": 3.0338288400478572,
+   "one_ring": true
+  },
+  "31": {
+   "row": 31,
+   "k5": false,
+   "name": "r031_C8_05c1",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 3212,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.844892392259227e-07,
+   "gate_threshold": 0.0007990411730730957,
+   "torque": 3.440506040345011e-07,
+   "U": 39.90387759346356,
+   "Dprime": 25.035372677633006,
+   "target": 25.033866203417503,
+   "mu": 20.0,
+   "f": -0.030129484310066346,
+   "hold_energy": 2.2694645619763353e-05,
+   "noise_seed": null,
+   "start": "the reference r002_B05h",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.088171108776237e-09,
+    "dDprime": 6.559440564046781e-07,
+    "ds_or_dRL": 1.3807662107012675e-06,
+    "mu_free": {
+     "mu": 0.0001539785055036354,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989100489226,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 25.054141164883756,
+   "s_x": 25.05414116418143,
+   "theta": [
+    0.00046845183673467064,
+    0.0004665527314533488
+   ],
+   "RL": [
+    2.956596214417799,
+    2.956596214490532
+   ],
+   "centers": [
+    [
+     12.52707058788029,
+     9.397082706857275e-05,
+     6.327492087502129e-07
+    ],
+    [
+     -12.527070576301142,
+     -9.362501405449455e-05,
+     2.260506685009592e-07
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999999665763,
+     8.17546158104719e-06,
+     9.68409784287732e-08
+    ],
+    [
+     0.9999999999668467,
+     8.142787521491769e-06,
+     -4.05570410786072e-08
+    ]
+   ],
+   "offset": 8.040373700168857e-09,
+   "D": 25.29560830790815,
+   "D_in_regime": true
+  },
+  "35": {
+   "row": 35,
+   "k5": false,
+   "name": "r035_C8_05m1",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 3243,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.569147379391512e-07,
+   "gate_threshold": 0.0007990575179389094,
+   "torque": 3.7508763363254954e-07,
+   "U": 39.90387759331162,
+   "Dprime": 25.035372694780744,
+   "target": 25.033866203417503,
+   "mu": 20.0,
+   "f": -0.03012982726481539,
+   "hold_energy": 2.2695162275190324e-05,
+   "noise_seed": 62435,
+   "start": "the reference r002_B05h, each half moved toward the mid-plane by 0.25",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.3585905733748405e-09,
+    "dDprime": 2.397305500778657e-07,
+    "ds_or_dRL": 6.926451909805564e-07,
+    "mu_free": {
+     "mu": 0.0002126114787426706,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989100491753,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 25.05414127649445,
+   "s_x": 25.054141275787224,
+   "theta": [
+    0.00047014486014120997,
+    0.0004688266922112101
+   ],
+   "RL": [
+    2.956596667313177,
+    2.956596666679039
+   ],
+   "centers": [
+    [
+     12.527070643439423,
+     9.424717044524413e-05,
+     5.196876041778876e-07
+    ],
+    [
+     -12.527070632347801,
+     -9.40019259230369e-05,
+     2.6141473913961225e-07
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999999663343,
+     8.205169378291156e-06,
+     8.184430774620869e-08
+    ],
+    [
+     0.9999999999665228,
+     8.182427616137824e-06,
+     -4.8786771229548716e-08
+    ]
+   ],
+   "offset": 9.170328496566071e-09,
+   "D": 25.29560889689925,
+   "D_in_regime": true
+  },
+  "32": {
+   "row": 32,
+   "k5": false,
+   "name": "r032_C8_05c2",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 3810,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.063509929762206e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.503583287612299e-07,
+   "U": 40.018147337678144,
+   "Dprime": 23.04005259411998,
+   "target": 23.033866203417503,
+   "mu": 20.0,
+   "f": -0.12372781404955902,
+   "hold_energy": 0.0003827142992370563,
+   "noise_seed": null,
+   "start": "the end of row 31",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 2.0389556709687895e-10,
+    "dDprime": 3.7556391774273834e-07,
+    "ds_or_dRL": 9.228858139920249e-07,
+    "mu_free": {
+     "mu": 0.00011278105875031462,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989001832128,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 23.064900784273814,
+   "s_x": 23.064900783732732,
+   "theta": [
+    0.0005346054882201054,
+    0.0005346000342307741
+   ],
+   "RL": [
+    2.9512445436348034,
+    2.951244543629411
+   ],
+   "centers": [
+    [
+     11.53245039185967,
+     7.899400169969626e-05,
+     3.453121749469101e-09
+    ],
+    [
+     -11.53245039187306,
+     -7.89933009241423e-05,
+     4.453704023102133e-09
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999999564697,
+     9.330628447680833e-06,
+     3.368320958196856e-10
+    ],
+    [
+     0.9999999999564706,
+     9.330533641140351e-06,
+     -4.5865264800815785e-10
+    ]
+   ],
+   "offset": -3.581135388230905e-12,
+   "D": 23.31331502814719,
+   "D_in_regime": true
+  },
+  "36": {
+   "row": 36,
+   "k5": false,
+   "name": "r036_C8_05m2",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 3648,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.405595264824887e-07,
+   "gate_threshold": 0.001,
+   "torque": 2.8753584048274927e-07,
+   "U": 40.01814734571819,
+   "Dprime": 23.040052534433528,
+   "target": 23.033866203417503,
+   "mu": 20.0,
+   "f": -0.12372662032049675,
+   "hold_energy": 0.000382706914398309,
+   "noise_seed": 62436,
+   "start": "the reference r002_B05h, each half moved toward the mid-plane by 1.25",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.4495493694255401e-10,
+    "dDprime": 3.288036296567043e-07,
+    "ds_or_dRL": 9.744074667139557e-07,
+    "mu_free": {
+     "mu": 0.00016855869058787548,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989001840418,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 23.06490079440989,
+   "s_x": 23.064900788206216,
+   "theta": [
+    0.0018101724875452109,
+    0.001810082887899113
+   ],
+   "RL": [
+    2.951244701195602,
+    2.9512447024175628
+   ],
+   "centers": [
+    [
+     11.532450395251852,
+     0.0002674860119439797,
+     2.3289102142701405e-07
+    ],
+    [
+     -11.532450392954363,
+     -0.00026746657163182245,
+     1.0774263527229922e-07
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999995009263,
+     3.159346110401652e-05,
+     2.5875484145989752e-08
+    ],
+    [
+     0.9999999995009757,
+     3.1591904603657365e-05,
+     -1.32447306038729e-08
+    ]
+   ],
+   "offset": 9.860006144890576e-10,
+   "D": 23.313314947889317,
+   "D_in_regime": true
+  },
+  "33": {
+   "row": 33,
+   "k5": false,
+   "name": "r033_C8_05c3",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "c",
+   "iterations": 3654,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": [
+    3624,
+    3639,
+    3653
+   ],
+   "gate": 1.9283524475529126e-06,
+   "gate_threshold": 0.001,
+   "torque": 2.995468705230465e-07,
+   "U": 40.24187953850701,
+   "Dprime": 21.04322343181215,
+   "target": 21.033866203417503,
+   "mu": 20.0,
+   "f": -0.18714456789297174,
+   "hold_energy": 0.0008755772322961777,
+   "noise_seed": null,
+   "start": "the end of row 32",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 9.806626621866599e-10,
+    "dDprime": 9.801816958088239e-08,
+    "ds_or_dRL": 1.8127328260675313e-07,
+    "mu_free": {
+     "mu": 9.030159273369293e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988934485082,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 21.072221056216286,
+   "s_x": 21.07222105321767,
+   "theta": [
+    0.0013420648242356361,
+    0.001342067539934194
+   ],
+   "RL": [
+    2.949954070080645,
+    2.949954070059983
+   ],
+   "centers": [
+    [
+     10.53611052657716,
+     0.00017774597741144414,
+     -3.2713224697811404e-10
+    ],
+    [
+     -10.536110526640512,
+     -0.000177746600980996,
+     -3.8289604151802297e-10
+    ]
+   ],
+   "normals": [
+    [
+     0.999999999725671,
+     2.342344957584628e-05,
+     -1.2429138773176602e-10
+    ],
+    [
+     0.9999999997256699,
+     2.3423497768361305e-05,
+     -1.0056568472904282e-11
+    ]
+   ],
+   "offset": 4.140510156958044e-11,
+   "D": 21.325462474017705,
+   "D_in_regime": true
+  },
+  "37": {
+   "row": 37,
+   "k5": false,
+   "name": "r037_C8_05m3",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 4091,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 5.577319136963049e-07,
+   "gate_threshold": 0.001,
+   "torque": 5.921286193978441e-07,
+   "U": 40.24187953913521,
+   "Dprime": 21.0432234038504,
+   "target": 21.033866203417503,
+   "mu": 20.0,
+   "f": -0.18714400865796676,
+   "hold_energy": 0.0008755719994143285,
+   "noise_seed": 62437,
+   "start": "the reference r002_B05h, each half moved toward the mid-plane by 2.25",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 5.131111091571938e-10,
+    "dDprime": 1.6292179338961432e-07,
+    "ds_or_dRL": 4.1879286527546356e-07,
+    "mu_free": {
+     "mu": 0.00013443751062821145,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988934473878,
+   "k5_state": "not run",
+   "in_hold": true,
+   "pair_word": "TWO RINGS",
+   "s": 21.072221331717035,
+   "s_x": 21.072221259253972,
+   "theta": [
+    0.0065969290291404735,
+    0.006598479758457553
+   ],
+   "RL": [
+    2.9499546503010783,
+    2.949954650590319
+   ],
+   "centers": [
+    [
+     10.536110629866393,
+     0.0008736809224009692,
+     2.5404048030223716e-08
+    ],
+    [
+     -10.536110629387581,
+     -0.0008738645978901657,
+     3.2538288471672476e-08
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999933716053,
+     0.00011513813228593068,
+     2.408416873495119e-09
+    ],
+    [
+     0.9999999933684887,
+     0.00011516519803934581,
+     -1.3573687268595831e-09
+    ]
+   ],
+   "offset": 2.2954083078730037e-10,
+   "D": 21.325462262067767,
+   "D_in_regime": true
+  },
+  "34": {
+   "row": 34,
+   "k5": false,
+   "name": "r034_C8_05c4",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00011393774766670084,
+   "gate_threshold": 0.001,
+   "torque": 4.0043383547956764e-06,
+   "U": 40.28146955096057,
+   "Dprime": 19.036129417071827,
+   "target": 19.033866203417503,
+   "mu": 20.0,
+   "f": -0.04526427308647385,
+   "hold_energy": 5.122136045117202e-05,
+   "noise_seed": null,
+   "start": "the end of row 33",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 9.330598405021817e-09,
+    "dDprime": 4.443841731927023e-06,
+    "ds_or_dRL": 0.0005340248526337632,
+    "mu_free": {
+     "mu": 0.0007261024024117839,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989188877152,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 24.382333980199313,
+   "s_x": 19.176717242672638,
+   "theta": [
+    35.17702702448661,
+    35.17702673337062
+   ],
+   "RL": [
+    2.947229117276148,
+    2.9472291176052785
+   ],
+   "centers": [
+    [
+     9.588358615773672,
+     7.529138810057902,
+     8.054787558781007e-08
+    ],
+    [
+     -9.588358626898966,
+     -7.529138850968408,
+     8.532942958420784e-08
+    ]
+   ],
+   "normals": [
+    [
+     0.8173759555235871,
+     0.5761046322776274,
+     4.033244219196847e-07
+    ],
+    [
+     0.8173759584507359,
+     0.5761046281246178,
+     -3.696998851679703e-07
+    ]
+   ],
+   "offset": -1.8866277429197e-09,
+   "D": 17.908511363940153,
+   "D_in_regime": true
+  },
+  "38": {
+   "row": 38,
+   "k5": false,
+   "name": "r038_C8_05m4",
+   "grid": "P",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00029541001041574755,
+   "gate_threshold": 0.001,
+   "torque": 3.348017885694641e-05,
+   "U": 40.27951541585019,
+   "Dprime": 19.036379832612404,
+   "target": 19.033866203417503,
+   "mu": 20.0,
+   "f": -0.05027258389802114,
+   "hold_energy": 6.318331729458936e-05,
+   "noise_seed": 62438,
+   "start": "the reference r002_B05h, each half moved toward the mid-plane by 3.25",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 7.087989428722352e-08,
+    "dDprime": 5.018042706694814e-06,
+    "ds_or_dRL": 0.00033825344547366853,
+    "mu_free": {
+     "mu": 0.0015991476694228442,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999989249581912,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 24.13428238432789,
+   "s_x": 19.190248298353517,
+   "theta": [
+    35.3280368833736,
+    34.9019964309511
+   ],
+   "RL": [
+    2.947580335740895,
+    2.9483422588717807
+   ],
+   "centers": [
+    [
+     9.564243469225152,
+     7.517558086076448,
+     -1.1972163099087065e-05
+    ],
+    [
+     -9.626004829128364,
+     -7.117945200586875,
+     -2.127182025497474e-05
+    ]
+   ],
+   "normals": [
+    [
+     0.8158547258832922,
+     0.5782569160545229,
+     -7.272558558734816e-05
+    ],
+    [
+     0.8201319393572192,
+     0.5721744488196304,
+     4.6520089243647874e-05
+    ]
+   ],
+   "offset": -0.051959792192581844,
+   "D": 17.93109304061987,
+   "D_in_regime": true
+  },
+  "39": {
+   "row": 39,
+   "k5": false,
+   "name": "r039_C8_05r2",
+   "grid": "P",
+   "kind": "release",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 4109,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 6.759377747245221e-07,
+   "gate_threshold": 0.001,
+   "torque": 4.7309943687371834e-07,
+   "U": 39.898680250192754,
+   "Dprime": 25.533856232199994,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62439,
+   "start": "the end of row 32",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.691457139964882e-10,
+    "dDprime": 7.44777049987988e-06,
+    "ds_or_dRL": 5.560838516771582e-06,
+    "mu_free": {
+     "mu": 6.0747710870541806e-05,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988961535173,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 25.52536344397887,
+   "s_x": 25.525363443969127,
+   "theta": [
+    4.216466413720589e-05,
+    4.21733070939713e-05
+   ],
+   "RL": [
+    2.959936826300955,
+    2.95993682941684
+   ],
+   "centers": [
+    [
+     12.762681721542167,
+     1.1150551560659313e-05,
+     6.292142173811758e-09
+    ],
+    [
+     -12.762681722426958,
+     -1.1150169403889438e-05,
+     -2.112352453578678e-09
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999999997292,
+     7.358819539648714e-07,
+     -3.0143955001053007e-10
+    ],
+    [
+     0.9999999999997291,
+     7.361103968216509e-07,
+     -6.489379086629362e-10
+    ]
+   ],
+   "offset": -1.784316694397603e-09,
+   "D": 25.48208979250825,
+   "D_in_regime": true
+  },
+  "40": {
+   "row": 40,
+   "k5": false,
+   "name": "r040_C8_05r4",
+   "grid": "P",
+   "kind": "release",
+   "group": "C8",
+   "end_state": "CONVERGED",
+   "reason": null,
+   "word": "CONVERGED",
+   "rule": "a",
+   "iterations": 8636,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": [],
+   "gate": 7.672707932754319e-07,
+   "gate_threshold": 0.001,
+   "torque": 3.9069495383490294e-07,
+   "U": 39.89868025080925,
+   "Dprime": 25.533864788393387,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62440,
+   "start": "the end of row 34",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.310924867605536e-10,
+    "dDprime": 7.911772836877162e-06,
+    "ds_or_dRL": 5.640711790988462e-06,
+    "mu_free": {
+     "mu": 0.00019449764900077182,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988961539378,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 25.52536983016178,
+   "s_x": 25.525369821876946,
+   "theta": [
+    0.001576364203624901,
+    0.0015764062825388285
+   ],
+   "RL": [
+    2.959936978307255,
+    2.959936980426965
+   ],
+   "centers": [
+    [
+     12.762684911296189,
+     0.0003251740052908248,
+     -5.396652085280287e-09
+    ],
+    [
+     -12.762684910580758,
+     -0.0003251696435381555,
+     -2.948596933017239e-09
+    ]
+   ],
+   "normals": [
+    [
+     0.9999999996215244,
+     2.7512745397182844e-05,
+     5.080760162053857e-10
+    ],
+    [
+     0.9999999996215042,
+     2.751348201816639e-05,
+     2.0184850647026153e-09
+    ]
+   ],
+   "offset": 2.346771665884262e-09,
+   "D": 25.482091449133787,
+   "D_in_regime": true
+  },
+  "41": {
+   "row": 41,
+   "k5": false,
+   "name": "r041_C8_375c1",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00010754420564072518,
+   "gate_threshold": 0.001,
+   "torque": 4.385624330048731e-05,
+   "U": 39.96563694116392,
+   "Dprime": 24.463867070695407,
+   "target": 24.463242255390476,
+   "mu": 20.0,
+   "f": -0.012496306098626064,
+   "hold_energy": 3.903941652763974e-06,
+   "noise_seed": null,
+   "start": "the reference m5_57:r06_F375",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 3.1956213231154607e-09,
+    "dDprime": 1.367207957514438e-06,
+    "ds_or_dRL": 0.00014808614086803118,
+    "mu_free": {
+     "mu": 0.00047999812697200396,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988652782702,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 24.463184259129655,
+   "s_x": 24.434967425913847,
+   "theta": [
+    39.26615783520048,
+    39.26615571339193
+   ],
+   "RL": [
+    3.0472556396622914,
+    3.0472556450574744
+   ],
+   "centers": [
+    [
+     12.217483691888908,
+     0.5873139863475311,
+     0.18562699278414108
+    ],
+    [
+     -12.217483734024936,
+     -0.5873140359038235,
+     0.18562700709415597
+    ]
+   ],
+   "normals": [
+    [
+     0.7742141856915165,
+     0.4362537176204651,
+     0.4585576174662739
+    ],
+    [
+     0.774214209130291,
+     0.43625369322532714,
+     -0.4585576011015632
+    ]
+   ],
+   "offset": -3.1927106292073404e-08,
+   "D": 24.45386751514758,
+   "D_in_regime": true
+  },
+  "45": {
+   "row": 45,
+   "k5": false,
+   "name": "r045_C8_375m1",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 4.041561319800824e-05,
+   "gate_threshold": 0.001,
+   "torque": 1.0744329185528509e-05,
+   "U": 39.96563664291708,
+   "Dprime": 24.463866693552184,
+   "target": 24.463242255390476,
+   "mu": 20.0,
+   "f": -0.012488763234159705,
+   "hold_energy": 3.89923017797248e-06,
+   "noise_seed": 62445,
+   "start": "the reference m5_57:r06_F375, each half moved toward the mid-plane by 0.1875",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.5080153792368378e-09,
+    "dDprime": 2.1101550728985785e-07,
+    "ds_or_dRL": 1.2462503242716139e-05,
+    "mu_free": {
+     "mu": 0.0002215642410931468,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988664533779,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 24.46391608727971,
+   "s_x": 24.435179752911974,
+   "theta": [
+    39.25949204909647,
+    39.25948480089646
+   ],
+   "RL": [
+    3.0472627479814705,
+    3.047262746373322
+   ],
+   "centers": [
+    [
+     12.217589791729175,
+     0.5927015449690272,
+     0.18560967096862335
+    ],
+    [
+     -12.2175899611828,
+     -0.5927016642149288,
+     0.18560970435443103
+    ]
+   ],
+   "normals": [
+    [
+     0.7742878147397549,
+     0.4362258495039307,
+     0.4584597999499072
+    ],
+    [
+     0.7742878947963365,
+     0.4362257637594545,
+     -0.45845974632931297
+    ]
+   ],
+   "offset": -1.2970171248127826e-07,
+   "D": 24.451773473730704,
+   "D_in_regime": true
+  },
+  "42": {
+   "row": 42,
+   "k5": false,
+   "name": "r042_C8_375c2",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00015830867147638685,
+   "gate_threshold": 0.001,
+   "torque": 6.492461515485314e-05,
+   "U": 40.02048660587688,
+   "Dprime": 22.966146740610398,
+   "target": 22.963242255390476,
+   "mu": 20.0,
+   "f": -0.058089704398440745,
+   "hold_energy": 8.436034392745566e-05,
+   "noise_seed": null,
+   "start": "the end of row 41",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 4.7923471302446785e-08,
+    "dDprime": 4.401348974170105e-07,
+    "ds_or_dRL": 6.00921984990066e-05,
+    "mu_free": {
+     "mu": 0.0012216141769466823,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988687368147,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 23.125256400797564,
+   "s_x": 23.051993633279608,
+   "theta": [
+    47.42799724570665,
+    47.42799762945613
+   ],
+   "RL": [
+    3.0531688624473303,
+    3.053168880918856
+   ],
+   "centers": [
+    [
+     11.525996827994247,
+     0.9196566051833293,
+     0.1501914423361899
+    ],
+    [
+     -11.525996805285361,
+     -0.9196566182414483,
+     0.15019141005638056
+    ]
+   ],
+   "normals": [
+    [
+     0.6765161993744118,
+     0.5169657694266766,
+     0.5244732836142234
+    ],
+    [
+     -0.6765161944420456,
+     -0.5169657780855643,
+     0.5244732814415236
+    ]
+   ],
+   "offset": -4.669305475601959e-08,
+   "D": 23.07194435659776,
+   "D_in_regime": true
+  },
+  "46": {
+   "row": 46,
+   "k5": false,
+   "name": "r046_C8_375m2",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.0006568388933601915,
+   "gate_threshold": 0.001,
+   "torque": 7.612595717028946e-05,
+   "U": 40.020510427508626,
+   "Dprime": 22.966139872959495,
+   "target": 22.963242255390476,
+   "mu": 20.0,
+   "f": -0.05795235138037924,
+   "hold_energy": 8.39618757628736e-05,
+   "noise_seed": 62446,
+   "start": "the reference m5_57:r06_F375, each half moved toward the mid-plane by 0.9375",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 3.6022692417869706e-07,
+    "dDprime": 4.8246142529961844e-05,
+    "ds_or_dRL": 0.0018858219848922886,
+    "mu_free": {
+     "mu": 0.006225708867503473,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988688426323,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 23.117273068784378,
+   "s_x": 23.05237256753101,
+   "theta": [
+    47.55899631065214,
+    47.55899383160169
+   ],
+   "RL": [
+    3.0523175653298,
+    3.0523174675353215
+   ],
+   "centers": [
+    [
+     11.526186324792157,
+     0.8655104940048056,
+     0.1517673352079315
+    ],
+    [
+     -11.52618624273885,
+     -0.8655103448319825,
+     0.1517670464689001
+    ]
+   ],
+   "normals": [
+    [
+     -0.6748306899753366,
+     -0.520884452257996,
+     -0.5227646958845815
+    ],
+    [
+     0.6748307219056333,
+     0.5208843850428524,
+     -0.5227647216395264
+    ]
+   ],
+   "offset": 3.0803292361269996e-07,
+   "D": 23.07296399735133,
+   "D_in_regime": true
+  },
+  "43": {
+   "row": 43,
+   "k5": false,
+   "name": "r043_C8_375c3",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.006443478224885557,
+   "gate_threshold": 0.001,
+   "torque": 0.0026050034468027426,
+   "U": 40.13359394903591,
+   "Dprime": 21.46794390980812,
+   "target": 21.463242255390476,
+   "mu": 20.0,
+   "f": -0.09403308835288726,
+   "hold_energy": 0.00022105554262954755,
+   "noise_seed": null,
+   "start": "the end of row 42",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 8.230061240066533e-06,
+    "dDprime": 6.49393421952027e-05,
+    "ds_or_dRL": 0.008386359739997573,
+    "mu_free": {
+     "mu": 0.0160465396607835,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988636401018,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 21.925017169418247,
+   "s_x": 21.697201961794747,
+   "theta": [
+    54.275099875163356,
+    54.275095038231825
+   ],
+   "RL": [
+    3.064297208327487,
+    3.0642968186749076
+   ],
+   "centers": [
+    [
+     10.848600776853047,
+     1.5762142719694021,
+     0.10555839819803561
+    ],
+    [
+     -10.848601184941698,
+     -1.576214142503332,
+     0.10555843531900805
+    ]
+   ],
+   "normals": [
+    [
+     -0.5838940789388324,
+     -0.5821118108282294,
+     -0.5658741417262785
+    ],
+    [
+     0.5838941474738155,
+     0.5821117853351563,
+     -0.5658740972334247
+    ]
+   ],
+   "offset": 4.480778716953182e-06,
+   "D": 21.70105907599743,
+   "D_in_regime": true
+  },
+  "47": {
+   "row": 47,
+   "k5": false,
+   "name": "r047_C8_375m3",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.0017906846781418411,
+   "gate_threshold": 0.001,
+   "torque": 0.0007017039002663635,
+   "U": 40.13536755884558,
+   "Dprime": 21.468020480138726,
+   "target": 21.463242255390476,
+   "mu": 20.0,
+   "f": -0.09556449496500363,
+   "hold_energy": 0.00022831431744790512,
+   "noise_seed": 62447,
+   "start": "the reference m5_57:r06_F375, each half moved toward the mid-plane by 1.6875",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 3.156016992855726e-06,
+    "dDprime": 1.1719474947824438e-05,
+    "ds_or_dRL": 0.0015163288483854842,
+    "mu_free": {
+     "mu": 0.010610886223830123,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988737495213,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 21.8486612405263,
+   "s_x": 21.699030877433117,
+   "theta": [
+    54.24531843715542,
+    54.24529811700017
+   ],
+   "RL": [
+    3.0648432987332925,
+    3.0648428956607923
+   ],
+   "centers": [
+    [
+     10.849515467708235,
+     1.2763266344573423,
+     0.09809108192461195
+    ],
+    [
+     -10.849515409724882,
+     -1.2763302135109975,
+     0.09809196323698362
+    ]
+   ],
+   "normals": [
+    [
+     0.5843159763305221,
+     0.5738062473652605,
+     0.5738651673429103
+    ],
+    [
+     -0.5843162641411992,
+     -0.5738058260557202,
+     0.5738652955568799
+    ]
+   ],
+   "offset": 2.509667920591596e-06,
+   "D": 21.740462449850412,
+   "D_in_regime": true
+  },
+  "44": {
+   "row": 44,
+   "k5": false,
+   "name": "r044_C8_375c4",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.01294112284961709,
+   "gate_threshold": 0.001,
+   "torque": 0.003241694450515315,
+   "U": 40.238397445192874,
+   "Dprime": 19.96681080989779,
+   "target": 19.963242255390476,
+   "mu": 20.0,
+   "f": -0.07137109014628606,
+   "hold_energy": 0.0001273458127167323,
+   "noise_seed": null,
+   "start": "the end of row 43",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 3.810723704966712e-05,
+    "dDprime": 0.0004169284612807189,
+    "ds_or_dRL": 0.17476792572825772,
+    "mu_free": {
+     "mu": 0.0789054880536053,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988568533861,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 22.616925453274234,
+   "s_x": 20.165218768868257,
+   "theta": [
+    55.6755863454271,
+    55.67559523557458
+   ],
+   "RL": [
+    3.0574056197855213,
+    3.0574059905076134
+   ],
+   "centers": [
+    [
+     10.082609647215522,
+     5.120772912593114,
+     0.10950346714394002
+    ],
+    [
+     -10.082609121652736,
+     -5.120773306735637,
+     0.10950393810508408
+    ]
+   ],
+   "normals": [
+    [
+     -0.5638779971419772,
+     -0.6367792311527032,
+     -0.5258838418431627
+    ],
+    [
+     0.563877868999891,
+     0.6367792292810154,
+     -0.5258839815096271
+    ]
+   ],
+   "offset": -6.3789708200090445e-06,
+   "D": 19.577820309635477,
+   "D_in_regime": true
+  },
+  "48": {
+   "row": 48,
+   "k5": false,
+   "name": "r048_C8_375m4",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.01157557900633585,
+   "gate_threshold": 0.001,
+   "torque": 0.003837072226646244,
+   "U": 40.268439926161804,
+   "Dprime": 19.968359497765654,
+   "target": 19.963242255390476,
+   "mu": 20.0,
+   "f": -0.10234484750355932,
+   "hold_energy": 0.00026186169526317034,
+   "noise_seed": 62448,
+   "start": "the reference m5_57:r06_F375, each half moved toward the mid-plane by 2.4375",
+   "second_step": false,
+   "second_step_values": {
+    "dU_rel": 0.00020124007162014568,
+    "dDprime": 0.00041549053094414035,
+    "ds_or_dRL": 0.18405927455172488,
+    "mu_free": {
+     "mu": 0.12918607616358246,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988682195756,
+   "k5_state": "not run",
+   "in_hold": false,
+   "pair_word": "TWO RINGS",
+   "s": 21.31185942830539,
+   "s_x": 20.23790227539762,
+   "theta": [
+    56.28534003037452,
+    56.285388578202515
+   ],
+   "RL": [
+    3.0617081516629985,
+    3.0617057022278082
+   ],
+   "centers": [
+    [
+     10.11895333158459,
+     3.3399918348493878,
+     0.09216903272856879
+    ],
+    [
+     -10.11894894381303,
+     -3.3400279093807157,
+     0.0921679574795653
+    ]
+   ],
+   "normals": [
+    [
+     -0.5550572770074012,
+     -0.6111464873656303,
+     -0.5642795319890493
+    ],
+    [
+     0.5550565721966114,
+     0.6111497280981019,
+     -0.5642767153684123
+    ]
+   ],
+   "offset": 2.001312447852399e-05,
+   "D": 20.024071523419998,
+   "D_in_regime": true
+  },
+  "49": {
+   "row": 49,
+   "k5": false,
+   "name": "r049_C8_375r2",
+   "grid": "P375",
+   "kind": "release",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00011430529028044345,
+   "gate_threshold": 0.001,
+   "torque": 4.9173181303424264e-05,
+   "U": 39.9632000593886,
+   "Dprime": 24.837938645733,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62449,
+   "start": "the end of row 42",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.1946389433248328e-09,
+    "dDprime": 0.0001547549717137997,
+    "ds_or_dRL": 8.74966597166349e-05,
+    "mu_free": {
+     "mu": 0.0003225528061338249,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988780626203,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 24.806811278913734,
+   "s_x": 24.787888126037707,
+   "theta": [
+    36.41801409959693,
+    36.41801406344406
+   ],
+   "RL": [
+    3.0451011946888467,
+    3.045101207750958
+   ],
+   "centers": [
+    [
+     12.39394406751114,
+     0.48437795816191015,
+     0.18223754329809494
+    ],
+    [
+     -12.393944058526568,
+     -0.48437798565495715,
+     0.18223755294913013
+    ]
+   ],
+   "normals": [
+    [
+     0.804707183504231,
+     0.404854900289899,
+     0.4342106154021846
+    ],
+    [
+     0.80470718387883,
+     0.4048549005220147,
+     -0.43421061449153053
+    ]
+   ],
+   "offset": 5.3617540629602445e-08,
+   "D": 24.815159866457073,
+   "D_in_regime": true
+  },
+  "50": {
+   "row": 50,
+   "k5": false,
+   "name": "r050_C8_375r4",
+   "grid": "P375",
+   "kind": "release",
+   "group": "C8",
+   "end_state": "CAPPED",
+   "reason": null,
+   "word": "CAPPED",
+   "rule": null,
+   "iterations": 10000,
+   "message": "CUT BY THE ITERATION CAP (the callback count)",
+   "restarts": [],
+   "gate": 0.00010213490082952478,
+   "gate_threshold": 0.001,
+   "torque": 4.151041625914095e-05,
+   "U": 39.96320062576704,
+   "Dprime": 24.837458338306153,
+   "target": null,
+   "mu": null,
+   "f": null,
+   "hold_energy": null,
+   "noise_seed": 62450,
+   "start": "the end of row 44",
+   "second_step": true,
+   "second_step_values": {
+    "dU_rel": 1.579249508942837e-08,
+    "dDprime": 0.00022415753153026685,
+    "ds_or_dRL": 0.0001757070488572765,
+    "mu_free": {
+     "mu": 0.0014238082070546956,
+     "in_regime": true
+    }
+   },
+   "regime": true,
+   "share": 0.9999988777072841,
+   "k5_state": "not run",
+   "in_hold": null,
+   "pair_word": "TWO RINGS",
+   "s": 24.806860092662507,
+   "s_x": 24.787489055822846,
+   "theta": [
+    36.42815981431392,
+    36.428159667740495
+   ],
+   "RL": [
+    3.0450953696449616,
+    3.0450953757820067
+   ],
+   "centers": [
+    [
+     12.393744502820171,
+     0.49007502053348667,
+     0.1821653968783832
+    ],
+    [
+     -12.393744553002675,
+     -0.4900749498252707,
+     0.18216542673938435
+    ]
+   ],
+   "normals": [
+    [
+     0.8046020457643951,
+     0.40507135995979465,
+     0.4342035712567009
+    ],
+    [
+     0.8046020472834846,
+     0.40507135994796867,
+     -0.4342035684527806
+    ]
+   ],
+   "offset": 2.913390773073843e-08,
+   "D": 24.81332027452552,
+   "D_in_regime": true
+  },
+  "51": {
+   "row": 51,
+   "k5": false,
+   "name": "r051_I05_23.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "52": {
+   "row": 52,
+   "k5": false,
+   "name": "r052_I05_21.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "53": {
+   "row": 53,
+   "k5": false,
+   "name": "r053_I05_19.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "54": {
+   "row": 54,
+   "k5": false,
+   "name": "r054_I05_17.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "55": {
+   "row": 55,
+   "k5": false,
+   "name": "r055_I05_15.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "56": {
+   "row": 56,
+   "k5": false,
+   "name": "r056_I05_14.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "57": {
+   "row": 57,
+   "k5": false,
+   "name": "r057_I05_13.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "58": {
+   "row": 58,
+   "k5": false,
+   "name": "r058_I05_12.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "59": {
+   "row": 59,
+   "k5": false,
+   "name": "r059_I05_11.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "60": {
+   "row": 60,
+   "k5": false,
+   "name": "r060_I05_9.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "61": {
+   "row": 61,
+   "k5": false,
+   "name": "r061_I05_7.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "62": {
+   "row": 62,
+   "k5": false,
+   "name": "r062_I05_5.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "63": {
+   "row": 63,
+   "k5": false,
+   "name": "r063_I05_3.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "64": {
+   "row": 64,
+   "k5": false,
+   "name": "r064_I05_1.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "65": {
+   "row": 65,
+   "k5": false,
+   "name": "r065_O05_9.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "66": {
+   "row": 66,
+   "k5": false,
+   "name": "r066_O05_11.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "67": {
+   "row": 67,
+   "k5": false,
+   "name": "r067_O05_13.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "68": {
+   "row": 68,
+   "k5": false,
+   "name": "r068_O05_15.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "69": {
+   "row": 69,
+   "k5": false,
+   "name": "r069_O05_19.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "70": {
+   "row": 70,
+   "k5": false,
+   "name": "r070_O05_23.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "71": {
+   "row": 71,
+   "k5": false,
+   "name": "r071_C9_05_19.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "72": {
+   "row": 72,
+   "k5": false,
+   "name": "r072_C9_05_15.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "73": {
+   "row": 73,
+   "k5": false,
+   "name": "r073_C9_05_11.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "74": {
+   "row": 74,
+   "k5": false,
+   "name": "r074_S05_19.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "75": {
+   "row": 75,
+   "k5": false,
+   "name": "r075_S05_14.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "76": {
+   "row": 76,
+   "k5": false,
+   "name": "r076_S05_11.5",
+   "grid": "P",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "77": {
+   "row": 77,
+   "k5": false,
+   "name": "r077_Rel05_in",
+   "grid": "P",
+   "kind": "release",
+   "group": "ladder_release",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "78": {
+   "row": 78,
+   "k5": false,
+   "name": "r078_Rel05_out",
+   "grid": "P",
+   "kind": "release",
+   "group": "ladder_release",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "81": {
+   "row": 81,
+   "k5": false,
+   "name": "r081_I375_23.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "82": {
+   "row": 82,
+   "k5": false,
+   "name": "r082_I375_21.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "83": {
+   "row": 83,
+   "k5": false,
+   "name": "r083_I375_19.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "84": {
+   "row": 84,
+   "k5": false,
+   "name": "r084_I375_17.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "85": {
+   "row": 85,
+   "k5": false,
+   "name": "r085_I375_15.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "86": {
+   "row": 86,
+   "k5": false,
+   "name": "r086_I375_14.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "87": {
+   "row": 87,
+   "k5": false,
+   "name": "r087_I375_13.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "88": {
+   "row": 88,
+   "k5": false,
+   "name": "r088_I375_12.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "89": {
+   "row": 89,
+   "k5": false,
+   "name": "r089_I375_11.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "90": {
+   "row": 90,
+   "k5": false,
+   "name": "r090_I375_9.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "91": {
+   "row": 91,
+   "k5": false,
+   "name": "r091_I375_7.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "92": {
+   "row": 92,
+   "k5": false,
+   "name": "r092_I375_5.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "93": {
+   "row": 93,
+   "k5": false,
+   "name": "r093_I375_3.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "94": {
+   "row": 94,
+   "k5": false,
+   "name": "r094_I375_1.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "95": {
+   "row": 95,
+   "k5": false,
+   "name": "r095_O375_9.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "96": {
+   "row": 96,
+   "k5": false,
+   "name": "r096_O375_11.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "97": {
+   "row": 97,
+   "k5": false,
+   "name": "r097_O375_13.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "98": {
+   "row": 98,
+   "k5": false,
+   "name": "r098_O375_15.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "99": {
+   "row": 99,
+   "k5": false,
+   "name": "r099_O375_19.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "100": {
+   "row": 100,
+   "k5": false,
+   "name": "r100_O375_23.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "ladder",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "101": {
+   "row": 101,
+   "k5": false,
+   "name": "r101_C9_375_19.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "102": {
+   "row": 102,
+   "k5": false,
+   "name": "r102_C9_375_15.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "103": {
+   "row": 103,
+   "k5": false,
+   "name": "r103_C9_375_11.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "C9",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "104": {
+   "row": 104,
+   "k5": false,
+   "name": "r104_S375_19.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "105": {
+   "row": 105,
+   "k5": false,
+   "name": "r105_S375_14.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "106": {
+   "row": 106,
+   "k5": false,
+   "name": "r106_S375_11.5",
+   "grid": "P375",
+   "kind": "held",
+   "group": "second",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "107": {
+   "row": 107,
+   "k5": false,
+   "name": "r107_Rel375_in",
+   "grid": "P375",
+   "kind": "release",
+   "group": "ladder_release",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  },
+  "108": {
+   "row": 108,
+   "k5": false,
+   "name": "r108_Rel375_out",
+   "grid": "P375",
+   "kind": "release",
+   "group": "ladder_release",
+   "end_state": "NOT RUN",
+   "reason": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  }
+ },
+ "C7": {
+  "0.5": {
+   "spacing": 0.5,
+   "grid": "H1",
+   "nu": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "free": {
+    "U": 19.497928342958982,
+    "center": [
+     -7.204831602367451e-06,
+     -1.4710765924597311e-06,
+     0.0001139542568355196
+    ],
+    "normal": [
+     -3.535846298367171e-05,
+     -0.9999999993209795,
+     1.0383647533714508e-05
+    ],
+    "RL": 2.93905183270342,
+    "Dnu": -9.91669676982059e-07
+   },
+   "rows": {
+    "11": {
+     "row": 11,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "direct",
+     "j": 1,
+     "target": 0.249999008330323,
+     "U": 19.498964083258677,
+     "Dnu": 0.2496839429463801,
+     "center": [
+      -4.666591475428456e-06,
+      0.24961002482047398,
+      3.399021448808225e-05
+     ],
+     "RL": 2.940310716787156,
+     "normal": [
+      1.9069515889568955e-05,
+      0.9999999997924843,
+      -7.1683394447949124e-06
+     ],
+     "share": 0.9999991722745237,
+     "one_ring": true,
+     "coord": 0.24961002482047398,
+     "drift": 8.000431695530409e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0009512961897970061,
+     "FELL": false
+    },
+    "12": {
+     "row": 12,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "direct",
+     "j": 2,
+     "target": 0.7499990083303231,
+     "U": 19.507300616936064,
+     "Dnu": 0.7490528246872704,
+     "center": [
+      -1.5125705162284483e-05,
+      0.7488303423997607,
+      3.3499434106219523e-05
+     ],
+     "RL": 2.940310083739863,
+     "normal": [
+      3.4333126686884756e-05,
+      0.9999999993261413,
+      -1.2998232949240003e-05
+     ],
+     "share": 0.9999991743933895,
+     "one_ring": true,
+     "coord": 0.7488303423997607,
+     "drift": 8.084379220667034e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0001609108529712479,
+     "FELL": false
+    },
+    "13": {
+     "row": 13,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "direct",
+     "j": 4,
+     "target": 1.749999008330323,
+     "U": 19.549151935772212,
+     "Dnu": 1.7477754560479932,
+     "center": [
+      0.0002760515463582091,
+      1.7472527338533412,
+      9.561806581359958e-05
+     ],
+     "RL": 2.940335251579612,
+     "normal": [
+      -0.0003196856785339407,
+      0.9999999483874679,
+      -3.203324140782786e-05
+     ],
+     "share": 0.9999991767200563,
+     "one_ring": true,
+     "coord": 1.7472527338533412,
+     "drift": 0.00028384924089477025,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.02038031505965742,
+     "FELL": false
+    },
+    "14": {
+     "row": 14,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "direct",
+     "j": 6,
+     "target": 2.749999008330323,
+     "U": 19.624690136977105,
+     "Dnu": 2.7445839385294795,
+     "center": [
+      0.06674654364257904,
+      2.728538923924016,
+      0.050123816666888796
+     ],
+     "RL": 2.940576976110455,
+     "normal": [
+      0.11401056663391927,
+      -0.9927830588740509,
+      0.037193933759356895
+     ],
+     "share": 0.9999991365522278,
+     "one_ring": true,
+     "coord": 2.728538923924016,
+     "drift": 0.08340892802108618,
+     "DRIFT": false,
+     "normal_deg_from_free": 6.889465759636985,
+     "FELL": false
+    },
+    "15": {
+     "row": 15,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "moved",
+     "j": 1,
+     "target": 0.249999008330323,
+     "U": 19.498964083939626,
+     "Dnu": 0.24968404943379444,
+     "center": [
+      -3.246988536624272e-06,
+      0.2496101590007088,
+      3.587537676814642e-05
+     ],
+     "RL": 2.940310858257611,
+     "normal": [
+      1.555352470940012e-05,
+      0.999999999868121,
+      -4.673937653197789e-06
+     ],
+     "share": 0.999999172274217,
+     "one_ring": true,
+     "coord": 0.2496101590007088,
+     "drift": 7.817912786868561e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0011809553730969516,
+     "FELL": false
+    },
+    "16": {
+     "row": 16,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "moved",
+     "j": 2,
+     "target": 0.7499990083303231,
+     "U": 19.507300616105248,
+     "Dnu": 0.7490527832389309,
+     "center": [
+      -5.857006367296011e-06,
+      0.7488302963386796,
+      3.134863235756106e-05
+     ],
+     "RL": 2.940310236943161,
+     "normal": [
+      1.4596220044849013e-05,
+      0.9999999998653042,
+      -7.5061370607802454e-06
+     ],
+     "share": 0.9999991743919661,
+     "one_ring": true,
+     "coord": 0.7488302963386796,
+     "drift": 8.261661956445445e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0012009591146087658,
+     "FELL": false
+    },
+    "17": {
+     "row": 17,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "moved",
+     "j": 4,
+     "target": 1.749999008330323,
+     "U": 19.549151938110576,
+     "Dnu": 1.7477755235926808,
+     "center": [
+      -1.693065480852735e-05,
+      1.7472528856448466,
+      3.2806908568527194e-05
+     ],
+     "RL": 2.940335116897657,
+     "normal": [
+      2.317149566994973e-05,
+      0.9999999995839487,
+      -1.7180936988713694e-05
+     ],
+     "share": 0.9999991771348621,
+     "one_ring": true,
+     "coord": 1.7472528856448466,
+     "drift": 8.172810879863814e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.000799527908570526,
+     "FELL": false
+    },
+    "18": {
+     "row": 18,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "moved",
+     "j": 6,
+     "target": 2.749999008330323,
+     "U": 19.625315471200352,
+     "Dnu": 2.746450121101705,
+     "center": [
+      -5.05020388976938e-05,
+      2.7456183252135653,
+      2.5014935176692447e-05
+     ],
+     "RL": 2.940510377922118,
+     "normal": [
+      6.184309739021003e-05,
+      0.9999999979425999,
+      -1.703619120692302e-05
+     ],
+     "share": 0.9999991785733874,
+     "one_ring": true,
+     "coord": 2.7456183252135653,
+     "drift": 9.891840625842483e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0015645965222383232,
+     "FELL": false
+    },
+    "19": {
+     "row": 19,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": null,
+     "start_type": null,
+     "j": 2,
+     "target": null,
+     "U": 19.49792834239654,
+     "Dnu": 3.059375848552767e-05,
+     "center": [
+      -2.384825574300805e-07,
+      4.534479181258788e-05,
+      2.6758150261598143e-07
+     ],
+     "RL": 2.9390514224380415,
+     "normal": [
+      4.7923201593818075e-06,
+      0.9999999999885114,
+      -1.0409978418781992e-07
+     ],
+     "share": 0.9999991673407983,
+     "one_ring": true,
+     "coord": 4.534479181258788e-05,
+     "drift": 0.00011389991293791639,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0018476961652635268,
+     "FELL": false
+    },
+    "20": {
+     "row": 20,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": null,
+     "start_type": null,
+     "j": 6,
+     "target": null,
+     "U": 19.497928343150306,
+     "Dnu": -4.453562086352782e-05,
+     "center": [
+      2.638980657377581e-05,
+      -6.59992578923006e-05,
+      1.1668807156354542e-05
+     ],
+     "RL": 2.939054413639751,
+     "normal": [
+      0.00018665327421466888,
+      -0.9999999823211964,
+      2.276317793075997e-05
+     ],
+     "share": 0.9999991673400384,
+     "one_ring": true,
+     "coord": -6.59992578923006e-05,
+     "drift": 0.00010766110221549373,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.012740095626816897,
+     "FELL": false
+    }
+   },
+   "clauses": {
+    "i": true,
+    "ii_a": true,
+    "ii_b": false,
+    "iii": true,
+    "gains": {
+     "direct": [
+      0.9984459835882658,
+      0.9984406351585733,
+      0.9984223914535807,
+      0.9812861900706746
+     ],
+     "moved": [
+      0.998446520309205,
+      0.9984402746759415,
+      0.9984225893061671,
+      0.9983654395687187
+     ]
+    },
+    "reproducible": [
+     {
+      "j": 1,
+      "d_coord": 1.3418023481204244e-07,
+      "dU_rel": 3.4922287284189224e-11,
+      "normal_deg": 0.00024699746840812657,
+      "ok": true
+     },
+     {
+      "j": 2,
+      "d_coord": 4.606108106042228e-08,
+      "dU_rel": 4.2589931581460405e-11,
+      "normal_deg": 0.001173806188367948,
+      "ok": true
+     },
+     {
+      "j": 4,
+      "d_coord": 1.5179150536503982e-07,
+      "dU_rel": 1.1961465151699713e-10,
+      "normal_deg": 0.0196626924940733,
+      "ok": true
+     },
+     {
+      "j": 6,
+      "d_coord": 0.017079401289549434,
+      "dU_rel": 3.1863652034780365e-05,
+      "normal_deg": 6.890790368014373,
+      "ok": false
+     }
+    ],
+    "releases": [
+     {
+      "row": 19,
+      "ok": true,
+      "dU_rel": 2.8846147692718205e-11
+     },
+     {
+      "row": 20,
+      "ok": true,
+      "dU_rel": 9.812595180846984e-12
+     }
+    ]
+   },
+   "free_center_offset_from_node_plane": 1.4710765924597311e-06,
+   "targets_kept": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "met": false,
+   "word": "not met"
+  },
+  "0.375": {
+   "spacing": 0.375,
+   "grid": "H2",
+   "nu": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "free": {
+    "U": 19.55730355505565,
+    "center": [
+     -3.2799153997739156e-06,
+     -5.037917756364809e-07,
+     5.242154262106605e-05
+    ],
+    "normal": [
+     2.2890205218829753e-05,
+     0.9999999997243265,
+     -5.233098923751289e-06
+    ],
+    "RL": 2.9321124985987947,
+    "Dnu": -4.735642217248178e-07
+   },
+   "rows": {
+    "21": {
+     "row": 21,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "direct",
+     "j": 1,
+     "target": 0.18749952643577827,
+     "U": 19.532766392927737,
+     "Dnu": 0.1871991675930781,
+     "center": [
+      -0.005846884198335334,
+      0.17862405404583392,
+      -0.00045572195001479846
+     ],
+     "RL": 3.0336339896807316,
+     "normal": [
+      0.6228473019519086,
+      -0.6091231177783509,
+      0.490948333166749
+     ],
+     "share": 0.9999991348398254,
+     "one_ring": true,
+     "coord": 0.17862405404583392,
+     "drift": 0.005865656043841217,
+     "DRIFT": false,
+     "normal_deg_from_free": 52.47471875790339,
+     "FELL": true
+    },
+    "22": {
+     "row": 22,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "direct",
+     "j": 2,
+     "target": 0.5624995264357783,
+     "U": 19.53727643478335,
+     "Dnu": 0.5616256939927425,
+     "center": [
+      -0.007858905557127363,
+      0.5343403147782858,
+      0.0034199639053738395
+     ],
+     "RL": 3.0341347766832825,
+     "normal": [
+      0.6213793421291005,
+      -0.5999868808206004,
+      0.5038883368548762
+     ],
+     "share": 0.9999991434824734,
+     "one_ring": true,
+     "coord": 0.5343403147782858,
+     "drift": 0.008546999227091491,
+     "DRIFT": false,
+     "normal_deg_from_free": 53.131871766847866,
+     "FELL": true
+    },
+    "23": {
+     "row": 23,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "direct",
+     "j": 4,
+     "target": 1.3124995264357784,
+     "U": 19.559772655385242,
+     "Dnu": 1.3104306772106695,
+     "center": [
+      -0.038317387790414624,
+      1.2494432273279747,
+      -0.03409942742341695
+     ],
+     "RL": 3.0336136041340507,
+     "normal": [
+      0.6133165029400146,
+      -0.6207273316133151,
+      0.4884060267949659
+     ],
+     "share": 0.9999991374284656,
+     "one_ring": true,
+     "coord": 1.2494432273279747,
+     "drift": 0.05132562371815219,
+     "DRIFT": false,
+     "normal_deg_from_free": 51.63157162139817,
+     "FELL": true
+    },
+    "24": {
+     "row": 24,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "direct",
+     "j": 6,
+     "target": 2.0624995264357784,
+     "U": 19.600379142844602,
+     "Dnu": 2.059048948330955,
+     "center": [
+      -0.038694396767156004,
+      1.9406142452558175,
+      0.0732449657119853
+     ],
+     "RL": 3.0349960717005846,
+     "normal": [
+      -0.6023812380318816,
+      0.5764280406874016,
+      0.5521481304654224
+     ],
+     "share": 0.9999991321644782,
+     "one_ring": true,
+     "coord": 1.9406142452558175,
+     "drift": 0.08278980036949352,
+     "DRIFT": false,
+     "normal_deg_from_free": 54.801469199290786,
+     "FELL": true
+    },
+    "25": {
+     "row": 25,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": true,
+     "start_type": "moved",
+     "j": 1,
+     "target": 0.18749952643577827,
+     "U": 19.557886019588622,
+     "Dnu": 0.18720009272506313,
+     "center": [
+      -1.4632063783725184e-06,
+      0.18718525203305494,
+      1.7395416999948354e-05
+     ],
+     "RL": 2.932798243901597,
+     "normal": [
+      -1.1456857640597575e-05,
+      -0.9999999999309118,
+      2.630004659769689e-06
+     ],
+     "share": 0.9999991356042923,
+     "one_ring": true,
+     "coord": 0.18718525203305494,
+     "drift": 3.507320783297073e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 0.0006718460860393197,
+     "FELL": false
+    },
+    "26": {
+     "row": 26,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "moved",
+     "j": 2,
+     "target": 0.5624995264357783,
+     "U": 19.53747789658952,
+     "Dnu": 0.5615463444426736,
+     "center": [
+      0.0042500810187898145,
+      0.5333030711029316,
+      0.010348405318569854
+     ],
+     "RL": 3.0341635939644545,
+     "normal": [
+      0.6037547670350594,
+      -0.5941330552704861,
+      0.5314942087336407
+     ],
+     "share": 0.9999991355137191,
+     "one_ring": true,
+     "coord": 0.5333030711029316,
+     "drift": 0.01113994439622976,
+     "DRIFT": false,
+     "normal_deg_from_free": 53.54993208233426,
+     "FELL": true
+    },
+    "27": {
+     "row": 27,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "moved",
+     "j": 4,
+     "target": 1.3124995264357784,
+     "U": 19.560049508418842,
+     "Dnu": 1.3104426663265296,
+     "center": [
+      -0.04376389210799292,
+      1.2522715316860007,
+      -0.021513893415021003
+     ],
+     "RL": 3.0330961062085873,
+     "normal": [
+      0.5881779363390149,
+      -0.6519586834300055,
+      0.4785358819401025
+     ],
+     "share": 0.999999131851632,
+     "one_ring": true,
+     "coord": 1.2522715316860007,
+     "drift": 0.04878623904671017,
+     "DRIFT": false,
+     "normal_deg_from_free": 49.31138661359848,
+     "FELL": true
+    },
+    "28": {
+     "row": 28,
+     "word": "CAPPED",
+     "rule": null,
+     "in_hold": false,
+     "start_type": "moved",
+     "j": 6,
+     "target": 2.0624995264357784,
+     "U": 19.599734035408147,
+     "Dnu": 2.059066681803811,
+     "center": [
+      -0.06111106603565451,
+      1.9423143035372596,
+      0.027514207769431913
+     ],
+     "RL": 3.0370023914541897,
+     "normal": [
+      -0.6493598229087064,
+      0.5747741067363076,
+      0.4979623947824306
+     ],
+     "share": 0.9999991336157119,
+     "one_ring": true,
+     "coord": 1.9423143035372596,
+     "drift": 0.06699485970793473,
+     "DRIFT": false,
+     "normal_deg_from_free": 54.917408902513216,
+     "FELL": true
+    },
+    "29": {
+     "row": 29,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": null,
+     "start_type": null,
+     "j": 2,
+     "target": null,
+     "U": 19.53219797339538,
+     "Dnu": -9.037581080526016e-07,
+     "center": [
+      6.410968340513263e-05,
+      1.0073619735841104e-07,
+      4.524154241381569e-05
+     ],
+     "RL": 3.0338176057543875,
+     "normal": [
+      0.6201846626498254,
+      -0.613991414431411,
+      0.4882474036986141
+     ],
+     "share": 0.999999140609631,
+     "one_ring": true,
+     "coord": 1.0073619735841104e-07,
+     "drift": 6.777101467487689e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 52.1221738594039,
+     "FELL": true
+    },
+    "30": {
+     "row": 30,
+     "word": "CONVERGED",
+     "rule": "a",
+     "in_hold": null,
+     "start_type": null,
+     "j": 6,
+     "target": null,
+     "U": 19.532197973671572,
+     "Dnu": 2.2099892638982167e-05,
+     "center": [
+      -8.264473340578848e-06,
+      2.3192062920634402e-05,
+      -1.1628558273914727e-05
+     ],
+     "RL": 3.0338288400478572,
+     "normal": [
+      -0.6140882645505055,
+      0.6200992760398434,
+      0.48823405370396966
+     ],
+     "share": 0.999999140612004,
+     "one_ring": true,
+     "coord": 2.3192062920634402e-05,
+     "drift": 6.424376423064311e-05,
+     "DRIFT": false,
+     "normal_deg_from_free": 51.67782869109262,
+     "FELL": true
+    }
+   },
+   "clauses": {},
+   "free_center_offset_from_node_plane": 5.037917756364809e-07,
+   "targets_kept": [],
+   "word": "no label (FELL)",
+   "met": false
+  }
+ },
+ "C8": {
+  "0.5": {
+   "spacing": 0.5,
+   "reference": "r002_B05h",
+   "rows": {
+    "31": {
+     "row": 31,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": 25.033866203417503,
+     "start_type": "continuation",
+     "U": 39.90387759346356,
+     "Dprime": 25.035372677633006,
+     "s": 25.054141164883756,
+     "s_x": 25.05414116418143,
+     "theta": [
+      0.00046845183673467064,
+      0.0004665527314533488
+     ],
+     "RL": [
+      2.956596214417799,
+      2.956596214490532
+     ],
+     "c": [
+      [
+       12.52707058788029,
+       9.397082706857275e-05,
+       6.327492087502129e-07
+      ],
+      [
+       -12.527070576301142,
+       -9.362501405449455e-05,
+       2.260506685009592e-07
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999999665763,
+       8.17546158104719e-06,
+       9.68409784287732e-08
+      ],
+      [
+       0.9999999999668467,
+       8.142787521491769e-06,
+       -4.05570410786072e-08
+      ]
+     ],
+     "f": -0.030129484310066346,
+     "in_hold": true,
+     "drift": [
+      0.00020235983112132624,
+      0.00022392605075303342
+     ],
+     "DRIFT": false
+    },
+    "32": {
+     "row": 32,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": 23.033866203417503,
+     "start_type": "continuation",
+     "U": 40.018147337678144,
+     "Dprime": 23.04005259411998,
+     "s": 23.064900784273814,
+     "s_x": 23.064900783732732,
+     "theta": [
+      0.0005346054882201054,
+      0.0005346000342307741
+     ],
+     "RL": [
+      2.9512445436348034,
+      2.951244543629411
+     ],
+     "c": [
+      [
+       11.53245039185967,
+       7.899400169969626e-05,
+       3.453121749469101e-09
+      ],
+      [
+       -11.53245039187306,
+       -7.89933009241423e-05,
+       4.453704023102133e-09
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999999564697,
+       9.330628447680833e-06,
+       3.368320958196856e-10
+      ],
+      [
+       0.9999999999564706,
+       9.330533641140351e-06,
+       -4.5865264800815785e-10
+      ]
+     ],
+     "f": -0.12372781404955902,
+     "in_hold": true,
+     "drift": [
+      0.0002172837722392724,
+      0.00023853802784556865
+     ],
+     "DRIFT": false
+    },
+    "33": {
+     "row": 33,
+     "word": "TWO RINGS",
+     "rule": "c",
+     "target": 21.033866203417503,
+     "start_type": "continuation",
+     "U": 40.24187953850701,
+     "Dprime": 21.04322343181215,
+     "s": 21.072221056216286,
+     "s_x": 21.07222105321767,
+     "theta": [
+      0.0013420648242356361,
+      0.001342067539934194
+     ],
+     "RL": [
+      2.949954070080645,
+      2.949954070059983
+     ],
+     "c": [
+      [
+       10.53611052657716,
+       0.00017774597741144414,
+       -3.2713224697811404e-10
+      ],
+      [
+       -10.536110526640512,
+       -0.000177746600980996,
+       -3.8289604151802297e-10
+      ]
+     ],
+     "nu": [
+      [
+       0.999999999725671,
+       2.342344957584628e-05,
+       -1.2429138773176602e-10
+      ],
+      [
+       0.9999999997256699,
+       2.3423497768361305e-05,
+       -1.0056568472904282e-11
+      ]
+     ],
+     "f": -0.18714456789297174,
+     "in_hold": true,
+     "drift": [
+      0.0001187455215204509,
+      0.00014016925380607635
+     ],
+     "DRIFT": false
+    },
+    "34": {
+     "row": 34,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 19.033866203417503,
+     "start_type": "continuation",
+     "U": 40.28146955096057,
+     "Dprime": 19.036129417071827,
+     "s": 24.382333980199313,
+     "s_x": 19.176717242672638,
+     "theta": [
+      35.17702702448661,
+      35.17702673337062
+     ],
+     "RL": [
+      2.947229117276148,
+      2.9472291176052785
+     ],
+     "c": [
+      [
+       9.588358615773672,
+       7.529138810057902,
+       8.054787558781007e-08
+      ],
+      [
+       -9.588358626898966,
+       -7.529138850968408,
+       8.532942958420784e-08
+      ]
+     ],
+     "nu": [
+      [
+       0.8173759555235871,
+       0.5761046322776274,
+       4.033244219196847e-07
+      ],
+      [
+       0.8173759584507359,
+       0.5761046281246178,
+       -3.696998851679703e-07
+      ]
+     ],
+     "f": -0.04526427308647385,
+     "in_hold": false,
+     "drift": [
+      7.528842789460933,
+      7.528821863910827
+     ],
+     "DRIFT": true
+    },
+    "35": {
+     "row": 35,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": 25.033866203417503,
+     "start_type": "moved",
+     "U": 39.90387759331162,
+     "Dprime": 25.035372694780744,
+     "s": 25.05414127649445,
+     "s_x": 25.054141275787224,
+     "theta": [
+      0.00047014486014120997,
+      0.0004688266922112101
+     ],
+     "RL": [
+      2.956596667313177,
+      2.956596666679039
+     ],
+     "c": [
+      [
+       12.527070643439423,
+       9.424717044524413e-05,
+       5.196876041778876e-07
+      ],
+      [
+       -12.527070632347801,
+       -9.40019259230369e-05,
+       2.6141473913961225e-07
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999999663343,
+       8.205169378291156e-06,
+       8.184430774620869e-08
+      ],
+      [
+       0.9999999999665228,
+       8.182427616137824e-06,
+       -4.8786771229548716e-08
+      ]
+     ],
+     "f": -0.03012982726481539,
+     "in_hold": true,
+     "drift": [
+      0.00020207767838774216,
+      0.00022354758001087607
+     ],
+     "DRIFT": false
+    },
+    "36": {
+     "row": 36,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": 23.033866203417503,
+     "start_type": "moved",
+     "U": 40.01814734571819,
+     "Dprime": 23.040052534433528,
+     "s": 23.06490079440989,
+     "s_x": 23.064900788206216,
+     "theta": [
+      0.0018101724875452109,
+      0.001810082887899113
+     ],
+     "RL": [
+      2.951244701195602,
+      2.9512447024175628
+     ],
+     "c": [
+      [
+       11.532450395251852,
+       0.0002674860119439797,
+       2.3289102142701405e-07
+      ],
+      [
+       -11.532450392954363,
+       -0.00026746657163182245,
+       1.0774263527229922e-07
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999995009263,
+       3.159346110401652e-05,
+       2.5875484145989752e-08
+      ],
+      [
+       0.9999999995009757,
+       3.1591904603657365e-05,
+       -1.32447306038729e-08
+      ]
+     ],
+     "f": -0.12372662032049675,
+     "in_hold": true,
+     "drift": [
+      3.050928646468794e-05,
+      5.204150709563901e-05
+     ],
+     "DRIFT": false
+    },
+    "37": {
+     "row": 37,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": 21.033866203417503,
+     "start_type": "moved",
+     "U": 40.24187953913521,
+     "Dprime": 21.0432234038504,
+     "s": 21.072221331717035,
+     "s_x": 21.072221259253972,
+     "theta": [
+      0.0065969290291404735,
+      0.006598479758457553
+     ],
+     "RL": [
+      2.9499546503010783,
+      2.949954650590319
+     ],
+     "c": [
+      [
+       10.536110629866393,
+       0.0008736809224009692,
+       2.5404048030223716e-08
+      ],
+      [
+       -10.536110629387581,
+       -0.0008738645978901657,
+       3.2538288471672476e-08
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999933716053,
+       0.00011513813228593068,
+       2.408416873495119e-09
+      ],
+      [
+       0.9999999933684887,
+       0.00011516519803934581,
+       -1.3573687268595831e-09
+      ]
+     ],
+     "f": -0.18714400865796676,
+     "in_hold": true,
+     "drift": [
+      0.0005777573874005607,
+      0.0005571095283046603
+     ],
+     "DRIFT": false
+    },
+    "38": {
+     "row": 38,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 19.033866203417503,
+     "start_type": "moved",
+     "U": 40.27951541585019,
+     "Dprime": 19.036379832612404,
+     "s": 24.13428238432789,
+     "s_x": 19.190248298353517,
+     "theta": [
+      35.3280368833736,
+      34.9019964309511
+     ],
+     "RL": [
+      2.947580335740895,
+      2.9483422588717807
+     ],
+     "c": [
+      [
+       9.564243469225152,
+       7.517558086076448,
+       -1.1972163099087065e-05
+      ],
+      [
+       -9.626004829128364,
+       -7.117945200586875,
+       -2.127182025497474e-05
+      ]
+     ],
+     "nu": [
+      [
+       0.8158547258832922,
+       0.5782569160545229,
+       -7.272558558734816e-05
+      ],
+      [
+       0.8201319393572192,
+       0.5721744488196304,
+       4.6520089243647874e-05
+      ]
+     ],
+     "f": -0.05027258389802114,
+     "in_hold": false,
+     "drift": [
+      7.517262065472085,
+      7.117628213610401
+     ],
+     "DRIFT": true
+    },
+    "39": {
+     "row": 39,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": null,
+     "start_type": null,
+     "U": 39.898680250192754,
+     "Dprime": 25.533856232199994,
+     "s": 25.52536344397887,
+     "s_x": 25.525363443969127,
+     "theta": [
+      4.216466413720589e-05,
+      4.21733070939713e-05
+     ],
+     "RL": [
+      2.959936826300955,
+      2.95993682941684
+     ],
+     "c": [
+      [
+       12.762681721542167,
+       1.1150551560659313e-05,
+       6.292142173811758e-09
+      ],
+      [
+       -12.762681722426958,
+       -1.1150169403889438e-05,
+       -2.112352453578678e-09
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999999997292,
+       7.358819539648714e-07,
+       -3.0143955001053007e-10
+      ],
+      [
+       0.9999999999997291,
+       7.361103968216509e-07,
+       -6.489379086629362e-10
+      ]
+     ],
+     "f": null,
+     "in_hold": null,
+     "drift": [
+      0.0002850661299284603,
+      0.0003062609647560354
+     ],
+     "DRIFT": false
+    },
+    "40": {
+     "row": 40,
+     "word": "TWO RINGS",
+     "rule": "a",
+     "target": null,
+     "start_type": null,
+     "U": 39.89868025080925,
+     "Dprime": 25.533864788393387,
+     "s": 25.52536983016178,
+     "s_x": 25.525369821876946,
+     "theta": [
+      0.001576364203624901,
+      0.0015764062825388285
+     ],
+     "RL": [
+      2.959936978307255,
+      2.959936980426965
+     ],
+     "c": [
+      [
+       12.762684911296189,
+       0.0003251740052908248,
+       -5.396652085280287e-09
+      ],
+      [
+       -12.762684910580758,
+       -0.0003251696435381555,
+       -2.948596933017239e-09
+      ]
+     ],
+     "nu": [
+      [
+       0.9999999996215244,
+       2.7512745397182844e-05,
+       5.080760162053857e-10
+      ],
+      [
+       0.9999999996215042,
+       2.751348201816639e-05,
+       2.0184850647026153e-09
+      ]
+     ],
+     "f": null,
+     "in_hold": null,
+     "drift": [
+      3.100685662704914e-05,
+      1.807062018362483e-05
+     ],
+     "DRIFT": false
+    }
+   },
+   "step_from_reference": {
+    "dU": 0.005197343168909185,
+    "T": 0.007509676431896823,
+    "err": 0.0023123332629876375,
+    "bound": 0.0002598671584454593,
+    "passes": false,
+    "rows": [
+     "reference",
+     31
+    ]
+   },
+   "clauses": {
+    "i": false,
+    "ii_a": false,
+    "ii_b": false,
+    "iii": true,
+    "step_identity": false,
+    "gains": {
+     "continuation": [
+      0.9424593034531128,
+      0.9946201903049712,
+      0.996339864028764,
+      -1.6550564619915136
+     ],
+     "moved": [
+      0.9424590802317212,
+      0.9946202410422806,
+      0.9963397313464277,
+      -1.5310305263054271
+     ]
+    },
+    "reproducible": [
+     {
+      "k": 1,
+      "ds": 1.1161069579657124e-07,
+      "dU_rel": 3.807620885254437e-12,
+      "ok": true
+     },
+     {
+      "k": 2,
+      "ds": 1.0136076866729127e-08,
+      "dU_rel": 2.0091006636135944e-10,
+      "ok": true
+     },
+     {
+      "k": 3,
+      "ds": 2.755007493249195e-07,
+      "dU_rel": 1.5610734926951864e-11,
+      "ok": true
+     },
+     {
+      "k": 4,
+      "ds": 0.24805159587142356,
+      "dU_rel": 4.851436493735761e-05,
+      "ok": false
+     }
+    ],
+    "releases": [
+     {
+      "row": 39,
+      "ok": true,
+      "dU_rel": 2.55395704584771e-12,
+      "ds": 7.3726314440136775e-06
+     },
+     {
+      "row": 40,
+      "ok": true,
+      "dU_rel": 1.2897682921675369e-11,
+      "ds": 9.864485335242534e-07
+     }
+    ],
+    "steps": [
+     {
+      "dU": 0.11426974421458169,
+      "T": 0.15349727870600807,
+      "err": 0.03922753449142638,
+      "bound": 0.005713487210729085,
+      "passes": false,
+      "rows": [
+       31,
+       32
+      ],
+      "counted": true
+     },
+     {
+      "dU": 0.22373220082886291,
+      "T": 0.31037951900947164,
+      "err": 0.08664731818060872,
+      "bound": 0.011186610041443147,
+      "passes": false,
+      "rows": [
+       32,
+       33
+      ],
+      "counted": true
+     },
+     {
+      "dU": 0.03959001245356575,
+      "T": 0.2332331968512906,
+      "err": 0.19364318439772485,
+      "bound": 0.0019795006226782873,
+      "passes": false,
+      "rows": [
+       33,
+       34
+      ],
+      "counted": false
+     }
+    ],
+    "counted": 2
+   },
+   "met": false,
+   "word": "not met"
+  },
+  "0.375": {
+   "spacing": 0.375,
+   "reference": "m5_57:r06_F375",
+   "rows": {
+    "41": {
+     "row": 41,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 24.463242255390476,
+     "start_type": "continuation",
+     "U": 39.96563694116392,
+     "Dprime": 24.463867070695407,
+     "s": 24.463184259129655,
+     "s_x": 24.434967425913847,
+     "theta": [
+      39.26615783520048,
+      39.26615571339193
+     ],
+     "RL": [
+      3.0472556396622914,
+      3.0472556450574744
+     ],
+     "c": [
+      [
+       12.217483691888908,
+       0.5873139863475311,
+       0.18562699278414108
+      ],
+      [
+       -12.217483734024936,
+       -0.5873140359038235,
+       0.18562700709415597
+      ]
+     ],
+     "nu": [
+      [
+       0.7742141856915165,
+       0.4362537176204651,
+       0.4585576174662739
+      ],
+      [
+       0.774214209130291,
+       0.43625369322532714,
+       -0.4585576011015632
+      ]
+     ],
+     "f": -0.012496306098626064,
+     "in_hold": false,
+     "drift": [
+      0.1069932563195231,
+      0.1069915694150956
+     ],
+     "DRIFT": true
+    },
+    "42": {
+     "row": 42,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 22.963242255390476,
+     "start_type": "continuation",
+     "U": 40.02048660587688,
+     "Dprime": 22.966146740610398,
+     "s": 23.125256400797564,
+     "s_x": 23.051993633279608,
+     "theta": [
+      47.42799724570665,
+      47.42799762945613
+     ],
+     "RL": [
+      3.0531688624473303,
+      3.053168880918856
+     ],
+     "c": [
+      [
+       11.525996827994247,
+       0.9196566051833293,
+       0.1501914423361899
+      ],
+      [
+       -11.525996805285361,
+       -0.9196566182414483,
+       0.15019141005638056
+      ]
+     ],
+     "nu": [
+      [
+       0.6765161993744118,
+       0.5169657694266766,
+       0.5244732836142234
+      ],
+      [
+       -0.6765161944420456,
+       -0.5169657780855643,
+       0.5244732814415236
+      ]
+     ],
+     "f": -0.058089704398440745,
+     "in_hold": false,
+     "drift": [
+      0.4404500976411874,
+      0.4404484565967105
+     ],
+     "DRIFT": true
+    },
+    "43": {
+     "row": 43,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 21.463242255390476,
+     "start_type": "continuation",
+     "U": 40.13359394903591,
+     "Dprime": 21.46794390980812,
+     "s": 21.925017169418247,
+     "s_x": 21.697201961794747,
+     "theta": [
+      54.275099875163356,
+      54.275095038231825
+     ],
+     "RL": [
+      3.064297208327487,
+      3.0642968186749076
+     ],
+     "c": [
+      [
+       10.848600776853047,
+       1.5762142719694021,
+       0.10555839819803561
+      ],
+      [
+       -10.848601184941698,
+       -1.576214142503332,
+       0.10555843531900805
+      ]
+     ],
+     "nu": [
+      [
+       -0.5838940789388324,
+       -0.5821118108282294,
+       -0.5658741417262785
+      ],
+      [
+       0.5838941474738155,
+       0.5821117853351563,
+       -0.5658740972334247
+      ]
+     ],
+     "f": -0.09403308835288726,
+     "in_hold": false,
+     "drift": [
+      1.098519857799031,
+      1.0985180670976364
+     ],
+     "DRIFT": true
+    },
+    "44": {
+     "row": 44,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 19.963242255390476,
+     "start_type": "continuation",
+     "U": 40.238397445192874,
+     "Dprime": 19.96681080989779,
+     "s": 22.616925453274234,
+     "s_x": 20.165218768868257,
+     "theta": [
+      55.6755863454271,
+      55.67559523557458
+     ],
+     "RL": [
+      3.0574056197855213,
+      3.0574059905076134
+     ],
+     "c": [
+      [
+       10.082609647215522,
+       5.120772912593114,
+       0.10950346714394002
+      ],
+      [
+       -10.082609121652736,
+       -5.120773306735637,
+       0.10950393810508408
+      ]
+     ],
+     "nu": [
+      [
+       -0.5638779971419772,
+       -0.6367792311527032,
+       -0.5258838418431627
+      ],
+      [
+       0.563877868999891,
+       0.6367792292810154,
+       -0.5258839815096271
+      ]
+     ],
+     "f": -0.07137109014628606,
+     "in_hold": false,
+     "drift": [
+      4.640968728598541,
+      4.6409674125633735
+     ],
+     "DRIFT": true
+    },
+    "45": {
+     "row": 45,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 24.463242255390476,
+     "start_type": "moved",
+     "U": 39.96563664291708,
+     "Dprime": 24.463866693552184,
+     "s": 24.46391608727971,
+     "s_x": 24.435179752911974,
+     "theta": [
+      39.25949204909647,
+      39.25948480089646
+     ],
+     "RL": [
+      3.0472627479814705,
+      3.047262746373322
+     ],
+     "c": [
+      [
+       12.217589791729175,
+       0.5927015449690272,
+       0.18560967096862335
+      ],
+      [
+       -12.2175899611828,
+       -0.5927016642149288,
+       0.18560970435443103
+      ]
+     ],
+     "nu": [
+      [
+       0.7742878147397549,
+       0.4362258495039307,
+       0.4584597999499072
+      ],
+      [
+       0.7742878947963365,
+       0.4362257637594545,
+       -0.45845974632931297
+      ]
+     ],
+     "f": -0.012488763234159705,
+     "in_hold": false,
+     "drift": [
+      0.11237772860115793,
+      0.11237611304477792
+     ],
+     "DRIFT": true
+    },
+    "46": {
+     "row": 46,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 22.963242255390476,
+     "start_type": "moved",
+     "U": 40.020510427508626,
+     "Dprime": 22.966139872959495,
+     "s": 23.117273068784378,
+     "s_x": 23.05237256753101,
+     "theta": [
+      47.55899631065214,
+      47.55899383160169
+     ],
+     "RL": [
+      3.0523175653298,
+      3.0523174675353215
+     ],
+     "c": [
+      [
+       11.526186324792157,
+       0.8655104940048056,
+       0.1517673352079315
+      ],
+      [
+       -11.52618624273885,
+       -0.8655103448319825,
+       0.1517670464689001
+      ]
+     ],
+     "nu": [
+      [
+       -0.6748306899753366,
+       -0.520884452257996,
+       -0.5227646958845815
+      ],
+      [
+       0.6748307219056333,
+       0.5208843850428524,
+       -0.5227647216395264
+      ]
+     ],
+     "f": -0.05795235138037924,
+     "in_hold": false,
+     "drift": [
+      0.3863401243008091,
+      0.386338347246506
+     ],
+     "DRIFT": true
+    },
+    "47": {
+     "row": 47,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 21.463242255390476,
+     "start_type": "moved",
+     "U": 40.13536755884558,
+     "Dprime": 21.468020480138726,
+     "s": 21.8486612405263,
+     "s_x": 21.699030877433117,
+     "theta": [
+      54.24531843715542,
+      54.24529811700017
+     ],
+     "RL": [
+      3.0648432987332925,
+      3.0648428956607923
+     ],
+     "c": [
+      [
+       10.849515467708235,
+       1.2763266344573423,
+       0.09809108192461195
+      ],
+      [
+       -10.849515409724882,
+       -1.2763302135109975,
+       0.09809196323698362
+      ]
+     ],
+     "nu": [
+      [
+       0.5843159763305221,
+       0.5738062473652605,
+       0.5738651673429103
+      ],
+      [
+       -0.5843162641411992,
+       -0.5738058260557202,
+       0.5738652955568799
+      ]
+     ],
+     "f": -0.09556449496500363,
+     "in_hold": false,
+     "drift": [
+      0.8003884958489954,
+      0.8003903347521345
+     ],
+     "DRIFT": true
+    },
+    "48": {
+     "row": 48,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": 19.963242255390476,
+     "start_type": "moved",
+     "U": 40.268439926161804,
+     "Dprime": 19.968359497765654,
+     "s": 21.31185942830539,
+     "s_x": 20.23790227539762,
+     "theta": [
+      56.28534003037452,
+      56.285388578202515
+     ],
+     "RL": [
+      3.0617081516629985,
+      3.0617057022278082
+     ],
+     "c": [
+      [
+       10.11895333158459,
+       3.3399918348493878,
+       0.09216903272856879
+      ],
+      [
+       -10.11894894381303,
+       -3.3400279093807157,
+       0.0921679574795653
+      ]
+     ],
+     "nu": [
+      [
+       -0.5550572770074012,
+       -0.6111464873656303,
+       -0.5642795319890493
+      ],
+      [
+       0.5550565721966114,
+       0.6111497280981019,
+       -0.5642767153684123
+      ]
+     ],
+     "f": -0.10234484750355932,
+     "in_hold": false,
+     "drift": [
+      2.8610358311959314,
+      2.8610702312164324
+     ],
+     "DRIFT": true
+    },
+    "49": {
+     "row": 49,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": null,
+     "start_type": null,
+     "U": 39.9632000593886,
+     "Dprime": 24.837938645733,
+     "s": 24.806811278913734,
+     "s_x": 24.787888126037707,
+     "theta": [
+      36.41801409959693,
+      36.41801406344406
+     ],
+     "RL": [
+      3.0451011946888467,
+      3.045101207750958
+     ],
+     "c": [
+      [
+       12.39394406751114,
+       0.48437795816191015,
+       0.18223754329809494
+      ],
+      [
+       -12.393944058526568,
+       -0.48437798565495715,
+       0.18223755294913013
+      ]
+     ],
+     "nu": [
+      [
+       0.804707183504231,
+       0.404854900289899,
+       0.4342106154021846
+      ],
+      [
+       0.80470718387883,
+       0.4048549005220147,
+       -0.43421061449153053
+      ]
+     ],
+     "f": null,
+     "in_hold": null,
+     "drift": [
+      0.004003705871297721,
+      0.004002019946458068
+     ],
+     "DRIFT": false
+    },
+    "50": {
+     "row": 50,
+     "word": "TWO RINGS",
+     "rule": null,
+     "target": null,
+     "start_type": null,
+     "U": 39.96320062576704,
+     "Dprime": 24.837458338306153,
+     "s": 24.806860092662507,
+     "s_x": 24.787489055822846,
+     "theta": [
+      36.42815981431392,
+      36.428159667740495
+     ],
+     "RL": [
+      3.0450953696449616,
+      3.0450953757820067
+     ],
+     "c": [
+      [
+       12.393744502820171,
+       0.49007502053348667,
+       0.1821653968783832
+      ],
+      [
+       -12.393744553002675,
+       -0.4900749498252707,
+       0.18216542673938435
+      ]
+     ],
+     "nu": [
+      [
+       0.8046020457643951,
+       0.40507135995979465,
+       0.4342035712567009
+      ],
+      [
+       0.8046020472834846,
+       0.40507135994796867,
+       -0.4342035684527806
+      ]
+     ],
+     "f": null,
+     "in_hold": null,
+     "drift": [
+      0.009701075327692868,
+      0.009699295866463094
+     ],
+     "DRIFT": false
+    }
+   },
+   "step_from_reference": {
+    "dU": 0.0024369554860115272,
+    "T": 0.002339153451839623,
+    "err": 9.780203417190415e-05,
+    "bound": 0.00024369554860115272,
+    "passes": true,
+    "rows": [
+     "reference",
+     41
+    ]
+   },
+   "clauses": {
+    "i": false,
+    "ii_a": false,
+    "ii_b": false,
+    "iii": false,
+    "step_identity": false,
+    "gains": {
+     "continuation": [
+      0.9161885713609289,
+      0.8919519055547269,
+      0.8001594875862116,
+      -0.4612721892373249
+     ],
+     "moved": [
+      0.9142370296274483,
+      0.8977620123302211,
+      0.8457412188387181,
+      0.357867874813941
+     ]
+    },
+    "reproducible": [
+     {
+      "k": 1,
+      "ds": 0.0007318281500552359,
+      "dU_rel": 7.462581885775421e-09,
+      "ok": false
+     },
+     {
+      "k": 2,
+      "ds": 0.007983332013186129,
+      "dU_rel": 5.952355801586151e-07,
+      "ok": false
+     },
+     {
+      "k": 3,
+      "ds": 0.07635592889194598,
+      "dU_rel": 4.419069557703992e-05,
+      "ok": false
+     },
+     {
+      "k": 4,
+      "ds": 1.3050660249688448,
+      "dU_rel": 0.000746055248825539,
+      "ok": false
+     }
+    ],
+    "releases": [
+     {
+      "row": 49,
+      "ok": false,
+      "dU_rel": 1.8444641369796955e-09,
+      "ds": 5.6305523731481344e-05
+     },
+     {
+      "row": 50,
+      "ok": false,
+      "dU_rel": 1.601696375530537e-08,
+      "ds": 0.00010511927250433928
+     }
+    ],
+    "steps": [
+     {
+      "dU": 0.054849664712961044,
+      "T": 0.052859051470525414,
+      "err": 0.0019906132424356293,
+      "bound": 0.0054849664712961045,
+      "passes": true,
+      "rows": [
+       41,
+       42
+      ],
+      "counted": false
+     },
+     {
+      "dU": 0.11310734315902948,
+      "T": 0.11395539936479392,
+      "err": 0.0008480562057644331,
+      "bound": 0.011310734315902949,
+      "passes": true,
+      "rows": [
+       42,
+       43
+      ],
+      "counted": false
+     },
+     {
+      "dU": 0.10480349615696127,
+      "T": 0.12414684360429282,
+      "err": 0.019343347447331544,
+      "bound": 0.010480349615696128,
+      "passes": false,
+      "rows": [
+       43,
+       44
+      ],
+      "counted": false
+     }
+    ],
+    "counted": 0
+   },
+   "met": false,
+   "word": "not met"
+  }
+ },
+ "C7_fixed_field_costs": {
+  "H1": {
+   "U_free": 19.497928342958982,
+   "D_nu_free": -9.91669676982059e-07,
+   "nu": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "j": 1,
+     "shift": 0.25,
+     "D_nu": 0.24999804013781718,
+     "dU": 0.010283174902763648
+    },
+    {
+     "j": 2,
+     "shift": 0.75,
+     "D_nu": 0.7499978400367139,
+     "dU": 0.08795736116553954
+    },
+    {
+     "j": 4,
+     "shift": 1.75,
+     "D_nu": 1.7499974464775034,
+     "dU": 0.5052081414603755
+    },
+    {
+     "j": 6,
+     "shift": 2.75,
+     "D_nu": 2.749997058322818,
+     "dU": 1.5165766823511007
+    }
+   ]
+  },
+  "H2": {
+   "U_free": 19.55730355505565,
+   "D_nu_free": -4.735642217248178e-07,
+   "nu": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "rows": [
+    {
+     "j": 1,
+     "shift": 0.1875,
+     "D_nu": 0.18749941743293344,
+     "dU": 0.007562142274114336
+    },
+    {
+     "j": 2,
+     "shift": 0.5625,
+     "D_nu": 0.5624992730134344,
+     "dU": 0.06451454939334056
+    },
+    {
+     "j": 4,
+     "shift": 1.3125,
+     "D_nu": 1.312498988300998,
+     "dU": 0.35578008849829956
+    },
+    {
+     "j": 6,
+     "shift": 2.0625,
+     "D_nu": 2.0624987074893677,
+     "dU": 0.954437581030529
+    }
+   ]
+  }
+ },
+ "C9": {
+  "0.5": null,
+  "0.375": null
+ },
+ "ladders": {
+  "0.5": {
+   "spacing": 0.5,
+   "ran": false,
+   "why": "not run: the hold is not accepted (C7 at 0.5: not met)"
+  },
+  "0.375": {
+   "spacing": 0.375,
+   "ran": false,
+   "why": "not run: the hold is not accepted (C7 at 0.375: no label (FELL), C7 at 0.5: not met)"
+  }
+ },
+ "OW57_2": {
+  "per_spacing": {
+   "0.5": {
+    "no_word_by": [
+     "(a) its ladder did not run"
+    ],
+    "strict": "no word",
+    "as_written": "no word",
+    "interior": null
+   },
+   "0.375": {
+    "no_word_by": [
+     "(a) its ladder did not run",
+     "(e) the merged reference is not met (R375m's K5, row 6, not met (stalled))"
+    ],
+    "strict": "no word",
+    "as_written": "no word",
+    "interior": null
+   }
+  },
+  "strict": "not scored",
+  "as_written": "not scored"
+ },
+ "OW57_1": {
+  "score": "not scored (plan section 8)",
+  "angles_on_record": {
+   "F375": 36,
+   "A2": 43,
+   "A5": 50
+  }
+ },
+ "expectations": {
+  "X1": "wrong",
+  "X2": "wrong",
+  "X3": "right",
+  "X4": "wrong",
+  "X5": "wrong",
+  "X6": "not scored (the ladder at 0.5 did not run)",
+  "X7": "not scored (the ladder at 0.5 did not run)",
+  "X8": "right"
+ }
+}
