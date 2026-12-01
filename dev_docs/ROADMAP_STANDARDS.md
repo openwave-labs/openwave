@@ -12,6 +12,8 @@
 
 Every row links its task document, and **that document is the record**. If a fact matters and does not fit the row, it belongs in the task document, not in a longer row. A roadmap row that has to be read slowly has already failed.
 
+**One document per task, linked from the task ID** (written down 2026-12-01, the practice of this repository). Each task has its own file, named from its ID in lower case with dots as underscores and `_task_details.md` after it (`M5.47` → `m5_47_task_details.md`, `T104` → `t104_task_details.md`), in a `tasks/` folder: beside the roadmap here, `docs/tasks/` whose roadmaps sit at the repository root. The row's `TaskID` cell carries the link, `🚧 [M5.47](tasks/m5_47_task_details.md)`, never a `[Detail]` link in the `Description`; a task whose record is a topic's own document links that document from its ID instead. Never one shared notes file for many tasks: it grows past reading.
+
 ## 2. Required structure
 
 Sections in this order. Bracketed ones are optional; nothing else is a top-level section.

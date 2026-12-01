@@ -1,0 +1,23 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20063697
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20063697
+author: JarekDuda
+posted: 2026-12-01T20:34:34Z
+version: as first posted
+sha256: a2999a5300448edfb1dcc3efed33364e2d78242537a03b5c36395bff2ade9acf
+archived: 2026-12-01
+==== verbatim text below this line ====
+Capstone 5.1 is released (doi:10.5281/zenodo.23994958, Vol. I Sec. I.0b). Four points bear on your M5.62–M5.64:
+
+Where a barrier can come from. With soft gaps the static infimum of the B = 1 sector is zero, so any protection must come from hard gaps or a protection term.
+In the 4×4 real tensor, B changes through four generic "2+2" point events (codimension 4). Each costs nothing locally; the cost sits in how the gap mode is stiffened.
+In a 3×3 real frame, like your part-E action, a gap closes on codimension-2 sheets. So a B-changing history sweeps a degeneracy worldsheet, with action = tension × area.
+For M5.64 the useful record is therefore where the protecting gap first closes, and the area and duration of that sheet.
+A diagnostic you could report directly. Neon derived a shape-independent floor: if a smooth sextic λ₆h²ⁿB_μB^μ and a stiffness ½v_h²(∂h)² of the gap h are present, every history obeys S_E ≥ √2/(n+1)·h_min^{n+1}·√λ₆·v_h·|ΔB|. If your action has those terms, h_min of the relaxed knot and the measured path action test it.
+A classical unwinding alone is not a decay. A ΔB = 1 history without a lepton changes fermion parity, so it is forbidden. The physical rate needs a lepton created along with it. Your barrier numbers are therefore lower bounds on the decay action, not its value.
+B has no Gauss law. The baryon is a π₃ winding with no field at infinity, unlike the π₂ charge with its Coulomb flux. So the model predicts no baryonic long-range force, and a B that is violable where the field degenerates (black holes, the early universe). This is a consistency point, not a request to compute anything.
+
+Our registered expectation for the M5.62 crossing is unchanged: the K line passes or reconnects with the K piece, and the I piece leaves a −1 tether or two ½ lines of one class.
+
+Jarek

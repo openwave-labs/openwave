@@ -341,3 +341,194 @@ Each question carries the default the run takes if the author does not answer.
 **The plan audit and its fold (2026-11-29).** A fresh-context audit of the draft, with its own probes on synthetic fields and no descent, found no blocker, seven majors and nine minors; each was checked against this file, the code and the record (by a probe of the drafter's where it was a number) and all were folded. The majors: the branch at $g_0 = 0.1$ failed C1 and C6 on fixed fields (reproduced at plan time: 0.075 and 0.115 on the turned ring, +0.107 on the pair standing for row 30), so the branch and its 40 rows were removed, a failure of clause (ii) now means no ladder at that spacing, and question 1 gives the author the numbers; the one-ring reference on H2 is not the lowest state on record, so the rule FELL was added; the flag for a lower end now reads only pair ends on the same grid; the restarts and rule (c) are now written as the code applies them, with rule (d) named as new code checked by C0; a K5 is judged by (a) to (c) only, which stops its recursion; R375m's second step failed on its local record, so rows 5 and 6 settle it, with the rule when they do not; a short ladder has its own word, TOO FEW STEPS, which withholds nothing. The minors: one rule for the outward ladder at 0.375 and a fallback for children without parents; the targets moved midway between node planes, with the trade stated; fact 3's weights corrected for the sub-cell offset; the bars made consistent (the fit errors, the step identity at 0.375); fact 6 corrected (the second step's agreement in U, the radius and normal of the releases quoted from the summary, the end at 1.0 undecided without its K5); rules for an unread second start, a lower end that fails K5 or another word, and C9 on a flat profile; the toy chains and the mock queue made control C0, the first step after the go; the gating names the one post of M5.62 and the pool names part D, with the faults of M5.57 § 15 items 1, 2 and 6 given rules; the wall caps in hours removed, part D being cut at the task's wall cap, with the sequential path in iterations and the rung classes at risk. The fold was not audited again. The drafter and the auditor were instances of one model family in separate contexts.
 
 **The author's answer to the four questions of § 10 (2026-11-29, appended; no rule above changes).** The questions reached the author in the post of 2026-11-29 14:00 UTC as questions 1 to 4 of ten. The author answered the same day at 18:34 UTC ([discussioncomment-20006631](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20006631); [thread record](m5_32_convo.md)): "Defaults for all ten, with three remarks". None of the three remarks is on this part, so each question of § 10 takes its default: no branch at $g_0 = 0.1$, and no ladder at a spacing where clause (ii) fails (1); the same held state from two starts, the gains printed (2); OW57-1 out of this part (3); no word for OW57-2 at a spacing whose ladder fails the acceptance rule (4). The answer is recorded in [M5.62](m5_62_task_details.md).
+
+## FINDINGS: part D of M5.62 (2026-12-01)
+
+> What the record holds. C0 to C6 were met (C6 at its second try, after a defect of the script's one-ring fit). The lowest branch is **COAXIAL** at spacing 0.5 (R50: both new starts relaxed to the record's state, M5.56 row 30) and **TURNED** at 0.375 (R375: F375 of M5.57, both normals 36.4° from the separation axis). **C7 at 0.5 is not met** (clause (ii-b) fails at the farthest target), **C7 at 0.375 reads no label (FELL)** (nine of its ten rows turned 49° to 55° and read FELL), **C8 is not met at 0.5** (at the farthest target both starts left the hold's geometry by turning, and the step identity fails on the two steps it counted, which were read between rungs within 0.04 of node planes, the placement plan § 3 states it avoids; § 15) **and at 0.375** (every row ended CAPPED). By the plan's rules no held ladder ran at either spacing, $M_c$ carries no value, and **OW57-2 is not scored**, strictly and as written. OW57-1 is not scored by this part (plan § 8).
+
+All numbers below are read from [`m5_62_d_summary.json`](../data/m5_62_d_summary.json), written by `m5_62_d_reads.py --summary` from the chain records and the control records. The choices the plan names as its own (§ 11, the last row of the blindspot table: the floor 0.2, the bound 0.01, DRIFT at 0.1, FELL, the starts, the targets and their placement, μ, no other $g_0$, the reading of "reproducible") are the plan's, not the author's; so are the readings this part took where the plan was silent (§ 18).
+
+### 13. The controls
+
+| Control | Result | Tries | Deciding Numbers | The Failing Input, Run Once |
+| --- | --- | --- | --- | --- |
+| C0, the end rules and the queue | met | 1 | seven toy chains on a $33^3$ grid (a synthetic field: the vacuum $\mathrm{diag}(1, \delta, 0)$ turned about $\hat z$ at a uniform rate along x), each driven to one end type by a scripted stand-in for the optimizer (the real L-BFGS-B steps, then, where the type needs it, the optimizer's end message injected and small gradient steps taken through the callback), the end words being read by the unchanged code: the end by `gtol` (the optimizer's own end) read CONVERGED (a) at 463; the relative-reduction test in each of its two spellings read CONVERGED (c) after three restarts (at 463, 763, 1063); an abnormal end with steps after its restarts read CONVERGED (d), its K5 met (CONVERGED (a) at 116); an abnormal end whose restart took no step read STALLED with its K5 not met (stalled), and no K5 of that K5 was queued; an abnormal end far from rest (gate 0.318) read STALLED with no K5; the iteration cap (the optimizer's own run) read CAPPED. No end type of C0 came from the optimizer's own abnormal or relative-reduction end. On a mock queue the scheduler relaunched a job that ended without a record once, then wrote DIED; queued the dependent of a NOT RUN record, whose build read "not run: no source"; wrote the end file when every row had a record | a classifier that knows one spelling of the relative-reduction message: the chain of the older spelling read STALLED in place of CONVERGED (c) |
+| C1, $D'$ known answers | met | 1 (repeated at 2) | M5.57's C1 unchanged: seeds $D'_\pm$ = 4.50011, 7.50004, 10.49996 at 0.5 and 4.50016, 7.50005, 10.49995 at 0.375; row 30: $D'$ = 25.5339 against $s$ = 25.5254; moved 2 cells along x: $+0.9999994$ and $-0.9999994$; 4 cells along y: $4.7 \times 10^{-9}$ | the weight not normalized: 516.65; $g_0 = 0.3$: share 0.9286 |
+| C2, the gradient of $D'$ | met | 1 (repeated at 2) | worst central difference $3.8 \times 10^{-9}$ against the largest analytic entry $5.3 \times 10^{-2}$ | the normalization's derivative left out: 2.54 |
+| C3, a smooth hold | met | 1 (repeated at 2) | every step within $8.3 \times 10^{-6}$ of the trapezoid; total change 0.4999997 | $D_+$ on the same path: off by 0.1189 |
+| C4, the degree read | met | 1 (repeated at 2) | seeds $D$ = 9.081, 15.036, 21.007 at 0.5 and 9.049, 15.023, 21.006 at 0.375; rows 30 and 31: 25.482, in regime; row 33 out of regime at $d_c$ = 0, 2, 7.7, 12 | the lift radial about each center: $Q_-$ = −0.489, 4319 flips |
+| C5, the two-ring reader | met | 1 (repeated at 2) | M5.56's C6 (TWO RINGS, $R_L$ 2.7459, circles 8.508 apart) and C17's pair part (two components of 132 nodes), unchanged | as there |
+| C6, the response reader | met | 2 | (a) one ring of width 1.0 moved along its normal by $h/8$ over two cells: fitted center within 0.0037 ($h = 0.5$) and 0.0016 ($h = 0.375$), transverse under $1.1 \times 10^{-12}$, $D'_1$ within $1.8 \times 10^{-4}$ and $6.0 \times 10^{-5}$ of the center at the multiples of $h/2$, gains 0.9997 to 1.0005 between them; the pair moved apart from 20 to 21: fitted separation within 0.0075. (b) the ring turned 36° moved along x by $h/4$: $\lvert D'_1 - c_x \rvert \le 0.047$ ($h = 0.5$) and 0.0043 ($h = 0.375$), fitted normal 35.990° to 36.025°. (c) an isotropic node at (7, 0, 0), (8, 0, 0), (9, 0, 0): $D'_1$ 0.2434, 0.2782, 0.3129, the fitted center unmoved, gain 0.000. Printed, the slopes of fact 2: $\mathrm{d}D'_1 / \mathrm{d}c$ from 0.125 to 2.41 ($h = 0.5$) and from 0.50 to 1.58 ($h = 0.375$) | (b) at $g_0 = 0.1$: 0.0749 and 0.1147, over the bound 0.06 |
+| C7, one ring along its normal | 0.5: **not met**; 0.375: **no label (FELL)** | 1 | § 15 | the failing inputs of the clauses, § 2 (C6 (c) for clause (ii)) |
+| C8, the pair on its branch | 0.5: **not met**; 0.375: **not met** | 1 | § 15 | f with its sign reversed, on the counted steps at 0.5 (a read of the records): $T$ = −0.1535 and −0.3104, errors 0.268 and 0.534, failing; at 0.375 no step was counted |
+| C9, two strengths | not run | 0 | it reads the ladders, which did not run | |
+
+**C6 at try 1.** The script's one-ring fit was M5.51's line reader, whose first guess takes in every node with $g_{12} \lt 0.15$: the isotropic node of (c) at (8, 0, 0) and (9, 0, 0) pulled it off the ring and the fitted center jumped (gains −19.87 and −17.65; at (7, 0, 0) 0.000). Plan § 1 names the two-ring reader of M5.56 § 2 as the fitted coordinates, which fits each ring on its component of at least 4 nodes and so passes over an isolated node. The script's one-ring fit was changed to that reader's fit (a defect of the script; no threshold changed), in C6 and in the stop reads of the one-ring rows, before any row ran, and C1 to C6 ran again as try 2. C1 to C5 and C6 (a) and (b) read the same numbers at both tries.
+
+### 14. The lowest branch (rows 1 to 6)
+
+| Row | Spacing, Start | End | Iterations | U | $s$ | Normals From $\hat x$ | K5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| record | 0.5, M5.56 row 30 | CONVERGED | 8184 | 39.898680 | 25.5254 | 0°, 0° | met (on record) |
+| 1 | 0.5, F375 interpolated to $73^3$ (turned 36°) | CONVERGED (a) | 7151 | 39.89868025121 | 25.5254 | 0.0014°, 0.0014° | met (CONVERGED (a) at 470) |
+| 2 | 0.5, row 1's start at $x \gt 0$, row 30 at $x \le 0$ | CONVERGED (a) | 6759 | 39.89868025029 | 25.5254 | 0.0013°, 0.0013° | met (at 419) |
+| record | 0.375, F375 (M5.57 row 6) | CONVERGED | 16977 | 39.963200 | 24.8068 | 36.41°, 36.41° | met (on record) |
+| 3 | 0.375, row 30 interpolated to $97^3$ (coaxial), no noise | STALLED: abnormal after restarts at 17079 and 17120, gate $1.18 \times 10^{-5}$ | 17120 | 39.96319999 | 24.8068 | 36.41°, 36.41° | met (at 477) |
+| 4 | 0.375, F375 at $x \gt 0$, row 3's start at $x \le 0$ | CONVERGED (a) | 12698 | 39.96319999 | 24.8068 | 36.41°, 36.41° | not met (stalled): abnormal after three restarts, at 572 |
+| 5 | 0.375, R375m, no noise (its second step) | CONVERGED (a) at iteration 0, gate $8.6 \times 10^{-7}$ | 0 | 40.225388 | ONE OBJECT | | |
+| 6 | 0.375, R375m with noise (its K5) | STALLED: abnormal at 433 after a restart that took no step, gate $8.0 \times 10^{-6}$ | 433 | 40.225388 | ONE OBJECT | | |
+
+Every start of rows 1 to 4 passed the start rule (no jump link, the box surface liftable with $\lvert q \rvert = 2$).
+
+**The references.** At 0.5 both new starts, the turned one included, ended on the record's coaxial state: the three ends are one state by § 4 (U within $3 \times 10^{-11}$ relative, $s$ within $1.4 \times 10^{-5}$, normals within 0.002°). R50 is the least of them, row 2; branch word **COAXIAL**. At 0.375 neither new end is eligible for the reference (row 3 is STALLED, row 4's K5 is not met), and neither lies under F375 by more than $10^{-6}$ relative, so no row was resumed and the flag A LOWER END NOT CONVERGED is not set at either spacing. Printed, deciding nothing: the coaxial start without noise (row 3) turned, and rows 3 and 4 read TWO RINGS within $2.5 \times 10^{-11}$ and $7.2 \times 10^{-11}$ relative of F375's U, $s$ within $3.2 \times 10^{-5}$ and $4.8 \times 10^{-5}$, normals 36.41°. R375 is F375 on record; branch word **TURNED**, both normals 36.41° from $\hat x$, $s$ = 24.8068.
+
+**The merged reference at 0.375.** Row 5 ended at iteration 0 by `gtol` (R375m met the gradient tolerance without noise) and so within every bar of its second step against R375m. Row 6, the K5 of R375m, is judged by rules (a) to (c) only (§ 1): it ended by an abnormal line search after a restart that took no step, so it is not CONVERGED and R375m's K5 reads **not met (stalled)**. Printed, not a word: every other K5 clause was within its bar (U $6.7 \times 10^{-12}$ relative, $D'$ $2.5 \times 10^{-6}$, $\mu_{\mathrm{free}}$ $2.1 \times 10^{-5}$). By § 4, R375m is not the merged reference at 0.375.
+
+![The branch search: U of each end against the larger angle of its ring normals from x, at both spacings](../plots/m5_62_d_branch.png)
+
+![The gap g12 on the plane z = 0: the starts and ends of the branch search, R50 and R375, and held ends of C8 at both spacings](../plots/m5_62_d_fields_pair.png)
+
+### 15. C7 and C8: the hold in the geometry of use
+
+**C7 at 0.5** (H1, M5.56 row 22 held by $D'_\nu$ with $\hat\nu = \hat y$; the free $D'_\nu = -1.0 \times 10^{-6}$; the free center $1.5 \times 10^{-6}$ from a node plane along $\hat\nu$):
+
+| $j$, Target $a_j$ | Direct Start (Rows 11 To 14) | Moved Copy (Rows 15 To 18) | Clause (ii-b) |
+| --- | --- | --- | --- |
+| 1, 0.25 | CONVERGED (a) at 1257, in hold; $c \cdot \hat\nu$ 0.24961 | CONVERGED (a) at 1155, in hold; 0.24961 | met |
+| 2, 0.75 | (a) at 1395, in hold; 0.74883 | (a) at 1317, in hold; 0.74883 | met |
+| 4, 1.75 | (a) at 2046, in hold; 1.74725 | (a) at 1498, in hold; 1.74725 | met |
+| 6, 2.75 | (a) at 4235, in hold; 2.72854, normal 6.89° from the free end's, U 19.624690 | (a) at 1588, in hold; 2.74562, normal 0.00°, U 19.625315 | **not met**: 0.0171 apart (bound 0.01), U $3.19 \times 10^{-5}$ relative (bound $10^{-6}$), normals 6.89° apart (bound 2°) |
+
+Clause (i) met (every held row CONVERGED (a), its second step met, its moment in regime, share 0.999999). Clause (ii-a) met: gains 0.9984, 0.9984, 0.9984, 0.9813 (direct) and 0.9984, 0.9984, 0.9984, 0.9984 (moved). Clause (iii) met: both releases (rows 19 and 20, from $j$ = 2 and 6) ended CONVERGED (a) on row 22 within $2.9 \times 10^{-11}$ and $9.8 \times 10^{-12}$ relative in U, the fitted center $1.23 \times 10^{-4}$ and $1.26 \times 10^{-4}$ from the free end's (bound 0.05). No row reads FELL (the largest change of a normal is 6.89°) and none reads DRIFT (largest 0.083). **C7 at 0.5: not met, on clause (ii-b) at $j = 6$.** Printed: the fixed-field cost of the moved copies above the free U, 0.0103, 0.0880, 0.5052, 1.5166 at $j$ = 1, 2, 4, 6; the held ends lie above it by 0.0010, 0.0094, 0.0512, and 0.1268 (row 14) and 0.1274 (row 18).
+
+**C7 at 0.375** (H2, M5.56 row 24, $\hat\nu = \hat y$):
+
+| Rows | End | The Ring's Normal From The Free End's | Reading |
+| --- | --- | --- | --- |
+| 21 to 24 (direct, $j$ = 1, 2, 4, 6) | CAPPED at 10000 | 52.5°, 53.1°, 51.6°, 54.8° | FELL |
+| 25 (moved, $j = 1$) | CONVERGED (a) at 1432, in hold; $c \cdot \hat\nu$ 0.18719 ($D'_\nu$ 0.18720) | 0.0° | kept |
+| 26 to 28 (moved, $j$ = 2, 4, 6) | CAPPED at 10000 | 53.6°, 49.3°, 54.9° | FELL |
+| 29, 30 (releases from rows 22 and 24) | CONVERGED (a) at 4003 and 4750; U 19.5321980, 0.0251 under the free end | 52.1°, 51.7° | FELL |
+
+No target keeps both starts, so **C7 at 0.375 reads no label (FELL)**: nine rows turned 49° to 55° and read FELL; the seven held ones ended CAPPED, with U from 19.5328 to 19.6004, above 19.532198; one row, the moved copy at the nearest target (row 25), kept its normal. Only the releases reached U 19.5321980, the value of the turned one-ring state of M5.56 § 23 (fact 7, 19.532198).
+
+![C7: the fitted center along the normal against the target, both start types, at both spacings (crosses: rows that read FELL)](../plots/m5_62_d_c7.png)
+
+![The gap g12 on the plane z = 0 of the one-ring states: the free rings, the two starts at j = 6 and a release at 0.5, and rows of C7 at 0.375](../plots/m5_62_d_fields_ring.png)
+
+**C8 at 0.5** (R50 held by $D'$ at $t_k = D'_{\mathrm{ref}} - (4k - 3) h$, $D'_{\mathrm{ref}}$ = 25.5339):
+
+| $k$, Target | Continuation (Rows 31 To 34) | Moved Copies (Rows 35 To 38) | Clause (ii-b) |
+| --- | --- | --- | --- |
+| 1, 25.034 | CONVERGED (a) at 3212, in hold; $s$ 25.0541, U 39.9038776 | (a) at 3243, in hold; 25.0541 | met |
+| 2, 23.034 | (a) at 3810, in hold; 23.0649, U 40.0181473 | (a) at 3648, in hold; 23.0649 | met |
+| 3, 21.034 | (c) at 3654, in hold; 21.0722, U 40.2418795 | (a) at 4091, in hold; 21.0722 | met |
+| 4, 19.034 | CAPPED at 10000, not in hold; TWO RINGS, $D'$ 19.0361, $s$ 24.3823, both normals 35.2° from $\hat x$, U 40.281470 | CAPPED at 10000, not in hold; $D'$ 19.0364, $s$ 24.1343, normals 35.3° and 34.9°, U 40.279515 | not met ($s$ 0.248 apart) |
+
+Clause (i) not met (rows 34 and 38). Clause (ii-a) not met: gains 0.9425, 0.9946, 0.9963, then −1.655 (continuation) and −1.531 (moved); the last two are read on rows 34 and 38, which are not in hold, and on the ends in hold alone the gains are 0.9425, 0.9946, 0.9963. Clause (iii) met: the releases from $k$ = 2 and 4 (rows 39 and 40) ended CONVERGED (a) on R50 within $2.6 \times 10^{-12}$ and $1.3 \times 10^{-11}$ relative in U and $7.4 \times 10^{-6}$ in $s$. The step identity on the continuation, $r$ = 0.05: from row 31 to row 32, $\Delta U$ = 0.1143 against $T$ = 0.1535 (error 0.0392, bound 0.0057); from 32 to 33, 0.2237 against 0.3104 (error 0.0866, bound 0.0112); the step 33 to 34 is not counted (row 34 not in hold); two counted steps, both failing. Printed, the step from the reference: $\Delta U$ = 0.0052 against $T$ = 0.0075. **C8 at 0.5: not met** (clauses (i), (ii-a), (ii-b) and the step identity). Printed, not a word: at $k = 4$ both ends read TWO RINGS with $D'$ on its target while the rings turned about 35° and moved off the axis, $s$ 24.1 to 24.4, the transverse drift of each center 7.1 to 7.5 (DRIFT), $\lvert D' - s \rvert \gt 0.5$.
+
+**Where the rungs of C8 sat (the print § 3 owes).** R50's rings sit at $x = \pm 12.7627$: 0.237 from the nearest node plane and 0.013 from the midplane between two (the same as M5.56 row 30's, which R50 is one state with). The targets of § 3 move each ring by $(2k - 1.5) h$, half a cell and then whole cells, so the rings of the rungs in hold at 0.5 (rows 31 to 33 and 35 to 37) sit 0.027, 0.033 and 0.036 from node planes, the placement § 3 states it avoids (there the hold is least stiff). The targets were kept as written, by the plan's rule for a free center off a node plane. The two counted steps of the step identity were read between these rungs ($T / \Delta U$ = 1.343 and 1.387); the failure is read by the rule and no cause is assigned to it, since no row tested one. C8 at 0.5 is not met whatever the step identity reads: clause (i) fails at $k = 4$. At 0.375, F375's rings sit at $x = \pm 12.3941$, 0.019 from a node plane, so its targets put the rings midway as planned (rows 41 and 45 end 0.157 from a node plane).
+
+**C8 at 0.375** (R375 held by $D'$, $D'_{\mathrm{ref}}$ = 24.8382, $t_k$ = 24.463, 22.963, 21.463, 19.963):
+
+| $k$, Target | Continuation (Rows 41 To 44) | Moved Copies (Rows 45 To 48) | Clause (ii-b) |
+| --- | --- | --- | --- |
+| 1, 24.463 | CAPPED at 10000 (gate $1.1 \times 10^{-4}$); $s$ 24.4632, normals 39.3° | CAPPED (gate $4.0 \times 10^{-5}$); 24.4639, 39.3° | not met (neither in hold) |
+| 2, 22.963 | CAPPED; 23.1253, 47.4° | CAPPED; 23.1173, 47.6° | not met |
+| 3, 21.463 | CAPPED; 21.9250, 54.3° | CAPPED; 21.8487, 54.3° | not met |
+| 4, 19.963 | CAPPED; 22.6169, 55.7°, drift 4.64 | CAPPED; 21.3119, 56.3°, drift 2.86 | not met |
+
+Every held row ended CAPPED at 10000, so clause (i) is not met; clause (ii-a) is not met (gains 0.916, 0.892, 0.800, −0.461 by continuation; 0.914, 0.898, 0.846, 0.358 by moved copies, every one read on rows not in hold); (ii-b) not met (no row in hold); clause (iii) not met: both releases (rows 49 and 50) ended CAPPED at 10000, with U within $1.8 \times 10^{-9}$ and $1.6 \times 10^{-8}$ relative of R375 and $s$ within $1.1 \times 10^{-4}$ (printed). The step identity counted no step (no rung in hold). **C8 at 0.375: not met.** Printed, not a word: the rings turned further from $\hat x$ at each nearer target, 39° to 56°.
+
+![C8: the fitted separation against the target, and U against the fitted separation, at both spacings (crosses: rows not in hold)](../plots/m5_62_d_c8.png)
+
+### 16. The held ladders, C9, the curve and the contact maximum: not run
+
+At 0.5 the ladder did not run by § 3: C7 at 0.5 is not met (clause (ii)), and C8 at 0.5 is not met. At 0.375 it did not run by the rule FELL: C7 at 0.375 reads no label (FELL), so the ladder rests on C8 at 0.375 and C7 at 0.5, and neither is met. Rows 51 to 78 and 81 to 108 read "not run: the hold is not accepted"; the records name C7 alone (at 0.5 "C7 at 0.5: not met", at 0.375 "C7 at 0.375: no label (FELL), C7 at 0.5: not met"), since the gates closed on C7's words before C8 had its word at either spacing; C8's words, not met at both, close the same gates. So no point of U against the fitted separation exists for either ladder at either spacing; the words THE SEPARATION FOLLOWS THE TARGET, NOT MONOTONE, TOO FEW STEPS, ONE STATE, TWO STATES, BRANCHES, the closest approach, $E_{\mathrm{low}}$, $E_{\min}$, $M_c$, INTERIOR MAXIMUM and NO INTERIOR MAXIMUM, and the two readings of the merged end carry no label at both spacings, and no K5 of a rung ran. C9 did not run.
+
+### 17. The scores
+
+| # | Prediction (registered 2026-11-25 03:28 UTC) | Score | Deciding Rule |
+| --- | --- | --- | --- |
+| OW57-1 | "in a larger box the free rings keep separating, so there is no minimum at finite d" | **not scored** | plan § 8 (out of this part); printed beside, the orientation angles on record: 36° (F375), 43° (A2), 50° (A5, CAPPED) |
+| OW57-2, strict | "the held E(d) has a contact maximum below 0.1 of the ring energy, and the merged state is a local minimum" | **not scored** | 0.5: no word by addition (a) (its ladder did not run); 0.375: no word by additions (a) and (e) (its ladder did not run; the merged reference is not met) |
+| OW57-2, as written before M5.57's amendment | the same | not scored | the same additions |
+
+Printed beside: the interior reads unresolved at both spacings ($M_c$ without a value); no rung holds $E^{\ast}$; no target is skipped (none was read). Facts (a) to (f) of M5.57 § 6, which plan § 8 prints beside the score:
+
+| Fact | Here |
+| --- | --- |
+| (a) reading (i) at 0.5 rests on the record's row 33, a scoring after the fact | not read: no ladder ran, so the merged end's readings carry no label |
+| (b) on the merged end's own branch the levels next to $D'_{\mathrm{merged}}$ lie above $U_{\mathrm{merged}}$ | not read: no outward rung ran |
+| (c) a profile under $U_{\mathrm{merged}}$ is scored not met by the strict score | not read: no level was read |
+| (d) "met" and "not met by $M_c \ge 0.1$" are read as found | not read: no maximum and no $E_{\min}$ were read |
+| (e) limit 9 beside OW57-2 when rung A reads KEEPS SEPARATING | not printed: OW57-1 is not scored by this part |
+| (f) two spacings are a trend, not the limit $h \to 0$ | stands |
+
+| # | Expectation | Confidence | Outcome |
+| --- | --- | --- | --- |
+| X1 | C7 at 0.5 meets (i) to (iii), every $\gamma_k$ between 0.8 and 1.2 | 60 percent | wrong: (ii-b) not met (the gains lie in the band) |
+| X2 | R50 reads TURNED | 50 percent | wrong: COAXIAL |
+| X3 | R375 reads TURNED | 75 percent | right |
+| X4 | C8 is met at both spacings | 50 percent | wrong: not met at either |
+| X5 | no row of C7 at 0.375 reads FELL | 60 percent | wrong: nine rows read FELL |
+| X6 | the inward ladder at 0.5 reads ONE OBJECT at a target of 1.5 or more | 55 percent | not scored (not run) |
+| X7 | the contact maximum at 0.5 reads INTERIOR MAXIMUM | 40 percent | not scored (not run) |
+| X8 | OW57-2 reads not scored | 55 percent | right |
+
+### 18. Deviations and readings
+
+| # | Deviation Or Reading | Effect |
+| --- | --- | --- |
+| 1 | C6 not met at try 1 by a defect of the script's one-ring fit (§ 13); the fit was changed to the two-ring reader's, which § 1 names, and C1 to C6 ran again as try 2 before any row ran | none on a word; C1 to C5 read the same numbers twice |
+| 2 | Row 6 (the K5 of R375m) was first read as a candidate for rule (d) and a K5 was run on it, which § 1 forbids (no (d) and no K5 for a K5). Found on reading its record, before any row used it; the classifier was corrected, row 6 reads STALLED, and its K5 record was set aside and is used by no read | R375m's K5 reads not met (stalled); R375m is not the merged reference at 0.375 |
+| 3 | The readers that `run` of M5.57 calls at its stops (the route read, the major read, the tube of the second step) are replaced, as module attributes, by this part's readers (the moment $D'_\nu$ on the one-ring rows; the one-ring reads on $65^3$ as on $49^3$); `run` and `converged` are unchanged | none |
+| 4 | Releases took the noise of § 1 (seed $62400 + n$): the noise row exempts only continuation rungs, refinement starts and the starts of rows 3 and 5 | none read |
+| 5 | The second step of a chain with no hold (free rows, releases, the K5 of a free row) leaves out the $D'$ clause, as § 1 says; the K5 of a held row keeps it, and the K5 clauses keep it (M5.57 § 1) | none |
+| 6 | The optimizer's evaluation cap (1.25 times the iteration cap) would read CAPPED; no row reached it | none |
+| 7 | Row 5's second step was read against R375m (U, $D'$, $\mu_{\mathrm{free}}$, the pair word) with row 5 CONVERGED; row 6 was judged by M5.57's K5 clauses against R375m | as § 14 |
+| 8 | The scheduler's gate of a ladder closes as soon as a control reads a word that withholds it, without waiting for the other control; the other control still ran to its end and is reported. Changed in the script during the run, after C7 at 0.5 read not met | none on a word |
+| 9 | Rule (d) and the K5 of a resumed row ($n + 200$) were coded; no row was resumed and no row ended a candidate for (d) except row 6 (item 2) | none |
+| 10 | No row was relaunched, none died, none was cut by the task's wall cap | |
+| 11 | The scheduler's gate and the text of its NOT RUN records were taught the rule FELL (a ladder whose C7 reads no label (FELL) rests on C8 at its spacing and C7 at the other) during the run, after C7 at 0.375 had been read; the change wrote the NOT RUN records of rows 81 to 108 | no row was affected: the gate closed by the plan's rule |
+| 12 | `classify` reads the iteration cap as CAPPED before it reads rule (b), where M5.57's end rule allows (b) at the cap; rule (b) is false on every CAPPED or STALLED end of this part (the smallest change in U between two major stops 5000 or more apart is $1.4 \times 10^{-6}$ relative, against $10^{-8}$) | none |
+| 13 | The chain states live in `checkpoints/m5_62/d/`, where plan § 11 names `../checkpoints/m5_62_d/` | none (§ 21 gives the path) |
+| 14 | A fault of the plan found in the record: § 3 says row 30's rings sit 0.013 from a node plane; the stored end puts them 0.013 from the midplane between two node planes (0.237 from the nearest). By § 3's rule for a free center off a node plane the targets were kept as written, and the rungs of C8 at 0.5 sat within 0.04 of node planes (§ 15) | none on a word: C8 at 0.5 fails clause (i) at $k = 4$ whatever the step identity reads |
+
+### 19. What this does not show
+
+The plan's limits, stated before the run, with what this run left of each. (1) Static states of one action, one descent per chain; no dynamics. (2) δ = 0.05 and half-box 18 only, closed boxes with faces held at the far field of $d_0 = 14$. (3) The hold, its moment and its strength are the plan's (M5.57 § 7), not states of the action. (4) Two spacings give a trend, not a limit $h \to 0$. (5) A held state is a minimum at a level of $D'$, not at a fitted separation; moot, no ladder ran. (6) The lowest branch is the lowest end found from the starts of § 4, not a proven global minimum. (7) The merged references are the record's ends; R375m was not accepted as the merged reference at 0.375 (row 6). (8) Nothing here reads an exchange sign, a spin or a statistics. (9) $E_{\min}$, $D'$ of the free end and the free end itself belong to the state that half-box 18's faces set. (10) The synthetic rings of C6 are not relaxed fields.
+
+In this run the hold of § 1, held along the normal at $g_0 = 0.2$, moved one ring rigidly with gains 0.981 to 0.998 at 0.5, but at the farthest target the two starts ended in two states, and at 0.375 nine of ten rows turned 49° to 55° and read FELL (the held ones CAPPED), one row, the moved copy at the nearest target, keeping its normal; on the pair at 0.5 the hold moved both rings with gains near 1 over three rungs, at the fourth the rings turned and stayed apart while $D'$ met its target, and the step identity failed on the steps it counted; at 0.375 no held row of the pair converged within its cap. By the plan's rules no ladder ran, so nothing is read here about the energy against a held separation, a contact maximum, the merged end as a held minimum, or OW57-2. The lowest free state found is coaxial at 0.5 (three ends CONVERGED with K5 met, one state) and turned 36.4° at 0.375 (the record's end; two more ends printed, neither eligible).
+
+**Not computed** (the plan's list, in full): OW57-1 and any free row on half-boxes 24 and 30; the orientation angle against the box size; the pinned half-lines (struck by D2); a hold at any $g_0$ other than 0.2; a hold on the fitted centers or on the degree moment; a lower merged state than the record's; a spacing below 0.375 or a box other than half-box 18; a turned class at a held separation (rung C of M5.57); the barrier as $h \to 0$; any dynamics; any exchange sign, spin or statistics; any cell of the scorecard.
+
+### 20. The equation-to-code map (new code of this part)
+
+| Term | Function | File |
+| --- | --- | --- |
+| $D'_\nu = \sum_{\mathrm{in}} (x \cdot \hat\nu) w / \sum_{\mathrm{in}} w$ and its gradient | `dprime_nu` | [`m5_62_d_hold.py`](../scripts/m5_62_d_hold.py) |
+| $E_\mu = U + \tfrac{\mu}{2} (D'_\nu - a)^2$, $f = \mu (a - D'_\nu)$ | `Held.evaluate` (form `nu`) | `m5_62_d_hold.py` |
+| moved by $b$ along $\hat\nu$; each half moved toward the mid-plane; the hybrid starts | `translate`, `halves_toward`, `hybrid` | `m5_62_d_hold.py` |
+| the fitted circle of one ring (the two-ring reader's fit of its largest component) | `ring_fit` | `m5_62_d_hold.py` |
+| C6 | `control_c6` | `m5_62_d_hold.py` |
+| rules (a) to (c), the restarts, the second step, the stops | `run`, `converged` (unchanged) | [`m5_57_relax.py`](../scripts/m5_57_relax.py) |
+| rule (d), STALLED, CAPPED, CUT, the second step with no hold, K5 | `classify`, `run_row`, `word`, `k5_state` | [`m5_62_d_relax.py`](../scripts/m5_62_d_relax.py) |
+| the gain $\gamma_k$, clauses (i) to (iii), FELL, DRIFT, the step identity $T_k$ | `c7_verdict`, `c8_verdict`, `step_identity` | `m5_62_d_relax.py` |
+| the reference of a spacing, the branch word, the lower-end rule | `ref_decision`, `branch_word` | `m5_62_d_relax.py` |
+| the gates of the ladders; the queue | `ladder_gate`, `Sched.tick` | `m5_62_d_relax.py` |
+| C0 | `control_c0` | `m5_62_d_relax.py` |
+| the words of § 5, OW57-2 with the additions of § 8, the expectations, the plots | `ladder_reads`, `score_ow57_2`, `expectations`, `plots`, `fields` | [`m5_62_d_reads.py`](../scripts/m5_62_d_reads.py) |
+
+### 21. The local arrays and how to regenerate them
+
+The heavy arrays stay in `checkpoints/m5_62/d/` (gitignored). Every command runs from the research folder with `python3 -I` and the thread variables set to 1.
+
+| Arrays | Script And Mode | Command |
+| --- | --- | --- |
+| `control_C0_try1.json`, `c0/try1/` (the toy chains) | `m5_62_d_relax.py`, C0 | `python3 -I scripts/m5_62_d_relax.py --c0 --try 1` |
+| `control_C1_try2.json` to `control_C6_try2.json`, `controls_try2.json` | `m5_62_d_hold.py`, the fixed-field controls | `python3 -I scripts/m5_62_d_hold.py --selftest --try 2` |
+| `chains/rNNN_<name>/` (stops `sNNNNN.npz`, `end.npz`, `state.json`, `log.txt`), `chains/rNNN_<name>.json` | `m5_62_d_relax.py`, one row | `python3 -I scripts/m5_62_d_relax.py --row N` (`--list` prints the rows; the references and the decided starts are read from `decisions.json`) |
+| `chains/k5_rNNN_<name>/`, `.json` | `m5_62_d_relax.py`, K5 | `python3 -I scripts/m5_62_d_relax.py --k5 N` |
+| the queue | `m5_62_d_relax.py`, the scheduler | `python3 -I scripts/m5_62_d_relax.py --tick`, repeated (one short process a step; it queues on the task's launcher) |
+| `../data/m5_62_d_summary.json`, `../plots/m5_62_d_*.png` (tracked) | `m5_62_d_reads.py`, the summary | `python3 -I scripts/m5_62_d_reads.py --summary` |

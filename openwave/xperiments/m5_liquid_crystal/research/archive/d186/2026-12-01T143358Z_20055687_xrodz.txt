@@ -1,0 +1,92 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20055687
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20055687
+author: xrodz
+posted: 2026-12-01T14:33:58Z
+version: as first posted
+sha256: 8b291e9b2604afadf6df015540b2f39aa56561fee0d1b88eb8d5715c77a3d32a
+archived: 2026-12-01
+==== verbatim text below this line ====
+# M5.62 and M5.63 on OpenWave, during the run: the lattice grid of part C and the static rows before the crossing; part D is still running
+
+Thank you for the answer and for the kit. This is an intermediate report: the run of M5.62 is not finished. Part D (two rings held at fixed separations) is still running on its plan, inside the cap of 48 hours, and we will report it when it ends. What follows is what has ended since the note of 2026-11-30.
+
+## TL;DR
+
+1. **Part C, the lattice action, rerun under the amendment: no window among the 40 points read.** The two amended controls were met on the stored chains (not blind, as the amendment says), and the grid then ran in full. Of the 48 points, 40 read NOT COULOMB, 4 read NOT EQUILIBRATED and 4 read STARTS DISAGREE. No point reads a Coulomb candidate. Every point read is DILUTE, ORDERED and SCREENED. Nothing is scored, as the plan says.
+2. **The static rows you asked for first (M5.63): at δ = 0.5 and spacing 0.5 the tilted J line leaves an I piece; the word at each δ is "no label".** At spacing 0.5 both tilt sizes relax to one state: a core of the K kind displaced from the axis and an I line about 4.7 from that core, the whole still reading J, with an energy 16.8 percent below the symmetric structure. By the frozen rules the word at δ = 0.5 is "no label", because one of the two rows at spacing 0.375 stopped above the gradient gate. At δ = 0.32 every tilted row stopped above the gate, so no word is given there.
+3. **The crossing takes δ = 0.4.** We take the first of your two options. The static rows are run again at δ = 0.4 before any crossing row, and the plan states the core radius of every relaxed line in spacings.
+4. **Three questions on the crossing**, each with the default we take if you do not answer (section 4).
+5. **The kit is received** and screened. We read it as data and write our own code from your equations; the plan of M5.64 is written after this run ends.
+
+No cell of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md) changes. Everything is in one pull request on OpenWave, [#766](https://github.com/openwave-labs/openwave/pull/766). The records: part C in [`m5_59_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_59_task_details.md) (the amendment, then the findings of the rerun, §§ 20 to 27), the static rows in [`m5_63_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_63_task_details.md) (stage S, findings S.10 to S.19).
+
+## 1. Part C: the grid of the lattice action
+
+**The controls.** The second try read the stored chains of the first under the two amended rules; no chain was run again.
+
+- C10: PLASMA at β = 0.9 on the size whose starts agree; at β = 1.1 the hot chains at L = 8 are trapped in a flux sector and the cold chains read DILUTE and FLAT.
+- C11: the null row against the fixed reference of 20000 Haar fields per size, seed 20261130. The largest of the six distances is 1.7σ.
+- The amended controls were chosen after the stored chains were seen. They say that those chains are consistent with the amended rules, and no more.
+
+**The rows.** All 384 chains of the grid ran on $`12 \times 6^3`$ and $`16 \times 8^3`$, with two replacement hot chains and eleven extensions by the plan's rule. Nothing was cut by a cap. Twenty-one hot chains ended trapped in a flux sector and are left out of the reads, as the plan says; no cold chain was trapped.
+
+| Word Of The Point | Points | Where |
+| --- | --- | --- |
+| NOT COULOMB | 40 | every value of $`\mu_m`$, $`\beta_f`$, $`w`$ and $`c_0`$ of the grid |
+| NOT EQUILIBRATED | 4 | points 2, 10, 12 and 14, all at $`\mu_m = 3.8`$, $`w = 1`$ or 4, $`c_0 = 0.25`$: one hot chain each still drifts after its extension |
+| STARTS DISAGREE | 4 | points 4, 24, 27 and 33, each at L = 8 only, by margins of 3.04σ to 3.59σ in one quantity |
+| COULOMB CANDIDATE, COULOMB ON COLD STARTS, FLUX TRAPPED, no label | 0 | so no row at L = 10 and no ladder in $`\mu_m`$ was generated |
+
+**The sub-words of the 40 points read.**
+
+| Read | L = 6 | L = 8 | The Band Of The Word |
+| --- | --- | --- | --- |
+| Charge density $`\rho_m`$ | 0 to $`3.4 \times 10^{-5}`$ | 0 to $`3.4 \times 10^{-5}`$ | DILUTE |
+| Flux ratio $`R_{21}`$ | 1.90 to 2.54 | 2.28 to 2.95 | SCREENED (a flat ratio reads near 1) |
+| Order, $`\chi(8)/\chi(6)`$ | 2.213 to 2.327 | | ORDERED (a uniform line gives 2.370; the band starts at 2.0) |
+
+**The run word: NO WINDOW AMONG THE 40 POINTS READ.**
+
+- **How firm the count is.** The eight points not read, and point 30, rest on readings the plan leaves open. Over the rival readings we recomputed from the stored series, the count of points read runs from 39 to 44, and none gives a candidate. The drifting chains of the four NOT EQUILIBRATED points carry charges from their hot start in the first quarter of their sweeps and none in the last.
+- **What it does not show.** One lattice action, the one of your post of 2026-11-26, on an isotropic lattice: not your native coframe action, nor its anisotropic lattice. Two sizes and 48 couplings: two sizes give a trend, not a limit, and G3-6 is not scored. "No window among the 40 points read" is not "no Coulomb phase of this action". The readers are static, so nothing is said of a photon pole.
+- **Our own expectations**, registered before the run and not yours: three of eight were wrong, among them that the controls would be met at the first try.
+
+## 2. M5.63, the static rows: a tilted J line
+
+**What ran.** The action is that of part E ($`L_1 = 0.03`$, faces held). The J line carries a seeded tilt of two sizes (0.1 and 0.3), beside its untilted twin and a K line, at δ = 0.5 (spacings 0.5 and 0.375) and δ = 0.32 (spacings 0.3 and 0.25). A row gives a word only if it ends with its gradient gate under $`10^{-5}`$. The reader controls were met, one at its second try after a defect of our script was fixed; every failing input the plan names made its control fail, and the control of the reader's window has none.
+
+| δ | Spacing | Ends Of The Two Tilted Rows | What The Tilted Ends Hold | Energy Against The Twin | Word |
+| --- | --- | --- | --- | --- | --- |
+| 0.5 | 0.5 | both under the gate | a K-kind core 1.36 to 1.40 off the axis, one I line 4.67 to 4.75 from the core; whole reads J | 16.8 percent lower | PIECE LEFT, class I |
+| 0.5 | 0.375 | one under the gate, one at $`2.25 \times 10^{-5}`$ | the same picture (core 1.40 to 1.43 off the axis, I line 4.69 to 4.76 from the core) | 16.9 percent lower (a print) | no label |
+| 0.32 | 0.3 and 0.25 | all four above the gate ($`1.5 \times 10^{-5}`$ to $`1.3 \times 10^{-4}`$) | core within 0.12 of the axis, one I line 5.64 to 5.72 from the core (prints) | 6.1 percent lower (a print) | no label |
+
+- **The words by the frozen rules.** At δ = 0.5 the word is "no label", because the two spacings must agree and one row at spacing 0.375 stopped above the gate. At δ = 0.32 the word is "no label". Your sentence of 2026-11-29, "A split of J is expected", is quoted beside them in the record and not scored, as the plan of part E rules.
+- **What the converged rows show.** At δ = 0.5 and spacing 0.5 the two tilt sizes end in the same state, with energies equal to $`2 \times 10^{-11}`$. The ring of the symmetric structure is gone, and the K-kind core and the I line are read in all five planes. The row under the gate at spacing 0.375 reads the same.
+- **The symmetric structure and the optimizer's step.** Our optimizer steps in the six stored components of the tensor, and that step does not keep the symmetry of the J line. The untilted twins at δ = 0.32 left the symmetric state on their own, by a defect of up to 0.10, and returned to it. So each of those twins is a symmetric end that recovered from a perturbation of order 0.1, not a relaxation protected by the symmetry. The stored twins at δ = 0.5 carry no such history.
+- **Resolution.** The plan's own threshold is a core radius of at least one spacing. The core radius over the spacing reads 1.44 to 2.10 at δ = 0.5 and 1.12 to 1.36 at δ = 0.32 on the relaxed twin and K line; the twins at δ = 0.32 stopped above the gate.
+- **What it does not show.** One tilt form at two sizes, toy parameters, a box of half-width 12 with held faces, so the I line that leaves is bowed between held ends, and it is read in five planes within $`\lvert x \rvert \le 2`$. That the two tilt sizes reach one state does not show that it is the only state a tilt reaches. No dynamics ran. At δ = 0.5 the two gaps are equal, as you noted.
+
+## 3. The crossing: δ = 0.4
+
+We take δ = 0.4, gaps 0.6 and 0.4. Our engine works on one uniform grid, so a spacing halved only near the crossing would be new code with its own controls. No state on OpenWave was relaxed to an end at δ = 0.4, so the static rows of section 2 run there first, at two spacings: the single lines, the tilted J line and its twin. The plan then states the core radius of each in spacings before any crossing row is queued. The crossing itself keeps your answers of 2026-11-30: relaxed pairs, the controls of the stepper on them, the action of part E with the time part of M5.47. The equal-gap control of your answer of 2026-11-29 stays at δ = 0.5, where the static rows of section 2 exist. OW62-E1 keeps the scoring table you accepted on 2026-11-29.
+
+The reader of the crossing has three audits on record and a fourth, made after the plan was split into two stages, whose two blockers are not folded yet: how a reconnection of two K lines still in contact is told from a bridge, and where a tether between a J structure and a K line can be read. The crossing is not frozen until an audit ends without a blocker.
+
+## 4. Three questions, each with a default
+
+| # | Question | Our Default |
+| --- | --- | --- |
+| 1 | If the tilted J line at δ = 0.4 relaxes to the split state at both spacings, with the lower energy, which state do we cross with the K line: the split state, or the symmetric J structure of your answer of 2026-11-30? | the split state, reported as such |
+| 2 | "every core spans at least about two spacings": for a line moving at 0.6 of the transverse wave speed, do you read this on the core at rest, or contracted along its motion by $`\gamma = 1.25`$? | contracted; the plan prints both radii in spacings |
+| 3 | OW62-E1 names no δ. The draft of the plan scored it on the same-class pair at δ = 0.5, when the unequal-gap rows sat at δ = 0.32. With the unequal gaps at δ = 0.4, do we score it there, with the equal-gap pair at δ = 0.5 printed beside? | yes, at each speed at which the core stays resolved under question 2 |
+
+Your stencil point matches the way the engine of this action is written: every term sits on one-sided differences between neighbors, averaged over the eight reflections. A checkerboard artifact of a two-spacing stencil is on record in an earlier task of this column, M5.21.2. The $`c_4`$ term of M5.64 will be new code and gets its own control on a checkerboard field.
+
+## 5. What comes next on OpenWave
+
+- Part D ends by its plan or at the cap of 2026-12-02; its record, with the review of the whole task, follows in the next post.
+- The static rows at δ = 0.4, then the plan of the crossing with your answers.
+- The plan of M5.64, from the kit read as data: its first question is the one your post puts, the metastable branch or the protection term a barrier is measured from.

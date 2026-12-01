@@ -4,6 +4,8 @@
 
 **Status: a plan in two stages, drafted on 2026-11-30 and audited four times that day.** Stage S (the static rows) was frozen on 2026-11-30, after the third audit of the plan and an audit of its own, and received the user's go that day. Stage X (the crossing) was not frozen on 2026-11-30; by the gating of § 1 it freezes when an audit of its own ends without a blocker, and runs after stage S has ended.
 
+**Closed on 2026-12-01 at its static stage.** Stage S ran on 2026-11-30 and, at δ = 0.4, on 2026-12-01 (the findings and the review at the end of this document). Stage X never froze and never ran: the crossing continues as [M5.65](m5_65_task_details.md), which takes the author's answers of 2026-12-01 and writes its own plan.
+
 ## The ask (2026-11-30)
 
 Part E of M5.62 did not run its crossing: two controls of the stepper were not met on the analytic seed, and the relaxed J line was found to be a structure of its own (a core with the eigenvalues of the K line's inside a ring where two eigenvalue branches exchange rank). The interim post asked the author three choices for a new plan, with a default for each; the author took the three defaults and added two things.
@@ -174,6 +176,8 @@ Each row and each control set is one single-threaded process (thread variables s
 **Not computed.** Tilts of other forms or sizes; faces other than held; δ other than 0.32 and 0.5; a piece outside the window of (k); any dynamics.
 
 ## STAGE X: THE CROSSING (not frozen: freezes when its own audit ends without a blocker)
+
+> Note of 2026-12-01: this draft was never frozen and never ran. It is superseded by the plan of [M5.65](m5_65_task_details.md) and is kept as written, with the findings of its fourth audit recorded in the section on the author's answer on the gaps.
 
 ### X.1 Scope, what the plan-time reads changed, limits, done
 
@@ -966,3 +970,496 @@ Marked as the drafter's; no script uses them; scored by the letter of the rows.
 **Deviations.** None at the plan; anything forced off it takes the conservative option and is logged here.
 
 **Not computed.** A relaxation at δ = 0.4 at plan time, so the relaxed core radius at δ = 0.4 (interpolated only) and the basis of the gate of S.4 at δ = 0.4 (read on the stored J ends at 0.32 and 0.5 only); a third spacing; the symmetric step on the rows T, the K lines or the I lines; tilts of other forms or sizes; faces other than held; PIECE LEFT with a class other than I; any dynamics; any row of stage X.
+
+### S40.13 Amendment of 2026-12-01: the print of the box (written while the rows of S40.2 ran; frozen before its own rows)
+
+**Why.** The author's answer of 2026-12-01, 15:23 UTC ([discussioncomment-20057093](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20057093)), asks for one print at δ = 0.4: "the I line sits 4.7 from the core in a half-box of 12 with held faces, so that distance may be set by the box", and a second half-box, or the energy against the distance between the core and the line, "would tell a bound pair from a pair pushed apart until the faces stop it" (evidence, not resolution). This amendment adds rows and prints. It changes no word, no rule, no row and no script of S40.1 to S40.12, and the word at δ = 0.4 does not depend on it.
+
+**Not blind where it is not.** It was written after the ends of stage S at δ = 0.5 and 0.32 were known (the piece 4.67 to 4.76 and 5.64 to 5.72 from the core, S.14) and while the rows of S40.2 ran. It is blind to their outcome only in that nothing of them was read: no output, log or end of a row of S40.2 was opened for it.
+
+**The rows.** The tilted J line of S40.2 at δ = 0.4, spacing 0.3, ε = 0.1, and its untilted twin, each in two more half-boxes: **9** ($N$ = 61) and **18** ($N$ = 121), both with a node on the axis. The half-box 12 is read from T-J40-030-a and the reference twin of spacing 0.3 in S40.2, not rerun (R-J40-030-S where it was the reference, the energy print then marked as across two steps). Rows: T-J40-030-a-H09, R-J40-030-H09, T-J40-030-a-H18, R-J40-030-H18. Seeds by `row_seed` with the box's half-width: the tilt's factor $\cos^2(\pi x / 2H)$ stretches with the box along $x$ and vanishes on its end faces, its width 5 across the line is fixed, and $e_{\mathrm{sym}}$ of the seed is 0.0603 in all three boxes; at half-width 9 the tilt reaches 0.0039 rad at the lateral faces before they are held (0.0003 at 12). Faces, optimizer, end rule and continuation as the rows T of S40.2 (S40.3). **Why two boxes.** A larger box shows whether the piece moves out with the faces, a smaller one whether it is pressed in; with 12 between them, three points tell a distance that stays from one that follows the box or the faces. **No symmetric-step twin:** each box's twin passes the test of S40.2 or the energy print of that box reads "not printed (TWIN NOT SYMMETRIC)"; the distances need no twin, and two more rows, one at $N$ = 121, would serve a print.
+
+**A piece, for these prints.** A cluster other than the core cluster that meets the tests (1) to (3) of reader (k) (not enclosed, at least 1.0 from the core cluster's centroid, a class I, J or K on its circles), with no candidate radius: the radius 10 of (k) would drop a piece that the faces pushed out (at plan time, at half-width 18, an I line at 10.7 to 16.0 from the core reads as a piece, class I, under this rule). **Near a face.** A cluster within about 1.5 of a lateral face has no class: its circles of radius 0.75 and 1.0 are invalid there and the circle of 1.5 leaves the grid (control BX, first run, below). Such a cluster is not a piece; it is printed as "cluster at a face, no class" with its centroid, $d$, $a$ and $f$.
+
+**The prints** (each row at its end; read only on the grid planes, no interpolation).
+
+| Print | Definition |
+| --- | --- |
+| The planes of the reading | the grid planes nearest $x = kH/6$, $k = 0, \pm 1, \pm 2$, by index without repeats: $0, \pm 1.5, \pm 3.0$ (9); $0, \pm 2.1, \pm 3.9$ (12); $0, \pm 3.0, \pm 6.0$ (18); printed |
+| Per plane | the core cluster (most K-kind nodes, as (k)) and each piece: $d = \lVert c_{\mathrm{piece}} - c_{\mathrm{core}} \rVert$, $a = \lVert c \rVert$ (to the axis), $f = H - \max(\lvert c_y \rvert, \lvert c_z \rvert)$ (to the nearest lateral face), the piece's class |
+| $d_H$, $f_H$, $q_H$ | the means of $d$, of the piece's $f$, and of the core cluster's $a$ over the planes of the reading |
+| The bow (print) | the same per plane at $k = \pm 3, \pm 4, \pm 5$ as well, against $x / H$; a plateau is $d$ within 0.3 of $d_H$ on every plane of the reading |
+| The energy | $U_T - U_R$ in each box; per unit length on the middle half $\lvert x \rvert \le H/2$ (S.11's trapezoid, divided by $H$), comparable across boxes; also on S.11's slab $\lvert x \rvert \le 6$, comparable with stage S at half-width 12 only (at 9 that slab comes within 3 of the pinned end faces) |
+| Beside | reader (k) on its five planes (pieces, classes, the whole) with the window this box measured (below) in place of `WINDOW`; $r_c$ of the twin by (l). No word: RES is not read in the new boxes |
+
+**What depends on the half-width.** The distance prints do not (every cluster is read). In reader (k), the face margin of the whole ($H - 0.5$) and the candidate radius 10 set its window: measured at plan time on K (blend 0.85) at the origin and I (blend 1.25) at $(0, s)$, PIECE LEFT, I from 2.5 to 6.0 at half-width 9 and from 2.5 to 9.5 at 18.
+
+**Control BX** (before the rows; each part guards one print, and a part not met means no such print from that box). Plan-time answers, both new boxes and the box of 12 at spacing 0.3:
+
+| Part | Input | Answer, Tolerance | Failing Input |
+| --- | --- | --- | --- |
+| Distances | K at $(0, -1.5)$, I at $(0, s)$, $s$ from 2.0 to $H - 1.5$, and $s = H - 1$ | $d = s + 1.5$, $a = s$, $f = H - s$, each within 0.05 (plan time 0.003), for $s$ to $H - 1.5$; at $s = H - 1$ no piece, and the cluster printed as at a face with its centroid within 0.05 of $s$ | $d$ from the box axis: off by 1.5 |
+| The planes and $d_H$ | K at the origin, I at $(0, 3 + 2 \cos^2(\pi x / 2H))$, plane by plane | $d_H$ = the mean of that position over the planes of the reading, within 0.05 (plan time: read 4.7457, 4.7485, 4.7457 against 4.7464, 4.7501, 4.7464) | the plane $x = 0$ alone: 4.9976 |
+| The energy | the untilted seed | middle-half energy per length 2.5110, 2.5381, 2.5763 (H = 9, 12, 18), within $10^{-4}$ relative | divided by $2H$: half |
+| The window | as measured above | as above | at half-width 9 and 12, the whole read with no face margin (S40.5); at 18, where the candidate radius sets the edge, the candidate radius removed (not run at plan time) |
+
+**The readings** (not words; read only when both rows of every box ended CONVERGED, no row carries RESTART MOVED, every plane of the reading holds exactly one piece in every box, and $q_H$ agrees between the boxes within 0.3, else "not read" with the reason).
+
+| Reading | Rule | Basis |
+| --- | --- | --- |
+| UNCHANGED | $\lvert d_9 - d_{12} \rvert \le 0.3$ and $\lvert d_{18} - d_{12} \rvert \le 0.3$ | one spacing, the plan's; the construction reads $d$ within 0.003 and the record's spread over the planes of one end is 0.08 |
+| SCALES WITH THE BOX | $\lvert d_H / d_{12} - H / 12 \rvert \le 0.1$ for $H$ = 9 and 18 | none beyond separating it from the others |
+| FACE-SET | $\lvert f_9 - f_{12} \rvert \le 0.3$ and $\lvert f_{18} - f_{12} \rvert \le 0.3$; if at 9 a plane of the reading holds no piece apart from the core (a face-set piece would lie about 3 nearer it), read on 12 and 18 alone and said so | one spacing, the plan's. This is the outcome the author's sentence names: "pushed apart until the faces stop it" |
+| IN BETWEEN | none of the three | |
+
+**They cannot hold together where a piece can be read.** With $q_H$ fixed within 0.3, UNCHANGED and FACE-SET exclude each other (the box changes by 3 and 6, the bars allow 0.6); UNCHANGED and SCALES both hold only for $d_{12} \le 0.75$, below the least distance of a piece (1.0); SCALES and FACE-SET both hold only for $d_{12} \ge 9.0$, a piece within about 3 of the face at 12: there the reading is "not read (TWO READINGS)", with FACE-NEAR printed. **FACE-NEAR** (a flag): a piece within 2.0 of a lateral face in any box (about two core radii of the I line on record, 1.02 to 1.05).
+
+**A cluster at a face.** A box in which a plane of the reading holds a cluster at a face with no class, and no piece, gives "not read (CLUSTER AT A FACE)", with the distances of that cluster printed: a line driven to the face itself is seen and reported, and is not read as FACE-SET.
+
+**Ends and flags.** A row not CONVERGED, or flagged RESTART MOVED, prints its distances with its end word or flag beside and enters no reading. The energy print of a box needs both ends CONVERGED; otherwise it is printed in parentheses, a print only; a LOOSE twin that passes the symmetry test leaves it in parentheses and the distances unaffected.
+
+**The author's other option.** The energy at a held distance needs a hold, which no script of this task has: not computed. Two by-products are printed and decide nothing: $U$ against $d$ at the stops of each row stored by S40.3 (one to four points of one descent, none at a held distance), and the middle-half energy difference per length against $d_H$ over the three boxes (each point in its own box).
+
+**Code, queue, cap.** New files `m5_63_s40_box_run.py`, `m5_63_s40_box_reads.py` (the piece without radius, the prints, BX under `--selftest`) and `m5_63_s40_box_report.py` (`m5_63_s40_box_summary.json`), importing the s40 and stage S scripts unchanged; no existing script is edited. Queued on the launcher of M5.62 after the rows of S40.2 and the optional part, names `S63_3NN_<ROW>`, in the order T-J40-030-a-H18, T-J40-030-a-H09, R-J40-030-H18, R-J40-030-H09; four slots asked. Cap: 8 hours of wall time from the go of this amendment (the plan's). At the cap rows are cut from the end of the queue (the twins first, so the distances outlive the energies); a cut row reads CUT and what needed it is not printed or not read. A row at $N$ = 121 is a new class for this task (about 3.3 times the nodes of $N$ = 81).
+
+**Registered expectations of the drafter.** EX18: the reading is UNCHANGED, 45 percent (contradicted by any other reading or "not read"). EX19: both tilted rows in the new boxes end CONVERGED, 55 percent.
+
+**What it does not show.** One spacing, one tilt size, one δ; the end faces pin the bowed piece in every box, so SCALES WITH THE BOX does not tell the end faces from the lateral ones; no distance held fixed; no continuum limit; nothing at δ = 0.32 or 0.5.
+
+**Corrected before its commit (2026-12-01).** The first run of control BX, on its constructions alone, was made before this amendment was public and before any row of it. Its distances part was not met as first written ($s$ to $H - 1$: at $s = H - 1$ the cluster has no class within 1 of a face, in all three boxes), and the failing input of its window part did not fail at half-width 18 (the candidate radius, not the face margin, sets the edge there). The range of that part, the rule for a cluster at a face, the reading "not read (CLUSTER AT A FACE)" and the failing input at 18 were then written as they stand above. That run is try 1 of BX on record; BX under the text above is try 2. Nothing else of the amendment changed, and no relaxation had run.
+
+## FINDINGS OF STAGE S AT δ = 0.4 (2026-12-01)
+
+> What the record holds. Every control of S40.5 was met at the first try, and every failing input failed (one in another way than the plan states), except the failing input of SEVERAL PIECES on its two I, K, I constructions, where it reads no label and the control did not check it (S40.20). All twelve rows at δ = 0.4 ended, none cut or capped and none flagged RESTART MOVED: seven CONVERGED (the two K lines, the two I lines, both twins at spacing 0.3 and T-J40-030-a), five LOOSE (T-J40-030-b, both twins at spacing 0.25, both rows T at 0.25), every LOOSE end after its restarts. RES is met at both spacings: the reference twins are the six-component twins R-J40-030 (CONVERGED) and R-J40-025 (LOOSE), with K-like cores of $r_c$ = 0.483 and 0.482 (1.61 and 1.93 spacings) and K lines of 0.493 and 0.491. On T-J40-030-a, the one tilted row with a word, the K-like core sits 0.43 to 0.45 from the axis and one I piece lies 5.01 to 5.10 from it in all five planes, the whole reading J; the three other tilted ends, LOOSE, print the same reads (the core 0.43 to 0.46 from the axis, the piece 5.01 to 5.11 from it), prints that give no word. **T-J40-030-a reads PIECE LEFT, I**; the four other rows T read no label (LOOSE), so the word at each spacing is no label. **The word at δ = 0.4 is no label.** EX12 and EX15 are borne out; EX13, EX14 and EX16 are contradicted.
+
+All numbers below are read from [`m5_63_s40_summary.json`](../data/m5_63_s40_summary.json), written by `m5_63_s40_report.py` from the end files of the rows, and from the control records of `m5_63_s40_reads.py --selftest` and `m5_63_s40_run.py --selftest-cr`. The choices the plan names as its own (the spacings, the interpolations of the core radius, the continuation, the reference twin's test, CORE OFF AXIS, the bar of SYMMETRY KEPT, and the choices of stage S it carries) are the plan's, not the author's; so are the readings this run took where the plan was silent (S40.20).
+
+### S40.14 The controls
+
+Every control of S40.5 ran at δ = 0.4 at the spacings 0.3 and 0.25 on grids of half-width 12 with a node on the axis, on the unshifted inputs, under `--selftest` of [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) (CR under `--selftest-cr` of [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py)), before any row was queued. Each was met at the first try. Between the controls and the rows only the timing mode of the run script changed (S40.20, item 2); the report script was written while the rows ran and edited once after the first end had been read, in its plotting code only (S40.20, item 12).
+
+| Control | Result | Tries | Deciding Numbers | Failing Input, As Run |
+| --- | --- | --- | --- | --- |
+| H1, one line | met | 1 | I, J, K around (radius 3) and 1 beside (radius 1.5 at distance 3), valid, at both spacings; least gap 0.384 to 0.400, largest step 0.26 degrees | the frame without the sign choice: INVALID in five of six cases (steps 39 to 120 degrees); at spacing 0.3 the K line read I, valid (the expected way) |
+| H5, a melted core | met | 1 | INVALID on the circle of radius 0.3 (least gap 0.0106 and 0.0138 against 0.2) | the gap bound removed: J at both spacings |
+| H8, the pieces | met | 1 | from 1.5 apart, I and K on the circles of radius 0.75 and J around both, at both spacings (16 of 16 cases: the seven separations 1.0 to 4.0 and the single J line, at each spacing; at 1.0 a circle may read INVALID); the single J line: one cluster, J on radius 0.75 | the pair 1.0 apart: the circle of radius 1.5 about the I line reads J, valid (least gap 0.290 and 0.299) |
+| H9, a rank exchange | met | 1 | K at radius 0.5 to 1.5, INVALID 2.0 to 3.5, J 4.0 to 6.0 (the branches cross at 2.572), at both spacings | the plain analytic J line: INVALID at 0.5, J from 1.0 |
+| H10, the static row | met | 1 | (1) SYMMETRIC HELD ($e_{\mathrm{sym}}$ 0); (2) PIECE LEFT, I; (3), (4) at ε = 0.1 and 0.3, (5) no label, ASYMMETRIC, NO PIECE ($e_{\mathrm{sym}}$ 0.400, 0.129 to 0.385, 1.06); (6) PIECE LEFT, I on both inputs, RES met on the twin ($r_c$ 0.531 and 0.536); $e_{\mathrm{sym}}$ of the seed 0.0603 (ε = 0.1) and 0.182 (ε = 0.3) at both spacings | (3) a piece on its offset alone: PIECE LEFT, class 1; (5) core nearest the axis, no enclosure test: PIECE LEFT, K; (6) core nearest the axis: PIECE LEFT, K; RES about the box axis: $r_c$ 0.0 and 0.054 (0.3), 0.0 and 0.045 (0.25), UNRESOLVED |
+| H10 (7), the window at three core radii | met | 1 | K blends 0.6, 0.85, 1.24: PIECE LEFT, I for $s$ = 2.0 to 9.0 (blend 0.6) and 2.5 to 9.0 (0.85, 1.24), no label at every other $s$ from 1.0 to 10.5, WHOLE NOT READ at 9.5 (the whole's circle reaches 11.5 to the last bit at spacing 0.3, 11.5054 at 0.25) | the whole read with no face margin: PIECE LEFT, I at $s$ = 9.5, at all three blends and both spacings |
+| RC, the core radius | met | 1 | K $-2.2$ and $-2.0$ percent, I $+0.5$ and $-0.2$ percent (closed forms 0.382 and 0.4995, all four checked) | the first node along $+y$: K off by 57 and 31 percent, I by 20 percent at spacing 0.3; I at 0.25 off by 0.09 percent (as at δ = 0.32) |
+| SY, the symmetric step | met | 1 | $e_{\mathrm{sym}}$ of the isometric step $2.1 \times 10^{-15}$ (spacing 0.3) and $3.0 \times 10^{-16}$ (0.25), equal to that of $\partial U / \partial M$ to rounding | the six-component step: 0.118 and 0.075 (largest entry 0.167 and 0.106) |
+| TW, the twin test | met | 1 | the analytic J line and the field of H9 pass (zero pieces, $e_{\mathrm{sym}}$ 0); the K core at (0, −0.1) with the I piece at (0, 5.6) fails (one piece per plane, $e_{\mathrm{sym}}$ 1.166) | CORE OFF AXIS alone: the third passes (core 0.090 and 0.101 from the axis), RES about the axis met ($r_c$ 0.525 and 0.530) |
+| RW, the words of S40.6 | met | 1 | every read of the table of S40.6 at both spacings (below) | each failing input of the table failed, one in another way (S40.20, item 1), except that of SEVERAL PIECES on the two I, K, I constructions: there it reads no label (WHOLE NOT J) and the control did not check it (S40.20, item 11) |
+| CR, the continuation | met | 1 | five toy chains (the analytic J line at δ = 0.2, half-width 4, spacing 0.5): CR-a CONVERGED after a restart (segment 1 stopped by the relative-reduction test at gate $2.9 \times 10^{-2}$; the restart by the gradient test at $9.6 \times 10^{-7}$); CR-b CAPPED at 40 (15 + 25); CR-c ABNORMAL (gate $2.9 \times 10^{-2}$; the second restart made no iteration); CR-d ABNORMAL from the seed (gate 2.61); CR-e CUT at iteration 25, the state saved. Every restart's first $U$ equal to the previous stop's $U$ bit for bit; the iteration counts equal the sums over the segments; the restart settings as S40.3; all seven end types exercised | the end word read from the message: CR-c and CR-d end ABNORMAL at an abnormal message with no restart, and a restart with no iteration is not exercised; the restart from the seed: first $U$ 17.977 against the stop's 5.532 (CR-a) |
+
+**The reads of RW** (S40.6; the same at both spacings unless stated).
+
+| Word Or Reason | Read | Failing Input, Its Read |
+| --- | --- | --- |
+| PIECE IN SOME PLANES | no label, pieces 1, 1, 1, 0, 0 | the plane $x = 0$ read alone: PIECE LEFT, I |
+| SEVERAL PIECES (four three-line constructions) | no label, two pieces in every plane; the whole J on the J/K/K pair of constructions, K on I, K, I at ±3 and ±4; K on radius 1.0 about the middle line; on radius 6 about all three, J on the two J/K/K constructions and K on the two I, K, I | only the piece nearest the core counted: PIECE LEFT, class K (J at spacing 0.25 on the first construction) on the first two; no label on I, K, I (WHOLE NOT J) |
+| WHOLE NOT J | no label; the whole $-1$ (K with K) and I (K with J) | the whole taken as J unread: PIECE LEFT, K (K with K) and PIECE LEFT, J (K with J) |
+| PIECE CLASSES DIFFER | no label, one piece per plane, classes I and J, also WHOLE NOT J | |
+| WHOLE NOT READ | no label | no face margin: PIECE LEFT, I |
+| UNRESOLVED (RES) | K lines with blends 0.3, 0.4, 0.5 as the twin and the K line: $r_c$ 0.159, 0.225, 0.304 (0.3) and 0.164, 0.240, 0.311 (0.25): not met, not met, met | RES at $r_c \ge h/2$: met on blend 0.4 |
+| UNRESOLVED (CORE OFF AXIS) | the core cluster 0.600 (0.3) and 0.601 (0.25) from the axis: RES not read | the rule removed: RES read about the axis, $r_c$ 0.0, not met |
+| TWIN NOT SYMMETRIC | TW's third input: not a reference; RES and the read for stage X not read | as TW |
+
+### S40.15 The rows and how they ended
+
+L-BFGS-B on `m5_42_eq42.Model` at $J = 0$, δ = 0.4, half-width 12, $L_1 = 0.03$, $\kappa = v = 1$, the outer shell held at the untilted analytic line, under the continuation of S40.3: segment 1 is stage S's optimizer (memory 20, `ftol` $10^{-15}$, `gtol` 0); at each stop above the gate of $10^{-5}$ a restart from the last iterate with a fresh memory (`ftol` 0, `gtol` $10^{-6} h^3$), at most three. The gate is $\max \lvert \partial U / \partial m \rvert / h^3$ on the six-component gradient. The rows R-J40-*-S step in isometric components (S40.4). "Segment 1 (S.4)" is the end word stage S's rule would have given at segment 1's stop, printed for comparison.
+
+| Row | Spacing ($N$) | Step | End | Gate | Iterations | Restarts (Iterations Each) | Segment 1 (S.4) | $U$ Seed | $U$ End | Energy Per Length | $e_{\mathrm{sym}}$ Seed | $e_{\mathrm{sym}}$ End |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R-K40-030 | 0.3 (81) | six | CONVERGED | $3.1 \times 10^{-6}$ | 426 | 0 | CONVERGED | 11.4691 | 4.902101 | 0.196958 |  |  |
+| R-J40-030 | 0.3 (81) | six | CONVERGED | $2.7 \times 10^{-6}$ | 931 | 0 | CONVERGED | 60.9142 | 13.256288 | 0.452789 | $1.7 \times 10^{-15}$ | $2.95 \times 10^{-6}$ |
+| R-J40-030-S | 0.3 (81) | isometric | CONVERGED | $4.6 \times 10^{-6}$ | 592 | 0 | CONVERGED | 60.9142 | 13.256288 | 0.452789 | $1.7 \times 10^{-15}$ | $2.1 \times 10^{-7}$ |
+| R-K40-025 | 0.25 (97) | six | CONVERGED | $6.9 \times 10^{-6}$ | 574 | 1 (58) | LOOSE | 11.5658 | 4.900354 | 0.197167 |  |  |
+| R-J40-025 | 0.25 (97) | six | LOOSE | $1.004 \times 10^{-5}$ | 1159 | 3 (48, 3, 4) | LOOSE | 61.6236 | 13.236318 | 0.453052 | $5 \times 10^{-16}$ | $5.37 \times 10^{-6}$ |
+| R-J40-025-S | 0.25 (97) | isometric | LOOSE | $2.43 \times 10^{-5}$ | 728 | 3 (15, 3, 1) | LOOSE | 61.6236 | 13.236318 | 0.453052 | $5 \times 10^{-16}$ | $8.2 \times 10^{-7}$ |
+| T-J40-030-a | 0.3 (81) | six | CONVERGED | $9.94 \times 10^{-6}$ | 3238 | 1 (6) | LOOSE | 60.9249 | 11.845743 | 0.352037 | 0.0603 | 0.5427 |
+| T-J40-030-b | 0.3 (81) | six | LOOSE | $2.66 \times 10^{-5}$ | 3001 | 2 (130, 0) | LOOSE | 61.0107 | 11.845743 | 0.352037 | 0.1817 | 0.5427 |
+| T-J40-025-a | 0.25 (97) | six | LOOSE | $3.00 \times 10^{-5}$ | 4268 | 3 (2, 2, 1) | LOOSE | 61.6344 | 11.825169 | 0.352254 | 0.0603 | 0.5427 |
+| T-J40-025-b | 0.25 (97) | six | LOOSE | $3.36 \times 10^{-5}$ | 3818 | 1 (0) | LOOSE | 61.7203 | 11.825169 | 0.352254 | 0.1816 | 0.5427 |
+| R-I40-030 | 0.3 (81) | six | CONVERGED | $2.7 \times 10^{-6}$ | 370 | 0 | CONVERGED | 2.3278 | 1.365523 | 0.055144 |  |  |
+| R-I40-025 | 0.25 (97) | six | CONVERGED | $7.8 \times 10^{-7}$ | 422 | 0 | CONVERGED | 2.3488 | 1.365701 | 0.055165 |  |  |
+
+The energy per length is the trapezoid over the planes of the slab $\lvert x \rvert \le 6$, end planes at half weight, over 12. $e_{\mathrm{sym}}$ measures the J symmetry (S.3 (k)) and is left blank for the K and I lines. No row was cut, capped or relaunched, and none was flagged RESTART MOVED: at every stop after a restart the pieces per plane, their classes and the core cluster's centroid (within 0.5) were those of the stop before, and every restart's first $U$ equaled the previous stop's $U$ bit for bit. Every stop of every segment was by the relative-reduction test or an abnormal line search, never by the gradient test of a restart. Where a row needed restarts, they lowered $U$ by at most $10^{-11}$ of its value.
+
+**The twins and the symmetric step.** Both six-component twins left the symmetric state and returned (S.11 showed the same at δ = 0.32): from seeds with $e_{\mathrm{sym}}$ of $1.7 \times 10^{-15}$ and $5 \times 10^{-16}$, R-J40-030 read 0.092 at iteration 100 and R-J40-025 0.113, then decayed to $2.95 \times 10^{-6}$ and $5.37 \times 10^{-6}$ at their ends. The isometric twins R-J40-030-S and R-J40-025-S stepped in a direction that keeps the symmetry to rounding (control SY), and still read $e_{\mathrm{sym}}$ of $3.8 \times 10^{-3}$ and $7.5 \times 10^{-3}$ at iteration 100, then decayed to $2.1 \times 10^{-7}$ and $8.2 \times 10^{-7}$ at their ends. By S40.4 their print is not SYMMETRY KEPT: **the defect first exceeded $10^{-8}$ at iteration 100 on both**, the earliest print. A diagnostic outside the plan (S40.20, item 5) showed the same on a toy at δ = 0.2: the isometric step keeps the defect at rounding ($5 \times 10^{-16}$ to $1.6 \times 10^{-14}$) for the first 20 iterations, then it grows from $4.9 \times 10^{-15}$ at iteration 20 to $2.8 \times 10^{-4}$ at iteration 100, not at a uniform rate ($1.2 \times 10^{-11}$ at 50, $2.8 \times 10^{-9}$ at 60), and reads $1.8 \times 10^{-4}$ at 120; the six-component step reads $2.9 \times 10^{-2}$ at the first iteration. Rounding grown by twelve orders and then decayed is what the bar of S40.4 was written to flag; the plan's sentence for it ("a sign that the symmetric state repels along an asymmetric direction") is the plan's reading, and the decay afterwards is printed beside it. Both pairs reached one state: $U$ of R-J40-*-S differs from that of R-J40-* by $-8.7 \times 10^{-13}$ (spacing 0.3) and $-1.4 \times 10^{-12}$ (0.25), relative.
+
+| Iteration | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000 | 1100 | End |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R-J40-030 | 0.092 | 0.044 | 0.015 | 0.0027 | 0.0018 | $2.8 \times 10^{-4}$ | $3.2 \times 10^{-5}$ | $1.9 \times 10^{-5}$ | $4.4 \times 10^{-6}$ |  |  | $2.95 \times 10^{-6}$ (931) |
+| R-J40-030-S | 0.0038 | $7.8 \times 10^{-4}$ | $1.8 \times 10^{-4}$ | $2.9 \times 10^{-6}$ | $1.4 \times 10^{-6}$ |  |  |  |  |  |  | $2.1 \times 10^{-7}$ (592) |
+| R-J40-025 | 0.113 | 0.055 | 0.031 | 0.012 | 0.0028 | 0.0020 | $4.9 \times 10^{-4}$ | $1.3 \times 10^{-4}$ | $3.8 \times 10^{-5}$ | $1.9 \times 10^{-5}$ | $7.3 \times 10^{-6}$ | $5.37 \times 10^{-6}$ (1159) |
+| R-J40-025-S | 0.0075 | $6.8 \times 10^{-4}$ | $2.4 \times 10^{-4}$ | $3.3 \times 10^{-5}$ | $3.6 \times 10^{-6}$ | $1.6 \times 10^{-6}$ | $8.3 \times 10^{-7}$ |  |  |  |  | $8.2 \times 10^{-7}$ (728) |
+
+![e_sym against the iteration: the rows T over their seed value (left; dotted, the bar of SYMMETRIC HELD) and the twins in six and isometric components (right; dotted, the twin test's bar 0.0060 and the bar 1e-8 of SYMMETRY KEPT)](../plots/m5_63_s40_esym.png)
+
+The cross-sections of every row in the five planes of reader (k), with the start (the seed at ε = 0.3, whose least gap equals the untilted line's) and the symmetry defect per node in the plane $x = 0$:
+
+![delta = 0.4, spacing 0.3: the least gap in the five planes of the seed and of the seven ends, and the symmetry defect per node](../plots/m5_63_s40_cross_030.png)
+
+![delta = 0.4, spacing 0.25: the same](../plots/m5_63_s40_cross_025.png)
+
+### S40.16 The reference twin, RES and the core radius in spacings
+
+The test of S40.2 (end CONVERGED or LOOSE, no RESTART MOVED, zero pieces in every one of the five planes, $e_{\mathrm{sym}}$ at most 0.0060):
+
+| Spacing | Twin | End | Pieces Per Plane | $e_{\mathrm{sym}}$ | Test | Reference |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0.3 | R-J40-030 | CONVERGED | 0, 0, 0, 0, 0 | $2.95 \times 10^{-6}$ | passed | R-J40-030 |
+| 0.3 | R-J40-030-S | CONVERGED | 0, 0, 0, 0, 0 | $2.1 \times 10^{-7}$ | passed | (the fallback, not needed) |
+| 0.25 | R-J40-025 | LOOSE (gate $1.004 \times 10^{-5}$) | 0, 0, 0, 0, 0 | $5.37 \times 10^{-6}$ | passed | R-J40-025 |
+| 0.25 | R-J40-025-S | LOOSE (gate $2.43 \times 10^{-5}$) | 0, 0, 0, 0, 0 | $8.2 \times 10^{-7}$ | passed | (the fallback, not needed) |
+
+In every plane of each twin the core cluster (9 nodes, all of K kind) sits on the axis and the ring around it (324 to 340 nodes at spacing 0.3, 480 to 488 at 0.25, of I kind) is enclosed and is no piece.
+
+RES by (l) about the box axis on the reference twin and on R-K40, with CORE OFF AXIS (the core cluster of (k) in the plane $x = 0$ within 0.5 of the axis):
+
+| Spacing | Twin: $r_c$ ($r_c / h$), End | K Line: $r_c$ ($r_c / h$), End | Cores From The Axis (Twin, K) | Twin's Band, $R_{\mathrm{in}}$ To $R_{\mathrm{out}}$ (Width Over $2h$) | RES |
+| --- | --- | --- | --- | --- | --- |
+| 0.3 | 0.4831 (1.61), CONVERGED | 0.4926 (1.64), CONVERGED | $1.4 \times 10^{-6}$, $1.7 \times 10^{-9}$ | 3.206 to 4.469 (2.11) | met |
+| 0.25 | 0.4820 (1.93), LOOSE | 0.4912 (1.96), CONVERGED | $2.0 \times 10^{-7}$, $7 \times 10^{-11}$ | 3.206 to 4.469 (2.53) | met; the twin ended LOOSE |
+
+**The core radius in spacings** (the author's condition, S40.2), against the plan's references:
+
+| Line | Spacing | Closed Form Of The Seed's Blend | Two Interpolations | Read By (l) At The End | In Spacings | Core Diameter In Spacings |
+| --- | --- | --- | --- | --- | --- | --- |
+| K line | 0.3 | 0.382 | 0.50, 0.54 | 0.4926 | 1.64 | 3.3 |
+| K line | 0.25 | 0.382 | 0.50, 0.54 | 0.4912 | 1.96 | 3.9 |
+| Twin (its K-like core) | 0.3 | 0.382 | 0.475, 0.51 | 0.4831 | 1.61 | 3.2 |
+| Twin (its K-like core) | 0.25 | 0.382 | 0.475, 0.51 | 0.4820 | 1.93 | 3.9 |
+| I line | 0.3 | 0.4995 | about 1.04 | 1.0199 | 3.40 | 6.8 |
+| I line | 0.25 | 0.4995 | about 1.04 | 1.0189 | 4.08 | 8.2 |
+| Tilted J (its core cluster, a print) | 0.3, 0.25 | | | 0.4843 (both spacings, about the core cluster's centroid) | | |
+
+The relaxed K-like radii lie 1.26 to 1.29 times the closed form of the seed's blend and 0.91 to 1.02 of the plan's interpolations: the twins' cores (0.482, 0.483) lie between the twin's two interpolations (0.475, 0.51), and the K lines (0.491, 0.493) below both of the K line's (0.50, 0.54). The reader's bias on K-like cores is downward (RC: $-2.2$ and $-2.0$ percent at δ = 0.4), so RES withholds rather than passes.
+
+![The azimuthal mean of the least gap against the radius about the box axis, plane x = 0: the twins (six components and isometric, overlapping), the K and I lines (g* solid, r = h dotted)](../plots/m5_63_s40_gap_profiles.png)
+
+### S40.17 The words
+
+**The rows T**, by the rule of S.7 with the reasons of the addition (RESTART MOVED, RES not met or not read, TWIN NOT SYMMETRIC; S40.2, S40.3). Values in parentheses are prints from ends that give no word.
+
+| Row | End | RES | Pieces Per Plane | Piece Class | Whole | $e_{\mathrm{sym}}$ End Over Seed | Word |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T-J40-030-a | CONVERGED | met | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 9.00 | PIECE LEFT, I |
+| T-J40-030-b | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 2.99 | no label (LOOSE) |
+| T-J40-025-a | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 9.00 | no label (LOOSE) |
+| T-J40-025-b | LOOSE | met | (1, 1, 1, 1, 1) | (I) | (J) | 2.99 | no label (LOOSE) |
+
+| Spacing | Word At The Spacing | Rule |
+| --- | --- | --- |
+| 0.3 | no label | the size ε = 0.3 reads no label (LOOSE); the size ε = 0.1 reads PIECE LEFT, I |
+| 0.25 | no label | both sizes read no label (LOOSE) |
+
+**The word at δ = 0.4: no label** (neither spacing gives a word; the word stands only if the two agree). Beside it, unscored, as part E's amendment ruled (E.16): "A split of J is expected" (the author, 2026-11-29); it names no row, time or separation. **Not shown reachable** (S40.6): PIECE LEFT with a class other than I; no end read it.
+
+**The margins.** The one word of a row, PIECE LEFT, I on T-J40-030-a, rests on a gate of $9.94 \times 10^{-6}$, 0.6 percent under the bar of $10^{-5}$, reached by its first restart: 6 iterations that ended by the relative-reduction test (with `ftol` 0, an iteration that did not lower $U$), after segment 1 had stopped at $2.08 \times 10^{-5}$. Its sibling at ε = 0.3 is the same state ($U$ equal to $1.4 \times 10^{-11}$ relative, every distance of reader (k) equal to 0.001) and stopped at $2.66 \times 10^{-5}$ (LOOSE). The reference twin R-J40-025 missed the gate by 0.4 percent ($1.004 \times 10^{-5}$, LOOSE); S40.2 reads RES on a LOOSE twin, so RES at 0.25 does not rest on that margin. The word at δ = 0.4 does not rest on either margin: with T-J40-030-a LOOSE, both spacings would still read no label.
+
+**Per plane, reader (k)** (the ranges run over the five planes; centroids $(y, z)$):
+
+| Rows | Core Cluster: Distance From Axis (K-Kind Nodes) | CORE MOVED | The Piece: Distance From Core, Class, Enclosed (Nodes), Centroid | In The Window | Ring | The Whole |
+| --- | --- | --- | --- | --- | --- | --- |
+| T-J40-030-a (CONVERGED) | 0.433 to 0.453, along $+y$ (8) | no | one: 5.011 to 5.095, I, no (34 to 36, I kind); centroid at $y = -4.58$ to $-4.64$ | yes (2.5 to 9.0) | none | J, valid, radius 4.32 to 4.34 |
+| T-J40-030-b (LOOSE, a print) | (0.433 to 0.453, along $+y$ (8)) | (no) | (one: 5.011 to 5.095, I, no (34 to 36)) | (yes) | (none) | (J, valid, radius 4.32 to 4.34) |
+| T-J40-025-a, -b (LOOSE, prints) | (0.449 to 0.464, along $+y$ (10)) | (no) | (one: 5.038 to 5.105, I, no (49 to 51); $y = -4.59$ to $-4.64$) | (yes) | (none) | (J, valid, radius 4.22 to 4.43) |
+| twins R-J40 and R-J40-S (all four) | 0.000 (9) | no | the ring: 0.00 from the core, NOT READ, enclosed (324 to 488, I kind) |  | one | J, valid |
+| K lines (both) | 0.000 (9) | no | none |  | none |  |
+| I lines (both) | 0.000 (0; the core cluster by its distance to the axis, 37 and 49 nodes) | no | none |  | none |  |
+
+**Print (j)** on the planes nearest $\pm 2$ (alike on the two planes; classes only, as S.14): on every tilted end (a read on T-J40-030-a, prints on the three LOOSE ends) two clusters, the I piece (34 to 51 nodes, none of K kind) with class I on radius 1.5 and the core (8 or 10 nodes, all of K kind) with class K on radius 0.75; on the twins, the ring NOT RESOLVED and the core K on radius 0.75; on the K lines one cluster, K; on the I lines one cluster, I on radius 1.5. The five planes of every tilted end read alike, and the two sizes of each pair read alike to 0.001 in every distance.
+
+### S40.18 The read for stage X and the prints of S40.4
+
+**The read for stage X** (S40.7: against the reference twin; YES if both tilted rows and the reference ended CONVERGED and both tilted ends lie below it by more than $10^{-6}$ of its $U$). Values in parentheses involve an end that is not CONVERGED and are prints only.
+
+| Spacing | Reference | $(U_T - U_R) / U_R$, ε = 0.1 And 0.3 | Per Length, ε = 0.1 And 0.3 | Read |
+| --- | --- | --- | --- | --- |
+| 0.3 | R-J40-030 (CONVERGED) | $-0.106406$, ($-0.106406$) | $-0.222515$, ($-0.222515$) | not read (the row at ε = 0.3 LOOSE) |
+| 0.25 | R-J40-025 (LOOSE) | ($-0.106612$), ($-0.106612$) | ($-0.222487$), ($-0.222487$) | not read (both rows and the reference LOOSE) |
+
+By the table of S40.7, an outcome other than "the word PIECE LEFT and YES at both spacings" sends the untilted symmetric J structure, from the reference twin of each spacing (here R-J40-030 and R-J40-025, both six-component), to the next draft of stage X; RES met at both spacings sends the relaxed radii above ($r_c$ 0.48 of the twin, 1.6 and 1.9 spacings; the band 3.21 to 4.47) and R-K40, R-I40 as the relaxed single lines. That draft is not written here.
+
+**The prints of S40.4.** R-J40-*-S: the defect first above $10^{-8}$ at iteration 100 at both spacings (not SYMMETRY KEPT); $U$ against R-J40: $-8.7 \times 10^{-13}$ and $-1.4 \times 10^{-12}$, relative; $U$ of the rows T against R-J40-*-S: $-0.106406$ (both sizes, spacing 0.3) and $-0.106612$ (both, 0.25), relative; $r_c$, $R_{\mathrm{in}}$, $R_{\mathrm{out}}$ equal to the six-component twin's to $10^{-5}$ (0.4831, 3.2060, 4.4694 at 0.3; 0.4820, 3.2058, 4.4686 at 0.25).
+
+**The relaxed single lines, for stage X** (printed; decide nothing): R-K40-030 and R-K40-025 CONVERGED, $U$ 4.902101 and 4.900354, $r_c$ 0.4926 and 0.4912; R-I40-030 and R-I40-025 CONVERGED, $U$ 1.365523 and 1.365701, $r_c$ 1.0199 and 1.0189 (one cluster of I kind, class I on radius 1.5).
+
+### S40.19 The expectations
+
+The addition carries no registered prediction of the author with a number or a probability; "A split of J is expected" is quoted beside the word, unscored. The registered expectations of the drafter, by the letter of the rows:
+
+| # | Expectation | Confidence | Outcome | Score |
+| --- | --- | --- | --- | --- |
+| EX12 | RES is met at both spacings at δ = 0.4 | 80 percent | met at both ($r_c / h$ 1.61 and 1.64 at 0.3; 1.93 and 1.96 at 0.25) | borne out |
+| EX13 | the word at δ = 0.4 is PIECE LEFT, I | 50 percent | no label | contradicted |
+| EX14 | all twelve rows end CONVERGED, none flagged RESTART MOVED | 50 percent | seven CONVERGED, five LOOSE; no flag | contradicted |
+| EX15 | R-J40 is the reference at both spacings, with its $U$ within $10^{-6}$ relative of R-J40-S | 60 percent | R-J40 at both; $U$ within $8.7 \times 10^{-13}$ and $1.4 \times 10^{-12}$ | borne out |
+| EX16 | the read for stage X is YES at both spacings | 45 percent | not read at both (LOOSE ends) | contradicted |
+
+### S40.20 Deviations
+
+1. RW, WHOLE NOT J, failing input "the whole taken as J unread": the plan names its read "PIECE LEFT, K". On K with K at (0, 3) it read PIECE LEFT, K; on K with J (blend 0.6) at (0, 3) it read PIECE LEFT, J, the piece being the J line. The failing input failed on both; on the second in another way than the plan states.
+2. The timing mode `--time` of `m5_63_s40_run.py` was changed after the controls ran: it evaluated a K line at δ = 0.4 and now evaluates at δ = 0.2, so that no field at δ = 0.4 is computed outside a row (S40.8). The mode is part of no control or row.
+3. TW: the core of the third input reads 0.090 (spacing 0.3) and 0.101 (0.25) from the axis, the plan's "0.09 and 0.10".
+4. CR-c: the first restart with the gradient's sign flipped made one iteration ($U$ lowered by $4 \times 10^{-15}$) before an abnormal stop; the restart with no iteration that ended the continuation was the second. Every end type CR names was exercised, and the chain ended ABNORMAL by the gate ($2.9 \times 10^{-2}$), as S40.3 gives.
+5. A diagnostic outside the plan: after R-J40-030-S printed $e_{\mathrm{sym}}$ $3.8 \times 10^{-3}$ at iteration 100, a standalone script (not the run code of this addition; no field at δ = 0.4; no output of a row read) relaxed the analytic J line at δ = 0.2, half-width 8, spacing 0.5, for 120 iterations in isometric and in six components, reading $e_{\mathrm{sym}}$ along the way. Its first output kept a one-line summary only, so at the fold of the checks it was run again, once, exactly as before (single-threaded; it prints iterations 1 to 20 and every tenth), and the output was stored beside the script; the rerun reproduced the numbers of the first run digit for digit. Isometric: at rounding ($5.0 \times 10^{-16}$ to $1.6 \times 10^{-14}$) for the first 20 iterations ($4.9 \times 10^{-15}$ at 20); then $6.7 \times 10^{-13}$ at 30, $1.2 \times 10^{-11}$ at 50, $2.8 \times 10^{-9}$ at 60, $1.1 \times 10^{-7}$ at 80, $2.8 \times 10^{-4}$ at 100 and $1.8 \times 10^{-4}$ at 120, a growth by eleven orders from iteration 20 to 100, not at a uniform rate; six components: $2.9 \times 10^{-2}$ at the first iteration and 0.028 to 0.164 throughout. It was made to tell a defect of the isometric map from rounding amplified by the descent; nothing in the rows or the rules changed after it.
+6. The stricter of the two bars written in S40.2 for the twin test was coded: 0.0060, where one tenth of the seed's defect is 0.00603. No twin's $e_{\mathrm{sym}}$ lies between them (the four twins end at $2.1 \times 10^{-7}$ to $5.4 \times 10^{-6}$).
+7. S.8's four slots: the launcher lent idle slots inside the shared ceiling of twelve (allowed by S40.9); eleven rows of this addition ran at once at the start.
+8. The reasons at a spacing follow S40.12, item 10: a size that reads no label for its own end word gives that reason (LOOSE); TILT-DEPENDENT only when both sizes give words that differ.
+9. The window of reader (k) and the ring clearance are printed per piece and do not filter the word, as in stage S (S.16, item 1); every piece of the tilted ends lies inside the window 2.5 to 9.0, with no ring.
+10. R-K40-025 and T-J40-030-a reached the gate only by the continuation (segment 1 ended LOOSE by S.4: gates $1.4 \times 10^{-5}$ and $2.08 \times 10^{-5}$); under stage S's end rule they would have read LOOSE. This is the continuation working as S40.3 declares it, printed so that the end words compare with stage S.
+11. A reading that the plan's table does not list: in RW, the failing input of SEVERAL PIECES (only the piece nearest the core counted) reads no label (WHOLE NOT J) on the two I, K, I constructions at both spacings, since their whole reads K; the control checks it only on the two J/K/K constructions, where it reads PIECE LEFT. The failing input does not fail on the I, K, I constructions, and the control was not shown able to fail there.
+12. Script edits after a row's end was read. The report script `m5_63_s40_report.py` was written while the rows ran, before any row ended; its first run, on the first ended row (R-I40-030), wrote that row's reads by the stage S reader `read_row_end` (unchanged); it was then edited once, in its plotting code only: in the cross-section plots, the panel of the symmetry defect is replaced by a note for the K and I lines. At the fold of the checks, the label of the bar $10^{-8}$ in the plot of $e_{\mathrm{sym}}$ was moved off its axis tick. No read, word or number depends on either edit; the summaries regenerated after the fold are byte-identical to those before it. The edits of `m5_63_s40_box_report.py` are listed in S40.37.
+13. "Enclosed" for the twins' rings: S.3 (k) defines a candidate as enclosed when the node nearest its centroid lies in a hole of another cluster. The ring's centroid lies on the axis, whose node is a node of the core cluster itself; the code, as in stage S, reads "enclosed" as lying inside the filled region of another cluster, that cluster's own nodes included, and so prints the rings as enclosed. No count or word depends on it: the ring lies 0.00 from the core, below the least distance of a piece (1.0), and reads no class.
+
+### S40.21 What this does not show
+
+The limits of S.1, S.17 and S40.1 stand. The action is that of S.2 with toy parameters on half-width 12 with the faces held, so a word holds on this lattice action and not in a continuum limit. The faces are held at the untilted analytic line, so a piece that leaves is a bowed piece between held ends, read in five planes within $\lvert x \rvert \le 2.1$. One tilt form at two sizes. The continuation of S40.3 changes how an optimizer stop is followed, not the gate: five of the twelve rows ended above the gate after their restarts, by stops at which $U$ no longer decreased, and give no word; what is printed of them is not a word. The two sizes of each tilted pair reached the same end ($U$ equal to $1.4 \times 10^{-11}$ at spacing 0.3 and $5.7 \times 10^{-12}$ at 0.25 relative), which does not show that this state is the only one a tilt reaches. The one word of a row rests on a gate 0.6 percent under the bar (T-J40-030-a, $9.94 \times 10^{-6}$, by a restart of 6 iterations), while its sibling at ε = 0.3, the same state, stopped at $2.66 \times 10^{-5}$; the reference twin at spacing 0.25 missed the gate by 0.4 percent. The symmetric-step twins show the relaxed symmetric state, not its stability; their defect grew from rounding to $10^{-3}$ in the first 100 iterations and decayed afterwards, so a symmetric end is reached from both steps, and nothing here measures the curvature of the symmetric state along an asymmetric direction. The core radii at δ = 0.4 are read on relaxed ends at two spacings only; no third spacing was staged or needed. Not computed: a relaxation at δ = 0.4 before this run; a third spacing; the symmetric step on the rows T, the K lines or the I lines; tilts of other forms or sizes; faces other than held; PIECE LEFT with a class other than I; any dynamics; any row of stage X.
+
+### S40.22 Equation-to-code map (new code)
+
+The terms of stage S are mapped in S.18 and used unchanged. New in this addition:
+
+| Term | Function | File |
+| --- | --- | --- |
+| The delta = 0.4 entries of the stage S tables (`COMBOS`, the window 2.5 to 9.0, the H10 blends K 0.85, I 1.25), set in this process only | module header | [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) |
+| The continuation of S40.3: segment 1, a stop, the gate at a stop, the restart from the last iterate with a fresh memory (`ftol` 0, `gtol` $10^{-6} h^3$), at most three, the end on a restart with no iteration, CAPPED, LOOSE, ABNORMAL, CUT | `run_cont`, `restart_settings`, `end_word_stop`, `end_word_final` | [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py) |
+| The isometric components $u = (m_{11}, m_{22}, m_{33}, \sqrt{2} \ m_{12}, \sqrt{2} \ m_{13}, \sqrt{2} \ m_{23})$ and the gradient in $u$ | `SCALE`, `m6_of` and `fun` inside `run_cont` | [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py) |
+| The reads at a stop (reader (k) on the five planes) and RESTART MOVED | `stop_reads`, `restart_moved` | [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) |
+| The reference twin (end CONVERGED or LOOSE, no RESTART MOVED, zero pieces, $e_{\mathrm{sym}} \le 0.0060$) | `twin_test` | [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) |
+| RES at δ = 0.4 with CORE OFF AXIS | `res40`, `core_distance` | [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) |
+| The word of a row T with the reasons of the addition; the read for stage X of S40.7; the prints of S40.4 | `word_row`, `stage_x_read`, `main_rows` | [`m5_63_s40_report.py`](../scripts/m5_63_s40_report.py) |
+| The optional part: segment 1 taken from stage S's end, the restarts, the reads with the stage S windows | `do_continue`, `run_cont` (`prior`), `main_cont` | [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py), [`m5_63_s40_report.py`](../scripts/m5_63_s40_report.py) |
+| The three-line construction (the conformal map $u = \exp(\pi (y + i z) / s)$ of the middle strip) | `three_lines_x`, `_half_line` | [`m5_63_s40_seeds.py`](../scripts/m5_63_s40_seeds.py) |
+| The cube with different cross-sections | `mixed_cube` | [`m5_63_s40_seeds.py`](../scripts/m5_63_s40_seeds.py) |
+| The controls of S40.5 | `c_h1`, `c_h5`, `c_h8`, `c_h9`, `c_h10`, `c_h10w`, `c_rc`, `c_sy`, `c_tw`, `c_rw` | [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py) |
+| Control CR (the toy chains, the independent replay of S40.3, the end types) | `cr_run`, `cr_expected`, `cr_types` | [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py) |
+
+### S40.23 The local arrays and their regeneration
+
+The end fields, the checkpoints and the reads stay local under `checkpoints/m5_63/s40/` (not tracked). Every command runs from the repository root with `R = openwave/xperiments/m5_liquid_crystal/research`, one thread per process; the deadline is the cap of S40.9 (any later epoch reproduces a row that ended before it).
+
+| Array | Command |
+| --- | --- |
+| `checkpoints/m5_63/s40/rows/<row>/end.npz` (the end field and its axis), `stop.npz` (the last stop, in the optimizer's variables) and `<row>.end.json`, for each of the twelve rows of S40.2 | `python -I R/scripts/m5_63_s40_run.py --row <row> --deadline <epoch>` |
+| `checkpoints/m5_63/s40/cont/C-<row>/end.npz`, `stop.npz` and `C-<row>.end.json`, for each of the seven rows of S40.10 (they read the ends of stage S, read-only) | `python -I R/scripts/m5_63_s40_run.py --continue <row> --deadline <epoch>` |
+| the control records `checkpoints/m5_63/s40/controls/selftest_try1.json` and `cr_try1.json` (CR's toy fields under `controls/cr/`) | `python -I R/scripts/m5_63_s40_reads.py --selftest --out <file>`; `python -I R/scripts/m5_63_s40_run.py --selftest-cr --out <file>` |
+| the reads `checkpoints/m5_63/s40/reads/<row>.json`, the summaries and the plots | `python -I R/scripts/m5_63_s40_report.py` and `python -I R/scripts/m5_63_s40_report.py --cont` (they reuse the reads already written) |
+
+## THE LOOSE ROWS OF STAGE S, CONTINUED (2026-12-01)
+
+> What the record holds (not blind: S40.10 was written with these ends and their prints known). The seven rows of stage S that ended LOOSE were continued from their stored ends by the restarts of S40.3. Two reached the gate: C-T-J50-0375-b (one restart of 6 iterations, gate $8.5 \times 10^{-7}$) and C-T-J32-030-a (two restarts, gate $7.2 \times 10^{-6}$). Five ended LOOSE again, each continuation ending on a restart that made no iteration or after three restarts, with gates from $1.0 \times 10^{-5}$ to $4.4 \times 10^{-5}$. No restart moved a read. **The word at (0.5, 0.375) is PIECE LEFT, I, and with it the word at δ = 0.5 is PIECE LEFT, I** (both spacings), where stage S read no label. At δ = 0.32 the continued twins pass the test of S40.2, RES is met at both spacings, and the word stays no label (LOOSE). EX17 is contradicted.
+
+All numbers below are read from [`m5_63_s40_cont_summary.json`](../data/m5_63_s40_cont_summary.json), written by `m5_63_s40_report.py --cont` from the end files of the continued rows. Each continued row is named `C-<row>`. Its segment 1 is stage S's own run (its iterations, message and gate as stage S recorded them); the restarts start from the stored end, bit for bit, and the iteration count of stage S counts against the cap of 10000. The reads use the readers of stage S unchanged, with the windows of δ = 0.32 and 0.5. The rule of the continuation (S40.3) and the use of the continued twins as the reference at δ = 0.32 are the plan's, chosen after the ends of stage S were known.
+
+### S40.24 The continued rows and how they ended
+
+| Row | Stage S End (Gate, Iterations) | The Restarts (Iterations, Stop, Gate) | End | Gate | Iterations In Total | $U$ Change From Stage S (Relative) |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-T-J50-0375-b | LOOSE ($2.25 \times 10^{-5}$, 2422) | 6, gradient test, $8.5 \times 10^{-7}$ | CONVERGED | $8.5 \times 10^{-7}$ | 2428 | $-1.1 \times 10^{-13}$ |
+| C-R-J32-030 | LOOSE ($1.00042 \times 10^{-5}$, 1061) | 0, abnormal line search, $1.00042 \times 10^{-5}$ | LOOSE | $1.00042 \times 10^{-5}$ | 1061 | 0 |
+| C-R-J32-025 | LOOSE ($4.43 \times 10^{-5}$, 1235) | 2, abnormal, $4.43 \times 10^{-5}$; 0, abnormal | LOOSE | $4.43 \times 10^{-5}$ | 1237 | $-1.6 \times 10^{-14}$ |
+| C-T-J32-030-a | LOOSE ($1.82 \times 10^{-5}$, 2782) | 128, relative reduction, $1.86 \times 10^{-5}$; 2, abnormal, $7.2 \times 10^{-6}$ | CONVERGED | $7.2 \times 10^{-6}$ | 2912 | $-9.0 \times 10^{-12}$ |
+| C-T-J32-030-b | LOOSE ($1.31 \times 10^{-4}$, 2672) | 180, abnormal, $1.87 \times 10^{-5}$; 0, abnormal | LOOSE | $1.87 \times 10^{-5}$ | 2852 | $-2.2 \times 10^{-11}$ |
+| C-T-J32-025-a | LOOSE ($3.25 \times 10^{-5}$, 3791) | 7, relative reduction, $2.35 \times 10^{-5}$; 30, abnormal, $1.25 \times 10^{-5}$; 2, abnormal, $1.25 \times 10^{-5}$ | LOOSE | $1.25 \times 10^{-5}$ | 3830 | $-1.4 \times 10^{-12}$ |
+| C-T-J32-025-b | LOOSE ($1.45 \times 10^{-5}$, 3920) | 13, relative reduction, $2.02 \times 10^{-5}$; 0, abnormal | LOOSE | $2.02 \times 10^{-5}$ | 3933 | $-4.1 \times 10^{-13}$ |
+
+A stop "relative reduction" in a restart, run with `ftol` 0, is an iteration that did not lower $U$ at all. In every restart the first $U$ equaled the $U$ of the stop before it, bit for bit. No restart was flagged RESTART MOVED: at every stop the pieces per plane, their classes and the core cluster's centroid (within 0.5) were those of the stop before. No continued row was cut, capped or relaunched. Every $U$ moved by at most $2.2 \times 10^{-11}$ of its value; the reads of the continued ends match the prints of stage S (S.14): on the tilted ends one I piece per plane, 4.69 to 4.76 from the core at δ = 0.5 (core 1.40 to 1.43 from the axis) and 5.64 to 5.72 at δ = 0.32 (core 0.104 to 0.115 from the axis), the whole J, valid, in all five planes; the twins with zero pieces and their cores on the axis.
+
+![The continued row at delta = 0.5, spacing 0.375: the stage S end (the start) and the continued end, in the five planes of reader (k), with the symmetry defect per node](../plots/m5_63_s40_cont_cross_50_0375.png)
+
+![The continued rows at delta = 0.32, spacing 0.3: the stage S end of T-J32-030-a (the start) and the three continued ends](../plots/m5_63_s40_cont_cross_32_030.png)
+
+![The continued rows at delta = 0.32, spacing 0.25: the same](../plots/m5_63_s40_cont_cross_32_025.png)
+
+### S40.25 The reference twins and RES at δ = 0.32
+
+S40.10 takes the continued twins as the reference at δ = 0.32 by the test of S40.2 (end CONVERGED or LOOSE, no RESTART MOVED, zero pieces in every plane, $e_{\mathrm{sym}}$ at most one tenth of the seed's at ε = 0.1 of that spacing), and reads RES again with them and the stored K lines R-K32 (CONVERGED in stage S), by the RES of S40.2 (CORE OFF AXIS included).
+
+| Spacing | Twin: End, Pieces, $e_{\mathrm{sym}}$ (Bar) | Reference | Twin: $r_c$ ($r_c / h$) | K Line: $r_c$ ($r_c / h$), End | Cores From The Axis (Twin, K) | RES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0.3 | LOOSE; 0 in every plane; $2.6 \times 10^{-6}$ (0.00684) | C-R-J32-030 | 0.3366 (1.12) | 0.3383 (1.13), CONVERGED | $4.8 \times 10^{-7}$, $4.8 \times 10^{-9}$ | met |
+| 0.25 | LOOSE; 0 in every plane; $7.4 \times 10^{-6}$ (0.00683) | C-R-J32-025 | 0.3379 (1.35) | 0.3396 (1.36), CONVERGED | $3.1 \times 10^{-7}$, $9.2 \times 10^{-9}$ | met |
+
+RES at δ = 0.32 reads as in stage S (S.12). At δ = 0.5 RES stands as stage S read it (S40.10: it could not change); the stored twin R-J50-0375 passes the same test (zero pieces, $e_{\mathrm{sym}}$ $1.7 \times 10^{-6}$).
+
+### S40.26 The words, beside those of stage S
+
+| Row | Stage S Word | Word Continued | Pieces Per Plane | Piece Class | Whole | $e_{\mathrm{sym}}$ End Over Seed |
+| --- | --- | --- | --- | --- | --- | --- |
+| C-T-J50-0375-b | no label (LOOSE) | PIECE LEFT, I | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 4.29 |
+| C-T-J32-030-a | no label (LOOSE) | PIECE LEFT, I | 1, 1, 1, 1, 1 | I in all | J, valid, in all | 6.28 |
+| C-T-J32-030-b | no label (LOOSE) | no label (LOOSE) | (1, 1, 1, 1, 1) | (I) | (J) | 2.10 |
+| C-T-J32-025-a | no label (LOOSE) | no label (LOOSE) | (1, 1, 1, 1, 1) | (I) | (J) | 6.29 |
+| C-T-J32-025-b | no label (LOOSE) | no label (LOOSE) | (1, 1, 1, 1, 1) | (I) | (J) | 2.10 |
+
+| δ | Spacing | Stage S Word | Word With The Continued Rows | Rule |
+| --- | --- | --- | --- | --- |
+| 0.5 | 0.375 | no label (ε = 0.3: LOOSE) | PIECE LEFT, I | both sizes PIECE LEFT with the same class (T-J50-0375-a of stage S, unchanged, and C-T-J50-0375-b) |
+| 0.32 | 0.3 | no label (both sizes LOOSE) | no label | ε = 0.3 reads no label (LOOSE) |
+| 0.32 | 0.25 | no label (both sizes LOOSE) | no label | both sizes read no label (LOOSE) |
+
+**The word at δ = 0.5: PIECE LEFT, I** (the spacing 0.5 of stage S, unchanged, and 0.375 continued agree), against no label in stage S. **The word at δ = 0.32: no label**, as in stage S. Both are not blind (S40.10): they say that the stopped ends, continued under a rule chosen after seeing them, reached the gate with the reads they printed (at δ = 0.5), or did not (at δ = 0.32, three of four tilted rows). Beside the word at δ = 0.5, unscored, as part E's amendment ruled (E.16): "A split of J is expected" (the author, 2026-11-29); it names no row, time or separation. The scores of S.15 stay as stage S made them, by its letter. **The margins.** C-T-J50-0375-b reached $8.5 \times 10^{-7}$ by the gradient test of its restart (6 iterations), a twelfth of the bar. C-T-J32-030-a reached $7.2 \times 10^{-6}$, 28 percent under the bar, at the stop of its second restart: 2 iterations ending at an abnormal line search; its first restart (128 iterations) had stopped at $1.86 \times 10^{-5}$. Its sibling at ε = 0.3 is the same state ($U$ equal to $5.5 \times 10^{-12}$ relative) and ended LOOSE at $1.87 \times 10^{-5}$.
+
+### S40.27 The read for stage X at these spacings
+
+| δ | Spacing | Stage S Read | Read With The Continued Rows | $(U_T - U_R) / U_R$, ε = 0.1 And 0.3 |
+| --- | --- | --- | --- | --- |
+| 0.5 | 0.375 | not read (LOOSE) | YES | $-0.168571$, $-0.168571$ |
+| 0.32 | 0.3 | not read (LOOSE) | not read (the row at ε = 0.3 and the twin LOOSE) | ($-0.060819$, $-0.060819$) |
+| 0.32 | 0.25 | not read (LOOSE) | not read (both rows and the twin LOOSE) | ($-0.060921$, $-0.060921$) |
+
+Values in parentheses involve an end that is not CONVERGED and are prints only.
+
+### S40.28 The expectation of the optional part
+
+| # | Expectation | Confidence | Outcome | Score |
+| --- | --- | --- | --- | --- |
+| EX17 | (optional part) all seven continued rows end CONVERGED | 50 percent | two CONVERGED, five LOOSE | contradicted |
+
+### S40.29 Deviations of the optional part
+
+One reading: S40.10 names the test of S40.2 for the continued twins at δ = 0.32, whose bar S40.2 writes for δ = 0.4 (0.0060, a tenth of the seed's defect there); at δ = 0.32 the bar was taken as one tenth of $e_{\mathrm{sym}}$ of the seed at ε = 0.1 of each spacing (0.00684 and 0.00683). The twins' defects ($2.6 \times 10^{-6}$ and $7.4 \times 10^{-6}$) pass either bar. The stored twin at δ = 0.5 was given the same test as a print. No row of this part was relaunched; the deviations of S40.20 that concern the shared code (items 6 and 7) apply.
+
+### S40.30 What this part does not show
+
+The part is not blind (S40.10). Its words say that the stopped ends, continued under a rule written after they were seen, reach the gate with the reads they printed, or do not; they do not say that a relaxation designed before the run reaches them. Five of the seven continuations ended above the gate at an abnormal line search or a restart that made no iteration, with $U$ unchanged to $2.2 \times 10^{-11}$ of its value: those ends give no word, and what is printed of them is not a word. The limits of S.1, S.17 and S40.1 stand.
+
+## FINDINGS OF S40.13: THE PRINT OF THE BOX (2026-12-01)
+
+> What the record holds. Control BX was met at its second try, on the text corrected before the amendment's commit (its first try, on the first text, was not met in its distances part). The four new rows ended: both twins CONVERGED (half-widths 9 and 18), both tilted rows LOOSE (T-J40-030-a-H09 with gate $1.37 \times 10^{-5}$ after two restarts, T-J40-030-a-H18 with $1.54 \times 10^{-5}$ after one), none flagged RESTART MOVED. On every tilted end each plane of the reading holds one I piece, the whole J; the piece-to-core distance $d_H$ is 4.205 (half-box 9, LOOSE end: a print), 4.959 (12, CONVERGED) and 6.323 (18, LOOSE end: a print). The prints of the LOOSE ends enter no reading. **The reading is not read** (T-J40-030-a-H09 and T-J40-030-a-H18 ended LOOSE; also $q_H$ differs by 0.469 between the boxes, above the bar of 0.3). EX18 and EX19 are contradicted.
+
+All numbers below are read from [`m5_63_s40_box_summary.json`](../data/m5_63_s40_box_summary.json), written by `m5_63_s40_box_report.py` from the end files of the four rows, the ends of T-J40-030-a and of its reference twin R-J40-030 in S40.2 (the half-box 12, not rerun; the six-component twin was the reference there, so the energy print of that box compares one step), and the record of control BX. The half-boxes, the bars of the readings, the flag FACE-NEAR and the rule for a cluster at a face are the plan's, not the author's. Nothing of S40.13 changes a word of S40.14 to S40.30.
+
+### S40.31 Control BX
+
+Control BX ran under `--selftest` of [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) on its constructions (δ = 0.4, spacing 0.3, half-widths 9, 12 and 18, K blend 0.85, I blend 1.25), before any row of S40.13. **Try 1** ran on the first text, before the amendment was public: its distances part was not met (at $s = H - 1$ no piece in any box: the I cluster's circles of radius 0.75 and 1.0 lie inside its core, least gap 0.121 and 0.188 against 0.2, and the circle of 1.5 leaves the grid), and the failing input of its window part did not fail at half-width 18 (the candidate radius, not the face margin, sets the edge there). The text was corrected before its commit (the paragraph "Corrected before its commit" of S40.13). **Try 2** ran on the corrected text, the script changed only to fold it:
+
+| Part | Result | Tries | Deciding Numbers | Failing Input, As Run |
+| --- | --- | --- | --- | --- |
+| Distances | met | 2 | for $s$ = 2.0 to $H - 1.5$ in steps of 0.5: $d = s + 1.5$, $a = s$, $f = H - s$ within 0.0024 in all three boxes; at $s = H - 1$: no piece, one cluster at a face with $a$ = 7.9976, 10.9976, 16.9976 ($f$ = 1.0024) | $d$ from the box axis: off by 1.5 (4.0024 against 5.5 at $s$ = 4, half-width 9) |
+| The planes and $d_H$ | met | 2 (met at 1) | $d_H$ 4.7457, 4.7485, 4.7457 against 4.7464, 4.7501, 4.7464 (planes $0, \pm 1.5, \pm 3.0$; $0, \pm 2.1, \pm 3.9$; $0, \pm 3.0, \pm 6.0$) | the plane $x = 0$ alone: 4.9976 |
+| The energy | met | 2 (met at 1) | middle-half energy per length of the untilted seed 2.51098, 2.53809, 2.57631 against 2.5110, 2.5381, 2.5763 (relative $-9.2 \times 10^{-6}$, $-3.1 \times 10^{-6}$, $3.0 \times 10^{-6}$); $e_{\mathrm{sym}}$ of the tilted seed 0.0603 in all three boxes | divided by $2H$: half |
+| The window | met | 2 (met at 1) | PIECE LEFT, I for $s$ = 2.5 to 6.0 (9), 2.5 to 9.0 (12), 2.5 to 9.5 (18), no label at every other $s$ from 1.0 to $H - 1.5$ | no face margin: PIECE LEFT, I at $s$ = 6.5 (9) and 9.5 (12); the candidate radius removed: PIECE LEFT, I at $s$ = 10.0 (18) |
+
+One reading: "within about 1.5 of a lateral face" was coded as a cluster with no class, not enclosed, whose centroid lies within 2.0 of a lateral face (S40.37, item 1).
+
+### S40.32 The rows and how they ended
+
+Each new row ran as the rows T of S40.2 (S40.3, six components), from `row_seed` on its own grid: the tilt's factor along $x$ stretches with the box, its width 5 across the line is fixed, and $e_{\mathrm{sym}}$ of the tilted seed is 0.0603 in all three boxes.
+
+| Row | Half-Width ($N$) | From | End | Gate | Iterations | Restarts (Iterations Each) | $U$ End | $e_{\mathrm{sym}}$ End |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T-J40-030-a-H09 | 9 (61) | S40.13 | LOOSE | $1.37 \times 10^{-5}$ | 2463 | 2 (1, 0) | 9.386580376 | 0.5054 |
+| R-J40-030-H09 | 9 (61) | S40.13 | CONVERGED | $8.61 \times 10^{-6}$ | 825 | 0 | 10.052567258 | $8.62 \times 10^{-7}$ |
+| T-J40-030-a | 12 (81) | S40.2 | CONVERGED | $9.94 \times 10^{-6}$ | 3238 | 1 (6) | 11.845743344 | 0.5427 |
+| R-J40-030 | 12 (81) | S40.2 | CONVERGED | $2.73 \times 10^{-6}$ | 931 | 0 | 13.256288214 | $2.95 \times 10^{-6}$ |
+| T-J40-030-a-H18 | 18 (121) | S40.13 | LOOSE | $1.54 \times 10^{-5}$ | 4579 | 1 (0) | 16.927499140 | 0.5637 |
+| R-J40-030-H18 | 18 (121) | S40.13 | CONVERGED | $9.37 \times 10^{-6}$ | 1033 | 0 | 20.062537049 | $7.16 \times 10^{-6}$ |
+
+No row was cut, capped or relaunched, and none was flagged RESTART MOVED. Each twin passes the test of S40.2 (zero pieces, $e_{\mathrm{sym}}$ at most 0.0060), so the energy of every box is printed; $r_c$ of the twins by (l): 0.4818 (9), 0.4831 (12), 0.4836 (18).
+
+![S40.13: the tilted row (top) and its twin (bottom) in the half-boxes 9, 12 and 18, plane x = 0, the seed at half-width 18 (the start), and d against x / H](../plots/m5_63_s40_box_cross.png)
+
+### S40.33 The distances
+
+Per plane of the reading, the piece's distance $d$ from the core cluster's centroid, its distance $f$ from the nearest lateral face, and the core cluster's distance from the axis; their means $d_H$, $f_H$, $q_H$. A plateau is $d$ within 0.3 of $d_H$ on every plane of the reading.
+
+| Half-Width | Planes Of The Reading | $d$ | $f$ | Core From The Axis | $d_H$ | $f_H$ | $q_H$ | Plateau |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 9 (LOOSE, a print) | 0, 1.5, -1.5, 3, -3 | 4.322, 4.262, 4.262, 4.090, 4.090 | 4.951, 4.997, 4.997, 5.127, 5.127 | 0.273, 0.259, 0.259, 0.217, 0.217 | 4.205 | 5.040 | 0.245 | yes |
+| 12 (CONVERGED) | 0, 2.1, -2.1, 3.9, -3.9 | 5.095, 5.011, 5.011, 4.838, 4.838 | 7.359, 7.422, 7.422, 7.558, 7.558 | 0.453, 0.433, 0.433, 0.397, 0.397 | 4.959 | 7.464 | 0.423 | yes |
+| 18 (LOOSE, a print) | 0, 3, -3, 6, -6 | 6.518, 6.417, 6.417, 6.132, 6.132 | 12.237, 12.314, 12.314, 12.544, 12.544 | 0.755, 0.731, 0.731, 0.677, 0.677 | 6.323 | 12.391 | 0.714 | yes |
+
+**The bow** (print; $d$ on the planes of the reading and at $k = 3, 4, 5$, the side $x \ge 0$, the other side alike; the clusters with no class were read from the end fields at the fold of the checks, S40.37, item 4):
+
+| Half-Width | $x$: $d$ |
+| --- | --- |
+| 9 (LOOSE, a print) | 0: 4.322; 1.5: 4.262; 3: 4.090; 4.5: 3.802; 6: no piece, one cluster with no class (47 nodes, $d$ 3.305, $f$ 5.79); 7.5: no piece, one cluster with no class (141 nodes, $d$ 1.932, $f$ 7.09) |
+| 12 (CONVERGED) | 0: 5.095; 2.1: 5.011; 3.9: 4.838; 6: 4.432; 8.1: 3.785; 9.9: no piece, one cluster with no class (59 nodes, $d$ 2.900, $f$ 9.16) |
+| 18 (LOOSE, a print) | 0: 6.518; 3: 6.417; 6: 6.132; 9: 5.590; 12: 4.769; 15: no piece, one cluster with no class (45 nodes, $d$ 3.501, $f$ 14.63) |
+
+The ends whose distances are printed above include ends that are not CONVERGED (T-J40-030-a-H09 and T-J40-030-a-H18, LOOSE): their distances are printed with their end word beside, and they enter no reading. FACE-NEAR (a piece within 2.0 of a lateral face in any box): not raised (the least $f$ of a piece is 4.95, at half-width 9). No plane of the reading holds a cluster at a face.
+
+### S40.34 The energy
+
+$U_T - U_R$ in each box; per unit length on the middle half $\lvert x \rvert \le H/2$ (comparable across boxes) and on the slab $\lvert x \rvert \le 6$ (comparable with stage S at half-width 12 only). Values in parentheses involve an end that is not CONVERGED and are prints only.
+
+| Half-Width | $U_T - U_R$ | Per Length, Middle Half | Per Length, Slab $\lvert x \rvert \le 6$ | Ends |
+| --- | --- | --- | --- | --- |
+| 9 | (-0.665987) | (-0.075008) | (-0.069787) | print only (an end not CONVERGED) |
+| 12 | -1.410545 | -0.100753 | -0.100753 | both CONVERGED |
+| 18 | (-3.135038) | (-0.128979) | (-0.130509) | print only (an end not CONVERGED) |
+
+### S40.35 The readings and the by-products
+
+**The reading: not read** (T-J40-030-a-H09 and T-J40-030-a-H18 ended LOOSE; also $q_H$ differs by 0.469 between the boxes, above the bar of 0.3). The readings need both rows of every box CONVERGED, no RESTART MOVED, exactly one piece in every plane of the reading in every box, and $q_H$ agreeing within 0.3 between the boxes. The two tilted rows of the new boxes ended LOOSE, and $q_H$ reads 0.245, 0.423 and 0.714 (half-widths 9, 12, 18). No reading is evaluated, and no case of the rule of S40.13 is named for these prints. FACE-SET's clause on a plane at 9 without a piece does not arise: every plane of the reading holds one piece in every box.
+
+**Reader (k) beside** (its five planes, the window each box measured: 2.5 to 6.0, 9.0, 9.5): in every box and every plane one piece, class I, inside that box's window, and the whole J, valid. No word: RES is not read in the new boxes.
+
+**By-products** (decide nothing). $U$ at the stops of S40.3 for each row is in the summary; $d$ at a stop is not stored by S40.3 (S40.37, item 3), so $U$ against $d$ has one point per row, its end. The middle-half energy difference per length against $d_H$ over the three boxes: $(d_H, \Delta)$ = (4.205, $-0.07501$) at 9, a print only (the tilted end LOOSE); (4.959, $-0.10075$) at 12; (6.323, $-0.12898$) at 18, a print only (the tilted end LOOSE). Each point lies in its own box.
+
+### S40.36 The expectations
+
+| # | Expectation | Confidence | Outcome | Score |
+| --- | --- | --- | --- | --- |
+| EX18 | the reading is UNCHANGED | 45 percent | not read | contradicted |
+| EX19 | both tilted rows in the new boxes end CONVERGED | 55 percent | both LOOSE | contradicted |
+
+### S40.37 Deviations of S40.13
+
+1. "A cluster within about 1.5 of a lateral face" was coded as a cluster with no class (NOT READ on its circles), not enclosed, whose centroid lies within 2.0 of a lateral face; such a cluster is printed as at a face. The constructions of BX put it at 1.0 from the face. No cluster at a face occurred on any end.
+2. BX try 1 ran on the first text of the amendment, before it was public, and its distances part was not met (S40.31); the text was corrected before its commit by the drafter (the paragraph "Corrected before its commit"), and the script changed between the tries only to fold the corrected text. The record of try 1 is kept.
+3. The by-product "$U$ against $d$ at the stops": S40.3 keeps at each stop the core cluster's centroid, the pieces per plane and their classes, not the piece's centroid, and keeps the field of the last stop only. $U$ is printed at every stop and $d$ at the end only.
+4. The planes of the bow at $k = \pm 5$ in every box, and at $\pm 4$ in the half-box 9, hold no piece: each holds one cluster other than the core with no class on its circles, far from the faces (at half-width 9: 47 nodes, $d$ 3.305, at $x = 6.0$; 141 nodes, $d$ 1.932, at 7.5; at 12: 59 nodes, $d$ 2.900, at 9.9; at 18: 45 nodes, $d$ 3.501, at 15). These clusters were read at the fold of the checks from the end fields by a local script (`smoke/bow_clusters_fold.py` of the run folder), with the readers unchanged; they are printed as found and decide nothing.
+5. The rows of S40.13 started together at the amendment's go, while the two rows T at spacing 0.25 of S40.2 still ran; the launcher lent idle slots inside the shared ceiling of twelve, as in S40.9.
+6. Edits of `m5_63_s40_box_report.py`. It was written before any row of S40.13 ran, and folded for the corrected text (the cluster at a face, CLUSTER AT A FACE) before any row ran. It was edited once while the rows ran: the label of an end not yet written ("NOT RUN" to "NOT ENDED"), after both rows at half-width 9 had ended and before the report first read them (their end words and gates had been seen in their logs). At the fold of the checks, after every end had been read, its plotting code was edited so that the panel of $d$ against $x / H$ draws the LOOSE ends dashed and open, labeled "LOOSE end, a print". No read, reading or number depends on either edit; the summary regenerated after the fold is byte-identical to the one before it.
+
+### S40.38 What S40.13 does not show
+
+One spacing, one tilt size, one δ. The end faces pin the bowed piece in every box, so a distance that follows the box does not tell the end faces from the lateral ones. No distance was held fixed: the energy at a held distance, which the author's other option asks for, needs a hold that no script of this task has, and is not computed; the energy against $d_H$ over the three boxes compares three boxes, each point in its own box. No continuum limit; nothing at δ = 0.32 or 0.5.
+
+### S40.39 Equation-to-code map and the local arrays of S40.13
+
+| Term | Function | File |
+| --- | --- | --- |
+| The rows in the half-boxes 9 and 18 (the seed of `row_seed` on the box's grid; the continuation of S40.3, unchanged) | `build_rows`, `do_row` | [`m5_63_s40_box_run.py`](../scripts/m5_63_s40_box_run.py) |
+| The planes of the reading and of the bow (nearest $x = kH/6$, by index without repeats) | `plane_idx` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| The piece without a candidate radius; the cluster at a face | `pieces_no_radius`, `plane_print` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| $d = \lVert c_{\mathrm{piece}} - c_{\mathrm{core}} \rVert$, $a = \lVert c \rVert$, $f = H - \max(\lvert c_y \rvert, \lvert c_z \rvert)$; $d_H$, $f_H$, $q_H$; the plateau | `plane_print`, `box_prints` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| The energy per length on the middle half (trapezoid over $\lvert x \rvert \le H/2$, divided by $H$) and on the slab $\lvert x \rvert \le 6$ | `energy_mid` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| Reader (k) beside, with the window each box measured | `beside_k`, `WINDOW_BOX` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| Control BX | `bx_distances`, `bx_planes`, `bx_energy`, `bx_window` | [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py) |
+| The readings, CLUSTER AT A FACE, FACE-NEAR, the energy prints and their conditions | `readings`, `main` | [`m5_63_s40_box_report.py`](../scripts/m5_63_s40_box_report.py) |
+
+| Array | Command (from the repository root, `R = openwave/xperiments/m5_liquid_crystal/research`) |
+| --- | --- |
+| `checkpoints/m5_63/s40/box/rows/<row>/end.npz`, `stop.npz` and `<row>.end.json`, for each of the four rows | `python -I R/scripts/m5_63_s40_box_run.py --row <row> --deadline <epoch>` |
+| the control records `checkpoints/m5_63/s40/box/controls/bx_try1.json` (the first text) and `bx_try2.json` | `python -I R/scripts/m5_63_s40_box_reads.py --selftest --out <file>` (try 1 needs the script as it stood then, kept beside the record) |
+| the summary and the plot | `python -I R/scripts/m5_63_s40_box_report.py` |
+
+## TASK REVIEW OF STAGE S AT δ = 0.4 (2026-12-01)
+
+**Task Duration:** 03:44 (from the go, 2026-12-01 09:52 EST, to the review, 13:36 EST)
+**Usage Cap Triggered:** NO
+
+**Results.** ✅ Every control of S40.5 was met at the first try; control BX of the amendment was met at its second try, on the text corrected before its commit. ✅ RES is met at δ = 0.4 at both spacings: the K-like core of the reference twin reads $r_c$ = 0.483 and 0.482, 1.61 and 1.93 spacings. ⚠️ Of the twelve rows, seven ended CONVERGED and five LOOSE after their restarts. ✅ T-J40-030-a reads PIECE LEFT, I (one I piece 5.01 to 5.10 from a K-like core that sits 0.43 to 0.45 from the axis, the whole J, in all five planes), on a gate 0.6 percent under the bar. ⚠️ The three other tilted rows read no label (LOOSE), so **the word at δ = 0.4 is no label**. 🔶 The optional part, not blind: two of the seven continued rows reached the gate; the word at δ = 0.5 becomes PIECE LEFT, I and the read for stage X at (0.5, 0.375) becomes YES; the word at δ = 0.32 stays no label. ⚠️ The print of the box: both tilted rows in the new half-boxes ended LOOSE, and the core's distance from the axis differs by 0.469 between the boxes, so **the reading is not read**; the distances $d_H$ = 4.205, 4.959 and 6.323 (half-boxes 9, 12, 18) are prints, two of them from LOOSE ends. Expectations: EX12 and EX15 borne out; EX13, EX14, EX16, EX17, EX18 and EX19 contradicted. The author's sentence "A split of J is expected" stays beside the words, unscored.
+
+**Issues / blockers.** (1) The end rule binds, not the reads. The rows that give no word stopped where the optimizer no longer lowered $U$: on the rows at δ = 0.4 and the continued rows the restarts moved $U$ by at most $2.2 \times 10^{-11}$ of its value, the gates miss the bar by factors of 1.004 to 4.4, and at δ = 0.4 the two tilt sizes of each pair reached the same $U$ to $1.4 \times 10^{-11}$ relative. The continuation of S40.3 turned four rows into CONVERGED ones (two at δ = 0.4, two continued) and left twelve above the gate (five at δ = 0.4, five continued, two of the box). A later plan needs an end rule that such a stop can meet or fail on stated grounds, fixed before its rows. (2) The first text of S40.13 could not be met by its own control (the distances part at one point of its range); it was corrected before its commit and the first try is on record (S40.31). (3) Two script edits made after a row had ended (plotting code and a label) were found by the audit and are listed (S40.20, S40.37); no read, word or number depends on them.
+
+**Checks.** A numbers check recomputed the 23 stored ends and every table number with its own code and its own readers: no mismatch above a wording level. An adversarial audit re-derived every end word, the row word, the reference twins, RES, the read for stage X, the box prints and each score: no blocker; one major (reads of LOOSE ends stated in two leads and one table without being marked as prints) and the minors of both checks were folded into S40.14 to S40.39 with no word, score or number changed.
+
+**Deviations from plan.** The thirteen items of S40.20, the one reading of S40.29 and the six items of S40.37. The repo owner approved this review with the deviations as listed there.
+
+**Action needed.** One results post to the author on discussion #186 once the part of [M5.62](m5_62_task_details.md) that still runs has closed (the [thread record](m5_32_convo.md) holds its row). The next draft of stage X takes δ = 0.4, the author's answers of 2026-12-01, the untilted symmetric J structure from the reference twins (S40.18) and an end rule for stops at which $U$ no longer decreases; it needs its own audit and its own go.
+
+**Scope.** One lattice action with toy parameters, static states, held faces, half-box 12 (9 and 18 for one pair), one tilt form at two sizes, δ = 0.4 at two spacings, and the continued ends at δ = 0.5 and 0.32. The record supports: the cores are resolved at δ = 0.4 at both spacings; one tilted row at δ = 0.4 relaxed to a state with one I line off the axis and a K-like core; at δ = 0.5 both spacings read the same, one of them not blind. It supports no statement on the word at δ = 0.4 or 0.32, on whether the piece's distance is set by the box, on a bound pair against a pair pushed apart, on the stability of the symmetric state, on a continuum limit, or on any dynamics.
+
+**Model documents.** The model briefing, the canonical registry and the scorecard state nothing this review changes.
+
+**Findings.** At δ = 0.4 the cores are resolved and one converged tilted row shows the J line split into an I line off the axis and a K-like core, but the three other tilted rows stopped just above the gate, so the word at δ = 0.4 is no label. The print of the box gives three distances that grow with the box and no reading, since two of its rows also stopped above the gate.
+
+**Research docs created / updated.** This document (the addition S40.1 to S40.13, the findings S40.14 to S40.39, this review); [`m5_63_s40_seeds.py`](../scripts/m5_63_s40_seeds.py), [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py), [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py), [`m5_63_s40_report.py`](../scripts/m5_63_s40_report.py), [`m5_63_s40_box_run.py`](../scripts/m5_63_s40_box_run.py), [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py), [`m5_63_s40_box_report.py`](../scripts/m5_63_s40_box_report.py); [`m5_63_s40_summary.json`](../data/m5_63_s40_summary.json), [`m5_63_s40_cont_summary.json`](../data/m5_63_s40_cont_summary.json), [`m5_63_s40_box_summary.json`](../data/m5_63_s40_box_summary.json); the eight plots `m5_63_s40_*.png`, embedded above; the [roadmap](../m5_roadmap.md) row.
