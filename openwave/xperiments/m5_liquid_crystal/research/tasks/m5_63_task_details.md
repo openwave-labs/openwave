@@ -4,6 +4,8 @@
 
 **Status: a plan in two stages, drafted on 2026-11-30 and audited four times that day.** Stage S (the static rows) was frozen on 2026-11-30, after the third audit of the plan and an audit of its own, and received the user's go that day. Stage X (the crossing) was not frozen on 2026-11-30; by the gating of § 1 it freezes when an audit of its own ends without a blocker, and runs after stage S has ended.
 
+**Closed on 2026-12-01 at its static stage.** Stage S ran on 2026-11-30 and, at δ = 0.4, on 2026-12-01 (the findings and the review at the end of this document). Stage X never froze and never ran: the crossing continues as [M5.65](m5_65_task_details.md), which takes the author's answers of 2026-12-01 and writes its own plan.
+
 ## The ask (2026-11-30)
 
 Part E of M5.62 did not run its crossing: two controls of the stepper were not met on the analytic seed, and the relaxed J line was found to be a structure of its own (a core with the eigenvalues of the K line's inside a ring where two eigenvalue branches exchange rank). The interim post asked the author three choices for a new plan, with a default for each; the author took the three defaults and added two things.
@@ -174,6 +176,8 @@ Each row and each control set is one single-threaded process (thread variables s
 **Not computed.** Tilts of other forms or sizes; faces other than held; δ other than 0.32 and 0.5; a piece outside the window of (k); any dynamics.
 
 ## STAGE X: THE CROSSING (not frozen: freezes when its own audit ends without a blocker)
+
+> Note of 2026-12-01: this draft was never frozen and never ran. It is superseded by the plan of [M5.65](m5_65_task_details.md) and is kept as written, with the findings of its fourth audit recorded in the section on the author's answer on the gaps.
 
 ### X.1 Scope, what the plan-time reads changed, limits, done
 
@@ -1436,3 +1440,26 @@ One spacing, one tilt size, one δ. The end faces pin the bowed piece in every b
 | `checkpoints/m5_63/s40/box/rows/<row>/end.npz`, `stop.npz` and `<row>.end.json`, for each of the four rows | `python -I R/scripts/m5_63_s40_box_run.py --row <row> --deadline <epoch>` |
 | the control records `checkpoints/m5_63/s40/box/controls/bx_try1.json` (the first text) and `bx_try2.json` | `python -I R/scripts/m5_63_s40_box_reads.py --selftest --out <file>` (try 1 needs the script as it stood then, kept beside the record) |
 | the summary and the plot | `python -I R/scripts/m5_63_s40_box_report.py` |
+
+## TASK REVIEW OF STAGE S AT δ = 0.4 (2026-12-01)
+
+**Task Duration:** 03:44 (from the go, 2026-12-01 09:52 EST, to the review, 13:36 EST)
+**Usage Cap Triggered:** NO
+
+**Results.** ✅ Every control of S40.5 was met at the first try; control BX of the amendment was met at its second try, on the text corrected before its commit. ✅ RES is met at δ = 0.4 at both spacings: the K-like core of the reference twin reads $r_c$ = 0.483 and 0.482, 1.61 and 1.93 spacings. ⚠️ Of the twelve rows, seven ended CONVERGED and five LOOSE after their restarts. ✅ T-J40-030-a reads PIECE LEFT, I (one I piece 5.01 to 5.10 from a K-like core that sits 0.43 to 0.45 from the axis, the whole J, in all five planes), on a gate 0.6 percent under the bar. ⚠️ The three other tilted rows read no label (LOOSE), so **the word at δ = 0.4 is no label**. 🔶 The optional part, not blind: two of the seven continued rows reached the gate; the word at δ = 0.5 becomes PIECE LEFT, I and the read for stage X at (0.5, 0.375) becomes YES; the word at δ = 0.32 stays no label. ⚠️ The print of the box: both tilted rows in the new half-boxes ended LOOSE, and the core's distance from the axis differs by 0.469 between the boxes, so **the reading is not read**; the distances $d_H$ = 4.205, 4.959 and 6.323 (half-boxes 9, 12, 18) are prints, two of them from LOOSE ends. Expectations: EX12 and EX15 borne out; EX13, EX14, EX16, EX17, EX18 and EX19 contradicted. The author's sentence "A split of J is expected" stays beside the words, unscored.
+
+**Issues / blockers.** (1) The end rule binds, not the reads. The rows that give no word stopped where the optimizer no longer lowered $U$: on the rows at δ = 0.4 and the continued rows the restarts moved $U$ by at most $2.2 \times 10^{-11}$ of its value, the gates miss the bar by factors of 1.004 to 4.4, and at δ = 0.4 the two tilt sizes of each pair reached the same $U$ to $1.4 \times 10^{-11}$ relative. The continuation of S40.3 turned four rows into CONVERGED ones (two at δ = 0.4, two continued) and left twelve above the gate (five at δ = 0.4, five continued, two of the box). A later plan needs an end rule that such a stop can meet or fail on stated grounds, fixed before its rows. (2) The first text of S40.13 could not be met by its own control (the distances part at one point of its range); it was corrected before its commit and the first try is on record (S40.31). (3) Two script edits made after a row had ended (plotting code and a label) were found by the audit and are listed (S40.20, S40.37); no read, word or number depends on them.
+
+**Checks.** A numbers check recomputed the 23 stored ends and every table number with its own code and its own readers: no mismatch above a wording level. An adversarial audit re-derived every end word, the row word, the reference twins, RES, the read for stage X, the box prints and each score: no blocker; one major (reads of LOOSE ends stated in two leads and one table without being marked as prints) and the minors of both checks were folded into S40.14 to S40.39 with no word, score or number changed.
+
+**Deviations from plan.** The thirteen items of S40.20, the one reading of S40.29 and the six items of S40.37. The repo owner approved this review with the deviations as listed there.
+
+**Action needed.** One results post to the author on discussion #186 once the part of [M5.62](m5_62_task_details.md) that still runs has closed (the [thread record](m5_32_convo.md) holds its row). The next draft of stage X takes δ = 0.4, the author's answers of 2026-12-01, the untilted symmetric J structure from the reference twins (S40.18) and an end rule for stops at which $U$ no longer decreases; it needs its own audit and its own go.
+
+**Scope.** One lattice action with toy parameters, static states, held faces, half-box 12 (9 and 18 for one pair), one tilt form at two sizes, δ = 0.4 at two spacings, and the continued ends at δ = 0.5 and 0.32. The record supports: the cores are resolved at δ = 0.4 at both spacings; one tilted row at δ = 0.4 relaxed to a state with one I line off the axis and a K-like core; at δ = 0.5 both spacings read the same, one of them not blind. It supports no statement on the word at δ = 0.4 or 0.32, on whether the piece's distance is set by the box, on a bound pair against a pair pushed apart, on the stability of the symmetric state, on a continuum limit, or on any dynamics.
+
+**Model documents.** The model briefing, the canonical registry and the scorecard state nothing this review changes.
+
+**Findings.** At δ = 0.4 the cores are resolved and one converged tilted row shows the J line split into an I line off the axis and a K-like core, but the three other tilted rows stopped just above the gate, so the word at δ = 0.4 is no label. The print of the box gives three distances that grow with the box and no reading, since two of its rows also stopped above the gate.
+
+**Research docs created / updated.** This document (the addition S40.1 to S40.13, the findings S40.14 to S40.39, this review); [`m5_63_s40_seeds.py`](../scripts/m5_63_s40_seeds.py), [`m5_63_s40_reads.py`](../scripts/m5_63_s40_reads.py), [`m5_63_s40_run.py`](../scripts/m5_63_s40_run.py), [`m5_63_s40_report.py`](../scripts/m5_63_s40_report.py), [`m5_63_s40_box_run.py`](../scripts/m5_63_s40_box_run.py), [`m5_63_s40_box_reads.py`](../scripts/m5_63_s40_box_reads.py), [`m5_63_s40_box_report.py`](../scripts/m5_63_s40_box_report.py); [`m5_63_s40_summary.json`](../data/m5_63_s40_summary.json), [`m5_63_s40_cont_summary.json`](../data/m5_63_s40_cont_summary.json), [`m5_63_s40_box_summary.json`](../data/m5_63_s40_box_summary.json); the eight plots `m5_63_s40_*.png`, embedded above; the [roadmap](../m5_roadmap.md) row.
