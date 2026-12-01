@@ -937,6 +937,11 @@ def point_word(rows, kind="cp3", required_ext=True):
     else:
         w = "no label"
     res["word"] = w
+    if w == "NOT EQUILIBRATED":
+        # the reading of the review of 2026-11-30: a point with a compared chain DRIFTING, SHORT or FAILED withholds its
+        # sub-words; their values on the equilibrated chains are printed beside, never read
+        res["sub_printed_beside"] = res["sub"]
+        res["sub"] = dict(charge=None, line=None, flux=None, numbers={}, withheld="NOT EQUILIBRATED")
     # L = 10 rows, printed beside
     if 10 in by:
         st10 = start_rule(by[10], kind, 10)
@@ -947,7 +952,10 @@ def point_word(rows, kind="cp3", required_ext=True):
     return res
 
 
-def c8_c11_stage0(try_n):
+def c8_c11_stage0(try_n, amended=False, out_file=None):
+    """C8 to C11 from the stage-0 chains. amended=True reads C10 and C11 by the amendment of 2026-11-30 (C10 at
+    beta = 1.1 in the form of beta = 1.5; C10 at beta = 0.9 PLASMA at either size whose start rule is met; C11 against
+    the fixed 20000-field reference); amended=False is the rule of § 4 as read at try 1."""
     from scipy.special import iv
     rows = [r for r in all_rows() if r["stage"] in ("0", "0f")]
     grp = {}
@@ -982,7 +990,7 @@ def c8_c11_stage0(try_n):
                      met=bool(all(v is not None and abs((1 - v[0]) - 0.0625) <= 0.004 for v in c9.values())),
                      failing_input=dict(values=c9f, fails=bool(abs((1 - c9f[6][0]) - 0.0625) > 0.004)))
     c10 = {}
-    need = {901: ("PLASMA", None, False), 902: ("DILUTE", "FLAT", False), 903: ("DILUTE", "FLAT", True), 905: ("DILUTE", "SCREENED", True)}
+    need = {901: ("PLASMA", None, False), 902: ("DILUTE", "FLAT", bool(amended)), 903: ("DILUTE", "FLAT", True), 905: ("DILUTE", "SCREENED", True)}
     ok10 = True
     for p, (ch, fl, trap_ok) in need.items():
         pw = point_word(grp[p], "u1", required_ext=False)
@@ -994,7 +1002,15 @@ def c8_c11_stage0(try_n):
                             for L in (6, 8)}, "u1")
         else:
             sub = pw["sub"]
-        if p == 901:
+        plasma_sizes = []
+        if p == 901 and amended:
+            for L in (6, 8):
+                if sr[L]["state"] == "MET":
+                    rdL = start_rule([(r, chain_status(r)) for r in grp[p] if r["L"] == L], "u1", L)["read"]
+                    if rdL["rho"][0] >= 0.10 or rdL["Lam1"][0] >= 0.25:
+                        plasma_sizes.append(L)
+            met = len(plasma_sizes) > 0
+        elif p == 901:
             met = sub["charge"] == "PLASMA"
         else:
             met = rd_ok and sub["charge"] == ch and sub["flux"] == fl
@@ -1003,6 +1019,8 @@ def c8_c11_stage0(try_n):
                       sub=dict(charge=sub["charge"], flux=sub["flux"]), numbers=sub["numbers"],
                       start_rule={L: sr[L]["state"] for L in sr}, rho_agreement=pw["rho_agreement"],
                       hot_trapped={L: sr[L]["hot_trapped"] for L in sr}, met=bool(met), **_detail(grp[p], sr, pw))
+        if p == 901 and amended:
+            c10[p]["plasma_at_sizes_with_start_rule_met"] = plasma_sizes
     # rows read but not in C10's list: beta = 0.5 and 4 (printed)
     for p in (900, 904):
         pw = point_word(grp[p], "u1", required_ext=False)
@@ -1025,6 +1043,8 @@ def c8_c11_stage0(try_n):
     st = json.loads((CK / "controls_selftest_try1.json").read_text()) if not (CK / f"controls_selftest_try{try_n}.json").exists() \
         else json.loads((CK / f"controls_selftest_try{try_n}.json").read_text())
     hv = st["C7"]["values"]["haar"]
+    if amended:
+        hv = json.loads(REF_FILE.read_text())["reference"]
     pw = point_word(grp[906], "cp3", required_ext=False)
     c11 = {}
     ok11 = True
@@ -1055,8 +1075,11 @@ def c8_c11_stage0(try_n):
     pwa = point_word(grp[907], "cp3", required_ext=False)
     out["aligning"] = dict(cold_sub=al, point=dict(word=pwa["word"], sub=pwa["sub"], start_rule={L: pwa["start_rule"][L]["state"] for L in pwa["start_rule"]}))
     out["try"] = try_n
+    out["rules"] = "amended 2026-11-30" if amended else "§ 4 as written"
     out["all_met"] = bool(out["C8"]["met"] and out["C9"]["met"] and out["C10"]["met"] and out["C11"]["met"])
-    (CK / f"controls_stage0_try{try_n}.json").write_text(json.dumps(out, indent=1, default=_js) + "\n")
+    of = Path(out_file) if out_file else CK / f"controls_stage0_try{try_n}.json"
+    assert out_file or not of.exists(), "a control record is never written over"
+    of.write_text(json.dumps(out, indent=1, default=_js) + "\n")
     for k in ("C8", "C9", "C10", "C11"):
         print(k, "met" if out[k]["met"] else "NOT MET", "| failing input fails:", out[k]["failing_input"]["fails"])
     print("aligning row, cold chains:", al["charge"], al["line"], al["flux"])
@@ -1118,10 +1141,15 @@ def _round(o, n=6):
     return o
 
 
-def summary():
+SUMMARY_RERUN = DATA / "m5_62_c_summary_rerun.json"
+
+
+def summary(rerun=False):
+    """The summary of the first run (stage-0 controls at try 1, m5_62_c_summary.json) or of the rerun under the
+    amendment of 2026-11-30 (try 2, amended rules, m5_62_c_summary_rerun.json); the selftests stand at try 1."""
     rows = all_rows()
-    st0 = latest("controls_stage0")
-    sft = latest("controls_selftest")
+    st0 = json.loads((CK / f"controls_stage0_try{2 if rerun else 1}.json").read_text())
+    sft = json.loads((CK / "controls_selftest_try1.json").read_text())
     pts = json.loads(ROWS_FILE.read_text())["meta"]["points"]
     chains = []
     for r in rows:
@@ -1153,7 +1181,7 @@ def summary():
             continue
         pw = point_word(prs, "cp3")
         points.append(dict(p=pt["p"], mm=pt["mm"], bf=pt["bf"], w=pt["w"], c0=pt["c0"], word=pw["word"],
-                           sub=pw["sub"], cold_sub=pw.get("cold_sub"), start_rule=pw["start_rule"],
+                           sub=pw["sub"], sub_printed_beside=pw.get("sub_printed_beside"), cold_sub=pw.get("cold_sub"), start_rule=pw["start_rule"],
                            rho_agreement=pw["rho_agreement"], sector_weight=pw["sector_weight"],
                            restricted_sector=pw["restricted_sector"], cut=pw["cut"], not_equilibrated=pw["not_equilibrated"],
                            chains=pw["chains"], L10=pw.get("L10"), start_values=pw["start_values"]))
@@ -1211,13 +1239,15 @@ def summary():
     al = st0["aligning"]["cold_sub"]["line"] if st0 else None
     x["X7"] = dict(met=al == "ORDERED", line_on_cold_chains=al)
     x["X8"] = dict(met=rw.startswith("NO WINDOW AMONG THE") and n_nc < 48, run_word=rw)
+    if rerun:
+        x = rerun_scores(points, ladder, chains, st0, rw, n_nc, wc, lc)
     led = json.loads((CK / "queued_ledger.json").read_text())
     done_units = dict(cp3=0, u1=0)
     for r in rows:
         e = load_end(r["name"])
         if e is not None and e.get("units_updated"):
             done_units[r["kind"]] += e["units_updated"]
-    out = dict(plan="tasks/m5_59_task_details.md (part C of M5.62)", scripts=["m5_62_c_lattice.py", "m5_62_c_reads.py",
+    out = dict(plan="tasks/m5_59_task_details.md (part C of M5.62)" + (", rerun under the amendment of 2026-11-30" if rerun else ""), scripts=["m5_62_c_lattice.py", "m5_62_c_reads.py",
                "m5_62_c_chain.py", "m5_62_c_queue.py"], rows=[f.name for f in (ROWS_FILE, GEN_FILE) if f.exists()],
                controls=dict(selftest=_slim_selftest(sft), stage0=_slim_stage0(st0), all_met=controls_met),
                run=run, points=points, ladder=ladder, expectations=x,
@@ -1225,10 +1255,55 @@ def summary():
                            completed_cp3_site_updates=done_units["cp3"], completed_u1_link_updates=done_units["u1"],
                            cap_each=1.2e11, not_run_by_count_cap=led.get("not_run_cap", [])),
                chains=chains)
-    SUMMARY.write_text(json.dumps(_round(out), indent=None, separators=(",", ":"), default=_js) + "\n")
-    print("summary", SUMMARY.stat().st_size, "bytes;", rw, dict(wc), dict(lc))
-    plots(out)
+    if rerun:
+        ref = json.loads(REF_FILE.read_text())
+        out["amended_reference"] = {k: ref[k] for k in ("seed", "fields", "blocks", "reference", "jackknife_err",
+                                                         "cube_reference", "check")}
+        out["amended_reference"]["failing_input"] = dict(what=ref["failing_input"]["what"], fails=ref["failing_input"]["fails"])
+        out["stage0_try1_outcome"] = dict(C10="not met", C11="not met", record="m5_62_c_summary.json")
+    target = SUMMARY_RERUN if rerun else SUMMARY
+    target.write_text(json.dumps(_round(out), indent=None, separators=(",", ":"), default=_js) + "\n")
+    print("summary", target.name, target.stat().st_size, "bytes;", rw, dict(wc), dict(lc))
+    plots(out, suffix="_rerun" if rerun else "")
     return out
+
+
+def rerun_scores(points, ladder, chains, st0, rw, n_nc, wc, lc):
+    """The expectations of § 8 under one rule (the review of 2026-11-30): "wrong" when the event of the Contradicted By
+    column occurred; "right" when the expectation's sentence holds on every point it names; otherwise "not
+    contradicted", with the counts. X1 is scored on the first try."""
+    rule = ("wrong when the event of the Contradicted By column occurred; right when the sentence holds on every point "
+            "it names; otherwise not contradicted, with the counts; X1 on the first try")
+    x = {}
+    x["X1"] = dict(outcome="wrong", event="C10 and C11 met only at try 2 under the amended rules")
+    allp = points + ladder
+    cand = [q["p"] for q in allp if q["word"] == "COULOMB CANDIDATE"]
+    x["X2"] = dict(outcome="wrong" if cand else "right", candidates=cand)
+    m38 = [q for q in points if q["mm"] == 3.8]
+    ev3 = [q["p"] for q in m38 if q["sub"]["charge"] in ("PLASMA", None)]
+    x["X3"] = dict(outcome="wrong" if ev3 else "right", event_points=ev3,
+                   withheld=[q["p"] for q in m38 if q["sub"]["charge"] is None],
+                   plasma=[q["p"] for q in m38 if q["sub"]["charge"] == "PLASMA"], of=len(m38))
+    x4 = [q for q in points if q["c0"] == 0.5 and q["bf"] >= 2]
+    lines = {q["p"]: q["sub"]["line"] for q in x4}
+    dis = [p for p, v in lines.items() if v == "DISORDERED"]
+    allord = all(v == "ORDERED" for v in lines.values())
+    x["X4"] = dict(outcome="wrong" if dis else ("right" if allord else "not contradicted"), lines=lines,
+                   ordered=sum(1 for v in lines.values() if v == "ORDERED"), of=len(lines),
+                   withheld=[p for p, v in lines.items() if v is None])
+    n5 = sum(wc.get(k, 0) for k in ("STARTS DISAGREE", "NOT EQUILIBRATED", "FLUX TRAPPED", "COULOMB ON COLD STARTS"))
+    x["X5"] = dict(outcome="wrong" if n5 < 12 else "right", count=n5)
+    tr = [c["name"] for c in chains if c["stage"] == "0" and c["p"] in (903, 904) and c["start"] == "hot" and c["trapped"]]
+    x["X6"] = dict(outcome="right" if tr else "wrong", trapped_hot_chains=tr)
+    al = st0["aligning"]["cold_sub"]["line"]
+    x["X7"] = dict(outcome="right" if al == "ORDERED" else ("wrong" if al is not None else "not contradicted"),
+                   line_on_cold_chains=al)
+    ok8 = rw.startswith("NO WINDOW AMONG THE") and n_nc < 48
+    x["X8"] = dict(outcome="right" if ok8 else "wrong", run_word=rw)
+    for k in x:
+        x[k]["met"] = {"right": True, "wrong": False}.get(x[k]["outcome"])
+    x["rule"] = rule
+    return x
 
 
 def _slim_selftest(s):
@@ -1249,7 +1324,7 @@ def _slim_stage0(s):
     return {k: s[k] for k in ("C8", "C9", "C10", "C11", "aligning", "try", "all_met", "chains")}
 
 
-def plots(out):
+def plots(out, suffix=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -1259,8 +1334,8 @@ def plots(out):
         print("no grid plot: no stage-1 point was run")
     else:
         grid_plot(out, plt, Patch)
-    controls_plot(out, plt)
-    fields_plot(out)
+    controls_plot(out, plt, suffix)
+    fields_plot(out, suffix)
 
 
 def grid_plot(out, plt, Patch):
@@ -1277,9 +1352,15 @@ def grid_plot(out, plt, Patch):
             ax.add_patch(plt.Rectangle((i - 0.48, j - 0.48), 0.96, 0.96, fc=WCOL[q["word"]], ec="#555555", lw=0.6,
                                        alpha=0.55))
             sw = q["sub"]
+            beside = q.get("sub_printed_beside")
+            if beside:
+                sw = beside
             n = sw.get("numbers") or {}
             lines = [f"p{q['p']}", q["word"].replace("COULOMB ", "C. ").replace("NOT EQUILIBRATED", "NOT EQUIL.")]
-            lines.append(" / ".join(str(sw.get(k) or "-") for k in ("charge", "line", "flux")))
+            ab = dict(DILUTE="DIL", PLASMA="PLA", DISORDERED="DIS", ORDERED="ORD", FLAT="FLAT", SCREENED="SCR")
+            if beside:
+                lines.append("[beside]")
+            lines.append(" / ".join(ab.get(sw.get(k), "-") for k in ("charge", "line", "flux")))
             if n:
                 lines.append(f"rho {n['rho6'][0]:.3f}, {n['rho8'][0]:.3f}")
                 if "chi_ratio" in n:
@@ -1293,13 +1374,14 @@ def grid_plot(out, plt, Patch):
         ax.set_title(f"w = {w:g}, c0 = {c0:g}")
     fig.legend(handles=[Patch(fc=WCOL[k], ec="#555555", alpha=0.55, label=k) for k in WORDS], loc="lower center",
                ncol=8, fontsize=8, bbox_to_anchor=(0.5, -0.07))
-    fig.suptitle(f"Part C of M5.62: the word of each stage-1 point (sub-words charge / line / flux; rho at L = 6, 8). "
+    fig.suptitle(f"Part C of M5.62: the word of each stage-1 point; sub-words charge / line / flux (DIL dilute, PLA plasma, "
+                 f"DIS disordered, ORD ordered, SCR screened; [beside]: withheld, printed beside); rho and R21 at L = 6, 8. "
                  f"Run word: {out['run']['word']}", fontsize=10)
     fig.savefig(PLOTS / "m5_62_c_grid.png", dpi=110, bbox_inches="tight")
     plt.close(fig)
 
 
-def controls_plot(out, plt):
+def controls_plot(out, plt, suffix=""):
     st0 = out["controls"]["stage0"]
     if st0:
         fig, axs = plt.subplots(1, 5, figsize=(21, 4.2), constrained_layout=True)
@@ -1365,11 +1447,11 @@ def controls_plot(out, plt):
                 ax.errorbar(i + j * 0.3 - 0.05, v[0], yerr=v[1], fmt=mk, color="#257de0", ms=7,
                             label=f"null row: {q}" if i == 0 else None)
                 ax.errorbar(i + j * 0.3 + 0.05, ref[0], yerr=ref[1], fmt=mk, mfc="white", mec="#f47230", ecolor="#f47230",
-                            ms=7, label=f"synthetic Haar (selftest): {q}" if i == 0 else None)
+                            ms=7, label=(f"fixed reference, 20000 fields: {q}" if suffix else f"synthetic Haar (selftest): {q}") if i == 0 else None)
         ax.set_xticks([0.15, 1.15], ["L = 6", "L = 8"])
         ax.legend(fontsize=7)
-        ax.set_title(r"C11: $R_{21}$ and $\Lambda_1$ against the synthetic Haar values", fontsize=9)
-        fig.savefig(PLOTS / "m5_62_c_controls.png", dpi=110, bbox_inches="tight")
+        ax.set_title(r"C11: $R_{21}$ and $\Lambda_1$ against " + ("the amended reference" if suffix else "the synthetic Haar values"), fontsize=9)
+        fig.savefig(PLOTS / f"m5_62_c_controls{suffix}.png", dpi=110, bbox_inches="tight")
         plt.close(fig)
 
 
@@ -1396,7 +1478,7 @@ def _maps_of(z, L):
     return ordm, f23
 
 
-def fields_plot(out):
+def fields_plot(out, suffix=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -1429,8 +1511,84 @@ def fields_plot(out):
     fig.colorbar(a, ax=axs[0, :], shrink=0.8)
     fig.colorbar(b, ax=axs[1, :], shrink=0.8)
     fig.suptitle(r"Cross-sections $x_0 = 0$, $x_1 = 0$ (the plane of directions 2, 3): the overlap with the slice's leading direction, and the flux", fontsize=9)
-    fig.savefig(PLOTS / "m5_62_c_fields.png", dpi=100, bbox_inches="tight")
+    fig.savefig(PLOTS / f"m5_62_c_fields{suffix}.png", dpi=100, bbox_inches="tight")
     plt.close(fig)
+
+
+
+# ----------------------------------------------------------------------------- the amendment of 2026-11-30 (new code)
+
+REF_SEED = 20261130
+REF_FIELDS = 20000
+REF_BLOCKS = 40
+REF_FILE = CK / "c11_reference_20261130.json"
+
+
+def haar_reference(n=REF_FIELDS, seed=REF_SEED, nblocks=REF_BLOCKS, sizes=(6, 8), nobranch=0):
+    """The amended reference of C11: rho_m, R21 and Lambda_1 on n independent Haar fields per size, drawn with one
+    generator seeded `seed` (L = 6 first, then L = 8); each value the estimate on all fields, its error the standard
+    deviation of the block estimates (n / nblocks fields each) over sqrt(nblocks). Also printed: a 20-bin jackknife
+    error of the same estimates, and the 40 block values. nobranch=1 is the failing input of its check."""
+    g = np.random.default_rng(seed)
+    out = {}
+    for L in sizes:
+        T = LT.lattice(L)
+        V = T["V"]
+        rho = np.empty(n)
+        Bt = np.empty((n, 12, 3), np.complex128)
+        for i in range(n):
+            pf, cq = synth_flux("haar", g, T, L, nobranch)
+            rho[i] = np.abs(cq).mean()
+            Bt[i] = static_ft(pf, L)
+
+        def est(rh, bt):
+            Tg, Lg = tl_connected(bt, L, V)
+            return np.array([rh.mean(), Tg[1] / Tg[0], Lg[0] / Tg[0]])
+        full = est(rho, Bt)
+        m = n // nblocks
+        blk = np.array([est(rho[k * m:(k + 1) * m], Bt[k * m:(k + 1) * m]) for k in range(nblocks)])
+        err = blk.std(0, ddof=1) / np.sqrt(nblocks)
+        jk = [jackknife(lambda a, j=j: est(a[0][0], a[0][1])[j], [(rho, Bt)])[1] for j in range(3)]
+        out[str(L)] = {q: [float(full[j]), float(err[j])] for j, q in enumerate(("rho", "R21", "Lam1"))}
+        out[str(L)]["jackknife_err"] = {q: float(jk[j]) for j, q in enumerate(("rho", "R21", "Lam1"))}
+        out[str(L)]["blocks"] = {q: blk[:, j].tolist() for j, q in enumerate(("rho", "R21", "Lam1"))}
+    return out
+
+
+def reference_check(ref, cube):
+    """Known-answer check of the amended reference: (a) rho_m within 3 sigma of the isolated-cube density of Haar
+    sites (both errors combined) at each size; (b) the printed block error within a factor 1.5 of the 20-bin jackknife
+    error of the same estimate, for each value and size."""
+    res = {}
+    ok = True
+    for L, v in ref.items():
+        a = abs(v["rho"][0] - cube[0]) <= 3 * np.hypot(v["rho"][1], cube[1])
+        b = {q: (v[q][1] / v["jackknife_err"][q]) if v["jackknife_err"][q] > 0 else float("inf") for q in ("rho", "R21", "Lam1")}
+        bok = all(1 / 1.5 <= x <= 1.5 for x in b.values())
+        res[L] = dict(rho=v["rho"], cube=list(cube), a=bool(a), block_over_jackknife=b, b=bool(bok))
+        ok &= bool(a and bok)
+    return dict(sizes=res, met=bool(ok))
+
+
+def build_reference():
+    import time
+    t0 = time.time()
+    cube = cube_reference("haar")
+    ref = haar_reference()
+    chk = reference_check(ref, cube)
+    # the failing input of the check: the reference drawn with fluxes without the branch (a smaller draw)
+    bad = haar_reference(n=2000, seed=REF_SEED + 1, nblocks=40, nobranch=1)
+    chk_bad = reference_check(bad, cube)
+    out = dict(seed=REF_SEED, fields=REF_FIELDS, blocks=REF_BLOCKS, reference={L: {q: ref[L][q] for q in ("rho", "R21", "Lam1")} for L in ref},
+               jackknife_err={L: ref[L]["jackknife_err"] for L in ref}, blocks_values={L: ref[L]["blocks"] for L in ref},
+               cube_reference=list(cube), check=chk,
+               failing_input=dict(what="fluxes without the branch, 2000 fields per size", check=chk_bad,
+                                  fails=bool(not chk_bad["met"])))
+    REF_FILE.write_text(json.dumps(out, indent=1, default=_js) + "\n")
+    (CK / "c11_reference.wall.txt").write_text(f"{time.time() - t0:.0f} s\n")
+    print("reference", {L: out["reference"][L] for L in out["reference"]})
+    print("check met:", chk["met"], "| failing input fails:", out["failing_input"]["fails"])
+    return out
 
 
 if __name__ == "__main__":
@@ -1439,11 +1597,17 @@ if __name__ == "__main__":
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--stage0", action="store_true")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--reference", action="store_true", help="the amended reference of C11 (2026-11-30) and its check")
     ap.add_argument("--try", dest="try_n", type=int, default=1)
+    ap.add_argument("--amended", action="store_true", help="the control rules of the amendment of 2026-11-30")
+    ap.add_argument("--rerun", action="store_true", help="with --summary: the summary of the rerun under the amendment")
+    ap.add_argument("--out", default=None, help="write the control record here (a reproduction check)")
     a = ap.parse_args()
     if a.selftest:
         selftest(a.try_n)
     if a.stage0:
-        c8_c11_stage0(a.try_n)
+        c8_c11_stage0(a.try_n, amended=a.amended, out_file=a.out)
     if a.summary:
-        summary()
+        summary(rerun=a.rerun)
+    if a.reference:
+        build_reference()

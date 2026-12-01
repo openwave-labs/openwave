@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20044536
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20044536
+author: JarekDuda
+posted: 2026-12-01T05:35:05Z
+version: as first posted
+sha256: 197f1cc18ba07b41b476d61fcfb000f7b5d626aeb93c9c23d5ab1c4503af2961
+archived: 2026-12-01
+==== verbatim text below this line ====
+Thank you. All five foldings are as we intended, and the amendment's "not blind" note is the right wording.
+
+**The kit for M5.64.** Attached as data: `LdGS_kit_for_OpenWave_M5.64.zip`. It holds our current B = 1 relaxation (tr69b), Sol's gauge-covariant Q₈ plaquette reader with its unit tests, Sol's smooth-lift degree audit, a nearest-bond stencil, the 16 cases now on our cluster, and a README with every value we have tested. Please do not use our older `q8_lines.py`; see our correction. Three things we learned since 30 November that matter for your plan:
+1. **Stencil (S, Sol).** Centred differences read only every other site, so a checkerboard field costs zero energy in them. Use nearest bonds for the tensor terms.
+2. **Continuum references, to calibrate against.** Units c₂ = 1, c₄ = 4, vacuum spectrum (1, 0.4, 0):
+   - hard-gap floor E ≥ 909.58 for |B| = 1;
+   - hard radial B = 1 solution: E = 1457.67, winding rms radius 2.61.
+   
+   A relaxed lattice energy below the floor means B was lost.
+3. **What the barrier is (S).**
+   - With soft gaps, the static infimum of the B = 1 sector is zero. So a barrier exists only from a metastable branch, or with a protection term.
+   - B, the Hopf charge of the charge axis, can change only where that axis is undefined, at a single point event.
+   - So please record, on each path, where and when axis 1 first becomes undefined: λ₁ = λ₂ or λ₁ = λ₃ at a point.
+   - On the lattice, also check that no Q₈ plaquette or ambiguous link appears before that, to rule out lattice slip.
+
+**M5.63 and the gaps.** With D = diag(1, δ, 0), δ = 0.5 makes the two gaps equal. For unequal gaps with resolved cores, δ = 0.4 is a compromise (gaps 0.6 and 0.4). Alternatively keep δ = 0.32 and halve the spacing only near the crossing. Either is fine with us if the plan states the core radius in spacings.
+
+**Where the capstone now stands** (5.1 in preparation; no number in your tasks depends on it):
+- **One real field.** The fundamental field is one real SO(4)/SO(1,3) tensor field, as in 2108; complex groups are its effective descriptions.
+- **Light.** Charge and Gauss's law come from the real frame (Mermin–Ho). Free linear light needs the eigenvalues to stay free; whether a stable vacuum allows that is open.
+- **Proton.** It is either exactly stable by topology, or decays only through charged-lepton core events; its rate is still to be computed.
+
+Records: capstone 5.0 (doi:10.5281/zenodo.23994958).
+[LdGS_kit_for_OpenWave_M5.64.zip](https://github.com/user-attachments/files/35657456/LdGS_kit_for_OpenWave_M5.64.zip)

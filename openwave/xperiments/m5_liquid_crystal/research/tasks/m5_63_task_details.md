@@ -692,3 +692,277 @@ The end fields and checkpoints stay local under `checkpoints/m5_63/s/` (not trac
 | `checkpoints/m5_63/s/rows/<row>/end.npz` (the end field and its axis) and `<row>.end.json`, for each of the twelve rows of S.6 | `python -I R/scripts/m5_63_s_run.py --row <row> --deadline <epoch>` |
 | the control record `checkpoints/m5_63/s/controls/selftest_try2.json` | `python -I R/scripts/m5_63_s_reads.py --selftest --out <file>` |
 | the reads `checkpoints/m5_63/s/reads/<row>.json`, the summary and the plots | `python -I R/scripts/m5_63_s_report.py` (it reuses the reads already written) |
+
+## THE AUTHOR'S ANSWER ON THE GAPS (2026-12-01)
+
+The note of 2026-11-30 named the open point of stage X: at δ = 0.5 the two gaps are equal, against the unequal gaps of the ask. The author answered on 2026-12-01 at 05:35 UTC ([discussioncomment-20044536](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20044536); [thread record](m5_32_convo.md)): "For unequal gaps with resolved cores, δ = 0.4 is a compromise (gaps 0.6 and 0.4). Alternatively keep δ = 0.32 and halve the spacing only near the crossing. Either is fine with us if the plan states the core radius in spacings."
+
+**The choice, made on 2026-12-01: δ = 0.4.** Stage X is not frozen, and nothing of it ran. Its next draft takes δ = 0.4 for the crossing: a row family at δ = 0.4 needs its own static rows first (the relaxed single lines, the tilted J line and its twin, by the rules of stage S), since no state of this task was relaxed to an end at that δ; the engine works on one uniform grid, so a spacing halved only near the crossing would be new code with its own controls. The findings of stage S above stand as written, at δ = 0.5 and 0.32.
+
+**A fourth audit of stage X, on record here.** After the plan was split into two stages, a fourth audit read stage X alone on 2026-11-30, in a fresh context with its own code on synthetic fields and no run of any row. It found two blockers and five majors, and none was folded. Blocker 1: on a pair of K lines, a reconnection whose corners still touch reads BRIDGE. Blocker 2: TETHER on a row of a J structure and a K line can be read only at small separations, since the plane of the read falls inside the band of the J structure. The majors: the critical path of the rows against the cap, with a fallback that cannot finish inside it; the default of EQ4, which departs from the table the author accepted; the ring object taking in the middle of a bridge on a row of a J structure and a K line; the bound of one control of the stepper, which has no basis; and the default of EQ2, which starts from a state the reachability checks never covered. Stage X stays not frozen.
+
+**What the next draft takes from it and from the choice of δ.** EQ4 is withdrawn: OW62-E1 keeps the scoring table the author accepted on 2026-11-29, with the stricter reading printed beside it. EQ3 changes with δ: the same-class pair is scored at δ = 0.4, where the gaps are unequal, with the equal-gap pair at δ = 0.5 (the control of the author's answer of 2026-11-29) printed beside. The crossing rows at δ = 0.32 are not in the default list of the next draft.
+
+## STAGE S AT δ = 0.4 (addition of 2026-12-01; frozen before its rows)
+
+This addition runs the static rows of stage S at δ = 0.4, the value chosen on 2026-12-01 for the crossing (the section above). The rules of S.2 to S.9 are carried by reference: the action and the core threshold of S.2 ($g_{\ast} = \tfrac12 \min(\delta, 1 - \delta)$ = 0.2 at δ = 0.4), the readers (a), (j), (k), (l) of S.3, the seed and the gate of S.4, the controls of S.5, the words and prints of S.7, the machine rules of S.8. **What this addition changes**, each with its reason where it is written: S.4's end rule (a continuation of restarts after a stop above the gate, every stop given a word, a flag on a restart that moves the reads: S40.3); S.3's RES (read only on ends that are CONVERGED or LOOSE, not read when a core sits off the axis, and taken from a twin that passes a test of symmetry, with the symmetric-step twin as its fallback: S40.2, S40.4); the expected failing ways of H1 and RC and the new known answers of S.5 at δ = 0.4 (S40.5); S.8's slots (S40.9). A builder who has S.1 to S.9 and this section has no choice left to make. The findings S.10 to S.19 stay as written; the reads of this addition go in a new section.
+
+### S40.1 Scope, history, limits, done
+
+**Scope.** The families of S.6 at δ = 0.4, half-width 12, spacings 0.3 and 0.25: the tilted J line at ε = 0.1 and 0.3, its untilted twin, the K line; the twin relaxed with a step that keeps its symmetry (S40.4); and the relaxed I line, which the dated section above names among "the relaxed single lines" and stage X reads. Every row ends under S40.3. A separate, optional part (S40.10) continues the seven LOOSE rows of stage S under the same rule.
+
+**History at δ = 0.4 (what existed before this section).** No state was relaxed to an end at δ = 0.4. Three things touched δ = 0.4 before this section. (1) The readers of stage S were developed on the constructions of S.5 at δ = 0.4 with every position shifted by 0.13, at the spacings 0.5, 0.375, 0.3 and 0.25, with the blends of δ = 0.32 and 0.5 (S.10). (2) The smoke test of `m5_63_s_run.py` relaxed the tilted J seed at δ = 0.4, ε = 0.3, on half-width 6 ($N$ = 25, spacing 0.5) for 60 iterations. Its end file, state and log (with $U$ and $e_{\mathrm{sym}}$) exist in the local run folder of stage S; they were not read for this addition. They could have told how $U$ and the symmetry defect of a tilted seed at δ = 0.4 move over its first 60 iterations on a smaller box and a coarser grid, far from any end; they hold no read of (k) or (l). (3) The plan-time probes of this section built the constructions of S40.5 and S40.6 at δ = 0.4 and evaluated $U$ and its gradient once on the untilted J seed at both spacings (S40.4), with no descent; they read no stored end. What (1) takes from the controls is stated in S40.5.
+
+**Limits.** The limits of S.1 and S.17 hold: the action with toy parameters on half-width 12, faces held at the untilted analytic line, one tilt form at two sizes, a piece read only inside the window of (k). In addition: (1) the expected core radii of S40.2 are interpolations of the record at δ = 0.32 and 0.5, not a relaxation at δ = 0.4; (2) the continuation of S40.3 changes how an optimizer stop is followed, not the gate; (3) the symmetric-step twin shows the relaxed symmetric state, not its stability (S40.4); (4) no third spacing is staged (S40.2).
+
+**Definition of done.** Every control of S40.5 met or recorded as not met with its cost applied; every row of S40.2 with its end word, its segments, restarts and flags; the reference twin and RES at both spacings; every row T with one word of S.7 or "no label" with its reason; the word at δ = 0.4; the prints of S.7 and of S40.4; the read for stage X (S40.7); the findings embed the cross-sections of every row in the planes of (k); a numbers check on a different model and an adversarial audit in a fresh context with a neutral brief; `check-docs --changed` clean. The optional part, if its go is given, has its own done: every continued row with its end word and the reads of S40.10 in their own section.
+
+**Gating.** (1) An audit of this addition in a fresh context, folded; (2) the user's go, which names whether the optional part of S40.10 is included. The controls of S40.5 run before any row. No question goes to the author before the run: their condition, "if the plan states the core radius in spacings", is met by S40.2.
+
+### S40.2 The rows, the spacings and the core radius in spacings
+
+**The closed form RC is held to.** For the analytic line of S.2 with core blend $r_s$, the two turned eigenvalues are $m \pm \tfrac12 w \Delta$, and the least gap near the core is $w \Delta$ until it reaches $g_{\ast}$:
+
+```math
+r_c = r_s \sqrt{ - \ln \big( 1 - g_{\ast} / \Delta \big) } , \qquad \Delta = 1 - \delta \ \ (\mathrm{K \ line}) , \qquad \Delta = \delta \ \ (\mathrm{I \ line})
+```
+
+At δ = 0.4 and $r_s$ = 0.6 (the seeds' blend), $r_c$ = 0.382 for K and 0.4995 for I (`closed_rc` of `m5_63_s_reads.py`, plan time); the analytic J seed's least gap reaches $g_{\ast}$ at 0.574. This is a reference, not a bound: the relaxed state does not remember the seed's blend.
+
+**What the record supports.** Every relaxed line on record is wider than the closed form of the seed's blend: the K lines 1.09 times it at δ = 0.32 and 1.58 at 0.5, the twins' K-like cores 1.08 and 1.44, the I lines 2.04 to 2.11 (S.5, H10; S.12). The smallest relaxed K-like core on record is 0.337 (the twin at δ = 0.32, where the closed form is smaller, 0.311), already above $h$ = 0.3; relaxed K-like radii grew with δ from 0.337 to 0.72 to 0.79. Two interpolations in δ between the record's (the plan's, not measurements): of the factor over the closed form (K 0.50, the twin's core 0.475), and of the radius itself (K 0.54, the twin's core 0.51).
+
+**The core radius in spacings (the author's condition).** RES asks $r_c \ge h$ (S.3), a core diameter of at least two spacings.
+
+| Line | Spacing ($N$) | Closed Form Of The Seed's Blend: $r_c$, In Spacings | As Read By (l) (RC, Plan Time) | Two Interpolations: $r_c$, In Spacings | Core Diameter In Spacings |
+| --- | --- | --- | --- | --- | --- |
+| K line | 0.3 (81) | 0.382, 1.27 | 0.374, 1.25 ($-2.2$ percent) | 0.50 and 0.54: 1.67, 1.80 | 2.5 to 3.6 |
+| K line | 0.25 (97) | 0.382, 1.53 | 0.3745, 1.50 ($-2.0$ percent) | 0.50 and 0.54: 2.00, 2.16 | 3.1 to 4.3 |
+| Twin (its K-like core) | 0.3 | 0.382, 1.27 | as the K line | 0.475 and 0.51: 1.58, 1.69 | 2.5 to 3.4 |
+| Twin (its K-like core) | 0.25 | 0.382, 1.53 | as the K line | 0.475 and 0.51: 1.90, 2.03 | 3.1 to 4.1 |
+| Tilted J (its core cluster, a print) | 0.3, 0.25 | | | as the twin | |
+| I line | 0.3, 0.25 | 0.4995: 1.67, 2.00 | 0.502, 0.499 | about 1.04 (the record's 1.05 and 1.02): 3.5, 4.2 | 6.9 to 8.3 |
+
+**The choice: spacings 0.3 and 0.25.** If the relaxed core at δ = 0.4 is no narrower than the closed form of the seed's blend, as every relaxed line on record was, RES is met with a margin of 25 percent at 0.3 and 50 percent at 0.25 (read with the reader's bias); if it is no narrower than the smallest K-like core on record, 0.337, with 12 and 35 percent; at the two interpolations, 58 to 116 percent. Spacing 0.375 is not taken: the closed form reads 0.359 there, 0.96 of $h$. The two spacings are those of δ = 0.32 in stage S, so the rows are of the class of record of its rows at δ = 0.32. The threshold 1 of RES is stage S's (S.3), unchanged; the spacings, the interpolations and the margins are the plan's.
+
+**No fallback spacing.** The word at δ = 0.4 stands only if both spacings give it (S.7), so RES not met (or not read) at one spacing loses the word at δ = 0.4. No third spacing is staged: the margins above make it unlikely, a spacing of 0.2 ($N$ = 121) would be a row class with no record in this task, and a fallback is a choice made after a read. If it happens, the reads of the other spacing are printed without a word, and a later dated amendment may stage a third spacing before any of its rows run.
+
+**The rows** (half-width 12, $N = 2H/h + 1$, the axis through a node; seeds and faces as S.4, the I and K lines untilted with $r_s$ = 0.6; every row ends by S40.3).
+
+| Row | Line | Spacing ($N$) | Seed | Step | Role |
+| --- | --- | --- | --- | --- | --- |
+| R-K40-030, R-K40-025 | K | 0.3 (81), 0.25 (97) | untilted | six components (stage S) | RES |
+| R-J40-030, R-J40-025 | J | 0.3, 0.25 | untilted | six components (stage S) | the twins: the reference of RES and of the energy read, if they pass the test below |
+| R-J40-030-S, R-J40-025-S | J | 0.3, 0.25 | untilted | isometric (S40.4) | the fallback reference; printed beside otherwise |
+| T-J40-030-a, -b | J | 0.3 | tilt 0.1, 0.3 | six components (stage S) | the words |
+| T-J40-025-a, -b | J | 0.25 | tilt 0.1, 0.3 | six components (stage S) | the words |
+| R-I40-030, R-I40-025 | I | 0.3, 0.25 | untilted | six components (stage S) | printed: $U$, $r_c$, end word, for stage X; decide nothing |
+
+Twelve relaxations. On the seeds at δ = 0.4 (plan time), $e_{\mathrm{sym}}$ is 0.0603 at ε = 0.1 and 0.182 at ε = 0.3 at both spacings, so SYMMETRIC HELD asks at most 0.0060 and 0.018 at the end (S.7's factor 0.1, unchanged).
+
+**The reference twin (added; declared before the run).** At each spacing, R-J40 is the reference twin if its end is CONVERGED or LOOSE, it carries no flag RESTART MOVED (S40.3), reader (k) finds zero pieces in every one of the five planes, and its $e_{\mathrm{sym}}$ is at most 0.0060 (one tenth of the seed's at ε = 0.1: 0.00603 at both spacings). If it fails, R-J40-S of that spacing is the reference if it passes the same test. If neither passes, RES and the read for stage X at that spacing are not read (TWIN NOT SYMMETRIC), and the rows T there read no label for that reason. Reason: CORE OFF AXIS alone (below) would let pass a twin that the six-component step pushed into the asymmetric state: at δ = 0.32 the tilted ends keep their core 0.104 to 0.115 from the axis (S.14); at plan time, a K core 0.1 off the axis with an I piece 5.7 from it reads its core 0.09 and 0.10 from the axis, RES about the axis met ($r_c$ 0.525 and 0.530), while the test reads one piece per plane and $e_{\mathrm{sym}}$ 1.17: not a reference. The test's bars are those of S.7 (no piece; a tenth of the seed's defect), applied to the twin; the rule is the plan's. A reference taken from R-J40-S is reported as such: its step differs from the rows T's.
+
+**RES at δ = 0.4.** At each spacing, RES is read by (l) about the box axis on the reference twin and on R-K40, met if $r_c \ge h$ on both. It is read only on ends that are CONVERGED or LOOSE (their end words printed beside, as S.16, item 11, settled); any other end, a cut row or a K line with the flag RESTART MOVED gives "RES not read" at that spacing, and the rows T there read no label (UNRESOLVED, with the reason). **CORE OFF AXIS (added).** If the core cluster of (k) in the plane $x = 0$ of the reference twin or of R-K40 lies more than 0.5 from the box axis, RES is not read (UNRESOLVED: CORE OFF AXIS). Reason: S.3 reads RES about the axis because the untilted cores stay there "by the symmetry of the seed and the lattice", but the optimizer's step does not keep that symmetry (S.11); a core off the axis would read $r_c$ near 0 about it and withhold for the wrong reason. The 0.5 is the bar of CORE MOVED (S.7); the rule is the plan's.
+
+### S40.3 The end rule: the continuation
+
+**What stage S showed.** Seven of the twelve ends of stage S stopped by the optimizer's relative-reduction test with the gate between $10^{-5}$ and $1.31 \times 10^{-4}$, and gave no word (S.11, S.16 item 12). With `ftol` $10^{-15}$ that test stops when one iteration lowers $U$ by less than $10^{-15}$ of $U$: a stop of the optimizer's own test, not a gradient small enough for the reads that S.4's gate serves.
+
+**The rule (declared before the run; the gate stays).**
+
+| Step | Rule |
+| --- | --- |
+| Segment 1 | the optimizer of stage S unchanged: L-BFGS-B over the free nodes on `m5_42_eq42.Model` at $J = 0$, memory 20, `ftol` $10^{-15}$, `gtol` 0, from the seed. Its end word by S.4 is printed (comparable with stage S) |
+| A stop | any end of a segment other than the iteration cap and a cut: the relative-reduction test, an abnormal line search, the evaluation limit, or any other message |
+| At a stop | the gate is read: at most $10^{-5}$, the row ends CONVERGED; above it, a restart, while restarts remain |
+| From what | the last iterate of the stopped segment, bit for bit (its saved field), with a fresh memory |
+| How often | at most three restarts; a restart that makes no iteration ends the continuation (the addition's own rule: a restart that cannot move ends the loop) |
+| Settings of a restart | L-BFGS-B, memory 20, `ftol` 0, `gtol` $10^{-6} h^3$ (a tenth of the gate, on the gradient the gate reads) |
+| The iteration cap | 10000 iterations in total over the segments, as S.4; a resume after a process stop continues the same segment and is logged, not counted as a restart |
+| CAPPED | the cap reached. It wins over CONVERGED, as in stage S's code, where the cap is tested first: a row that needed the whole cap is not taken as converged, the conservative choice, and the end words stay comparable with stage S |
+| LOOSE | the continuation ended (three restarts made, or a restart with no iteration) with the gate above $10^{-5}$ and at most $10^{-3}$ |
+| ABNORMAL | the continuation ended with the gate above $10^{-3}$ |
+| CUT | the wall cap of S40.9 or the launcher's stop flag, the state saved |
+
+A single stop at any gate above $10^{-5}$ restarts; LOOSE and ABNORMAL are words of a continuation that has ended. Only a CONVERGED row gives a word or enters the energy comparison (S.4, unchanged).
+
+**The reads at each stop and the flag RESTART MOVED.** A fresh memory's first trial step has Euclidean length 1 in the optimizer's variables whatever the size of the gradient (plan time: a toy quadratic, not the action, gave a first trial step of norm 1.0000 at gradient norms from 12.8 down to $1.3 \times 10^{-5}$); the line search makes it unlikely that a restart lands that far, but nothing in the rule excludes it. So at the stop of every segment the row's record holds reader (k) on the five planes (pieces per plane, their classes, the core cluster's centroid) and $U$. A restart after which the pieces per plane or their classes differ from those at the stop before it, or the core cluster's centroid moved by more than 0.5 in any plane, is flagged RESTART MOVED. A row T with the flag reads no label (RESTART MOVED); a twin with it is not a reference; a K line with it gives "RES not read". The conservative choice: a word or a reference does not rest on a state that a restart moved.
+
+**What is taken from `m5_57_relax.py`** ([M5.60](m5_60_task_details.md) § 1, the end rules; [`m5_57_relax.py`](../scripts/m5_57_relax.py)): the restart from the last iterate with a fresh memory, at most three, each logged; `ftol` 0 in the restarts, so that a restart stops on the gradient test, a failed line search or the cap rather than at the relative-reduction floor that stopped stage S; the relative-reduction message recognized in both spellings of the optimizer. As coded there, a restart that took no step ends the restarts only on an abnormal end, and a relative-reduction end at the same iteration restarts again; this addition ends the continuation on any restart with no iteration (its own rule, above). **What is not taken, and why.** The noise draw (no random input enters a row of this task, and the untilted seeds must stay exactly symmetric); K5 and CONVERGED (d) (a second relaxation from a perturbed end needs the noise); rule (b) and the second step (their bars are on ring radii and pair moments that this action does not carry); the minor torque (not a term here); the wall caps per row (the cap of S40.9 is one for the stage, as S.8). The gate of S.4 decides alone, whatever the message, as in stage S.
+
+### S40.4 The symmetry of the step and the symmetric-step twin
+
+**The decision.** The twins R-J40 run as in stage S (six components) and are the reference when they pass the test of S40.2; the symmetric-step twins R-J40-S run beside them and are the fallback reference, printed beside when R-J40 passes. The rows T keep the optimizer of stage S, so that their words compare with those of stage S.
+
+**The step that keeps the symmetry.** L-BFGS-B steps along the gradient in the variables it is given. In the six stored components each off-diagonal entry counts once while it enters the matrix twice, so the step is $-\alpha (G_{11}, G_{22}, G_{33}, 2 G_{12}, 2 G_{13}, 2 G_{23})$ with $G = \partial U / \partial M$, and it does not commute with the eighth turn of the frame that the J line carries (S.11). In isometric components
+
+```math
+u = \big( m_{11}, \ m_{22}, \ m_{33}, \ \sqrt{2} \ m_{12}, \ \sqrt{2} \ m_{13}, \ \sqrt{2} \ m_{23} \big) , \qquad \lVert u \rVert^2 = \lVert M \rVert_F^2
+```
+
+a gradient step changes $M$ by $-\alpha G$. The symmetry of the J line acts on $u$ by an orthogonal map (a permutation of the nodes, which maps the grid, the held shell and the free nodes onto themselves, times a $6 \times 6$ rotation per node), and L-BFGS-B without bounds steps by inner products and linear combinations of iterates and gradients only (its `gtol` test reads a largest component, which sets when it stops, not where it steps), so from a symmetric seed every iterate is symmetric up to rounding. The rows R-J40-S run S40.3 in $u$ (the `gtol` of a restart on the gradient in $u$, which is at most the six-component gradient); their gate is read on the six-component gradient, as S.4. **Plan time** (one evaluation on each untilted seed, no descent): the defect $e_{\mathrm{sym}}$ of the step direction mapped back to $M$ is $2.1 \times 10^{-15}$ (spacing 0.3) and $3.2 \times 10^{-16}$ (0.25) in isometric components, equal to that of $G$ to the last bit, against 0.118 and 0.075 in six components (largest entry 0.167 and 0.106); at δ = 0.32, spacing 0.3, the probe reproduced S.11's 0.118, 0.167 and $2.1 \times 10^{-15}$.
+
+| Row | What It Can Show | What It Cannot Show |
+| --- | --- | --- |
+| R-J40 (six components) | whether the symmetric state recovers from the optimizer's own push off it (order 0.1 on the record); as the reference, RES and the energy read compare with stage S | the relaxed symmetric state, if it does not return (then the test of S40.2 fails); the size of the push, which the optimizer sets |
+| R-J40-S (isometric) | the relaxed J structure inside the symmetric sector, the state stage X's default crosses (X.5): its $U$, $r_c$, band and end word; with R-J40, whether both reach one state ($U$ within $10^{-6}$ relative, printed); as the fallback, a reference whose core stays on the axis by construction | stability: a symmetric end is a critical point that the symmetry protects, and may be a saddle; $e_{\mathrm{sym}}$ that stays at rounding shows nothing about stability. As the fallback, an energy read across two different steps |
+
+**Printed for R-J40-S.** $e_{\mathrm{sym}}$ every 100 iterations; SYMMETRY KEPT if it stays at most $10^{-8}$ at every print, otherwise the first iteration above it (rounding grown by seven orders, a sign that the symmetric state repels along an asymmetric direction; the bar is the plan's); $U$ against R-J40 and against each row T of the spacing; $r_c$, $R_{\mathrm{in}}$, $R_{\mathrm{out}}$ by (l).
+
+### S40.5 The controls at δ = 0.4
+
+The rules of S.5 hold: three tries, only a defect of the script may change between tries, never a threshold or an input; a failing input must make its control fail, and a failure in another way is a deviation. Every control runs at δ = 0.4 at spacings 0.3 and 0.25, half-width 12, a node on the axis, on the unshifted inputs, under `--selftest` of the new reads script (S40.8), before any row. No threshold of S.5 changes.
+
+**What the history takes from their blindness.** The readers were developed on these constructions at δ = 0.4 with every position shifted by 0.13, at these two spacings among others, with the blends of δ = 0.32 and 0.5 (K 0.66 and 0.95, I 1.26 and 1.23). The controls of S.5 at δ = 0.4 are therefore near copies of the development inputs: the blends chosen here for δ = 0.4 (K 0.85, I 1.25) lie between the development blends, and the positions differ from them by the shift of 0.13 only. A control not met still shows a defect; a control met shows less than in stage S, namely that the readers return the known answers on constructions close to those they were developed on, not that they were not fitted to them. What is new to the readers: the K blends 0.6 and 1.24 of the window (1.24 lies outside the development range), the three-line construction, the planes with different cross-sections, the twin test, and the controls CR and SY; no development run is made on them.
+
+**The known answers at δ = 0.4** (plan time, both spacings alike unless stated).
+
+| Control | What Depends On δ | The Answer At δ = 0.4 | Failing Input, Expected Way |
+| --- | --- | --- | --- |
+| H1 | nothing | I, J, K around, 1 beside, valid (least gap 0.384 to 0.400) | the frame without the sign choice: INVALID in five of six cases; at spacing 0.3 the K line reads I, valid (the way of S.16, item 5, now the expected way) |
+| H5 | the core and $g_{\ast}$ | INVALID (least gap 0.0106 and 0.0138 against 0.2) | the gap bound removed: J |
+| H8 | unchanged answers; its failing input was run at δ = 0.32 only | from 1.5 apart, I and K on radius 0.75, J around both; the single J line: one cluster, J | at δ = 0.4, the pair 1.0 apart: radius 1.5 about the I line reads J, valid (least gap 0.290 and 0.299) |
+| H9 | the crossing radius of the branches (2.572) | K at radius 0.5 to 1.5, INVALID 2.0 to 3.5, J from 4.0 | the plain analytic J line: INVALID at 0.5, J from 1.0 |
+| H10 | the blends, the seed's $e_{\mathrm{sym}}$, the positions of (5) and (6) | (1) SYMMETRIC HELD; (2) PIECE LEFT, I; (3), (4) at ε 0.1 and 0.3, (5) no label (ASYMMETRIC, NO PIECE); (6) PIECE LEFT, I, RES met on the twin ($r_c$ 0.531 and 0.536) | (3) a piece on its offset alone: PIECE LEFT (class 1); (5) core nearest the axis, no enclosure test: PIECE LEFT, K; (6) core nearest the axis (the second input): PIECE LEFT, K; RES about the box axis: $r_c$ 0.0 and 0.054 (0.3), 0.0 and 0.045 (0.25), UNRESOLVED |
+| H10 (7), the window | the window | PIECE LEFT, I for $s$ = 2.5 to 9.0, no label at every other $s$ from 1.0 to 10.5 (WHOLE NOT READ at 9.5), at K radii 0.54 and 0.79; 2.0 to 9.0 at 0.38 | new: the whole read with no face margin: PIECE LEFT, I at $s$ = 9.5 |
+| RC | the closed form | within 8 percent where the closed form is at least $h$ (all four cases): K $-2.2$ and $-2.0$ percent, I $+0.5$ and $-0.2$ | the first node along $+y$: off by 57 and 31 percent (K), 20 percent (I at 0.3); I at 0.25 is off by 0.1 percent and does not fail (as at δ = 0.32, S.16 item 6): the failing input fails if any checked case is off by more than 8 percent |
+
+**The inputs of H10 at δ = 0.4.** The record has no relaxed line at δ = 0.4, so the blends are the plan's: the record's core radii interpolated linearly in δ, K 0.54 (blend 0.85) and I 1.04 (blend 1.25). The window is measured at three K radii, 0.38 (blend 0.6), 0.54 and 0.79 (blend 1.24, the δ = 0.5 record), and taken as the narrowest, **2.5 to 9.0**, a print of each piece as in stage S (S.16, item 1). Its outer edge rests on an exact equality at spacing 0.3: at $s$ = 9.5 the whole's circle reaches 11.5 to the last bit, 0.5 from the faces, and is not read by the inclusive comparison (S.10); at 0.25 the margin is 0.0054. (5): the core of the field of H9 at (0, 1.0) (at 1.5 its failing input does not fail). (6): K at (0, −0.6) with I at (0, 2.4), and K at (0, −1.5) with I at (0, 1.0), at the window's lower edge; the failing input "core nearest the axis" is read on the second, RES about the box axis on both.
+
+**New controls.**
+
+| Control | Input | The Answer It Must Return | An Input That Fails It | It Guards |
+| --- | --- | --- | --- | --- |
+| CR, the continuation | toy chains through the segment loop of `m5_63_s40_run.py` (below) | every end type of S40.3 exercised and classified as S40.3 states; each restart's first $U$ equal to the previous stop's $U$ bit for bit; the iteration count of the record equal to the sum over the segments; the restart settings in the log as S40.3 | an end word read from the message (CONVERGED only on an end by `gtol`); a restart from the seed instead of the last iterate | S40.3 |
+| SY, the symmetric step | the untilted J seed at δ = 0.4, both spacings, one evaluation | $e_{\mathrm{sym}}$ of the isometric step at most $10^{-12}$ (plan time $2.1 \times 10^{-15}$, $3.2 \times 10^{-16}$) | the six-component step: above $10^{-3}$ (plan time 0.118, 0.075) | the rows R-J40-S |
+| TW, the twin test | the analytic J line and the field of H9 as twins; a K core at (0, −0.1) with an I piece at (0, 5.6) as a twin | the first two pass (zero pieces, $e_{\mathrm{sym}}$ 0); the third fails (one piece per plane, $e_{\mathrm{sym}}$ 1.17) | CORE OFF AXIS alone: the third passes (core 0.09 and 0.10 from the axis), RES about the axis met | the reference twin |
+| RW, the words of S40.6 | the constructions of S40.6 | the reads of that table at both spacings | the failing input named for each row of that table | every word at δ = 0.4 |
+
+**CR's toy chains** (modeled on C0 of [M5.60](m5_60_task_details.md) § 3). Each runs the real segment loop and classifier of `m5_63_s40_run.py` on the analytic J line at δ = 0.2, half-width 4, spacing 0.5 ($N$ = 17), a field that no row or control reads, with a test-only setting that the script names in the record and refuses on any row.
+
+| Chain | Test-Only Setting | The End Types It Must Exercise |
+| --- | --- | --- |
+| CR-a | segment 1 with `ftol` $10^{-6}$ | a relative-reduction stop above the gate; a restart with the settings of S40.3; CONVERGED at a restart's stop |
+| CR-b | segment 1 with the optimizer's own limit of 15 iterations; a cap of 40 iterations | a stop by another message; a restart; CAPPED at 40 counted across the segments |
+| CR-c | segment 1 with `ftol` $10^{-6}$; every restart's gradient handed to the optimizer with its sign flipped | a restart with no iteration ending the continuation; LOOSE or ABNORMAL by the gate |
+| CR-d | the sign flipped from segment 1 | ABNORMAL from the seed (gate above $10^{-3}$) |
+| CR-e | a deadline that falls after 10 iterations | CUT, the state saved |
+
+CR fails if any of the end types named (CONVERGED at a stop, CAPPED across segments, a restart after a relative-reduction stop, a restart after another stop, a restart with no iteration, ABNORMAL, CUT) is not exercised. Its record is kept as the control record (local, `checkpoints/m5_63/s40/controls/`); nothing in it is a number of δ = 0.4, and its toy runs are the only relaxations of the controls.
+
+### S40.6 Reachability of every word at δ = 0.4
+
+Constructions only, no relaxation, at δ = 0.4, spacings 0.3 and 0.25, half-width 12, the five grid planes of (k) (at 0.3: $0, \pm 0.9, \pm 2.1$; at 0.25: $0, \pm 1, \pm 2$), the faces and the face margin of the whole as S.3; the blends of S40.5. Every read below was made at plan time and was the same at both spacings.
+
+| Word Or Reason | Construction | Read | Failing Input, Its Read |
+| --- | --- | --- | --- |
+| PIECE LEFT, I | H10 (2), (6); H10 (7) at $s$ = 2.5 to 9.0 | PIECE LEFT, I | as H10 |
+| SYMMETRIC HELD | H10 (1), the field of H9 ($e_{\mathrm{sym}} = 0$) | SYMMETRIC HELD | as H10 |
+| ASYMMETRIC, NO PIECE | H10 (3), (4), (5) | no label | as H10 |
+| PIECE IN SOME PLANES | K at (0, 0) with I at (0, 3) in the planes nearest $x = 0, \pm 1$; the field of H9 in the planes nearest $\pm 2$ | no label (pieces 1, 1, 1, 0, 0) | the plane $x = 0$ read alone: PIECE LEFT, I |
+| SEVERAL PIECES | three parallel lines (below): J (blend 0.4) at (0, 4), K at (0, 0), K at (0, −4), and the same with the J at (0, −4); also I, K, I at ±3 and ±4 | no label (two pieces in every plane; the whole J on the first two, K on the others) | only the piece nearest the core counted: PIECE LEFT (class K, or J at 0.25 on the first) |
+| WHOLE NOT J | K at (0, 0) with K at (0, 3): whole $-1$; K with J (blend 0.6) at (0, 3): whole I | no label | the whole taken as J unread: PIECE LEFT, K |
+| PIECE CLASSES DIFFER | K with I at (0, 3) in the planes nearest $0, \pm 1$; K with J at (0, 3) in the planes nearest $\pm 2$ | no label (one piece per plane, classes I and J; also WHOLE NOT J) | |
+| WHOLE NOT READ | H10 (7) at $s$ = 9.5 | no label | no face margin: PIECE LEFT, I |
+| UNRESOLVED (RES) | K lines with blends 0.3, 0.4, 0.5 as the twin and K line | $r_c$ 0.159, 0.225, 0.304 at 0.3 and 0.164, 0.240, 0.311 at 0.25: not met, not met, met | RES at $r_c \ge h/2$: met on blend 0.4 |
+| UNRESOLVED (CORE OFF AXIS) | as the twin, K at (0, −0.6) with I at (0, 2.4) | core cluster 0.60 from the axis: RES not read | the rule removed: RES read about the axis, $r_c$ 0.0, not met for the wrong reason |
+| TWIN NOT SYMMETRIC | TW's third input | not a reference; RES and the read for stage X not read | as TW |
+| The end words | CR | as CR | as CR |
+
+**UNCLASSIFIED** (S.16, item 2) has no construction: by the code of `word_T`, five planes with one piece each and one class read PIECE LEFT, with several classes PIECE CLASSES DIFFER, with no piece SYMMETRIC HELD or ASYMMETRIC, NO PIECE, and every other count gives SEVERAL PIECES or PIECE IN SOME PLANES; UNCLASSIFIED is not reachable.
+
+**The three-line construction** (new code). Lines along $x$ at $(0, s)$, $(0, 0)$, $(0, -s)$; the outer two each in its half-plane beyond $z = \pm s/2$ with an image across it (as `two_lines_x`); the middle one in the strip $\lvert z \rvert \le s/2$, its angle that of a line at $u = 1$ with its image at $u = -1$ under the conformal map $u = \exp(\pi (y + i z) / s)$ of the strip onto the half-plane $\mathrm{Re} \ u \gt 0$, so that every angle vanishes on the cell boundaries; each cell blended by its own line. Checked at plan time: K on radius 1.0 about the middle line, and K on radius 6 about all three (I, K, I).
+
+**Not shown reachable.** PIECE LEFT with a class other than I: it needs a core cluster of class 1 or I holding the most K-kind nodes; no construction was made. A row that reads it is reported by the rule of S.7 with this limit beside it.
+
+### S40.7 The read for stage X at δ = 0.4
+
+At each spacing, S.7's read against the reference twin of S40.2: YES if both tilted rows and the reference ended CONVERGED and both tilted ends lie below the reference by more than $10^{-6}$ of its $U$; NO if all three are CONVERGED and they do not; not read otherwise (with the end words), or TWIN NOT SYMMETRIC. What each outcome sends to the next draft of stage X, which this addition does not write:
+
+| Outcome At δ = 0.4 | What The Next Draft Of Stage X Takes |
+| --- | --- |
+| The word PIECE LEFT and YES at both spacings | by X.5 (EQ2, default) the J line of the J/K rows at δ = 0.4 is seeded with the tilt ε = 0.1 and reported as "the J structure relaxed from a seeded tilt"; that draft must show its crossing readers on a core set with an I piece, which no history of W4 holds (X.5) |
+| Any other word, or NO, not read or TWIN NOT SYMMETRIC at a spacing | the untilted symmetric J structure, from the reference twin of each spacing (R-J40-S where it was the reference, stated as such) |
+| RES met at both spacings | the spacings of the crossing at δ = 0.4 from the relaxed $r_c / (\gamma h)$ (X.3), with $r_c$ in spacings stated; the band edges $R_{\mathrm{in}}$, $R_{\mathrm{out}}$ of the reference twin feed the heights of X.6 and the planes of reader (f); R-K40 and R-I40 are the relaxed single lines |
+| RES not met, or not read, at a spacing | the crossing at δ = 0.4 is not drafted at that spacing; a finer one is chosen in that draft from the radii read here |
+
+### S40.8 The code and the records of stage S
+
+**Reused unchanged.** `m5_42_eq42.py` (`Model`); `m5_62_e_run.py` (`udens`, the logger, the stop flag, the power guard); `m5_62_e_reads.py` (`holonomy`); `m5_62_e_seeds.py`; `m5_63_s_seeds.py` (`row_seed`, `line_x`, `two_lines_x`, `k_and_i`, `h9_M`, `h9_turned_M`, `tube_M`: all take δ as an argument); `m5_63_s_reads.py` (`clusters`, `reader_j`, `reader_k`, `read_planes`, `word_T`, `esym`, `reader_l`, `res_met`, `closed_rc`, `Ctx` and the control functions `c_h1`, `c_h5`, `c_h8`, `c_h9`, `c_rc`); `m5_63_s_run.py` (`energy_line`). Every file is in [`../scripts/`](../scripts/).
+
+**How the stage S functions are run at δ = 0.4.** The control functions of `m5_63_s_reads.py` loop over the module tuple `COMBOS` of (δ, spacing) pairs, and reader (k) takes its window from the module table `WINDOW` keyed by δ; `m5_63_s_seeds.py` holds the H10 blends in `BLEND_K` and `BLEND_I`. The new reads script, in its own process only, rebinds `COMBOS` to ((0.4, 0.3), (0.4, 0.25)) and adds the δ = 0.4 entries to `WINDOW` (2.5 to 9.0), `BLEND_K` (0.85) and `BLEND_I` (1.25) before calling them; H8's failing input and H10, whose branches in the stage S code name δ = 0.32 and 0.5, are new functions with the inputs of S40.5. No stage S file is edited, so a stage S process sees its own values.
+
+**New code.**
+
+| File | What It Holds |
+| --- | --- |
+| `m5_63_s40_seeds.py` | the three-line construction; the cube with different cross-sections in the planes of (k) |
+| `m5_63_s40_reads.py` | the δ = 0.4 entries above; RES with CORE OFF AXIS; the reference twin; the reads at a segment's stop and RESTART MOVED; the controls of S40.5 under `--selftest` (the stage S control functions at δ = 0.4, H8's failing input, H10 at δ = 0.4, the window at three radii and its failing input, SY, TW, RW) |
+| `m5_63_s40_run.py` | the rows of S40.2 (`--row NAME --deadline EPOCH`); the segments and the continuation of S40.3 (a copy of `run_row` of `m5_63_s_run.py` with the optimizer's settings, the iteration offset and the restart as arguments); the isometric map of S40.4; CR (`--selftest-cr`, the only mode that accepts the test-only settings); the optional part (`--continue NAME`) |
+| `m5_63_s40_report.py` | the reads, the words, the reference twin, RES, the read for stage X, the prints of S40.4; `m5_63_s40_summary.json`; for the optional part `m5_63_s40_cont_summary.json`; plots `m5_63_s40_*.png` |
+
+**The records of stage S stay reproducible byte for byte.** No stage S script is edited. The new scripts write only under `checkpoints/m5_63/s40/` (local), [`../data/`](../data/) `m5_63_s40_*` and [`../plots/`](../plots/) `m5_63_s40_*`; they open the end fields of stage S read-only (the optional part) and never write under `checkpoints/m5_63/s/`. The commands of S.19 read the same inputs and give the same bytes. The test runs of the new run code are CR's toy chains on δ = 0.2, never a field at δ = 0.4 or an end of stage S.
+
+**Equation-to-code map, at the findings.** As S.18, for the new terms: the continuation, the isometric map, the reference twin, CORE OFF AXIS, RESTART MOVED, the three-line construction.
+
+### S40.9 The machine, the cap and the cut
+
+Each row and the control set is one single-threaded process (thread variables set to 1 before NumPy loads), queued on the launcher of M5.62 under label E, names `S63_2NN_<ROW>` (stage S used `S63_101` to `S63_124`), with `--deadline` the cap below; the queue command has the form of stage S's. Twelve rows at δ = 0.4, $N$ = 81 and 97, the class of record of stage S's rows at δ = 0.32 (492 to 3920 iterations at those $N$), each bounded by 10000 iterations over its segments; the optional part adds seven rows of the same class. **Slots:** four asked; the launcher may lend idle slots inside the shared ceiling of twelve (S.16, item 10). **Queue:** the controls; R-K40-030, R-J40-030, R-J40-030-S, R-K40-025, R-J40-025, R-J40-025-S; T-J40-030-a, -b, T-J40-025-a, -b; R-I40-030, R-I40-025; then the optional part, if its go is given. **Cap:** 12 hours of wall time from the go of this addition, the optional part included (the plan's choice). At the cap the rows not finished are cut from the end of the queue: the optional part first, then R-I40-025 and R-I40-030, the rows T at 0.25, the rows T at 0.3, the rows R at 0.25 (R-J40-025-S first), the rows R at 0.3 (R-J40-030-S first). A cut row reads CUT; a word, a reference, RES or a read that needed it reads no label (cap); a print that needed it is not printed. Sub-agents: one builder, one numbers check on a different model, one adversarial audit in a fresh context with a neutral brief.
+
+### S40.10 Optional part: the seven LOOSE rows of stage S, continued
+
+*A go can include or leave out this part; nothing of it runs without its explicit mention in the go.*
+
+**What runs.** T-J50-0375-b, R-J32-030, R-J32-025, T-J32-030-a, T-J32-030-b, T-J32-025-a, T-J32-025-b, each continued from its stored end of stage S (read-only) by the restarts of S40.3 (segment 1 is stage S's own run; up to three restarts; the iteration count of stage S counted against the cap of 10000; the reads at each stop and RESTART MOVED as S40.3), named `C-<row>`. Their reads use the stage S readers unchanged, with the windows of δ = 0.32 and 0.5; at δ = 0.32 the continued twins are taken as the reference by the test of S40.2, and RES is read again with them and the stored K lines R-K32 (CONVERGED in stage S).
+
+**Not blind.** This part was written with the ends of the seven rows and their prints known (S.11 to S.14): every tilted one reads one I piece in all five planes, the whole J, its end below its twin, and the twins sit on the axis. Under the continuation they are expected to read as they printed. A word they give therefore says less than a word fixed before the run: it says that the stopped ends, continued under a rule chosen after seeing them, reach the gate with the reads they printed, or do not. The rows at δ = 0.4 stay blind: none of them ran before this section was written.
+
+**What could change and what could not.**
+
+| Could Change | Could Not Change |
+| --- | --- |
+| the end words of the seven rows; the words of T-J50-0375-b and of the four rows T at δ = 0.32; the words at (0.5, 0.375), (0.32, 0.3), (0.32, 0.25); the words at δ = 0.5 and δ = 0.32; the reads for stage X at those spacings; the $r_c$ of the twins at δ = 0.32 and so, in principle, RES there | the controls of S.10; the five rows that ended CONVERGED and the four stored rows at δ = 0.5; RES at δ = 0.5; the word at (0.5, 0.5); the scores of S.15, made by the letter of stage S |
+
+**Where the reads go.** The findings S.10 to S.19 stay as written. The reads of this part go in a new section, `THE LOOSE ROWS OF STAGE S, CONTINUED`, each word printed beside the stage S word it would replace, marked not blind, with its own summary JSON; no line above that section is edited.
+
+### S40.11 Registered expectations of the drafter
+
+Marked as the drafter's; no script uses them; scored by the letter of the rows.
+
+| # | Expectation | Confidence | Contradicted By |
+| --- | --- | --- | --- |
+| EX12 | RES is met at both spacings at δ = 0.4 | 80 percent | RES not met or not read at a spacing |
+| EX13 | the word at δ = 0.4 is PIECE LEFT, I | 50 percent | any other word at δ = 0.4 |
+| EX14 | all twelve rows at δ = 0.4 end CONVERGED, none flagged RESTART MOVED | 50 percent | any row LOOSE, ABNORMAL, CAPPED or CUT, or a flag |
+| EX15 | R-J40 is the reference at both spacings, with its $U$ within $10^{-6}$ relative of R-J40-S | 60 percent | R-J40-S or nothing is the reference at a spacing, or $U$ off by more |
+| EX16 | the read for stage X is YES at both spacings | 45 percent | NO, not read or TWIN NOT SYMMETRIC at a spacing |
+| EX17 | (optional part) all seven continued rows end CONVERGED | 50 percent | any of them not CONVERGED |
+
+### S40.12 Faults, blindspot pass, deviations, not computed
+
+**Faults of stage S this addition answers.**
+
+1. Seven of twelve ends stopped above the gate by the optimizer's own test and gave no word: the continuation of S40.3, declared before the run, with a word for every stop.
+2. The six-component step breaks the J symmetry, so the twins were not protected relaxations: the reference twin's test, the symmetric-step twin as its fallback (S40.2, S40.4), CORE OFF AXIS.
+3. The readers were developed on the control constructions at δ = 0.4: stated in S40.5, with what is new to them.
+4. A smoke run relaxed a seed at δ = 0.4: its files exist and were not read; the test runs of the new code are CR's toy chains on δ = 0.2 only.
+5. H10 (7) had no failing input (S.16, item 7): the whole read with no face margin.
+6. H8's failing input ran at δ = 0.32 only: it runs at δ = 0.4.
+7. A failing input that failed in another way (S.16, items 5 and 6): the way seen at plan time is the expected way, and RC's failing input is stated as failing on any checked case.
+8. RES with a twin that is not CONVERGED (S.16, item 11): RES on ends that are CONVERGED or LOOSE, the end words beside, written before the run.
+9. Lent slots beyond the four of S.8 (S.16, item 10): allowed inside the ceiling of twelve.
+10. The reason at a spacing when a size reads no label for its own end word (S.16, item 13): the size's own reason is given; TILT-DEPENDENT only when both sizes give words that differ.
+
+**Blindspot pass.**
+
+| Family | Where It Lives Here | Guard |
+| --- | --- | --- |
+| Unvalidated instrument | the continuation; the isometric step; the reference twin; CORE OFF AXIS; the three-line construction | CR on the real loop; SY and the print of $e_{\mathrm{sym}}$ on R-J40-S; TW; RW with a failing input per word |
+| Artifact read as result | a word set by where the optimizer stopped or where a restart's first step landed; a window set by the plan's blends; energies of ends that did not converge; a twin pushed off its symmetry by the step | the gate decides alone, segment 1's end word printed beside, RESTART MOVED; the window at three core radii; only CONVERGED ends compared; the reference twin's test |
+| A check that cannot fail | SY on the seed shows the map, not the run | the print of $e_{\mathrm{sym}}$ along R-J40-S |
+| Resolution mistaken for accuracy | RES at 0.3, with a margin of 12 to 25 percent on the record's floors | two spacings; the radii read by (l) with its bias; no fallback, stated |
+| A diagnostic outside its regime | the window measured with no ring; a tilted end at δ = 0.4 that keeps a ring; the window's outer edge on an exact equality at 0.3 | the ring clearance printed per piece (S.3 (k)); the equality stated |
+| Controls near their development inputs | every control of S.5 at δ = 0.4 | stated (S40.5); no threshold changed |
+
+**Deviations.** None at the plan; anything forced off it takes the conservative option and is logged here.
+
+**Not computed.** A relaxation at δ = 0.4 at plan time, so the relaxed core radius at δ = 0.4 (interpolated only) and the basis of the gate of S.4 at δ = 0.4 (read on the stored J ends at 0.32 and 0.5 only); a third spacing; the symmetric step on the rows T, the K lines or the I lines; tilts of other forms or sizes; faces other than held; PIECE LEFT with a class other than I; any dynamics; any row of stage X.
