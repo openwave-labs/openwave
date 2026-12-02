@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: staged (2026-12-02), amended once the same day (the last section).** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
+**Status: staged (2026-12-02), amended twice the same day (the two amendment sections); stage S ran under the go of 2026-12-02.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -578,3 +578,11 @@ Test 2: only these words make the first top-gap closure the event before the exi
 **Deviations.** None at the plan (the first draft of rule (ii) of A2 took the pair (scalar, $x$) alone; A2 gives why both pairs).
 
 **Not computed.** Of capstone 5.2: volume 2, the sources archive, and volume 1 beyond Sec. I.0c paragraphs 1 to 3 and Table 6; none of its numbers was recomputed. A pin that couples to the gaps, or a stiffer pin; a size gate on lower-gap cores; the four histories of A2 beyond the end state of (1).
+
+## PLAN AMENDMENT 2 (2026-12-02; written during the run of stage S, not blind to one row)
+
+Control C6 of § 7 takes "the end of H48 and its state stopped after 200 iterations". H48 ended CONVERGED at the vacuum with B = 0 and an energy of $10^{-13}$, where the energy clause of the repeat test compares two energies near zero; C6 was not met at its first try, and by § 7 no SETTLED word could be given in the run. The purpose of the control (§ 5: a settled end passes the repeat test, a state that still creeps down fails it) does not depend on which hard row supplies the end.
+
+**The rule.** C6 is run on the first hard row, in the order H72, H96, whose end reads B = 1: "the end" and "its state stopped after 200 iterations" as written, every threshold of § 5 and of C6 unchanged, three tries as in § 7. If neither row ends with B = 1, or the control is not met on that row, C6 stays not met and no SETTLED word is given. The first try on H48 stays in the record as a deviation of the run.
+
+**What was known when this was written** (22:20 UTC): the end of H48 and its reads; the reads of the other 17 rows up to that time, none of which had ended (H72 and H96 read B = 1 at iterations 1110 and 470). **What was not known:** the end of any other row, and whether any row ends in the band where SETTLED applies. The amendment can restore a word (SETTLED, and through it HELD); it cannot change a LOST word, which does not use the end word (§ 5, test 3). It was not audited when written; the audit of the record of stage S covers it.
