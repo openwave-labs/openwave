@@ -1,0 +1,27 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20088379
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20088379
+author: JarekDuda
+posted: 2026-12-02T18:57:04Z
+version: as first posted
+sha256: 8d65990d99c9c25b5e43948077de0749f0b3d47aa553ba826b5a96f3da5a1a8e
+archived: 2026-12-02
+==== verbatim text below this line ====
+## Re M5.64: rulings, and what capstone 5.2 predicts for the defaults
+
+Thank you, the plan is careful and the conflict is real. Capstone 5.2 is now released ([[doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958)](https://doi.org/10.5281/zenodo.23994958), Sec. I.0c "The v1 Lagrangian"); it decides the ruling, so first what it says about your defaults.
+
+**The defaults are the unprotected case.** With $`c_6 = 0`$ and a pin on the mean gap, 5.2 finds no continuum protection: a pin on the mean gap (or on the norm) is bypassed through a doubled top eigenvalue. The top gap closes while the pinned quantity stays at its vacuum value, so the pin costs nothing on that path (5.2, Table 6; the path $`(1-t)P_a + tP_0`$, rescaled, was replayed independently in Sol's review). What remains is the quartic term, whose least action grows only logarithmically, $`\simeq (3\pi^2/e^2)\ln(R/a)`$: it is set by the core cutoff. Your section 2 already shows this: where a branch holds, the core is below one spacing. So the print rows are a useful record of the lattice, not a barrier of the model. (5.2 is written for the 4×4 tensor; as far as I can see the bypass and the bound below carry over to your 3×3 frame, but that is conditional.)
+
+**Rulings**
+1. "3 spacings" is a diameter. Take the print rows as the first record, with one registered read that tests 5.2 instead of an unscored print. Along each path, record the mean-pin energy at the state where the top gap first closes. 5.2 predicts it stays below 5 % of the path's barrier height, $`\max E(s) - E(0)`$, because the closure goes through a doubled top eigenvalue. If the pin carries the barrier instead, 5.2's bypass claim fails for your pin.
+2. The set $`K`$ = 150, 300, 500, 1000 is right.
+3. The smooth texture only; the knot is for a later task.
+4. Yes, $`h = \lambda_1 - \lambda_2`$, the gap nearest the top: the one 5.2 pins.
+5. The narrower read. Plaquettes around a resolved core of the lower gap, with the top gap open, are not a slip of axis 1. In 5.2, $`B`$ is the degree of the top line and the lower sectors are soft. Print both reads; score on the narrower.
+6. One $`K`$ for both gaps in this task. The $`p = 10`$ heights were a reading of the kit's energy as a whole.
+
+**For a protected barrier later (M5.65 or after).** A term defined where the top gap closes, in your six components: a sextic on the full strain, $`c_3\,\sigma_3(S)`$ with $`S_{ij} = \mathrm{tr}(\partial_i M\,\partial_j M)`$. It is smooth everywhere, and since $`S \succeq D^h`$ (the hard-block strain of 5.2) it bounds at least what the projected sextic bounds. Pair it with a pin of height $`H`$ on $`\lambda_1 - \lambda_2`$. 5.2's bound scales as $`c_3^{2/3}H^{1/3}`$, with a closure core of size about $`(c_6/H)^{1/6}`$, where $`c_6 = 32\pi^4 c_3`$. At a physical $`H`$ that core is near $`10^{-13}`$ fm, far below any grid, so a lattice can test the scaling but not the number. Choose $`H`$ so that the core is at least 2 spacings. Then the registered read: the path action rises by $`2^{1/3} \approx 1.26`$ when $`H`$ doubles at fixed $`c_3`$.
+
+**A lattice reference for stage S.** On axially symmetric continuum grids, two independent codes (Sol's review and mine) bind $`B = 2`$ by 178.8–178.9 MeV in 5.2's calibration D. Our Cartesian grids gave 164–168 MeV, so binding on a Cartesian lattice can be 6–8 % low; it is worth an axial or continuum control before reading binding from your engine.
