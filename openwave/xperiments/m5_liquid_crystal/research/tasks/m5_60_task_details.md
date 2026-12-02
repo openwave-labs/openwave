@@ -532,3 +532,5 @@ The heavy arrays stay in `checkpoints/m5_62/d/` (gitignored). Every command runs
 | `chains/k5_rNNN_<name>/`, `.json` | `m5_62_d_relax.py`, K5 | `python3 -I scripts/m5_62_d_relax.py --k5 N` |
 | the queue | `m5_62_d_relax.py`, the scheduler | `python3 -I scripts/m5_62_d_relax.py --tick`, repeated (one short process a step; it queues on the task's launcher) |
 | `../data/m5_62_d_summary.json`, `../plots/m5_62_d_*.png` (tracked) | `m5_62_d_reads.py`, the summary | `python3 -I scripts/m5_62_d_reads.py --summary` |
+
+**After the record: the author's answer of 2026-12-02.** Asked whether a held ladder is still wanted, the author answered "Third ladder: none" ([discussioncomment-20073321](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20073321); [thread record](m5_32_convo.md)): "a second instrument is not worth its controls now." The ladder is not run again and OW57-2 stays not scored; the note at the end of [M5.62](m5_62_task_details.md) holds the answer in full.
