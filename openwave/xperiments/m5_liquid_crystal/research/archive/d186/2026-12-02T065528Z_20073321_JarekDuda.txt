@@ -1,0 +1,25 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20073321
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20073321
+author: JarekDuda
+posted: 2026-12-02T06:55:28Z
+version: as first posted
+sha256: 4fccb75b68d25b36b0f191d9f865ad3e14efc8796d826bbec5853fdc6e324bf2
+archived: 2026-12-02
+==== verbatim text below this line ====
+Thank you. The defaults are fine on all four questions, with one addition to 3 and one correction to the plan of M5.64.
+
+1. Core gate: your default, the contracted radius of at least one spacing, both radii printed. My "two spacings" meant the diameter.
+
+2. Third ladder: none. We agree with your reading of part D, that one moment of the pair does not fix the separation and the orientation together; a second instrument is not worth its controls now.
+
+3. The floor: do not test it. Record h_min and the action of each path, as you propose, and if it is cheap also the size of the region where the gap is closed (its radius or area at the moment of closure). Since 1 Dec the capstone sharpened what "the protecting gap" means: it is the gap between the two TOP eigenvalues of the hard block. A pin on the norm alone is bypassed through a double top eigenvalue (Sol, tasks 41–42). So h should be that top-pair gap. The size of the closure region matters because a sextic term would make a point-like closure cost about c6/a² (Sol, task 45, being checked), so that number would let the floor be evaluated later without rerunning.
+
+4. Order: M5.64 first.
+
+One correction for the plan of M5.64. The decay action is the least action over all paths, so the action of any one path is an UPPER bound on it (a lower bound on the rate), not a lower bound. A lower bound needs an inequality over all paths (as Neon's floor or a shell bound). Please state it that way with each number.
+
+On the box print. As a print, the piece-to-core distance growing with the box (4.2, 5.0, 6.3 in half-boxes 9, 12, 18) reads like a pair pushed apart until the faces stop it, not a bound pair; we do not ask for more on it now.
+
+Jarek

@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub.** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go.
+**Status: staged (2026-12-02).** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -53,7 +53,395 @@ The author announced capstone 5.1 ([discussioncomment-20063697](https://github.c
 | The events in a 3×3 real frame | "a gap closes on codimension-2 sheets. So a B-changing history sweeps a degeneracy worldsheet, with action = tension × area"; in the 4×4 real tensor B changes instead through four point events | the report of each path: "where the protecting gap first closes, and the area and duration of that sheet". A reader of the set where a gap is closed along a path (its extent in space at each image, its extent along the path), with its own controls; the earlier post asked for the first point where axis 1 becomes undefined, and the two are reported together |
 | Soft gaps | "With soft gaps the static infimum of the B = 1 sector is zero, so any protection must come from hard gaps or a protection term." The capstone adds that with the gaps soft the tension of the sheet is zero | as in the post of 05:35 UTC: the plan names the hard-gap branch or the protection term the barrier is measured from |
 | A floor to test | every history obeys $S_E \ge \frac{\sqrt{2}}{n+1} h_{\min}^{n+1} \sqrt{\lambda_6} \ v_h \lvert \Delta B \rvert$ if the action holds a smooth sextic $\lambda_6 h^{2n} B_\mu B^\mu$ and a stiffness $\frac{1}{2} v_h^2 (\partial h)^2$ of the gap $h$; "If your action has those terms, h_min of the relaxed knot and the measured path action test it." | the form of the ask above holds the sextic only as an option, $c_6 (B^0)^2$, with no factor of the gap, and its gradient term is $c_2 \lVert \partial M \rVert^2$, not a stiffness of the gap alone: the action of M5.42 has neither term. A plan either adds both terms as the author defines them (then $n$, the normalization of $h$ and the map from $c_2$ to $v_h$ are questions to the author) or states that the floor is not tested |
-| What the number means | "A classical unwinding alone is not a decay"; "Your barrier numbers are therefore lower bounds on the decay action, not its value." | a limit every record of this task states: the action of a path is a lower bound on a decay action, with a lepton part not computed |
+| What the number means | "A classical unwinding alone is not a decay"; "Your barrier numbers are therefore lower bounds on the decay action, not its value." | a limit every record of this task states: the action of a path is a lower bound on a decay action, with a lepton part not computed (the direction of the bound is corrected by the author's answer of 2026-12-02, in the section below: an upper bound on the least action over paths) |
 | No Gauss law for B | "This is a consistency point, not a request to compute anything." | nothing |
 
 The capstone section sorts two readings of which frame carries B and calls the 3×3 reading, the one this task computes in, "a weak branch" kept "until its orientations are relaxed"; that is the author's reading of other data and changes no item of the ask.
+
+## The author's answer of 2026-12-02: the floor is not tested, the gap is the top pair, a path's action is an upper bound
+
+The author answered the results post that closes M5.62 on 2026-12-02 at 06:55 UTC ([discussioncomment-20073321](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20073321); [thread record](m5_32_convo.md)) and took its four defaults, "with one addition to 3 and one correction to the plan of M5.64." Nothing of it was checked on OpenWave when this section was written (evidence, not resolution).
+
+| Point | The Author's Words | What It Changes In A Plan |
+| --- | --- | --- |
+| The floor | "do not test it. Record h_min and the action of each path, as you propose" | the plan adds neither the sextic term nor the stiffness of the gap; it reports $h_{\min}$ and the action of each path, and states that the floor is not tested |
+| Which gap $h$ is | the protecting gap "is the gap between the two TOP eigenvalues of the hard block. A pin on the norm alone is bypassed through a double top eigenvalue"; "So h should be that top-pair gap." | in the ordered spectrum of the form above the top pair is $\lambda_1$ and $\lambda_2$, so $h$ reads as $\lambda_1 - \lambda_2 = s_{12} e^b$, the gap whose closing leaves axis 1 undefined. "The hard block" is defined neither in the form of the ask nor in the section of capstone 5.1 that was read, and the author cites work of their side later than that release, not read: the reading of $h$ on the 3×3 real frame and its normalization (by $s_{12}$ or not) are the plan's, put to the author as a default |
+| The closure region | "if it is cheap also the size of the region where the gap is closed (its radius or area at the moment of closure)"; a sextic term "would make a point-like closure cost about c6/a²", a statement "being checked" on their side; "so that number would let the floor be evaluated later without rerunning" | joins the reader the post of 2026-12-01 20:34 UTC asked for (where the gap first closes, the area and duration of the sheet). On a lattice "closed" needs a threshold on $h$ and the region a measure in spacings: both are set in the plan with a control. The length $a$ of the estimate is not defined in the post |
+| The direction of the bound | "The decay action is the least action over all paths, so the action of any one path is an UPPER bound on it (a lower bound on the rate), not a lower bound. A lower bound needs an inequality over all paths"; "Please state it that way with each number." | corrects the row "What the number means" of the section above, and the sentence of our post of 2026-12-01 21:32 UTC that followed it. Every record of this task states the action of a path as an upper bound on the least action over paths; a path the string method has converged is a minimum-energy path, which need not be a least-action path, and stays an upper bound. The other limit of the earlier post (a classical unwinding without a lepton "is not a decay") is stated apart, and no number of this task is called a bound on a physical rate |
+| The order | "Order: M5.64 first." | this task is planned before [M5.65](m5_65_task_details.md) |
+
+## TASK PLANNING (2026-12-02; staged: the words are frozen before any run)
+
+### 1. Scope, what the plan-time reads changed, limits, done, gating
+
+**Scope.** The ask of the stub, in the form the author gave it on 2026-11-30 and amended on 2026-12-01 and 2026-12-02 (the sections above): relax a B = 1 texture of the real frame in a potential written in the eigenvalue gaps, find the branch a barrier can be measured from, and compute the action of a path from that branch to the unwound state, recording $E(s)$, the minima of both gaps, $h_{\min}$ with $h$ the top-pair gap, where and when axis 1 first becomes undefined, whether a $Q_8$ plaquette or an ambiguous link appears before that, and the size, area and duration of the set where the gap is closed. The task runs in two stages, both frozen here: a static stage S (§ 5) and a path stage P (§ 6), whose rows follow from stage S's words by rules fixed now. The go names the stages it covers (S alone, or S and P); no rule needs a human decision between the stages. Every action this task reports carries one of two sentences. On a reported row, the sentence the author asked for: **the action of one path is an upper bound on the least action over paths (the decay action), up to the quadrature difference printed beside it**; not its value and not a lower bound. On a print row: **the action of one path of the lattice functional, an upper bound on that functional's least action over paths; with cores below the gate it is not a bound of either sign on the model's least action** (the author: a core "costs nothing unless the lattice resolves it").
+
+**What the resolution rule leaves of the ask (§ 4).** At the K where the B = 1 branch is expected to hold in the box of the rows (K of about 300 and above, fact 7), the core of a closing top gap has a half-gap radius of about 0.09 or less (fact 8), and a core of three spacings across needs a grid of at least 197 nodes per axis on half-width 6. No grid of this plan (at most 144 per axis) reaches it, so **by design no path row of this plan can report a barrier of the model**. Stage S reads what can be read on these grids: the three-dimensional threshold of the branch in the cube, how B is lost on these grids, and the transverse size of the cores that form. **What a static loss can say here:** every top-gap closure of stage S is below the gate by design (design ratios of at most 1.10), so a loss through a closing gap reads LOST, UNRESOLVED CLOSURE (§ 5); the loss words tell whether, on this lattice, the frame turned with the top gap open before a top gap closed under half its vacuum value, or the reverse. That is a property of the lattice rows, not a statement of how a resolved texture unwinds. Stage P runs at most two PRINT rows on the branch, whose every number is marked a print from a core below the gate; the rule for reported rows stays frozen for a later amendment with finer grids. Question Q1 puts the conflict to the author.
+
+**What the plan-time reads changed.** Probes on analytic fields, one-dimensional radial solves (in infinite space and in balls), a one-dimensional line-core solve, a two-dimensional toy and a stencil control; no field of the plan was relaxed on a three-dimensional grid and no path between field states was searched. Numbers so obtained are marked "at plan time".
+
+| # | Fact | Checked By | Rule It Gives |
+| --- | --- | --- | --- |
+| 1 | **The two continuum references are reproduced.** The hard radial B = 1 solution: $E$ = 1457.674 with $E_2$ = 728.83 and $E_4$ = 728.85, winding rms radius 2.6089 (the author: 1457.67, $E_2 = E_4$ = 728.84, 2.609). The floor 909.58 follows from two identities of the frame (§ 2, equation (3)), checked on 200 random frames to $3 \times 10^{-15}$: $4 \sqrt{c_2 c_4} \cdot 3 \lvert g_{12} g_{13} g_{23} \rvert \cdot 16 \pi^2$ = 909.5827 | one-dimensional solve on a mapped grid (800, 1600, 3200 cells: 1457.679, 1457.675, 1457.674); the identities on random frames | both are controls of the plan (R1, R2); the floor holds only where the spectrum is frozen, so "below 909.58" is a read of the hard rows alone |
+| 2 | **On the hedgehog ansatz the functional is the standard radial quartic sigma model** with $\alpha = \frac{8}{3} c_2 S_I$ = 4.0533 and $\beta = \frac{32}{3} c_4 S_J$ = 24.644 (equation (4)); the angular means were fitted as cosine series in $f$ with residual $3 \times 10^{-14}$ | the angular quadrature against closed forms | the radial references are exact for the ansatz; capstone 5.1 reports a prolate state below the radial value (1444.74), so 1457.67 is not a three-dimensional minimum and no control asks a relaxed state to reach it |
+| 3 | **The box of the kit compresses the texture.** The radial solution held in a ball of radius 6 has $E$ = 1548.34 (rms 2.113); in balls of radius 7.5, 9, 12 and $6 \sqrt 3$ (the cube's corner): 1509.49, 1489.64, 1472.04, 1479.20 | the same solve with $f(R) = 0$ | the cube of half-width 6 lies between the inscribed and the circumscribed ball; the hard rows print $E$ beside these and beside the author's lattice value at half-width 6 (1466.2, capstone 5.1, their stencil) |
+| 4 | **Placed on the lattice of the plan, the ball solution converges to its continuum value.** The profile $f(r)$ of the ball of radius 6 (3200 cells) is interpolated linearly in $r$ at each node's distance from the box centre, $f = 0$ beyond 6, and $M = R(q) \Lambda R(q)^{\mathsf T}$ is built at the node; the action of M5.42 (mirror-averaged nearest bonds, $L_1 = c_2 = 1$, $\kappa = c_4 = 4$, $v = 0$) reads 1565.372, 1558.855, 1554.758, 1551.269 at $N$ = 48, 72, 96, 144 against 1548.342 (relative 1.10, 0.68, 0.41, 0.19 percent; the first two rechecked at plan time; another placement of the profile moves them by about $10^{-4}$ relative) | the kernel of `m5_42_eq42.py` on the analytic field | control R3; the engine's normalization is the author's: $E_2 = c_2 \int \lVert \partial M \rVert^2$ and $E_4 = c_4 \int \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2$, Frobenius norms, no factor one half |
+| 5 | **The quartic term is not new code.** The action of M5.42 already carries $\kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2$ on one-sided differences between neighbors (the stub's row "Stencil" calls it new code). New code: the gap potential $W$, the hard branch's chain rule, the readers, the path engine | reading of `m5_42_eq42.kernel` | § 2 |
+| 6 | **A checkerboard of one matrix costs nothing in any quartic stencil.** With $M = M_0 + \epsilon (-1)^{i+j+k} A$ every difference at a node is the same matrix, so every commutator vanishes on nearest bonds as on centred differences (plan time: $U_4$ = 0 exactly in both; $U_2$ = 16.96 on nearest bonds, 0 centred). A checkerboard of two matrices on two axes, $M_0 + \epsilon [(-1)^i A + (-1)^j B]$, reads $U_4$ = 4.356 on nearest bonds and 0 centred | the M5.42 kernel and a centred stencil on a grid of 17 | the stencil control (C4) uses the two-matrix field for the quartic term and the one-matrix field for the quadratic term |
+| 7 | **On the ansatz, a B = 1 branch with soft gaps exists only at large K, and the box raises the threshold.** One K for both gaps, $w = 10$, continued downward from a kept branch and checked from the hard seed: in infinite space kept at K = 220 and lost at 210; in a ball of radius 6 (inscribed in the cube) kept at 350 ($h_{\min}$ = 0.527, rms 1.898) and lost at 325; in a ball of radius $6 \sqrt 3$ = 10.39 (circumscribed) kept at 250 ($h_{\min}$ = 0.527, rms 2.142) and lost at 240. Two cell counts (300 and 600) agree to $2 \times 10^{-5}$ in infinite space | one-dimensional solve of the ansatz with radial eigenvalues (equation (4) with the spectrum free) | the threshold of the cube is expected between about 245 and 340; the rows take K = 150 (below both balls), 300 (inside the band), 500 and 1000 (above both). A design reference of an ansatz, not a control and not the scored object; the expectations of § 9 are not blind to it |
+| 8 | **The core of a closing top gap is set by the quartic term**, not by $\sqrt{c_2 / K}$: the half-gap radius $r_{1/2}$ of a straight K line (its closing pair $\lambda_1 = \lambda_2$) is 0.333, 0.184, 0.122, 0.110, 0.0923, 0.0812, 0.0682 at K = 2, 20, 100, 150, 300, 500, 1000; without the quartic term 0.0247, 0.0143, 0.0078 at K = 100, 300, 1000. At large K it falls as $K^{-1/4}$ | one-dimensional line-core solve (equation (5)), three seeds per K agreeing to the printed digits | the design table of § 4 |
+| 9 | **The readers of B work on the frames of M** (no lift variable): on the kit's seed the Hopf charge of axis 1 reads 0.98977, 0.99549, 0.99748, 0.99753 at $N$ = 48, 72, 96, 97 (error falling as $h^2$); the texture of charge 2 reads 1.944, 1.975, 1.986, 1.986; a pair +1, −1 reads 0.000; the reversed texture −0.990, −0.995, −0.997, −0.998; the degree of the lift is an exact integer, the same for two points of $S^3$ | the readers of § 3 on analytic textures | the integer tolerance (§ 3) |
+| 10 | **An under-resolved smooth texture shows plaquettes with every gap open.** The kit's profile with a compact radius of 1.4 at $N$ = 48 (5.5 spacings) and of 0.8 at $N$ = 96 (6.3 spacings): 48 non-identity plaquettes, least link margin 0.045 and 0.024. At 1.0 ($N$ = 96) the read is 0.961 with least margin 0.182 (0.962 and 0.135 at $N$ = 97) | the same readers | an ambiguous link or a non-identity plaquette before axis 1 is undefined is the slip signal, whether a line slipped or the texture outran the grid (§ 3 (d)) |
+| 11 | **A gap closed between nodes is seen by the plaquettes, not by the nodes.** On synthetic K rings the plaquettes that turn $e_1$ by π lie on the ring (mean radius 1.988, 0.992, 0.476 for rings of radius 2, 1, 0.5); a ring 0.06 off a node plane leaves a least node gap of 0.052 | the same readers on fields built from formulas | top-gap closure is read on plaquettes and on nodes, both (§ 3 (e)) |
+| 12 | **The action of a minimum-energy path can far exceed the least action.** On the toy of control P1 with 24 images the string recovers the path through the lower saddle and its action (0.158912 against 0.158944 in closed form); the least action, along the other axis, is 0.101965: a lowering from a straight path toward that axis finds 0.102673, a lowering started as the rows start it, from the string with a seeded perturbation, stays near the string (0.158949) | the toy (§ 7, P1) | the path stage runs both methods and reports both, each as an upper bound; § 6 (c) states what a lowering from the string can miss |
+| 13 | **The size of a closed set must be read across it, not by its volume.** The radius of the largest ball inscribed in the half-gap set (§ 3 (g)) reads synthetic closures built from the profile of fact 8: lines and rings of radius 0.3 to 2 with a true half-gap radius of 1.5 spacings read 1.29 to 1.42 spacings, of 1.0 read 0.78 to 0.94, of 2.0 read 1.78 to 1.91, the same for a ring of radius 0.3 and for a line across the box; point cores read lower (1.12 to 1.15 at 1.5, 1.66 to 1.68 at 2.0), at $N$ = 96, 97 and 144 | control C8 | the gate of § 4 is read on the transverse radius; an equivalent-volume radius grows with a line's length and was dropped |
+
+**Limits (what the run can and cannot say).** (1) One action, the author's form with the plan's choices of § 2; one seed, the smooth texture (question Q3); one box of half-width 6 with held faces; no line knot. (2) The ansatz of fact 7 sets the K of the rows; the run may find the three-dimensional threshold elsewhere, and K below 150 or above 1000 is not run. (3) **No barrier of the model is reported by this plan:** at every K expected to hold the branch in the box, the design ratio of § 4 is at most 1.10 on the plan's grids, below the 1.5 of the gate; the print rows give lattice numbers from cores below the gate, never called a barrier. (4) Every action is the action of one path: on a reported row an upper bound on the least action over paths, on a print row an upper bound on the lattice functional's least action only (the two sentences above); never a lower bound, never a rate; the quadrature difference of § 6 (a), whose sign is not known, is printed beside each. (5) A classical unwinding without a lepton "is not a decay" (the author, 2026-12-01); no number here is a bound on a physical rate. (6) The floor of capstone 5.1 is not tested (the author, 2026-12-02); $h_{\min}$ and the actions are recorded for a later test. (7) Lattice units only; no number in GeV fm (the units map is the author's). (8) The minimum-energy path depends on the initial path; one initial path is run (§ 6).
+
+**Definition of done.** The controls of § 7 met on the task's script before the rows they guard, or recorded as not met with their costs applied; every row of the stages the go covers run to an end word or recorded CUT; every row's word given or withheld by its rule; the record of § 6 (e) for every path row that ran; findings that embed the energy along each path, the gap minima along it and the closure set at the first closure image; a numbers check on a different model and an adversarial audit in a fresh context with a neutral brief; `check-docs --changed` clean.
+
+**Gating.** The audit of this plan, folded; the plan posted to the author with the questions of § 10, then their answer or the user's ruling to run on the defaults; the user's go, naming the stages it covers. A dated amendment folds any answer that changes a rule, before the go.
+
+### 2. The action, the variables and the branches
+
+**The energy.** The field is a real symmetric 3 × 3 matrix $M$ on an $N^3$ grid of half-width 6, spacing $h = 12 / (N - 1)$, the outer shell held at the vacuum $\Lambda = \mathrm{diag}(1, 0.4, 0)$ (the kit's constant boundary). Eigenvalues $\lambda_1 \ge \lambda_2 \ge \lambda_3$, gaps $g_{12} = \lambda_1 - \lambda_2$, $g_{23} = \lambda_2 - \lambda_3$, vacuum gaps $s_{12} = 0.6$, $s_{23} = 0.4$. On the mirror-averaged nearest-bond stencil of [M5.42](m5_42_task_details.md) (`m5_42_eq42.kernel`, with $L_1 = c_2 = 1$, $\kappa = c_4 = 4$, $v = 0$):
+
+```math
+E = h^3 \sum_n \Big[ c_2 \sum_i \lVert \partial_i M \rVert^2 + c_4 \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + W(M_n) \Big] \qquad (1)
+```
+
+```math
+W(M) = K \Big[ \big( 1 - (g_{12} / s_{12})^2 \big)^2 + \big( 1 - (g_{23} / s_{23})^2 \big)^2 \Big] + w \Big( \frac{1}{3} \mathrm{tr} \ M - \frac{1.4}{3} \Big)^2 , \qquad w = 10 \qquad (2)
+```
+
+The gradient of $W$ is $\sum_k (\partial W / \partial \lambda_k) \ v_k v_k^{\mathsf T}$ with $v_k$ the unit eigenvectors (a 3 × 3 symmetric eigen-solve per node, new code). The $g_{12}$ term depends on $g_{12}^2$ and is smooth where $\lambda_1 = \lambda_2$; the $g_{23}$ term has a kink there (through $\lambda_2$), whose jump vanishes as $g_{23} \to s_{23}$. Where two eigenvalues agree to $10^{-10}$ the pair's two terms are replaced by their mean times the projector on the pair's plane (the mean of the one-sided gradients).
+
+**The time part** is the one of [M5.47](m5_47_task_details.md) § 1, coded in [`m5_47_evolve.py`](../scripts/m5_47_evolve.py), with $L_1 \to c_2$ and $\kappa \to c_4$, on the same stencil weights $w_n$, $w_d$:
+
+```math
+T(\dot M) = h^3 \sum_n \Big[ c_2 \, w_n \lVert \dot M \rVert^2 + c_4 \sum_{i, s} w_d \lVert [\dot M, \partial_i^s M] \rVert^2 \Big]
+```
+
+It gives configuration space the field-dependent metric $\mathrm{d}\ell^2 = 2 T(\mathrm{d}M)$; along a path $M(s)$, $M_{\mathrm{eff}}(s) = 2 T(\partial_s M)$, so that $\frac{1}{2} M_{\mathrm{eff}} \dot s^2$ is the kinetic energy (§ 6). The potential carries no rate.
+
+**The variables, and the differences from the kit and from the author's words (all the plan's choices).**
+
+| Item | The Kit Or The Author | This Plan | Reason |
+| --- | --- | --- | --- |
+| Soft rows | a unit quaternion $q$ and the spectrum as $(\lambda_3, a, b)$ with gaps $s e^{a}$, $s e^{b}$ | the six components of $M$ (the engine of M5.42) | in log gaps a gap can never close; in components eigenvalues cross freely and no lift exists to break |
+| Regulator | $c_q \lVert \partial q \rVert^2$ on the lift | none | there is no lift variable; a frame that jumps by a $D_2$ element between nodes costs nothing in $M$, and the readers of § 3 report it |
+| Hard rows | `--hard 1`: spectrum frozen, $q$ the variable | spectrum frozen at $\Lambda$, a unit quaternion per node, $M = R(q) \Lambda R(q)^{\mathsf T}$, the gradient by the chain rule from equation (1) (new code) | the frozen branch, as the author's |
+| Mean pin | $w = 10$ on the mean eigenvalue | kept, $w = 10$ | it fixes the one direction of the spectrum $W$ leaves free; it does not protect a gap (the author's sentence on a pin on the norm concerns the hard block, not this term) |
+| One K | one K for both gaps, as the kit's energy reads | one K for both gaps | the kit's energy has one K; the author's form says W's heights "scale as s^p with p = 10 as tested", which read per gap would give the top gap a K $(0.6 / 0.4)^{10} \approx 57.7$ times the lower gap's. The plan takes the kit's reading and puts the other to the author (question Q6) |
+| Stencil | E4 on same-sign bond pairs | the mirror average of M5.42: all four sign pairs, weight one quarter | the engine of record; both are nearest-bond, both read the two-matrix checkerboard (fact 6) |
+| The sextic $c_6 (B^0)^2$ | optional; $B^0$ from the lift | not carried, $c_6 = 0$ | $B^0$ needs a lift that does not exist across a closure, and the author dropped the floor test (2026-12-02) |
+| The holonomy | the author: "Track the Q₈ plaquette holonomy at every step" | on the static rows every 10 iterations and at every stop; on the paths at every image of every read (every 10 iterations of a method, every image of each final path and of each refinement) | a read costs about one evaluation of the energy, so a read at every iteration would double the static rows; what a read every 10 iterations can miss: a plaquette that appears and vanishes between two reads, and the order of two first signals within one interval, which then reads ORDER NOT READ (never a wrong order) |
+
+**The gap $h$.** The protecting gap is "the gap between the two TOP eigenvalues of the hard block" (2026-12-02); on the 3 × 3 frame the plan reads $h = g_{12} = \lambda_1 - \lambda_2$, the gap whose closing leaves axis 1 undefined, printed in lattice units and over $s_{12}$ (question Q4).
+
+**The floor and its derivation (the reference R2).** With $\partial_i R = R \ \Omega_i$ and body currents $\omega_i$, for $M = R \Lambda R^{\mathsf T}$:
+
+```math
+\lVert \partial_i M \rVert^2 = 2 \sum_a I_a \omega_{ia}^2 , \qquad \lVert [\partial_i M, \partial_j M] \rVert^2 = 2 \sum_c J_c \big( (\omega_i \times \omega_j)_c \big)^2 , \qquad I_a = (\lambda_b - \lambda_c)^2 , \quad J_c = \prod_{d \ne c} (\lambda_d - \lambda_c)^2
+```
+
+with $(a, b, c)$ a permutation. Pairing $I_c$ with $J_c$ and using $\lvert C_c \rvert \lvert C_a \times C_b \rvert \ge \lvert \det \Omega \rvert$ on the columns of $\Omega$, with $\sqrt{I_c J_c} = \lvert g_{12} g_{13} g_{23} \rvert$ for every $c$ and $\int \lvert \det \Omega \rvert \ge 16 \pi^2 \lvert B \rvert$:
+
+```math
+E_2 + E_4 \ge 12 \sqrt{c_2 c_4} \ \lvert g_{12} g_{13} g_{23} \rvert \ 16 \pi^2 \lvert B \rvert = 909.58 \lvert B \rvert \qquad (3)
+```
+
+It holds where the spectrum is frozen. With soft gaps the product of the gaps enters under the integral and the bound falls with them, so "a relaxed lattice energy below the floor means B was lost" is a read of the hard rows only.
+
+**The radial references (R1 and the design references).** On $q = (\cos f, \sin f \ \hat x)$ with radial eigenvalues, the angular means give
+
+```math
+E = 4 \pi \int_0^R r^2 \mathrm{d}r \Big[ c_2 \Big( \tfrac{8}{3} S_I \big( f'^2 + \tfrac{2 \sin^2 f}{r^2} \big) + \sum_a \lambda_a'^2 \Big) + c_4 \Big( \tfrac{32}{3} S_J \big( \tfrac{2 \sin^2 f f'^2}{r^2} + \tfrac{\sin^4 f}{r^4} \big) + \tfrac{16}{3} S_H \tfrac{\sin^2 f}{r^2} \Big) + W \Big] \qquad (4)
+```
+
+with $S_I = \sum g^2$, $S_J = \sum_c J_c$, $S_H = \sum_{a \lt b} (\lambda_a' - \lambda_b')^2 (\lambda_a - \lambda_b)^2$ (checked against the angular quadrature to $10^{-14}$), $f(0) = \pi$, and at $r = R$ (infinite, or the ball's radius) $f = 0$ and the vacuum spectrum. The hard case is equation (4) at the vacuum spectrum; the soft ansatz of fact 7 has $f$, $\lambda_3$, $g_{23}$, $g_{12}$ free. The line core of fact 8, per unit length of a straight K line with $\lambda_2$, $\lambda_3$ held and $\lambda_1 = \lambda_2 + g$:
+
+```math
+\frac{E}{\ell} = 2 \pi \int_0^R r \, \mathrm{d}r \Big[ c_2 \Big( g'^2 + \frac{g^2}{2 r^2} \Big) + c_4 \frac{(g g')^2}{2 r^2} + K \big( 1 - (g / s_{12})^2 \big)^2 + \frac{w}{9} (g - s_{12})^2 \Big] , \qquad g(0) = 0 \qquad (5)
+```
+
+### 3. The readers
+
+All readers are new code in one script (§ 11), built on frames from $M$: at each node the eigenvectors in descending eigenvalue are the columns $(e_1, e_2, e_3)$, the third flipped if the determinant is negative; they give a rotation and a unit quaternion defined up to $Q_8$. **The convention:** a half turn about $e_1$, $e_2$, $e_3$ is class I, J, K, and the quaternion components $x$, $y$, $z$ of a link or plaquette element are turns about $e_1$, $e_2$, $e_3$. The readers of [`m5_62_e_reads.py`](../scripts/m5_62_e_reads.py) (`quat`, `qmul`) are a start, but its `class_of` assumes columns in ascending eigenvalue, where $x$ is a turn about $e_3$; reused unchanged on these frames it would swap I and K, and control C3 (straight lines of each class) catches that swap. The earlier Hopf code of this model, [`m5_11_p2_hopfion.py`](../scripts/m5_11_p2_hopfion.py), is not reused: its controls are not on record for a director of a biaxial frame.
+
+**(a) Open and closed nodes.** A node is top-closed if $h \lt h_{\mathrm{th}} = 0.1 \ s_{12} = 0.06$ (axis 1 undefined at the node, to the threshold), top-open if $h \ge s_{12} / 2$; lower-closed if $g_{23} \lt 0.1 \ s_{23}$, lower-open if $g_{23} \ge s_{23} / 2$. The robustness read repeats every closure read at $0.05 \ s_{12}$ and $0.05 \ s_{23}$.
+
+**(b) Links and plaquettes.** On each link the relative quaternion $q_n^{\ast} q_m$ is assigned its nearest element of $Q_8$ (largest absolute component); its margin is the largest absolute component minus the second. A link is ambiguous if its margin is below 0.1. For a turn by θ about a frame axis the margin is $\cos(\theta / 2) - \sin(\theta / 2)$, so 0.1 is a turn of 81.9 degrees; basis: the resolved controls of facts 9 and 10 read margins of 0.135 or more, the under-resolved ones 0.045 or less. A plaquette's element is the ordered product of its four links; its class is 1, −1, I, J or K. The classes J and K turn $e_1$ by π; the class I turns $e_2$ and $e_3$.
+
+**(c) B, two readers.** (i) The Hopf charge of axis 1. The director $e_1$ is made a vector by carrying its sign along the lattice (first row along $x$, then $y$, then $z$, as the kit's lift), which is consistent only if no plaquette is of class J or K and no link is ambiguous; otherwise B is NOT READ. The flux of each plaquette is the signed solid angle of its four directors (two triangles), the potential $A$ solves $\nabla \times A = \mathcal{B}$ in the divergence-free gauge by FFT on a box padded to twice its width:
+
+```math
+\mathcal{B}_k = \tfrac{1}{2} \epsilon_{kij} \, e_1 \cdot ( \partial_i e_1 \times \partial_j e_1 ) , \qquad H = \frac{1}{16 \pi^2} \int A \cdot \mathcal{B} \ \mathrm{d}^3 x
+```
+
+(ii) The degree of the frame's lift, where every plaquette is of class 1 and no link is ambiguous: the quaternions are lifted by nearest $Q_8$ alignment along the same order, each cube is split into six tetrahedra on one main diagonal, and the degree is the signed count of tetrahedra whose four corner quaternions hold a fixed generic point of $S^3$ in their positive cone (each sign times the tetrahedron's orientation), at two points that must agree. The sign of both readers is fixed so that the kit's seed reads +1. **Integer tolerance:** a read counts as the integer $n$ if $\lvert H - n \rvert \le 0.15$ (basis: the reads of facts 9 and 10 with no ambiguous link differ from their integer by 0.056 at most); otherwise B is NOT INTEGER. The degree is exact or NOT READ. A state reads B = 1 if the Hopf read is 1 and the degree, where read, is 1; it reads B = 0 likewise.
+
+**(d) The slip signal: the author's check as written.** "On the lattice, also check that no Q₈ plaquette or ambiguous link appears before that." A slip signal at a read is any non-identity plaquette or any ambiguous link, except those that belong to a closing top gap, by one rule for both: a plaquette with a corner, or a link with an end, that is not top-open ($h \lt s_{12} / 2$). The closure's own core does not appear before itself. Basis: the core of fact 8 is nearly linear near its axis ($g / s_{12} \approx 0.53 \ r / r_{1/2}$), so a line passing near a link leaves both ends far above $h_{\mathrm{th}}$ while the frame turns fast between them; on ring-birth phases built from that profile (control C7b) an exemption only at top-closed ends reads a slip at the closure read on 34 of 40 phases at a true half-gap radius of $1.5 h$ and 21 of 40 at $2.0 h$, this rule on 0 of 40 at both. A frame that turns with the top gap open at every corner and end still reads as slip: at plan time 96 slip signals and no closure both on the under-resolved texture of fact 10 (compact radius 0.8, $N$ = 96) and on a K line with a true half-gap radius of $0.25 h$ or $0.40 h$ placed midway between nodes. Plaquettes around a resolved core of the lower gap (class I, the top gap open at every corner) count as slip signals under the author's words; the plan's narrower reading, which would not count them, is printed beside every read and put to the author as question Q5 (default: the author's words).
+
+**(e) Top-gap closure (axis 1 undefined).** A top-closed node, or a plaquette of class J or K with at least one corner that is not top-open (a resolved $\lambda_1 = \lambda_2$ line between nodes; fact 11). A plaquette of class J or K with all four corners top-open is a slip signal, not a closure. The closure point is the top-closed node of least $h$, or, with none, the node of least $h$ among the corners of the resolved J and K plaquettes (a point of the set: the centroid of a loop lies off it). **Lower-gap closure** (a lower-closed node, or an I plaquette with a corner that is not lower-open) is read apart and printed; it is not a closure of axis 1.
+
+**(f) The order of first signals.** In a history (the reads of § 5) or along a path (the images of § 6): $k_u$ is the first read with a top-gap closure, $k_q$ the first with a slip signal, $k_b$ the first at which B does not read 1 (NOT READ included). The words of §§ 5 and 6 are given by ordered tests, the first test that holds deciding; in both, $k_q = k_u$ (ORDER NOT READ) is tested before the order is used. A read is compared with another only at the cadence of the reads.
+
+**(g) The transverse radius of a closure and the closure set.** At a read with top-gap closure: about the closure point, a local cube of half-width $6h$; $M$ interpolated trilinearly on a sub-grid of spacing $h/4$; $\Sigma$ the sub-points with $h \lt s_{12} / 2$ connected (26 neighbors) to the sub-point nearest the closure point; then
+
+```math
+\rho_t = \max_{p \in \Sigma} \ \min_{p' \notin \Sigma} \lvert p - p' \rvert - \frac{h}{8}
+```
+
+the radius of the largest ball inscribed in the half-gap set (an exact Euclidean distance transform): the half-width of a tube, the radius of a point core, independent of a line's length and monotone in the core's width (fact 13). Beside it: the extent of the top-closed set (nodes and the centres of the resolved J and K plaquettes), its count, its largest distance from its centroid, the loop radius (the mean distance of the resolved plaquette centres from their centroid), and its line length $L$ as the sum over resolved J and K plaquettes of $h / (\lvert t_x \rvert + \lvert t_y \rvert + \lvert t_z \rvert)$, $t$ the unit tangent fitted to the plaquette centres within $2h$ (new code; control C3).
+
+**(h) The texture.** The energy and its parts; the energy centroid and the rms radius $r_E$ of the energy density; $h_{\min}$, the least $g_{23}$ and their positions.
+
+### 4. The resolution rule
+
+The author asks for "cores of at least 3 spacings, set by K". The core that K sets in this field is the core of a closing top gap, where axis 1 is undefined; its size in the continuum is the half-gap radius $r_{1/2}(K)$ of fact 8, and on a state it is read as $\rho_t$ of § 3 (g). The plan reads "3 spacings" as a diameter (question Q1, the author's reading of 2026-12-02 for the core gate of [M5.65](m5_65_task_details.md)): a true half-gap radius of $1.5 h$. **The gate on the read is $\rho_t \ge 1.25 h$**: by control C8, lines and rings with a true half-gap radius of $1.5 h$ read 1.29 to 1.42 spacings and pass, those of $1.0 h$ read 0.94 or less and fail. On a point core the read depends on the frame: with a constant frame, or one that turns over six core radii, a true $1.5 h$ reads 1.125 and $2.0 h$ 1.64 to 1.68; with a frame that turns within two core radii, 0.94 to 0.99 and 1.22 to 1.24, and $2.5 h$ 1.55. For a point closure the gate therefore asks a true half-gap radius of about $2.0 h$ with a slow frame and about $2.5 h$ with a frame turning across the core: it is conservative on points. The design ratio $r_{1/2} / h$ on the grids of half-width 6 ($h$ = 0.2553, 0.1690, 0.1263, 0.0839, 0.0628 at $N$ = 48, 72, 96, 144, 192; the kit's three grids first; the plan runs 48 to 144):
+
+| K | $r_{1/2}$ | N = 48 | N = 72 | N = 96 | N = 144 | N = 192 | N For 1.5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 (kit) | 0.333 | 1.30 | 1.97 | 2.63 | 3.97 | 5.30 | 56 |
+| 20 (kit) | 0.184 | 0.72 | 1.09 | 1.45 | 2.19 | 2.92 | 99 |
+| 150 | 0.110 | 0.43 | 0.65 | 0.87 | 1.31 | 1.75 | 165 |
+| 300 | 0.0923 | 0.36 | 0.55 | 0.73 | 1.10 | 1.47 | 197 |
+| 500 | 0.0812 | 0.32 | 0.48 | 0.64 | 0.97 | 1.29 | 223 |
+| 1000 | 0.0682 | 0.27 | 0.40 | 0.54 | 0.81 | 1.09 | 265 |
+
+The last column is the least $N$ on half-width 6 at which the design ratio reaches 1.5; the radius reading (3 spacings as a radius) needs about twice as many nodes per axis (about 391 at K = 300). **No pair of a K expected to hold the branch in the box (300 and above, fact 7) with a grid of this plan reaches 1.5; the best is 1.10 (K = 300, $N$ = 144).** The author's K = 2 meets it from $N$ = 56 and K = 20 from 99, but neither holds a branch on the ansatz. The texture itself is resolved on every grid of the plan (its rms radius is near 2; the readers stay clean down to compact radii of about seven spacings, fact 10). The table is the design; the gate is the measured $\rho_t$.
+
+### 5. Stage S: the static rows
+
+**The seed.** The kit's profile $f = \pi (1 - s)^3 (1 + 3 s)$, $s = \min(r / 4, 1)$, on $q = (\cos f, \sin f \ \hat x)$, $M = R(q) \Lambda R(q)^{\mathsf T}$, centred on the box centre (between nodes on the even grids), plus a fixed perturbation of amplitude $10^{-3}$ per interior component (a standard normal field from the generator seeded 6401; on the hard rows added to $q$, then normalized). No other random input.
+
+**The relaxation and the end rule.** L-BFGS-B over the free components on equation (1), under the continuation of [M5.63](m5_63_task_details.md) S40.3 unchanged in its mechanics (segment 1: memory 20, `ftol` $10^{-15}$, `gtol` 0; at a stop above the gate, a restart from the last iterate with fresh memory, `ftol` 0, `gtol` $10^{-6} h^3$, at most three; a restart with no iteration ends it). The gate is $G = \max \lvert \partial E / \partial m \rvert / h^3$. M5.63 showed most rows stopping just above such a gate at the floor of the energy's precision, so a stopped end gets a second test:
+
+| End Word | Rule |
+| --- | --- |
+| CONVERGED | $G \le 10^{-5}$ at a stop |
+| SETTLED | the continuation ended with $10^{-5} \lt G \le 10^{-3}$, and the repeat test passes: from the end plus a fixed perturbation of amplitude $10^{-4}$ per interior component (generator seeded 6402), a second continuation under the same rule (capped at 2000 iterations) ends with $\lvert E_2 - E_1 \rvert \le 10^{-9} \lvert E_1 \rvert$, the same B read, $h_{\min}$ within $10^{-4}$, the energy centroid within $0.05 h$, and no plaquette, slip signal or closure that the first end did not have |
+| LOOSE | the continuation ended with $10^{-5} \lt G \le 10^{-3}$ and the repeat test failed |
+| ABNORMAL | the continuation ended with $G \gt 10^{-3}$ |
+| CAPPED | the iteration cap reached: 10000 at $N \le 96$, 15000 at 144 (wins over CONVERGED, as in M5.63) |
+| CUT | the wall cap of § 12 |
+
+The four numbers of the repeat test are the plan's choices: $10^{-9}$ is about fifty times the largest relative change the restarts of M5.63 made at their stops ($2.2 \times 10^{-11}$) and far below the energy a perturbation of $10^{-4}$ adds; $10^{-4}$ is the printed digit of $h_{\min}$; $0.05 h$ is a tenth of the centroid bar of M5.63's RESTART MOVED in spacings; 2000 iterations is a fifth of the smallest cap. The test uses the end of the row, not a new state: a state that still creeps down lowers its energy under a fresh memory by more than the bound, and a state on a flat direction returns to its reads (control C6 shows the first).
+
+**The reads.** Every 10 iterations and at every stop: § 3 (b) to (h) on the current iterate (§ 2, the row on the holonomy). The history is the sequence of these reads.
+
+**The word of a row (the hard rows and the soft rows alike), by the first test that holds, in this order.**
+
+| Test | Condition | Word |
+| --- | --- | --- |
+| 1 | the row was cut before its end | CUT |
+| 2 | at the end, B is NOT READ or NOT INTEGER | B NOT READ AT END; printed: the end word, the closure and slip reads at the end, $\rho_t$ and the extent of the top-closed set, whether that set lies within $r_E$ of the energy centroid (a loop inside the texture's core, the case the release post calls "a hedgehog's own ring core"), and the last integer B read |
+| 3a | at the end B reads an integer other than 1, and $k_q = k_u$ | LOST, ORDER NOT READ |
+| 3b | the same, and no slip signal and no top-gap closure at or before $k_b$ | LOST, NO SIGNAL |
+| 3c | the same, and $k_q \lt k_u$, or a slip signal and no closure | LOST, SLIP; printed: $r_E$ at $k_q$ over $r_E$ at the start (below 0.5 printed as SHRANK, THEN SLIPPED) |
+| 3d | the same, otherwise (a closure first) | LOST, CLOSURE if $\rho_t \ge 1.25 h$ at $k_u$; LOST, UNRESOLVED CLOSURE if not (the gate of § 4, as on a path) |
+| 4 | B = 1 at the end, end CONVERGED or SETTLED, no slip signal and no top-gap closure at the end | HELD |
+| 5 | any other case | no label; printed: the end word, the last B read, $k_q$, $k_u$, $k_b$ |
+
+On the hard rows, $E_2 + E_4$ below 909.58 at a read with B = 1 is a fault of the reader or the row (printed as FLOOR BROKEN), since equation (3) holds there.
+
+**The rows of stage S** (18 rows; half-width 6, faces held, the seed above):
+
+| Row | Branch | K | N | Purpose |
+| --- | --- | --- | --- | --- |
+| H48, H72, H96 | spectrum frozen | none | 48, 72, 96 | the instrument on a state that cannot close a gap; $E$ beside fact 3 and the author's 1466.2; the author's report of zero plaquettes on their hard runs |
+| S150-48, -72, -96 | soft | 150 | 48, 72, 96 | below both balls of fact 7: the loss words on real rows |
+| S300-48, -72, -96, -144 | soft | 300 | 48 to 144 | inside the band of fact 7: the threshold of the cube |
+| S500-48, -72, -96, -144 | soft | 500 | 48 to 144 | above both balls |
+| S1000-48, -72, -96, -144 | soft | 1000 | 48 to 144 | the deepest |
+
+**Rows at $N$ = 192 are not run.** At every K of the rows that may hold the branch, the design ratio at 192 is below 1.5 (1.47 at K = 300, the K closest to the threshold), so they would give no reported path, and the threshold and the loss mode are read at 96 and 144; each such row would cost about three times a row at 144 in node-evaluations.
+
+**The branch word at K** (from the two finest grids that ran for that K: 72 and 96 for K = 150, 96 and 144 otherwise): METASTABLE AT K if both read HELD; NOT METASTABLE AT K if both read a LOST word; no label otherwise (a row reading B NOT READ AT END counts toward neither). The threshold of the cube is reported as the interval between the largest K read NOT METASTABLE and the smallest read METASTABLE, when both exist and every K read NOT METASTABLE lies below every K read METASTABLE; otherwise the threshold reads NOT MONOTONE, the branch word of each K is printed and no interval is reported. **If no K reads METASTABLE, the task reports that no metastable B = 1 state was found at the K and grids of the plan and that no barrier is measured;** stage P runs no row, and this is a result, not a failure.
+
+### 6. Stage P: the paths
+
+**Which rows.** Two kinds, both by rule. **Reported rows:** each HELD row S-K-N of a METASTABLE K whose design ratio (§ 4) is at least 1.5. On the grids of this plan this set is empty at every K expected to hold the branch (§ 4); if the run finds K = 150 METASTABLE, its rows at 72 and 96 still have ratios below 1.5, so **stage P of this plan has no reported row**, and the rule stays frozen for an amendment with finer grids. **Print rows:** at most two, the HELD rows at $N$ = 96 and $N$ = 144 of the lowest METASTABLE K (one if that K has no row at 144). Every number of a print row is marked a print from a core below the gate and is never called a barrier of the model; its words are those of (f), each followed by PRINT, and every action it prints carries the print sentence of § 1.
+
+**(a) The ends and the action.** Image 0 is the end of S-K-N, with energy $E_0$; the last image is the vacuum $\Lambda$ ($E = 0$). The action of a path $\gamma$ and its Euclidean time:
+
+```math
+S[\gamma] = \int_0^{s_x} \mathrm{d}s \sqrt{2 M_{\mathrm{eff}}(s) \big( E(s) - E_0 \big)} = \int_0^{\ell_x} \mathrm{d}\ell \sqrt{2 \big( E - E_0 \big)} , \qquad \mathrm{d}\tau = \frac{\mathrm{d}\ell}{\sqrt{2 (E - E_0)}}
+```
+
+with $\mathrm{d}\ell^2 = 2 T(\mathrm{d}M)$ (§ 2) and $s_x$ the exit: the first point after the highest image where $E$ returns to $E_0$, by linear interpolation of $E$ between sub-points. The path between images is piecewise linear in the six components; $S$ is evaluated on each segment subdivided in 4 and in 8 ($E$ and the metric at the sub-points); the reported $S$ is the one at 8, and if the two differ by more than $10^{-3}$ relative it is printed as QUADRATURE NOT SETTLED. **The number is the action of that piecewise-linear path: on a reported row, the action of one path is an upper bound on the least action over paths (the decay action), up to the quadrature difference printed beside it; on a print row, the action of one path of the lattice functional, an upper bound on that functional's least action over paths; with cores below the gate it is not a bound of either sign on the model's least action.** The quadrature difference (between subdivisions 4 and 8) has no known sign and is printed beside every action. Where $E$ is undefined for the integrand:
+
+| Case | Rule And Print |
+| --- | --- |
+| $E \lt E_0$ at a sub-point before the highest image, by at most $10^{-8} \lvert E_0 \rvert$ (ten times the repeat test's bound, the plan's choice) | the integrand is taken as 0 there; the deepest dip is printed |
+| the same dip by more | START NOT AT MINIMUM ((f)): image 0 was not the lowest point before the barrier; no action from that row; printed: the action computed from the lowest point before the highest image, marked as such |
+| top-gap closure only at images past the exit $s_x$ | CLOSURE AFTER EXIT ((f)): the barrier is passed before the gap closes; $\tau$, the duration and the area are not defined there; printed: the closure's $\ell$ beyond the exit and the reads of (d) |
+| a closure interval that straddles the exit | the duration and the area over its part before the exit, printed as PARTIAL, with the $\ell$ of the part after it |
+
+**(b) The minimum-energy path (method 1).** 24 images; the initial path is the linear interpolation in the six components from image 0 to the vacuum (one initial path; limit (8) of § 1). Each iteration: the force on every movable image is minus the gradient with its component along the path removed (tangent by the upwinded difference of the neighboring images); every movable image takes one step of FIRE (its standard constants; the largest step $1 / \sqrt{\lambda_{\max}}$, $\lambda_{\max}$ the largest eigenvalue of the second derivative at image 0 by 30 products of central gradient differences); then the images are reset to equal arc length in the metric $2T$. After 500 iterations the highest image climbs (its force along the path reversed). Ends: CONVERGED (the root mean square of the perpendicular force per free component over $h^3$ at most $10^{-4}$ on every movable image, the climbing image's largest component at most $10^{-4} h^3$, and the barrier $\Delta E = E_{\max} - E_0$ changing by at most $10^{-6}$ of itself over the last 200 iterations), CAPPED (4000 iterations), STALLED (the FIRE step below a thousandth of its largest for 200 iterations), ABNORMAL (a non-finite value), CUT.
+
+**(c) The direct lowering of the action (method 2).** From the refined path of method 1 ((d) below) plus a fixed perturbation of amplitude $10^{-3}$ per interior component of each interior image (generator seeded 6403), so that no symmetry of the minimum-energy path holds the lowering on it, the discretized action of (a) (subdivision 4) is lowered over the interior images by FIRE on its gradient (new code: the gradient of $E$ and of the metric at the sub-points, chain rule; control P3), with the images reset to equal arc length every 50 iterations. Ends: CONVERGED ($S$ changing by at most $10^{-5}$ of itself over 200 iterations), CAPPED (4000), STALLED, ABNORMAL, CUT. If its action ends above method 1's by more than $10^{-3}$ of it (the quadrature tolerance), method 2 reads NOT LOWER and its action is printed only. The least action over paths is at most the action of the lowered path, which is at most (to that tolerance) the action of the minimum-energy path it started from (fact 12); both are reported, each with its sentence. **What a lowering from the minimum-energy path can miss:** it lowers the action among paths near that path; a route through another region of configuration space, as the toy's route along its other axis (0.1020 against 0.1589), is not reached.
+
+**(d) Refinement, fixed now, on the path of method 1 only, before method 2 starts.** After method 1 ends CONVERGED: (i) where B reads 1 on image $k$ and 0 on image $k + 1$ with no slip signal and no top-gap closure read on any image, and (ii) where the top-gap closure interval holds fewer than 5 images, each segment concerned (for (i) the bracketing pair; for (ii) every segment from the last image before the interval to the first image after it) is replaced by a sub-string of 6 interior images between its two fixed ends. A sub-string is relaxed by the perpendicular force and the equal-arc reset of method 1, with no climbing image; it ends CONVERGED when its perpendicular force meets method 1's bound (the climbing and barrier tests do not apply), or at its cap of 2000 iterations. A sub-string that ends other than CONVERGED is discarded: its images take no part in any record or in the action, and its round counts. At most two rounds, the second on the segments the first still leaves under (i) or (ii). After two rounds a path still under (i) reads B CHANGE UNRESOLVED ((f)); under (ii) its duration and area print UNDER-SAMPLED with the count of images. The kept images are part of method 1's path for every record and for its action, and method 2 starts from that refined path; method 2's own path is not refined, and its reads are made on its images.
+
+**(e) What each path records** (on every image, the refined ones included, and on the final path of each method):
+
+| Record | Definition |
+| --- | --- |
+| $E(s)$, $\Delta E$ | the energy and its parts per image against arc length $\ell$; $\Delta E$ at the climbing image |
+| The gap minima | $h_{\min}(s)$ and the least $g_{23}(s)$, with positions; $h_{\min}$ of image 0 |
+| B | the reads of § 3 (c) per image |
+| Axis 1 first undefined | the image $k_u$, its $\ell$ and $\tau$ (time measured from the climbing image), the closure point, its distance from the energy centroid of image 0, and whether the top-closed set at $k_u$ is a point (one node or one plaquette cluster within $2h$) or a line |
+| Slip before it | $k_q$ and the slip reads, with the plan's narrower read beside (§ 3 (d)); the word of (f) |
+| The closure core at closure | $\rho_t$ at $k_u$, in lattice units and in spacings; the loop radius and the closed set's extent |
+| The sheet | the closure interval, the images with closure; its duration $D = \int \mathrm{d}\tau$ and area $A = \int L(\tau) \ \mathrm{d}\tau$ over it (trapezoid on the images, before the exit) |
+| The action | $S$ of each method with the sentence of (a); $M_{\mathrm{eff}}(s)$ per segment |
+
+The duration and the area are the plan's definitions: the Euclidean time follows from the metric and $E - E_0$ along the path; the area integrates the line length of the closed set over that time (a coordinate area, not the area of the induced metric of the sheet).
+
+**(f) The words of a path.** A word is read on the final path of each method separately (method 1's word and method 2's word), by the first test that holds, in this order; every word has the same status, and on a print row each is followed by PRINT.
+
+| Test | Condition | Word |
+| --- | --- | --- |
+| 1 | the method was cut or not run | CUT |
+| 2 | the method's end word is not CONVERGED | NOT CONVERGED; printed: its end word, $\Delta E$, $S$, $k_q$, $k_u$, the B reads |
+| 3 | method 2 only: its action above method 1's by more than $10^{-3}$ of it | NOT LOWER (its action printed only) |
+| 4 | a dip below $E_0$ before the highest image beyond the tolerance of (a) | START NOT AT MINIMUM |
+| 5 | after refinement, B changes between two adjacent images with no signal read | B CHANGE UNRESOLVED |
+| 6 | $k_q = k_u$ | ORDER NOT READ |
+| 7 | $k_q \lt k_u$, or a slip signal and no closure | LATTICE SLIP: no barrier number; $\Delta E$ and $S$ printed as lattice prints |
+| 8 | the first top-gap closure lies past the exit | CLOSURE AFTER EXIT |
+| 9 | $\rho_t \lt 1.25 h$ at $k_u$ | UNRESOLVED CLOSURE: numbers printed, not reported |
+| 10 | B = 1 on the last image before $k_u$ with a read, B = 0 on the first image after the closure interval with a read, and the same $k_u$ within one image and the same order at the robustness thresholds of § 3 (a) | GAP CLOSURE; on a reported row only this word reports $\Delta E$ and $S$ as the barrier and the action of the row |
+| 11 | any other case | no label; printed: $\Delta E$, $S$, $k_q$, $k_u$, the B reads and $\rho_t$ |
+
+
+**The number of the task.** For each K, a barrier and actions are stated only from a reported row reading GAP CLOSURE, from the finest such grid, with the coarser rows' prints beside. Under this plan's grids no K has one (above).
+
+### 7. The controls
+
+One rule: a control not met after three tries (between tries only a defect of the script may change, never a threshold, each change logged) means no read from the instrument it guards. The values marked "plan time" come from separate plan-time code; the run repeats them on the task's script before the rows they guard. Grids: every reader control runs on an even grid of the plan and on an odd twin (97), so that an object centred on a node and one centred between nodes are both read.
+
+**The toy of P1.** With $r = \sqrt{x^2 + y^2}$, $\epsilon = 0.2$, $a_4 = 0.8$, $\mu = 0.1$:
+
+```math
+V(x, y) = r^2 - 2 r^3 + a_4 r^4 + \epsilon y^2 , \qquad \mathrm{d}\ell^2 = \mathrm{d}x^2 + \mu \ \mathrm{d}y^2 , \qquad E_0 = V(0, 0) = 0
+```
+
+Its stationary points away from the origin and the two minima: a saddle on the $x$ axis ($r$ = 0.4336, $V$ = 0.053245, second derivatives −1.398 and 0.400) and a local maximum of $V$ on the $y$ axis ($y$ = 0.5785, $V$ = 0.103990, second derivatives −1.329 and −0.400); there is no saddle on the $y$ axis, and the least-action route along it crosses a slope, not a pass. The toy is symmetric under $y \to -y$, so a lowering started exactly on the $x$-axis path has no force off it; P1 starts it as the rows do, with a seeded perturbation. The actions along the two axes, to the exits $r_x = (1 - \sqrt{1 - a_4}) / a_4$ = 0.69098 and $r_y$ = 1:
+
+```math
+S_x = \int_0^{r_x} \sqrt{2 \big( r^2 - 2 r^3 + a_4 r^4 \big)} \ \mathrm{d}r = 0.158944 , \qquad S_y = \sqrt{\mu} \int_0^{r_y} \sqrt{2 \big( (1 + \epsilon) y^2 - 2 y^3 + a_4 y^4 \big)} \ \mathrm{d}y = 0.101965
+```
+
+(one-dimensional integrals, evaluated by adaptive quadrature to $10^{-12}$). The string runs from $(0, 0)$ to the second minimum on the $x$ axis, $r = (3 + \sqrt{9 - 8 a_4}) / 4 a_4$ = 1.4414; the lowering runs from $(0, 0)$ to $(0, 1.25)$, where $V \lt 0$.
+
+| Control | Input | Known Answer And Threshold | An Input That Fails It | It Guards |
+| --- | --- | --- | --- | --- |
+| R1, the hard radial reference | equation (4) at the vacuum spectrum, 3200 cells | 1457.67 within 0.02 and rms 2.609 within 0.001 (plan time: 1457.674, 2.6089) | the quartic weight $\frac{32}{3} S_J$ halved | the normalization of every energy compared with the author's |
+| R2, the floor | equation (3) on 200 random frames and the identities behind it | identities to $10^{-12}$ relative; 909.58 (plan time: $3 \times 10^{-15}$; 909.5827) | the commutator weight $J_c$ replaced by $I_c$ | FLOOR BROKEN on the hard rows |
+| R3, the lattice | the ball solution placed on $N$ = 48, 72, 96, 144 as in fact 4 | relative error below 1.5, 1.0, 0.6, 0.3 percent, falling with $h$ (plan time: 1.10, 0.68, 0.41, 0.19 percent) | $E_2$ with a factor one half | equation (1) as coded |
+| C1, B on analytic textures | on $N$ = 48, 72, 96, 97: the kit's seed; the texture of charge 2 ($f = 2 \pi (1 - s)^3 (1 + 3 s)$, $s = \min(r/4, 1)$); the reversed seed ($q \to q^{\ast}$); a pair, the seed of compact radius 2.4 at $x = -2.5$ times the reversed one at $x = +2.5$ | Hopf 1, 2, −1, 0 within 0.15 and degrees 1, 2, −1, 0 at both points, the charge 2 at 72, 96 and 97 (at 48 its least margin is 0.124, printed) (plan time: fact 9) | the sign of $e_1$ not carried (each node's sign as the eigen-solver returns it): NOT READ or a non-integer | every B read |
+| C2, the slip signal | the seed with compact radius 1.4 at $N$ = 48 and 0.8 at $N$ = 96 and 97; compact radius 1.0 at $N$ = 96 and 97 | slip signal and B NOT READ on the first two; a read of 1 with no ambiguous link on the third (plan time: 48 plaquettes with every gap open on each, least margins 0.045, 0.024 and 0.012; 0.961 with least margin 0.182 at 96, 0.962 and 0.135 at 97) | the margin bound removed and plaquettes not read: a B read is returned on the under-resolved field | the slip signal, LOST, SLIP |
+| C3, closure and classes | at $N$ = 96 and 97: K rings ($\lambda_1 = 0.4 + g$, $d$ the distance to the ring, the frame turned by half the angle about the ring's core) with two core profiles, the plan's own (the profile of fact 8 at K = 300, rescaled to true half-gap radii of $1.5 h$ and $2.0 h$) and a Gaussian ($g = 0.6 (1 - e^{-(d / r_s)^2})$, $r_s$ = 0.3 or 0.15), of radius 2, 1, 0.5, 0.25, in coordinate planes and tilted by 30 degrees, on and 0.06 off a node plane; straight lines of class I, J and K along an axis and along a diagonal | resolved J or K plaquettes on the rings and the K lines, I plaquettes around the I line; the class of each line; ring radius within 0.05; $L$ by the fitted-tangent estimator of § 3 (g) within 10 percent on the rings of radius 1 and 2 and on the lines, printed on the smaller rings (plan time, $N$ = 97, Gaussian core 0.3: radius 1.988, 0.992, 0.476, 0.213; $L$ 12.549 for $4 \pi$ (ring of radius 2), 6.286 for $2 \pi$ (radius 1, tilted), 2.937 for π (6.5 percent low), 1.252 for $\pi / 2$ (20 percent low), 12.125 for the line along $z$ across the box, 20.720 for the body diagonal of length 20.785) | closure read on nodes only: the ring off a node plane with a thin core is missed; `class_of` of M5.62 on these frames: I and K swapped | top-gap closure, $L$, the sheet, the classes |
+| C4, the stencil | the one-matrix and the two-matrix checkerboards of fact 6 on the M5.42 kernel, and the kernel's $U_4$ against an independent loop over bond pairs | $U_2 \gt 0$, $U_4 = 0$ on the first; $U_4 \gt 0$ equal to the loop to $10^{-12}$ relative on the second | a centred stencil: $U_2 = U_4 = 0$ on both | the energy at lattice scales |
+| C5, the gradient | equation (1) with $W$ and the hard chain rule, against central differences at 200 random entries, on the seed and on a field with nodes where $\lambda_1 = \lambda_2$ exactly | relative error $10^{-6}$ (at the degenerate nodes, against the mean of the one-sided differences) | the pair rule removed: an eigenvector of a degenerate pair chosen at random | every relaxation |
+| C6, the end rule | the end of H48 and its state stopped after 200 iterations | the end passes the repeat test; the stopped state fails it ($E$ falls by more than $10^{-9}$ of itself) | none for the stopped state: a test that passes it is not met | SETTLED |
+| C7, reachability of the static words | synthetic histories of reads, from analytic fields through the readers' code at $N$ = 96, each with the core profile of fact 8 and, beside, a Gaussian: the seed kept (HELD); the seed shrunk from compact radius 4 to 0.8 (LOST, SLIP); the seed with its centre melted (both gaps times a profile of true half-gap radius $2.5 h$) and unwound through $f(0)$ from π to 0 (LOST, CLOSURE), and the same at $1.0 h$ (LOST, UNRESOLVED CLOSURE); one history whose melt and first plaquette fall on one read (LOST, ORDER NOT READ); one whose integer B read changes between two reads with neither signal (LOST, NO SIGNAL); the seed with a K loop of radius 0.5 kept in its core to the end (B NOT READ AT END) | each word from its history | the order rule replaced by "the last signal": SLIP and CLOSURE swap; NOT READ counted as a loss: the kept loop reads LOST | the words of § 5 |
+| C7b, ring birth | 40 phases at $N$ = 96: K rings of radius growing from 0.05 to 1.0 with the profile of fact 8 at true half-gap radii of $1.5 h$ and $2.0 h$, centres offset at random within half a spacing, tilts at random (generator seeded 13) | closure on every phase, and no slip signal at the closure read on at least 38 of 40 at each radius (plan time: closure on 40 of 40; slip on 0 of 40 at both); a K line of true half-gap radius $0.25 h$ and $0.40 h$ midway between nodes and the texture of compact radius 0.8 read slip and no closure (plan time: 96 slip signals each) | the exemption only at top-closed ends: slip at the closure read on 34 and 21 of 40 | the exemption of § 3 (d), ORDER NOT READ |
+| C8, the transverse radius | at $N$ = 96, 97 and 144 (192 at the go if any row needs it): a point core, rings of radius 0.3, 0.6 (tilted), 1.0 (0.31 off a node plane), 2.0 (tilted), a line along $z$ and a line along the body diagonal, each with the profile of fact 8 at K = 300 (1000 at 144) rescaled to a true half-gap radius of 0.75, 1.0, 1.25, 1.5, 2.0, 2.5 spacings | lines and rings read within $-0.25 h$ and $+0.05 h$ of the truth; the read rises with the true width at fixed geometry; the reads of one width differ by at most $0.2 h$ across ring radii and lines; true $1.5 h$ passes the gate, true $1.0 h$ fails; points read with a constant frame and with a hedgehog frame turning over two and over six core radii, the read printed per frame (plan time: true 1.5: 1.29 to 1.42; 1.0: 0.78 to 0.94; 2.0: 1.78 to 1.91; points, constant frame 1.125 at 1.5, 1.66 to 1.68 at 2.0, 2.18 at 2.5; frame turning within two core radii 0.94 to 0.99, 1.22 to 1.24, 1.55) | the radius of the sphere of equal volume: rings of radius 0.15 to 1.0 with a true half-gap radius of 0.77 spacings pass | the gate of § 4, UNRESOLVED CLOSURE |
+| P1, the toy | the potential above, 24 images (the rows' number), also 32: (a) method 1 from $(0, 0)$ to the second minimum; (b) method 2 run as the rows run it, from the converged path of (a) plus a perturbation of 0.02 in $y$ on the interior images (generator seeded 6403); (c) method 2 from a straight path to $(0, 1.25)$ | (a) $S_x$ within $10^{-3}$ relative; (b) $S_x$ within $10^{-3}$ (the least action near the string), and not NOT LOWER; (c) $S_y$ within $10^{-2}$ (plan time, 24 images: (a) $2.0 \times 10^{-4}$; (b) 0.158949, and 0.159002 and 0.158964 at a perturbation of 0.05 with two seeds, 0.158404 at 0.2; (c) $7.0 \times 10^{-3}$; 32 images: (a) $8.8 \times 10^{-5}$, (c) $8 \times 10^{-4}$) | the Euclidean metric in place of the mass metric (0.1595 instead of 0.1020 in (c)); the factor 2 removed (0.0726) | methods 1 and 2 |
+| P2, the metric | $T$ on the twist of M5.47 K1 at $c_2 = 1$, $c_4 = 4$ on $N$ = 48 | $T = \frac{1}{2} I \Omega^2$ with $I$ from `m5_42_eq42.kernel`, to $10^{-12}$ relative | the commutator part of $T$ dropped | $M_{\mathrm{eff}}$ and every action |
+| P3, the action's gradient | the discretized action on a linear path from the seed to the vacuum at $N$ = 48, 6 images | central differences at 200 random entries, relative $10^{-6}$ | the metric's dependence on $M$ dropped from the gradient | method 2 |
+| P4, the quadrature | the action of the linear path of P3 at subdivisions 4, 8, 16 | 4 against 8 within $10^{-3}$ | none (a print of the rule of § 6 (a)) | QUADRATURE NOT SETTLED |
+| P5, reachability of the path words | synthetic image sequences at $N$ = 96 through the readers, each with the core profile of fact 8 and, beside, a Gaussian: the seed melted at its centre with a half-gap radius of $2.5 h$, then unwound (GAP CLOSURE); the same with $1.0 h$ (UNRESOLVED CLOSURE); the seed shrunk past the grid, then unwound (LATTICE SLIP); a sequence whose energy returns below $E_0$ before the closure (CLOSURE AFTER EXIT); one with a dip below $E_0$ before the highest image (START NOT AT MINIMUM); one whose B changes between two images with neither signal (B CHANGE UNRESOLVED after two rounds that add only interpolated images); NOT CONVERGED and NOT LOWER are set from the methods' end values (P1) | each word | the order of § 3 (f) reversed; the gate on the equivalent-volume radius (the $1.0 h$ melt then passes) | the words of § 6 (f) |
+
+R1, R2, P1 and P4 run first; C1 to C5, C7, C7b, C8, P2, P3 and P5 before any row; C6 after H48 and before any SETTLED word is given.
+
+### 8. The author's predictions and the score
+
+The author registered no prediction of this computation in lattice units. The release post names a target, a product of the barrier and a size of at least 10 to 20 GeV fm, which needs a map of units the plan does not have; capstone 5.0's ledger states that "the gap-closing saddle computed to 0.5 % is a prediction for Hyper-K", graded conditional and open there, with no number for this action; capstone 5.1 registers a continuum value for the author's own hard-gap lattice run (1444 to 1460 at half-width 9), which is not a row of this task. **Nothing is scored.** The run reports, per K and grid: the static word; $E$, its parts and $h_{\min}$ of the relaxed state; the cores' $\rho_t$ where a closure was read; the threshold interval of the cube; for every print row, the record of § 6 (e), the word of each method, $\Delta E$, and $S$ of both methods, each marked a print and stated with the print sentence of § 1.
+
+### 9. Registered expectations of the drafter
+
+Not blind: the ansatz of fact 7 and the line cores of fact 8 were computed before these were written. No script uses them; they are scored in the findings.
+
+| # | Expectation | Confidence | Contradicted By |
+| --- | --- | --- | --- |
+| XE1 | H48, H72 and H96 read HELD with no non-identity plaquette | 85 percent | any other word |
+| XE2 | $E$ of H96 between 1440 and 1500 | 70 percent | outside |
+| XE3 | NOT METASTABLE AT K = 150 | 80 percent | METASTABLE or no label |
+| XE4 | METASTABLE AT K = 500 and at K = 1000 | 65 percent | either NOT METASTABLE or no label |
+| XE5 | the rows below the threshold lose B by LOST, UNRESOLVED CLOSURE rather than LOST, SLIP at $N$ = 96 | 50 percent | LOST, SLIP or another word on any of them |
+| XE6 | method 1 of a print row reads GAP CLOSURE, PRINT or UNRESOLVED CLOSURE, PRINT (closure before slip) | 45 percent | any other word |
+| XE7 | where both methods converge on a print row, the lowered action is below the string's by more than 5 percent | 50 percent | less or equal |
+| XE8 | on the first closure image of every path row with closure, the closed set is a point or a loop within $3 r_{1/2}(K)$ of the closure point | 60 percent | a longer line |
+
+### 10. Open to the author
+
+The scope is frozen by the author's form; six choices are left open, each with the default the run takes. The first decides what the task can deliver.
+
+| # | Question | Default |
+| --- | --- | --- |
+| Q1 | The resolution conflict. In the box of the kit the B = 1 branch is expected to hold from K of about 300 (fact 7: between 250 and 350 on the ansatz in the inscribed and the circumscribed balls), where the half-gap radius of a closing top gap is about 0.09 (fact 8). "Cores of at least 3 spacings" as a diameter then needs about $N$ = 200 nodes per axis on half-width 6 (197 at K = 300, 223 at 500, 265 at 1000); as a radius about 390. The grids of this plan stop at 144 (design ratio 1.10 at best). Open choices: a finer grid at one K (a row of about $N$ = 200 and its paths); a weaker gate; a protection term or other parameters that widen the core (a larger $c_4 / c_2$, for one); or the print rows as the first record. Is the diameter reading right, and which choice? | stage S on the defaults, the print rows of § 6, no reported barrier; the diameter reading |
+| Q2 | The K. The rows take one K for both gaps at 150, 300, 500 and 1000, to bracket the threshold of the cube read on the ansatz (your K = 2 and 20 lose the branch there, as on your lattice). The right set? | as stated |
+| Q3 | The line knot (a J line through an I loop). The relaxed J line of M5.62 part E was a structure of its own, so a seeded knot cannot be controlled before a run | the smooth texture only; the line knot is left to a later task, and the run says nothing about its branch or its barrier |
+| Q4 | $h = \lambda_1 - \lambda_2$ on the 3 × 3 frame, in lattice units and over $s_{12}$, for "the gap between the two TOP eigenvalues of the hard block" ("h should be that top-pair gap") | as stated |
+| Q5 | "no Q₈ plaquette or ambiguous link appears before that": should plaquettes around a resolved core of the lower gap (class I, with that gap closed at a corner and the top gap open) count as a slip of axis 1? | your words as written: they count; the narrower read is printed beside |
+| Q6 | The heights. Your form says W's heights "scale as s^p with p = 10 as tested"; the kit's energy has one K for both gaps. Read per gap, the top gap's K would be $(0.6 / 0.4)^{10} \approx 57.7$ times the lower gap's, which changes where the branch holds and how the lower gap melts | one K for both gaps, as the kit's energy |
+
+The other differences from the kit (§ 2) are the plan's choices and stated as such; they are not put as questions.
+
+### 11. Faults of the earlier plans, blindspot pass, consumers, research body
+
+**Faults and the rule each gets here.**
+
+| Fault | Rule Here |
+| --- | --- |
+| Most rows of M5.63 stage S stopped just above their gate at the floor of the energy's precision, and gave no word | the repeat test of § 5 (SETTLED), with control C6 showing that a stopped state that still creeps fails it |
+| Each part of M5.62 stopped at a control of its own plan before the scored read | nothing is scored; the plan states before the run that no barrier is reported on its grids, and a run that finds no branch reports that as its result (§§ 1, 4 to 6) |
+| The stepper of M5.62 part E was not validated on its seed before the plan counted on it | no dynamics in this task; the path methods are validated on a toy with closed forms at the rows' image count (P1) and on the lattice functional (P2 to P4) before any path row |
+| A stated position of an object against the grid was never checked against the field (M5.62 part D) | no position is assumed: the closure point and the centroid are read; the centre of the seed sits between nodes on the even grids, as in the kit, and every reader control runs on an even grid and on the odd twin 97 |
+| Rows fixed after the go (M5.57) | every row of both stages, its grid, cap and seed is listed here; stage P's rows follow from stage S's words |
+| A word no outcome could reach (M5.61 audit) | C7 and P5 reach every word through the readers' own code |
+| A size gate that grows with what it does not measure (this plan's first draft: a radius of equal volume, which a long thin line passes) | the transverse radius $\rho_t$ with control C8 |
+| Controls built on a core profile the rows do not have (this plan's first draft: Gaussian cores, on which an asymmetric slip exemption looked harmless) | every control that builds a core runs on the profile of fact 8, the Gaussian beside it (C3, C7, C7b, C8, P5) |
+
+**Blindspot pass.**
+
+| Family | Where It Lives Here | Guard |
+| --- | --- | --- |
+| Unvalidated instrument | $W$ at a degenerate pair; the Hopf reader on a director; the degree; the plaquettes from eigenframes and their classes; the slip exemption near a closing gap; the transverse radius; the string, the lowering, the metric | C5, C1, C2, C3, C7b, C8, P1 to P4 |
+| Artifact read as result | the lattice slip of the author's warning; the end of a relaxation at the energy's floor; the step of the path methods; a node threshold missing a line between nodes; the box | the slip signal and the order rule; SETTLED; two methods and the convergence words; plaquette closure (C3); fact 3 printed beside every energy; facts 3 and 7 for the box |
+| A check that cannot fail | the integer tolerance on a clean smooth field (no valid field was found at plan time that reads a non-integer); FLOOR BROKEN; P4 | each named as a print or a guard against a script fault, not as evidence |
+| Resolution mistaken for accuracy | a number read at cores below the gate | no reported row on this plan's grids; print rows marked as prints |
+| A diagnostic outside its regime | the floor with soft gaps; the radial ansatz for a three-dimensional state, and in infinite space for a boxed one; the line-core radius for a loop or a point | the floor read on hard rows only; the ansatz used for design only, in the two balls; $\rho_t$ measured on the path |
+| The plan's choices taken for the author's | the variables, no regulator, the stencil, the mean pin, the read cadence, K, the grids, the seed's perturbation, $h_{\mathrm{th}}$, the margin bound, the tolerance, the gate, the numbers of the repeat test, the initial path, the refinement, the definitions of duration and area | § 2, § 5 and § 10; named in the findings |
+
+**Consumers.**
+
+| Sub-Result | Who Reads It | The Check It Needs |
+| --- | --- | --- |
+| The branch words and the threshold of the cube | the results post on discussion #186; the answer to Q1 | C1 to C8, the end words |
+| How B is lost below the threshold; the cores' $\rho_t$ | the same | C2, C3, C7, C8 |
+| The print rows' $\Delta E$, $S$, $h_{\min}$, closure core, sheet | the same, marked prints; the author's later floor test | P1 to P5, the sentence of § 6 (a) |
+| A cell of the scorecard | only a later ruling of the repo owner | none from this plan |
+
+**Research body.** This document. Scripts in [`../scripts/`](../scripts/), written by the builder after the go: `m5_64_energy.py` (equations (1) and (2), the hard chain rule; it imports [`m5_42_eq42.py`](../scripts/m5_42_eq42.py) unchanged), `m5_64_reads.py` (§ 3; controls C1 to C3, C7, C8 and P5 under `--selftest`), `m5_64_refs.py` (R1 to R3, equations (4) and (5)), `m5_64_static.py` (stage S, C4 to C6), `m5_64_path.py` (stage P, P1 to P4; the time part as in [`m5_47_evolve.py`](../scripts/m5_47_evolve.py)), `m5_64_report.py`. Summaries `m5_64_*.json` in [`../data/`](../data/) (tracked, each under 1 MB); fields and paths `m5_64_*.npz` local, indexed by the manifest, with their regeneration commands in the findings; plots `m5_64_*.png` in [`../plots/`](../plots/).
+
+### 12. The parallel shape, the size and the cut order
+
+**Parallel shape.** Every process is single-threaded (numba at float64, the thread variables set to 1 before NumPy loads), from a pool of at most 12 jobs. Stage S: one process per row, at most 12 at once, the rows at $N$ = 144 started first. Stage P: the images of one path are independent within an iteration, so a path row runs as one coordinator and up to 11 workers, each advancing its share of the images; the print rows run one at a time. No GPU: the repeat test of § 5 reads energies to $10^{-9}$ of themselves, beyond float32.
+
+**Memory rule.** An L-BFGS-B row with memory $m$ holds about $2m + 6$ copies of the field of $6 N^3$ float64 values, and the Hopf reader three complex vector fields on the padded box of $(2N)^3$ points: about $8 \cdot 6 N^3 (2m + 6) + 1152 N^3$ bytes, with $m = 20$ about 0.37, 1.2, 3.0 and 10.0 GB at $N$ = 48, 72, 96, 144 while a read runs. A path row holds three bands of its images (positions, velocities, forces), the sub-points of one segment per worker and the reader: about $8 \cdot 6 N^3 (3 P + 2 \cdot 11) + 1152 N^3$ bytes with $P$ images, 5.0 GB at $N$ = 96 and 16.9 GB at 144 with $P = 24$, more after refinement. Rule: the sum over the running processes stays below a ceiling fixed at the go; a row that would cross it waits in the queue.
+
+**The size, in classes of record.** The unit is one node-evaluation of equation (1) with its gradient (a read counts about one). A static row is of the class of the L-BFGS-B rows of M5.63 at $81^3$ to $97^3$ (370 to 4268 iterations there), with an eigen-solve per node added; at its cap and with a read every 10 iterations it is about $1.2 \times$ the cap $\times N^3$: $1.3 \times 10^9$, $4.5 \times 10^9$, $1.1 \times 10^{10}$ and $5.4 \times 10^{10}$ at $N$ = 48, 72, 96, 144; stage S at its caps is about $2.5 \times 10^{11}$. A path row: method 1 costs about two evaluations per image per iteration (the gradient and the metric of the reparameterization), $2 \cdot 22 \cdot 4000 = 1.8 \times 10^5$ per node at its cap; method 2 evaluates the energy, its gradient and the metric at 4 sub-points per segment, about $23 \cdot 4 \cdot 2 \cdot 4000 = 7.4 \times 10^5$ per node; refinement adds at most $2 \cdot 3 \cdot 6 \cdot 2000 \cdot 2 = 1.4 \times 10^5$; so about $1.1 \times 10^6 N^3$: $9.4 \times 10^{11}$ at $N$ = 96 and $3.2 \times 10^{12}$ at 144, and the two print rows at their caps about $4.1 \times 10^{12}$. Sub-agents: one builder, one numbers check on a different model, one adversarial audit in a fresh context with a neutral brief. The user's touchpoints: the post of this plan, the go, the review.
+
+**The queue and the cut order.** The task is cut at its wall cap, fixed at the go. Queue: R1, R2, P1, P4; the other controls; H48 then C6; the static rows (144 first); if the go covers stage P, the print row at 96, then at 144, each with method 1 before method 2. At the cap, every row or method still running or waiting is cut, the state of a running one saved; a cut static row reads CUT, and a path row that waits on it reads CUT, not run. The order in which the cap is reached is the queue's, so what the cap removes first is the end of the queue: method 2 of the print row at 144, then its method 1, then method 2 at 96, then its method 1, then the static rows still running. Every word that needed a cut row reads no label (cap).
+
+### 13. Deviations and not computed
+
+**Deviations.** None at the plan. Anything forced off this plan after the go takes the conservative option (the word withheld rather than given) and is logged here as it happens.
+
+**Not computed.** A reported barrier of the model (no grid of the plan meets the gate at a K expected to hold the branch); rows at $N$ = 192 and above; the line knot; the sextic $c_6 (B^0)^2$ and the floor test; the quaternion field with its regulator and the log gaps of the kit; separate K for the two gaps; K outside 150 to 1000 (the author's K = 2 and 20 included); boxes other than half-width 6 and free or periodic faces; initial paths other than the linear one; any dynamics; the area of the sheet in its induced metric; any number in physical units; any cell of the scorecard.
