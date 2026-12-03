@@ -24,11 +24,11 @@ All at MIT [`5f7f45d7`](https://github.com/dmobius3/mode-identity-theory/tree/5f
 
 | Equation | Code |
 | --- | --- |
-| the fit and `λ = log(μ)/h₀` | `readcore.Fit`, through `member.read` |
-| `b_g = 10⁻³ \|L_g\|` | `readcore.tolerance`, with `L_g` from `loader.reference` |
-| the admission, and the axis class at a tenth of `b_g` | `readcore.admit` and `readcore.pairs`, the line at `score.FLOOR_TENTH` times `b_g` |
-| the arm judged at `h₀` on its unmutated read | `driver.arm_judgment` |
-| the stops and the verdict | `score.stops`, `score.verdict` |
+| the fit and `λ = log(μ)/h₀` | [`readcore.Fit`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/readcore.py#L19-L44), through [`member.read`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/member.py#L260-L265) |
+| `b_g = 10⁻³ \|L_g\|` | [`readcore.tolerance`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/readcore.py#L176-L178), with `L_g` from [`loader.reference`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/loader.py#L152-L174) |
+| the admission, and the axis class at a tenth of `b_g` | [`readcore.admit`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/readcore.py#L56-L90) and [`readcore.pairs`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/readcore.py#L93-L132), the line at [`score.FLOOR_TENTH`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/score.py#L55) times `b_g` |
+| the arm judged at `h₀` on its unmutated read | [`driver.arm_judgment`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/driver.py#L580-L597) |
+| the stops and the verdict | [`score.stops`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/score.py#L294-L301), [`score.verdict`](https://github.com/dmobius3/mode-identity-theory/blob/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20/score.py#L304-L331) |
 
 ## 3. The run
 
