@@ -815,3 +815,32 @@ Every heavy array is kept local in `research/checkpoints/m5_64/s/` (ignored by g
 | The reader controls | `python -I m5_64_reads.py --selftest C1,C1b,C2,C3,C7,C7b,C7c,C8 --out <FILE>` |
 | C4, C5, C9 | `python -I m5_64_static.py --selftest C4,C5,C9 --out <FILE>` |
 | Summary JSON and plots | `python -I m5_64_report.py` |
+
+## TASK REVIEW OF STAGE S (2026-12-02; approved 2026-12-03)
+
+**Task Duration:** 06:01 (from the go at 16:29 to the review at 22:30, local time of 2026-12-02)
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| K Or Row | Outcome | Word |
+| --- | --- | --- |
+| K = 150, 300, 500 | ✅ B lost on the two finest grids of each | NOT METASTABLE AT K |
+| K = 1000 | 🔶 B = 1 at $N$ = 96 and 144, $E$ near 1483, both rows stopped above the gate | no label (prints) |
+| H48 | ✅ B lost by a slip | LOST, SLIP |
+| H72 | 🔶 B = 1, $E$ = 1489.20, stopped above the gate | no label (print) |
+| H96 | ✅ B = 1, $E$ = 1491.40 | HELD (rests on amendment 2) |
+
+No K read METASTABLE: by § 5 no metastable B = 1 state was found at the K and grids of the plan, no barrier is measured, and the path stage has no row. The controls of the stage were met (the five path controls were not run under a go for stage S alone). A recomputation in a fresh context reproduced all 18 words, the branch words and every control verdict (no blocker, no major, five minor corrections). An adversarial audit in a fresh context found two blockers of wording and record (a control met after the rows had started, now D9; a sentence on the closure cores), three majors of caveat and four minors; all were folded and no word changed. The audit ran on the same model as the writer of the record; the recomputation on another.
+
+**Issues / blockers.** (1) The end words of the four rows that kept B = 1 were set by where the minimizer stopped at the floor of the energy's precision (family: artifact read as result). (2) The words NOT METASTABLE say that this descent from this seed lost B; every loss began within the first 170 iterations, and no row started from a relaxed state. (3) The word HELD of H96 rests on amendment 2, written during the run; under the plan as frozen at the go it reads no label. (4) The one closure at or above the core gate was read at its onset and fell below the gate two reads later.
+
+**Deviations from plan.** D1 to D9 of the findings. The three that bear on the reading: the path controls not run (D1); the control of the end rule moved by amendment 2 after its first try failed on H48 (D8); control C7c met after the rows had started, on an unchanged reader (D9).
+
+**Action needed.** A results post to the author with three points: the words of the stage and their limits; the identity that keeps the registered read OW64-1 from discriminating on this action; two prints proposed before any further stage (descents from a relaxed B = 1 state at K below 1000, and the repeat test on the two ends at K = 1000). Any such print needs a dated amendment and its own go.
+
+**Scope.** The result licenses statements about 18 lattice rows of one action, one seed and one box under one minimizer; it licenses no statement about a barrier, a path, a decay, or the existence of a metastable branch at any K.
+
+**Findings.** On the grids and K of the plan no row with soft gaps kept B = 1 with a word: at K = 150 to 500 the texture lost B early in the descent, and at K = 1000 it kept B = 1 on the two finest grids but stopped above the convergence gate. No barrier is measured. The result is limited by the stops of the minimizer and by a seed far from a relaxed state.
+
+**Research docs created / updated.** This document (amendment 2, the findings of stage S, this review); scripts [`m5_64_energy.py`](../scripts/m5_64_energy.py), [`m5_64_reads.py`](../scripts/m5_64_reads.py), [`m5_64_refs.py`](../scripts/m5_64_refs.py), [`m5_64_static.py`](../scripts/m5_64_static.py), [`m5_64_report.py`](../scripts/m5_64_report.py); summary [`m5_64_stage_s.json`](../data/m5_64_stage_s.json); plots [`m5_64_histories.png`](../plots/m5_64_histories.png) (the key plot), [`m5_64_sections.png`](../plots/m5_64_sections.png), [`m5_64_losses.png`](../plots/m5_64_losses.png); the [roadmap](../m5_roadmap.md).
