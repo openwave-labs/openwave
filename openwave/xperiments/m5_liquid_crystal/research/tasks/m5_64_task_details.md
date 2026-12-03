@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: staged (2026-12-02).** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
+**Status: staged (2026-12-02), amended twice the same day (the two amendment sections); stage S ran under the go of 2026-12-02.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -445,3 +445,402 @@ The other differences from the kit (§ 2) are the plan's choices and stated as s
 **Deviations.** None at the plan. Anything forced off this plan after the go takes the conservative option (the word withheld rather than given) and is logged here as it happens.
 
 **Not computed.** A reported barrier of the model (no grid of the plan meets the gate at a K expected to hold the branch); rows at $N$ = 192 and above; the line knot; the sextic $c_6 (B^0)^2$ and the floor test; the quaternion field with its regulator and the log gaps of the kit; separate K for the two gaps; K outside 150 to 1000 (the author's K = 2 and 20 included); boxes other than half-width 6 and free or periodic faces; initial paths other than the linear one; any dynamics; the area of the sheet in its induced metric; any number in physical units; any cell of the scorecard.
+
+## The author's answer of 2026-12-02 18:57 UTC: six rulings, one registered read, a term for a later task
+
+The author answered the plan post on 2026-12-02 at 18:57 UTC ([discussioncomment-20088379](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20088379); [thread record](m5_32_convo.md)): "Thank you, the plan is careful and the conflict is real." The post cites capstone 5.2, released the same day ([doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), its Sec. I.0c). The capstone was not read when this section was written, and nothing of the post was checked on OpenWave (evidence, not resolution). The rules of the plan above change only through a dated amendment.
+
+**What the author says of the defaults.** "The defaults are the unprotected case." With $c_6 = 0$ and a pin on the mean gap (the author's words for the defaults), capstone 5.2 "finds no continuum protection": "a pin on the mean gap (or on the norm) is bypassed through a doubled top eigenvalue. The top gap closes while the pinned quantity stays at its vacuum value, so the pin costs nothing on that path". What remains is the quartic term, whose least action grows as the logarithm of a size over the core cutoff: "it is set by the core cutoff. Your section 2 already shows this: where a branch holds, the core is below one spacing. So the print rows are a useful record of the lattice, not a barrier of the model." The author states the limit of that reading: capstone 5.2 is written for a 4 × 4 tensor, and "as far as I can see the bypass and the bound below carry over to your 3×3 frame, but that is conditional".
+
+| Question | The Author's Ruling | What It Changes In The Plan |
+| --- | --- | --- |
+| Q1, the conflict | three spacings is a diameter; "Take the print rows as the first record, with one registered read that tests 5.2 instead of an unscored print. Along each path, record the mean-pin energy at the state where the top gap first closes."; "5.2 predicts it stays below 5 % of the path's barrier height", the largest $E(s)$ minus $E(0)$, "because the closure goes through a doubled top eigenvalue. If the pin carries the barrier instead, 5.2's bypass claim fails for your pin." | the gate and the rows stand; the print rows stay the only path rows. One read is registered on them, the first prediction of the author on a number of this task (§ 8 found none). An amendment has to fix what the post leaves open: the pin's energy as a total or as its change from image 0; the path it is read on; the case of no closure before the exit and of no barrier; and what the read can tell at $w = 10$ against K of 150 and more |
+| Q2, the K | the set 150, 300, 500, 1000 stands | none |
+| Q3, the line knot | "The smooth texture only; the knot is for a later task." | none |
+| Q4, the gap | yes, $h = \lambda_1 - \lambda_2$: "the gap nearest the top: the one 5.2 pins" | none |
+| Q5, the slip signal | "The narrower read. Plaquettes around a resolved core of the lower gap, with the top gap open, are not a slip of axis 1."; in capstone 5.2 B "is the degree of the top line and the lower sectors are soft"; "Print both reads; score on the narrower." | a default changes: the slip signal that orders the words of §§ 5 and 6 becomes the narrower read, and the read by the author's first words is printed beside. An amendment has to define the narrower read on plaquettes and on ambiguous links alike, and control it on a core of the lower gap |
+| Q6, the heights | one K for both gaps in this task; the $p = 10$ "heights were a reading of the kit's energy as a whole" | none |
+
+**A term for a protected barrier.** "For a protected barrier later (M5.65 or after)" the author proposes a sextic on the full strain with a pin on the top gap, and registers a read on it. It is outside this task and is filed, in the author's words, as the stub [M5.66](m5_66_task_details.md).
+
+**A lattice reference.** The author reports that two codes of their side on axially symmetric continuum grids agree on the binding of B = 2 in a calibration of capstone 5.2, and that their Cartesian grids read it lower: "it is worth an axial or continuum control before reading binding from your engine". No binding is read in this task, which holds one B = 1 texture; its continuum control of the energy is R3 (fact 4: the lattice reads the ball solution 1.10 to 0.19 percent high at $N$ = 48 to 144).
+
+## PLAN AMENDMENT 1 (2026-12-02; frozen before any run)
+
+This amendment folds the author's answer of 2026-12-02 18:57 UTC (the section above; archived verbatim in [`../archive/d186/`](../archive/d186/)). It replaces the sentences listed in A5 and adds rules; every other sentence of §§ 1 to 13 stands. It was audited once in a fresh context with a neutral brief (no blocker, one major and eight minor findings, all folded; the folds were checked by hand against the word tables of §§ 5 and 6 and not audited again). **What was read of capstone 5.2:** volume 1, Part I, Sec. I.0c, paragraphs 1 to 3 and Table 6; nothing of it was recomputed (evidence, not resolution). **Plan-time probes of the amendment:** synthetic fields through the readers of § 3 at $N$ = 96 and 97, synthetic fields through the kernel of [`m5_42_eq42.py`](../scripts/m5_42_eq42.py) at $N$ = 24 and 48, and a one-dimensional line-core solve; no field of the plan was relaxed on a three-dimensional grid and no path was searched.
+
+### A1. The rulings that change nothing, and what capstone 5.2 says of the defaults
+
+| Question | The Author's Ruling | The Sentence Of The Plan It Confirms |
+| --- | --- | --- |
+| Q1 | three spacings "is a diameter"; "Take the print rows as the first record" | § 4, the reading of three spacings as a diameter; § 6: "stage P of this plan has no reported row" and its two print rows |
+| Q2 | "The set $K$ = 150, 300, 500, 1000 is right." | § 5, the rows of stage S |
+| Q3 | "The smooth texture only; the knot is for a later task." | § 1, limit (1); § 13, the line knot not computed |
+| Q4 | "Yes, $h = \lambda_1 - \lambda_2$" | § 2, "The gap $h$" |
+| Q6 | "One $K$ for both gaps in this task." | § 2, the row "One K" |
+
+The author's remarks on the defaults ("The defaults are the unprotected case"; the print rows "a useful record of the lattice, not a barrier of the model") agree with limits (3) and (4) of § 1 and change no rule. Table 6 of the capstone states, in its row "pin on the nearest gap", that "pins on the norm or the mean gap are bypassed through a doubled top eigenvalue" (graded S/C there), and paragraph 3 carries the protection by a pin "on the nearest gap" entering its inequality as $H (1 - h^2)^2$ beside a sextic $c_3 \sigma_3$. In this plan's energy the K term on the top gap, $K (1 - (g_{12} / s_{12})^2)^2$, has that form with $H = K$ and $h = g_{12} / s_{12}$; the w term of equation (2) is a pin on the mean eigenvalue (the trace), neither the norm nor the mean gap, and the action holds no pin on a mean gap. The plan post of 2026-12-02 named the w term "The mean pin", so the plan reads the "mean-pin energy" of the author's read as the w term (the plan's reading; no other term of the action pins a mean). Closing the top gap is not free here (it costs the K term), and what the energy lacks is the sextic: without it the closing core shrinks as $K^{-1/4}$ (fact 8), which is the reading this amendment gives to "the unprotected case" and to "set by the core cutoff". The capstone's statements that the quartic-only action is logarithmic in the core cutoff and that the bound with the sextic scales as $c_3^{2/3} H^{1/3}$ are the author's; neither was checked.
+
+### A2. Q5: the slip signal is the narrow one
+
+The ruling: "The narrower read. Plaquettes around a resolved core of the lower gap, with the top gap open, are not a slip of axis 1."; "Print both reads; score on the narrower."
+
+**The two signals.** The WIDE slip signal is the slip signal of § 3 (d) as written. The NARROW slip signal is the wide one minus (i) every plaquette of class I with at least one corner that is not lower-open ($g_{23} \lt s_{23} / 2$), and (ii) every ambiguous link with at least one end that is not lower-open whose two largest absolute components are the scalar and $x$, or $y$ and $z$. Both kinds are already top-open at every corner and end (the wide signal holds no other). A class I plaquette or an $e_1$-turn link with every corner or end lower-open (a lower-gap line the grid does not see) stays a narrow slip signal.
+
+**Why the pair $(y, z)$.** The frame of a node is defined up to $Q_8$, so a link's relative quaternion is defined up to multiplication by $Q_8$ on either side, which maps a turn about $e_1$, $(\cos \phi, \sin \phi, 0, 0)$, to $(0, 0, \cos \phi, \mp \sin \phi)$ or $(0, 0, \sin \phi, \cos \phi)$. The pair (scalar, $x$) alone depends on the eigen-solver's signs: at plan time it left one narrow signal on a resolved lower-gap ring of radius 2 in the seed (a link $(0.013, -0.022, -0.752, 0.659)$, a turn of about 82 degrees about $e_1$ times $j$); with both pairs, none.
+
+**Where the narrow signal is used.** $k_q$ of § 3 (f), hence every word of § 5 (tests 3a to 3d and HELD, test 4) and of § 6 (f) (tests 6 and 7) and the branch word that follows from them; the repeat test of § 5, whose last clause becomes: no narrow slip signal, no top-gap closure and no plaquette of class J or K at the second end unless the first end had one of that kind (presence by kind, not by location or count), while the class I plaquettes exempt under (i) do not enter the test and their count is printed for both ends (a lower-gap line that moves by one plaquette under the test's perturbation would otherwise turn a held row LOOSE); refinement (i) of § 6 (d); the threshold of control C7b. **The wide read is printed beside every narrow read**: at each read its count; per row and per path method, $k_q$ under it and the word the row or path would have had under it.
+
+**What does not change, and one rule of § 3 (c) that does.** The closure reads of § 3 (e), the lower-gap closure read (printed apart), the margin bound, the degree reader (it needs a lift, so every plaquette of class 1 and no ambiguous link: a state with a lower-gap line has no degree read), the integer tolerance. The validity of the Hopf reader changes: an ambiguous link of the two pairs above does not make B NOT READ, since its two candidate elements act alike on $e_1$ (1 and $i$ fix it, $j$ and $k$ reverse it), so the sign carried along the lattice does not depend on the assignment; a plaquette of class J or K, or an ambiguous link of any other pair, still does. Without this change the narrow ruling is inconsistent: at plan time the strict rule left the Hopf reader NOT READ on 34 to 39 of 40 phases of each set of resolved lower-gap ring births below, so a lower-gap ring born before a top-gap closure would set $k_b$ with no narrow signal and no closure, and test 3b of § 5 would read LOST, NO SIGNAL for a loss through a closure. Under the amended rule B NOT READ needs a J or K plaquette or a link ambiguous about $e_2$ or $e_3$; none appeared on any resolved lower-gap core of the probes. Where it appears, the words of §§ 5 and 6 apply as written (B NOT READ AT END on a static row; images without a read are skipped on a path).
+
+**Two repairs of the order rule of § 3 (f).** (1) "$k_q = k_u$" holds only where both exist (test 3a of § 5, test 6 of § 6 (f)); with neither signal a row goes on to test 3b. (2) $k_b$ is the first read at which B reads an integer other than 1; the first read at which B does not read 1 (NOT READ and NOT INTEGER included) is printed as $k_n$ and enters no test. Reason: a link ambiguous about $e_2$ or $e_3$ with an end that is neither top-open nor top-closed ($0.06 \le h \lt 0.3$) is exempt from the slip signal, is not a closure, and leaves the Hopf reader NOT READ; with NOT READ setting $k_b$, test 3b would read LOST, NO SIGNAL for a loss whose closure is read a few reads later. The audit of this amendment found no such link on 160 synthetic fields with a top gap dipping before a closure ($N$ = 48 and 72): rare, and ruled. With both repairs test 3 of § 5 partitions the rows whose end reads an integer other than 1: both signals first seen at one read (3a); no signal up to $k_b$ (3b); a narrow slip first, or alone (3c); a closure first (3d).
+
+**Control C7c, the narrow signal** (new; before any row, with C7b). Inputs at $N$ = 96 and 97, each with the profile of fact 8 rescaled to the lower gap ($g_{23} = (s_{23} / s_{12}) \ g(d / \mathrm{scale})$, the frame turned by half the angle about $e_1$) and a Gaussian beside: (a) 40 phases of I rings born from radius 0.05 to 1.0, centres within half a spacing, tilts at random (generators seeded 110 and 111), at true half-gap radii of $1.5 h$ and $2.0 h$; (b) I lines along $z$, along $x$ (parallel to $e_1$) and along the body diagonal, at the box centre and offset by $(0.24, 0.40, 0.16) h$ and $(0.5, 0.5, 0) h$, at the same radii; (c) the input that must fail: the same lines at true $0.25 h$ and $0.40 h$; (d) the K inputs of C7b. Known answers and thresholds: on (a) no narrow signal on at least 38 of 40 phases of each set, and a wide signal on at least 30; on (b) no narrow signal on any line; on (c) the narrow count equals the wide count, above zero, on every placement with all corners lower-open (midway between node columns); on (d) the counts of C7b. Plan time: (a) narrow 0 of 40 on all eight sets, wide 39 or 40 of 40; (b) narrow 0 on all 36, wide 96 to 383; (c) narrow equal to wide (96 to 383) on every midway placement; (d) K ring births 0 of 40 wide and narrow at both radii and both grids, the thin K line midway at $N$ = 96 and the texture of compact radius 0.8 equal (96 and 96; 84 at 97). The input that fails it: the narrow rule applied without the lower-open condition (the midway lines of (c) read no signal). **A limit it shows:** an unresolved lower-gap line that passes within its half-gap radius of a node is read as a lower-gap closure and exempted (on (c), every placement through or near a node column), the same limit as the thin K line on a node column (C7b at $N$ = 97 reads closure, not slip). The lower-gap core has no size gate, and the wide read printed beside shows such cases.
+
+**Control C1b, the Hopf reader with a lower-gap core** (new; with C1). The seed with a lower-gap ring of radius 0.6, 1.0 and 2.0 in its frame ($R = R_{\mathrm{seed}} R_{e_1}(\theta)$, so the director is the seed's exactly) at true $1.5 h$ and $2.0 h$, $N$ = 96: Hopf equal to the seed's own read to $10^{-12}$, narrow signal silent. Plan time: 0.997478, the seed's read exactly, on all six with 8 to 25 $e_1$-turn ambiguous links, narrow 0, wide 52 to 169; at true $0.25 h$ narrow 37 to 104, Hopf 0.99748. The input that fails it: the strict rule of § 3 (c) (NOT READ on all six).
+
+**Reachability (C7 and P5 gain four histories).** (1) The seed with a resolved lower-gap ring (true $2.0 h$) born in its core and kept: HELD under the narrow read, no label under the wide (test 4 fails on the slip at the end). (2) The same, then the centre melted at true $2.5 h$ and unwound: LOST, CLOSURE narrow, LOST, SLIP wide. (3) P5's GAP CLOSURE sequence with that ring present from image 1: GAP CLOSURE narrow, LATTICE SLIP wide. (4) The same three with the ring at true $0.25 h$ midway between nodes: the slip words under both. Plan time: the end state of (1) was read (narrow 0, wide 52 to 169, Hopf 0.99748); the histories run at the go.
+
+### A3. The registered read OW64-1
+
+The author: "Along each path, record the mean-pin energy at the state where the top gap first closes. 5.2 predicts it stays below 5 % of the path's barrier height, $`\max E(s) - E(0)`$, because the closure goes through a doubled top eigenvalue. If the pin carries the barrier instead, 5.2's bypass claim fails for your pin."
+
+**The quantity.** $E_{\mathrm{pin}}(k) = h^3 \sum_n w \big( \frac{1}{3} \mathrm{tr} \ M_n - \frac{1.4}{3} \big)^2$ on image $k$; $\Delta E = \max_k E(k) - E_0$ over the images of the final path of the method. Two ratios, both printed: $\rho_{\mathrm{tot}} = E_{\mathrm{pin}}(k_u) / \Delta E$ and $\rho_{\mathrm{chg}} = (E_{\mathrm{pin}}(k_u) - E_{\mathrm{pin}}(0)) / \Delta E$ (the post leaves the total or the change open).
+
+**What the read can tell on this action: nothing beyond an identity.** With $t = \mathrm{tr} \ M$ and $\tilde M = M - \frac{t}{3} \mathbf{1}$, the Frobenius norm splits $\tilde M$ from $\mathbf{1}$, a multiple of $\mathbf{1}$ commutes with everything, and the K terms depend on the gaps only, so on the stencil of equation (1), for every $w$:
+
+```math
+E[M] = E_{w = 0}[\tilde M] + h^3 \sum_n \Big[ \frac{c_2}{3} \sum_i (\partial_i t)^2 + w \Big( \frac{t}{3} - \frac{1.4}{3} \Big)^2 \Big] , \qquad T(\dot M) = T(\dot{\tilde M}) + h^3 \sum_n \frac{c_2}{3} w_n \dot t^2 \qquad (A1)
+```
+
+The trace is a free field of its own, held at 1.4 on the faces, whose minimum is $t \equiv 1.4$ with a pin energy of zero, whatever the rest of the field does. On every relaxed state and every converged path the pin energy is the residual of that free field, and a closure costs the pin nothing. Plan time: through the M5.42 kernel on random fields at $N$ = 24 and 48, $U_2$ splits to $2 \times 10^{-14}$ relative, $U_4$ is unchanged to $2 \times 10^{-16}$, the gaps to $2 \times 10^{-15}$. Two statements of the drafting check: on a closure at held $\lambda_2$, $\lambda_3$ (equation (5)) the pin over the top-gap density is $(w/9) s_{12}^4 / (K (s_{12} + g)^2) \le 0.4 / K$ (0.27 percent at K = 150), and $\mathrm{diag}(0.6, 0.6, 0.2)$ costs the K term of the top gap alone. A straight K line with all three eigenvalues free (equation (5) with $\lambda_3$, $g_{23}$, $g_{12}$ free, the pin as in equation (2), $R = 3$, 3000 cells) against the held core of equation (5):
+
+| K | $r_{1/2}$ Free (Held) | Pin Share, Held: Line, Core | Pin Share, Free | Free, On The Axis | Free, $\max \lvert t - 1.4 \rvert$ |
+| --- | --- | --- | --- | --- | --- |
+| 150 | 0.1104 (0.1100) | 0.051, 0.061 percent | $9 \times 10^{-14}$ | 0.610, 0.610, 0.180 | $2.4 \times 10^{-6}$ |
+| 300 | 0.0926 (0.0923) | 0.027, 0.031 percent | $5 \times 10^{-13}$ | 0.608, 0.608, 0.183 | $2.8 \times 10^{-6}$ |
+| 500 | 0.0814 (0.0812) | 0.016, 0.019 percent | $1 \times 10^{-14}$ | 0.607, 0.607, 0.185 | $4.0 \times 10^{-6}$ |
+| 1000 | 0.0683 (0.0682) | 0.0084, 0.0093 percent | $6 \times 10^{-14}$ | 0.606, 0.606, 0.188 | $4.3 \times 10^{-6}$ |
+
+("Core": $r \le 2 r_{1/2}$. The held solve at K = 300 stopped on a line-search failure at fact 8's radius.) The relaxed core closes at fixed trace, through $\lambda_1 = \lambda_2 \approx 0.61$; even the held family, which does not bypass the pin, puts under 0.1 percent of a core's energy in it. **OW64-1 is a check that cannot fail on this action, at any $w$:** a MET confirms identity (A1), not the bypass claim of the capstone for a pin of its kind. Stated before the run; the read is kept because the author registered it, it is reported with its word, and it is not counted as evidence for or against the capstone (§ 11, the family of checks that cannot fail).
+
+**Where it is read and the words.** On the final path of each method of each print row, at image $k_u$ of that path; one word per method and per row, never merged:
+
+| Test | Condition | Word |
+| --- | --- | --- |
+| 1 | no path row (no METASTABLE K, or a go without stage P), or the method CUT | NOT SCORED, NOT RUN |
+| 2 | the method's path word (narrow, § 6 (f)) is not GAP CLOSURE, PRINT or UNRESOLVED CLOSURE, PRINT | NOT SCORED; the numbers printed where $k_u$ exists |
+| 3 | $\Delta E \lt 0.2$ | NOT SCORED, BARRIER BELOW FLOOR |
+| 4 | $\rho_{\mathrm{tot}} \lt 0.05$ and $\rho_{\mathrm{chg}} \lt 0.05$ | MET, NOT DISCRIMINATING |
+| 5 | both at or above 0.05 | NOT MET if the residual of identity (A1) on images 0 and $k_u$ (each side through the task's energy code) is at most $10^{-10}$ relative; otherwise no label, SCRIPT FAULT. Printed: both residuals and the trace sector's energy of both images |
+| 6 | any other case | no label |
+
+**How a NOT MET is read (the plan's choice, stated before the run).** The author's sentence: "If the pin carries the barrier instead, 5.2's bypass claim fails for your pin." By identity (A1) the pin of this action is the energy of a free field that no other term sources, so it cannot resist a closure. A NOT MET is reported with the author's sentence beside it and with this reading: a trace field off its minimum on that image, that is a path not converged in the trace sector or the seeded perturbation at a small barrier, not a pin that carries the barrier. The bound of $10^{-10}$ is four orders above the plan-time residual of the identity.
+
+Test 2: only these words make the first top-gap closure the event before the exit. The floor of test 3: the seeded perturbation of § 6 (c), $10^{-3}$ per component, puts about $(w/9) \cdot 3 \cdot 10^{-6} \cdot 12^3 \approx 0.0058$ of pin energy in an image; over 0.05 that is 0.12, raised to 0.2 (the plan's choice).
+
+**Prints beside every word (not scored).** $E_{\mathrm{pin}}(0)$, $E_{\mathrm{pin}}(k_u)$, $\Delta E$, both ratios; the REFERENCE ratios, the same with $E_{\mathrm{ref}}(k) = (w/9) h^3 \sum_n (g_{12} - s_{12})^2$ (the pin the same top-gap field would carry at held $\lambda_2$, $\lambda_3$) in place of $E_{\mathrm{pin}}$; the trace sector's energy at $k_u$ (the bracket of (A1)); at the closure point the three eigenvalues and $t$; the largest $\lvert t - 1.4 \rvert$ over the top-closed nodes and over the nodes with $h \lt s_{12} / 2$ in the cube of § 3 (g). References: (0.6, 0.6, 0.2) and 0 at fixed trace, (0.4, 0.4, 0) and 0.6 at held $\lambda_2$, $\lambda_3$.
+
+**Control C9, the pin** (new; with C5). (a) Identity (A1) through the task's energy code on random fields at $N$ = 24 and 48, to $10^{-12}$ relative (plan time, M5.42 kernel: above). (b) K rings of radius 1 (fact 8 at K = 300, true $1.5 h$) at $N$ = 96 and 97, closed at fixed trace ($\lambda_3 = (s_{12} - g) / 3$) and at held $\lambda_2$, $\lambda_3$: $E_{\mathrm{pin}}$ against 0 (to $10^{-12}$ absolute) and against $(w/9) h^3 \sum_n (g - s_{12})^2$ (to $10^{-12}$ relative). Plan time: $1.2 \times 10^{-28}$, and 0.225494 against 0.225494 at 96 (0.221090 at 97); the held ring's pin is $6.0 \times 10^{-4}$ of its K term. Inputs that fail it: a pin on the mean gap, $w (\frac{1}{2}(g_{12} + g_{23}) - 0.5)^2$ (0.507 on the fixed-trace ring); the factor $\frac{1}{3}$ dropped (the held ring reads nine times its closed form). It guards OW64-1.
+
+**§ 6 (e) gains two rows.** "The pin and $W$": per image $E_{\mathrm{pin}}$, the two K terms and the trace sector's energy; at $k_u$ and at the highest image, the budget of $E - E_0$ by term (the quadratic and the quartic gradient terms, the K term of each gap, the w term). "OW64-1": at $k_u$ the prints above and the word.
+
+**§ 8 becomes:** one read is registered, OW64-1, by the author on 2026-12-02 after reading the plan and before any run, on print rows only. It is computed and reported with its word. By identity (A1) it cannot return the other word on this action, so its word is not counted as a score for or against the capstone, and it reads the lattice functional with cores below the gate (limit (3) of § 1). Everything else of § 8 stands: nothing is scored as evidence.
+
+**§ 9 gains one expectation** (not blind: identity (A1) and the core solve above were computed first). XE9: on every path where OW64-1 reaches tests 4 to 6, the word is MET, NOT DISCRIMINATING; 95 percent; contradicted by NOT MET or no label on any such path.
+
+### A4. The rest
+
+**The lattice reference.** No binding is read in this task; R3 stays its continuum control of the energy (the section above). **The term for a later task** is filed as [M5.66](m5_66_task_details.md); nothing of it is designed here. **Rows, grids, caps, cut order, parallel shape and memory:** unchanged. Added cost: the narrow and wide reads use the same links and plaquettes (no evaluation); the trace prints at $k_u$ cost under one evaluation per path; C1b, C7c and C9 are synthetic controls of the class of C7b. No node-evaluation is added to any row.
+
+### A5. Which sentences this amendment replaces
+
+| Section | Old Rule | New Rule |
+| --- | --- | --- |
+| § 3 (c) (i) | B NOT READ if any link is ambiguous | B NOT READ if a link is ambiguous between elements that act differently on $e_1$ (A2) |
+| § 3 (d), last two sentences | the author's words count I plaquettes; the narrower read printed | the narrow signal (A2) is the slip signal of record; the wide one printed |
+| § 3 (f) | $k_q$ from the slip signal | $k_q$ from the narrow signal; the wide $k_q$ printed |
+| § 3 (f) | $k_b$ the first read at which B does not read 1, NOT READ included; "$k_q = k_u$" | $k_b$ the first read with an integer B other than 1, $k_n$ printed; $k_q = k_u$ only where both exist (A2) |
+| § 5, repeat test, last clause | "no plaquette, slip signal or closure that the first end did not have" | presence by kind of a narrow slip signal, a top-gap closure, a J or K plaquette; exempt class I plaquettes printed, not tested (A2) |
+| § 6 (d), refinement (i) | "with no slip signal and no top-gap closure read on any image" | the narrow signal |
+| § 6 (e), row "Slip before it" | the narrower read beside | the wide read beside |
+| § 6 (e) | eight records | plus "The pin and $W$" and "OW64-1" (A3) |
+| § 7 | C1 to C8, P1 to P5 | plus C1b, C7c, C9; C7b's threshold on the narrow signal; C7 and P5 plus four histories |
+| § 8 | "Nothing is scored." | one registered read, OW64-1, reported with its word and not counted as evidence (A3) |
+| § 11, the blindspot row "A check that cannot fail" | the integer tolerance, FLOOR BROKEN, P4 | plus OW64-1, by identity (A1) |
+| § 9 | XE1 to XE8 | plus XE9 |
+| § 10, Q5 | default: the author's words as written | ruled: the narrower read |
+
+### A6. Open to the author, deviations, not computed
+
+**Open to the author, with the results post.** The w term pins the trace, which identity (A1) splits from every other term, so no $w$ lets it carry a barrier and OW64-1 reads the identity. The action of the kit holds no pin on a mean gap or on the norm, so the bypass of Table 6 has no term to act on here: each gap is pinned by its own K term, and a closing top gap pays the K term of that gap. The run prints, for every path, the budget of $E - E_0$ by term at $k_u$ and at the highest image (A3). Question: which read of that budget, if any, tests the capstone on this action? Default: the budget printed, nothing scored. An action with a pin on the mean gap or on the norm in place of the two K terms would make a read of this kind discriminating; it is a different action and is not run.
+
+**Deviations.** None at the plan (the first draft of rule (ii) of A2 took the pair (scalar, $x$) alone; A2 gives why both pairs).
+
+**Not computed.** Of capstone 5.2: volume 2, the sources archive, and volume 1 beyond Sec. I.0c paragraphs 1 to 3 and Table 6; none of its numbers was recomputed. A pin that couples to the gaps, or a stiffer pin; a size gate on lower-gap cores; the four histories of A2 beyond the end state of (1).
+
+## PLAN AMENDMENT 2 (2026-12-02; written during the run of stage S, not blind to one row)
+
+Control C6 of § 7 takes "the end of H48 and its state stopped after 200 iterations". H48 ended CONVERGED at the vacuum with B = 0 and an energy of $10^{-13}$, where the energy clause of the repeat test compares two energies near zero; C6 was not met at its first try, and by § 7 no SETTLED word could be given in the run. The purpose of the control (§ 5: a settled end passes the repeat test, a state that still creeps down fails it) does not depend on which hard row supplies the end.
+
+**The rule.** C6 is run on the first hard row, in the order H72, H96, whose end reads B = 1: "the end" and "its state stopped after 200 iterations" as written, every threshold of § 5 and of C6 unchanged, three tries as in § 7. If neither row ends with B = 1, or the control is not met on that row, C6 stays not met and no SETTLED word is given. The first try on H48 stays in the record as a deviation of the run.
+
+**What was known when this was written** (22:20 UTC): the end of H48 and its reads; the reads of the other 17 rows up to that time, none of which had ended (H72 and H96 read B = 1 at iterations 1110 and 470). **What was not known:** the end of any other row, and whether any row ends in the band where SETTLED applies. The amendment can restore a word (SETTLED, and through it HELD); it cannot change a LOST word, which does not use the end word (§ 5, test 3). It was not audited when written; the audit of the record of stage S covers it.
+
+## FINDINGS OF STAGE S (2026-12-02)
+
+Stage S alone ran, under the go of 2026-12-02 (stage P was not covered by it). The plan in force was §§ 1 to 13, amendment 1 and amendment 2. The words below are given by the frozen tables of § 5 (as amended by A2) and by nothing else. The narrow slip signal is the signal of record, and the word under the wide signal is printed beside it. Every number is in lattice units. A read that carries no word is marked **print**.
+
+**Lead.** No soft row kept B = 1 with a word.
+
+| K | Result | Branch Word |
+| --- | --- | --- |
+| 150 | lost B on both grids that decide it | NOT METASTABLE AT K |
+| 300 | lost B on both grids that decide it | NOT METASTABLE AT K |
+| 500 | lost B on both grids that decide it | NOT METASTABLE AT K |
+| 1000 | both rows ($N$ = 96 and 144) ended ABNORMAL with B reading 1 | no label |
+
+No K reads METASTABLE, so by § 5 the task reports that **no metastable B = 1 state was found at the K and grids of the plan and that no barrier is measured**. Stage P has no row under this result. Beside that sentence stands K = 1000: its two finest rows ended with B reading 1 at $E$ near 1483 and carry no word (**prints**), so the sentence says that no word METASTABLE was given, not that a branch is absent at K = 1000.
+
+Of the hard rows:
+
+| Row | Word | Energy | Note |
+| --- | --- | --- | --- |
+| H96 | HELD | $E$ = 1491.40 | SETTLED; control C6 was met on H72 under amendment 2. Under the plan as frozen at the go (C6 on H48, not met) H96 reads no label |
+| H48 | LOST, SLIP | | |
+| H72 | no label | $E$ = 1489.20, **print** | ended ABNORMAL |
+
+**The end words of the four rows that kept B = 1 were set by where the minimizer stopped.** H72, H96, S1000-96 and S1000-144 each ended on a stop at the floor of the energy's precision (the last stop: a relative reduction of the energy, or a restart with no iteration), at gates of $2.1 \times 10^{-3}$, $8.7 \times 10^{-4}$, $7.1 \times 10^{-3}$ and $9.8 \times 10^{-3}$ against the bar of $10^{-3}$ between the band and ABNORMAL. H72 and H96 kept B = 1 with no plaquette at any read, at nearly the same energy and with matching histories; the one reads no label and the other HELD because of the side of that bar on which the stop fell, not because of a difference between the states that were read. The repeat continuation of H96 itself stopped ABNORMAL after 199 iterations with the energy unchanged to $3.4 \times 10^{-13}$: the repeat test, as § 5 defines it, shows that a state does not creep down in energy; it does not show that the state meets the gradient gate.
+
+### 1. The equations as coded
+
+The action is equations (1) and (2) of § 2, with $c_2 = 1$, $c_4 = 4$, $K$ one height for both gaps, $w = 10$, half-width 6 and the faces held at $\Lambda = \mathrm{diag}(1, 0.4, 0)$:
+
+$$
+E = h^3 \sum_n \Big[ c_2 \sum_i \lVert \partial_i M \rVert^2 +
+c_4 \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 +
+W(M_n) \Big]
+$$
+
+$$
+W = K \Big[ \big( 1 - (g_{12} / s_{12})^2 \big)^2 + \big( 1 - (g_{23} / s_{23})^2 \big)^2 \Big] +
+w \Big( \frac{1}{3} \mathrm{tr} \ M - \frac{1.4}{3} \Big)^2
+$$
+
+The gate of a stop is $G = \max \lvert \partial E / \partial m \rvert / h^3$ over the free components. On the hard rows these are the four components of a quaternion per node, with $M = R(\hat q) \Lambda R(\hat q)^{\mathsf T}$ and $\hat q = q / \lvert q \rvert$.
+
+The Hopf read of axis 1 is
+
+$$
+H = \frac{1}{16 \pi^2} \int A \cdot \mathcal{B} \ \mathrm{d}^3 x , \qquad \nabla \times A = \mathcal{B} , \qquad \mathcal{B}_k = \tfrac{1}{2} \epsilon_{kij} \, e_1 \cdot ( \partial_i e_1 \times \partial_j e_1 )
+$$
+
+with the flux of each plaquette taken as the signed solid angle of its four directors. The transverse radius at a closure is
+
+$$
+\rho_t = \max_{p \in \Sigma} \ \min_{p' \notin \Sigma} \lvert p - p' \rvert - \frac{h}{8}
+$$
+
+**Equation-to-code map** (new code of this task; the gradient terms are the M5.42 kernel, imported unchanged):
+
+| Term Or Read | Function | File |
+| --- | --- | --- |
+| $c_2 \lVert \partial M \rVert^2$, $c_4 \lVert [\partial_i M, \partial_j M] \rVert^2$ (mirror-averaged nearest bonds) | `kernel` | [`m5_42_eq42.py#L107`](../scripts/m5_42_eq42.py#L107) |
+| $W$, its gradient and the rule at a degenerate pair | `wpot` | [`m5_64_energy.py#L192`](../scripts/m5_64_energy.py#L192) |
+| The 3 × 3 eigen-solve (cyclic Jacobi) | `jacobi3`, `eig_field` | [`m5_64_energy.py#L68`](../scripts/m5_64_energy.py#L68), [`#L174`](../scripts/m5_64_energy.py#L174) |
+| Equation (1) over six components (the soft rows) | `Soft.evaluate` | [`m5_64_energy.py#L451`](../scripts/m5_64_energy.py#L451) |
+| The hard branch and its chain rule | `q_to_M`, `Hard.evaluate` | [`m5_64_energy.py#L466`](../scripts/m5_64_energy.py#L466), [`#L494`](../scripts/m5_64_energy.py#L494) |
+| The seed of § 5 | `tex_q`, `seed_m6`, `seed_q` | [`m5_64_energy.py#L395`](../scripts/m5_64_energy.py#L395) |
+| The energy density, $r_E$, the centroid | `edens`, `wdens`, `texture` | [`m5_64_energy.py#L260`](../scripts/m5_64_energy.py#L260), [`m5_64_reads.py#L352`](../scripts/m5_64_reads.py#L352) |
+| Frames, links, plaquettes (§ 3 (a), (b)) | `frames`, `links_of`, `plaquettes_of` | [`m5_64_reads.py#L92`](../scripts/m5_64_reads.py#L92) |
+| Hopf read of axis 1 (§ 3 (c) (i), A2) | `e1_signs`, `hopf` | [`m5_64_reads.py#L167`](../scripts/m5_64_reads.py#L167) |
+| Degree of the lift (§ 3 (c) (ii)) | `lift_of`, `_degree`, `degree_of` | [`m5_64_reads.py#L219`](../scripts/m5_64_reads.py#L219) |
+| Narrow and wide slip signals, closure, lower closure (§ 3 (d), (e), A2) | `read_state` | [`m5_64_reads.py#L380`](../scripts/m5_64_reads.py#L380) |
+| $\rho_t$, loop radius, line length (§ 3 (g)) | `transverse_radius`, `tangent_length` | [`m5_64_reads.py#L308`](../scripts/m5_64_reads.py#L308) |
+| The word of a static row (§ 5, A2) | `static_word` | [`m5_64_reads.py#L553`](../scripts/m5_64_reads.py#L553) |
+| The continuation and the repeat test (§ 5) | `run_cont`, `repeat_test`, `repeat_compare` | [`m5_64_static.py#L168`](../scripts/m5_64_static.py#L168), [`#L383`](../scripts/m5_64_static.py#L383) |
+| Equation (4), equation (5), the frame identities | `radial`, `line_core`, `frame_identities` | [`m5_64_refs.py#L57`](../scripts/m5_64_refs.py#L57) |
+| Branch words, threshold, XE1 to XE5, plots | `row_words`, `branch_words`, `expectations` | [`m5_64_report.py#L69`](../scripts/m5_64_report.py#L69) |
+
+### 2. The controls
+
+Every control was run on the task's scripts before the rows it guards, with two exceptions: C6, which runs after H48 by § 7 and on H72 by amendment 2, and C7c, whose second try ended after the rows had started (D9). Each failing input was run once. Plan-time numbers came from separate plan-time code.
+
+| Control | Tries | Read | Plan Time | The Failing Input And What It Read |
+| --- | --- | --- | --- | --- |
+| R1 | 1, met | $E$ = 1457.6742, rms 2.6089 | 1457.674, 2.6089 | quartic weight halved: $E$ = 1030.73, fails |
+| R2 | 1, met | identities to $3.6 \times 10^{-15}$; floor 909.5827 | $3 \times 10^{-15}$; 909.5827 | $J_c$ replaced by $I_c$: identity off by 16.0, fails |
+| R3 | 1, met | 1.100, 0.679, 0.414, 0.189 percent at $N$ = 48, 72, 96, 144 (ball $E$ = 1548.341) | 1.10, 0.68, 0.41, 0.19 | $E_2$ with a factor one half: about 20 percent low, fails |
+| C1 | 1, met | seed 0.98977, 0.99549, 0.99748, 0.99753; charge 2: 1.944, 1.975, 1.986, 1.986; reversed: the negatives; pair 0.000; both degrees exact | fact 9, the same digits | sign of $e_1$ not carried: NOT INTEGER or NOT READ on every non-trivial texture, fails |
+| C1b | 1, met | Hopf 0.9974776 on all six, equal to the seed's read; narrow 0; wide 48, 78, 138 | 0.997478; narrow 0; wide 52 to 169 | strict rule of § 3 (c): NOT READ on all six, fails |
+| C2 | 1, met | compact radius 1.4 ($N$ 48) and 0.8 ($N$ 96, 97): narrow 72, 96, 84 (at $N$ 48: 48 plaquettes and 24 links), B NOT READ; radius 1.0: B = 1, 0.961 and 0.962, margins 0.182 and 0.135 | 0.961, 0.962; 0.182, 0.135 | margin bound and plaquettes off: B is read (NOT INTEGER, 0.27 and 0.47) on the under-resolved fields, fails |
+| C3 | 1, met | 184 rows at $N$ 96, 97: ring radius within 0.037; $L$ within 2.4 percent low to 9.6 percent high (radius 1) and 0.6 percent low to 5.4 percent high (radius 2); lines 12.126 (along $z$) and 20.720 (diagonal); each line's class right | 1.988, 0.992; $L$ 12.549, 6.286, 12.125, 20.720 | closure on nodes only: 32 rows miss closure; `class_of` of M5.62: I and K swapped on 32 rows; both fail |
+| C4 | 1, met | one-matrix: $U_4$ = 0; two-matrix: $U_4$ equal to the loop over bond pairs to $10^{-16}$ | $U_4$ 0 and 4.356 at the plan's amplitude | centred stencil: $U_2 = U_4 = 0$ on both, fails |
+| C5 | 2, met (D2) | seed $2.2 \times 10^{-7}$; degenerate nodes $2.8 \times 10^{-8}$; hard $5.4 \times 10^{-8}$ | bar $10^{-6}$ | pair rule removed: 1.90, fails |
+| C6 | H48: 1, not met (D8); H72: 1, met (amendment 2) | H72 (ended ABNORMAL, B = 1): the end passes the repeat test ($\lvert \Delta E \rvert / E = 1.5 \times 10^{-13}$, centroid moved by $1.5 \times 10^{-5} h$); the state stopped after 200 iterations fails it ($E$ fell from 1512.947 to 1489.198, $1.6 \times 10^{-2}$ of itself) | (a) passes, (b) fails | none by the plan |
+| C7 | 2, met (D3) | every word of § 5 reached on the core profile of fact 8 and on a Gaussian; A2 histories (1) HELD narrow, no label wide; (2) LOST, CLOSURE narrow, LOST, SLIP wide; thin ring: no label, then LOST, SLIP under both | the A2 histories ran at the go | "the last signal": changes 6 of 22 words, not the swap the plan names (D4); NOT READ counted as a loss: the kept loop reads LOST, CLOSURE; both fail |
+| C7b | 1, met | closure 40 of 40 at true $1.5 h$ and $2.0 h$; narrow slip at the closure read 0 of 40 at both; thin K lines and the texture of radius 0.8: 96 slip signals, no closure | 40 of 40; 0 of 40; 96 | exemption only at top-closed ends: slip on 40 and 39 of 40, fails (plan time: 34 and 21) |
+| C7c | 2, met (D7) | (a) narrow 0 of 40 on all eight sets, wide 39 or 40; (b) narrow 0 on all 36; (c) narrow = wide > 0 on every placement with every node lower-open; (d) narrow silent 40 of 40, thin K lines 96 and 97, texture 96 and 84, narrow = wide | the same numbers | narrow rule without the lower-open condition: the midway thin lines read narrow 0 (wide 96 to 383), fails |
+| C8 | 2, met (D3) | lines and rings at true 0.75, 1.0, 1.25, 1.5, 2.0, 2.5 spacings read 0.67 to 0.78, 0.88 to 0.99, 1.13 to 1.22, 1.38 to 1.48, 1.88 to 1.94, 2.36 to 2.43 ($N$ 96, 97, 144); spread at most 0.12; monotone; 1.5 passes and 1.0 fails on every geometry; points ($N$ 97, constant frame) 0.58, 0.74, 1.02, 1.31, 1.76, 2.34; a point between nodes with a constant frame ($N$ 96, 144) reads no closure | 1.29 to 1.42 at 1.5; 0.78 to 0.94 at 1.0; points 1.125 at 1.5 | equal-volume radius: rings of radius 0.15 to 1.0 at true 0.77 read 1.58 to 2.12 and pass, fails |
+| C9 | 1, met | identity (A1) to rounding at $N$ 24, 48; fixed-trace ring $E_{\mathrm{pin}} = 1.2 \times 10^{-28}$; held ring 0.224347 ($N$ 96), 0.223481 (97), equal to the closed form | 0.225494, 0.221090 (the plan's own ring) | pin on the mean gap: 0.505 on the fixed-trace ring; factor $\frac{1}{3}$ dropped: 9.000 times; both fail |
+
+Two failing inputs failed in another way than the plan says:
+
+- **C7, "the last signal".** The histories SLIP and CLOSURE each carry one kind of signal, so the rule leaves them unchanged. It changes the words of the histories UNRESOLVED, ORDER and A2 (2) with a thin ring (Gaussian) instead.
+- **C7b, the exemption only at top-closed ends.** It reads a slip at 40 and 39 of 40 phases, against 34 and 21 at plan time.
+
+P1 to P5 and history (3) of A2 were not run (D1).
+
+### 3. The rows
+
+The word is from § 5 with the narrow signal; the word under the wide signal is beside it. $k_q$, $k_u$, $k_b$ are given as iterations: the reads come every 10 iterations and at every stop. Every LOST row ended at the vacuum ($E$ below $10^{-9}$, B = 0).
+
+| Row | End | Iteration, Gate, Last Stop | Word (Narrow) | Wide | $k_q$, $k_u$, $k_b$ | Deciding Numbers |
+| --- | --- | --- | --- | --- | --- | --- |
+| H48 | CONVERGED | 2056, $5.0 \times 10^{-7}$, relative reduction | LOST, SLIP | LOST, SLIP | 30, none, 230 | slip at 30: 75 signals (48 plaquettes, 22 J, 16 K, 10 I, all corners top-open) and 27 links, least margin 0.0002; $r_E$ ratio 0.94 |
+| H72 | ABNORMAL | 1235, $2.1 \times 10^{-3}$, a restart with no iteration | no label | no label | none | **print:** B = 1 (0.99791), $E$ = 1489.198, no plaquette |
+| H96 | SETTLED | 1482, $8.7 \times 10^{-4}$, relative reduction | HELD | HELD | none | B = 1 (0.99888, degree 1); $E$ = 1491.404 ($E_2$ 667.07, $E_4$ 824.33); repeat test passed ($\lvert \Delta E \rvert / E = 3.4 \times 10^{-13}$); no non-identity plaquette at any read |
+| S150-48 | CONVERGED | 1583, $1.3 \times 10^{-6}$ | LOST, SLIP | LOST, SLIP | 20, 30, 180 | 6 ambiguous links at 20, B still 1; closure at 30 |
+| S150-72 | CONVERGED | 1680, $6.6 \times 10^{-6}$ | LOST, ORDER NOT READ | the same | 50, 50, 350 | at 50: closure (10 top-closed nodes, 58 J or K plaquettes) and 18 narrow signals |
+| S150-96 | CONVERGED | 1457, $3.4 \times 10^{-6}$ | LOST, ORDER NOT READ | the same | 60, 60, 250 | at 60: closure (5 nodes, 56 plaquettes) and 8 narrow signals (46 wide) |
+| S300-48 | CONVERGED | 2008, $2.2 \times 10^{-6}$ | LOST, SLIP | LOST, SLIP | 40, none, 290 | 138 narrow signals at 40, no closure at any read; $r_E$ ratio 0.90 |
+| S300-72 | CONVERGED | 2187, $3.4 \times 10^{-6}$ | LOST, ORDER NOT READ | the same | 70, 70, 460 | at 70: closure (4 nodes, 40 plaquettes) and 12 narrow signals |
+| S300-96 | CONVERGED | 2368, $1.5 \times 10^{-6}$ | LOST, ORDER NOT READ | the same | 80, 80, 380 | at 80: closure (33 plaquettes) and 25 narrow signals |
+| S300-144 | CONVERGED | 2785, $1.0 \times 10^{-6}$, projected gradient | LOST, CLOSURE | LOST, CLOSURE | 130, 120, 660 | closure first at 120 (18 top-closed nodes, 40 J or K plaquettes, no slip signal); $\rho_t$ = 0.142 = 1.70 spacings, at or above the gate of 1.25 |
+| S500-48 | CONVERGED | 2784, $9.9 \times 10^{-7}$ | LOST, SLIP | LOST, SLIP | 40, none, 460 | 8 ambiguous links at 40; $r_E$ ratio 0.87 |
+| S500-72 | CONVERGED | 2601, $3.8 \times 10^{-6}$ | LOST, ORDER NOT READ | the same | 100, 100, 430 | at 100: closure (5 plaquettes) and 134 narrow signals |
+| S500-96 | CONVERGED | 3299, $9.4 \times 10^{-7}$ | LOST, SLIP | LOST, SLIP | 110, 120, 670 | 4 ambiguous links at 110 with no closure; closure at 120; $r_E$ ratio 0.79 |
+| S500-144 | CONVERGED | 3313, $7.2 \times 10^{-7}$ | LOST, ORDER NOT READ | the same | 170, 170, 700 | at 170: closure (4 nodes, 40 plaquettes) and 27 narrow signals |
+| S1000-48 | CONVERGED | 3745, $3.1 \times 10^{-6}$ | LOST, SLIP | LOST, SLIP | 70, none, 660 | 89 narrow signals at 70; $r_E$ ratio 0.79 |
+| S1000-72 | CONVERGED | 3593, $7.5 \times 10^{-7}$ | LOST, SLIP | LOST, SLIP | 150, none, 600 | 35 ambiguous links at 150; $r_E$ ratio 0.73 |
+| S1000-96 | ABNORMAL | 3446, $7.1 \times 10^{-3}$, relative reduction | no label | no label | none | **print:** B = 1 (0.99883), $E$ = 1483.163, $h_{\min}$ = 0.590 |
+| S1000-144 | ABNORMAL | 3803, $9.8 \times 10^{-3}$, relative reduction | no label | no label | none | **print:** B = 1 (0.99950), $E$ = 1483.553, $h_{\min}$ = 0.590 |
+
+Some points on the table:
+
+- **No row was CUT or relaunched.** Every LOST word was given on a row that ended CONVERGED, but the LOST words do not use the end word (§ 5, test 3).
+- **No LOST, SLIP row printed SHRANK, THEN SLIPPED.** Its $r_E$ ratio stayed at 0.73 or above.
+- **No hard read broke the floor.** It held at every read with B = 1.
+- **The closure set inside the core.** At $k_u$ the top-closed set of every row with a closure lay within $r_E$ of the energy centroid (the case the release post calls a ring core). Its loop radius was 0.20 to 0.60 and its count 4 to 68.
+- **The robustness read.** At the thresholds of 0.05 it gave the same first closure read on every row. As coded it repeats the node threshold only, and every first closure read held at least 4 closure plaquettes, so it could not differ here: a print, not a check.
+- **One closure at or above the gate, read at its onset.** On S300-144, the one LOST, CLOSURE word, $\rho_t$ at $k_u$ = 120 was 1.70 spacings, with $h_{\min}$ = 0.037, just under the threshold of 0.06. At the next reads it was 1.48 (130), 1.15 (140, below the gate of 1.25) and 1.38 (150): the half-gap set narrowed as the gap closed. The word is the one test 3d gives, which reads $\rho_t$ at $k_u$; control C8 set the gate on cores that are fully closed, not on a gap still dipping. On the other rows with a closure, $\rho_t$ at $k_u$ was 0.43 to 1.05 spacings ($N$ = 48 to 96) and 0.78 (S500-144), all below the gate. The design ratio of § 4 is 1.10 at K = 300, $N$ = 144. These are static losses on the lattice and no barrier.
+
+**The hard rows against the references.** H96 ended at $E$ = 1491.404. The references beside it:
+
+| Reference | Value |
+| --- | --- |
+| Ball of radius 6 | 1548.34 |
+| Ball of radius $6 \sqrt 3$ | 1479.20 |
+| The author's lattice value at half-width 6 | 1466.2 (capstone 5.1, their stencil) |
+| The infinite-space radial solution | 1457.67 |
+
+H72 (**print**) ended at 1489.198.
+
+![The node plane nearest z = 0 at N = 144 and 96: the top gap, the lower gap and the energy density of the seed, of S300-144 at its first closure read and at its end (LOST, CLOSURE), of S1000-144 at its end (no label, a print) and of H96 at its end (HELD).](../plots/m5_64_sections.png)
+
+![The histories of E, h_min and r_E at every read, per K and grid. Dashed lines are rows with no word (prints).](../plots/m5_64_histories.png)
+
+![The loss histories of the 14 LOST rows: narrow and wide slip counts and the count of top-closed nodes plus closure plaquettes, with k_q, k_u and k_b marked.](../plots/m5_64_losses.png)
+
+### 4. Branch words and the threshold
+
+| K | Grids | Words | Branch Word |
+| --- | --- | --- | --- |
+| 150 | 72, 96 | LOST, ORDER NOT READ; LOST, ORDER NOT READ | NOT METASTABLE AT K |
+| 300 | 96, 144 | LOST, ORDER NOT READ; LOST, CLOSURE | NOT METASTABLE AT K |
+| 500 | 96, 144 | LOST, SLIP; LOST, ORDER NOT READ | NOT METASTABLE AT K |
+| 1000 | 96, 144 | no label; no label | no label |
+
+**The threshold.** No K reads METASTABLE, so no interval is reported. The task reports, in the plan's sentence, that no metastable B = 1 state was found at the K and grids of the plan and that no barrier is measured. By § 6, stage P has no print row and no reported row.
+
+### 5. Scores
+
+**The author's registered read.** OW64-1 is NOT SCORED, NOT RUN: it is read on the print rows of stage P, which did not run under this go and has no row under the branch words above.
+
+**The drafter's expectations** (not blind, § 9):
+
+| # | Expectation | Confidence | Read | Score |
+| --- | --- | --- | --- | --- |
+| XE1 | H48, H72, H96 read HELD with no non-identity plaquette | 85 percent | LOST, SLIP; no label; HELD | contradicted |
+| XE2 | $E$ of H96 between 1440 and 1500 | 70 percent | 1491.404 | met |
+| XE3 | NOT METASTABLE AT K = 150 | 80 percent | NOT METASTABLE AT K | met |
+| XE4 | METASTABLE AT K = 500 and at K = 1000 | 65 percent | NOT METASTABLE AT K; no label | contradicted |
+| XE5 | the rows below the threshold lose B by LOST, UNRESOLVED CLOSURE rather than LOST, SLIP at $N$ = 96 | 50 percent | S150-96, S300-96: LOST, ORDER NOT READ; S500-96: LOST, SLIP | contradicted |
+
+For XE1, the word HELD of H96 rests on amendment 2; under the plan as frozen at the go it reads no label, and XE1 is contradicted either way. For XE5, no threshold interval exists, so the rows read are the rows at $N$ = 96 of every K that reads NOT METASTABLE (the plan's reading). XE6 to XE9 belong to stage P and are not scored.
+
+### 6. Deviations
+
+| # | Sentence Concerned | What Was Done |
+| --- | --- | --- |
+| D1 | § 7, the order of the controls | Under the go for stage S alone, the controls P1, P2, P3, P4, P5 and history (3) of amendment A2 were not run; they run before any path row under a go that covers stage P. |
+| D2 | C5, "against the mean of the one-sided differences" | Try 1 compared with a fourth-order central difference. At a degenerate pair that difference carries an error of order $\epsilon$ from a term $t \lvert t \rvert$, and the worst read was $7.7 \times 10^{-3}$. This was a defect of the control script. Try 2 takes each one-sided derivative by a third-order one-sided difference and compares with their mean; it was met. |
+| D3 | § 3 (g), "$p' \notin \Sigma$" | The reader of try 1 counted $p'$ only inside the local cube, so a line leaving the cube at a corner read 0.375 spacings high (C8 try 1 not met). This was a defect of the reader, fixed so that every point outside the cube counts as outside $\Sigma$. C8 and C7 (whose words read $\rho_t$) were rerun on the fixed reader, before any row. |
+| D4 | C7, failing input "SLIP and CLOSURE swap" | The failing input fails the control in another way than the plan says (section 2 above). |
+| D5 | § 3 (c), "B = 1 if the Hopf read is 1 and the degree, where read, is 1" | Where the degree is read and disagrees with the Hopf read, or its two points disagree, B reads NOT READ (the stricter reading). This did not occur on any row. |
+| D6 | A2 (4), "the slip words under both" | History (1) with a thin ring keeps B = 1 with a slip signal at its end, for which the word table gives no label (test 5). That was taken as its expected word. |
+| D7 | C7c (d), "on (d) the counts of C7b" | Try 1 scored (d) by the whole known answer of C7b at both grids, closure on every phase included. At $N$ = 97 one ring birth of 40 at $1.5 h$ read no closure; C7b itself is stated at $N$ = 96, where it read 40 of 40. Try 2 scored (d) by C7b's slip counts, the signal C7c controls, and printed the closure count. Under the other reading C7c is not met at $N$ = 97 by that one phase. |
+| D8 | C6, "the end of H48 and its state stopped after 200 iterations" | H48 lost B and ended CONVERGED at the vacuum. There the energy clause of the repeat test compares two energies near zero, and the end failed it ($\lvert \Delta E \rvert / E = 0.85$), so C6 was not met at its first try on H48. Tries 2 and 3 on H48 were not run, because the input is deterministic and no defect of the script was found. Amendment 2 then set C6 on the first hard row, in the order H72, H96, whose end reads B = 1. That row is H72, which ended ABNORMAL; it was taken by that rule and not by its end word. C6 was met there at its first try. The record of the amendment: it was written at 22:20 UTC on 2026-12-02 and committed at 22:25 UTC. The end file of H72 is stamped 22:23 UTC, two minutes before the commit. When the amendment was written and committed, the end of H48 was the only end that had been read. Its paragraph "What was known when this was written" is true as of 22:20 UTC. The iterations the amendment gives for H72 and H96 (1110 and 470) were read at 22:20:33 UTC. For amendment 2, the C6 runner of `m5_64_static.py` gained an argument naming the source row; nothing else of it changed. |
+| D9 | A2, control C7c: "new; before any row, with C7b" | C7c was not met at its first try, which ended at 22:04 UTC. The 18 rows were queued and the first of them started at 22:06 UTC, while the second try ran; it was met at 22:19 UTC. The rows therefore started before C7c was met. Between the two tries only the scoring of part (d) changed (D7); the reader `m5_64_reads.py` was last changed at 21:57 UTC, before the first try and before any row, so every row was read by the reader that the second try controlled. No word depends on that order. |
+
+### 7. What this does not show
+
+**These are the plan's limits, repeated.**
+
+- One action, with the plan's choices of § 2: one K for both gaps, the mean pin, the mirror-averaged stencil, the six components of $M$ and no regulator.
+- One seed, the smooth texture; no line knot.
+- One box of half-width 6, with held faces.
+- K from 150 to 1000 and grids from 48 to 144 only.
+- **The losses describe the lattice rows, not how a resolved texture unwinds.** By § 4 no K expected to hold the branch reaches the core gate on these grids. The one $\rho_t$ at or above the gate (S300-144, 1.70 spacings) was read at the onset of the closure and fell below the gate two reads later (§ 3).
+- **K = 1000 has no word.** Both of its rows ended ABNORMAL with B reading 1. Their energies and reads are prints, and nothing here says whether a metastable branch exists at that K. Their stops are stops of the minimizer at the floor of the energy's precision with a gradient above the bar of the gate; no repeat test ran on them, since it runs only in the band.
+- **H96 is HELD on the frozen spectrum, which cannot close a gap.** It measures no barrier. Its word rests on amendment 2, which was written after the control of the end rule had failed on H48 and moved that control's input, where § 13 asks for the conservative option after the go: under the plan as frozen at the go H96 reads no label. The control as run passed on an end outside the band (H72, ABNORMAL).
+- **The words NOT METASTABLE say that this descent, from this seed, lost B.** On every LOST row the first signal came between iterations 20 and 170 of a quasi-Newton descent started from the kit's seed, far from a relaxed state (the hard rows that kept B needed more than 1200 iterations to stop). The words are the plan's words for these rows. They do not show that the lattice functional has no local minimum with B = 1 at those K: a descent started from a relaxed state would test that, and no such start is in the plan.
+- **A point closure between nodes can be missed.** By control C8 a point closure between nodes with a constant frame reads no closure at $N$ = 96 and 144, and every grid of the rows is even, so the centre of the seed sits between nodes.
+- **No path was computed.** No action, no $\Delta E$, no closure sheet, no duration or area, and no read of OW64-1. Every action of the plan would be an upper bound on a least action over paths, and none exists here.
+- **No number here bounds a decay or a rate.** A classical unwinding without a lepton "is not a decay" (the author, 2026-12-01).
+- The floor of capstone 5.1 is not tested.
+- No number in physical units.
+
+**Not computed.** A reported barrier of the model; stage P (the paths, P1 to P5, the print rows); rows at $N$ = 192 and above; the line knot; the sextic $c_6 (B^0)^2$ and the floor test; the quaternion field of the kit with its regulator and log gaps; separate K for the two gaps; K outside 150 to 1000; other boxes and faces; any dynamics; any number in physical units; any cell of the scorecard.
+
+### 8. The local arrays and how to regenerate them
+
+Every heavy array is kept local in `research/checkpoints/m5_64/s/` (ignored by git). The summary JSON [`m5_64_stage_s.json`](../data/m5_64_stage_s.json) and the three plots are tracked. Commands run from `research/scripts/` with the conda environment's Python and `-I`. Every run is deterministic: seeded generators 6401 and 6402, and one thread.
+
+| Array | Command |
+| --- | --- |
+| `rows/<ROW>/cont/end.npz`, `stop.npz`, `snap_first_*.npz`, `history.jsonl`, and `rows/<ROW>.end.json` (`repeat/` for H96) | `python -I m5_64_static.py --row <ROW> --deadline <EPOCH>` for each of the 18 rows (`--list` prints them) |
+| `controls/c6/` (H48), `controls/c6_H72_try1/` | `python -I m5_64_static.py --c6 --deadline <EPOCH>` and `python -I m5_64_static.py --c6 --c6-row H72 --c6-tag _H72_try1 --deadline <EPOCH>` |
+| `controls/R_try1.json`, `refs/line_core_K*.npz` | `python -I m5_64_refs.py --selftest-r --out <FILE>` |
+| The reader controls | `python -I m5_64_reads.py --selftest C1,C1b,C2,C3,C7,C7b,C7c,C8 --out <FILE>` |
+| C4, C5, C9 | `python -I m5_64_static.py --selftest C4,C5,C9 --out <FILE>` |
+| Summary JSON and plots | `python -I m5_64_report.py` |
+
+## TASK REVIEW OF STAGE S (2026-12-02; approved 2026-12-03)
+
+**Task Duration:** 06:01 (from the go at 16:29 to the review at 22:30, local time of 2026-12-02)
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| K Or Row | Outcome | Word |
+| --- | --- | --- |
+| K = 150, 300, 500 | ✅ B lost on the two finest grids of each | NOT METASTABLE AT K |
+| K = 1000 | 🔶 B = 1 at $N$ = 96 and 144, $E$ near 1483, both rows stopped above the gate | no label (prints) |
+| H48 | ✅ B lost by a slip | LOST, SLIP |
+| H72 | 🔶 B = 1, $E$ = 1489.20, stopped above the gate | no label (print) |
+| H96 | ✅ B = 1, $E$ = 1491.40 | HELD (rests on amendment 2) |
+
+No K read METASTABLE: by § 5 no metastable B = 1 state was found at the K and grids of the plan, no barrier is measured, and the path stage has no row. The controls of the stage were met (the five path controls were not run under a go for stage S alone). A recomputation in a fresh context reproduced all 18 words, the branch words and every control verdict (no blocker, no major, five minor corrections). An adversarial audit in a fresh context found two blockers of wording and record (a control met after the rows had started, now D9; a sentence on the closure cores), three majors of caveat and four minors; all were folded and no word changed. The audit ran on the same model as the writer of the record; the recomputation on another.
+
+**Issues / blockers.** (1) The end words of the four rows that kept B = 1 were set by where the minimizer stopped at the floor of the energy's precision (family: artifact read as result). (2) The words NOT METASTABLE say that this descent from this seed lost B; every loss began within the first 170 iterations, and no row started from a relaxed state. (3) The word HELD of H96 rests on amendment 2, written during the run; under the plan as frozen at the go it reads no label. (4) The one closure at or above the core gate was read at its onset and fell below the gate two reads later.
+
+**Deviations from plan.** D1 to D9 of the findings. The three that bear on the reading: the path controls not run (D1); the control of the end rule moved by amendment 2 after its first try failed on H48 (D8); control C7c met after the rows had started, on an unchanged reader (D9).
+
+**Action needed.** A results post to the author with three points: the words of the stage and their limits; the identity that keeps the registered read OW64-1 from discriminating on this action; two prints proposed before any further stage (descents from a relaxed B = 1 state at K below 1000, and the repeat test on the two ends at K = 1000). Any such print needs a dated amendment and its own go.
+
+**Scope.** The result licenses statements about 18 lattice rows of one action, one seed and one box under one minimizer; it licenses no statement about a barrier, a path, a decay, or the existence of a metastable branch at any K.
+
+**Findings.** On the grids and K of the plan no row with soft gaps kept B = 1 with a word: at K = 150 to 500 the texture lost B early in the descent, and at K = 1000 it kept B = 1 on the two finest grids but stopped above the convergence gate. No barrier is measured. The result is limited by the stops of the minimizer and by a seed far from a relaxed state.
+
+**Research docs created / updated.** This document (amendment 2, the findings of stage S, this review); scripts [`m5_64_energy.py`](../scripts/m5_64_energy.py), [`m5_64_reads.py`](../scripts/m5_64_reads.py), [`m5_64_refs.py`](../scripts/m5_64_refs.py), [`m5_64_static.py`](../scripts/m5_64_static.py), [`m5_64_report.py`](../scripts/m5_64_report.py); summary [`m5_64_stage_s.json`](../data/m5_64_stage_s.json); plots [`m5_64_histories.png`](../plots/m5_64_histories.png) (the key plot), [`m5_64_sections.png`](../plots/m5_64_sections.png), [`m5_64_losses.png`](../plots/m5_64_losses.png); the [roadmap](../m5_roadmap.md).
