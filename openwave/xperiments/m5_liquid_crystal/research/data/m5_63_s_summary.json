@@ -1,0 +1,7138 @@
+{
+ "groups": [
+  {
+   "delta": 0.5,
+   "h": 0.5,
+   "rows": {
+    "twin": "R-J50-050",
+    "K": "R-K50-050",
+    "a": "T-J50-050-a",
+    "b": "T-J50-050-b"
+   },
+   "RES": {
+    "met": true,
+    "r_c_twin": 0.7205134892825621,
+    "r_c_K": 0.794482935396045,
+    "twin_end": "CONVERGED",
+    "K_end": "CONVERGED",
+    "stricter_reading_first_applied": true
+   },
+   "sizes": {
+    "a": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 13.162448886128125,
+     "dU_rel": -0.1681871319641289,
+     "dU_per_length_rel": -0.34079212028644995,
+     "dU_per_length": -0.16845869081206966
+    },
+    "b": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 4.312534634856446,
+     "dU_rel": -0.16818713196548693,
+     "dU_per_length_rel": -0.34079202821007687,
+     "dU_per_length": -0.16845864529732812
+    }
+   },
+   "word": {
+    "word": "PIECE LEFT",
+    "piece_class": "I",
+    "reason": null
+   },
+   "for_stage_X": {
+    "read": "YES",
+    "dU_rel": [
+     -0.1681871319641289,
+     -0.16818713196548693
+    ],
+    "all_converged": true
+   }
+  },
+  {
+   "delta": 0.5,
+   "h": 0.375,
+   "rows": {
+    "twin": "R-J50-0375",
+    "K": "R-K50-0375",
+    "a": "T-J50-0375-a",
+    "b": "T-J50-0375-b"
+   },
+   "RES": {
+    "met": true,
+    "r_c_twin": 0.7182752778879125,
+    "r_c_K": 0.7873430377488122,
+    "twin_end": "CONVERGED",
+    "K_end": "CONVERGED",
+    "stricter_reading_first_applied": true
+   },
+   "sizes": {
+    "a": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 13.076429762402443,
+     "dU_rel": -0.1685713924797132,
+     "dU_per_length_rel": -0.34101237747328367,
+     "dU_per_length": -0.16892443139512453
+    },
+    "b": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 4.287230428036715,
+     "dU_rel": -0.1685713924807246,
+     "dU_per_length_rel": -0.3410122973186677,
+     "dU_per_length": -0.16892439168960705
+    }
+   },
+   "word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.3: LOOSE)"
+   },
+   "for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.1685713924797132,
+     -0.1685713924807246
+    ],
+    "all_converged": false
+   }
+  },
+  {
+   "delta": 0.32,
+   "h": 0.3,
+   "rows": {
+    "twin": "R-J32-030",
+    "K": "R-K32-030",
+    "a": "T-J32-030-a",
+    "b": "T-J32-030-b"
+   },
+   "RES": {
+    "met": true,
+    "r_c_twin": 0.3366172592311321,
+    "r_c_K": 0.3382540848216164,
+    "twin_end": "LOOSE",
+    "K_end": "CONVERGED",
+    "stricter_reading_first_applied": false
+   },
+   "sizes": {
+    "a": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 6.284234752077173,
+     "dU_rel": -0.0608188435151424,
+     "dU_per_length_rel": -0.1294171110678413,
+     "dU_per_length": -0.05834645301353891
+    },
+    "b": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 2.0964638095610275,
+     "dU_rel": -0.06081884349753456,
+     "dU_per_length_rel": -0.12941743378528736,
+     "dU_per_length": -0.05834659850757867
+    }
+   },
+   "word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.1: LOOSE; eps 0.3: LOOSE)"
+   },
+   "for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.0608188435151424,
+     -0.06081884349753456
+    ],
+    "all_converged": false
+   }
+  },
+  {
+   "delta": 0.32,
+   "h": 0.25,
+   "rows": {
+    "twin": "R-J32-025",
+    "K": "R-K32-025",
+    "a": "T-J32-025-a",
+    "b": "T-J32-025-b"
+   },
+   "RES": {
+    "met": true,
+    "r_c_twin": 0.3379473191105604,
+    "r_c_K": 0.33959826149706135,
+    "twin_end": "LOOSE",
+    "K_end": "CONVERGED",
+    "stricter_reading_first_applied": false
+   },
+   "sizes": {
+    "a": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 6.293835578508536,
+     "dU_rel": -0.06092069032409805,
+     "dU_per_length_rel": -0.12935495951610598,
+     "dU_per_length": -0.05836302384659903
+    },
+    "b": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 2.0994671378806937,
+     "dU_rel": -0.06092069032891919,
+     "dU_per_length_rel": -0.12935519413614693,
+     "dU_per_length": -0.05836312970365387
+    }
+   },
+   "word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.1: LOOSE; eps 0.3: LOOSE)"
+   },
+   "for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.06092069032409805,
+     -0.06092069032891919
+    ],
+    "all_converged": false
+   }
+  }
+ ],
+ "rows": {
+  "R-J50-050": {
+   "delta": 0.5,
+   "h": 0.5,
+   "role": "twin",
+   "stored": true,
+   "end": "CONVERGED",
+   "gate": 4.8219133340632325e-06,
+   "iteration": 509,
+   "evaluations": null,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 14.28507054774307,
+   "per_length": 0.49431509939394463,
+   "U_seed": null,
+   "esym_seed": null,
+   "esym_end": 1.259250655165036e-06,
+   "esym_log": null,
+   "end_file": "checkpoints/m5_62/e/rows/R-J50-050/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 5.55643706873589e-11,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 7.281345165472595e-11,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        1.0103714148181074e-14,
+        -1.283778219333161e-10
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.640054944728694
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 9.904670932981405e-11,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 2.950115915830925e-11,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        9.559055321150535e-15,
+        -6.954555033272142e-11
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.640054944721314
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 2.4835457988587683e-11,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 7.3121844205389e-11,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        9.284226234724612e-15,
+        -9.795730135683623e-11
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.640054944699296
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 1.0211294158630365e-10,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 3.37993744849834e-11,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        9.39357590370984e-15,
+        -6.831356715176144e-11
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.640054944722196
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 5.3919378844565024e-11,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 8.904417475160742e-12,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        1.0955001413917962e-14,
+        -6.28237952440929e-11
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.640054944696388
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.7205134892825621,
+    "R_in": 2.6205856161728374,
+    "R_out": 3.7849844646783057,
+    "bands": [
+     [
+      2.6205856161728374,
+      3.7849844646783057
+     ]
+    ],
+    "band_width_over_2h": 1.1643988485054684,
+    "r_c_over_h": 1.4410269785651242
+   },
+   "l_core": {
+    "center": [
+     5.212254505133297e-15,
+     -5.5564370442889324e-11
+    ],
+    "r_c": 0.7205134892826504,
+    "R_in": 2.6205856161727454,
+    "R_out": 3.7849844646782413,
+    "bands": [
+     [
+      2.6205856161727454,
+      3.7849844646782413
+     ]
+    ],
+    "band_width_over_2h": 1.164398848505496,
+    "r_c_over_h": 1.4410269785653007
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        9.39357590370984e-15,
+        -6.831356715176144e-11
+       ],
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        5.6534079413116154e-15,
+        -1.0211294142980526e-10
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        1.0955001413917962e-14,
+        -6.28237952440929e-11
+       ],
+       "nodes": 88,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        8.045234378631602e-15,
+        -5.3919378244355986e-11
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    3.389299951805924e-11,
+    0.03681940862205262,
+    0.07339830791841884,
+    0.10973682416930491,
+    0.14583508534401154,
+    0.18169322113190345,
+    0.21393537756094205,
+    0.2439901907777698,
+    0.27298400540297085,
+    0.30132524123098986,
+    0.32921331111710983,
+    0.3539266110481511,
+    0.37663561850509747,
+    0.39833052478540104,
+    0.4194635976450051,
+    0.4402049235553533,
+    0.45967740134338464,
+    0.478399558970673,
+    0.4944203207480047,
+    0.47066684463549513,
+    0.446441204177853,
+    0.4196208368403611,
+    0.39068222043141865,
+    0.36028243037481356,
+    0.3282844840945137,
+    0.29499276248892625,
+    0.25809969249329817,
+    0.21758695210503945,
+    0.17553277594027691,
+    0.1321320195625154,
+    0.0875597701592911,
+    0.04145683519829451,
+    0.005318889391633412,
+    0.05171780190657681,
+    0.09726098327058035,
+    0.14192454668744178,
+    0.18279109776627228,
+    0.2203618815948961,
+    0.25510935526452067,
+    0.2880443552334404,
+    0.3182780515034984,
+    0.3436599636529716,
+    0.3655521581821707,
+    0.38496874053663316,
+    0.4020858319296651,
+    0.41759958181060824,
+    0.4304466357028525,
+    0.4406139114254933,
+    0.44948507115217734,
+    0.4573382744747586,
+    0.464294892279989,
+    0.4696984913073305,
+    0.4743293760753736,
+    0.47800439283724366,
+    0.4812656517365615,
+    0.48429915354538483,
+    0.48656675819710515,
+    0.4884698552298495,
+    0.49008137452095873,
+    0.49145571850061365,
+    0.49264617970073815
+   ]
+  },
+  "R-K50-050": {
+   "delta": 0.5,
+   "h": 0.5,
+   "role": "K",
+   "stored": true,
+   "end": "CONVERGED",
+   "gate": 6.350715005092045e-08,
+   "iteration": 311,
+   "evaluations": null,
+   "message": "ABNORMAL: ",
+   "U": 2.915004576659981,
+   "per_length": 0.11715411758289707,
+   "U_seed": null,
+   "esym_seed": null,
+   "esym_end": 1.035520830593607,
+   "esym_log": null,
+   "end_file": "checkpoints/m5_62/e/rows/R-K50-050/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.2841907122709445e-15,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7071067811865486
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 1.6094731475179814e-15,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7071067811865488
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 7.587129178317448e-16,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7071067811865483
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 1.5071381543011221e-15,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7071067811865488
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 8.819858928123081e-16,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7071067811865483
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.794482935396045,
+    "R_in": null,
+    "R_out": 0.794482935396045,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.58896587079209
+   },
+   "l_core": {
+    "center": [
+     -3.527943209104112e-16,
+     1.234780123186439e-15
+    ],
+    "r_c": 0.7944829353960451,
+    "R_in": null,
+    "R_out": 0.7944829353960451,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.5889658707920902
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        1.4111774284996974e-15,
+        5.291915356873865e-16
+       ],
+       "nodes": 9,
+       "K_kind_nodes": 9,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        7.055887142498465e-16,
+        -5.291915356873848e-16
+       ],
+       "nodes": 9,
+       "K_kind_nodes": 9,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    4.440892098500626e-16,
+    0.03430016645342419,
+    0.06835152936590885,
+    0.10215423408686869,
+    0.1357084281279054,
+    0.1690142612069233,
+    0.19844727136140983,
+    0.22551009781980488,
+    0.25140225827674395,
+    0.2765515799422425,
+    0.3011675778123719,
+    0.32189804380897485,
+    0.3400809686381965,
+    0.35688748229325246,
+    0.37283119825026456,
+    0.3880994452270097,
+    0.4007280586246724,
+    0.4114720895084066,
+    0.42124676593165855,
+    0.4303314758136805,
+    0.43897599387036684,
+    0.445920091827248,
+    0.4517999366731529,
+    0.45714453595950477,
+    0.46197520707767276,
+    0.4664637471181611,
+    0.4702699295491948,
+    0.4733290773818164,
+    0.4761514878454673,
+    0.4787400015348203,
+    0.48106992710645513,
+    0.48296495331393935,
+    0.4845112256802697,
+    0.48593559638025624,
+    0.48724138792698274,
+    0.48854426122238986,
+    0.48952394025723067,
+    0.4903567859251643,
+    0.49112774529195885,
+    0.4918909860706165,
+    0.4925163541050325,
+    0.49302181377622717,
+    0.4935071441391876,
+    0.4939648058920484,
+    0.49435685109568855,
+    0.4946970192110594,
+    0.4950364328665881,
+    0.4953170823836008,
+    0.49555906894901786,
+    0.49580672043671353,
+    0.4960384978244228,
+    0.49621747008919986,
+    0.49642347446912855,
+    0.49657888174007375,
+    0.496740570589986,
+    0.49691527580686784,
+    0.49706053834419234,
+    0.4972155299026297,
+    0.4973606675623683,
+    0.49746987370666595,
+    0.4975522630403678
+   ]
+  },
+  "T-J50-050-a": {
+   "delta": 0.5,
+   "h": 0.5,
+   "role": "a",
+   "stored": false,
+   "end": "CONVERGED",
+   "gate": 6.139640271740632e-06,
+   "iteration": 1473,
+   "evaluations": 1532,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 11.882505502412915,
+   "per_length": 0.325856408581875,
+   "U_seed": 56.42805808861945,
+   "esym_seed": 0.0499953434935052,
+   "esym_end": 0.6580611532776806,
+   "esym_log": [
+    [
+     100,
+     0.3722698953281844,
+     13.44728221413215
+    ],
+    [
+     200,
+     0.664008378384986,
+     12.048095834440234
+    ],
+    [
+     300,
+     0.674154504520764,
+     11.901634407465135
+    ],
+    [
+     400,
+     0.6639604581230518,
+     11.890759009981192
+    ],
+    [
+     500,
+     0.6571968039605066,
+     11.88463966577862
+    ],
+    [
+     600,
+     0.6570286006400341,
+     11.882695201612854
+    ],
+    [
+     700,
+     0.6583144263018688,
+     11.88252429555071
+    ],
+    [
+     800,
+     0.658165382126139,
+     11.882511913087356
+    ],
+    [
+     900,
+     0.6581967022264861,
+     11.882506996629408
+    ],
+    [
+     1000,
+     0.6581030274867476,
+     11.882505641319876
+    ],
+    [
+     1100,
+     0.6580852145417093,
+     11.882505532061705
+    ],
+    [
+     1200,
+     0.6580661983959486,
+     11.882505513896154
+    ],
+    [
+     1300,
+     0.6580596275649117,
+     11.882505503777331
+    ],
+    [
+     1400,
+     0.6580613057169348,
+     11.882505502516562
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J50-050-a/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.4011901554463815,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.751374643418319,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3501844877075144,
+        -4.269966141235788e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066542447543851
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 1.3908680408203726,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.731084947775002,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3402169066902547,
+        -4.2619925217692716e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066367549280111
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 1.390868020901456,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.731084960848283,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.340216939683475,
+        -4.253842872491351e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066367518790007
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 1.3594472060547447,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.668940770816004,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.309493564497883,
+        -4.231266698237943e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066023457807587
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 1.3594471682429736,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.668940797588586,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3094936290842303,
+        -4.215348540601039e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066023398520938
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.0,
+    "R_in": null,
+    "R_out": 0.0,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 0.0
+   },
+   "l_core": {
+    "center": [
+     1.4011901553921304,
+     1.2330121776967818e-05
+    ],
+    "r_c": 0.7719537752551168,
+    "R_in": null,
+    "R_out": 0.7719537752551168,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.5439075505102335
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -3.309493564497883,
+        -4.231266698237943e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3594472060003815,
+        1.2157633524716737e-05
+       ],
+       "nodes": 7,
+       "K_kind_nodes": 7,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -3.3094936290842303,
+        -4.215348540601039e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3594471681890707,
+        1.2106044659855958e-05
+       ],
+       "nodes": 7,
+       "K_kind_nodes": 7,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.4041807446910352,
+    0.4011181690763419,
+    0.3987820027802649,
+    0.39720078387534896,
+    0.39640960377034273,
+    0.39644941500971664,
+    0.3948461610647174,
+    0.3926210070840301,
+    0.3907255512488505,
+    0.3895976719466518,
+    0.3876977175957753,
+    0.3841080116508389,
+    0.38038066666555187,
+    0.3774379027645565,
+    0.3761583783886286,
+    0.3780916211123607,
+    0.38104579139839945,
+    0.384321005314004,
+    0.38801927350613297,
+    0.39200630737900155,
+    0.3963877080439012,
+    0.3995362208942036,
+    0.4021320471484882,
+    0.40463666841165874,
+    0.4069460280159901,
+    0.4093096903056167,
+    0.4110105871235914,
+    0.41195314266926525,
+    0.41300152619931485,
+    0.4141980365143705,
+    0.41556369508129415,
+    0.4167208579217626,
+    0.41793479789184496,
+    0.41970445548757024,
+    0.4227782303290779,
+    0.4268295679703057,
+    0.4307760253965321,
+    0.4347898983986065,
+    0.4389624017463436,
+    0.4433290331560812,
+    0.4475798572964423,
+    0.45144525144960557,
+    0.45515072621726393,
+    0.45877930462613165,
+    0.46224731180055856,
+    0.4655837491765193,
+    0.46860764104605074,
+    0.471221767031903,
+    0.4736717674326491,
+    0.47598890292236656,
+    0.4780953852259881,
+    0.4796952978121576,
+    0.48121224343355984,
+    0.4825346318468373,
+    0.4838601420492174,
+    0.4852681281451592,
+    0.48633605918900386,
+    0.4873031966671932,
+    0.4881964656408505,
+    0.48903741521933153,
+    0.48985968190868473
+   ]
+  },
+  "T-J50-050-b": {
+   "delta": 0.5,
+   "h": 0.5,
+   "role": "b",
+   "stored": false,
+   "end": "CONVERGED",
+   "gate": 3.4910481265595927e-06,
+   "iteration": 1429,
+   "evaluations": 1538,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 11.882505502393515,
+   "per_length": 0.3258564540966165,
+   "U_seed": 56.5094509211545,
+   "esym_seed": 0.15259288646183086,
+   "esym_end": 0.6580621078993628,
+   "esym_log": [
+    [
+     100,
+     0.4655518837549433,
+     13.086642700049065
+    ],
+    [
+     200,
+     0.6549316958718664,
+     11.982053675655656
+    ],
+    [
+     300,
+     0.6597005166624378,
+     11.88783241152774
+    ],
+    [
+     400,
+     0.6599835835205586,
+     11.8843586933261
+    ],
+    [
+     500,
+     0.659110065421846,
+     11.883130360369162
+    ],
+    [
+     600,
+     0.6580743234855133,
+     11.882592011383899
+    ],
+    [
+     700,
+     0.6585033539554548,
+     11.882519766732388
+    ],
+    [
+     800,
+     0.6581621361048734,
+     11.882510024085338
+    ],
+    [
+     900,
+     0.6581350300490503,
+     11.882506636499848
+    ],
+    [
+     1000,
+     0.6580382828648067,
+     11.882505575638946
+    ],
+    [
+     1100,
+     0.6580584050621315,
+     11.88250550684191
+    ],
+    [
+     1200,
+     0.6580602989174446,
+     11.882505502772787
+    ],
+    [
+     1300,
+     0.6580617998601056,
+     11.88250550247929
+    ],
+    [
+     1400,
+     0.6580623393461529,
+     11.882505502406197
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J50-050-b/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.4012061714439643,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.751382568565455,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3501763967933034,
+        -4.7544196568926335e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.0665546110370725
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 1.3908838217205597,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.7310926399575735,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3402088179092355,
+        -4.74319940462547e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066379594558313
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 1.3908838224658708,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.731092640630874,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.340208817837779,
+        -4.739238938086586e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066379592839434
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 1.3594623737311633,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.6689479236118885,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3094855495545277,
+        -4.706655285059669e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.066035161635753
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 1.3594623739819742,
+     "core_moved": true,
+     "core_nodes": 7,
+     "core_K_kind_nodes": 7,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.668947923420033,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3094855491129116,
+        -4.699095942114396e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.06603515769568
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.0,
+    "R_in": null,
+    "R_out": 0.0,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 0.0
+   },
+   "l_core": {
+    "center": [
+     1.4012061713755521,
+     1.384625933467414e-05
+    ],
+    "r_c": 0.7719541514713962,
+    "R_in": null,
+    "R_out": 0.7719541514713962,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.5439083029427925
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -3.3094855495545277,
+        -4.706655285059669e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3594623736628513,
+        1.3628462274560271e-05
+       ],
+       "nodes": 7,
+       "K_kind_nodes": 7,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -3.3094855491129116,
+        -4.699095942114396e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3594623739138936,
+        1.3605379255146447e-05
+       ],
+       "nodes": 7,
+       "K_kind_nodes": 7,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.4041830471187041,
+    0.401120514622623,
+    0.3987843765643726,
+    0.3972031702202477,
+    0.3964119859752779,
+    0.39645177515010144,
+    0.3948485072959966,
+    0.3926233368433374,
+    0.3907278500317608,
+    0.3895999170925756,
+    0.3876995310898162,
+    0.38410958719565425,
+    0.38038201158178403,
+    0.37743894705442915,
+    0.3761589996785069,
+    0.3780916076371917,
+    0.38104546775783293,
+    0.3843205092735876,
+    0.38801861625548245,
+    0.3920055654074069,
+    0.39638687258533606,
+    0.39953535994729417,
+    0.4021311822164002,
+    0.4046357869223483,
+    0.4069451683324753,
+    0.409308860622698,
+    0.41100979742867466,
+    0.4119523812623581,
+    0.41300082030509416,
+    0.4141973930336084,
+    0.41556310569597027,
+    0.41672034450941325,
+    0.4179343673264473,
+    0.41970410375491585,
+    0.4227780275127755,
+    0.426829441984747,
+    0.4307759453430279,
+    0.4347898603876666,
+    0.43896239004808524,
+    0.44332904400368245,
+    0.44757989044824353,
+    0.4514452992626553,
+    0.45515078076649906,
+    0.4587793648089472,
+    0.46224737692067325,
+    0.46558381844284696,
+    0.46860771338091095,
+    0.47122184003876,
+    0.47367184009323815,
+    0.47598897907526194,
+    0.4780954955511531,
+    0.47969539457137267,
+    0.48121232755113474,
+    0.4825347037763371,
+    0.4838602023900766,
+    0.48526817730585947,
+    0.4863360990926114,
+    0.4873032291599604,
+    0.4881964917285375,
+    0.4890374357391249,
+    0.48985969801351914
+   ]
+  },
+  "R-J50-0375": {
+   "delta": 0.5,
+   "h": 0.375,
+   "role": "twin",
+   "stored": true,
+   "end": "CONVERGED",
+   "gate": 9.46393515243722e-06,
+   "iteration": 701,
+   "evaluations": null,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 14.278530254182915,
+   "per_length": 0.4953615837840337,
+   "U_seed": null,
+   "esym_seed": null,
+   "esym_end": 1.6844759423219658e-06,
+   "esym_log": null,
+   "end_file": "checkpoints/m5_62/e/rows/R-J50-0375/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 6.514809941138378e-08,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 6.957322653824264e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 176,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -6.991456942260108e-08,
+        1.1514795653142903e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.7687034478938335
+     }
+    },
+    {
+     "plane": 1.125,
+     "core_distance_from_axis": 6.379844740165833e-08,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 3.887952610588044e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 168,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -5.086701111532036e-08,
+        8.916426623110071e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.7500000826392315
+     }
+    },
+    {
+     "plane": -1.125,
+     "core_distance_from_axis": 6.513170983976578e-08,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 4.099429974444864e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 168,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -5.7607476043420114e-08,
+        8.91297121005117e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.750000085421824
+     }
+    },
+    {
+     "plane": 1.875,
+     "core_distance_from_axis": 6.127564389436819e-08,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 2.6652389315818012e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 172,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.2098594650353235e-08,
+        7.717721604459428e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.750000073872748
+     }
+    },
+    {
+     "plane": -1.875,
+     "core_distance_from_axis": 6.486098847012173e-08,
+     "core_moved": false,
+     "core_nodes": 9,
+     "core_K_kind_nodes": 9,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 2.819099416325345e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 172,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -5.186296193153314e-08,
+        7.725048474283812e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.750000078857788
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.7182752778879125,
+    "R_in": 2.6224030216214227,
+    "R_out": 3.779644506351112,
+    "bands": [
+     [
+      2.6224030216214227,
+      3.779644506351112
+     ]
+    ],
+    "band_width_over_2h": 1.5429886463062523,
+    "r_c_over_h": 1.9154007410344331
+   },
+   "l_core": {
+    "center": [
+     -3.451553917250092e-08,
+     5.525352850766274e-08
+    ],
+    "r_c": 0.7182752779864472,
+    "R_in": 2.622403021500099,
+    "R_out": 3.7796445062716804,
+    "bands": [
+     [
+      2.622403021500099,
+      3.7796445062716804
+     ]
+    ],
+    "band_width_over_2h": 1.5429886463621088,
+    "r_c_over_h": 1.9154007412971925
+   },
+   "print_j": [
+    {
+     "plane": 1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -4.2098594650353235e-08,
+        7.717721604459428e-08
+       ],
+       "nodes": 172,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -3.00067491395581e-08,
+        5.342564497266319e-08
+       ],
+       "nodes": 9,
+       "K_kind_nodes": 9,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -5.186296193153314e-08,
+        7.725048474283812e-08
+       ],
+       "nodes": 172,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -3.658156649108244e-08,
+        5.356059016086155e-08
+       ],
+       "nodes": 9,
+       "K_kind_nodes": 9,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    3.6478756904045895e-08,
+    0.03700641316231584,
+    0.07383575750982582,
+    0.1104881008229449,
+    0.14665153776400197,
+    0.18014802323453974,
+    0.21251907142630852,
+    0.2442497974430944,
+    0.2746234757743629,
+    0.3020774900728322,
+    0.3282362194490266,
+    0.3536906477039159,
+    0.3774171900942968,
+    0.39927734995999764,
+    0.42022915480243106,
+    0.44076652885845014,
+    0.46014856988505115,
+    0.4789045595279404,
+    0.4957687746078982,
+    0.472058179682202,
+    0.4466921873346943,
+    0.41997450661484087,
+    0.392142172367422,
+    0.36253757778569234,
+    0.3295954460978538,
+    0.29465445732586726,
+    0.25838077998481207,
+    0.2190509632531116,
+    0.17677342312415562,
+    0.13310497623309103,
+    0.08808037725380753,
+    0.041680143362051364,
+    0.005023744799005448,
+    0.05157466156473123,
+    0.09736633445064524,
+    0.1407358715241206,
+    0.18180176297928508,
+    0.22095648770064902,
+    0.25694686676740947,
+    0.2890442717303784,
+    0.31753992246971124,
+    0.3439457827574526,
+    0.366782007260654,
+    0.3861392961781459,
+    0.40333753160986613,
+    0.41847410427498377,
+    0.4310733456678707,
+    0.4414145986193307,
+    0.45057870529158084,
+    0.4584475348807165,
+    0.4648039780254554,
+    0.4701345780608243,
+    0.4749666329034557,
+    0.4789119140319477,
+    0.48203103385626783,
+    0.4846039905693094,
+    0.48689472740397366,
+    0.48880334743710446,
+    0.4904330690709063,
+    0.49175013766881825,
+    0.4928775905480458
+   ]
+  },
+  "R-K50-0375": {
+   "delta": 0.5,
+   "h": 0.375,
+   "role": "K",
+   "stored": true,
+   "end": "CONVERGED",
+   "gate": 4.695289832654823e-07,
+   "iteration": 336,
+   "evaluations": null,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 2.918293658413658,
+   "per_length": 0.11757973660629983,
+   "U_seed": null,
+   "esym_seed": null,
+   "esym_end": 1.035520830593607,
+   "esym_log": null,
+   "end_file": "checkpoints/m5_62/e/rows/R-K50-0375/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.0474244718577811e-12,
+     "core_moved": false,
+     "core_nodes": 13,
+     "core_K_kind_nodes": 13,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7500000000010472
+     }
+    },
+    {
+     "plane": 1.125,
+     "core_distance_from_axis": 1.1978282263317813e-12,
+     "core_moved": false,
+     "core_nodes": 13,
+     "core_K_kind_nodes": 13,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7500000000011977
+     }
+    },
+    {
+     "plane": -1.125,
+     "core_distance_from_axis": 2.0987687969810068e-13,
+     "core_moved": false,
+     "core_nodes": 13,
+     "core_K_kind_nodes": 13,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7500000000002096
+     }
+    },
+    {
+     "plane": 1.875,
+     "core_distance_from_axis": 1.01647638062338e-12,
+     "core_moved": false,
+     "core_nodes": 13,
+     "core_K_kind_nodes": 13,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7500000000010165
+     }
+    },
+    {
+     "plane": -1.875,
+     "core_distance_from_axis": 7.893158501184721e-13,
+     "core_moved": false,
+     "core_nodes": 13,
+     "core_K_kind_nodes": 13,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.7500000000007891
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.7873430377488122,
+    "R_in": null,
+    "R_out": 0.7873430377488122,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 2.0995814339968324
+   },
+   "l_core": {
+    "center": [
+     -2.8065872166527605e-14,
+     1.047048390030797e-12
+    ],
+    "r_c": 0.7873430377488139,
+    "R_in": null,
+    "R_out": 0.7873430377488139,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 2.099581433996837
+   },
+   "print_j": [
+    {
+     "plane": 1.875,
+     "clusters": [
+      {
+       "centroid": [
+        1.3155877999776793e-14,
+        1.0163912412251798e-12
+       ],
+       "nodes": 13,
+       "K_kind_nodes": 13,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -1.875,
+     "clusters": [
+      {
+       "centroid": [
+        1.391333764218309e-14,
+        7.891932147984426e-13
+       ],
+       "nodes": 13,
+       "K_kind_nodes": 13,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    4.888311977424564e-13,
+    0.03448970527365074,
+    0.06879663512856518,
+    0.10292086716207788,
+    0.13653371384699856,
+    0.16733147799074127,
+    0.19693112030932408,
+    0.22583792222018775,
+    0.25323458747005834,
+    0.2773427762739712,
+    0.2999460145992015,
+    0.32168885915159834,
+    0.3411963488404692,
+    0.35818384790998486,
+    0.3738226727863147,
+    0.38874352325248734,
+    0.401330909067583,
+    0.41232247903575514,
+    0.42250699677193787,
+    0.4318675478520974,
+    0.4396814086990152,
+    0.44654470765165716,
+    0.4528553522264813,
+    0.4584742311109685,
+    0.46303736496369513,
+    0.4671275078888557,
+    0.4709753174872931,
+    0.47421779693477606,
+    0.47692598010015264,
+    0.47943459947048617,
+    0.48164662512730794,
+    0.48347370298936926,
+    0.4851404566472406,
+    0.4865730355756448,
+    0.48786487762668734,
+    0.48899047757463404,
+    0.4899260458517774,
+    0.4908167840993241,
+    0.49157798771190186,
+    0.4922697599429548,
+    0.4928455808605893,
+    0.49341331834862145,
+    0.49390942780255087,
+    0.4943677572730091,
+    0.4947715532898166,
+    0.49509148294323146,
+    0.4953585738929648,
+    0.49557692007267307,
+    0.49578994721102415,
+    0.4959905669508448,
+    0.49618541291342155,
+    0.4963845396332957,
+    0.4966092115034908,
+    0.49679173779954033,
+    0.4969138920278859,
+    0.4970229736583715,
+    0.4971295893732763,
+    0.4972493541022865,
+    0.4973919701036214,
+    0.49749979351901413,
+    0.49758033374450455
+   ]
+  },
+  "T-J50-0375-a": {
+   "delta": 0.5,
+   "h": 0.375,
+   "role": "a",
+   "stored": false,
+   "end": "CONVERGED",
+   "gate": 5.012680761732706e-06,
+   "iteration": 2405,
+   "evaluations": 2564,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 11.871578526671588,
+   "per_length": 0.3264371523889092,
+   "U_seed": 59.526337046463496,
+   "esym_seed": 0.050239739288264314,
+   "esym_end": 0.6569564220843988,
+   "esym_log": [
+    [
+     100,
+     0.21326884997747264,
+     14.568901168138227
+    ],
+    [
+     200,
+     0.48682523515328463,
+     12.989782149811926
+    ],
+    [
+     300,
+     0.6453569199103343,
+     12.172167181842397
+    ],
+    [
+     400,
+     0.67772655740046,
+     11.927042068994394
+    ],
+    [
+     500,
+     0.6732382579243049,
+     11.891788839154477
+    ],
+    [
+     600,
+     0.6697423358852029,
+     11.884309255164446
+    ],
+    [
+     700,
+     0.6643127414156071,
+     11.878446737034436
+    ],
+    [
+     800,
+     0.6580504131418754,
+     11.874658461119694
+    ],
+    [
+     900,
+     0.6561653396694388,
+     11.872423886135826
+    ],
+    [
+     1000,
+     0.6562976696281795,
+     11.871750277012662
+    ],
+    [
+     1100,
+     0.6573011655292306,
+     11.871619215249508
+    ],
+    [
+     1200,
+     0.6572845177407619,
+     11.871590194925487
+    ],
+    [
+     1300,
+     0.6571188869873662,
+     11.871584427557902
+    ],
+    [
+     1400,
+     0.6570446986734786,
+     11.871581675685931
+    ],
+    [
+     1500,
+     0.6570726539724071,
+     11.871579763242012
+    ],
+    [
+     1600,
+     0.6569937939545708,
+     11.871578838876866
+    ],
+    [
+     1700,
+     0.6569704321876699,
+     11.87157860204477
+    ],
+    [
+     1800,
+     0.6569735409618211,
+     11.871578547697798
+    ],
+    [
+     1900,
+     0.6569689398283161,
+     11.871578536242328
+    ],
+    [
+     2000,
+     0.6569647820005577,
+     11.871578532606316
+    ],
+    [
+     2100,
+     0.6569633959775989,
+     11.8715785295303
+    ],
+    [
+     2200,
+     0.6569598035575208,
+     11.87157852747803
+    ],
+    [
+     2300,
+     0.6569577473221936,
+     11.871578526847436
+    ],
+    [
+     2400,
+     0.6569564499567324,
+     11.871578526673517
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J50-0375-a/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.4323152390274803,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.763547271047168,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.331232031969257,
+        -1.8413878190586137e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197607370453957
+     }
+    },
+    {
+     "plane": 1.125,
+     "core_distance_from_axis": 1.420221706742668,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.739650631225998,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.319428924433212,
+        -1.832289400988765e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.1974631607222195
+     }
+    },
+    {
+     "plane": -1.125,
+     "core_distance_from_axis": 1.420221705172102,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.739650632762145,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3194289275396924,
+        -1.8365762421745825e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197463159466283
+     }
+    },
+    {
+     "plane": 1.875,
+     "core_distance_from_axis": 1.3947546118747767,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.692651668310624,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.297897056387052,
+        -1.8184250434061405e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.19550907966007
+     }
+    },
+    {
+     "plane": -1.875,
+     "core_distance_from_axis": 1.3947546073243846,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.692651669007448,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.297897061633894,
+        -1.8255165173216014e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.195509076342322
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.0,
+    "R_in": null,
+    "R_out": 0.0,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 0.0
+   },
+   "l_core": {
+    "center": [
+     1.4323152389973262,
+     9.294112340396665e-06
+    ],
+    "r_c": 0.7677731647819024,
+    "R_in": null,
+    "R_out": 0.7677731647819024,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 2.047395106085073
+   },
+   "print_j": [
+    {
+     "plane": 1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.297897056387052,
+        -1.8184250434061405e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.394754611838962,
+        9.995253278223081e-06
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.297897061633894,
+        -1.8255165173216014e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3947546072882502,
+        1.0039800164350226e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.4018122338058533,
+    0.3995996533312989,
+    0.39812183999882794,
+    0.3974029398450313,
+    0.3971790469771006,
+    0.39538153124464137,
+    0.39353355166993903,
+    0.39222488242352127,
+    0.39122971377019355,
+    0.38973872743161464,
+    0.38703549682014776,
+    0.38388771854010406,
+    0.3807345149511378,
+    0.3780264461886271,
+    0.37674317337037616,
+    0.37866425646131874,
+    0.38166096740411454,
+    0.3851281967909848,
+    0.38913540625533066,
+    0.39330958562986895,
+    0.39687564386103025,
+    0.40008326165592145,
+    0.4033098000301142,
+    0.4062318600794287,
+    0.4081734172194642,
+    0.40995076910687317,
+    0.41185625769920275,
+    0.41320509469664163,
+    0.4141477768070432,
+    0.415258069915671,
+    0.4164193164344248,
+    0.41746156842799814,
+    0.41888801201493653,
+    0.42065922391668137,
+    0.4236359060332068,
+    0.42730536773579303,
+    0.43115734798270794,
+    0.4353583738072102,
+    0.4395560846253744,
+    0.4436960080166774,
+    0.44769496253002244,
+    0.451778026973237,
+    0.455614798103004,
+    0.45920871877421576,
+    0.46267605639443704,
+    0.465939943544438,
+    0.4688510141318155,
+    0.47145548514252705,
+    0.47395948375625685,
+    0.47625411154766817,
+    0.4780882521555561,
+    0.4797217265637793,
+    0.48141020291192166,
+    0.4829102414017832,
+    0.48415765107660697,
+    0.4852871722678421,
+    0.48642727966064986,
+    0.48744271236452374,
+    0.48838003565678967,
+    0.489191163473329,
+    0.48997794719530674
+   ]
+  },
+  "T-J50-0375-b": {
+   "delta": 0.5,
+   "h": 0.375,
+   "role": "b",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 2.249040488086804e-05,
+   "iteration": 2422,
+   "evaluations": 2495,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 11.871578526657146,
+   "per_length": 0.3264371920944267,
+   "U_seed": 59.6083236805971,
+   "esym_seed": 0.15323549854568638,
+   "esym_end": 0.6569558920204424,
+   "esym_log": [
+    [
+     100,
+     0.4509209797076012,
+     14.23333595281426
+    ],
+    [
+     200,
+     0.5366981321677993,
+     12.656311367683827
+    ],
+    [
+     300,
+     0.6467300707235555,
+     12.042504452912084
+    ],
+    [
+     400,
+     0.6678663625496837,
+     11.89383057836871
+    ],
+    [
+     500,
+     0.6648573398128028,
+     11.877204537045108
+    ],
+    [
+     600,
+     0.6637204266961346,
+     11.874417650049947
+    ],
+    [
+     700,
+     0.6610753702099534,
+     11.873008894232948
+    ],
+    [
+     800,
+     0.6593093143504759,
+     11.872401288081505
+    ],
+    [
+     900,
+     0.6572462080478025,
+     11.871915045447162
+    ],
+    [
+     1000,
+     0.6568296349886923,
+     11.871655611832278
+    ],
+    [
+     1100,
+     0.6574718326667596,
+     11.871602521878671
+    ],
+    [
+     1200,
+     0.6574234925700005,
+     11.871590497523394
+    ],
+    [
+     1300,
+     0.6572165344169112,
+     11.871584466661421
+    ],
+    [
+     1400,
+     0.6571836198469648,
+     11.871581145758498
+    ],
+    [
+     1500,
+     0.6571325668785578,
+     11.871579688588398
+    ],
+    [
+     1600,
+     0.6569926668061208,
+     11.87157882272493
+    ],
+    [
+     1700,
+     0.6569621528270745,
+     11.871578597578308
+    ],
+    [
+     1800,
+     0.6569581535955077,
+     11.871578543295712
+    ],
+    [
+     1900,
+     0.6569596764257978,
+     11.871578531465197
+    ],
+    [
+     2000,
+     0.656961787628085,
+     11.871578528741056
+    ],
+    [
+     2100,
+     0.656962238918774,
+     11.871578527896554
+    ],
+    [
+     2200,
+     0.6569607379310081,
+     11.87157852733497
+    ],
+    [
+     2300,
+     0.6569580283081595,
+     11.871578526859716
+    ],
+    [
+     2400,
+     0.6569559865196284,
+     11.871578526670199
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J50-0375-b/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.4323095451607295,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.763539811882106,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.331230266651671,
+        -2.1659221110818447e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.1976055090941555
+     }
+    },
+    {
+     "plane": 1.125,
+     "core_distance_from_axis": 1.4202161928299688,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.739643130156397,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.31942693725697,
+        -2.158107069160066e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197461499740064
+     }
+    },
+    {
+     "plane": -1.125,
+     "core_distance_from_axis": 1.4202161936274003,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.7396431296930235,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3194269359962143,
+        -2.1573243747544435e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.1974615006356295
+     }
+    },
+    {
+     "plane": 1.875,
+     "core_distance_from_axis": 1.394747422836637,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.6926421931178,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.2978947702134778,
+        -2.1437143352651413e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.195506725701547
+     }
+    },
+    {
+     "plane": -1.875,
+     "core_distance_from_axis": 1.3947474241777593,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.692642191072855,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.2978947668274907,
+        -2.1424230749381845e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.195506727729596
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.0,
+    "R_in": null,
+    "R_out": 0.0,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 0.0
+   },
+   "l_core": {
+    "center": [
+     1.4323095451183714,
+     1.1015437927953951e-05
+    ],
+    "r_c": 0.7677731971878821,
+    "R_in": null,
+    "R_out": 0.7677731971878821,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 2.047395192501019
+   },
+   "print_j": [
+    {
+     "plane": 1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.2978947702134778,
+        -2.1437143352651413e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3947474227860803,
+        1.1875506025302189e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.2978947668274907,
+        -2.1424230749381845e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3947474241272662,
+        1.1868033481896516e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.40181129149619327,
+    0.3995987101048583,
+    0.3981209003643616,
+    0.3974020085110752,
+    0.3971781275943647,
+    0.39538061949109415,
+    0.39353265150156713,
+    0.3922240008329326,
+    0.39122885986928635,
+    0.3897379119381847,
+    0.38703483780990955,
+    0.38388714745261354,
+    0.38073402860833994,
+    0.37802607314054676,
+    0.3767429564192585,
+    0.3786642652310903,
+    0.38166107647909275,
+    0.3851283603693111,
+    0.3891356089906191,
+    0.39330980484299083,
+    0.3968758676280969,
+    0.40008347648290044,
+    0.40331000152588725,
+    0.40623204295219506,
+    0.4081735788902343,
+    0.4099509075929427,
+    0.41185637196437064,
+    0.41320518210930335,
+    0.4141478425259088,
+    0.41525811605110224,
+    0.4164193425132614,
+    0.4174615832898134,
+    0.41888802056236296,
+    0.4206592264681178,
+    0.42363592360623,
+    0.42730539091817354,
+    0.4311573727700404,
+    0.435358405093666,
+    0.43955611533776584,
+    0.4436960444317088,
+    0.4476949964460269,
+    0.45177805944940985,
+    0.45561483694795357,
+    0.45920875419692503,
+    0.46267608830079066,
+    0.4659399710842447,
+    0.4688510370063732,
+    0.47145550509225476,
+    0.47395950203056003,
+    0.47625412217170177,
+    0.47808825187801435,
+    0.47972172840009303,
+    0.48141020737657947,
+    0.48291024789743553,
+    0.4841576585927163,
+    0.48528717937859206,
+    0.48642728598017393,
+    0.4874427167199712,
+    0.4883800373076029,
+    0.48919116202730556,
+    0.4899779426899177
+   ]
+  },
+  "R-J32-030": {
+   "delta": 0.32,
+   "h": 0.3,
+   "role": "twin",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 1.0004220107004544e-05,
+   "iteration": 1061,
+   "evaluations": 1146,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 13.158459527702298,
+   "per_length": 0.45084032962962156,
+   "U_seed": 60.914213200670176,
+   "esym_seed": 1.6792123247455493e-15,
+   "esym_end": 2.5646028742467534e-06,
+   "esym_log": [
+    [
+     100,
+     0.08424272529114649,
+     13.420326996413378
+    ],
+    [
+     200,
+     0.040326898195679424,
+     13.165447473208463
+    ],
+    [
+     300,
+     0.018679401557250626,
+     13.159145140341668
+    ],
+    [
+     400,
+     0.003988459189953906,
+     13.158573134804358
+    ],
+    [
+     500,
+     0.0033881106554707915,
+     13.158467805688629
+    ],
+    [
+     600,
+     0.0008668441552826476,
+     13.15846055653905
+    ],
+    [
+     700,
+     0.0002208153029791752,
+     13.158459680481183
+    ],
+    [
+     800,
+     5.3250422856858165e-05,
+     13.158459543726934
+    ],
+    [
+     900,
+     1.2256077701763041e-05,
+     13.158459528261872
+    ],
+    [
+     1000,
+     4.6613543074453914e-06,
+     13.158459527750304
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/R-J32-030/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 4.811961960001227e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 3.9367249871634094e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.175109096952754e-07,
+        -1.4840002171670976e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857157320778
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 4.777371594975293e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 4.3507067819381145e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.102264892183667e-07,
+        -1.459959400920392e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857151872169
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 4.772279332748862e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 4.276689123398382e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.1053680510327484e-07,
+        -1.4564405073372808e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857151650706
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 4.62844522572948e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 6.092163577379066e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.926984764777723e-07,
+        -1.7568763902207018e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857187825714
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 4.627221603382121e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 6.172803589977908e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.933340984711032e-07,
+        -1.7548587638360107e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857187843918
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3366172592311321,
+    "R_in": 3.8582287048270696,
+    "R_out": 5.277740046032608,
+    "bands": [
+     [
+      3.8582287048270696,
+      5.277740046032608
+     ]
+    ],
+    "band_width_over_2h": 2.3658522353425635,
+    "r_c_over_h": 1.1220575307704403
+   },
+   "l_core": {
+    "center": [
+     4.5676539931799604e-07,
+     -1.5137750503578854e-07
+    ],
+    "r_c": 0.3366172595592576,
+    "R_in": 3.858228704492127,
+    "R_out": 5.277740045796354,
+    "bands": [
+     [
+      3.858228704492127,
+      5.277740045796354
+     ]
+    ],
+    "band_width_over_2h": 2.3658522355070453,
+    "r_c_over_h": 1.122057531864192
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        4.926984764777723e-07,
+        -1.7568763902207018e-07
+       ],
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        4.3875312261771135e-07,
+        -1.473796100856143e-07
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        4.933340984711032e-07,
+        -1.7548587638360107e-07
+       ],
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        4.390558205239675e-07,
+        -1.4608827513557588e-07
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    1.8833337744883494e-07,
+    0.047990362104289266,
+    0.09575469973068167,
+    0.14329309802582996,
+    0.18798854042714738,
+    0.23102046216222633,
+    0.27324771270406817,
+    0.3116093586694728,
+    0.3474349251489329,
+    0.3819959474564263,
+    0.41265104781289136,
+    0.44076134525848587,
+    0.4674369891789645,
+    0.4907133494208434,
+    0.5119167327292344,
+    0.5178123629285347,
+    0.4973879580091588,
+    0.4783570224635404,
+    0.46015571685367807,
+    0.4435121015474068,
+    0.4279468413956762,
+    0.41299781091071086,
+    0.39912961415918397,
+    0.3859400483991192,
+    0.37311659732425384,
+    0.36078215170486505,
+    0.34868343110095235,
+    0.33666402102318377,
+    0.32456058279759975,
+    0.31225694368446955,
+    0.29971860598861677,
+    0.28657411293725077,
+    0.2727857823673038,
+    0.2585232276142427,
+    0.24313223026548306,
+    0.2268879067168774,
+    0.2097777628672008,
+    0.19134564401583834,
+    0.1718132930659543,
+    0.15137835755768014,
+    0.1298019326093568,
+    0.10730505276295123,
+    0.08431963400367842,
+    0.060397696248909005,
+    0.03598463584959363,
+    0.011459339473542336,
+    0.012945741130648841,
+    0.037081656002990536,
+    0.060804949597651085,
+    0.08351880011094012,
+    0.10538962532561352,
+    0.12651932967762736,
+    0.1458639268601807,
+    0.16390535757083352,
+    0.1808890739664559,
+    0.19644435231872773,
+    0.21034014519623037,
+    0.22302931353538843,
+    0.23447562649163858,
+    0.24481698586864276,
+    0.2538864447085698
+   ]
+  },
+  "R-K32-030": {
+   "delta": 0.32,
+   "h": 0.3,
+   "role": "K",
+   "stored": false,
+   "end": "CONVERGED",
+   "gate": 3.5844178844635185e-06,
+   "iteration": 492,
+   "evaluations": 514,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 7.0329419865973914,
+   "per_length": 0.2813725528445163,
+   "U_seed": 17.22392053977436,
+   "esym_seed": 1.0979219513275305,
+   "esym_end": 1.0991842619702916,
+   "esym_log": [
+    [
+     100,
+     1.098873894165552,
+     7.033069127725487
+    ],
+    [
+     200,
+     1.099170562122553,
+     7.032944794954171
+    ],
+    [
+     300,
+     1.099183980288101,
+     7.032942116031274
+    ],
+    [
+     400,
+     1.099183863298118,
+     7.0329419872255095
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/R-K32-030/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 4.842014570866166e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.300000004831558
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 5.004097601626997e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.3000000049983338
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 4.990044383898046e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.300000004982696
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 5.144364969943457e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.3000000051136666
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 5.146313956316116e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.3000000051055145
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3382540848216164,
+    "R_in": null,
+    "R_out": 0.3382540848216164,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.1275136160720547
+   },
+   "l_core": {
+    "center": [
+     4.831557468708294e-09,
+     -3.180527174060518e-10
+    ],
+    "r_c": 0.33825408482442715,
+    "R_in": null,
+    "R_out": 0.33825408482442715,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.1275136160814239
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        5.11366594303252e-09,
+        -5.611698201531051e-10
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        5.105513861471063e-09,
+        -6.467422572407562e-10
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    1.697490592533768e-09,
+    0.04777387707840757,
+    0.09532113258064312,
+    0.14264185249922529,
+    0.18710808674306587,
+    0.22990341952692558,
+    0.2718897624489296,
+    0.309983567856042,
+    0.34552069708962807,
+    0.3797799284336173,
+    0.4100807643134223,
+    0.4377958454922682,
+    0.46404653427012627,
+    0.4868065751978086,
+    0.5074248989060178,
+    0.5242770721024321,
+    0.5050878993538831,
+    0.48745325121020655,
+    0.47079604110612194,
+    0.45605254399235523,
+    0.4426728520029153,
+    0.43010915609422834,
+    0.4191553509040165,
+    0.40928932105113636,
+    0.4001218880164404,
+    0.3921641124088575,
+    0.3850014692441075,
+    0.3784377557582129,
+    0.3726684084991289,
+    0.36760058345121266,
+    0.36289345034417003,
+    0.35881509157753544,
+    0.3552046627398683,
+    0.3518489635673171,
+    0.3489552335505635,
+    0.34635012813423666,
+    0.3440122534461877,
+    0.3419869832597638,
+    0.3401884427161661,
+    0.33855010955848697,
+    0.3370907306880653,
+    0.3357703348842696,
+    0.3345163174183624,
+    0.3334708060093799,
+    0.3325545434015915,
+    0.3316962060482834,
+    0.33091554370090326,
+    0.33019281475821116,
+    0.3295678911523232,
+    0.3290195325519675,
+    0.32849680446016516,
+    0.3279932859172015,
+    0.3275677571345426,
+    0.32718898647353983,
+    0.3268267271822909,
+    0.326485641906918,
+    0.32618555059927584,
+    0.32590821344347654,
+    0.3256458963924083,
+    0.325400160490746,
+    0.3251797837591766
+   ]
+  },
+  "T-J32-030-a": {
+   "delta": 0.32,
+   "h": 0.3,
+   "role": "a",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 1.8206831883135685e-05,
+   "iteration": 2782,
+   "evaluations": 2906,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 12.358177236786638,
+   "per_length": 0.39249387661608265,
+   "U_seed": 60.925944063460875,
+   "esym_seed": 0.06841458160678274,
+   "esym_end": 0.4299332912821638,
+   "esym_log": [
+    [
+     100,
+     0.16295653696694135,
+     14.356925171273563
+    ],
+    [
+     200,
+     0.13171322282687675,
+     13.274660578199509
+    ],
+    [
+     300,
+     0.22866645597804644,
+     12.925234673575668
+    ],
+    [
+     400,
+     0.3841436824436549,
+     12.59515911424737
+    ],
+    [
+     500,
+     0.4178436050673839,
+     12.43170757725365
+    ],
+    [
+     600,
+     0.42121393562753495,
+     12.376964607917639
+    ],
+    [
+     700,
+     0.42673352361685185,
+     12.363439601588716
+    ],
+    [
+     800,
+     0.4281385629356019,
+     12.36001231839364
+    ],
+    [
+     900,
+     0.43029233480537166,
+     12.358827172759481
+    ],
+    [
+     1000,
+     0.4294094101216915,
+     12.358438211007158
+    ],
+    [
+     1100,
+     0.42943742110070104,
+     12.358270385618896
+    ],
+    [
+     1200,
+     0.4296452942506201,
+     12.358219579505857
+    ],
+    [
+     1300,
+     0.42971854293198375,
+     12.3581978396456
+    ],
+    [
+     1400,
+     0.42984648236145784,
+     12.358189880784947
+    ],
+    [
+     1500,
+     0.429889292516626,
+     12.358185628762172
+    ],
+    [
+     1600,
+     0.42984800577729365,
+     12.35818156328168
+    ],
+    [
+     1700,
+     0.42989231054509375,
+     12.358179288243974
+    ],
+    [
+     1800,
+     0.42991246433350405,
+     12.358178040721178
+    ],
+    [
+     1900,
+     0.429927360157189,
+     12.358177555315132
+    ],
+    [
+     2000,
+     0.4299379515373905,
+     12.358177353798528
+    ],
+    [
+     2100,
+     0.42993979785696335,
+     12.358177287322734
+    ],
+    [
+     2200,
+     0.42993615114388245,
+     12.358177258328022
+    ],
+    [
+     2300,
+     0.4299363380377798,
+     12.35817724644155
+    ],
+    [
+     2400,
+     0.4299337214198962,
+     12.35817724114462
+    ],
+    [
+     2500,
+     0.42993234077043807,
+     12.358177238892246
+    ],
+    [
+     2600,
+     0.42993273224649,
+     12.35817723769419
+    ],
+    [
+     2700,
+     0.42993312190158295,
+     12.35817723702368
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J32-030-a/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.10819735480889536,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.716274361254911,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.608077006313484,
+        -3.894802869325158e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.600409656513211
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 0.10733765107815631,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.7030259741126255,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595688322902681,
+        -3.8794796690566994e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606093649896973
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 0.10733765206824561,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703025975134331,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595688322934416,
+        -3.877622343756636e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606093648976364
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 0.10354349185148541,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638224239203859,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.5346807472126,
+        -3.967465767509836e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.6343047743954875
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 0.10354349056750702,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638224237805851,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.534680747098853,
+        -3.963280895093464e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.63430477064653
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.32507823128202196,
+    "R_in": null,
+    "R_out": 0.32507823128202196,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.0835941042734065
+   },
+   "l_core": {
+    "center": [
+     0.10819735479814363,
+     1.5253253809111165e-06
+    ],
+    "r_c": 0.3349261779941535,
+    "R_in": null,
+    "R_out": 0.3349261779941535,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.116420593313845
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.5346807472126,
+        -3.967465767509836e-05
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.1035434918412204,
+        1.4579949086565918e-06
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.534680747098853,
+        -3.963280895093464e-05
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10354349055729017,
+        1.4545704159898585e-06
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.05556806698277261,
+    0.06593057934943199,
+    0.10393505594654487,
+    0.14887741395000947,
+    0.1922820432327905,
+    0.23446594128966178,
+    0.27607108475458086,
+    0.31386305619542143,
+    0.3491440090080746,
+    0.38319336305129825,
+    0.4133238092896272,
+    0.44090447929037413,
+    0.4670506336631122,
+    0.48976965460977034,
+    0.5065721639191092,
+    0.5103587599142905,
+    0.5008834699318044,
+    0.48294745504795755,
+    0.46596010043549246,
+    0.4507740817713276,
+    0.43689214227767775,
+    0.4238205940673071,
+    0.4122422423205249,
+    0.40170376123778273,
+    0.3918636695933656,
+    0.3831256746164206,
+    0.3751516326841795,
+    0.36777881425921755,
+    0.3611215936941743,
+    0.35510588314143987,
+    0.3494948792502997,
+    0.3444111782742067,
+    0.3397504055985053,
+    0.335408327100547,
+    0.33140297103105393,
+    0.32767947649448853,
+    0.3242339000861947,
+    0.3209857672923227,
+    0.3179341240890489,
+    0.31507817627781903,
+    0.3123208252818322,
+    0.3096867722382777,
+    0.30724205961827306,
+    0.3048371606998442,
+    0.30250827164382993,
+    0.3003632155612435,
+    0.2982380606967219,
+    0.2962325830200852,
+    0.2943661489288836,
+    0.292516592648337,
+    0.2908316205271362,
+    0.28938272586428265,
+    0.2879688571085326,
+    0.28673648829781867,
+    0.28577919747251834,
+    0.2850746214929996,
+    0.2845840899958231,
+    0.28489618972449604,
+    0.285485743069895,
+    0.28629868356157684,
+    0.28722874917194374
+   ]
+  },
+  "T-J32-030-b": {
+   "delta": 0.32,
+   "h": 0.3,
+   "role": "b",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 0.00013096490314452357,
+   "iteration": 2672,
+   "evaluations": 2739,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 12.35817723701833,
+   "per_length": 0.3924937311220429,
+   "U_seed": 61.01978961272759,
+   "esym_seed": 0.20507571718132842,
+   "esym_end": 0.4299338192904277,
+   "esym_log": [
+    [
+     100,
+     0.39285348575793777,
+     14.387280061741867
+    ],
+    [
+     200,
+     0.31408092959970446,
+     13.22300487727035
+    ],
+    [
+     300,
+     0.3419526748384942,
+     12.778154136846364
+    ],
+    [
+     400,
+     0.40115568855424016,
+     12.51606398336875
+    ],
+    [
+     500,
+     0.4211335748888715,
+     12.398207695155229
+    ],
+    [
+     600,
+     0.4245467695842115,
+     12.369387750095864
+    ],
+    [
+     700,
+     0.42878626821176424,
+     12.362947965211875
+    ],
+    [
+     800,
+     0.4302666145065202,
+     12.360728569498201
+    ],
+    [
+     900,
+     0.43092956353649936,
+     12.359477395599194
+    ],
+    [
+     1000,
+     0.43055969632734675,
+     12.358719795526165
+    ],
+    [
+     1100,
+     0.4298107533762438,
+     12.358362859490105
+    ],
+    [
+     1200,
+     0.4298055885533384,
+     12.358264521031808
+    ],
+    [
+     1300,
+     0.42989937167351727,
+     12.3582064120505
+    ],
+    [
+     1400,
+     0.42998240529444093,
+     12.358186470827182
+    ],
+    [
+     1500,
+     0.4300063431209878,
+     12.358180012152786
+    ],
+    [
+     1600,
+     0.4299467963495579,
+     12.358178304157006
+    ],
+    [
+     1700,
+     0.42993702178061277,
+     12.358177751323273
+    ],
+    [
+     1800,
+     0.4299497109435205,
+     12.358177514900307
+    ],
+    [
+     1900,
+     0.42994928959913886,
+     12.358177413262258
+    ],
+    [
+     2000,
+     0.4299476769320523,
+     12.35817734068104
+    ],
+    [
+     2100,
+     0.429944091665777,
+     12.358177290471215
+    ],
+    [
+     2200,
+     0.4299403487633224,
+     12.358177259600566
+    ],
+    [
+     2300,
+     0.4299371435856881,
+     12.358177247522697
+    ],
+    [
+     2400,
+     0.42993564059387085,
+     12.358177241416318
+    ],
+    [
+     2500,
+     0.42993441259672843,
+     12.358177238568722
+    ],
+    [
+     2600,
+     0.42993428518967824,
+     12.358177237423032
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J32-030-b/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.10820568027161612,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.716406614616686,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.608200934340659,
+        7.105094102610297e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.600350114135442
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 0.10734579889926357,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703155622868179,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595809823964523,
+        7.077660636694856e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606035227820614
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 0.10734579909324767,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703155623163323,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595809824065694,
+        7.071994054002554e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606035227302858
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 0.10355100329709986,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638355303100637,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.534804299798881,
+        7.240369179975656e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634244971085803
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 0.10355100632257555,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638355307450986,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.53480430112377,
+        7.227699378242669e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634244971018276
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3250771707073573,
+    "R_in": null,
+    "R_out": 0.3250771707073573,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.0835905690245244
+   },
+   "l_core": {
+    "center": [
+     0.10820568027125912,
+     -2.77953799192629e-07
+    ],
+    "r_c": 0.33492650101068316,
+    "R_in": null,
+    "R_out": 0.33492650101068316,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.1164216700356107
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.534804299798881,
+        7.240369179975656e-06
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10355100329676035,
+        -2.651652539477621e-07
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.53480430112377,
+        7.227699378242669e-06
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10355100632224036,
+        -2.6347266531337895e-07
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.055571937590569,
+    0.06593346403638804,
+    0.10393605829910998,
+    0.14887794988662348,
+    0.19228233511168827,
+    0.23446606918485152,
+    0.27607108780482903,
+    0.3138629751679698,
+    0.34914386738010283,
+    0.3831931716954653,
+    0.4133235824055087,
+    0.4409042240516018,
+    0.4670503568927591,
+    0.4897693661659745,
+    0.5065713846091134,
+    0.5103576158671811,
+    0.5008838600110538,
+    0.4829478831065914,
+    0.4659605694572526,
+    0.45077460228688715,
+    0.43689271570878874,
+    0.423821216803134,
+    0.4122429259792544,
+    0.4017045150904921,
+    0.3918644960363694,
+    0.38312657753760626,
+    0.3751526110238231,
+    0.3677798663019922,
+    0.36112272157529074,
+    0.35510709022345466,
+    0.34949616324779736,
+    0.3444125512190161,
+    0.3397518706516283,
+    0.3354098778920884,
+    0.3314046145590996,
+    0.32768121224802066,
+    0.32423572432330144,
+    0.32098767951467316,
+    0.31793611724013865,
+    0.3150802431491275,
+    0.3123229650507384,
+    0.30968898170125414,
+    0.30724432750697256,
+    0.3048394880804757,
+    0.302510651923831,
+    0.30036563493116514,
+    0.29824050187787843,
+    0.29623502592674,
+    0.29436857969480623,
+    0.29251898478821775,
+    0.29083394268652074,
+    0.2893849452088128,
+    0.2879709359669885,
+    0.28673838037732857,
+    0.2857808513360195,
+    0.28507597308641613,
+    0.2845851034801376,
+    0.28489620272730143,
+    0.28548545976639794,
+    0.2862981516117388,
+    0.2872280145936656
+   ]
+  },
+  "R-J32-025": {
+   "delta": 0.32,
+   "h": 0.25,
+   "role": "twin",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 4.431778263717023e-05,
+   "iteration": 1235,
+   "evaluations": 1300,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 13.139330179372578,
+   "per_length": 0.45118504976480817,
+   "U_seed": 61.62361108324512,
+   "esym_seed": 5.026748538604307e-16,
+   "esym_end": 7.357149210082968e-06,
+   "esym_log": [
+    [
+     100,
+     0.10162827242448362,
+     13.731819046167939
+    ],
+    [
+     200,
+     0.0476576559268958,
+     13.163163431410736
+    ],
+    [
+     300,
+     0.03169638342255281,
+     13.14221299191798
+    ],
+    [
+     400,
+     0.01560783694053711,
+     13.139703869086464
+    ],
+    [
+     500,
+     0.004435689902804155,
+     13.139416889852491
+    ],
+    [
+     600,
+     0.0030293448941573257,
+     13.139341006349348
+    ],
+    [
+     700,
+     0.0013339318511460898,
+     13.139331750857771
+    ],
+    [
+     800,
+     0.0003841026603479471,
+     13.139330429472318
+    ],
+    [
+     900,
+     0.00012628681890341915,
+     13.13933023130257
+    ],
+    [
+     1000,
+     4.717777805053804e-05,
+     13.139330189174965
+    ],
+    [
+     1100,
+     1.867102973249339e-05,
+     13.13933018050912
+    ],
+    [
+     1200,
+     9.164589783206618e-06,
+     13.139330179419048
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/R-J32-025/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 3.0978742460171314e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.5845111960165444e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.6658597385718713e-07,
+        3.929394942814e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.255949399169304
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 3.062408906664407e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.538941334718678e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.5853266494741884e-07,
+        3.814336218000751e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.25594939337704
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 3.0656568697699066e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.5092820417044872e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.5585700559319326e-07,
+        3.8451033984544635e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.255949392204519
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 2.983702206303295e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.4742147384439823e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.442549917947429e-07,
+        3.6805825027935536e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.25000037087103
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 2.9813934883624446e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.4258704202448245e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.391292154979941e-07,
+        3.708869945639766e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.250000368207292
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3379473191105604,
+    "R_in": 3.857317721798024,
+    "R_out": 5.2747022503291205,
+    "bands": [
+     [
+      3.857317721798024,
+      5.2747022503291205
+     ]
+    ],
+    "band_width_over_2h": 2.834769057062193,
+    "r_c_over_h": 1.3517892764422417
+   },
+   "l_core": {
+    "center": [
+     -3.0873095606057573e-07,
+     2.5562574426003655e-08
+    ],
+    "r_c": 0.33794731925715527,
+    "R_in": 3.857317721642767,
+    "R_out": 5.274702250218257,
+    "bands": [
+     [
+      3.857317721642767,
+      5.274702250218257
+     ]
+    ],
+    "band_width_over_2h": 2.8347690571509805,
+    "r_c_over_h": 1.351789277028621
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -4.442549917947429e-07,
+        3.6805825027935536e-08
+       ],
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -2.974870671428357e-07,
+        2.2939778589722275e-08
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -4.391292154979941e-07,
+        3.708869945639766e-08
+       ],
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -2.9728536828246994e-07,
+        2.2549526151475495e-08
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    2.0474467332665114e-07,
+    0.04805805180640001,
+    0.09593006137896036,
+    0.14286185703427856,
+    0.187692740178507,
+    0.23172767424170715,
+    0.2725772692723603,
+    0.31139288543955485,
+    0.3481407489863204,
+    0.3813873554718205,
+    0.41302552862523606,
+    0.4411961650114857,
+    0.4671450990311164,
+    0.49114813506480215,
+    0.5122742895000667,
+    0.5180398899175676,
+    0.4975389526238911,
+    0.47833398671601124,
+    0.4602035294790608,
+    0.4435677194297097,
+    0.4277001483814242,
+    0.41300498739357194,
+    0.3990680342449708,
+    0.38571538397617305,
+    0.3730306853294285,
+    0.3606359939778361,
+    0.3485173844994411,
+    0.33650043357362325,
+    0.3244171149493446,
+    0.3121217547219131,
+    0.2995488130006368,
+    0.28639235218373693,
+    0.2726517981181574,
+    0.2582251220850894,
+    0.24281373485548555,
+    0.22678156225207,
+    0.2094102826627238,
+    0.19094242479728138,
+    0.17158608836181044,
+    0.15114390383869292,
+    0.12963840475276683,
+    0.1070212490759639,
+    0.08378603037041113,
+    0.060012516786003695,
+    0.03562950750561408,
+    0.011094972235234297,
+    0.013339658595015506,
+    0.03748083559075526,
+    0.061132117093891804,
+    0.08402368592733452,
+    0.10591562005303895,
+    0.12657989300875758,
+    0.14627790549316147,
+    0.1644375670431376,
+    0.18106021244691503,
+    0.19678602204435186,
+    0.21064347627119348,
+    0.22328357492897377,
+    0.23491936781522701,
+    0.24492886861362273,
+    0.25411271596794827
+   ]
+  },
+  "R-K32-025": {
+   "delta": 0.32,
+   "h": 0.25,
+   "role": "K",
+   "stored": false,
+   "end": "CONVERGED",
+   "gate": 4.850392678485417e-06,
+   "iteration": 624,
+   "evaluations": 691,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 7.030908951004756,
+   "per_length": 0.28170219621088816,
+   "U_seed": 17.380756693538377,
+   "esym_seed": 1.0979219513275305,
+   "esym_end": 1.099183977289142,
+   "esym_log": [
+    [
+     100,
+     1.098508187073852,
+     7.031262866744587
+    ],
+    [
+     200,
+     1.0991648742123952,
+     7.030917549572996
+    ],
+    [
+     300,
+     1.0991746111583092,
+     7.030909731625374
+    ],
+    [
+     400,
+     1.0991830653985104,
+     7.030908988000441
+    ],
+    [
+     500,
+     1.0991838151072415,
+     7.030908951414224
+    ],
+    [
+     600,
+     1.0991839303554305,
+     7.030908951016444
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/R-K32-025/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 9.21588616704609e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.2500000092116728
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 9.178778868997298e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.2500000091750674
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 8.905709441211968e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.2500000089050598
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 8.942379951542595e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.2500000089418744
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 8.587228005712969e-09,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [],
+     "pieces": 0,
+     "whole": {
+      "cls": "K",
+      "valid": true,
+      "radius": 1.2500000085858975
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.33959826149706135,
+    "R_in": null,
+    "R_out": 0.33959826149706135,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.3583930459882454
+   },
+   "l_core": {
+    "center": [
+     9.21167275694017e-09,
+     -2.7864468952010257e-10
+    ],
+    "r_c": 0.33959826150127276,
+    "R_in": null,
+    "R_out": 0.33959826150127276,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.358393046005091
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        8.941874282166733e-09,
+        9.509742202659073e-11
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        8.58589757556454e-09,
+        1.5115437147524345e-10
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    6.0924302269782515e-09,
+    0.0478417300492001,
+    0.09549691907980891,
+    0.14220855269986618,
+    0.18681125275301882,
+    0.23061452992626608,
+    0.2712145400003772,
+    0.30976732405959684,
+    0.34623415437583904,
+    0.3791641244169489,
+    0.41046489271705444,
+    0.4382402403780707,
+    0.46374845091832856,
+    0.4872575555430252,
+    0.5077956991458392,
+    0.5245022239723567,
+    0.5052038862436905,
+    0.4873790990528329,
+    0.4708190662754459,
+    0.4560751436357463,
+    0.4423031075189096,
+    0.430126514757694,
+    0.41904642631811495,
+    0.40893159808174173,
+    0.4000735074471732,
+    0.39190068409796674,
+    0.3847134142784987,
+    0.37831149660133123,
+    0.3724584640845998,
+    0.3673253400625858,
+    0.36268369660502514,
+    0.35863730949610495,
+    0.3550242124901206,
+    0.351762465025618,
+    0.3488947808853152,
+    0.3462173010719348,
+    0.34394264495476373,
+    0.34192913278495546,
+    0.34007753071060953,
+    0.33840655097232175,
+    0.33694285626321985,
+    0.3356648536991656,
+    0.3344779741624828,
+    0.333393348382659,
+    0.33246730826088605,
+    0.3316145726694393,
+    0.33083573176422254,
+    0.33015222166734565,
+    0.329520403243547,
+    0.32894554865796627,
+    0.3284323217104512,
+    0.3279698524026753,
+    0.3275296857668029,
+    0.32714024074297887,
+    0.3267902897563269,
+    0.32644441989326584,
+    0.3261470875695483,
+    0.32586289643104727,
+    0.32559075624544864,
+    0.32536042383816405,
+    0.32514289131372076
+   ]
+  },
+  "T-J32-025-a": {
+   "delta": 0.32,
+   "h": 0.25,
+   "role": "a",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 3.245377297550478e-05,
+   "iteration": 3791,
+   "evaluations": 3910,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 12.338873114448946,
+   "per_length": 0.39282202591820914,
+   "U_seed": 61.63535962489346,
+   "esym_seed": 0.06834025056818452,
+   "esym_end": 0.4301223004702279,
+   "esym_log": [
+    [
+     100,
+     0.18190608649677822,
+     15.222256570221743
+    ],
+    [
+     200,
+     0.14887469926392083,
+     13.609166488380055
+    ],
+    [
+     300,
+     0.12815155845516213,
+     13.173374617918093
+    ],
+    [
+     400,
+     0.2138590209972841,
+     12.93459526708821
+    ],
+    [
+     500,
+     0.3591669340703427,
+     12.676176299469148
+    ],
+    [
+     600,
+     0.4056321157941596,
+     12.497607808111406
+    ],
+    [
+     700,
+     0.4162784382931916,
+     12.395089025686906
+    ],
+    [
+     800,
+     0.42382648557918223,
+     12.35822671385872
+    ],
+    [
+     900,
+     0.42465806256601024,
+     12.345754109268638
+    ],
+    [
+     1000,
+     0.42731036852177295,
+     12.34183704493794
+    ],
+    [
+     1100,
+     0.4286731680807686,
+     12.3403607302117
+    ],
+    [
+     1200,
+     0.4299632294006793,
+     12.339595687325179
+    ],
+    [
+     1300,
+     0.43011470384031497,
+     12.33926273582516
+    ],
+    [
+     1400,
+     0.429961049242635,
+     12.339085595012623
+    ],
+    [
+     1500,
+     0.4297719528265593,
+     12.338992337346099
+    ],
+    [
+     1600,
+     0.4298956083067771,
+     12.33894912758342
+    ],
+    [
+     1700,
+     0.4298911562245249,
+     12.338921715774577
+    ],
+    [
+     1800,
+     0.43002672117546736,
+     12.338902200007311
+    ],
+    [
+     1900,
+     0.4301125784638481,
+     12.338893360613888
+    ],
+    [
+     2000,
+     0.4301346550790257,
+     12.338887840072768
+    ],
+    [
+     2100,
+     0.4301748938578901,
+     12.338881767696678
+    ],
+    [
+     2200,
+     0.4300755376984758,
+     12.338877676706185
+    ],
+    [
+     2300,
+     0.4300989505076189,
+     12.338875550140488
+    ],
+    [
+     2400,
+     0.43008252291399934,
+     12.338874430805262
+    ],
+    [
+     2500,
+     0.43011175478774455,
+     12.338873897129588
+    ],
+    [
+     2600,
+     0.43011025743292064,
+     12.338873602507034
+    ],
+    [
+     2700,
+     0.43011282481623403,
+     12.338873402533789
+    ],
+    [
+     2800,
+     0.43011599918381327,
+     12.338873289613574
+    ],
+    [
+     2900,
+     0.43011117019378037,
+     12.338873221519169
+    ],
+    [
+     3000,
+     0.43011622762073926,
+     12.338873175764808
+    ],
+    [
+     3100,
+     0.43012037397705166,
+     12.338873149621168
+    ],
+    [
+     3200,
+     0.43011825193962655,
+     12.338873132371116
+    ],
+    [
+     3300,
+     0.43011951232200196,
+     12.338873123193416
+    ],
+    [
+     3400,
+     0.43011951015826555,
+     12.338873118524488
+    ],
+    [
+     3500,
+     0.4301208845479821,
+     12.338873116270666
+    ],
+    [
+     3600,
+     0.43012194046123536,
+     12.338873115170616
+    ],
+    [
+     3700,
+     0.43012156409073793,
+     12.338873114643471
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J32-025-a/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.11491571650712583,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.718438277738943,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 56,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.603522561201008,
+        -1.865267186183951e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.764008673231215
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 0.11408826628479685,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.700980985036495,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586892718721328,
+        -1.849244565090543e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763597773791535
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 0.11408826688798591,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.700980985909101,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586892718990837,
+        -1.8464337687973428e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763597773958347
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 0.11158909980556142,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.6510025185288875,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.539413418699171,
+        -1.64597195059462e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571263802891553
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 0.11158909956316772,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.651002517566927,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.539413417979751,
+        -1.6410268643923883e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571263799715117
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.326308812227635,
+    "R_in": null,
+    "R_out": 0.326308812227635,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.30523524891054
+   },
+   "l_core": {
+    "center": [
+     0.11491571650546455,
+     6.179124951690453e-07
+    ],
+    "r_c": 0.3352974635804804,
+    "R_in": null,
+    "R_out": 0.3352974635804804,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.3411898543219216
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.539413418699171,
+        -1.64597195059462e-05
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11158909980398916,
+        5.923637153570048e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.539413417979751,
+        -1.6410268643923883e-05
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11158909956159918,
+        5.916612867767109e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.055589008318223554,
+    0.06608184773341602,
+    0.10418580227351072,
+    0.1485140681747806,
+    0.19203553187875314,
+    0.23524877505578118,
+    0.27544312488942435,
+    0.3136851268806391,
+    0.349903309821581,
+    0.3826153182425483,
+    0.4137322814049684,
+    0.4413676818834767,
+    0.46677633546492026,
+    0.4902275042051117,
+    0.5068353506577755,
+    0.5105906214446391,
+    0.5010145645665841,
+    0.48289789904549163,
+    0.46599689187479726,
+    0.45081501766108567,
+    0.4365809664589287,
+    0.4238443814393209,
+    0.4121624707928264,
+    0.4014081569808636,
+    0.39182212863338245,
+    0.3829209644963193,
+    0.37492698805074404,
+    0.3676739102129718,
+    0.36096793913572917,
+    0.3549122609862402,
+    0.34934419905274083,
+    0.34428527031126244,
+    0.3396377094985187,
+    0.33533433800663787,
+    0.3313488767931934,
+    0.32762632505104317,
+    0.32417245898628966,
+    0.32094380183255616,
+    0.31790610935852937,
+    0.31501061363667987,
+    0.3123010333360468,
+    0.3096719623155515,
+    0.30718659401436466,
+    0.3048342684061923,
+    0.30252252298700016,
+    0.30035519300474356,
+    0.2982584375785368,
+    0.2962379589262081,
+    0.2943571846616111,
+    0.29257020011344026,
+    0.2909013238655873,
+    0.28934306720604447,
+    0.2880060210628458,
+    0.28680911460888264,
+    0.28579430867799843,
+    0.2851303022171557,
+    0.2846411187655897,
+    0.2849658666756425,
+    0.2856116008160496,
+    0.2863437052976783,
+    0.2873032132852185
+   ]
+  },
+  "T-J32-025-b": {
+   "delta": 0.32,
+   "h": 0.25,
+   "role": "b",
+   "stored": false,
+   "end": "LOOSE",
+   "gate": 1.4528389296941668e-05,
+   "iteration": 3920,
+   "evaluations": 4069,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "U": 12.3388731143856,
+   "per_length": 0.3928219200611543,
+   "U_seed": 61.72934702243175,
+   "esym_seed": 0.20487232195088942,
+   "esym_end": 0.4301227073972059,
+   "esym_log": [
+    [
+     100,
+     0.42613653288560044,
+     15.210366562613952
+    ],
+    [
+     200,
+     0.3614847160911431,
+     13.61561551650838
+    ],
+    [
+     300,
+     0.30073080586558026,
+     13.092705282682408
+    ],
+    [
+     400,
+     0.33616472485710935,
+     12.781523030993672
+    ],
+    [
+     500,
+     0.38899438770962436,
+     12.563959343987632
+    ],
+    [
+     600,
+     0.4164149895983659,
+     12.431861315471808
+    ],
+    [
+     700,
+     0.4236746235945585,
+     12.370650038926883
+    ],
+    [
+     800,
+     0.42491482223947924,
+     12.35146847359013
+    ],
+    [
+     900,
+     0.4282714842920546,
+     12.344831002829899
+    ],
+    [
+     1000,
+     0.4294503150241513,
+     12.342496427618073
+    ],
+    [
+     1100,
+     0.43050651630384046,
+     12.34111937658243
+    ],
+    [
+     1200,
+     0.43131818618359435,
+     12.340198236795384
+    ],
+    [
+     1300,
+     0.4309571343767234,
+     12.339596954614677
+    ],
+    [
+     1400,
+     0.4302154652879292,
+     12.339217880345297
+    ],
+    [
+     1500,
+     0.42998721127291356,
+     12.339041741380816
+    ],
+    [
+     1600,
+     0.4298775150808323,
+     12.338973830518395
+    ],
+    [
+     1700,
+     0.4299745512731412,
+     12.338924962756513
+    ],
+    [
+     1800,
+     0.43005912092119153,
+     12.338897547835913
+    ],
+    [
+     1900,
+     0.43010370065211834,
+     12.338884728054548
+    ],
+    [
+     2000,
+     0.4301868758363626,
+     12.338878393081307
+    ],
+    [
+     2100,
+     0.4301050301694561,
+     12.338875724319806
+    ],
+    [
+     2200,
+     0.43008016106235036,
+     12.338874604110083
+    ],
+    [
+     2300,
+     0.4300943065838687,
+     12.338873975199379
+    ],
+    [
+     2400,
+     0.43011032797742044,
+     12.338873581963215
+    ],
+    [
+     2500,
+     0.4301254568771545,
+     12.338873388337383
+    ],
+    [
+     2600,
+     0.43012461268121693,
+     12.338873277548762
+    ],
+    [
+     2700,
+     0.4301282884264238,
+     12.338873204834316
+    ],
+    [
+     2800,
+     0.430127885044431,
+     12.338873166872162
+    ],
+    [
+     2900,
+     0.430125218001311,
+     12.3388731436291
+    ],
+    [
+     3000,
+     0.430127423361574,
+     12.338873131784371
+    ],
+    [
+     3100,
+     0.4301259396457659,
+     12.338873126402547
+    ],
+    [
+     3200,
+     0.4301248378478202,
+     12.338873122546833
+    ],
+    [
+     3300,
+     0.4301233327359416,
+     12.338873119676796
+    ],
+    [
+     3400,
+     0.4301236078231013,
+     12.338873117555192
+    ],
+    [
+     3500,
+     0.4301242266279245,
+     12.33887311620319
+    ],
+    [
+     3600,
+     0.430123100902416,
+     12.33887311532825
+    ],
+    [
+     3700,
+     0.43012244582723047,
+     12.338873114834701
+    ],
+    [
+     3800,
+     0.4301229610155686,
+     12.338873114572653
+    ],
+    [
+     3900,
+     0.4301227309640438,
+     12.338873114408827
+    ]
+   ],
+   "end_file": "checkpoints/m5_63/s/rows/T-J32-025-b/end.npz",
+   "reason": null,
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.1149061039443752,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.718479680975182,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 56,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.603573577029328,
+        4.086666422048923e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763977958249582
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 0.11407880084244107,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.7010176136110475,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586938812767151,
+        4.0486139144810935e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763569994038114
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 0.11407880040394851,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.701017612931511,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586938812526109,
+        4.04824905557892e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763569993939388
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 0.11157986285216216,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.651036048318094,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.5394561854647755,
+        3.6012352959376085e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571237189373081
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 0.111579863124794,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.651036048671097,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.539456185545148,
+        3.600354163725201e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571237189385146
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.32631102164548376,
+    "R_in": null,
+    "R_out": 0.32631102164548376,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.305244086581935
+   },
+   "l_core": {
+    "center": [
+     0.11490610394429493,
+     -1.3581804886713984e-07
+    ],
+    "r_c": 0.33529760680357384,
+    "R_in": null,
+    "R_out": 0.33529760680357384,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.3411904272142954
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.5394561854647755,
+        3.6012352959376085e-06
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.1115798628520866,
+        -1.2984974677074217e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.539456185545148,
+        3.600354163725201e-06
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11157986312471808,
+        -1.3015594012079575e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.05558280552168626,
+    0.06607721374993157,
+    0.10418406022590651,
+    0.14851299867448844,
+    0.19203479468515883,
+    0.23524823510238915,
+    0.2754427172089336,
+    0.3136848278302392,
+    0.3499030937043185,
+    0.382615154340491,
+    0.4137321531351895,
+    0.4413675808503223,
+    0.46677626184126253,
+    0.49022745137463963,
+    0.5068365715883658,
+    0.5105921037678635,
+    0.5010146862715925,
+    0.4828980393352002,
+    0.4659970534826256,
+    0.4508152072887727,
+    0.43658118581890026,
+    0.4238446323660154,
+    0.4121627527435046,
+    0.40140847127787666,
+    0.391822478611713,
+    0.3829213499870297,
+    0.37492740850151773,
+    0.36767436418422267,
+    0.36096842232156795,
+    0.354912774143146,
+    0.34934474082128697,
+    0.3442858446418987,
+    0.3396383184718413,
+    0.33533498445911536,
+    0.3313495655561779,
+    0.32762705368660344,
+    0.32417322773458834,
+    0.32094460700050326,
+    0.31790694464661917,
+    0.31501147293599746,
+    0.31230191135576674,
+    0.3096728580229667,
+    0.30718750373707304,
+    0.30483518887915145,
+    0.3025234540050584,
+    0.3003561308746401,
+    0.29825937735020275,
+    0.29623889493922917,
+    0.29435810867078804,
+    0.29257110072019277,
+    0.290902187912909,
+    0.2893438781975437,
+    0.28800676301424305,
+    0.2868097700103551,
+    0.2857948551908008,
+    0.2851307193353941,
+    0.28464139348535616,
+    0.28496576025636594,
+    0.28561137185614194,
+    0.28634337392990755,
+    0.2873027984895104
+   ]
+  }
+ },
+ "word_at_delta": {
+  "0.5": {
+   "word": null,
+   "piece_class": null,
+   "spacings": [
+    "PIECE LEFT",
+    null
+   ],
+   "reason": "the two spacings do not agree or a spacing reads no label"
+  },
+  "0.32": {
+   "word": null,
+   "piece_class": null,
+   "spacings": [
+    null,
+    null
+   ],
+   "reason": "the two spacings do not agree or a spacing reads no label"
+  }
+ },
+ "expectations": {
+  "EX1": {
+   "expectation": "the word at delta 0.32 is PIECE LEFT",
+   "outcome": null,
+   "met": false
+  },
+  "EX2": {
+   "expectation": "the word at delta 0.5 is SYMMETRIC HELD",
+   "outcome": null,
+   "met": false
+  },
+  "EX11": {
+   "expectation": "RES is met at spacing 0.3 at delta 0.32",
+   "outcome": true,
+   "met": true
+  }
+ },
+ "controls": {
+  "try1": {
+   "H1": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": false
+   },
+   "H5": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H8": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H9": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H10": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H10W": {
+    "passed": false,
+    "failing_input_fails": null,
+    "failing_way_as_expected": null
+   },
+   "RC": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "ESYM": {
+    "passed": null,
+    "failing_input_fails": null,
+    "failing_way_as_expected": null
+   }
+  },
+  "try2": {
+   "H1": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": false
+   },
+   "H5": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H8": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H9": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H10": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "H10W": {
+    "passed": true,
+    "failing_input_fails": null,
+    "failing_way_as_expected": null
+   },
+   "RC": {
+    "passed": true,
+    "failing_input_fails": true,
+    "failing_way_as_expected": true
+   },
+   "ESYM": {
+    "passed": null,
+    "failing_input_fails": null,
+    "failing_way_as_expected": null
+   }
+  }
+ },
+ "step_symmetry_on_the_seed": [
+  {
+   "delta": 0.5,
+   "h": 0.5,
+   "seed_esym": 4.742874840267547e-16,
+   "matrix_gradient_defect": 1.3885981957117916e-15,
+   "six_component_gradient_defect": 0.18832058702409907,
+   "six_component_gradient_max": 0.3257379864743491
+  },
+  {
+   "delta": 0.5,
+   "h": 0.375,
+   "seed_esym": 5.026748538604307e-16,
+   "matrix_gradient_defect": 5.067858608986137e-16,
+   "six_component_gradient_defect": 0.16380095114867885,
+   "six_component_gradient_max": 0.23164952664407457
+  },
+  {
+   "delta": 0.32,
+   "h": 0.3,
+   "seed_esym": 1.6792123247455493e-15,
+   "matrix_gradient_defect": 2.1031288494307502e-15,
+   "six_component_gradient_defect": 0.11830418392823483,
+   "six_component_gradient_max": 0.16730738139678875
+  },
+  {
+   "delta": 0.32,
+   "h": 0.25,
+   "seed_esym": 5.026748538604307e-16,
+   "matrix_gradient_defect": 3.20725182101815e-16,
+   "six_component_gradient_defect": 0.07510393334195528,
+   "six_component_gradient_max": 0.10621300111975805
+  }
+ ]
+}

@@ -1,0 +1,4434 @@
+{
+ "note": "the optional part of S40.10: the seven LOOSE rows of stage S continued under S40.3; not blind",
+ "rows": {
+  "C-T-J50-0375-b": {
+   "role": "continued",
+   "h": 0.375,
+   "end": "CONVERGED",
+   "gate": 8.523398602878063e-07,
+   "iteration": 2428,
+   "restarts": 1,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 30,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "U": 11.871578526655812,
+   "per_length": 0.326437192085345,
+   "U_seed": 11.871578526657146,
+   "gate_seed": 2.249040488086804e-05,
+   "esym_seed": 0.6569558920204424,
+   "esym_end": 0.65695590001492,
+   "esym_log": [],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-T-J50-0375-b/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 2422,
+     "end_iteration": 2422,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 2.249040488086804e-05,
+     "U_stop": 11.871578526657146,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4323095451183714,
+        1.1015437927953951e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4202161927880352,
+        1.0913739157669786e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4202161935855102,
+        1.090806851227862e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.3947474227860803,
+        1.1875506025302189e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.3947474241272662,
+        1.1868033481896516e-05
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 6,
+     "end_iteration": 2428,
+     "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+     "gate": 8.523398602878063e-07,
+     "U_stop": 11.871578526655812,
+     "U_first": 11.871578526657146,
+     "s4_word": "CONVERGED",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4323095750047536,
+        1.1015281227086898e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4202162083521435,
+        1.0913056475266057e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.4202162093448412,
+        1.0908601574277954e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.3947474542798242,
+        1.1875852652639822e-05
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        1.3947474564278355,
+        1.1867685153841231e-05
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 1.4323095750471104,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.763539812540292,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.331230237423477,
+        -2.165908185434088e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197605538448499
+     }
+    },
+    {
+     "plane": 1.125,
+     "core_distance_from_axis": 1.420216208394072,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.739643131792378,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3194269233288476,
+        -2.1581078721667293e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197461514424916
+     }
+    },
+    {
+     "plane": -1.125,
+     "core_distance_from_axis": 1.4202162093867354,
+     "core_moved": true,
+     "core_nodes": 12,
+     "core_K_kind_nodes": 12,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.7396431313911656,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.3194269219350225,
+        -2.157306706956047e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.197461515401369
+     }
+    },
+    {
+     "plane": 1.875,
+     "core_distance_from_axis": 1.3947474543303837,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.6926422069587135,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.2978947525606452,
+        -2.143710528758224e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.195506750082465
+     }
+    },
+    {
+     "plane": -1.875,
+     "core_distance_from_axis": 1.3947474564783255,
+     "core_moved": true,
+     "core_nodes": 14,
+     "core_K_kind_nodes": 14,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 4.692642206074893,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -3.2978947495289623,
+        -2.142438182294125e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.195506752387088
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.0,
+    "R_in": null,
+    "R_out": 0.0,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 0.0
+   },
+   "l_core": {
+    "center": [
+     1.4323095750047536,
+     1.1015281227086898e-05
+    ],
+    "r_c": 0.7677732104740109,
+    "R_in": null,
+    "R_out": 0.7677732104740109,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 2.047395227930696
+   },
+   "print_j": [
+    {
+     "plane": 1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.2978947525606452,
+        -2.143710528758224e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3947474542798242,
+        1.1875852652639822e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -1.875,
+     "clusters": [
+      {
+       "centroid": [
+        -3.2978947495289623,
+        -2.142438182294125e-05
+       ],
+       "nodes": 21,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        1.3947474564278355,
+        1.1867685153841231e-05
+       ],
+       "nodes": 14,
+       "K_kind_nodes": 14,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 1.0
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.40181129467076826,
+    0.39959871244736217,
+    0.3981209020449364,
+    0.3974020096762096,
+    0.3971781284563883,
+    0.39538062061037443,
+    0.393532652730366,
+    0.39222400196650453,
+    0.39122886051810063,
+    0.38973791210586284,
+    0.38703483825180146,
+    0.383887148028043,
+    0.3807340294002814,
+    0.37802607309978065,
+    0.3767429558532538,
+    0.37866426503858314,
+    0.3816610760782837,
+    0.3851283593059264,
+    0.3891356066275298,
+    0.3933098016902441,
+    0.3968758643988801,
+    0.4000834742685442,
+    0.4033099999564883,
+    0.406232041896822,
+    0.40817357766647067,
+    0.4099509059102687,
+    0.41185637014149074,
+    0.41320518026342523,
+    0.4141478412210814,
+    0.4152581152694912,
+    0.4164193415794425,
+    0.41746158188564136,
+    0.4188880187989317,
+    0.4206592252832206,
+    0.4236359234690549,
+    0.4273053914058593,
+    0.43115737309098495,
+    0.4353584050988773,
+    0.4395561151089083,
+    0.4436960439922133,
+    0.44769499645973404,
+    0.451778059711701,
+    0.4556148372705088,
+    0.45920875470748157,
+    0.46267608851601366,
+    0.4659399711970832,
+    0.46885103703070896,
+    0.4714555048679194,
+    0.47395950135974096,
+    0.47625412142477874,
+    0.47808825156238655,
+    0.4797217284144863,
+    0.4814102077040062,
+    0.4829102483935041,
+    0.48415765903237407,
+    0.48528717968742263,
+    0.4864272861474465,
+    0.48744271686041835,
+    0.488380037440977,
+    0.48919116239205707,
+    0.4899779433851029
+   ],
+   "esym_end_read": 0.65695590001492,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 2422,
+    "gate": 2.249040488086804e-05,
+    "U": 11.871578526657146,
+    "esym_seed": 0.15323549854568638,
+    "esym_end": 0.6569558920204424
+   },
+   "esym_seed_stage_s": 0.15323549854568638,
+   "U_change_from_stage_s_rel": -1.1237292356648669e-13
+  },
+  "C-R-J32-030": {
+   "role": "continued",
+   "h": 0.3,
+   "end": "LOOSE",
+   "gate": 1.0004220107004544e-05,
+   "iteration": 1061,
+   "restarts": 1,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 21,
+   "message": "ABNORMAL: ",
+   "U": 13.158459527702298,
+   "per_length": 0.45084032962962156,
+   "U_seed": 13.158459527702298,
+   "gate_seed": 1.0004220107004544e-05,
+   "esym_seed": 2.5646028742467534e-06,
+   "esym_end": 2.5646028742467534e-06,
+   "esym_log": [],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-R-J32-030/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 1061,
+     "end_iteration": 1061,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 1.0004220107004544e-05,
+     "U_stop": 13.158459527702298,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.5676539931799604e-07,
+        -1.5137750503578854e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.5353748812292154e-07,
+        -1.5012175202787424e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.530986455583003e-07,
+        -1.4982695915973524e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.3875312261771135e-07,
+        -1.473796100856143e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.390558205239675e-07,
+        -1.4608827513557588e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 0,
+     "end_iteration": 1061,
+     "message": "ABNORMAL: ",
+     "gate": 1.0004220107004544e-05,
+     "U_stop": 13.158459527702298,
+     "U_first": 13.158459527702298,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.5676539931799604e-07,
+        -1.5137750503578854e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.5353748812292154e-07,
+        -1.5012175202787424e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.530986455583003e-07,
+        -1.4982695915973524e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.3875312261771135e-07,
+        -1.473796100856143e-07
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        4.390558205239675e-07,
+        -1.4608827513557588e-07
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 4.811961960001227e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 3.9367249871634094e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.175109096952754e-07,
+        -1.4840002171670976e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857157320778
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 4.777371594975293e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 4.3507067819381145e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.102264892183667e-07,
+        -1.459959400920392e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857151872169
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 4.772279332748862e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 4.276689123398382e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.1053680510327484e-07,
+        -1.4564405073372808e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857151650706
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 4.62844522572948e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 6.092163577379066e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.926984764777723e-07,
+        -1.7568763902207018e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857187825714
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 4.627221603382121e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 6.172803589977908e-08,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        4.933340984711032e-07,
+        -1.7548587638360107e-07
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.247857187843918
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3366172592311321,
+    "R_in": 3.8582287048270696,
+    "R_out": 5.277740046032608,
+    "bands": [
+     [
+      3.8582287048270696,
+      5.277740046032608
+     ]
+    ],
+    "band_width_over_2h": 2.3658522353425635,
+    "r_c_over_h": 1.1220575307704403
+   },
+   "l_core": {
+    "center": [
+     4.5676539931799604e-07,
+     -1.5137750503578854e-07
+    ],
+    "r_c": 0.3366172595592576,
+    "R_in": 3.858228704492127,
+    "R_out": 5.277740045796354,
+    "bands": [
+     [
+      3.858228704492127,
+      5.277740045796354
+     ]
+    ],
+    "band_width_over_2h": 2.3658522355070453,
+    "r_c_over_h": 1.122057531864192
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        4.926984764777723e-07,
+        -1.7568763902207018e-07
+       ],
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        4.3875312261771135e-07,
+        -1.473796100856143e-07
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        4.933340984711032e-07,
+        -1.7548587638360107e-07
+       ],
+       "nodes": 456,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        4.390558205239675e-07,
+        -1.4608827513557588e-07
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    1.8833337744883494e-07,
+    0.047990362104289266,
+    0.09575469973068167,
+    0.14329309802582996,
+    0.18798854042714738,
+    0.23102046216222633,
+    0.27324771270406817,
+    0.3116093586694728,
+    0.3474349251489329,
+    0.3819959474564263,
+    0.41265104781289136,
+    0.44076134525848587,
+    0.4674369891789645,
+    0.4907133494208434,
+    0.5119167327292344,
+    0.5178123629285347,
+    0.4973879580091588,
+    0.4783570224635404,
+    0.46015571685367807,
+    0.4435121015474068,
+    0.4279468413956762,
+    0.41299781091071086,
+    0.39912961415918397,
+    0.3859400483991192,
+    0.37311659732425384,
+    0.36078215170486505,
+    0.34868343110095235,
+    0.33666402102318377,
+    0.32456058279759975,
+    0.31225694368446955,
+    0.29971860598861677,
+    0.28657411293725077,
+    0.2727857823673038,
+    0.2585232276142427,
+    0.24313223026548306,
+    0.2268879067168774,
+    0.2097777628672008,
+    0.19134564401583834,
+    0.1718132930659543,
+    0.15137835755768014,
+    0.1298019326093568,
+    0.10730505276295123,
+    0.08431963400367842,
+    0.060397696248909005,
+    0.03598463584959363,
+    0.011459339473542336,
+    0.012945741130648841,
+    0.037081656002990536,
+    0.060804949597651085,
+    0.08351880011094012,
+    0.10538962532561352,
+    0.12651932967762736,
+    0.1458639268601807,
+    0.16390535757083352,
+    0.1808890739664559,
+    0.19644435231872773,
+    0.21034014519623037,
+    0.22302931353538843,
+    0.23447562649163858,
+    0.24481698586864276,
+    0.2538864447085698
+   ],
+   "esym_end_read": 2.5646028742467534e-06,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 1061,
+    "gate": 1.0004220107004544e-05,
+    "U": 13.158459527702298,
+    "esym_seed": 1.6792123247455493e-15,
+    "esym_end": 2.5646028742467534e-06
+   },
+   "esym_seed_stage_s": 1.6792123247455493e-15,
+   "U_change_from_stage_s_rel": 0.0
+  },
+  "C-R-J32-025": {
+   "role": "continued",
+   "h": 0.25,
+   "end": "LOOSE",
+   "gate": 4.427290815130344e-05,
+   "iteration": 1237,
+   "restarts": 2,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 90,
+   "message": "ABNORMAL: ",
+   "U": 13.139330179372365,
+   "per_length": 0.4511850497648075,
+   "U_seed": 13.139330179372578,
+   "gate_seed": 4.431778263717023e-05,
+   "esym_seed": 7.357149210082968e-06,
+   "esym_end": 7.357149032771062e-06,
+   "esym_log": [],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-R-J32-025/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 1235,
+     "end_iteration": 1235,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 4.431778263717023e-05,
+     "U_stop": 13.139330179372578,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0873095606057573e-07,
+        2.5562574426003655e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.053424131671859e-07,
+        2.344128489256606e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0563581142430763e-07,
+        2.3859404994242914e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.974870671428357e-07,
+        2.2939778589722275e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.9728536828246994e-07,
+        2.2549526151475495e-08
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 2,
+     "end_iteration": 1237,
+     "message": "ABNORMAL: ",
+     "gate": 4.427290815130344e-05,
+     "U_stop": 13.139330179372365,
+     "U_first": 13.139330179372578,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.08730981767904e-07,
+        2.5562405097903338e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0534248933808455e-07,
+        2.3441332564781966e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0563578492974527e-07,
+        2.385939096272374e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.9748707751486637e-07,
+        2.293975627510824e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.972852452904483e-07,
+        2.2549548814660997e-08
+       ]
+      }
+     ]
+    },
+    {
+     "k": 3,
+     "kind": "restart 2",
+     "iterations": 0,
+     "end_iteration": 1237,
+     "message": "ABNORMAL: ",
+     "gate": 4.427290815130344e-05,
+     "U_stop": 13.139330179372365,
+     "U_first": 13.139330179372365,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.08730981767904e-07,
+        2.5562405097903338e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0534248933808455e-07,
+        2.3441332564781966e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -3.0563578492974527e-07,
+        2.385939096272374e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.9748707751486637e-07,
+        2.293975627510824e-08
+       ]
+      },
+      {
+       "pieces": 0,
+       "classes": [],
+       "core": [
+        -2.972852452904483e-07,
+        2.2549548814660997e-08
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 3.0978743624905637e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.5845110621064662e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.6658597098967694e-07,
+        3.929395406994424e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.255949399169311
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 3.0624097026294665e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.5389405484751231e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.585326683916814e-07,
+        3.814334463579013e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.25594939337708
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 3.0656565947074634e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.509282235360672e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 640,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.5585699726955555e-07,
+        3.8451033190749456e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.2559493922045
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 2.983702292560327e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.4742146323173158e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.442549909314769e-07,
+        3.680580880346329e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.250000370871034
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 2.9813922791063035e-07,
+     "core_moved": false,
+     "core_nodes": 5,
+     "core_K_kind_nodes": 5,
+     "core_rule": "most K-kind nodes",
+     "rings": 1,
+     "candidates": [
+      {
+       "distance_from_core": 1.4258715984639926e-07,
+       "cls": "NOT READ",
+       "enclosed": true,
+       "piece": false,
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "in_window": false,
+       "ring_clear": false,
+       "centroid": [
+        -4.3912921262015627e-07,
+        3.7088705778919386e-08
+       ]
+      }
+     ],
+     "pieces": 0,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 6.250000368207229
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3379473191110909,
+    "R_in": 3.8573177217974757,
+    "R_out": 5.27470225032921,
+    "bands": [
+     [
+      3.8573177217974757,
+      5.27470225032921
+     ]
+    ],
+    "band_width_over_2h": 2.834769057063469,
+    "r_c_over_h": 1.3517892764443635
+   },
+   "l_core": {
+    "center": [
+     -3.08730981767904e-07,
+     2.5562405097903338e-08
+    ],
+    "r_c": 0.3379473192576857,
+    "R_in": 3.857317721642218,
+    "R_out": 5.274702250218348,
+    "bands": [
+     [
+      3.857317721642218,
+      5.274702250218348
+     ]
+    ],
+    "band_width_over_2h": 2.8347690571522595,
+    "r_c_over_h": 1.3517892770307427
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -4.442549909314769e-07,
+        3.680580880346329e-08
+       ],
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -2.9748707751486637e-07,
+        2.293975627510824e-08
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -4.3912921262015627e-07,
+        3.7088705778919386e-08
+       ],
+       "nodes": 624,
+       "K_kind_nodes": 0,
+       "holonomy": "NOT RESOLVED",
+       "circles": [
+        [
+         0.75,
+         "not drawn"
+        ],
+        [
+         1.0,
+         "not drawn"
+        ],
+        [
+         1.5,
+         "not drawn"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        -2.972852452904483e-07,
+        2.2549548814660997e-08
+       ],
+       "nodes": 5,
+       "K_kind_nodes": 5,
+       "holonomy": {
+        "element": "+K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    2.0474458883867896e-07,
+    0.048058051806292,
+    0.09593006137876854,
+    0.14286185703403476,
+    0.18769274017831225,
+    0.2317276742416104,
+    0.2725772692723996,
+    0.3113928854396923,
+    0.3481407489865244,
+    0.38138735547197367,
+    0.41302552862533864,
+    0.44119616501144754,
+    0.46714509903095386,
+    0.49114813506469307,
+    0.5122742895000594,
+    0.5180398899175737,
+    0.4975389526239354,
+    0.47833398671602606,
+    0.4602035294790166,
+    0.4435677194296844,
+    0.42770014838144427,
+    0.41300498739355657,
+    0.39906803424491344,
+    0.38571538397608524,
+    0.37303068532930767,
+    0.3606359939777324,
+    0.34851738449941266,
+    0.33650043357361464,
+    0.32441711494930603,
+    0.3121217547218942,
+    0.299548813000675,
+    0.2863923521838116,
+    0.27265179811823437,
+    0.2582251220851535,
+    0.2428137348555066,
+    0.2267815622520392,
+    0.20941028266265221,
+    0.19094242479718324,
+    0.17158608836169778,
+    0.15114390383859044,
+    0.1296384047527085,
+    0.10702124907594632,
+    0.08378603037041614,
+    0.06001251678602702,
+    0.03562950750564703,
+    0.011094972235263003,
+    0.013339658595009204,
+    0.03748083559075537,
+    0.061132117093899825,
+    0.08402368592735007,
+    0.10591562005306443,
+    0.12657989300877912,
+    0.14627790549316363,
+    0.16443756704311585,
+    0.18106021244688156,
+    0.19678602204431098,
+    0.2106434762711647,
+    0.2232835749289722,
+    0.23491936781524364,
+    0.24492886861362617,
+    0.254112715967937
+   ],
+   "esym_end_read": 7.357149032771062e-06,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 1235,
+    "gate": 4.431778263717023e-05,
+    "U": 13.139330179372578,
+    "esym_seed": 5.026748538604307e-16,
+    "esym_end": 7.357149210082968e-06
+   },
+   "esym_seed_stage_s": 5.026748538604307e-16,
+   "U_change_from_stage_s_rel": -1.6223263881645515e-14
+  },
+  "C-T-J32-030-a": {
+   "role": "continued",
+   "h": 0.3,
+   "end": "CONVERGED",
+   "gate": 7.178506623394389e-06,
+   "iteration": 2912,
+   "restarts": 2,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 306,
+   "message": "ABNORMAL: ",
+   "U": 12.35817723667589,
+   "per_length": 0.3924938381520791,
+   "U_seed": 12.358177236786638,
+   "gate_seed": 1.8206831883135685e-05,
+   "esym_seed": 0.4299332912821638,
+   "esym_end": 0.4299333978846318,
+   "esym_log": [
+    [
+     2800,
+     0.42993331251049643,
+     12.358177236771127
+    ],
+    [
+     2900,
+     0.42993341738088114,
+     12.358177236683193
+    ]
+   ],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-T-J32-030-a/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 2782,
+     "end_iteration": 2782,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 1.8206831883135685e-05,
+     "U_stop": 12.358177236786638,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10819735479814363,
+        1.5253253809111165e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10733765106750946,
+        1.5118251050424922e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1073376520576245,
+        1.5099970517637602e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1035434918412204,
+        1.4579949086565918e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10354349055729017,
+        1.4545704159898585e-06
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 128,
+     "end_iteration": 2910,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 1.86013653713397e-05,
+     "U_stop": 12.358177236676351,
+     "U_first": 12.358177236786638,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10819660792519026,
+        1.5114714261332164e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10733697571383617,
+        1.4979897285845826e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1073369765618474,
+        1.497439465344195e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10354299679941335,
+        1.4411956107265557e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10354299666387923,
+        1.4406574924933014e-06
+       ]
+      }
+     ]
+    },
+    {
+     "k": 3,
+     "kind": "restart 2",
+     "iterations": 2,
+     "end_iteration": 2912,
+     "message": "ABNORMAL: ",
+     "gate": 7.178506623394389e-06,
+     "U_stop": 12.35817723667589,
+     "U_first": 12.358177236676351,
+     "s4_word": "CONVERGED",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10819661374965531,
+        1.5110220872588285e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1073369759123388,
+        1.4977762500063507e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10733697676714965,
+        1.4972896528051186e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10354299840597232,
+        1.4410710848001374e-06
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10354299829108185,
+        1.4403102919313656e-06
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.10819661376020641,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.716289486400307,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.6080928725103965,
+        -3.853260946696414e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.600401435588122
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 0.10733697592278876,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703040596020687,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595703619968936,
+        -3.83788757622319e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606085741679122
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 0.10733697677759282,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703040596995388,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595703620088931,
+        -3.836432691317281e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606085740871496
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 0.10354299841600045,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638238269855028,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.534695271302239,
+        -3.924787389579923e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634297334841925
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 0.10354299830109939,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638238269261709,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.534695270824058,
+        -3.9214161230288764e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634297332300916
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.32507833700026423,
+    "R_in": null,
+    "R_out": 0.32507833700026423,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.0835944566675475
+   },
+   "l_core": {
+    "center": [
+     0.10819661374965531,
+     1.5110220872588285e-06
+    ],
+    "r_c": 0.33492613579926506,
+    "R_in": null,
+    "R_out": 0.33492613579926506,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.116420452664217
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.534695271302239,
+        -3.924787389579923e-05
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10354299840597232,
+        1.4410710848001374e-06
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.534695270824058,
+        -3.9214161230288764e-05
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10354299829108185,
+        1.4403102919313656e-06
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.05556758631714387,
+    0.0659302329743442,
+    0.10393494334602298,
+    0.14887736005572358,
+    0.1922820107274067,
+    0.234465916112522,
+    0.2760710612571848,
+    0.3138630321705633,
+    0.34914398240809574,
+    0.3831933300867244,
+    0.4133237646821615,
+    0.44090442380427064,
+    0.4670505693884431,
+    0.4897695841947609,
+    0.5065722867884769,
+    0.5103588450858191,
+    0.5008835985001472,
+    0.4829475948535092,
+    0.46596025219516984,
+    0.45077424846354475,
+    0.43689232283819235,
+    0.4238207867673405,
+    0.41224244915946845,
+    0.40170398466643353,
+    0.3918639092698581,
+    0.38312593144672275,
+    0.3751519045753881,
+    0.36777909933344904,
+    0.3611218925368528,
+    0.35510619870300414,
+    0.3494952109251186,
+    0.3444115272577287,
+    0.3397507706651138,
+    0.3354087054492596,
+    0.331403362808219,
+    0.32767987984471936,
+    0.32423431098056743,
+    0.32098618450081373,
+    0.3179345470735017,
+    0.31507860464970583,
+    0.3123212590338279,
+    0.30968720874149547,
+    0.30724249412260574,
+    0.30483759048661363,
+    0.30250869345787323,
+    0.3003636266983425,
+    0.2982384584310151,
+    0.29623296453050957,
+    0.29436651267326264,
+    0.29251693465356077,
+    0.29083193694792836,
+    0.2893830131836778,
+    0.28796911298054045,
+    0.28673670785976585,
+    0.2857793765945511,
+    0.2850747539850247,
+    0.28458417318794865,
+    0.2848961404716288,
+    0.2854856514917695,
+    0.2862985552857247,
+    0.28722858994868417
+   ],
+   "esym_end_read": 0.4299333978846318,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 2782,
+    "gate": 1.8206831883135685e-05,
+    "U": 12.358177236786638,
+    "esym_seed": 0.06841458160678274,
+    "esym_end": 0.4299332912821638
+   },
+   "esym_seed_stage_s": 0.06841458160678274,
+   "U_change_from_stage_s_rel": -8.961432178100477e-12
+  },
+  "C-T-J32-030-b": {
+   "role": "continued",
+   "h": 0.3,
+   "end": "LOOSE",
+   "gate": 1.872197720652111e-05,
+   "iteration": 2852,
+   "restarts": 2,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 459,
+   "message": "ABNORMAL: ",
+   "U": 12.358177236744279,
+   "per_length": 0.3924937130420627,
+   "U_seed": 12.35817723701833,
+   "gate_seed": 0.00013096490314452357,
+   "esym_seed": 0.4299338192904277,
+   "esym_end": 0.42993397965007835,
+   "esym_log": [
+    [
+     2700,
+     0.429933754607454,
+     12.358177236955486
+    ],
+    [
+     2800,
+     0.4299340054655883,
+     12.358177236784924
+    ]
+   ],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-T-J32-030-b/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 2672,
+     "end_iteration": 2672,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 0.00013096490314452357,
+     "U_stop": 12.35817723701833,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10820568027125912,
+        -2.77953799192629e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734579889891972,
+        -2.7170203353474275e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734579909290101,
+        -2.728089311670043e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355100329676035,
+        -2.651652539477621e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355100632224036,
+        -2.6347266531337895e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 180,
+     "end_iteration": 2852,
+     "message": "ABNORMAL: ",
+     "gate": 1.872197720652111e-05,
+     "U_stop": 12.358177236744279,
+     "U_first": 12.35817723701833,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10820533419805582,
+        -2.727736956303902e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734556709542475,
+        -2.6949338630561194e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734556757120682,
+        -2.715531622322757e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355116574409885,
+        -2.601512540148623e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355116662213622,
+        -2.582977003715181e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 3,
+     "kind": "restart 2",
+     "iterations": 0,
+     "end_iteration": 2852,
+     "message": "ABNORMAL: ",
+     "gate": 1.872197720652111e-05,
+     "U_stop": 12.358177236744279,
+     "U_first": 12.358177236744279,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10820533419805582,
+        -2.727736956303902e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734556709542475,
+        -2.6949338630561194e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10734556757120682,
+        -2.715531622322757e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355116574409885,
+        -2.601512540148623e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.10355116662213622,
+        -2.582977003715181e-07
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.10820533419839964,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.716386480324744,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.608181146122079,
+        6.986104191704753e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.600359689784556
+     }
+    },
+    {
+     "plane": 0.9000000000000004,
+     "core_distance_from_axis": 0.10734556709576304,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703136614084934,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595791046984929,
+        6.958824723860948e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.6060443614487045
+     }
+    },
+    {
+     "plane": -0.9000000000000004,
+     "core_distance_from_axis": 0.1073455675715503,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.703136614739151,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 36,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.595791047163366,
+        6.955088132970296e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.606044361113081
+     }
+    },
+    {
+     "plane": 2.0999999999999996,
+     "core_distance_from_axis": 0.10355116574442563,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638338189255419,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.534787023506494,
+        7.1173551395270585e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634253561062024
+     }
+    },
+    {
+     "plane": -2.0999999999999996,
+     "core_distance_from_axis": 0.10355116662245836,
+     "core_moved": false,
+     "core_nodes": 4,
+     "core_K_kind_nodes": 4,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.638338189870566,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.5347870232436165,
+        7.108569710190753e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.634253561052438
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3250770560214111,
+    "R_in": null,
+    "R_out": 0.3250770560214111,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.083590186738037
+   },
+   "l_core": {
+    "center": [
+     0.10820533419805582,
+     -2.727736956303902e-07
+    ],
+    "r_c": 0.3349263565330338,
+    "R_in": null,
+    "R_out": 0.3349263565330338,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.116421188443446
+   },
+   "print_j": [
+    {
+     "plane": 2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.534787023506494,
+        7.1173551395270585e-06
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10355116574409885,
+        -2.601512540148623e-07
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0999999999999996,
+     "clusters": [
+      {
+       "centroid": [
+        -5.5347870232436165,
+        7.108569710190753e-06
+       ],
+       "nodes": 38,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.10355116662213622,
+        -2.582977003715181e-07
+       ],
+       "nodes": 4,
+       "K_kind_nodes": 4,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.05557191214055046,
+    0.06593344686493437,
+    0.10393608373753954,
+    0.14887799625155315,
+    0.19228239361563582,
+    0.23446613699133398,
+    0.27607116472937654,
+    0.3138630530588319,
+    0.3491439426249737,
+    0.38319324391147874,
+    0.41332365097200935,
+    0.44090429047094637,
+    0.467050419307992,
+    0.48976942128283224,
+    0.5065713526813044,
+    0.510357790472017,
+    0.5008838096663188,
+    0.48294783300892813,
+    0.4659605175740086,
+    0.45077454509370696,
+    0.4368926541377228,
+    0.4238211530456321,
+    0.41224285275715133,
+    0.4017044250937879,
+    0.3918643867677314,
+    0.383126451086284,
+    0.37515246773037253,
+    0.3677797051199882,
+    0.36112254480141065,
+    0.3551069001239806,
+    0.3494959602839917,
+    0.34441233228664087,
+    0.33975163551160037,
+    0.33540962761542903,
+    0.3314043496429757,
+    0.32768093298261786,
+    0.3242354305391469,
+    0.3209873753804799,
+    0.3179358087811757,
+    0.31507993403581736,
+    0.3123226552414033,
+    0.30968866844371923,
+    0.3072440095587493,
+    0.3048391628204665,
+    0.3025103177022025,
+    0.300365291552398,
+    0.2982401527076867,
+    0.29623467447169316,
+    0.29436822683667874,
+    0.29251863372728487,
+    0.2908335992129276,
+    0.2893846154331311,
+    0.2879706234562701,
+    0.2867380922858314,
+    0.285780596320677,
+    0.2850757620081095,
+    0.2845849407938027,
+    0.28489618815840045,
+    0.2854854768001219,
+    0.2862981906314271,
+    0.2872280668737505
+   ],
+   "esym_end_read": 0.42993397965007835,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 2672,
+    "gate": 0.00013096490314452357,
+    "U": 12.35817723701833,
+    "esym_seed": 0.20507571718132842,
+    "esym_end": 0.4299338192904277
+   },
+   "esym_seed_stage_s": 0.20507571718132842,
+   "U_change_from_stage_s_rel": -2.21756816443161e-11
+  },
+  "C-T-J32-025-a": {
+   "role": "continued",
+   "h": 0.25,
+   "end": "LOOSE",
+   "gate": 1.2527766931946793e-05,
+   "iteration": 3830,
+   "restarts": 3,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 328,
+   "message": "ABNORMAL: ",
+   "U": 12.338873114431596,
+   "per_length": 0.3928220251219483,
+   "U_seed": 12.338873114448946,
+   "gate_seed": 3.245377297550478e-05,
+   "esym_seed": 0.4301223004702279,
+   "esym_end": 0.4301222766043358,
+   "esym_log": [
+    [
+     3800,
+     0.43012230161841647,
+     12.338873114445537
+    ]
+   ],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-T-J32-025-a/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 3791,
+     "end_iteration": 3791,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 3.245377297550478e-05,
+     "U_stop": 12.338873114448946,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11491571650546455,
+        6.179124951690453e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1140882662831586,
+        6.1139830088405e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11408826688635533,
+        6.099677333617385e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158909980398916,
+        5.923637153570048e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158909956159918,
+        5.916612867767109e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 7,
+     "end_iteration": 3798,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 2.3482452936578295e-05,
+     "U_stop": 12.33887311444569,
+     "U_first": 12.338873114448946,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11491563905245576,
+        6.172214995367009e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11408829134734345,
+        6.114039838904024e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11408829170969045,
+        6.103400999572287e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158909384013581,
+        5.921251783107586e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158909395578617,
+        5.913048027132413e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 3,
+     "kind": "restart 2",
+     "iterations": 30,
+     "end_iteration": 3828,
+     "message": "ABNORMAL: ",
+     "gate": 1.2530667560683995e-05,
+     "U_stop": 12.338873114431626,
+     "U_first": 12.33887311444569,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11491554510236664,
+        6.164268557584311e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1140881775325082,
+        6.107752056832413e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1140881778244068,
+        6.104193780552845e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1115890125925796,
+        5.926267367608731e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158901250366642,
+        5.918439700263334e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 4,
+     "kind": "restart 3",
+     "iterations": 2,
+     "end_iteration": 3830,
+     "message": "ABNORMAL: ",
+     "gate": 1.2527766931946793e-05,
+     "U_stop": 12.338873114431596,
+     "U_first": 12.338873114431626,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11491554510303778,
+        6.164268568761728e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11408817753212976,
+        6.107752023333987e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11408817782402615,
+        6.104193769381024e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158901259234708,
+        5.926267438342695e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11158901250343227,
+        5.918439670492378e-07
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.11491554510469108,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.718438541269351,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 56,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.603522996133863,
+        -1.8648108933790287e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.764008370630864
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 0.11408817753376466,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.700981218905295,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586893041341173,
+        -1.8488297388365913e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763597568106094
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 0.11408817782565915,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.700981218841573,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586893040985649,
+        -1.8460183440760665e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763597568429771
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 0.11158901259392075,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.6510027007976245,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.53941368817956,
+        -1.645618425777086e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571263626036301
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 0.11158901250500178,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.651002700528817,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.539413687999819,
+        -1.6406701003178504e-05
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.5712636226720225
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.32630882824450447,
+    "R_in": null,
+    "R_out": 0.32630882824450447,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.3052353129780179
+   },
+   "l_core": {
+    "center": [
+     0.11491554510303778,
+     6.164268568761728e-07
+    ],
+    "r_c": 0.33529747089228573,
+    "R_in": null,
+    "R_out": 0.33529747089228573,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.341189883569143
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.53941368817956,
+        -1.645618425777086e-05
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11158901259234708,
+        5.926267438342695e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.539413687999819,
+        -1.6406701003178504e-05
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11158901250343227,
+        5.918439670492378e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.055588952841455375,
+    0.06608179944232839,
+    0.10418577930885745,
+    0.14851405823553238,
+    0.19203552697728932,
+    0.235248764769028,
+    0.27544310734525745,
+    0.3136851126743203,
+    0.3499033010924443,
+    0.38261531112645314,
+    0.41373227285188185,
+    0.44136767527882526,
+    0.46677633728130175,
+    0.49022751341939297,
+    0.5068353627531816,
+    0.5105906067661693,
+    0.5010145485931634,
+    0.4828978906707879,
+    0.4659968909413191,
+    0.4508150215934151,
+    0.4365809732558037,
+    0.4238443881485874,
+    0.4121624766663121,
+    0.40140816311361277,
+    0.39182213742342864,
+    0.3829209769505763,
+    0.37492700358046144,
+    0.36767392743281924,
+    0.36096795645811236,
+    0.3549122778180694,
+    0.34934421396764603,
+    0.3442852842261067,
+    0.3396377238888973,
+    0.33533435484214685,
+    0.33134889831895886,
+    0.3276263514835816,
+    0.32417248777268043,
+    0.3209438309861912,
+    0.3179061368066771,
+    0.3150106367359519,
+    0.3123010491250565,
+    0.3096719711298817,
+    0.3071865966270091,
+    0.3048342658767862,
+    0.30252251756506615,
+    0.3003551864084026,
+    0.29825843145171493,
+    0.29623795463917224,
+    0.2943571832890837,
+    0.29257020124390176,
+    0.29090132527941476,
+    0.2893430682632184,
+    0.2880060219792081,
+    0.28680911495880745,
+    0.28579430605036726,
+    0.28513029538848955,
+    0.28464110796370723,
+    0.2849658515718634,
+    0.2856115840142747,
+    0.2863436867106267,
+    0.28730319355689043
+   ],
+   "esym_end_read": 0.4301222766043358,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 3791,
+    "gate": 3.245377297550478e-05,
+    "U": 12.338873114448946,
+    "esym_seed": 0.06834025056818452,
+    "esym_end": 0.4301223004702279
+   },
+   "esym_seed_stage_s": 0.06834025056818452,
+   "U_change_from_stage_s_rel": -1.4060990083531694e-12
+  },
+  "C-T-J32-025-b": {
+   "role": "continued",
+   "h": 0.25,
+   "end": "LOOSE",
+   "gate": 2.0208788456807514e-05,
+   "iteration": 3933,
+   "restarts": 2,
+   "restart_moved": false,
+   "restart_moved_at": [],
+   "segment1_s4_word": "LOOSE",
+   "evaluations": 154,
+   "message": "ABNORMAL: ",
+   "U": 12.33887311438055,
+   "per_length": 0.3928219200503215,
+   "U_seed": 12.3388731143856,
+   "gate_seed": 1.4528389296941668e-05,
+   "esym_seed": 0.4301227073972059,
+   "esym_end": 0.4301227259048756,
+   "esym_log": [],
+   "symmetry": null,
+   "resumes": [],
+   "end_file": "checkpoints/m5_63/s40/cont/C-T-J32-025-b/end.npz",
+   "reason": null,
+   "segments": [
+    {
+     "k": 1,
+     "kind": "segment 1 (stage S)",
+     "iterations": 3920,
+     "end_iteration": 3920,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 1.4528389296941668e-05,
+     "U_stop": 12.3388731143856,
+     "U_first": null,
+     "s4_word": "LOOSE",
+     "restart_moved": null,
+     "U_first_equals_previous_stop": null,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11490610394429493,
+        -1.3581804886713984e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407880084236273,
+        -1.33698001457052e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407880040386806,
+        -1.3547569987128682e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1115798628520866,
+        -1.2984974677074217e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11157986312471808,
+        -1.3015594012079575e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 2,
+     "kind": "restart 1",
+     "iterations": 13,
+     "end_iteration": 3933,
+     "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+     "gate": 2.0208788456807514e-05,
+     "U_stop": 12.33887311438055,
+     "U_first": 12.3388731143856,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11490609431622491,
+        -1.3550938767242682e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407879085303209,
+        -1.3392638333763378e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407879042741524,
+        -1.3407358153711998e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1115798546018741,
+        -1.3016087320081543e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11157985495774832,
+        -1.2992729248237825e-07
+       ]
+      }
+     ]
+    },
+    {
+     "k": 3,
+     "kind": "restart 2",
+     "iterations": 0,
+     "end_iteration": 3933,
+     "message": "ABNORMAL: ",
+     "gate": 2.0208788456807514e-05,
+     "U_stop": 12.33887311438055,
+     "U_first": 12.33887311438055,
+     "s4_word": "LOOSE",
+     "restart_moved": false,
+     "U_first_equals_previous_stop": true,
+     "reads": [
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11490609431622491,
+        -1.3550938767242682e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407879085303209,
+        -1.3392638333763378e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11407879042741524,
+        -1.3407358153711998e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.1115798546018741,
+        -1.3016087320081543e-07
+       ]
+      },
+      {
+       "pieces": 1,
+       "classes": [
+        "I"
+       ],
+       "core": [
+        0.11157985495774832,
+        -1.2992729248237825e-07
+       ]
+      }
+     ]
+    }
+   ],
+   "planes": [
+    {
+     "plane": 0.0,
+     "core_distance_from_axis": 0.11490609431630482,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.718479699791019,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 56,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.603573605473236,
+        4.0865040648977856e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763977939260487
+     }
+    },
+    {
+     "plane": 1.0,
+     "core_distance_from_axis": 0.1140787908531107,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.701017630124465,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.586938839269899,
+        4.048438788783234e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763569975792075
+     }
+    },
+    {
+     "plane": -1.0,
+     "core_distance_from_axis": 0.11407879042749403,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.701017629593789,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 54,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.58693883916484,
+        4.048069413544313e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.763569975631796
+     }
+    },
+    {
+     "plane": 2.0,
+     "core_distance_from_axis": 0.11157985460195001,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.6510360754801106,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.539456220877004,
+        3.6010785624566423e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571237167724138
+     }
+    },
+    {
+     "plane": -2.0,
+     "core_distance_from_axis": 0.11157985495782397,
+     "core_moved": false,
+     "core_nodes": 6,
+     "core_K_kind_nodes": 6,
+     "core_rule": "most K-kind nodes",
+     "rings": 0,
+     "candidates": [
+      {
+       "distance_from_core": 5.651036075986069,
+       "cls": "I",
+       "enclosed": false,
+       "piece": true,
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "in_window": true,
+       "ring_clear": true,
+       "centroid": [
+        -5.53945622102709,
+        3.6002323615129363e-06
+       ]
+      }
+     ],
+     "pieces": 1,
+     "whole": {
+      "cls": "J",
+      "valid": true,
+      "radius": 4.571237167783132
+     }
+    }
+   ],
+   "l_axis": {
+    "r_c": 0.3263110108513387,
+    "R_in": null,
+    "R_out": 0.3263110108513387,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.3052440434053547
+   },
+   "l_core": {
+    "center": [
+     0.11490609431622491,
+     -1.3550938767242682e-07
+    ],
+    "r_c": 0.3352975888152735,
+    "R_in": null,
+    "R_out": 0.3352975888152735,
+    "bands": [],
+    "band_width_over_2h": null,
+    "r_c_over_h": 1.341190355261094
+   },
+   "print_j": [
+    {
+     "plane": 2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.539456220877004,
+        3.6010785624566423e-06
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.1115798546018741,
+        -1.3016087320081543e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "plane": -2.0,
+     "clusters": [
+      {
+       "centroid": [
+        -5.53945622102709,
+        3.6002323615129363e-06
+       ],
+       "nodes": 51,
+       "K_kind_nodes": 0,
+       "holonomy": {
+        "element": "-I",
+        "cls": "I",
+        "radius": 1.5
+       },
+       "circles": [
+        [
+         0.75,
+         "INVALID"
+        ],
+        [
+         1.0,
+         "INVALID"
+        ],
+        [
+         1.5,
+         "I"
+        ]
+       ]
+      },
+      {
+       "centroid": [
+        0.11157985495774832,
+        -1.2992729248237825e-07
+       ],
+       "nodes": 6,
+       "K_kind_nodes": 6,
+       "holonomy": {
+        "element": "-K",
+        "cls": "K",
+        "radius": 0.75
+       },
+       "circles": [
+        [
+         0.75,
+         "K"
+        ],
+        [
+         1.0,
+         "K"
+        ],
+        [
+         1.5,
+         "K"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "gap_profile_axis": [
+    0.05558281323409864,
+    0.06607722285211741,
+    0.10418407086294326,
+    0.1485130048667983,
+    0.19203479838608328,
+    0.23524824283106124,
+    0.2754427243315194,
+    0.31368482773488565,
+    0.3499030885926884,
+    0.382615151951979,
+    0.41373215560012366,
+    0.4413675843589489,
+    0.4667762620577286,
+    0.49022744707306287,
+    0.5068365677752457,
+    0.5105921050833202,
+    0.5010146855167605,
+    0.4828980378796896,
+    0.46599705319619367,
+    0.4508152071505265,
+    0.43658118477151286,
+    0.4238446309209645,
+    0.4121627514961205,
+    0.4014084700307234,
+    0.3918224773561198,
+    0.3829213483249807,
+    0.37492740627061133,
+    0.36767436166980777,
+    0.3609684214209197,
+    0.3549127747800893,
+    0.3493447426500936,
+    0.344285846836156,
+    0.33963832097895463,
+    0.33533498732346906,
+    0.3313495682682326,
+    0.3276270557584461,
+    0.32417322881934396,
+    0.32094460768316796,
+    0.31790694545052894,
+    0.3150114743459988,
+    0.3123019131547613,
+    0.30967285980953707,
+    0.3071875054423523,
+    0.30483519056580155,
+    0.30252345571380945,
+    0.3003561323400977,
+    0.2982593783147122,
+    0.2962388957825029,
+    0.2943581095425672,
+    0.29257110126589125,
+    0.2909021881237688,
+    0.28934387887314894,
+    0.2880067644195863,
+    0.28680977105357075,
+    0.2857948553082109,
+    0.2851307195018772,
+    0.2846413933245923,
+    0.2849657592134899,
+    0.2856113700495781,
+    0.2863433730803422,
+    0.2873027985477566
+   ],
+   "esym_end_read": 0.4301227259048756,
+   "stage_s": {
+    "end": "LOOSE",
+    "iteration": 3920,
+    "gate": 1.4528389296941668e-05,
+    "U": 12.3388731143856,
+    "esym_seed": 0.20487232195088942,
+    "esym_end": 0.4301227073972059
+   },
+   "esym_seed_stage_s": 0.20487232195088942,
+   "U_change_from_stage_s_rel": -4.0914645047202044e-13
+  }
+ },
+ "groups": [
+  {
+   "delta": 0.5,
+   "h": 0.375,
+   "rows": {
+    "twin": "R-J50-0375",
+    "K": "R-K50-0375",
+    "a": "T-J50-0375-a",
+    "b": "T-J50-0375-b"
+   },
+   "stage_s_word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.3: LOOSE)"
+   },
+   "stage_s_for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.1685713924797132,
+     -0.1685713924807246
+    ],
+    "all_converged": false
+   },
+   "twin_test": {
+    "passed": true,
+    "reasons": [],
+    "pieces": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "esym": 1.6844759423219658e-06,
+    "bar": 0.005023973928826432
+   },
+   "RES": {
+    "state": "met",
+    "reason": null,
+    "from_stage_s": true
+   },
+   "radii": {
+    "twin": {
+     "r_c": 0.7182752778879125,
+     "r_c_over_h": 1.9154007410344331,
+     "end": "CONVERGED",
+     "R_in": 2.6224030216214227,
+     "R_out": 3.779644506351112
+    },
+    "K": {
+     "r_c": 0.7873430377488122,
+     "r_c_over_h": 2.0995814339968324,
+     "end": "CONVERGED",
+     "R_in": null,
+     "R_out": 0.7873430377488122
+    }
+   },
+   "sizes": {
+    "a": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 13.076429762402443,
+     "dU_rel": -0.1685713924797132,
+     "dU_per_length_rel": -0.34101237747328367,
+     "dU_per_length": -0.16892443139512453,
+     "unchanged_from_stage_s": true,
+     "row": "T-J50-0375-a"
+    },
+    "b": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 4.2872304802079,
+     "row": "C-T-J50-0375-b",
+     "dU_rel": -0.16857139248081804,
+     "dU_per_length_rel": -0.34101229733700117
+    }
+   },
+   "word": {
+    "word": "PIECE LEFT",
+    "piece_class": "I",
+    "reason": null
+   },
+   "for_stage_X": {
+    "read": "YES",
+    "dU_rel": [
+     -0.1685713924797132,
+     -0.16857139248081804
+    ],
+    "reference": "R-J50-0375",
+    "ends": {
+     "a": "CONVERGED",
+     "b": "CONVERGED",
+     "reference": "CONVERGED"
+    }
+   }
+  },
+  {
+   "delta": 0.32,
+   "h": 0.3,
+   "rows": {
+    "twin": "R-J32-030",
+    "K": "R-K32-030",
+    "a": "T-J32-030-a",
+    "b": "T-J32-030-b"
+   },
+   "stage_s_word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.1: LOOSE; eps 0.3: LOOSE)"
+   },
+   "stage_s_for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.0608188435151424,
+     -0.06081884349753456
+    ],
+    "all_converged": false
+   },
+   "twin_test": {
+    "passed": true,
+    "reasons": [],
+    "pieces": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "esym": 2.5646028742467534e-06,
+    "bar": 0.006841458160678274
+   },
+   "RES": {
+    "core_twin": 4.811961960001227e-07,
+    "core_K": 4.842014570866166e-09,
+    "r_c_twin": 0.3366172592311321,
+    "r_c_K": 0.3382540848216164,
+    "h": 0.3,
+    "twin_end": "LOOSE",
+    "K_end": "CONVERGED",
+    "state": "met",
+    "reason": null
+   },
+   "radii": {
+    "twin": {
+     "r_c": 0.3366172592311321,
+     "r_c_over_h": 1.1220575307704403,
+     "end": "LOOSE",
+     "R_in": 3.8582287048270696,
+     "R_out": 5.277740046032608
+    },
+    "K": {
+     "r_c": 0.3382540848216164,
+     "r_c_over_h": 1.1275136160720547,
+     "end": "CONVERGED",
+     "R_in": null,
+     "R_out": 0.3382540848216164
+    }
+   },
+   "sizes": {
+    "a": {
+     "word": "PIECE LEFT",
+     "reasons": [],
+     "piece_class": "I",
+     "end": "CONVERGED",
+     "esym_ratio": 6.284236310260611,
+     "row": "C-T-J32-030-a",
+     "dU_rel": -0.060818843523558805,
+     "dU_per_length_rel": -0.12941719638408522
+    },
+    "b": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 2.09646459151441,
+     "row": "C-T-J32-030-b",
+     "dU_rel": -0.060818843518361546,
+     "dU_per_length_rel": -0.12941747388813307
+    }
+   },
+   "word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.3: LOOSE)"
+   },
+   "for_stage_X": {
+    "read": "not read",
+    "reason": "not all CONVERGED",
+    "ends": {
+     "a": "CONVERGED",
+     "b": "LOOSE",
+     "reference": "LOOSE"
+    }
+   }
+  },
+  {
+   "delta": 0.32,
+   "h": 0.25,
+   "rows": {
+    "twin": "R-J32-025",
+    "K": "R-K32-025",
+    "a": "T-J32-025-a",
+    "b": "T-J32-025-b"
+   },
+   "stage_s_word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.1: LOOSE; eps 0.3: LOOSE)"
+   },
+   "stage_s_for_stage_X": {
+    "read": "not read (LOOSE)",
+    "dU_rel": [
+     -0.06092069032409805,
+     -0.06092069032891919
+    ],
+    "all_converged": false
+   },
+   "twin_test": {
+    "passed": true,
+    "reasons": [],
+    "pieces": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "esym": 7.357149032771062e-06,
+    "bar": 0.006834025056818452
+   },
+   "RES": {
+    "core_twin": 3.0978743624905637e-07,
+    "core_K": 9.21588616704609e-09,
+    "r_c_twin": 0.3379473191110909,
+    "r_c_K": 0.33959826149706135,
+    "h": 0.25,
+    "twin_end": "LOOSE",
+    "K_end": "CONVERGED",
+    "state": "met",
+    "reason": null
+   },
+   "radii": {
+    "twin": {
+     "r_c": 0.3379473191110909,
+     "r_c_over_h": 1.3517892764443635,
+     "end": "LOOSE",
+     "R_in": 3.8573177217974757,
+     "R_out": 5.27470225032921
+    },
+    "K": {
+     "r_c": 0.33959826149706135,
+     "r_c_over_h": 1.3583930459882454,
+     "end": "CONVERGED",
+     "R_in": null,
+     "R_out": 0.33959826149706135
+    }
+   },
+   "sizes": {
+    "a": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 6.293835229286929,
+     "row": "C-T-J32-025-a",
+     "dU_rel": -0.060920690325403246,
+     "dU_per_length_rel": -0.12935496128092566
+    },
+    "b": {
+     "word": null,
+     "reasons": [
+      "LOOSE"
+     ],
+     "piece_class": null,
+     "end": "LOOSE",
+     "esym_ratio": 2.099467228218274,
+     "row": "C-T-J32-025-b",
+     "dU_rel": -0.06092069032928818,
+     "dU_per_length_rel": -0.12935519416015526
+    }
+   },
+   "word": {
+    "word": null,
+    "piece_class": null,
+    "reason": "a size reads no label (eps 0.1: LOOSE; eps 0.3: LOOSE)"
+   },
+   "for_stage_X": {
+    "read": "not read",
+    "reason": "not all CONVERGED",
+    "ends": {
+     "a": "LOOSE",
+     "b": "LOOSE",
+     "reference": "LOOSE"
+    }
+   }
+  }
+ ],
+ "word_at_delta": {
+  "0.5": {
+   "word": "PIECE LEFT",
+   "piece_class": "I",
+   "spacings": [
+    [
+     "PIECE LEFT",
+     "I"
+    ],
+    [
+     "PIECE LEFT",
+     "I"
+    ]
+   ],
+   "stage_s_word": {
+    "word": null,
+    "piece_class": null,
+    "spacings": [
+     "PIECE LEFT",
+     null
+    ],
+    "reason": "the two spacings do not agree or a spacing reads no label"
+   }
+  },
+  "0.32": {
+   "word": null,
+   "piece_class": null,
+   "spacings": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "stage_s_word": {
+    "word": null,
+    "piece_class": null,
+    "spacings": [
+     null,
+     null
+    ],
+    "reason": "the two spacings do not agree or a spacing reads no label"
+   }
+  }
+ },
+ "expectations": {
+  "EX17": {
+   "expectation": "all seven continued rows end CONVERGED",
+   "outcome": {
+    "C-T-J50-0375-b": "CONVERGED",
+    "C-R-J32-030": "LOOSE",
+    "C-R-J32-025": "LOOSE",
+    "C-T-J32-030-a": "CONVERGED",
+    "C-T-J32-030-b": "LOOSE",
+    "C-T-J32-025-a": "LOOSE",
+    "C-T-J32-025-b": "LOOSE"
+   },
+   "met": false
+  }
+ }
+}

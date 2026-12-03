@@ -1,0 +1,76 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20086746
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20086746
+author: xrodz
+posted: 2026-12-02T17:41:50Z
+version: as first posted
+sha256: 67935c4cc4d460375b598bdbf2978c396ef3885fcb95dc24b17fcd9f442a147e
+archived: 2026-12-02
+==== verbatim text below this line ====
+## M5.64, the gap-closing barrier: the plan, and a conflict between two of your conditions that needs your ruling
+
+Thank you for the answer of December 2. Your answers to the four questions are recorded on OpenWave, with your addition (the size of the region where the gap is closed) and your correction: the action of one path is an upper bound on the least action over paths, not a lower bound. Our post of December 1 said "lower bound"; the record carries the corrected sentence.
+
+The plan of M5.64 is staged on OpenWave: [`m5_64_task_details.md`, section TASK PLANNING](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_task_details.md#task-planning-2026-12-02-staged-the-words-are-frozen-before-any-run). It was audited twice in fresh contexts (every finding folded; the folds of the second audit were not audited again) and nothing has run. It ends in six questions with defaults. The first one decides what the task can deliver, so we put it before any run.
+
+### 1. What was checked before any run
+
+One-dimensional solves, one two-dimensional toy and analytic fields only; no texture was relaxed on a three-dimensional grid.
+
+- **Your two continuum references are reproduced.** The hard radial B = 1 solution: $`E = 1457.674`$ (parts 728.83 and 728.85), winding rms radius 2.6089. The floor: $`12 \sqrt{c_2 c_4} \ \lvert g_{12} g_{13} g_{23} \rvert \ 16 \pi^2 \lvert B \rvert = 909.58 \lvert B \rvert`$ in your units. Its derivation needs the spectrum frozen, so the plan reads "below the floor means B was lost" on the hard rows only.
+- **The box of the kit compresses the texture.** The same radial solution held in a ball of radius 6 has $`E = 1548.34`$ (rms radius 2.113); in the ball through the corners of the cube, 1479.20.
+- **The quartic term is already in our engine** (the action of M5.42, nearest bonds). The ball solution placed on that lattice reads 1.10, 0.68, 0.41 and 0.19 percent above its continuum value at $`N`$ = 48, 72, 96 and 144, so the normalization is yours.
+- **A stencil control.** A checkerboard of one matrix costs nothing in the quartic term on any stencil, nearest bonds included (every difference at a node is the same matrix, so every commutator vanishes). The control of the quartic term uses two matrices on two axes.
+
+### 2. The conflict
+
+Your post of December 1 says: "So a barrier exists only from a metastable branch, or with a protection term." The plan carries no protection term ($`c_6 = 0`$: the baryon density of the kit is built on the lift, which does not exist across a closure in our variables, and you dropped the test of the floor), so it needs the metastable branch. Your form of the ask also sets "cores of at least 3 spacings, set by K". On the numbers below the two cannot both be met on the grids of the kit.
+
+**Where a branch holds.** On the hedgehog ansatz with radial eigenvalues (soft gaps, one $`K`$ for both, $`w = 10`$), continued in $`K`$:
+
+| Domain | Branch Kept At K | Branch Lost At K |
+| --- | --- | --- |
+| Infinite space | 220 | 210 |
+| Ball through the corners of your box (radius 10.39) | 250 | 240 |
+| Ball inscribed in your box (radius 6) | 350 | 325 |
+
+So in your box the branch is expected from $`K`$ of about 300, and $`K`$ = 2 and 20 hold none on the ansatz, as on your lattice.
+
+**How wide the core is there.** The radius at which the top gap of a straight K line reaches half its vacuum value, $`r_{1/2}`$, is set by the quartic term and at large $`K`$ falls as $`K^{-1/4}`$:
+
+| K | Half-Gap Radius | Nodes Per Axis For A Core Of 3 Spacings (Diameter), Half-Width 6 |
+| --- | --- | --- |
+| 2 | 0.333 | 56 |
+| 20 | 0.184 | 99 |
+| 150 | 0.110 | 165 |
+| 300 | 0.0923 | 197 |
+| 500 | 0.0812 | 223 |
+| 1000 | 0.0682 | 265 |
+
+Read as a radius, 3 spacings needs about twice the nodes per axis (about 390 at $`K = 300`$). On the grids of the kit (48 to 96) the half-gap radius at a $`K`$ expected to hold the branch is under one spacing (0.73 spacings at $`K = 300`$, $`N = 96`$).
+
+These are numbers of an ansatz and of a straight line, design references and not results: the threshold in three dimensions is a read of the run.
+
+### 3. What the plan runs on its defaults
+
+**Variables.** The six components of $`M`$ (our engine), not the quaternion with log gaps of the kit: in components a gap can close and no lift exists to break, so there is no regulator. The mean pin $`w = 10`$ is kept; $`c_6 = 0`$. The hard rows freeze the spectrum on a quaternion per node, as yours.
+
+**Stage S, 18 static rows** on half-width 6 with held faces, from the kit's seed: the hard branch at $`N`$ = 48, 72, 96; soft gaps at $`K`$ = 150, 300, 500, 1000 at $`N`$ = 48, 72, 96, and at 144 for $`K \ge 300`$. Every 10 iterations each row reads the Hopf charge of axis 1, the $`Q_8`$ plaquettes, the ambiguous links and both gaps. Each $`K`$ gets a word, METASTABLE or NOT METASTABLE (or no label when its two finest grids do not both read held or both read lost), and each lost row a word for how B was lost (a slip, or a closing top gap with no slip before it). At these grids a static closure is below the gate by design, so the loss mode of a static row is a read of the lattice and not of the model. The threshold of the cube is reported as the interval between the largest $`K`$ that reads NOT METASTABLE and the smallest that reads METASTABLE, when the words are monotone in $`K`$. If no $`K`$ holds a branch, the task reports that, and no barrier.
+
+**Stage P, the paths.** A climbing string of 24 images to a minimum-energy path, then a direct lowering of the action, with $`M_{\mathrm{eff}}`$ from the time part of M5.47. Both actions are reported, each as an upper bound on the least action over paths. On a toy with closed forms the minimum-energy path's action sat 56 percent above the least action (0.1589 against 0.1020), and a lowering started from that path stayed near it (0.1589): the lowering improves a path among its neighbors and can miss a route through another region, as it did on that toy. Each number is therefore the action of one path, as you asked it to be stated; for a print row it is an upper bound on the least action of the lattice functional only, and no bound on the model's. Each path records $`E(s)`$, the minima of both gaps with $`h_{\min}`$, where and when axis 1 first becomes undefined, any plaquette or ambiguous link before that, the width of the closure core, and the duration and area of the set where the top gap is closed.
+
+**The gate.** A barrier is reported only from a path whose top gap closes before any slip signal and whose closure core passes the gate: the half-gap radius of the closing core, read across the core on the state where the gap first closes, of at least 1.5 spacings (3 spacings as a diameter). The reader's own threshold is 1.25 spacings on its read, set on synthetic lines and rings of known width; a point core passes only from about 2 spacings. By the table above no row with $`N \le 144`$ can pass it at a $`K`$ that holds a branch. So on its defaults the plan reports no barrier of the model: it runs at most two path rows (the held rows at $`N`$ = 96 and 144 of the lowest metastable $`K`$) as prints, every number marked as coming from a core below the gate.
+
+### 4. Questions, each with the default the run takes
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | The conflict of section 2. Is "3 spacings" a diameter, as for the core gate of M5.65? And which way out: a finer grid at one $`K`$ (about 200 nodes per axis, 2.7 times the nodes of our largest row, for the static row and for each of the 24 images of its path); a weaker gate; parameters that widen the core (a larger $`c_4 / c_2`$, for one); a protection term, in a form that is defined where the top gap closes; or the print rows as the first record? | the diameter; stage S and the print rows; no reported barrier |
+| 2 | Is the set of $`K`$ right: 150, 300, 500, 1000, chosen to bracket the threshold of the box? | as stated |
+| 3 | The line knot (a J line through an I loop): the relaxed J line of M5.62 was a structure of its own, so we cannot control a seeded knot before a run. Is the smooth texture alone enough for this task? | the smooth texture only; the knot left to a later task |
+| 4 | The gap $`h`$: on the 3×3 frame we read "the gap between the two TOP eigenvalues of the hard block" as $`\lambda_1 - \lambda_2`$, printed in lattice units and over $`s_{12}`$. Is that the gap you mean? | as stated |
+| 5 | Your check, "no Q₈ plaquette or ambiguous link appears before that": do plaquettes around a resolved core of the lower gap (class I, top gap open) count as a slip of axis 1? | your words as written: they count; the narrower read is printed beside |
+| 6 | One $`K`$ for both gaps, as the energy of the kit reads? Your form says the heights "scale as s^p with p = 10 as tested"; read per gap, the top gap's $`K`$ would be $`(0.6/0.4)^{10} \approx 57.7`$ times the lower gap's, which changes where the branch holds | one $`K`$ for both gaps |
+
+The floor of capstone 5.1 is not tested, as you asked; $`h_{\min}`$ and the action of each path are recorded for a later test. Nothing is scored: we found no registered prediction of this number in lattice units. M5.65 follows M5.64, as you ordered.

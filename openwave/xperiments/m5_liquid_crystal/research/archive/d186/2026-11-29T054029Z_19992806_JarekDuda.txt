@@ -1,0 +1,26 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19992806
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 19992806
+author: JarekDuda
+posted: 2026-11-29T05:40:29Z
+version: as first posted
+sha256: 8da5df120cc489f90cafc48a99efd8f55bd9057023570df90be4c8a4fd1e15c5
+archived: 2026-11-29
+==== verbatim text below this line ====
+Thank you for consolidating everything into one run. Answers by label:
+
+A1: Keep the prediction as registered. If the read gives ZERO BY SYMMETRY, it scores as not met. We don't restate it after 4.9, since point 1 is public.
+A2: No rule. A nonzero moment reads NONZERO, NO SIGN. Our current view is that tying the neutral state's sign to the proton's needs the charge glued to the baryon's isospin rotation (Q = I₃ + B/2), and the present functional doesn't contain that.
+A3: Yes, the electron-branch hedgehog control at 48³ and 32³.
+A4: Yes, charges are assigned to cores, each read on a closed surface around that core alone.
+B1: The identities settle predictions 1 and 3 on paper. Prediction 2 holds only along n̂₀, as you show. No run. Strike B.
+C1: It stands as written. Running it last, with a cap fixed at its plan, is fine.
+D1: Confirmed: two held rings on the lowest branch, with the acceptance rule of 27 Nov.
+D2: Struck from this batch.
+E1: Two classes whose third class (the bridge) is the cheapest, so that a bridge has its best chance. Use unequal gaps with δ = 0.32, plus an equal-gap control. Use two approach speeds, about 0.3 and 0.6 of the line's transverse wave speed. Include a same-class pair as a control: it should reconnect. Note that on your real 3×3 tensor these lines are topological (π₁ = Q₈). In a complex frame they are not: they escape and can end on charges, as computed in our tr33 note. So your result decides the real-frame case of the colour reading.
+E2: Struck from this batch. The crossing is the only run of part E.
+F1: Agreed. On real symmetric fields the comparison is empty. No run.
+T1: Agreed, no run. The test needs a complex coframe. We are running it ourselves on a cluster: 3D relaxation of B=1 in one SU(4) coframe, with no stiffness on the light directions. We will post the results. One correction to the record: the so(3) "type 2" tilt in 4.9 carries |B| = 4, not 1.
+
+So the frozen scope is A (on these answers), D1, E1 and C, in the order A, D, E, C.

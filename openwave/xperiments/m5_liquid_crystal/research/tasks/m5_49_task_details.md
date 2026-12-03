@@ -72,7 +72,7 @@ The reasons of these numbers, where there is one. The half angle of 15° keeps t
 **The estimator** is that of M5.47 § 3, on a piece S in place of a bin:
 
 $$
-K^2(S, \omega) = - \frac{\sum_{x \in S} \operatorname{Re} \big( \bar a \quad \Delta_h a \big)}{\sum_{x \in S} \lvert a \rvert^2} , \qquad a(x, \omega) = \big\langle W(x), A_{\mathrm{job}}(x, \omega) - A_{\mathrm{twin}}(x, \omega) \big\rangle
+K^2(S, \omega) = - \frac{\sum_{x \in S} \mathrm{Re} \big( \bar a \quad \Delta_h a \big)}{\sum_{x \in S} \lvert a \rvert^2} , \qquad a(x, \omega) = \big\langle W(x), A_{\mathrm{job}}(x, \omega) - A_{\mathrm{twin}}(x, \omega) \big\rangle
 $$
 
 with A the six-component Fourier sum at a target and Δ_h the seven-point Laplacian. In the vacuum jobs there is no twin and a is the projection of the job's sum.
@@ -447,7 +447,7 @@ Over the fitted pieces with q̄ above 2, the read cutoff lies under the local ma
 
 **Limits.**
 
-1. **The action.** Every reading of this task is on the action of M5.42 with κ = v = 1, δ = 0.05 and L₁ = 0.03, the action on which the author registered the bands. The author's post of 2026-11-20 at 19:28 UTC ([discussioncomment-19782482](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19782482); the row of that date in the [thread record](m5_32_convo.md)) reported a relaxed ring on a different action. That action has a gradient term $L_V \, s(M) \, \lvert \nabla M \rvert^2$, weighted by the potential's own density $s(M) = \sum_k \big( \operatorname{tr} M^k - c_k \big)^2$, with $L_V = 1$, $L_1 = 0$ and $\delta = 0$. No reading of this task was made on that action and no label carries over to it. The post changed nothing in the frozen plan.
+1. **The action.** Every reading of this task is on the action of M5.42 with κ = v = 1, δ = 0.05 and L₁ = 0.03, the action on which the author registered the bands. The author's post of 2026-11-20 at 19:28 UTC ([discussioncomment-19782482](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19782482); the row of that date in the [thread record](m5_32_convo.md)) reported a relaxed ring on a different action. That action has a gradient term $L_V \, s(M) \, \lvert \nabla M \rvert^2$, weighted by the potential's own density $s(M) = \sum_k \big( \mathrm{tr} \ M^k - c_k \big)^2$, with $L_V = 1$, $L_1 = 0$ and $\delta = 0$. No reading of this task was made on that action and no label carries over to it. The post changed nothing in the frozen plan.
 2. **The time part.** Every label is conditional on the time part supplied by the plan of M5.47 (its § 1), as there.
 3. **A band, not a wave.** "Propagates" is read as the cutoff of a piece lying under ω. That cutoff is an intercept of a line through the targets above it. No advance of a phase, reflection or decay beyond an edge is read, and nothing is driven. The registered falsifier is not read.
 4. **The words carry the offset of C.** The read edges that carry HELD on the labeled grids sit on the cutoffs that M5.47 fitted per bin of q (within 1.4 %) and 3.4 to 7.4 % outside the edge they are scored against; on the tabled grids a and c they reach +9.8 % and +9.1 %. They are HELD because that offset fits inside the tolerance of 10 %. R2 on grid d, at +7.4 %, is the closest to the end of the range. The bias of the cutoff was measured on a uniform background only, 0.14 % at ω = 4 and 0.015 % at 5.5; a bias that a varying background adds is not measured.

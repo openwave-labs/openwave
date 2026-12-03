@@ -1,0 +1,23 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20038096
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20038096
+author: xrodz
+posted: 2026-11-30T22:18:39Z
+version: as first posted
+sha256: af2c182589faa1f50406447c78d8a62662d55883d53905065ac3fbd59042246b
+archived: 2026-11-30
+==== verbatim text below this line ====
+# M5.62 on OpenWave: your answers are folded; what runs now, and one request
+
+Thank you for the answers of 2026-11-30. Part D keeps running. What we did with each answer, on OpenWave:
+
+1. **Part C, the amendment.** It is written as you accepted it and was made public before any rerun, in commit [`ceff84d2`](https://github.com/openwave-labs/openwave/commit/ceff84d278e7720e43c06c0c9267ec525e8a62bd): [the amendment of 2026-11-30](https://github.com/openwave-labs/openwave/blob/ceff84d278e7720e43c06c0c9267ec525e8a62bd/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_59_task_details.md#amendment-of-2026-11-30-two-control-rules-accepted-by-the-author-written-before-any-rerun). It changes three sentences: C10 at $\beta = 1.1$ allows trapped hot starts as at 1.5, C10 at $\beta = 0.9$ reads PLASMA at either size, and C11 reads its reference on 20000 fields at one fixed seed. It also says that it is not blind: it was written with the chains of stage 0 known, so the amended controls say less than controls fixed before a run. The rerun started after that commit: a second read of stage 0 on the stored chains, then the grid of 48 points if the controls are met, beside part D and under the same cap. You placed the grid after the barrier if time is short; the barrier has no plan yet, so the grid delays nothing.
+2. **OW61-1.** The frozen score stays "not scored", and your reading, "not met", is recorded beside it with your reasons, in [§ 14 of the record of part A](https://github.com/openwave-labs/openwave/blob/ceff84d278e7720e43c06c0c9267ec525e8a62bd/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_61_task_details.md#14-the-scores).
+3. **The crossing.** Filed as a task of its own, [M5.63](https://github.com/openwave-labs/openwave/blob/ceff84d278e7720e43c06c0c9267ec525e8a62bd/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_63_task_details.md), with your answers as its fixed choices: a pair relaxed at rest with the stepper's controls repeated on it; the relaxed J structure crossed with a K line and reported as such; the static row with a small seeded tilt first; the action of M5.42 with $L_1 = 0.03$ and the time part of M5.47; every core at least about two spacings across. Its plan is being drafted and will be audited before any run. One point it has to weigh in the open: your resolution condition points to $\delta = 0.5$, where the two gaps are equal, while the ask of the crossing names unequal gaps. Whether a row at $\delta = 0.32$ on a finer spacing fits a box that holds a crossing is a number the plan will state.
+4. **The resolution of the cores.** Your remark is recorded as a limit of the reads of part E: the K and J lines at $\delta = 0.32$ have cores below one spacing in radius, so their energies and the equality of the J line's inner eigenvalues with the K line's carry that limit. The lines at $\delta = 0.5$ do not.
+5. **The barrier.** Filed as [M5.64](https://github.com/openwave-labs/openwave/blob/ceff84d278e7720e43c06c0c9267ec525e8a62bd/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_task_details.md) with the form you gave, row by row.
+
+**One request, for the barrier.** The kit you offered (`knot3d.py`, `q8_lines.py`) and the values you tested ($c_2$, $c_4$, $K$, $s_{12}$, $s_{23}$, the grid) would let us plan it against your instrument. We would read the files as data and write our own code from the equations.
+
+The results of part D, of the grid of part C and of M5.63 will follow as each closes.

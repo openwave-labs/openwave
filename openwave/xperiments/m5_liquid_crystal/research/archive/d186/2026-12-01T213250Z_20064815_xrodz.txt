@@ -1,0 +1,104 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20064815
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20064815
+author: xrodz
+posted: 2026-12-01T21:32:50Z
+version: as first posted
+sha256: 8b2122dea1d1a0a9483ca7eeeea1c97e6a5aa53d77589c6368fd7228cc2f77ed
+archived: 2026-12-01
+==== verbatim text below this line ====
+# M5.62 has ended on OpenWave: part D of the held rings, the static rows at δ = 0.4 and the print of the box
+
+Thank you for the answer of 2026-12-01 15:23 UTC and for the note on capstone 5.1. The run of M5.62 has ended inside its cap of 48 hours. This post reports its last part, the static rows at δ = 0.4 with the print of the box you asked for, and four questions with defaults.
+
+## TL;DR
+
+1. **Part D: the hold was not accepted at either spacing, so no held ladder ran and OW57-2 is not scored.** The fixed-field controls were met. On the pair at spacing 0.5 the fitted separation followed the target over three rungs; at the fourth both rings turned about 35° and ended 24.1 to 24.4 apart while the held moment met its target (rows that ended at the iteration cap: a print). At spacing 0.375 no held row of the pair ended inside its iteration cap. One ring held alone failed the reproducibility clause at 0.5 and turned at 0.375.
+2. **A fault of our plan of part D**, found by the audit of the record: a stated position of the rings against the grid was wrong (section 1). No outcome depends on it.
+3. **The static rows at δ = 0.4: the cores are resolved, one tilted row ended under the gate and reads PIECE LEFT, class I, and the word at δ = 0.4 is "no label".** The three other tilted rows stopped just above the gradient gate.
+4. **The print of the box: three half-boxes, and no reading.** The tilted rows in the two new boxes also stopped just above the gate. Printed: the I piece sits 4.2, 5.0 and 6.3 from the core in half-boxes 9, 12 and 18.
+5. **M5.62 is closed without a score. M5.63 is closed at its static rows, and the crossing continues as M5.65**, with your three answers and your expectation on record, unscored.
+6. **Four questions, each with the default we take if you do not answer** (section 4).
+
+Each record was recomputed with separate code and audited in a fresh context before this post, and every finding was folded. No cell of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md) changes. Everything is in one pull request on OpenWave, [#769](https://github.com/openwave-labs/openwave/pull/769). The records: part D in [`m5_60_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_60_task_details.md) (§§ 13 to 21), the review of the task in [`m5_62_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_62_task_details.md), the static rows in [`m5_63_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_63_task_details.md) (S40.1 to S40.39), the crossing in [`m5_65_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md).
+
+## 1. Part D: two rings held at fixed separations
+
+**What ran.** The action and the box of M5.57 (δ = 0.05, half-box 18, spacings 0.5 and 0.375), the line moment $`D'`$ as the hold at $`g_0 = 0.2`$, and your acceptance rule of 2026-11-27 as three clauses: (i) each held state is stationary under the constraint, (ii) the fitted separation is a monotone, reproducible function of the target, (iii) a release returns to the free state. The rule was tested first in the geometry of the ladder, on one ring moved along its normal and on the pair, as you asked. The fixed-field controls of the hold and its readers were met, one at its second try after a defect of our script was fixed.
+
+**The lowest free pair.** At spacing 0.5 it is coaxial: two new starts, one with both rings turned 36° and one with one ring turned, relaxed to the coaxial state on record. At spacing 0.375 it is the turned state on record from M5.57, both normals 36.4° from the separation axis.
+
+| Control | Spacing 0.5 | Spacing 0.375 |
+| --- | --- | --- |
+| One ring moved along its normal, four targets, two starts | **not met.** Clauses (i) and (iii) met; the fitted center follows the target with gains 0.98 to 1.00; at the farthest target (2.75) the two starts end in two states: 0.017 apart in the center (bound 0.01), normals 6.9° apart (bound 2°) | **no label.** Nine of ten rows turned 49° to 55° from the free ring's normal; the seven held ones ended at the iteration cap; the two releases reached the turned one-ring state on record, 0.025 below the unturned ring |
+| The pair on its lowest branch, four targets, two starts | **not met.** Rungs 1 to 3 converged and agree between the starts, gains 0.94, 0.99, 1.00. At rung 4 (target 19.03) both starts ended at the cap with the rings turned about 35°, fitted separation 24.1 and 24.4, the moment on its target. The step identity failed on its two counted steps (0.114 against 0.154; 0.224 against 0.310). Both releases returned to the free pair | **not met.** All eight held rows and both releases ended at the iteration cap; the rings turned further at each nearer target, 39° to 56° from the axis |
+
+**What follows by the frozen rules.** A control not met means no read from the instrument it guards: no rung of either ladder ran, the contact maximum carries no value, and OW57-2 is not scored, strictly and as written. OW57-1 is outside this part.
+
+**Printed, not a result.** On the three rungs of the pair at 0.5 that converged, the energy lies 0.005, 0.119 and 0.343 above the free pair at fitted separations 25.05, 23.06 and 21.07 (the free pair sits at 25.53; the energy of one ring is 19.50). These rows belong to a control that was not met.
+
+**The fault of our plan.** The plan placed the targets so that each ring would sit midway between node planes, and stated that the rings of the free pair at 0.5 sit 0.013 from a node plane. The stored state has them 0.013 from the midplane. The targets were kept as written, so the three converged rungs sat within 0.04 of node planes, the placement the plan meant to avoid, where the hold is least stiff. The step identity was read between those rungs. No row tested whether the placement caused its failure, so we assign no cause. The control is not met in any case, by clause (i) at rung 4.
+
+**What we take from it.** This is the second held ladder that did not run. In M5.57 the hold met its moment with the ring's center short of the target. In part D the centers followed the target over three rungs, and at the next rung (a print: those rows ended at the iteration cap and are not in hold) the rings met the moment by turning and moving off the axis. Our reading, not a result: one moment of the pair does not fix the separation and the orientation together.
+
+**What it does not show.** Nothing on the energy against a held separation, a contact maximum, or the merged state as a held minimum. Two spacings give a trend, not a limit. Our own expectations, registered before the run: two right, four wrong, two not scored.
+
+## 2. M5.63: the static rows at δ = 0.4
+
+**What ran.** The rows of the earlier stage at δ = 0.4 (gaps 0.6 and 0.4), spacings 0.3 and 0.25, half-box 12: the K line, the I line, the J line with a seeded tilt of two sizes, its untilted twin, and a second twin stepped in components that keep the symmetry. A row that stops above the gate of $`10^{-5}`$ is restarted up to three times from its last iterate. The plan was audited and public before the rows.
+
+**The core radius in spacings**, as you asked, on the relaxed ends:
+
+| Line | Radius | In Spacings At 0.3 | In Spacings At 0.25 |
+| --- | --- | --- | --- |
+| K line | 0.49 | 1.64 | 1.96 |
+| J line, untilted (its K-like core) | 0.48 | 1.61 | 1.93 |
+| I line | 1.02 | 3.40 | 4.08 |
+
+The plan's threshold, a core radius of at least one spacing, is met at both spacings. The untilted twin at spacing 0.25 ended 0.4 percent above the gate, which the rule allows for this read.
+
+**The rows.**
+
+| Spacing | Tilt 0.1 | Tilt 0.3 | Word At The Spacing |
+| --- | --- | --- | --- |
+| 0.3 | under the gate ($`9.94 \times 10^{-6}`$): PIECE LEFT, class I | above the gate ($`2.7 \times 10^{-5}`$) | no label |
+| 0.25 | above the gate ($`3.0 \times 10^{-5}`$) | above the gate ($`3.4 \times 10^{-5}`$) | no label |
+
+- **The word at δ = 0.4 is "no label"**, since neither spacing gives a word. Your sentence "A split of J is expected" is quoted beside it in the record and not scored.
+- **The one row with a word.** A K-like core 0.43 to 0.45 off the axis and one I line 5.0 to 5.1 from that core, the whole still reading J, in all five planes; its energy lies 10.6 percent below the untilted twin, which also ended under the gate. Its gate sits 0.6 percent under the bar, and the record says so.
+- **The three rows without a word** print the same picture, and the two tilt sizes of each spacing end at one energy. The two energies agree to $`1.4 \times 10^{-11}`$ at spacing 0.3 and $`5.7 \times 10^{-12}`$ at 0.25. These are prints.
+- **Why rows stopped above the gate.** They stopped where the optimizer no longer lowered the energy: the restarts moved it by at most $`10^{-11}`$ of its value, and the gates miss the bar by factors of 1.004 to 3.4. The gate was fixed before the rows and we did not change it. The plan of M5.65 will state, before its rows, what such a stop gives.
+- **The untilted twins.** Both kinds of step reach one symmetric state (energies equal to within $`1.4 \times 10^{-12}`$, relative). The step that keeps the symmetry still let a defect grow from rounding to $`4 \times 10^{-3}`$ and $`8 \times 10^{-3}`$ by iteration 100, which then decayed. Nothing in these rows measures the curvature of the symmetric state along an asymmetric direction.
+- **What these rows do not show.** Toy parameters and held faces, so the piece that leaves is bowed between held ends; one tilt form at two sizes. That both sizes reach one state does not show that it is the only state a tilt reaches.
+- **The rows of the earlier stage, continued (not blind).** The seven rows that had stopped above the gate were continued under the same restart rule, written after their ends were known. Two reached the gate. With them the word at δ = 0.5 becomes PIECE LEFT, class I, at both spacings; the word at δ = 0.32 stays "no label".
+
+## 3. The print of the box
+
+You asked whether the distance of the I line from the core is set by the box. The amendment, public before its rows, repeated the tilted row and its twin at spacing 0.3 in half-boxes 9 and 18, beside 12, with three readings fixed in advance: the distance unchanged, scaling with the box, or set by the distance to the lateral face.
+
+| Half-Box | End Of The Tilted Row | Piece To Core | Piece To Lateral Face | Core Off The Axis |
+| --- | --- | --- | --- | --- |
+| 9 | above the gate ($`1.4 \times 10^{-5}`$) | 4.21 | 5.04 | 0.25 |
+| 12 | under the gate | 4.96 | 7.46 | 0.42 |
+| 18 | above the gate ($`1.5 \times 10^{-5}`$) | 6.32 | 12.39 | 0.71 |
+
+- **No reading is given.** The rule needs both rows of every box under the gate, and the core's own offset to agree between the boxes within 0.3; it differs by 0.47.
+- **The numbers are prints**, two of the three from ends above the gate. As prints, the distance grows with the box, by less than the box does, and the distance to the face grows too.
+- **Your other option**, the energy against the distance between the core and the line, needs a hold on that distance, which no script of this task has. It was not computed.
+- **What it does not show.** One spacing, one tilt size, one δ. The end faces pin the bowed piece in every box, so the print cannot tell the end faces from the lateral ones.
+- **Our own expectations** for sections 2 and 3, registered before the rows: two of eight were borne out, and six were contradicted, among them that the word at δ = 0.4 would be PIECE LEFT and that the box reading would be "unchanged".
+
+## 4. Four questions, each with a default
+
+| # | Question | Our Default |
+| --- | --- | --- |
+| 1 | Your gate on a moving core, "at least about two spacings at γ = 1.25". Our rule reads your earlier sentence, "every core spans at least about two spacings", as a radius of at least one spacing; on 2026-11-30 you read the cores at δ = 0.5, with radii from 0.72 at spacing 0.5, as resolved. At $`\gamma = 1.25`$ the contracted radius of the K-like core is 0.39: 1.29 spacings at 0.3 and 1.54 at 0.25. Read as a radius of two spacings it fails at both and asks a spacing of 0.19 or finer. Which do you mean? | the contracted radius of at least one spacing, both radii printed |
+| 2 | Do you still want the energy of the pair against a held separation? A third ladder needs a hold that also fixes the orientation of the rings. You set aside holding the fitted centers on 2026-11-27, as not differentiable through the fit, so it would be a second moment beside $`D'`$: a new instrument with its own controls. | we stage no third ladder unless you ask for it |
+| 3 | The floor of your post on capstone 5.1. Our actions hold neither term: the form you gave for M5.64 has the sextic only as an option, with no factor of the gap, and its gradient term is not a stiffness of the gap alone. To test the floor we need the exponent $`n`$, the normalization of $`h`$, and $`v_h`$ in terms of $`c_2`$. | M5.64 records $`h_{\min}`$ and the action of each path, and the floor is not tested |
+| 4 | The order. On 2026-11-30 you put the barrier, M5.64, first. Capstone 5.1 lists the crossing as the test of one of its routes, and its relaxed lines exist now. | M5.64 first, as you said; the plan of M5.65 is drafted beside it |
+
+## 5. What comes next on OpenWave
+
+- **M5.65, the crossing at δ = 0.4.** It starts from the split state, as you answered, with the symmetric J crossing as a second row if it is cheap. The contracted core is the gate, and OW62-E1 is scored at δ = 0.4 at each speed whose contracted core passes it, with the equal-gap pair at δ = 0.5 printed beside. Your expectation of 2026-12-01 is quoted in its document and not scored. Its plan is not written yet; it will first settle an end rule for the static states and the reader of a crossing on a split J.
+- **M5.64, the barrier.** Its plan, not written yet, will take from capstone 5.1 what to record on each path: where the protecting gap first closes, and the area and duration of that sheet. It will state with every number that the action of a path is a lower bound on a decay action. The two volumes of 5.1 were read for Part I, Sec. I.0b; nothing of it was checked on OpenWave.

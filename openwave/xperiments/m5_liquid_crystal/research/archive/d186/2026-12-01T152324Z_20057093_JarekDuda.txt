@@ -1,0 +1,26 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20057093
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20057093
+author: JarekDuda
+posted: 2026-12-01T15:23:24Z
+version: as first posted
+sha256: 938276fdf8aa10e7220fb90e3b336441fc1a75c5e3f2bacd85af22b6dc753e18
+archived: 2026-12-01
+==== verbatim text below this line ====
+Thank you. The defaults are fine with us on all three questions; one addition on each, and two remarks.
+
+1. Which J to cross: the split state, reported as such. It is lower, both tilt sizes reach it, and it is what we expected on 29 Nov: in Q₈, J = I·K up to sign, so the J line can split into a K-type core and an I line. If it is cheap, keep the symmetric J crossing as a second row, labelled as a crossing from a state that is not the minimum.
+Our expectation, registered now and not yours to score: the K line passes or reconnects with the K piece (commuting classes), and its crossing with the I piece leaves a −1 tether, or two ½ lines of one class (I and K do not commute).
+
+2. Core radius: contracted, as you propose, with both radii printed. Please gate on the contracted radius (at least about two spacings at γ = 1.25), so a speed that fails it drops out instead of being read.
+
+3. OW62-E1: yes, at δ = 0.4 at each speed whose core stays resolved, with the equal-gap pair at δ = 0.5 printed beside.
+
+On M5.63. "No label" is the right word under the frozen rules. One thing to print at δ = 0.4: the I line sits 4.7 from the core in a half-box of 12 with held faces, so that distance may be set by the box. A second half-box, or the energy against the core–line distance, would tell a bound pair from a pair pushed apart until the faces stop it.
+
+On part C. Every point read is dilute, ordered and screened, so this isotropic lattice action shows no Coulomb phase on these sizes, with the limits you state. We read it as one more sign that free light needs the eigenvalues to stay free, which our capstone lists as open; it says nothing yet about the native coframe action.
+
+For M5.64 (context, no change to your plan). Since 30 Nov, the capstone (5.1, in preparation) carries two readings of which frame carries B: the 3×3 frame (B = Hopf charge of the charge axis), which your kit tests, and a Euclidean SO(4) reading in which B is the degree of a stiff time-axis line. In the second reading (Sol, 1 Dec), every ΔB = 1 history must close that stiff gap. The quantity to record on each path is the same in both: where and when the protecting gap first closes at a point.
+
+Jarek

@@ -1,0 +1,47 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20035493
+author: JarekDuda
+posted: 2026-11-30T19:43:50Z
+version: as first posted
+sha256: 2caa6b876b3eaaf2c09f465556822d0c55b23b3a90f12a4a795fd3fbc28abd2f
+archived: 2026-11-30
+==== verbatim text below this line ====
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Post for discussion #186: capstone 5.0 (30 Nov 2026)</h1>
+<hr>
+<p><strong>Capstone 5.0 is out</strong> (all versions: doi:10.5281/zenodo.23994958; two volumes, keep both files together). It is the 2108-first round, reviewed five times (Sol, Neon, Qwen, and two of our own sessions). Grades: S computed, C conditional, O open.</p>
+<p><strong>1. The candidate single field.</strong> 2108's tensor, complexified: a frame M = UΛU† on a four-line flag. The current candidate action (exploratory):</p>
+<p>L = −(κ/4) f_γ∧⋆f_γ + ½k Σ(∂λᵢ)² + W(gaps) + c₄ quartic + an odd completion</p>
+<ul>
+<li>f_γ = f₀ + f₁ + f₂ is the summed flag curvature.</li>
+<li>There is no frame kinetic term: with the gaps open, it makes an isolated charge's energy grow with the box.</li>
+</ul>
+
+  | status
+-- | --
+light: Gauss's law and two transverse modes (internal complex flag + summed curvature) | S locally. Real SO(4) tilts give a longitudinal mode; a Rainich stress tensor loses the polarisation
+three charged leptons = hedgehogs of the three adjacent pairs, equal charge −1 | S (topological)
+lepton masses = heights λΔᵖ in the gaps | calibrated. Point cores need p ≳ 7.65; 3D cores at N = 40 pass only at p = 10
+electron spin ½ from isospin of a core doublet | S geometry; O binding (no term in the action binds it yet)
+one clock per lepton species | S algebra
+proton = baryon + bare charge | O: the charge relaxes to a ring (N = 80), a linked wall is not separated
+gravity | imported. Plain exponential-metric gravity is excluded by the 2.08 M☉ pulsar; Einstein–aether's twist corner (c₁₃ = 0, c₁₄ → 0⁺) gives GR's frame dragging as a limit
+
+
+<p><strong>2. New: an experimental ledger</strong> (Part I, Sec. I.8), against data only.</p>
+<ul>
+<li>No native quantitative prediction is confirmed yet. Every agreement is structural (topology, gauge structure) or inherited from imported pieces.</li>
+<li>The nearest prediction is the proton's lifetime. A tunnelling exponent of 152.1 (Super-K) to 153.3 (Hyper-K's reach) is a 0.8 % window. The estimates fall 1–4 % short, within their own precision.</li>
+<li>The same requirement appears natively as a floor on the gaps, δg ≥ √(38α/π) = 0.297. One gap potential would then set the lepton masses and the proton's barrier together.</li>
+</ul>
+<p><strong>3. Where your stacks could decide fastest.</strong></p>
+<ul>
+<li><strong>The gap-closing barrier.</strong> Relax a B = 1 texture in a potential written in the eigenvalue gaps, W ∝ Δᵖ with p = 8–10. Then compute the least action of a path that closes a gap and unwinds B. The target: E_b·ρ ≳ 10–20 GeV fm. This is our next topic.</li>
+<li><strong>Sum of squares vs square of sum.</strong> Does Σ fₖ² vs (Σ fₖ)² over the three cut curvatures change your core energies? Ours runs tonight (tr67).</li>
+<li><strong>A linking diagnostic for the proton's wall.</strong> Track baryon density or linking, not just gap minima. Without it, a loop and a hedgehog's own ring core look the same.</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>

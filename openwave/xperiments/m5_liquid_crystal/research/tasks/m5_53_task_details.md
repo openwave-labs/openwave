@@ -2,6 +2,8 @@
 
 > Opened 2026-11-23 from the author's answer to the results of [M5.49](m5_49_task_details.md) and [M5.50](m5_50_task_details.md) on discussion #186 ([discussioncomment-19800127](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19800127), 2026-11-21 19:43 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
+**Folded into [M5.62](m5_62_task_details.md) on 2026-11-28 as the second rung of its part D**, if the author confirmed it. **Out of that task since 2026-11-29**: asked label by label, the author struck this ladder from the batch ([thread record](m5_32_convo.md)). This document stays as the record of the ask, on hold in the backlog.
+
 ## TASK PLANNING (2026-11-23; opened, not staged: the plan is written and audited before any go)
 
 **Scope.** The ladder of [M5.50](m5_50_task_details.md) gave no label: its hold, a moment of the potential density, was met by single nodes while the loop went back to its free size. The author's answer offers a hold that follows the line itself and a clause for the exits, both marked by them as proposals for a later run and not as a rescore of M5.50.
@@ -19,7 +21,7 @@
 
 **Definition of done.** Written with the plan.
 
-**Gating.** [M5.51](m5_51_task_details.md) closed (the action is picked from its result), a plan with its audit, and the user's go.
+**Gating.** On hold in the backlog since 2026-11-29, when the author struck it from [M5.62](m5_62_task_details.md): a later ask of the author, a plan with its audit, and the user's go. [M5.51](m5_51_task_details.md) is closed (the action is picked from its result).
 
 **Blindspot pass, consumers, research body.** Written with the plan.
 
