@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: staged (2026-12-02), amended twice the same day (the two amendment sections); stage S ran under the go of 2026-12-02.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
+**Status: staged (2026-12-02), amended twice the same day and a third time on 2026-12-03 (the three amendment sections); stage S ran under the go of 2026-12-02.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -844,3 +844,153 @@ No K read METASTABLE: by § 5 no metastable B = 1 state was found at the K and g
 **Findings.** On the grids and K of the plan no row with soft gaps kept B = 1 with a word: at K = 150 to 500 the texture lost B early in the descent, and at K = 1000 it kept B = 1 on the two finest grids but stopped above the convergence gate. No barrier is measured. The result is limited by the stops of the minimizer and by a seed far from a relaxed state.
 
 **Research docs created / updated.** This document (amendment 2, the findings of stage S, this review); scripts [`m5_64_energy.py`](../scripts/m5_64_energy.py), [`m5_64_reads.py`](../scripts/m5_64_reads.py), [`m5_64_refs.py`](../scripts/m5_64_refs.py), [`m5_64_static.py`](../scripts/m5_64_static.py), [`m5_64_report.py`](../scripts/m5_64_report.py); summary [`m5_64_stage_s.json`](../data/m5_64_stage_s.json); plots [`m5_64_histories.png`](../plots/m5_64_histories.png) (the key plot), [`m5_64_sections.png`](../plots/m5_64_sections.png), [`m5_64_losses.png`](../plots/m5_64_losses.png); the [roadmap](../m5_roadmap.md).
+
+## The author's answer of 2026-12-03: the registered read withdrawn, both prints taken, a prediction on the budget
+
+The author answered the results post of stage S on 2026-12-03 at 13:57 UTC ([discussioncomment-20109839](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20109839); [thread record](m5_32_convo.md)): "Thank you, this is a clean record, and the deviations are disclosed exactly as they should be." Nothing of the post was checked on OpenWave when this section was written beyond what the sections above already hold (evidence, not resolution). The rules of the plan change only through a dated amendment.
+
+| Point | The Author's Words | What It Changes |
+| --- | --- | --- |
+| The registered read OW64-1 | "Section 2 is correct, and it corrects me."; the read "is \"met\" on any converged path, by identity. I withdraw it; \"not scored, not run\" is the right record." | OW64-1 is withdrawn by its author. Amendment 1's rules for it (A3) have no row left to act on; the record of stage S stands |
+| The premise of 2026-12-02 | the kit "has no pin on a mean gap"; the premise "does not apply to your action. What it lacks is the sextic, and without it the closing core shrinks toward the spacing, as you say." | the reading of amendment 1 (A1) is confirmed by the author. A capstone 5.3 is named in passing; it was not linked and not read |
+| Print (a) and print (b) | "Yes to both prints, and the start is right" | the repeat test on the two ends at K = 1000, and the continuation from K = 1000 to 500 to 300 at $N$ = 96 and 144, under a dated amendment |
+| The end rule of the prints | "state the bar relative to the stiffness, e.g. gradient norm divided by" $\sqrt{K}$ "(or the relative energy change per 100 iterations below" $10^{-7}$ "), fixed before the rows run" | two examples, not one rule: the amendment fixes one bar with its basis before any print row, and says which rows it is not blind to (the two ends at K = 1000 were known) |
+| The read of a path | "The budget by term is the right read, and with it one registered prediction (conditional, from 5.2's scaling without the sextic)": at the first closure the K term of the top gap carries the barrier, "not the gradient terms"; and the closing core radius scales as $K^{-1/4}$, a ratio of 0.84 from K = 500 to 1000, read "only where the core is at least one spacing; otherwise record it as lattice-limited" | a prediction in two parts on rows of the path stage. The amendment has to fix what "carries" means in numbers, check at plan time that each part can return either word on this action, and state that the ratio 0.84 equals the plan-time ratio of the line cores of fact 8 (0.0682 over 0.0812), so that part is not blind |
+| Which path rows | "Run the path rows only where the prints of question 1 show a held state at both" grids, "with the budget printed. If no" K "holds from the continuation start, stop stage S there; that is itself a result, and M5.66 (with the sextic) becomes the next stage." | the print rows of § 6 run only at a K whose prints hold at $N$ = 96 and 144; with none, the task ends at its static stage |
+| The frozen-spectrum energies | the differences of 1.7 and 0.75 percent are "within what different stencils and end rules give"; "I would not trace it now." | none |
+
+**On the identity of M5.66.** "Your M5.66 identity checks." The author adds a consequence, recorded in [M5.66](m5_66_task_details.md): on a frozen spectrum the sextic on the full strain vanishes where a gap closes, "So M5.66 should run on the soft rows."
+
+## PLAN AMENDMENT 3 (2026-12-03; frozen before the print rows)
+
+This amendment folds the author's answer of 2026-12-03 (the section above; archived verbatim in [`../archive/d186/`](../archive/d186/)). It fixes the print rows the author took (a stage S2), their end rule and words, the rule for which path rows run, and the registered prediction OW64-2; it replaces the sentences listed in § VI and adds rules; every other sentence of §§ 1 to 13 and of amendments 1 and 2 stands, and the record of stage S stands as written. **Not blind:** it was written after the whole of stage S (its findings, its summary JSON, the 18 end files and read histories, the stored end fields and snapshots). **Plan-time probes:** the energy and gradient of equation (1), through the task's code, on the stored end fields and snapshots of stage S and on synthetic edits of them; arithmetic on the read histories; a one-dimensional solve of equation (5). No relaxation, descent or path search ran on a three-dimensional grid, and no repeat test ran. The amendment was audited once in a fresh context with a neutral brief and its own code (no blocker, one major and eleven minor findings, all folded; the folds were not audited again).
+
+### I. The end rule of the print rows, set against the stiffness
+
+**What a gate on the gradient means here.** Near a stationary state, with $G_{n,c} = (\partial E / \partial m_{n,c}) / h^3$ the gradient density of component $c$ at node $n$ and $\kappa$ the second derivative of the energy density along it, a residual $G$ means a displacement $G / \kappa$ from the stationary state and an energy above it of $\frac{1}{2} h^3 G^2 / \kappa$ per node. In the eigenframe of a node the six components of $M$ split into two gap directions, the trace and three rotations, with these diagonal stiffnesses:
+
+```math
+\kappa_L = \frac{12 c_2}{h^2} , \qquad H_\lambda = \kappa_L \mathbf{1} + \frac{8 K}{s_{12}^2} a a^{\mathsf T} + \frac{8 K}{s_{23}^2} b b^{\mathsf T} + \frac{2 w}{9} u u^{\mathsf T} , \qquad a = (1, -1, 0) , \ b = (0, 1, -1) , \ u = (1, 1, 1) \qquad (6)
+```
+
+$\kappa_L$ is the quadratic gradient term's (each component enters six bonds); $H_\lambda$ acts on the three eigenvalue components, where the K term adds $8K / s^2$ per gap at the vacuum gap; a rotation sees $\kappa_L$ alone, since $W$ depends on the eigenvalues only and is stationary at the vacuum spectrum. The quartic term's diagonal is left out (it would raise $\kappa$ and lower the estimate below). On the print rows' grids the gap directions are about 9 to 134 times stiffer than a rotation ($\kappa_L$ = 752 at $N$ = 96 and 1704 at 144; $16 K / s_{12}^2$ = 13333 at K = 300 and 44444 at 1000; $16 K / s_{23}^2$ = 30000 and 100000, along unit vectors). **The bar $10^{-3}$ of § 5 is a bar on $\max \lvert G \rvert$ set against no stiffness:** at one value it allows displacements and energies that differ by these factors between directions. The author's first example, $G / \sqrt{K}$, is the square root of the energy per node for the gap directions only; K stiffens no rotation and not the trace, and the frozen spectrum has no K.
+
+**The rule (one).** The rest measure of a state is the diagonal estimate of the energy above the nearby stationary state:
+
+```math
+\varepsilon = \frac{h^3}{2} \sum_n \Big[ d_n^{\mathsf T} H_\lambda^{-1} d_n + \frac{\lVert \omega_n \rVert^2}{\kappa_L} \Big] \qquad (7)
+```
+
+with $d_n$ the diagonal of the gradient density (as a symmetric matrix) in the node's eigenframe and $\omega_n$ its three off-diagonal entries times $\sqrt 2$. **A print row's continuation ends AT REST if it ended at a stop other than the cap with $\varepsilon \le 10^{-10} \max(\lvert E \rvert, 1)$, NOT AT REST if it ended at a stop above that bar**, CAPPED and CUT as in § 5. The continuation itself (L-BFGS-B, the restarts while $G \gt 10^{-5}$, at most three, a restart with no iteration ending it) is unchanged; $G$ is printed. At K = 1000, $N$ = 96 the bar is $1.5 \times 10^{-7}$: a residual on one node then means a displacement below $6 \times 10^{-5}$ in a gap component or $5 \times 10^{-4}$ in a rotation, and spread over the texture (a volume of about 30) below $10^{-6}$ and $4 \times 10^{-6}$.
+
+**The candidates read on stage S** (plan time; the four ends that kept B = 1, then states that still move):
+
+| State | $G$ | $G / \sqrt{K}$ | $\varepsilon / \lvert E \rvert$ |
+| --- | --- | --- | --- |
+| S1000-96, end | $7.1 \times 10^{-3}$ | $2.2 \times 10^{-4}$ | $8.5 \times 10^{-13}$ |
+| S1000-144, end | $9.8 \times 10^{-3}$ | $3.1 \times 10^{-4}$ | $4.1 \times 10^{-13}$ |
+| H72, end (rotations only) | $2.1 \times 10^{-3}$ | no K | $3.8 \times 10^{-13}$ |
+| H96, end (rotations only) | $8.7 \times 10^{-4}$ | no K | $1.3 \times 10^{-13}$ |
+| S1000-96, -144 ends shifted by one node along $x$ | 6.0, 9.0 | 0.19, 0.29 | $1.1 \times 10^{-4}$, $7.1 \times 10^{-5}$ |
+| the same ends moved $10^{-3}$ of the way to that shift | 3.7, 1.7 | 0.12, 0.053 | $4.6 \times 10^{-7}$, $8.8 \times 10^{-8}$ |
+| H72 after 200 iterations (control C6) | 58 | no K | $1.0 \times 10^{-3}$ |
+| first slip or closure snapshots (S500-96, S500-144, S300-144, S1000-48, S1000-72) | 840 to 16000 | 27 to 920 | 0.05 to 0.22 |
+
+The author's second example, a relative energy change per 100 iterations below $10^{-7}$, was read on all 18 histories (energies every 10 iterations). On the 14 rows that lost B no window before $k_b$ fell below 0.06. On the four rows that kept B = 1 it was first met at iterations 710 (H72), 830 (H96), 2160 (S1000-96) and 2380 (S1000-144); after that the energy still fell, in total, by $5.2 \times 10^{-9}$, $1.1 \times 10^{-8}$, $1.1 \times 10^{-7}$ and $1.7 \times 10^{-7}$ of itself and $r_E$ moved by $1.1 \times 10^{-4}$ to $1.2 \times 10^{-3}$ before the stop, which on the two soft rows came about 1300 and 1400 iterations later. It is met long before the state stops moving at the printed digits, and a tighter energy bar is met only at the floor of the energy's precision (the last windows read $1.5$ to $2.5 \times 10^{-11}$), which is where the minimizer stops in any case. It is not taken. $G / \sqrt{K}$ separates the states of the table too, but weighs a rotation as if K stiffened it; $\varepsilon$ is that measure written per direction. **The basis of the bar** (the plan's choice): $10^{-10}$ is about 100 times the largest end read ($8.5 \times 10^{-13}$) and 10 times below the repeat test's energy bound, so a state passing it holds less estimated energy than the repeat test resolves.
+
+**Not blind.** The rule and its bar were fixed after these four ends were read, and all four meet it; under it H72 and H96 read alike, where § 5 split them by the side of $10^{-3}$ their stops fell on. Nothing of this changes a word of stage S.
+
+**The repeat test is kept, beside the rule.** The audit of stage S found that the repeat test passes any state stuck at the floor of the energy's precision: it shows no creep, not a met gradient gate. The rest measure shows the gradient; it cannot see a saddle ($\varepsilon = 0$ there) and it underestimates soft modes: on the ends shifted by one node the true excess was 0.632 and 0.419 against $\varepsilon$ = 0.158 and 0.105 (a factor 4). A saddle or a soft creep can lower the energy in the repeat test's second continuation by more than $10^{-9}$ of itself; it is not shown that a weakly unstable direction is left within 2000 iterations from a perturbation of $10^{-4}$, so HOLDS does not exclude a saddle. HOLDS needs both: the rest measure at the end and the repeat test of § 5 (as amended by A2) unchanged. On the two ends of print (a) the rest measure is known in advance (met), so their word is decided by the repeat test alone; and the failing inputs of C10 are synthetic edits, since no stop of the minimizer at the floor of the energy's precision has been seen to fail the rest measure.
+
+**Control C10, the end rule** (new; before any print row; three tries as in § 7). (a) Inputs that pass: the stored ends of S1000-96 and S1000-144 (plan time $8.5 \times 10^{-13}$, $4.1 \times 10^{-13}$). (b) Inputs that must fail: the same ends with the interior shifted by one node along $x$ (each interior node at index $i \ge 2$ takes the value of node $i - 1$), and moved $10^{-3}$ of the way to that shift (plan time: the table). (c) The estimate against what it estimates: on each end plus the repeat test's perturbation ($10^{-4}$, generator 6402), $\varepsilon$ over the energy excess between 0.8 and 1.25 (plan time 1.05 and 1.12). The input that fails it: the K terms dropped from $H_\lambda$ (plan time ratios 128 and 55). Its inputs of (a) are the ends print (a) reads: C10 checks the instrument, not those rows.
+
+### II. The print rows (stage S2)
+
+| Row | Print | K | N | Start | Iteration Cap |
+| --- | --- | --- | --- | --- | --- |
+| PA1000-96, PA1000-144 | (a) | 1000 | 96, 144 | the stored end of S1000-N; no descent: the rest measure and the repeat test only | the repeat test's 2000 |
+| PB500-96, PB500-144 | (b) | 500 | 96, 144 | the stored end of S1000-N plus $10^{-4}$ times a standard normal field on every interior component (generator seeded 6406) | 10000 at 96, 15000 at 144 |
+| PB300-96, PB300-144 | (b) | 300 | 96, 144 | the end of PB500-N plus the same (generator seeded 6407); only if PB500-N reads HOLDS | the same |
+
+**The start.** The author: "the start is right" (the end at the next higher K on the same grid). A descent from a state with an exact symmetry keeps it, and no rule of the plan reads the symmetry of a stored end, so the start takes a seeded perturbation: the repeat test's amplitude, twelve orders above rounding and below the printed digit of $h_{\min}$; it adds 1.64 and 1.77 to the energy of the K = 1000 ends at K = 1000 (0.86 and 0.98 when the same start is evaluated at K = 500, the K of the PB500 rows; plan time and the audit), about 0.1 percent. The PB500 rows run whatever print (a) reads: their start is the stage S end, which reads B = 1. **A PB300 row whose PB500 row on its grid does not read HOLDS is not run and reads NOT RUN, START NOT HELD** (a LOST start, or a B = 1 end that is not at rest or failed the repeat test). This gate is the plan's choice: the author's sentence "If no K holds from the continuation start, stop stage S there" concerns what follows the prints, not the order of the print rows.
+
+**Reads and mechanics.** As stage S: § 3 (b) to (h) every 10 iterations and at every stop, the narrow slip signal of record and the wide one printed, `run_cont` unchanged, the end word of § I. The repeat test runs on every end that is AT REST and reads B = 1.
+
+**The word of a print row**, by the first test that holds:
+
+| Test | Condition | Word |
+| --- | --- | --- |
+| 1 | cut before its end | CUT |
+| 2 | not run by the rule above | NOT RUN, START NOT HELD |
+| 3 | tests 2 and 3 of § 5 (as amended by A2), on the row's own history from its start | B NOT READ AT END, or the LOST word, unchanged |
+| 4 | B = 1 at the end, AT REST, no narrow slip signal and no top-gap closure at the end, the repeat test passed | HOLDS |
+| 5 | any other case | no label; printed: the end word, $\varepsilon$, $G$, the repeat test's clauses, the last B read |
+
+**HOLDS AT K** if both grids read HOLDS; otherwise no label, the two row words printed. A print word gives no word to § 5's table; the record of stage S stands (K = 1000 no label, H96 HELD under amendment 2). HOLDS says that a lattice state with B = 1 is at rest by § I and returns under the repeat test, from this start, with closing cores below the gate; it is not METASTABLE AT K and not a branch of the model.
+
+**What print (a) reads at plan time.** Both stored ends are AT REST under § I (above), read B = 1 with no plaquette at any read of stage S: their word is HOLDS if the repeat test passes and no label if it fails, and that test did not run at plan time. A K = 1000 that reads HOLDS AT K counts for ruling 3 of the author, whose "prints of question 1" include print (a).
+
+### III. Which path rows run
+
+The author's ruling 3: "Run the path rows only where the prints of question 1 show a held state at both $N = 96$ and $144$, with the budget printed. If no $K$ holds from the continuation start, stop stage S there; that is itself a result, and M5.66 (with the sextic) becomes the next stage." **Print path rows run at every K reading HOLDS AT K, two rows per K ($N$ = 96 and 144), queued from the lowest such K upward**, image 0 the end of that K's print row on that grid (for K = 1000 the stored end that print (a) read). This is the ruling as written. The cap of two print rows of § 6 is lifted: part b of OW64-2 needs path rows at two K, and the reads of stage S do not let the design table rule it out in advance (§ IV). The go of the path stage fixes its wall cap, and the cut order removes the rows of the highest K first, so the lowest K that holds is read first. **If no K reads HOLDS AT K, no path row runs and the task ends at its static stage;** M5.66 is the next stage by the author's words. Reported rows: none, unchanged. The path stage needs its own go, and P1 to P5, C9 and history (3) of A2 run before its rows (D1).
+
+**One repair of § 6 (c).** The perturbation that starts method 2 is $10^{-5}$ per interior component of each interior image, not $10^{-3}$. Plan time: $10^{-4}$ added 1.64 and 1.77 to an image at K = 1000; the energy goes as the square of the amplitude, so $10^{-3}$ would put about 170 in every image before the lowering starts, while $10^{-5}$ puts 0.016 and 0.018, still far above rounding.
+
+### IV. The author's prediction OW64-2, and OW64-1 withdrawn
+
+The author, 2026-12-03, "one registered prediction (conditional, from 5.2's scaling without the sextic): at the first closure the top-gap $K$ term carries the barrier, not the gradient terms; and the closing core radius scales as $K^{-1/4}$ (ratio $0.84$ from $K = 500$ to $1000$). Since your cores are already below one spacing, read the ratio only where the core is at least one spacing; otherwise record it as lattice-limited." Both parts are read on path rows only.
+
+**Part a, the budget.** On image $k$ of the final path of each method, $\Delta_t(k) = E_t(k) - E_t(0)$ for the five terms of equation (1) as the code returns them ($U_2$, $U_4$, $W_{12}$, $W_{23}$, $W_{\mathrm{pin}}$), summing to $E(k) - E_0$; read at $k_u$ (the read that gets the word) and at the highest image (printed). Two readings of "carries": (i) $\Delta_{W_{12}} \gt \Delta_{U_2} + \Delta_{U_4}$; (ii) $\Delta_{W_{12}} \gt \max(\Delta_{U_2}, \Delta_{U_4})$. One word per method and path row:
+
+| Test | Condition | Word |
+| --- | --- | --- |
+| 1 | no path row, or the method CUT | NOT SCORED, NOT RUN |
+| 2 | the method's path word (§ 6 (f), narrow) is not GAP CLOSURE, PRINT or UNRESOLVED CLOSURE, PRINT | NOT SCORED |
+| 3 | $E(k_u) - E_0 \lt 0.2$ (ten times the energy the amended perturbation of § III puts in an image) | NOT SCORED, BARRIER BELOW FLOOR |
+| 4 | the five changes do not sum to $E(k_u) - E_0$ within $10^{-10}$ of it | no label, SCRIPT FAULT |
+| 5 | (i) and (ii) | MET |
+| 6 | neither | NOT MET |
+| 7 | one of them | no label, READINGS DISAGREE |
+
+**What the read can return on this action (plan time).** (1) A relaxed straight line core (equation (5)): under $r \to \lambda r$ the quartic term scales as $\lambda^{-2}$, the K and pin terms as $\lambda^2$, and the quadratic term is invariant except at the outer radius, where $g^2 / 2r^2$ gives $-\pi c_2 g(R)^2$; stationarity at $\lambda = 1$ gives, per unit length,
+
+```math
+E_W - E_4 = \frac{\pi}{2} c_2 s_{12}^2 = 0.56549 \qquad (8)
+```
+
+($E_W$ the K and pin terms). The one-dimensional solve read 0.56550 to 0.56611 at K = 300, 500, 1000, outer radius 1.5 and 3, 3000 and 6000 cells, with $r_{1/2}$ = 0.0923, 0.0812, 0.0682 as fact 8; at K = 1000, radius 3: $E_2$ = 4.62, $E_4$ = 25.01, $E_W$ = 25.57. Identity (8) gives $E_W \gt E_4$ and the solve gives $E_W \gt E_2$ (14.1 to 25.6 against 3.5 to 4.6), so (ii) holds on a resolved line, and (i) fails wherever $E_2 \gt \pi c_2 s_{12}^2 / 2$ (3.49 to 4.62 here): a resolved line reads READINGS DISAGREE, fixed in advance. (2) A point closure in a frame that barely turns, a cone of radius $a$ at held $\lambda_2$, $\lambda_3$: in the continuum $\Delta_{W_{12}} / \Delta_{U_2} \approx 0.64 \ K a^2$, which vanishes with $a$ (a point closure at fixed frame costs nothing in the continuum). Through the task's code, on edits of the stored ends about 4.6 from their centre along $x$, $\Delta_{W_{12}}$ over $\Delta_{U_2} + \Delta_{U_4}$ at $a = h$: 6.6 (K = 1000, $N$ = 96), 2.9 (1000, 144), 0.86 (the end of S1000-144 evaluated at K = 300), with $\Delta_{U_4}$ below 0.04; along $y$ and $z$ the audit of this amendment read 3.0 to 4.2, 1.3 to 1.8 and 0.39 to 0.54, with $\Delta_{U_4}$ up to 0.39. MET at K = 1000 and NOT MET at K = 300, $N$ = 144 in every direction (there reading (ii) fails by 2 percent along $x$). (3) The same edit at the least gap inside the texture's core, where the frame turns (not relaxed): at $a = h$ the quartic change dominates (4.1 to 5.9 against $\Delta_{W_{12}}$ = 0.59 to 2.0) and the word is NOT MET; at $a = 3h$, $N$ = 96, $\Delta_{W_{12}}$ dominates (54.6 against 3.9). **So either word can be returned, but which one is set by the closing core's size against the spacing and by whether it is a point or a line, and on the print rows the design radii are below the gate (§ 4).** The word is reported with the closure's geometry at $k_u$ (§ 6 (e)) and $\rho_t$, and it is not counted as evidence for or against capstone 5.2. A first closure is read at its onset, not on a relaxed core (S300-144: $\rho_t$ of 1.70, 1.48, 1.15, 1.38 spacings at four successive reads), so case (1) applies only once the core has closed.
+
+**Part b, the core radius.** The read is $\rho_t$ at $k_u$ (§ 3 (g)) in spacings, on the final path of each method; beside it, $\rho_t$ at the image of least $h_{\min}$ within the closure interval before the exit. "At least one spacing" is read as $\rho_t \ge 1.0 h$, a radius (the plan's reading: "your cores are already below one spacing" holds for the design half-gap radii, 0.54 to 0.97 spacings at K = 500 and 1000, and not for diameters); by C8 a read of $1.0 h$ needs a true half-gap radius of about 1.01 to 1.12 spacings on a line or a ring, and about 1.23 on a point core. One word per method, grid and pair of K with path rows (the author's pair is 500 and 1000; any other pair is read against $(K_1 / K_2)^{1/4}$ and printed), by the first test that holds: NOT SCORED, NOT RUN (no path row); NOT SCORED, ONE K (path rows at one K only); NOT SCORED (the path word of either row is not GAP CLOSURE, PRINT or UNRESOLVED CLOSURE, PRINT); LATTICE-LIMITED (either read is below $1.0 h$); NOT RESOLVED, POINT CORE (either closed set at $k_u$ is a point by § 6 (e), which C8 reads lower and by its frame); then by the band of C8 for lines and rings, which puts the true radius between the read minus $0.05 h$ and the read plus $0.25 h$: with $[\rho^-, \rho^+]$ that interval in lattice units at each K, the ratio lies in $[\rho^-_{K_2} / \rho^+_{K_1}, \ \rho^+_{K_2} / \rho^-_{K_1}]$ for $K_2 \gt K_1$; MET if that band holds the predicted ratio and not 1, NOT MET if it does not hold the predicted ratio, NOT RESOLVED if it holds both the predicted ratio and 1 (no scaling). Every path row prints its read, with LATTICE-LIMITED where it is below $1.0 h$. **What can be said in advance:** by the design table of § 4 a half-gap radius of one spacing or more is reached only at K = 300, $N$ = 144 (1.10); K = 500 reads 0.64 and 0.97, K = 1000 0.54 and 0.81. But the reads of stage S ran above their design values at the onset of a closure (1.70 against 1.10 on S300-144), so the design table does not decide the word. A band of $0.3 h$ on reads near one spacing is wide against the 16 percent that separate 0.84 from 1: NOT RESOLVED is the likely word wherever both reads pass $1.0 h$, and the plan says so before the run. **Not blind:** 0.84 is $2^{-1/4}$ = 0.8409, and fact 8 gives 0.0682 over 0.0812 = 0.840 (0.8401 in the solve above; from K = 300 to 500, 0.880 against $(3/5)^{1/4}$ = 0.880).
+
+**OW64-1 is withdrawn** by its author ("I withdraw it; "not scored, not run" is the right record"). Of A3 of amendment 1 there remain the prints: $E_{\mathrm{pin}}$ at $k_u$, both ratios and the reference ratios, the trace sector, and the budget rows of § 6 (e), printed on every path row with no word; C9 stays, guarding those prints. XE9 is withdrawn (it scored OW64-1 only). **§ 8 becomes:** OW64-1 withdrawn (2026-12-03); OW64-2 registered by the author on 2026-12-03, after the record of stage S and before any print or path row, conditional by the author's word; its words are reported as above and not counted as evidence; nothing else is scored.
+
+**Open to the author, with the results post.** (1) Whether either reading of "carries" is theirs. Default: MET needs both, and both are printed. (2) Whether path rows at more than one K are wanted for part b at their cost, given the band above. Default: every K that holds, the lowest first, as ruling 3 reads.
+
+### V. Size, parallel shape, memory and cut order
+
+In the units of § 12 (node-evaluations of equation (1) with its gradient): a PB row at its cap is of the class of the stage S rows at K = 1000 (3446 and 3803 iterations there), $1.1 \times 10^{10}$ at $N$ = 96 and $5.4 \times 10^{10}$ at 144, so the four at their caps $1.3 \times 10^{11}$; a repeat test (no reads) at most $2000 N^3$, $1.8 \times 10^{9}$ and $6.0 \times 10^{9}$, six at most; the rest measure one evaluation. Stage S2 at its caps: about $1.5 \times 10^{11}$, about 0.6 of stage S. **Parallel shape:** one single-threaded process per row; C10 first; then PA1000-96, PA1000-144, PB500-96 and PB500-144 at once (4 of the 12 slots); each PB300 row starts when its PB500 row has its word. **Memory:** § 12's rule, at most $2 \times 10.0 + 2 \times 3.0$ = 26 GB while reads run. **Cut order:** the wall cap is fixed at the go; a running row is cut with its state saved, a waiting row reads CUT, not run; the cap removes PB300-144, then PB300-96, then the PB500 rows, then print (a); a word that needed a cut row reads no label (cap). Nothing between the rows needs a human decision.
+
+**Which functions change.** `m5_64_static.py` gains `rest_measure` (equation (7), one eigen-solve per node), `control_C10`, and `do_print` for the six rows (it reuses `Row`, `Row.perturbed`, `run_cont`, `repeat_test` unchanged); `m5_64_reads.py` gains `print_word` (`static_word` with test 4 replaced); `m5_64_report.py` gains `print_words` (HOLDS AT K, the K of the path rows). The path script reads the budget and OW64-2. `read_state`, `static_word`, `run_cont`, `do_row` and the stage S words do not change.
+
+### VI. Which sentences this amendment replaces
+
+| Section | Old Rule | New Rule |
+| --- | --- | --- |
+| § 5, end rule | CONVERGED, SETTLED, LOOSE, ABNORMAL by $G$ against $10^{-5}$ and $10^{-3}$ | on print rows: AT REST or NOT AT REST by the rest measure (§ I); stage S rows unchanged |
+| § 5, test 4 | HELD | on print rows: HOLDS (§ II) |
+| § 5, the branch word | METASTABLE AT K | on print rows: HOLDS AT K (§ II); the words of stage S stand |
+| § 5, "If no K reads METASTABLE ... stage P runs no row" | no path row without a METASTABLE K | the words of stage S stand; whether a path row runs follows the print words (§ III) |
+| § 6, "Which rows", print rows | at most two: the HELD rows at 96 and 144 of the lowest METASTABLE K | the rows at 96 and 144 of every K reading HOLDS AT K, the lowest first; none: the task ends at its static stage (§ III) |
+| § 6 (a), image 0 | the end of S-K-N | the end of that K's print row on that grid |
+| § 6 (c), the perturbation | $10^{-3}$ per component | $10^{-5}$ (§ III) |
+| § 6 (e), "OW64-1" | the word of OW64-1 | prints only; plus the two parts of OW64-2 (§ IV) |
+| § 7 | C1 to C9, P1 to P5 | plus C10, before any print row |
+| § 8 | OW64-1 registered | OW64-1 withdrawn; OW64-2 registered, not counted as evidence (§ IV) |
+| § 9 | XE1 to XE9 | XE9 withdrawn |
+| § 11, blindspot, "Artifact read as result" | the families listed | plus OW64-2 part a, a word set by the lattice cutoff (§ IV) |
+| § 12, queue and cut order | stage S, then stage P | stage S2 (§ V); stage P on its own go |
+| A3, word table of OW64-1 | the words of OW64-1 | no word; the prints stay |
+
+### VII. What was known, deviations, not computed
+
+**Known when this was written:** all of stage S (above), the author's answer of 2026-12-03, and the plan-time probes of § I and § IV. **Not known:** any repeat test on the K = 1000 ends, and any descent at K = 500 or 300 from them. **Deviations:** none at the plan. **Not computed:** capstone 5.3, named by the author and not read; the differences of the frozen-spectrum energies from the author's lattice values (the author: "I would not trace it now"); the Newton decrement beyond its diagonal estimate (the soft modes it misses are left to the repeat test); the protected barrier of M5.66; any number in physical units.
