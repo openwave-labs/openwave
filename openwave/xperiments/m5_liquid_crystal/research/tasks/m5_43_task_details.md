@@ -2,6 +2,8 @@
 
 > Opened 2026-11-17 from the author's reply to the results of [M5.41](m5_41_task_details.md) on discussion #186 ([discussioncomment-19669234](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-19669234)). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
+**On hold since 2026-11-28 by the user's ruling**, behind [M5.62](m5_62_task_details.md) in the backlog: it is in neither order the author gave on 2026-11-27 and 2026-11-28, and that task lists it to the author as held.
+
 ## TASK PLANNING (2026-11-17; opened, not staged: the plan is written and audited before any go)
 
 **Scope.** The run the author asked for after M5.41, on the same Card C background and with the same instruments.

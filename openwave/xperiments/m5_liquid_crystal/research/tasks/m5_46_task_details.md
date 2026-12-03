@@ -17,7 +17,7 @@
 The action is that of [M5.42](m5_42_task_details.md) as coded in [`m5_42_eq42.py`](../scripts/m5_42_eq42.py), at J = 0:
 
 $$
-U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \operatorname{tr} M^k - c_k \big)^2 \Big]
+U = h^3 \sum_n \Big[ L_1 \sum_i \lVert \partial_i M \rVert^2 + \kappa \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^2 + v \sum_{k=1}^{3} \big( \mathrm{tr} \ M^k - c_k \big)^2 \Big]
 $$
 
 with κ = v = 1, δ = 0.05, L₁ = 0.03, c_k = 1 + δ^k, the mirror-averaged stencil. The relaxed state of [M5.45](m5_45_task_details.md) at these values carries the half turn of its long axis on one closed loop ([M5.44](m5_44_task_details.md)); a plane through the loop's axis meets it in two +½ points, the two lines of the cell's clause. The pull is a dilation of the relaxed field about the loop's center, M′(x) = M(x/s), with s set so that the two points sit a chosen distance apart. The descent that follows runs with `free_faces=True`: every node is a variable and none is held.
@@ -46,7 +46,7 @@ The optimizer is L-BFGS-B as in M5.45, except G10a. A free chain stops at exit (
 **The charge.** A single-purpose module, `m5_46_degree.py`. On a closed cube surface (half-widths 2 up to one cell inside the faces) each plaquette is cut into two triangles, and the eigenvector n of the largest eigenvalue is lifted to a vector by a spanning-tree sign choice, each surface by itself. A triangle whose three sign products multiply to −1 is pierced. A surface with no pierced triangle, and with the gap between the two largest eigenvalues above 0.2 at every node, is liftable, and its degree is
 
 $$
-q(S) = \frac{1}{4\pi} \sum_{t \in S} \Omega_t , \qquad \Omega_t = 2 \operatorname{atan2} \big( n_a \cdot (n_b \times n_c) , \quad 1 + n_a \cdot n_b + n_b \cdot n_c + n_c \cdot n_a \big)
+q(S) = \frac{1}{4\pi} \sum_{t \in S} \Omega_t , \qquad \Omega_t = 2 \mathrm{atan2} \big( n_a \cdot (n_b \times n_c) , \quad 1 + n_a \cdot n_b + n_b \cdot n_c + n_c \cdot n_a \big)
 $$
 
 The sign of a lift is a convention, so the read is the absolute value of q on each surface. That q is a whole number holds on any surface with no antipodal edge and is no evidence; which whole number is the read. A pierced surface gets no charge: its count of piercings is reported.

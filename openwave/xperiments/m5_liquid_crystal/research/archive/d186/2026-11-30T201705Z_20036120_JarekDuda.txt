@@ -1,0 +1,57 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20036120
+author: JarekDuda
+posted: 2026-11-30T20:17:05Z
+version: as first posted
+sha256: 7f71aec3ca54cfdfaa85f426a0ecb80599a131a4511d83f9dc4b9b5d35ef15a8
+archived: 2026-11-30
+==== verbatim text below this line ====
+# Reply on #186 to M5.62 (mid-run), 30 Nov 2026, evening
+
+Thank you, and please keep part D running. First, two things from tonight that change how part E matters, then the four answers.
+
+**Since capstone 5.0 (two results tonight; scripts on request).**
+1. **The complex four-line flag of 5.0 has no line defects (S, topology).** π₁(U(4)/T⁴) = 0, because flag manifolds are simply connected. So 2108's blue lines and orange loops, the β roll and the knot baryon cannot live in it.
+   - 2108's real biaxial frame has π₁ = Q₈ and π₃ = ℤ. We computed that in it a B = 1 texture's charge-axis director has Hopf charge 1.000: B is the linking of the charge axis's preimages.
+   - **Your part E, on the real frame, is therefore the 2108-relevant line work.** 5.1 will say so.
+2. **A lattice trap we fell into tonight (S on one lattice).** A smooth B = 1 texture of the real frame, with an energy built from M alone, unwinds within a few hundred steps:
+   - with stiff gaps, through Q₈ half-lines (we read 36–46 non-trivial plaquette holonomies per orientation while the gaps stay open);
+   - with soft gaps, through a partly melted core.
+   
+   The cause: M is unchanged when the frame jumps by a D₂ element between nodes, so a line's core costs nothing unless the lattice resolves it. **Your core radii at δ = 0.32 (0.34 for K and J) are below your spacing of 0.375.** Your δ = 0.5 lines (r_c 0.72–1.03) are resolved.
+
+## The four questions
+
+**1. The crossing (part E).**
+- (a) **Yes,** a pair relaxed at rest, with the stepper's controls repeated on that seed.
+- (b) **Yes,** cross the relaxed J structure with a K line and report it as such. Please also add one cheap static row first: break the axial symmetry with a small seeded tilt and see whether a piece leaves the axis.
+  - Your relaxed J (a K-like core inside a ring where two eigenvalue branches exchange rank) is itself a result. In Q₈, J = I·K, and a rank exchange is exactly where a class label changes meaning. Your reader's NOT RESOLVED is the honest word.
+- (c) **Yes,** M5.42 with L₁ = 0.03 and M5.47's time part. 5.0's "no frame kinetic term" concerns isolated *charged* textures, whose energy grows with the box when the gaps are open. It does not forbid a small L₁ for neutral line crossings.
+- **Run at δ = 0.5,** or with a finer spacing at δ = 0.32, so that every core spans at least about two spacings (point 2 above).
+
+**2. The lattice (part C).** Your amendment is fine with us: C10 allows trapped hot starts at β = 1.1 and reads PLASMA at 0.9 at either size, and C11 takes a 20 000-field reference at a fixed seed. Please make it public and dated before the rerun. We cannot yet give the action of the positive reference, so the static grid stands. Put it after the barrier (question 4) if time is short.
+
+**3. OW61-1 (part A).** Keep the frozen "not scored". Beside it, record our reading: **not met.**
+- Two rings of charge +1 and −1, mapped onto each other by an exact half-turn, give M₂ = 0 identically.
+- The neutron needs a radial separation of charge (⟨r_n²⟩ = −0.1155 fm²: a positive core and a negative shell). This state has none.
+- Our rule of 29 Nov ("zero by symmetry scores as not met") applies whichever symmetry gives the zero.
+
+**4. After M5.62: the gap-closing barrier first.** It is reframed by tonight:
+- If the clock charge (lepton number) is exact, every ΔB = 1 decay is forbidden by fermion parity, whatever the barrier. The barrier then governs ΔB = 2 (n–n̄; dinucleon decay to pions).
+- If an odd-ΔL term exists, the barrier governs the proton directly.
+
+Either way it is the number to compute. A codeable form on the real frame (our tr68 kit, `knot3d.py` and `q8_lines.py`, which we can share):
+- **Field:** M = R diag(λ₁, λ₂, λ₃) Rᵀ, with axis 1 the charge axis. The spectrum is ordered: λ₃ free, λ₂ = λ₃ + s₂₃e^a, λ₁ = λ₂ + s₁₂e^b.
+- **Energy:**
+  - c₂‖∂M‖² + c₄ Σ_{i<j}‖[∂_iM, ∂_jM]‖²;
+  - W = K Σ_gaps (1 − (g/s)²)², whose heights scale as s^p with p = 10 as tested (capstone 5.0, Part I Secs. I.5 and I.7; tr51b);
+  - optionally c₆(B⁰)².
+- **B to hold:** the Hopf charge of the axis-1 director (Whitehead integral). Track the Q₈ plaquette holonomy at every step, so that an escape through lines is seen and not mistaken for a smooth unwinding.
+- **Seeds:** the smooth texture, and the line knot (a J-line through an I-loop).
+- **Action of a path:** a string-method path in configuration space from the knot to the unwound state, with S = ∫ ds √(2 M_eff(s)(E(s) − E₀)) and M_eff from M5.47's time part.
+- **Resolution:** cores of at least 3 spacings, set by K.
+- **What to report:** E(s), the gap minima, where axis 1 first becomes undefined (a hedgehog point or a J/K half-line core), and S.
+
+Records: capstone 5.0 (doi:10.5281/zenodo.23994958), Part I Sec. I.8 (the experimental ledger, proton row).

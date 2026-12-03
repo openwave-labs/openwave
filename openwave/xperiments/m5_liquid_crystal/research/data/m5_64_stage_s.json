@@ -1,0 +1,1714 @@
+{
+ "task": "M5.64 stage S",
+ "controls": {
+  "R1": {
+   "tries": 1,
+   "met": true,
+   "E": 1457.6741740472073,
+   "rms": 2.6088888937651595
+  },
+  "R2": {
+   "tries": 1,
+   "met": true,
+   "floor": 909.5827416043952
+  },
+  "R3": {
+   "tries": 1,
+   "met": true,
+   "rel_percent": [
+    1.099979333776302,
+    0.6790456829609104,
+    0.4144003140924779,
+    0.18908583709738025
+   ],
+   "E_ball": 1548.3414916671622
+  },
+  "C1": {
+   "tries": 1,
+   "met": true
+  },
+  "C1b": {
+   "tries": 1,
+   "met": true
+  },
+  "C2": {
+   "tries": 1,
+   "met": true
+  },
+  "C3": {
+   "tries": 1,
+   "met": true
+  },
+  "C4": {
+   "tries": 1,
+   "met": true
+  },
+  "C5": {
+   "tries": 2,
+   "met": true
+  },
+  "C7": {
+   "tries": 2,
+   "met": true
+  },
+  "C7b": {
+   "tries": 1,
+   "met": true
+  },
+  "C7c": {
+   "tries": 2,
+   "met": true
+  },
+  "C8": {
+   "tries": 2,
+   "met": true
+  },
+  "C9": {
+   "tries": 1,
+   "met": true
+  },
+  "not_run_under_this_go": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "history (3) of A2"
+  ]
+ },
+ "C6": {
+  "first_try_H48": {
+   "met": false
+  },
+  "source_row": "H72",
+  "tries": 1,
+  "met": true,
+  "last": {
+   "finished": true,
+   "met": true,
+   "row": "H72",
+   "end_word_of_row": "ABNORMAL",
+   "end_of_row": {
+    "passed": true,
+    "checks": {
+     "energy": true,
+     "B": true,
+     "h_min": true,
+     "centroid": true,
+     "kinds": true
+    },
+    "dE_rel": 1.523765868060671e-13,
+    "E1": 1489.1981297700945,
+    "E2": 1489.1981297703214,
+    "B1": 1,
+    "B2": 1,
+    "dh_min": 0.0,
+    "d_centroid": 2.527438421509967e-06,
+    "d_centroid_spacings": 1.4954010660600657e-05,
+    "new_kinds": [],
+    "exempt_I": [
+     0,
+     0
+    ],
+    "second_end": "ABNORMAL",
+    "second_iteration": 156,
+    "first_read": {
+     "iteration": 0,
+     "kind": "first end",
+     "B": 1,
+     "hopf": 0.9979061143817827,
+     "hopf_int": 1,
+     "hopf_valid": true,
+     "degree": [
+      1,
+      1
+     ],
+     "degree_valid": true,
+     "closure": false,
+     "closure_robust": false,
+     "top_closed_nodes": 0,
+     "closure_plaquettes": 0,
+     "slip_narrow": 0,
+     "slip_wide": 0,
+     "slip_narrow_plaquettes": 0,
+     "slip_narrow_links": 0,
+     "slip_wide_plaquettes": 0,
+     "slip_wide_links": 0,
+     "exempt_I": 0,
+     "amb_e1": 0,
+     "amb_other": 0,
+     "min_margin": 0.8201908511971182,
+     "counts": {
+      "minus1": 0,
+      "I": 0,
+      "J": 0,
+      "K": 0
+     },
+     "jk_plaquettes": 0,
+     "lower_closure": false,
+     "lower_closure_robust": false,
+     "lower_closed_nodes": 0,
+     "lower_closure_plaquettes": 0,
+     "texture": {
+      "E": 1489.1981297706138,
+      "U2": 661.7629736088884,
+      "U4": 827.4351561617257,
+      "W": 0.0,
+      "centroid": [
+       -0.0001358356204205322,
+       2.921127256025824e-05,
+       2.1081981857976397e-05
+      ],
+      "r_E": 2.676782114692436,
+      "h_min": 0.599999999999999,
+      "h_min_at": [
+       -5.830985915492958,
+       0.08450704225352101,
+       5.154929577464788
+      ],
+      "g23_min": 0.39999999999999936,
+      "g23_min_at": [
+       -3.6338028169014085,
+       -2.112676056338028,
+       -2.788732394366197
+      ]
+     },
+     "floor_broken": false
+    },
+    "second_read": {
+     "iteration": 156,
+     "kind": "second end",
+     "B": 1,
+     "hopf": 0.9979061146352739,
+     "hopf_int": 1,
+     "hopf_valid": true,
+     "degree": [
+      1,
+      1
+     ],
+     "degree_valid": true,
+     "closure": false,
+     "closure_robust": false,
+     "top_closed_nodes": 0,
+     "closure_plaquettes": 0,
+     "slip_narrow": 0,
+     "slip_wide": 0,
+     "slip_narrow_plaquettes": 0,
+     "slip_narrow_links": 0,
+     "slip_wide_plaquettes": 0,
+     "slip_wide_links": 0,
+     "exempt_I": 0,
+     "amb_e1": 0,
+     "amb_other": 0,
+     "min_margin": 0.8201909334349642,
+     "counts": {
+      "minus1": 0,
+      "I": 0,
+      "J": 0,
+      "K": 0
+     },
+     "jk_plaquettes": 0,
+     "lower_closure": false,
+     "lower_closure_robust": false,
+     "lower_closed_nodes": 0,
+     "lower_closure_plaquettes": 0,
+     "texture": {
+      "E": 1489.1981297709185,
+      "U2": 661.763094467079,
+      "U4": 827.4350353038393,
+      "W": 0.0,
+      "centroid": [
+       -0.00013342726929427328,
+       2.8595695290731307e-05,
+       2.0624975892573384e-05
+      ],
+      "r_E": 2.676782492035429,
+      "h_min": 0.599999999999999,
+      "h_min_at": [
+       -4.47887323943662,
+       1.605633802816901,
+       4.816901408450704
+      ],
+      "g23_min": 0.39999999999999947,
+      "g23_min_at": [
+       -3.971830985915493,
+       2.619718309859154,
+       2.112676056338028
+      ]
+     },
+     "floor_broken": false
+    }
+   },
+   "stopped_state": {
+    "iterations": 200,
+    "repeat": {
+     "passed": false,
+     "checks": {
+      "energy": false,
+      "B": true,
+      "h_min": true,
+      "centroid": true,
+      "kinds": true
+     },
+     "dE_rel": 0.0156970591972395,
+     "E1": 1512.946947556385,
+     "E2": 1489.1981297583097,
+     "B1": 1,
+     "B2": 1,
+     "dh_min": 0.0,
+     "d_centroid": 0.0006873780475644931,
+     "d_centroid_spacings": 0.004066986781423257,
+     "new_kinds": [],
+     "exempt_I": [
+      0,
+      0
+     ],
+     "second_end": "ABNORMAL",
+     "second_iteration": 1335,
+     "first_read": {
+      "iteration": 0,
+      "kind": "first end",
+      "B": 1,
+      "hopf": 0.9976544340828247,
+      "hopf_int": 1,
+      "hopf_valid": true,
+      "degree": [
+       1,
+       1
+      ],
+      "degree_valid": true,
+      "closure": false,
+      "closure_robust": false,
+      "top_closed_nodes": 0,
+      "closure_plaquettes": 0,
+      "slip_narrow": 0,
+      "slip_wide": 0,
+      "slip_narrow_plaquettes": 0,
+      "slip_narrow_links": 0,
+      "slip_wide_plaquettes": 0,
+      "slip_wide_links": 0,
+      "exempt_I": 0,
+      "amb_e1": 0,
+      "amb_other": 0,
+      "min_margin": 0.8033211765013564,
+      "counts": {
+       "minus1": 0,
+       "I": 0,
+       "J": 0,
+       "K": 0
+      },
+      "jk_plaquettes": 0,
+      "lower_closure": false,
+      "lower_closure_robust": false,
+      "lower_closed_nodes": 0,
+      "lower_closure_plaquettes": 0,
+      "texture": {
+       "E": 1512.9469475568662,
+       "U2": 633.5979472253064,
+       "U4": 879.3490003315598,
+       "W": 0.0,
+       "centroid": [
+        -0.00042497336987895666,
+        -0.0005953154175140066,
+        4.423769444924595e-05
+       ],
+       "r_E": 2.517394062002423,
+       "h_min": 0.5999999999999989,
+       "h_min_at": [
+        -3.6338028169014085,
+        -2.9577464788732395,
+        -3.126760563380282
+       ],
+       "g23_min": 0.3999999999999994,
+       "g23_min_at": [
+        -5.661971830985916,
+        3.295774647887324,
+        -2.450704225352113
+       ]
+      },
+      "floor_broken": false
+     },
+     "second_read": {
+      "iteration": 1335,
+      "kind": "second end",
+      "B": 1,
+      "hopf": 0.9979061151883911,
+      "hopf_int": 1,
+      "hopf_valid": true,
+      "degree": [
+       1,
+       1
+      ],
+      "degree_valid": true,
+      "closure": false,
+      "closure_robust": false,
+      "top_closed_nodes": 0,
+      "closure_plaquettes": 0,
+      "slip_narrow": 0,
+      "slip_wide": 0,
+      "slip_narrow_plaquettes": 0,
+      "slip_narrow_links": 0,
+      "slip_wide_plaquettes": 0,
+      "slip_wide_links": 0,
+      "exempt_I": 0,
+      "amb_e1": 0,
+      "amb_other": 0,
+      "min_margin": 0.8201910849692544,
+      "counts": {
+       "minus1": 0,
+       "I": 0,
+       "J": 0,
+       "K": 0
+      },
+      "jk_plaquettes": 0,
+      "lower_closure": false,
+      "lower_closure_robust": false,
+      "lower_closed_nodes": 0,
+      "lower_closure_plaquettes": 0,
+      "texture": {
+       "E": 1489.1981297588366,
+       "U2": 661.7633834661771,
+       "U4": 827.4347462926597,
+       "W": 0.0,
+       "centroid": [
+        -0.000124166373382695,
+        2.2377138821375842e-05,
+        2.27985484696809e-05
+       ],
+       "r_E": 2.6767842482505575,
+       "h_min": 0.5999999999999989,
+       "h_min_at": [
+        2.112676056338028,
+        -4.647887323943662,
+        -4.47887323943662
+       ],
+       "g23_min": 0.39999999999999936,
+       "g23_min_at": [
+        -5.661971830985916,
+        4.47887323943662,
+        2.788732394366196
+       ]
+      },
+      "floor_broken": false
+     }
+    }
+   },
+   "failing_input": "none for the stopped state: a test that passes it is not met"
+  }
+ },
+ "rows": {
+  "H48": {
+   "row": "H48",
+   "kind": "hard",
+   "K": null,
+   "N": 48,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2056,
+   "gate": 4.969840068760255e-07,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.3906087862439918e-13,
+   "parts": {
+    "U2": 1.3906087862439898e-13,
+    "U4": 1.9200073992926954e-28,
+    "W12": 0.0,
+    "W23": 0.0,
+    "Wpin": 0.0
+   },
+   "B_end": 0,
+   "hopf_end": -4.124094176116011e-35,
+   "h_min_end": 0.5999999999999993,
+   "g23_min_end": 0.3999999999999996,
+   "r_E_end": 2.770380379022497,
+   "reads": 207,
+   "word": "LOST, SLIP",
+   "k_q": 30,
+   "k_u": null,
+   "k_b": 230,
+   "k_n": 30,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.9377748053990008,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 30,
+   "print_only": false,
+   "at_k_q": {
+    "slip_narrow": 75,
+    "slip_wide": 75,
+    "plaquettes": 48,
+    "links": 27,
+    "counts": {
+     "minus1": 0,
+     "I": 10,
+     "J": 22,
+     "K": 16
+    },
+    "min_margin": 0.0002200232102185229,
+    "closure": false,
+    "h_min": 0.5999999999999988,
+    "g23_min": 0.3999999999999994,
+    "B": "NOT READ"
+   },
+   "floor_broken_any": false,
+   "nonidentity_plaquettes_any": true
+  },
+  "H72": {
+   "row": "H72",
+   "kind": "hard",
+   "K": null,
+   "N": 72,
+   "end": "ABNORMAL",
+   "end_for_word": "ABNORMAL",
+   "iteration": 1235,
+   "gate": 0.002123177950338095,
+   "message": "ABNORMAL: ",
+   "restarts": 3,
+   "E": 1489.1981297700945,
+   "parts": {
+    "U2": 661.7629736088049,
+    "U4": 827.4351561612896,
+    "W12": 0.0,
+    "W23": 0.0,
+    "Wpin": 0.0
+   },
+   "B_end": 1,
+   "hopf_end": 0.9979061143817827,
+   "h_min_end": 0.599999999999999,
+   "g23_min_end": 0.39999999999999936,
+   "r_E_end": 2.676782114692436,
+   "reads": 128,
+   "word": "no label",
+   "k_q": null,
+   "k_u": null,
+   "k_b": null,
+   "k_n": null,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "no label",
+   "k_q_wide": null,
+   "print_only": true,
+   "floor_broken_any": false,
+   "nonidentity_plaquettes_any": false
+  },
+  "H96": {
+   "row": "H96",
+   "kind": "hard",
+   "K": null,
+   "N": 96,
+   "end": "SETTLED",
+   "end_for_word": "SETTLED",
+   "iteration": 1482,
+   "gate": 0.0008729783247995773,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 3,
+   "E": 1491.4035517712464,
+   "parts": {
+    "U2": 667.0689150963194,
+    "U4": 824.3346366749271,
+    "W12": 0.0,
+    "W23": 0.0,
+    "Wpin": 0.0
+   },
+   "B_end": 1,
+   "hopf_end": 0.9988782261333151,
+   "h_min_end": 0.5999999999999989,
+   "g23_min_end": 0.3999999999999993,
+   "r_E_end": 2.687407649562199,
+   "reads": 153,
+   "word": "HELD",
+   "k_q": null,
+   "k_u": null,
+   "k_b": null,
+   "k_n": null,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "HELD",
+   "k_q_wide": null,
+   "print_only": false,
+   "floor_broken_any": false,
+   "nonidentity_plaquettes_any": false,
+   "repeat_test": {
+    "passed": true,
+    "checks": {
+     "energy": true,
+     "B": true,
+     "h_min": true,
+     "centroid": true,
+     "kinds": true
+    },
+    "dE_rel": 3.42721473198412e-13,
+    "B1": 1,
+    "B2": 1,
+    "dh_min": 1.1102230246251565e-16,
+    "d_centroid_spacings": 1.0479333883761734e-05,
+    "new_kinds": [],
+    "exempt_I": [
+     0,
+     0
+    ],
+    "second_end": "ABNORMAL",
+    "second_iteration": 199
+   }
+  },
+  "S150-48": {
+   "row": "S150-48",
+   "kind": "soft",
+   "K": 150,
+   "N": 48,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 1583,
+   "gate": 1.2580528987245769e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.5125088111957397e-13,
+   "parts": {
+    "U2": 1.5095842088086314e-13,
+    "U4": 8.694930558542802e-31,
+    "W12": 1.5559523534774502e-16,
+    "W23": 1.3686493058103983e-16,
+    "Wpin": 7.278203663097748e-23
+   },
+   "B_end": 0,
+   "hopf_end": 3.777133133284394e-39,
+   "h_min_end": 0.5999999999119833,
+   "g23_min_end": 0.3999999998729955,
+   "r_E_end": 5.0669845355196665,
+   "reads": 160,
+   "word": "LOST, SLIP",
+   "k_q": 20,
+   "k_u": 30,
+   "k_b": 180,
+   "k_n": 30,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.948258528659643,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 20,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.43401699437494745,
+    "closure_point": [
+     -0.12765957446808596,
+     0.3829787234042552,
+     0.6382978723404253
+    ],
+    "closure_point_h": 0.2895403057370316,
+    "closed_set": {
+     "count": 4,
+     "centroid": [
+      -0.06382978723404431,
+      -0.2553191489361719,
+      0.25531914893616836
+     ],
+     "extent": 0.8099092047095436
+    },
+    "loop_radius": 0.5988006696521794,
+    "line_length": 1.0212765957446805,
+    "top_closed_nodes": 0,
+    "closure_plaquettes": 4,
+    "closure_robust": true,
+    "slip_narrow": 155,
+    "slip_wide": 155,
+    "counts": {
+     "minus1": 0,
+     "I": 80,
+     "J": 0,
+     "K": 40
+    },
+    "r_E": 1.666878971782342,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 6,
+    "slip_wide": 6,
+    "plaquettes": 0,
+    "links": 6,
+    "counts": {
+     "minus1": 0,
+     "I": 0,
+     "J": 0,
+     "K": 0
+    },
+    "min_margin": 0.08113456221677429,
+    "closure": false,
+    "h_min": 0.33372222647094857,
+    "g23_min": 0.3093180871375265,
+    "B": 1
+   }
+  },
+  "S150-72": {
+   "row": "S150-72",
+   "kind": "soft",
+   "K": 150,
+   "N": 72,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 1680,
+   "gate": 6.554186846650031e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 9.217156139539231e-14,
+   "parts": {
+    "U2": 8.871301055165945e-14,
+    "U4": 1.641407119612646e-30,
+    "W12": 6.315242769342358e-16,
+    "W23": 2.827026542516075e-15,
+    "Wpin": 2.4282554105895987e-23
+   },
+   "B_end": 0,
+   "hopf_end": -1.8464465878093646e-38,
+   "h_min_end": 0.599999999543278,
+   "g23_min_end": 0.39999999944354314,
+   "r_E_end": 5.536924767578303,
+   "reads": 170,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 50,
+   "k_u": 50,
+   "k_b": 350,
+   "k_n": 50,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 50,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 1.0476039399558574,
+    "closure_point": [
+     -0.08450704225352101,
+     -0.42253521126760596,
+     0.25352112676056304
+    ],
+    "closure_point_h": 0.02971447957253437,
+    "closed_set": {
+     "count": 68,
+     "centroid": [
+      0.0024855012427438,
+      0.03728251864125248,
+      -0.009942004971009317
+     ],
+     "extent": 0.6518745294892228
+    },
+    "loop_radius": 0.5149155036690951,
+    "line_length": 6.468327645826933,
+    "top_closed_nodes": 10,
+    "closure_plaquettes": 58,
+    "closure_robust": true,
+    "slip_narrow": 18,
+    "slip_wide": 34,
+    "counts": {
+     "minus1": 0,
+     "I": 56,
+     "J": 4,
+     "K": 54
+    },
+    "r_E": 1.6242168166762732,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 18,
+    "slip_wide": 34,
+    "plaquettes": 12,
+    "links": 6,
+    "counts": {
+     "minus1": 0,
+     "I": 56,
+     "J": 4,
+     "K": 54
+    },
+    "min_margin": 0.0013888371296510993,
+    "closure": true,
+    "h_min": 0.02971447957253437,
+    "g23_min": 0.0893192538087347,
+    "B": "NOT READ"
+   }
+  },
+  "S150-96": {
+   "row": "S150-96",
+   "kind": "soft",
+   "K": 150,
+   "N": 96,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 1457,
+   "gate": 3.407542588332573e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 2.0762849095260978e-13,
+   "parts": {
+    "U2": 2.0259834357625324e-13,
+    "U4": 4.295485490764544e-30,
+    "W12": 9.14336933553118e-16,
+    "W23": 4.115792972225925e-15,
+    "Wpin": 1.7470577513625772e-20
+   },
+   "B_end": 0,
+   "hopf_end": -1.067555662755983e-37,
+   "h_min_end": 0.5999999997728189,
+   "g23_min_end": 0.3999999996821259,
+   "r_E_end": 5.339615641562398,
+   "reads": 147,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 60,
+   "k_u": 60,
+   "k_b": 250,
+   "k_n": 60,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 60,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.9057764064044153,
+    "closure_point": [
+     0.3157894736842106,
+     0.0631578947368423,
+     0.3157894736842106
+    ],
+    "closure_point_h": 0.04452726230473003,
+    "closed_set": {
+     "count": 61,
+     "centroid": [
+      -0.001035375323537669,
+      0.0031061259706814982,
+      -0.003106125970647238
+     ],
+     "extent": 0.5710787151488526
+    },
+    "loop_radius": 0.41831353949200645,
+    "line_length": 5.0059672424756645,
+    "top_closed_nodes": 5,
+    "closure_plaquettes": 56,
+    "closure_robust": true,
+    "slip_narrow": 8,
+    "slip_wide": 46,
+    "counts": {
+     "minus1": 0,
+     "I": 72,
+     "J": 0,
+     "K": 56
+    },
+    "r_E": 1.6534424810697947,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 8,
+    "slip_wide": 46,
+    "plaquettes": 0,
+    "links": 8,
+    "counts": {
+     "minus1": 0,
+     "I": 72,
+     "J": 0,
+     "K": 56
+    },
+    "min_margin": 0.03287669128882775,
+    "closure": true,
+    "h_min": 0.04452726230473003,
+    "g23_min": 0.04015221773357963,
+    "B": "NOT READ"
+   }
+  },
+  "S300-48": {
+   "row": "S300-48",
+   "kind": "soft",
+   "K": 300,
+   "N": 48,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2008,
+   "gate": 2.24814712686589e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.8424905067424651e-13,
+   "parts": {
+    "U2": 1.8405668532426627e-13,
+    "U4": 4.1743398238455975e-30,
+    "W12": 6.232442439040681e-17,
+    "W23": 1.3004090675067195e-16,
+    "Wpin": 1.8839160425305678e-23
+   },
+   "B_end": 0,
+   "hopf_end": 1.840143565637755e-37,
+   "h_min_end": 0.5999999999160557,
+   "g23_min_end": 0.39999999990030816,
+   "r_E_end": 5.369124232016234,
+   "reads": 202,
+   "word": "LOST, SLIP",
+   "k_q": 40,
+   "k_u": null,
+   "k_b": 290,
+   "k_n": 40,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.895328311718015,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 40,
+   "print_only": false,
+   "at_k_q": {
+    "slip_narrow": 138,
+    "slip_wide": 138,
+    "plaquettes": 109,
+    "links": 29,
+    "counts": {
+     "minus1": 0,
+     "I": 63,
+     "J": 9,
+     "K": 37
+    },
+    "min_margin": 0.015812166764201496,
+    "closure": false,
+    "h_min": 0.4345593968987278,
+    "g23_min": 0.3340686374613858,
+    "B": "NOT READ"
+   }
+  },
+  "S300-72": {
+   "row": "S300-72",
+   "kind": "soft",
+   "K": 300,
+   "N": 72,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2187,
+   "gate": 3.36303685325357e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.3809036595245336e-13,
+   "parts": {
+    "U2": 1.3783857028504908e-13,
+    "U4": 2.8155119017866294e-30,
+    "W12": 1.3527846270833827e-16,
+    "W23": 1.1651719162213158e-16,
+    "Wpin": 1.3073808373276694e-23
+   },
+   "B_end": 0,
+   "hopf_end": 4.539367767830212e-38,
+   "h_min_end": 0.5999999998162636,
+   "g23_min_end": 0.39999999983784085,
+   "r_E_end": 5.525349751321436,
+   "reads": 220,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 70,
+   "k_u": 70,
+   "k_b": 460,
+   "k_n": 70,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 70,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.625,
+    "closure_point": [
+     0.08450704225352101,
+     0.25352112676056304,
+     -0.25352112676056393
+    ],
+    "closure_point_h": 0.015114363739725523,
+    "closed_set": {
+     "count": 44,
+     "centroid": [
+      -7.266914343001024e-15,
+      -7.30728608935103e-15,
+      -7.30728608935103e-15
+     ],
+     "extent": 0.48545599829898856
+    },
+    "loop_radius": 0.4197533877337352,
+    "line_length": 4.678327809469251,
+    "top_closed_nodes": 4,
+    "closure_plaquettes": 40,
+    "closure_robust": true,
+    "slip_narrow": 12,
+    "slip_wide": 16,
+    "counts": {
+     "minus1": 0,
+     "I": 16,
+     "J": 0,
+     "K": 40
+    },
+    "r_E": 1.58264577712574,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 12,
+    "slip_wide": 16,
+    "plaquettes": 8,
+    "links": 4,
+    "counts": {
+     "minus1": 0,
+     "I": 16,
+     "J": 0,
+     "K": 40
+    },
+    "min_margin": 0.06296585483014971,
+    "closure": true,
+    "h_min": 0.015114363739725523,
+    "g23_min": 0.1321374512019302,
+    "B": "NOT READ"
+   }
+  },
+  "S300-96": {
+   "row": "S300-96",
+   "kind": "soft",
+   "K": 300,
+   "N": 96,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2368,
+   "gate": 1.4824047646315206e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 6.122141966885183e-14,
+   "parts": {
+    "U2": 6.110227743628561e-14,
+    "U4": 8.051185201370945e-31,
+    "W12": 7.730144464211601e-17,
+    "W23": 4.184000502496183e-17,
+    "Wpin": 7.828991455808653e-22
+   },
+   "B_end": 0,
+   "hopf_end": 3.9236637412242043e-39,
+   "h_min_end": 0.5999999999573078,
+   "g23_min_end": 0.39999999992852775,
+   "r_E_end": 5.358285083411056,
+   "reads": 238,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 80,
+   "k_u": 80,
+   "k_b": 380,
+   "k_n": 80,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 80,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.8104143466934852,
+    "closure_point": [
+     0.3157894736842106,
+     -0.0631578947368423,
+     -0.3157894736842106
+    ],
+    "closure_point_h": 0.0902647144719424,
+    "closed_set": {
+     "count": 33,
+     "centroid": [
+      -0.003827751196153609,
+      -0.01913875598084265,
+      -0.00574162679423974
+     ],
+     "extent": 0.37323027768688743
+    },
+    "loop_radius": 0.27486701636707056,
+    "line_length": 2.924729968443788,
+    "top_closed_nodes": 0,
+    "closure_plaquettes": 33,
+    "closure_robust": true,
+    "slip_narrow": 25,
+    "slip_wide": 25,
+    "counts": {
+     "minus1": 0,
+     "I": 7,
+     "J": 23,
+     "K": 17
+    },
+    "r_E": 1.6081458572465246,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 25,
+    "slip_wide": 25,
+    "plaquettes": 7,
+    "links": 18,
+    "counts": {
+     "minus1": 0,
+     "I": 7,
+     "J": 23,
+     "K": 17
+    },
+    "min_margin": 0.0014106483395853742,
+    "closure": true,
+    "h_min": 0.0902647144719424,
+    "g23_min": 0.16672404703216326,
+    "B": "NOT READ"
+   }
+  },
+  "S300-144": {
+   "row": "S300-144",
+   "kind": "soft",
+   "K": 300,
+   "N": 144,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2785,
+   "gate": 9.972116820046174e-07,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": 1,
+   "E": 7.969897357351563e-15,
+   "parts": {
+    "U2": 7.967649635868947e-15,
+    "U4": 1.4274523166611793e-32,
+    "W12": 4.043790616627175e-19,
+    "W23": 1.843312704359076e-18,
+    "Wpin": 2.97165942172754e-23
+   },
+   "B_end": 0,
+   "hopf_end": 2.598464054552642e-41,
+   "h_min_end": 0.5999999999768549,
+   "g23_min_end": 0.3999999999633788,
+   "r_E_end": 5.353736895885018,
+   "reads": 281,
+   "word": "LOST, CLOSURE",
+   "k_q": 130,
+   "k_u": 120,
+   "k_b": 660,
+   "k_n": 120,
+   "rho_t_at_k_u": 0.14224006760728405,
+   "rE_ratio": null,
+   "word_wide": "LOST, CLOSURE",
+   "k_q_wide": 130,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 1.6950274723201295,
+    "closure_point": [
+     0.2937062937062942,
+     -0.04195804195804165,
+     -0.12587412587412583
+    ],
+    "closure_point_h": 0.03696645186113934,
+    "closed_set": {
+     "count": 58,
+     "centroid": [
+      0.002893658066085099,
+      1.3276736032413942e-14,
+      -0.0014468290330225961
+     ],
+     "extent": 0.3254883012257111
+    },
+    "loop_radius": 0.1956005828339394,
+    "line_length": 2.302041469726421,
+    "top_closed_nodes": 18,
+    "closure_plaquettes": 40,
+    "closure_robust": true,
+    "slip_narrow": 0,
+    "slip_wide": 0,
+    "counts": {
+     "minus1": 0,
+     "I": 2,
+     "J": 2,
+     "K": 38
+    },
+    "r_E": 1.6445457009789894,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 12,
+    "slip_wide": 12,
+    "plaquettes": 0,
+    "links": 12,
+    "counts": {
+     "minus1": 0,
+     "I": 55,
+     "J": 23,
+     "K": 47
+    },
+    "min_margin": 0.001830821168946617,
+    "closure": true,
+    "h_min": 0.00773423679218288,
+    "g23_min": 0.003754469577179287,
+    "B": "NOT READ"
+   }
+  },
+  "S500-48": {
+   "row": "S500-48",
+   "kind": "soft",
+   "K": 500,
+   "N": 48,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2784,
+   "gate": 9.874608214425816e-07,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": 1,
+   "E": 3.9828440918524093e-13,
+   "parts": {
+    "U2": 3.982466328189001e-13,
+    "U4": 2.9937970901706954e-29,
+    "W12": 2.1582671570962552e-17,
+    "W23": 1.6193679404632864e-17,
+    "Wpin": 1.536515334294418e-23
+   },
+   "B_end": 0,
+   "hopf_end": -4.69029486132379e-36,
+   "h_min_end": 0.5999999999286949,
+   "g23_min_end": 0.3999999999814506,
+   "r_E_end": 4.748813491140577,
+   "reads": 281,
+   "word": "LOST, SLIP",
+   "k_q": 40,
+   "k_u": null,
+   "k_b": 460,
+   "k_n": 40,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.8673146149795122,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 40,
+   "print_only": false,
+   "at_k_q": {
+    "slip_narrow": 8,
+    "slip_wide": 8,
+    "plaquettes": 0,
+    "links": 8,
+    "counts": {
+     "minus1": 0,
+     "I": 0,
+     "J": 0,
+     "K": 0
+    },
+    "min_margin": 0.08426398220425113,
+    "closure": false,
+    "h_min": 0.5205440303750819,
+    "g23_min": 0.36118684914253407,
+    "B": "NOT READ"
+   }
+  },
+  "S500-72": {
+   "row": "S500-72",
+   "kind": "soft",
+   "K": 500,
+   "N": 72,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 2601,
+   "gate": 3.823800062453391e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.6211151642381274e-13,
+   "parts": {
+    "U2": 1.6201108203522758e-13,
+    "U4": 4.66893547080159e-30,
+    "W12": 3.584663426580092e-17,
+    "W23": 6.458768508674282e-17,
+    "Wpin": 6.923262063695293e-23
+   },
+   "B_end": 0,
+   "hopf_end": 1.4199318179472672e-37,
+   "h_min_end": 0.5999999999536711,
+   "g23_min_end": 0.3999999998823953,
+   "r_E_end": 5.370325517198206,
+   "reads": 262,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 100,
+   "k_u": 100,
+   "k_b": 430,
+   "k_n": 100,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 100,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.43401699437494745,
+    "closure_point": [
+     0.591549295774648,
+     -0.25352112676056393,
+     0.08450704225352101
+    ],
+    "closure_point_h": 0.26245347187667145,
+    "closed_set": {
+     "count": 5,
+     "centroid": [
+      0.050704225352104615,
+      -0.0338028169014164,
+      -0.0676056338028248
+     ],
+     "extent": 0.687370120822402
+    },
+    "loop_radius": 0.5690050771576016,
+    "line_length": 0.8450704225352101,
+    "top_closed_nodes": 0,
+    "closure_plaquettes": 5,
+    "closure_robust": true,
+    "slip_narrow": 134,
+    "slip_wide": 134,
+    "counts": {
+     "minus1": 0,
+     "I": 56,
+     "J": 0,
+     "K": 48
+    },
+    "r_E": 1.5572468982421719,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 134,
+    "slip_wide": 134,
+    "plaquettes": 91,
+    "links": 43,
+    "counts": {
+     "minus1": 0,
+     "I": 56,
+     "J": 0,
+     "K": 48
+    },
+    "min_margin": 0.012666907520671122,
+    "closure": true,
+    "h_min": 0.24624975545455002,
+    "g23_min": 0.2885980333807452,
+    "B": "NOT READ"
+   }
+  },
+  "S500-96": {
+   "row": "S500-96",
+   "kind": "soft",
+   "K": 500,
+   "N": 96,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 3299,
+   "gate": 9.347750420674771e-07,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": 1,
+   "E": 4.2831138962397035e-14,
+   "parts": {
+    "U2": 4.2804377177906226e-14,
+    "U4": 6.113227664686997e-31,
+    "W12": 1.835795331356612e-17,
+    "W23": 8.403830436756306e-18,
+    "Wpin": 7.404868595661091e-25
+   },
+   "B_end": 0,
+   "hopf_end": 1.0722303072879398e-37,
+   "h_min_end": 0.5999999999732522,
+   "g23_min_end": 0.3999999999783277,
+   "r_E_end": 5.02480568185149,
+   "reads": 332,
+   "word": "LOST, SLIP",
+   "k_q": 110,
+   "k_u": 120,
+   "k_b": 670,
+   "k_n": 110,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.7878392083203453,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 110,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.6655694150420949,
+    "closure_point": [
+     0.3157894736842106,
+     0.0631578947368423,
+     -0.3157894736842106
+    ],
+    "closure_point_h": 0.138853396153785,
+    "closed_set": {
+     "count": 32,
+     "centroid": [
+      1.865174681370263e-14,
+      -0.007894736842086636,
+      1.865174681370263e-14
+     ],
+     "extent": 0.5560607890402228
+    },
+    "loop_radius": 0.4312217896849142,
+    "line_length": 2.8730818354354746,
+    "top_closed_nodes": 0,
+    "closure_plaquettes": 32,
+    "closure_robust": true,
+    "slip_narrow": 26,
+    "slip_wide": 30,
+    "counts": {
+     "minus1": 0,
+     "I": 36,
+     "J": 0,
+     "K": 32
+    },
+    "r_E": 1.566712194240902,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 4,
+    "slip_wide": 4,
+    "plaquettes": 0,
+    "links": 4,
+    "counts": {
+     "minus1": 0,
+     "I": 0,
+     "J": 0,
+     "K": 0
+    },
+    "min_margin": 0.06755709006834643,
+    "closure": false,
+    "h_min": 0.24176116275594395,
+    "g23_min": 0.2748944438186184,
+    "B": "NOT READ"
+   }
+  },
+  "S500-144": {
+   "row": "S500-144",
+   "kind": "soft",
+   "K": 500,
+   "N": 144,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 3313,
+   "gate": 7.216074612099808e-07,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": 1,
+   "E": 1.9059799211008265e-14,
+   "parts": {
+    "U2": 1.9058353365654952e-14,
+    "U4": 5.285283978475473e-32,
+    "W12": 4.503445646353354e-19,
+    "W23": 9.95477115392e-19,
+    "Wpin": 2.367328601635332e-23
+   },
+   "B_end": 0,
+   "hopf_end": 4.92034526715263e-40,
+   "h_min_end": 0.5999999999878882,
+   "g23_min_end": 0.3999999999825713,
+   "r_E_end": 5.509060556969552,
+   "reads": 334,
+   "word": "LOST, ORDER NOT READ",
+   "k_q": 170,
+   "k_u": 170,
+   "k_b": 700,
+   "k_n": 170,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "LOST, ORDER NOT READ",
+   "k_q_wide": 170,
+   "print_only": false,
+   "at_k_u": {
+    "rho_t_spacings": 0.7763878188659973,
+    "closure_point": [
+     -0.2937062937062933,
+     -0.04195804195804165,
+     -0.20979020979020913
+    ],
+    "closure_point_h": 0.05183400894461909,
+    "closed_set": {
+     "count": 44,
+     "centroid": [
+      1.7480966169552466e-14,
+      1.752133791590247e-14,
+      1.7198363945102425e-14
+     ],
+     "extent": 0.421673102984096
+    },
+    "loop_radius": 0.35467272465306443,
+    "line_length": 2.4249773676056816,
+    "top_closed_nodes": 4,
+    "closure_plaquettes": 40,
+    "closure_robust": true,
+    "slip_narrow": 27,
+    "slip_wide": 27,
+    "counts": {
+     "minus1": 0,
+     "I": 32,
+     "J": 0,
+     "K": 40
+    },
+    "r_E": 1.5758070963030628,
+    "within_r_E": true
+   },
+   "at_k_q": {
+    "slip_narrow": 27,
+    "slip_wide": 27,
+    "plaquettes": 16,
+    "links": 11,
+    "counts": {
+     "minus1": 0,
+     "I": 32,
+     "J": 0,
+     "K": 40
+    },
+    "min_margin": 0.005182632902862805,
+    "closure": true,
+    "h_min": 0.05183400894461909,
+    "g23_min": 0.18084875210562107,
+    "B": "NOT READ"
+   }
+  },
+  "S1000-48": {
+   "row": "S1000-48",
+   "kind": "soft",
+   "K": 1000,
+   "N": 48,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 3745,
+   "gate": 3.0725909824466758e-06,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 0,
+   "E": 1.0162826134177085e-12,
+   "parts": {
+    "U2": 1.0161145585052023e-12,
+    "U4": 1.5096510852761851e-28,
+    "W12": 6.862099197634341e-17,
+    "W23": 9.943390122919258e-17,
+    "Wpin": 1.9300471297205218e-23
+   },
+   "B_end": 0,
+   "hopf_end": 4.1441848814145916e-36,
+   "h_min_end": 0.5999999999318013,
+   "g23_min_end": 0.399999999945499,
+   "r_E_end": 5.409298082265071,
+   "reads": 376,
+   "word": "LOST, SLIP",
+   "k_q": 70,
+   "k_u": null,
+   "k_b": 660,
+   "k_n": 70,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.7917654268748406,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 70,
+   "print_only": false,
+   "at_k_q": {
+    "slip_narrow": 89,
+    "slip_wide": 89,
+    "plaquettes": 42,
+    "links": 47,
+    "counts": {
+     "minus1": 0,
+     "I": 42,
+     "J": 0,
+     "K": 0
+    },
+    "min_margin": 0.007522681069547454,
+    "closure": false,
+    "h_min": 0.5496633244101994,
+    "g23_min": 0.3763750393398751,
+    "B": "NOT READ"
+   }
+  },
+  "S1000-72": {
+   "row": "S1000-72",
+   "kind": "soft",
+   "K": 1000,
+   "N": 72,
+   "end": "CONVERGED",
+   "end_for_word": "CONVERGED",
+   "iteration": 3593,
+   "gate": 7.506420690391801e-07,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "restarts": 1,
+   "E": 4.5941432816273846e-14,
+   "parts": {
+    "U2": 4.5937665247226435e-14,
+    "U4": 4.602401763948839e-31,
+    "W12": 1.1837517333694222e-18,
+    "W23": 2.5838093625874477e-18,
+    "Wpin": 7.951453627119773e-24
+   },
+   "B_end": 0,
+   "hopf_end": -7.310295298517612e-38,
+   "h_min_end": 0.5999999999945468,
+   "g23_min_end": 0.3999999999893676,
+   "r_E_end": 5.37304870663765,
+   "reads": 362,
+   "word": "LOST, SLIP",
+   "k_q": 150,
+   "k_u": null,
+   "k_b": 600,
+   "k_n": 150,
+   "rho_t_at_k_u": null,
+   "rE_ratio": 0.7289352507294828,
+   "word_wide": "LOST, SLIP",
+   "k_q_wide": 150,
+   "print_only": false,
+   "at_k_q": {
+    "slip_narrow": 35,
+    "slip_wide": 35,
+    "plaquettes": 0,
+    "links": 35,
+    "counts": {
+     "minus1": 0,
+     "I": 0,
+     "J": 0,
+     "K": 0
+    },
+    "min_margin": 0.025428123372434497,
+    "closure": false,
+    "h_min": 0.4771148533598264,
+    "g23_min": 0.3616508072368918,
+    "B": "NOT READ"
+   }
+  },
+  "S1000-96": {
+   "row": "S1000-96",
+   "kind": "soft",
+   "K": 1000,
+   "N": 96,
+   "end": "ABNORMAL",
+   "end_for_word": "ABNORMAL",
+   "iteration": 3446,
+   "gate": 0.007087194050414245,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 3,
+   "E": 1483.1631204057553,
+   "parts": {
+    "U2": 650.6167617573349,
+    "U4": 823.9424183739696,
+    "W12": 6.431899938388379,
+    "W23": 2.1720403360624894,
+    "Wpin": 6.444012580966664e-14
+   },
+   "B_end": 1,
+   "hopf_end": 0.9988255725963872,
+   "h_min_end": 0.5900046299846144,
+   "g23_min_end": 0.3961413194729215,
+   "r_E_end": 2.637250888940786,
+   "reads": 349,
+   "word": "no label",
+   "k_q": null,
+   "k_u": null,
+   "k_b": null,
+   "k_n": null,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "no label",
+   "k_q_wide": null,
+   "print_only": true
+  },
+  "S1000-144": {
+   "row": "S1000-144",
+   "kind": "soft",
+   "K": 1000,
+   "N": 144,
+   "end": "ABNORMAL",
+   "end_for_word": "ABNORMAL",
+   "iteration": 3803,
+   "gate": 0.009796143136774517,
+   "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+   "restarts": 3,
+   "E": 1483.55349495269,
+   "parts": {
+    "U2": 652.7116260339521,
+    "U4": 822.2847008954096,
+    "W12": 6.397177323479005,
+    "W23": 2.1599906998493283,
+    "Wpin": 2.1870516961851722e-13
+   },
+   "B_end": 1,
+   "hopf_end": 0.999496562774584,
+   "h_min_end": 0.5899434571234897,
+   "g23_min_end": 0.3961162013051419,
+   "r_E_end": 2.637760521385737,
+   "reads": 385,
+   "word": "no label",
+   "k_q": null,
+   "k_u": null,
+   "k_b": null,
+   "k_n": null,
+   "rho_t_at_k_u": null,
+   "rE_ratio": null,
+   "word_wide": "no label",
+   "k_q_wide": null,
+   "print_only": true
+  }
+ },
+ "branch_words": {
+  "150": {
+   "grids": [
+    72,
+    96
+   ],
+   "words": [
+    "LOST, ORDER NOT READ",
+    "LOST, ORDER NOT READ"
+   ],
+   "branch": "NOT METASTABLE AT K"
+  },
+  "300": {
+   "grids": [
+    96,
+    144
+   ],
+   "words": [
+    "LOST, ORDER NOT READ",
+    "LOST, CLOSURE"
+   ],
+   "branch": "NOT METASTABLE AT K"
+  },
+  "500": {
+   "grids": [
+    96,
+    144
+   ],
+   "words": [
+    "LOST, SLIP",
+    "LOST, ORDER NOT READ"
+   ],
+   "branch": "NOT METASTABLE AT K"
+  },
+  "1000": {
+   "grids": [
+    96,
+    144
+   ],
+   "words": [
+    "no label",
+    "no label"
+   ],
+   "branch": "no label"
+  }
+ },
+ "threshold": {
+  "reported": false,
+  "sentence": "no metastable B = 1 state was found at the K and grids of the plan and no barrier is measured"
+ },
+ "expectations": {
+  "XE1": {
+   "text": "H48, H72 and H96 read HELD with no non-identity plaquette",
+   "confidence": 85,
+   "met": false,
+   "reads": {
+    "H48": "LOST, SLIP",
+    "H72": "no label",
+    "H96": "HELD"
+   }
+  },
+  "XE2": {
+   "text": "E of H96 between 1440 and 1500",
+   "confidence": 70,
+   "met": true,
+   "read": 1491.4035517712464
+  },
+  "XE3": {
+   "text": "NOT METASTABLE AT K = 150",
+   "confidence": 80,
+   "met": true,
+   "read": "NOT METASTABLE AT K"
+  },
+  "XE4": {
+   "text": "METASTABLE AT K = 500 and at K = 1000",
+   "confidence": 65,
+   "met": false,
+   "read": [
+    "NOT METASTABLE AT K",
+    "no label"
+   ]
+  },
+  "XE5": {
+   "text": "the rows below the threshold lose B by LOST, UNRESOLVED CLOSURE rather than LOST, SLIP at N = 96",
+   "confidence": 50,
+   "met": false,
+   "read": {
+    "S150-96": "LOST, ORDER NOT READ",
+    "S300-96": "LOST, ORDER NOT READ",
+    "S500-96": "LOST, SLIP"
+   },
+   "reading": "no threshold interval is reported; the rows read are those at N = 96 of every K that reads NOT METASTABLE"
+  }
+ },
+ "OW64_1": "NOT SCORED, NOT RUN: a read of stage P, which did not run under this go",
+ "references": {
+  "radial_infinite": 1457.674,
+  "ball_inscribed_6": 1548.34,
+  "ball_circumscribed": 1479.2,
+  "author_lattice_half_width_6": 1466.2,
+  "floor": 909.5827416043952
+ }
+}
