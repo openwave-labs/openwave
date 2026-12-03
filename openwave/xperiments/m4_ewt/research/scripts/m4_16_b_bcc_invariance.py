@@ -57,11 +57,9 @@ def r_cancellation_ratio(r_m: float, pi_val: float = PI) -> float:
     if r_m <= 0.0:
         raise ValueError("Radius r_m must be positive")
     s_total = (
-        4.0 * pi_val * ((pi_val * r_m) ** 2)
-        + pi_val * r_m * (pi_val * r_m)
-        + pi_val * (r_m ** 2)
+        4.0 * pi_val * ((pi_val * r_m) ** 2) + pi_val * r_m * (pi_val * r_m) + pi_val * (r_m**2)
     )
-    return (r_m ** 2) / s_total
+    return (r_m**2) / s_total
 
 
 def alpha_g_bcc() -> float:
@@ -77,12 +75,12 @@ def alpha_g_bcc() -> float:
     - K_WC:       10 (topological factor)
     - N_nu_eff:   effective mode/density count from gravity_sector
     """
-    n_ideal = 8.0 * (PI ** 4)
+    n_ideal = 8.0 * (PI**4)
     eta_bcc = math.sqrt(3.0) * PI / 8.0
     zeta = (1.0 - eta_bcc) / (eta_bcc * n_ideal)
     n_geom = n_ideal * (1.0 - zeta)
-    eps_m = 1.0 / (n_geom * (PI ** 3))
-    a_pi = 4.0 * (PI ** 3) + (PI ** 2) + PI
+    eps_m = 1.0 / (n_geom * (PI**3))
+    a_pi = 4.0 * (PI**3) + (PI**2) + PI
     alpha_inv = compute_alpha_geometric(eps_m)
     alpha_geom = 1.0 / alpha_inv
 
@@ -108,7 +106,7 @@ def alpha_g_bcc() -> float:
         c0=C0,
     )
     n_nu_eff = grav["N_nu_eff"]
-    return alpha_geom / ((a_pi ** 4) * (n_geom ** 3) * 10.0 * math.sqrt(n_nu_eff))
+    return alpha_geom / ((a_pi**4) * (n_geom**3) * 10.0 * math.sqrt(n_nu_eff))
 
 
 def g_bcc_si() -> float:
@@ -117,16 +115,16 @@ def g_bcc_si() -> float:
         1.0
         / (
             8.0
-            * (PI ** 4)
+            * (PI**4)
             * (
                 1.0
                 - (1.0 - (math.sqrt(3.0) * PI / 8.0))
-                / ((math.sqrt(3.0) * PI / 8.0) * 8.0 * (PI ** 4))
+                / ((math.sqrt(3.0) * PI / 8.0) * 8.0 * (PI**4))
             )
         )
     )
     hbar_val = derive_hbar(alpha_geom=alpha_geom, r_e=R_E, m_e=M_E, c0=C0)
-    return alpha_g_bcc() * hbar_val * C0 / (M_E ** 2)
+    return alpha_g_bcc() * hbar_val * C0 / (M_E**2)
 
 
 class TestAlphaGIsBCCInvariant(unittest.TestCase):
@@ -134,7 +132,7 @@ class TestAlphaGIsBCCInvariant(unittest.TestCase):
 
     def test_r_cancels_in_ratio(self) -> None:
         """r^2 / S_total(r) equals 1 / A_pi across radii."""
-        a_pi = 4.0 * (PI ** 3) + (PI ** 2) + PI
+        a_pi = 4.0 * (PI**3) + (PI**2) + PI
         expected = 1.0 / a_pi
         for r_m in (1e-35, 1e-18, R_E, 1e-10, 1.0, 3.7, 1e10):
             ratio = r_cancellation_ratio(r_m)
@@ -166,7 +164,7 @@ class TestAlphaGIsBCCInvariant(unittest.TestCase):
     def test_alpha_g_matches_codata(self) -> None:
         """Model alpha_G agrees with CODATA electron gravitational coupling within 0.1%."""
         hbar_ref = 1.054571817e-34
-        ref = (G_CODATA * (M_E ** 2)) / (hbar_ref * C0)
+        ref = (G_CODATA * (M_E**2)) / (hbar_ref * C0)
         model = alpha_g_bcc()
         rel_err = abs(model - ref) / ref
         self.assertLess(rel_err, 1e-3)
@@ -178,14 +176,14 @@ if __name__ == "__main__":
     print("  alpha_G from global BCC invariants (no scale input in the formula)")
     print("=" * 68)
 
-    a_pi = 4.0 * (PI ** 3) + (PI ** 2) + PI
+    a_pi = 4.0 * (PI**3) + (PI**2) + PI
     r_sample = 2.5e-15
     ratio_val = r_cancellation_ratio(r_sample)
     inv_a_pi = 1.0 / a_pi
 
     ag = alpha_g_bcc()
     hbar_ref = 1.054571817e-34
-    ag_ref = (G_CODATA * (M_E ** 2)) / (hbar_ref * C0)
+    ag_ref = (G_CODATA * (M_E**2)) / (hbar_ref * C0)
 
     print()
     print("Radial cancellation check:")
