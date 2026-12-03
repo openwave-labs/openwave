@@ -17,7 +17,7 @@
 
 | TaskID | Title | Description | Owner | Gated By |
 | --- | --- | --- | --- | --- |
-| 🚧 [M8.20](tasks/m8_20_task_details.md) | The time arm's qualification on M8.16.1's instrument | Qualify the time arm admitted on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236), a Strang splitting with an FFT cubic beside M8.16.1's pinned instrument: read in time the linear spectra that instrument recorded at seven members and Theorem 3.7's at the rigid families, under tolerances fixed before the run, slot by slot. No census row, no MODELS.md cell movement or change to M8.7's gate | author-proposed and author-run, maintainer-adjudicated | registration and go ([#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236)) |
+| 🚧 [M8.20](tasks/m8_20_task_details.md) | The time arm's qualification on M8.16.1's instrument | Qualify the time arm admitted on [#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-19798236), a Strang splitting with an FFT cubic beside M8.16.1's pinned instrument: read in time the linear spectra that instrument recorded at seven members and Theorem 3.7's at the rigid families, under tolerances fixed before the run, slot by slot. No census row, no MODELS.md cell movement or change to M8.7's gate | author-proposed and author-run, maintainer-adjudicated | the maintainers' adjudication of the run ([method note](findings/m8_20_method_note.md)) |
 
 ## LATER (gated)
 
