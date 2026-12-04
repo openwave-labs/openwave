@@ -22,14 +22,16 @@ Sections in this order. Bracketed ones are optional; nothing else is a top-level
 | --- | --- | --- |
 | 1 | `# <NAME> ROADMAP` + intro blockquote | one blockquote: what this roadmap covers, links to its own sections |
 | 2 | `## IN PROGRESS` | the single running task; **header row only when nothing is running**, never a `(none)` placeholder and never status prose parked in one (that belongs in the backlog row, the status snapshot, or the change-log) |
-| 3 | `## BACKLOG` | queued tasks, **row order = run sequence** |
-| 4 | [`## STATUS AT A GLANCE`] | dated snapshot, question-and-answer table |
-| 5 | [`## CONVENTIONS`] | ID scheme, local reading rules, anything a newcomer needs before the tables make sense |
-| 6 | `## DONE` | closed tasks, appended in order of completion |
-| 7 | [`## CHANGE-LOG`] | dated prose entries: reorganizations, decisions, routing |
-| 8 | [`## ARCHIVE` / `## LEGACY DONE` / `## PRE-REGISTERED ...`] | frozen content, see § 7 |
+| 3 | [`## NEXT`] | the pipeline: tasks in line to run after what is in progress, **row order = run sequence**, the top row next (added 2026-12-04; a roadmap without it keeps that role in `BACKLOG`) |
+| 4 | [`## COMPUTE HELP WANTED`] | tasks whose runs do not fit the maintainers' compute budget, open to contributors; each task document gives the size, the memory, the inputs and what the rows would show (added 2026-12-04) |
+| 5 | `## BACKLOG` | queued tasks, **row order = run sequence**; in a roadmap with a `NEXT` table, the tasks further out, on hold or parked, in rough order of priority |
+| 6 | [`## STATUS AT A GLANCE`] | dated snapshot, question-and-answer table |
+| 7 | [`## CONVENTIONS`] | ID scheme, local reading rules, anything a newcomer needs before the tables make sense |
+| 8 | `## DONE` | closed tasks, appended in order of completion |
+| 9 | [`## CHANGE-LOG`] | dated prose entries: reorganizations, decisions, routing |
+| 10 | [`## ARCHIVE` / `## LEGACY DONE` / `## PRE-REGISTERED ...`] | frozen content, see § 7 |
 
-**Table shape.** Live tables (IN PROGRESS, BACKLOG, phase tables) carry `| TaskID | Title | Description | Gated By |`; the fourth column may be renamed to the local gate vocabulary (`Gate`, `Validation gate`, `Owner` may be inserted before it). DONE tables carry `| TaskID | Title | Description | Completed |`. The column named `Description` is the one the budget below applies to, and it must be named exactly that so the checker can find it.
+**Table shape.** Live tables (IN PROGRESS, NEXT, COMPUTE HELP WANTED, BACKLOG, phase tables) carry `| TaskID | Title | Description | Gated By |`; the fourth column may be renamed to the local gate vocabulary (`Gate`, `Validation gate`, `Owner` may be inserted before it). DONE tables carry `| TaskID | Title | Description | Completed |`. The column named `Description` is the one the budget below applies to, and it must be named exactly that so the checker can find it.
 
 **Status icon.** Every task row opens its `TaskID` cell with one status icon, a space, then the ID: `🚧 [M5.47](tasks/m5_47_task_details.md)`. The icon says where the row stands, and it is said once, there:
 
@@ -37,7 +39,7 @@ Sections in this order. Bracketed ones are optional; nothing else is a top-level
 | --- | --- | --- |
 | 🔶 | in progress, worked on today | `IN PROGRESS` |
 | 🔶🔶 | in progress over several days, waiting for a later day (nights of data, a person home) | `IN PROGRESS` |
-| 🚧 | backlog | `BACKLOG`, `LATER`, and any phase table that follows them |
+| 🚧 | backlog | `NEXT`, `COMPUTE HELP WANTED`, `BACKLOG`, `LATER`, and any phase table that follows them |
 | ✅ | done | `DONE`, and any phase table that follows it |
 
 The icon follows the section, so moving a row between tables changes its icon in the same edit, and a parked or deferred task that sits in `BACKLOG` carries 🚧. The icon is not part of the ID: links, file names, commit messages and prose keep the bare ID. The `Description` never opens with one of these three icons. A closed row whose outcome is negative or carries a caveat may still open its `Description` with ❌ or ⚠️: that mark is the verdict, the icon beside the ID is the status. A `(none)` placeholder row carries no icon.
