@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: staged (2026-12-02), amended twice the same day, a third time on 2026-12-03 and a fourth time on 2026-12-04 (the amendment sections; the fourth is in [`m5_64_path_stage.md`](m5_64_path_stage.md)); stage S ran under the go of 2026-12-02 and stage S2 (the print rows) under the go of 2026-12-03.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
+**Status: staged (2026-12-02), amended twice the same day, a third time on 2026-12-03 and a fourth and a fifth time on 2026-12-04 (the amendment sections; the fourth and the fifth are in [`m5_64_path_stage.md`](m5_64_path_stage.md), and the fifth cuts the path stage to one go of 48 hours, the rows left out filed as [M5.67](m5_67_task_details.md)); stage S ran under the go of 2026-12-02 and stage S2 (the print rows) under the go of 2026-12-03.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -1249,3 +1249,7 @@ Amendment 4 is in its own file, [`m5_64_path_stage.md`](m5_64_path_stage.md): th
 | § III | the Hessian print: three rows at 96 nodes (HE300-96, HE500-96, HE1000-96), the lowest eigenvalues of the lattice Hessian at the end of each K's print row, with controls H1 to H4 and nine labels; the rows run first under the go of the path stage, with no gate on the path rows |
 | § IV | the sentences of the plan and of amendment 3 that it replaces |
 | § V | what was known, what is not blind, deviations, not computed, and the points for the results post of the path stage |
+
+## PLAN AMENDMENT 5 (2026-12-04; the path stage cut to a compute budget)
+
+Amendment 5 is in the same file, [`m5_64_path_stage.md`](m5_64_path_stage.md), below amendment 4. One go is capped at 48 hours of wall time on one workstation with every row counted at its caps, and the six path rows of amendment 3 are many times that. The stage is cut to the Hessian print and the minimum-energy path at 96 nodes (K = 300 and 500 planned, K = 1000 if a timing unit at the launch projects it under the cap); the direct lowering of the action and every path row at 144 nodes are not run. What is left out is filed as [M5.67](m5_67_task_details.md). The amendment was audited in a fresh context before the go.

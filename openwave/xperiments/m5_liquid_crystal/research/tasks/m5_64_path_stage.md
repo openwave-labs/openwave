@@ -1,8 +1,8 @@
-# M5.64, the path stage: amendment 4 of the plan
+# M5.64, the path stage: amendments 4 and 5 of the plan
 
 > A part of the record of [M5.64](m5_64_task_details.md), the gap-closing barrier of a B = 1 texture on the real frame. The plan, amendments 1 to 3 and the records of stages S and S2 are in the task document; section, equation, fact and control numbers that name no file refer to it. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Why a second file.** The task document reached the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source with an error). Amendment 4 was written into the task document on 2026-12-04 and moved here unchanged the same day, with two phrases of its opening paragraph reworded to name the task document.
+**Why a second file.** The task document reached the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source with an error). Amendment 4 was written into the task document on 2026-12-04 and moved here unchanged the same day, with two phrases of its opening paragraph reworded to name the task document. Amendment 5 was written here on 2026-12-04.
 
 ## PLAN AMENDMENT 4 (2026-12-04; frozen before the Hessian print and the path rows)
 
@@ -57,7 +57,7 @@ The author: "Keep your default: all three, lowest first."; on part b: "Record it
 
 The author: "One optional print would separate the two cheaply: the lowest eigenvalue of the lattice Hessian at one end per $K$ (a few Lanczos steps on Hessian-vector products). A positive value would make "holds" a minimum on that grid; a negative one names the unstable direction. If you add it, take it as a print with no bar, as with the smoothness read." The print has no bar, gives no word to any row, and leaves HOLDS and HOLDS AT K as they stand.
 
-**(1) The operator.** With $m$ the free components (the six components of $M$ at the interior nodes, in the order the minimizer moved them, $(00, 01, 02, 11, 12, 22)$) and $E$ equation (1) with (2):
+**(1) The operator.** With $m$ the free components (the six components of $M$ at the interior nodes, in the order the minimizer moved them, `(00, 01, 02, 11, 12, 22)`) and $E$ equation (1) with (2):
 
 ```math
 H_{ab} = \frac{\partial^2 E}{\partial m_a \partial m_b} , \qquad H v = \omega^2 G v , \qquad G = h^3 \bigoplus_n A_n , \qquad T(\dot m) = \frac{1}{2} \dot m^{\mathsf T} G \dot m \qquad (10)
@@ -178,3 +178,178 @@ A failed H1 or H2: no row HE runs (NOT RUN). A failed H3 on an end: PRODUCTS NOT
 **Not computed.** The lowest eigenvalue of any stored end (it is the print); the rows HE at 144 nodes; the Hessian at a stationary point (the ends are not stationary); a lower bound on it (Temple or Lehmann bounds need a gap estimate the print does not have); the rotation quotients on the real ends; any descent, path or dynamics; the finer grid of part b; the continuum Hessian; any number in physical units.
 
 **Open to the author.** Nothing has to be asked before the run. For the results post of the path stage: (1) reading (ii) holds on a relaxed straight core by 2.2 to 4.1 percent ($\rho_{ii}$ = 1.022 to 1.041), its margin fixed near 0.56 by equation (9) while $U_4$ grows with K, so the straight-core check the author cites stands for $W_{12}$ alone at that margin; (2) under (ii) a point closure of one spacing in the vacuum region reads NOT MET at K = 300 on 144 nodes when centred on a node and MET when centred off the nodes, and MET on the other ends either way: at that size the placement against the nodes decides the word; (3) the print's operator, metric and labels, with the sentence of test 7 beside any positive Hessian it reports.
+
+## PLAN AMENDMENT 5 (2026-12-04; the path stage cut to a compute budget, frozen before any row of the stage)
+
+This amendment records a decision of the maintainers of 2026-12-04, made on cost alone before any row of the path stage ran: every go is held to a compute budget, and the path stage is cut to the set that fits it (§ I). A note on two goes of the path stage, drafted the same day and never part of the published plan, is withdrawn: one go covers the cut set. It fixes the run rules of that go (§ II), gives one rule to every rule, read, word and control of the plan and of amendments 1 to 4 that needed the direct lowering of the action (method 2) or a path row at $N$ = 144 (§ III), shows which words the cut set can still reach (§ IV), and states what it can no longer show (§ V). What is left out is filed as the backlog task [M5.67](m5_67_task_details.md), not dropped. Every other sentence of §§ 1 to 13, of amendments 1 to 4 and of the records of stages S and S2 stands. **No plan-time probe ran for it:** its numbers are the units of § 12, the design table of § 4, the reads of stage S at $N$ = 96 in its summary [`m5_64_stage_s.json`](../data/m5_64_stage_s.json), the tables of amendment 4, and arithmetic on them.
+
+### I. The budget, and the set that runs
+
+**The budget (the maintainers' rule).** One go is capped at 48 hours of wall time on one workstation, with everything the go covers counted at its caps: controls, rows, checks and reads. The queue itself must fit: a wall cap that would cut most of a queue is not a plan, and nothing that does not fit is planned or promised.
+
+**The stage as amended does not fit.** In the units of § 12 (node-evaluations of equation (1) with its gradient, a read counting about one), the six path rows of amendment 3 § III at their caps are about $1.2 \times 10^{13}$: $9.4 \times 10^{11}$ per row at $N$ = 96 and $3.2 \times 10^{12}$ at 144, of which method 2 is $7.4 \times 10^5$ per node, about 70 percent of a row. That is many times what one go holds.
+
+**The set that runs, under one go** (PATH1000-96 on the condition of "The estimate" below): the controls (§ III, rows 16 to 22); the three rows HE of amendment 4 § III, unchanged; then, at $N$ = 96 only, for K = 300, then 500, then 1000, method 1 of § 6 (b) (24 images, the climbing image) with the refinement of § 6 (d). **Method 2 (§ 6 (c)) is not run at any K. No path row at $N$ = 144 runs.** The rows are named PATH300-96, PATH500-96 and PATH1000-96; image 0 of each is the end of that K's print row at 96 (amendment 3 § III; for K = 1000 the stored end that PA1000-96 read).
+
+**The size of the set at its caps**, in the units of § 12:
+
+| Unit | Per Node At Its Cap | At $N$ = 96 |
+| --- | --- | --- |
+| Method 1: two evaluations per movable image per iteration, 22 images, 4000 iterations (§ 12) | $1.76 \times 10^5$ | $1.56 \times 10^{11}$ |
+| Refinement: two rounds of at most five segments of six images (a closure interval of up to four images, § 6 (d) (ii), spans five segments), 2000 iterations, two evaluations | $2.4 \times 10^5$ | $2.1 \times 10^{11}$ |
+| The reads of § 3 at the cadence of § 2: every image every 10 iterations, of method 1 (24 images) and of the sub-strings (30 images a round) | $2.2 \times 10^4$ | $1.9 \times 10^{10}$ |
+| The action at subdivisions 4 and 8, the reads of the final path, the power estimate of amendment 4 § III (10) | under $2 \times 10^3$ | under $2 \times 10^9$ |
+| **One path row** | $4.4 \times 10^5$ | $3.9 \times 10^{11}$ |
+| **The three path rows** | | $1.17 \times 10^{12}$ |
+| The three rows HE and control H1, about 6000 products each (amendment 4 § III (8)) | $1.2 \times 10^4$ each | $4.2 \times 10^{10}$ |
+| The other controls (on toys, at $N$ = 48, and on synthetic fields through the readers at 96 and 97) | | under $10^9$ |
+| **The set with three path rows** | | $1.2 \times 10^{12}$ |
+| **The set with two path rows (K = 300 and 500)** | | $8.2 \times 10^{11}$ |
+
+§ 12 priced a path row without its reads and its refinement at three segments a round; the audit of this amendment found that § 6 (d) (ii) allows five. With both, a row is about $4.4 \times 10^5 N^3$, not $3.2 \times 10^5 N^3$, and the three rows about $1.17 \times 10^{12}$. The set with three path rows is about a tenth of the six path rows of amendment 3 at their caps, and about eight times stage S2 at its caps ($1.5 \times 10^{11}$, amendment 3 § V).
+
+**The estimate.** The print rows of stage S2 ran on the same evaluation code (`Soft.evaluate` of [`m5_64_energy.py`](../scripts/m5_64_energy.py), with the reads of § 3), one single-threaded process per row. By the wall time they took per node-evaluation (a machine number, kept out of this file) and a range for how a path row spreads over a coordinator and 11 workers (§ II; not measured, no path code existed), the set with two path rows at its caps is within the cap of 48 hours across the range, and the set with three only on the faster part of it. **So two path rows are planned, PATH300-96 and PATH500-96, and PATH1000-96 is in the queue on a condition:** it runs when the projection of the timing unit (§ II) holds the whole queue under the cap, and is trimmed at launch otherwise. Nothing beyond the two is promised. The estimate is not the run rule: the first unit of the go measures again, and the queue is trimmed before the launch when the projection passes the cap (§ II).
+
+### II. The go: queue, budget check, parallel shape, memory, ends
+
+| Place | Unit | Parallel Shape |
+| --- | --- | --- |
+| 0 | the timing unit (below) | the full pool |
+| 1 | H1, H2, P1 (a), P2, P4, P5 with history (3) of A2, C9 (§ III, rows 16 to 22) | one process each, at most 12 at once |
+| 2 | HE300-96, HE500-96, HE1000-96, each after H3 and H4 on its end (amendment 4 § III (9)) | three processes at once |
+| 3 | PATH300-96 | one coordinator and 11 workers |
+| 4 | PATH500-96 | the same |
+| 5 | PATH1000-96 | the same |
+
+The first path row starts when the three rows HE have ended or been cut, whatever their labels; each path row starts when the one before it has ended, whatever its word. **Failed controls** (§ 7: not met after three tries): a failed H1 or H2 gives NOT RUN to the rows HE, and the path rows start; a failed P1 (a) or P2 leaves method 1 without its guard (P2 guards the metric of method 1's equal-arc reset and of the action), so no path row runs and each reads CUT, not run; a failed P5 withholds the words of § 6 (f) (no label, the records printed); a failed C9 withholds the pin prints of A3; P4 is a print. A failed H3 on an end (PRODUCTS NOT CONTROLLED for its row HE) leaves the products of the power estimate on that same image 0 without their control: the path row of that K still runs, since the estimate sets only FIRE's largest step and the convergence words of method 1 guard the step, and its record carries "step from products not controlled".
+
+**The timing unit (place 0).** Before any control, the go runs, on the queue's first path row PATH300-96: the power estimate of amendment 4 § III (10) on its image 0 (30 products, one process), then 20 iterations of method 1 from its initial path with the full pool, the two reads that fall in them included. It records wall times and counts only: no energy, force or read of it is logged or looked at, its state is discarded, and PATH300-96 starts again from its initial path at place 3 (the start is deterministic).
+
+**The projection** is the wall time already spent, plus place 1 counted as one row HE at its cap (H1 is the largest control), plus place 2 counted as one row HE at its cap (the three run side by side), plus every path row in the queue at its cap in the units of § I; a node-evaluation of a path row is priced at the wall per node-evaluation of the 20 iterations, a product of a row HE at the wall per product of the power estimate.
+
+**The trim.** While the projection passes 48 hours, the first unit of the cut order still in the queue is removed and the projection is recomputed. **The cut order:** PATH1000-96, then PATH500-96, then PATH300-96, then the three rows HE as one unit (they run side by side, so removing one of them saves nothing): the highest K first, so that the lowest K is read first, as the author ordered ("Keep your default: all three, lowest first."). The trim is made once, after place 0 and before place 1, before any read of any row; a trimmed row is not restored when an earlier row ends below its cap, so no read of the stage decides which rows run. A trimmed path row reads CUT (test 1 of § 6 (f)) and a trimmed row HE NOT RUN (test 1 of amendment 4 § III (6)), each with "trimmed at launch". The record lists every trimmed row, the projection before and after the trim, and the counts of the timing unit; no rate enters this file.
+
+**The wall cap** is 48 hours from the go. What runs or waits when it passes is cut as § 12 states (a running row's state saved, a waiting row CUT, not run); by the projection this is the exception, not the plan.
+
+**Parallel shape.** § 12 stands: a path row runs as one coordinator and up to 11 workers, each advancing its share of the images (two of the 22 movable images; in refinement, the up to 18 images of a round's sub-strings), and the path rows run one at a time; the rows HE run three at once and overlap no path row (amendment 4 § III (9)). Three path rows side by side, each with a coordinator and three workers, would use nine workers against eleven, and at the cap they would leave three partial rows, all CUT, where rows run one at a time leave whole rows in the cut order, the lowest K first.
+
+**Memory.** By the rule of § 12: a path row at 96 holds about 5.0 GB with 24 images and at most about 12.7 GB if every image of two rounds of refinement is held in the three bands (84 images); the rows HE about 30 GB for the three, never beside a path row. The ceiling fixed at the go holds the larger; under a lower ceiling the rows HE run one after another, and the projection counts them so.
+
+**How a path row ends** (every way; none needs a human decision mid-run):
+
+| End | Rule | Word And Prints |
+| --- | --- | --- |
+| Trimmed at launch | not started | CUT, "trimmed at launch"; OW64-2 part a NOT SCORED, NOT RUN |
+| Method 1 CONVERGED, no segment under (i) or (ii) of § 6 (d) | the final path is method 1's path | the word of § 6 (f), the records of § 6 (e), the action |
+| Method 1 CONVERGED, refinement run | a sub-string that ends CONVERGED is kept; one that reaches its cap of 2000, or meets a non-finite value, is discarded and its round counts (§ 6 (d)); after two rounds, (i) still open reads B CHANGE UNRESOLVED and (ii) prints UNDER-SAMPLED | the word of § 6 (f) on the refined path |
+| Method 1 CAPPED (4000), STALLED or ABNORMAL | no refinement (it follows CONVERGED only); the next row starts | NOT CONVERGED, with its end word, $\Delta E$, $S$, $k_q$, $k_u$ and the B reads |
+| Cut by the wall cap during method 1 | the state saved | CUT |
+| Cut by the wall cap during refinement | the round under way is discarded; method 1's converged path with the complete rounds is saved | CUT; the records of § 6 (e) on that path printed, marked "cut in refinement"; OW64-2 part a NOT SCORED, NOT RUN |
+
+### III. What needed method 2 or a row at $N$ = 144, and the rule for each
+
+Four rules: **unchanged**; **method 1 only** (read on method 1's final, refined path, one per path row); **not computed** (filed in [M5.67](m5_67_task_details.md)); **replaced** (the replacement in full). A section here names the plan's § unless an amendment is named. This table is the list of the sentences this amendment replaces (rows 41 to 44 were added by its audit).
+
+| # | Section | Item | Rule |
+| --- | --- | --- | --- |
+| 1 | § 1, fact 12, "Rule It Gives" | "the path stage runs both methods and reports both, each as an upper bound" | **Replaced:** the path stage runs method 1 only and reports its action with the sentence of § 6 (a); fact 12 becomes a limit (§ V) |
+| 2 | § 1, limit (4); the two sentences of an action | the action of one path, the quadrature difference beside it | **Unchanged**, on method 1's action |
+| 3 | § 1, definition of done | "every row of the stages the go covers run to an end word or recorded CUT" | **Unchanged**; a trimmed row is recorded CUT, "trimmed at launch" (§ II) |
+| 4 | § 2, row "The holonomy" | reads "every 10 iterations of a method, every image of each final path and of each refinement" | **Method 1 only:** every 10 iterations of method 1 and of each sub-string; every image of the final path |
+| 5 | § 6, "Which rows"; amendment 3 § III, "two rows per K ($N$ = 96 and 144)" | the print path rows | **Replaced:** PATH300-96, PATH500-96, PATH1000-96, queued from K = 300, trimmed and cut from K = 1000 (§ II). The gate HOLDS AT K stands; all three K read it (findings of stage S2, § 4) |
+| 6 | § 6 (a), the action | what is printed | **Method 1 only.** Printed on its final path: $S$ at subdivision 8, the quadrature difference against subdivision 4 (QUADRATURE NOT SETTLED above $10^{-3}$ relative), $M_{\mathrm{eff}}$ per segment, the exit $s_x$, $\tau$, and the cases of the table of § 6 (a). **The number is** the action of one piecewise-linear path of the lattice functional (a converged, refined minimum-energy path from the end of a print row): an upper bound on that functional's least action over paths, up to the quadrature difference (the print sentence of § 1). **It is not** lowered (no method 2 ran from it), a least action, known to be close to one (fact 12), a lower bound, a bound of either sign on the model's least action (cores below the gate), or a bound on a rate |
+| 7 | § 6 (b), method 1 | | **Unchanged** (the products and the power estimate of amendment 4 § III (10)) |
+| 8 | § 6 (c), method 2; amendment 3 § III, its perturbation of $10^{-5}$ | | **Not computed** |
+| 9 | § 6 (c), "The least action over paths is at most the action of the lowered path, which is at most ... the action of the minimum-energy path" | | **Replaced:** the least action over paths of the lattice functional is at most the action of method 1's path, to the quadrature difference; nothing here bounds how far above it that action lies |
+| 10 | § 6 (d), "before method 2 starts"; "method 2 starts from that refined path; method 2's own path is not refined" | | **Replaced:** the refinement closes the row, and the refined path is method 1's final path; its triggers, caps and rounds are unchanged |
+| 11 | § 6 (e), "on the final path of each method"; "The action: $S$ of each method" | | **Method 1 only** |
+| 12 | § 6 (f), "A word is read on the final path of each method separately" | | **Method 1 only:** one word per path row |
+| 13 | § 6 (f), test 3, NOT LOWER | a comparison of the two methods | **Not computed:** method 2 only, never reached |
+| 14 | § 6, "The number of the task", "from the finest such grid, with the coarser rows' prints beside" | a comparison of grids | **Unchanged** and inert: no reported row (§ 6), one grid |
+| 15 | § 8 | OW64-2 on the print path rows | **Replaced:** OW64-2 is read on method 1's paths at 96: three words of part a, three of part b (rows 24 to 29); nothing else is scored |
+| 16 | § 7, P1 (a), method 1 on the toy | | **Unchanged**, runs. Its failing input for method 1 is the factor 2 removed from the action ($S_x / \sqrt 2$ = 0.1124 against 0.158944; arithmetic, not run at plan time). The Euclidean metric cannot fail (a): its path lies on the $x$ axis, where the two metrics agree; P2 guards method 1's metric |
+| 17 | § 7, P1 (b) and (c) | the lowering near the string; the lowering to the other axis | **Not run:** they guard method 2 only |
+| 18 | § 7, P2, the metric | | **Unchanged**, runs: it guards $M_{\mathrm{eff}}$, the action, and the equal-arc reset of method 1 and of its sub-strings |
+| 19 | § 7, P3, the action's gradient | | **Not run:** it guards method 2 only |
+| 20 | § 7, P4, the quadrature | | **Unchanged**, runs (a print of the rule of § 6 (a)) |
+| 21 | § 7, P5, "NOT CONVERGED and NOT LOWER are set from the methods' end values" | | **Replaced:** NOT CONVERGED is set from method 1's end values; the NOT LOWER input is not run |
+| 22 | § 7, C9; A2, history (3); amendment 4, H1 to H4; C8, "(192 at the go if any row needs it)" | | **Unchanged**; C9 and history (3) run with the path controls (D1 of the records); no row needs C8 at 192 |
+| 23 | A2, "per row and per path method", $k_q$ and the word under the wide signal; A3, the prints "on the final path of each method of each print row" | | **Method 1 only**, at 96 |
+| 24 | Amendment 3 § IV, part a: "On image $k$ of the final path of each method"; "One word per method and path row" | | **Method 1 only:** read on method 1's final path (the kept refined images included), with $k_u$ and the highest image of that path; one word per path row, three in all. Tests 1, 2 and 4 of amendment 3 and tests 5 and 6 of amendment 4 § I unchanged |
+| 25 | Amendment 3 § IV, part a, test 3: $E(k_u) - E_0 \lt 0.2$, "ten times the energy the amended perturbation of § III puts in an image" | its basis was method 2's perturbation | **Unchanged** at 0.2; no image of method 1 carries a perturbation (image 0 is an unperturbed end, the initial path linear), so 0.2 stands as the plan's choice with no basis on these rows |
+| 26 | Amendment 4 § I, the point closures on the ends at 144 (the vacuum-region closure of K = 300 that reads NOT MET) | | **Unchanged**, a plan-time print; no path row starts from an end at 144 |
+| 27 | Amendment 3 § IV, part b: "One word per method, grid and pair of K with path rows" | | **Replaced:** one word per pair of K at $N$ = 96 on method 1's paths, three pairs (300 and 500; 300 and 1000; 500 and 1000, the author's pair). The tests and the band rule are unchanged: the band of C8 is stated in spacings, C8 was met at 96, 97 and 144, and no word or band of part b used the grid at 144 except as a grid to read on. A pair with a trimmed or cut row takes its word from the test order of amendment 3 § IV as written (NOT SCORED, NOT RUN with no path row; NOT SCORED, ONE K with path rows at one K; then NOT SCORED by a path word); no rule is added |
+| 28 | Amendment 3 § IV, part b, "What can be said in advance": one spacing is reached only at K = 300, $N$ = 144 | | **Replaced:** at 96 no design ratio reaches one spacing (0.73, 0.64, 0.54 at K = 300, 500, 1000), and LATTICE-LIMITED is the word the record makes likely on every pair (§ IV) |
+| 29 | Amendment 4 § II, "the prediction of a $K^{-1/4}$ ratio is untested on these grids" | | **Replaced:** "the prediction of a $K^{-1/4}$ ratio is untested on this grid ($N$ = 96)", beside the same three words |
+| 30 | Amendment 4 § II, "print path rows at K = 300, 500 and 1000, two grids each, queued from K = 300 and cut from K = 1000" | | **Replaced** by row 5 |
+| 31 | Amendment 4 § III (8), "The ends at 144 nodes are left out ... a later amendment can add them" | the rows HE at 144 | **Not computed** |
+| 32 | Amendment 4 § III (9), "then the path rows in the order of amendment 3 § III"; "The wall cap fixed at the go covers the rows HE" | | **Replaced** by § II: places 0 to 5, the cap of 48 hours |
+| 33 | Amendment 4 § III (10), the power estimate of each path row; its reads at 144 | | **Unchanged** at 96; the reads at 144 stay plan-time prints |
+| 34 | Amendment 4 § V, "Open to the author", point (2), on a point closure at K = 300 on 144 nodes | | **Unchanged**, a plan-time point for the results post |
+| 35 | § 9, XE6 and XE8 | | **Unchanged**, on the three path rows |
+| 36 | § 9, XE7, "the lowered action is below the string's by more than 5 percent" | a comparison of the two methods | **Not computed:** not scored |
+| 37 | § 11, blindspot: "Unvalidated instrument" (the lowering); "Artifact read as result" (the step of the path methods, guarded by "two methods and the convergence words") | | **Replaced:** the lowering is not run; the step is guarded by method 1's convergence words and P1 (a); the distance of one method's action from the least action is a limit (§ V), not a guarded artifact |
+| 38 | § 11, consumers, "P1 to P5" for the print rows' numbers; research body, `m5_64_path.py` "(stage P, P1 to P4)" | | **Replaced:** P1 (a), P2, P4, P5; `m5_64_path.py` holds method 1, the refinement, the action, P1 (a), P2, P4 and the path inputs of P5. The lowering and P3 are not written |
+| 39 | § 12, the size of a path row, the queue, the cut order ("method 2 of the print row at 144, then its method 1, then method 2 at 96, then its method 1"), the memory at 144 | | **Replaced** by §§ I and II |
+| 41 | § 7, "R1, R2, P1 and P4 run first; ... P2, P3 and P5 before any row" | the order of the controls | **Replaced** for the path stage by the queue of § II: the timing unit of place 0 runs 20 iterations of method 1 before P1 (a) and P2, records wall times and counts only, and its state is discarded, so nothing of an unguarded instrument enters the record; P1 (a), P2, P4 and P5 run before any path row |
+| 42 | § 8, "the word of each method, $\Delta E$, and $S$ of both methods" | | **Method 1 only** |
+| 43 | § 11, faults, "on the lattice functional (P2 to P4) before any path row" | | **Replaced:** P2 and P4 |
+| 44 | A2 (4), the thin-ring variant of the histories | | **Unchanged**: history (3) runs as A2 writes it, its variants included |
+| 40 | The note "The goes of the path stage" (2026-12-04, drafted below amendment 4, never part of the published plan) | two goes | **Withdrawn:** one go covers the cut set |
+
+### IV. Which words the rows at 96 can reach
+
+**The geometry of record at 96.** The design half-gap radius over the spacing is 0.73, 0.64 and 0.54 at K = 300, 500 and 1000 (§ 4). The record of stage S2 holds no closure core: no print row read a closure, and the top gap stayed above 0.54 at every node of every end. The closure cores of record at 96 are those of stage S at its first closure ([`m5_64_stage_s.json`](../data/m5_64_stage_s.json)): $\rho_t$ = 0.91 spacings (K = 150), 0.81 (300), 0.67 (500), none at 1000 (B kept), each 1.04 to 1.11 times its design ratio. The one read at or above the gate in the record, 1.70 spacings on S300-144, was at the onset of a closure, about 1.5 times its design ratio, and fell below the gate two reads later. These are static descents from the seed, not paths: they set the scale, not the word.
+
+**The words of a path (§ 6 (f), method 1).**
+
+| Word | An Outcome Of A Row At 96 That Reaches It | In The Geometry Of Record |
+| --- | --- | --- |
+| CUT | the trim, the cap, or a failed P1 (a) or P2 | rules of § II |
+| NOT CONVERGED | method 1 at its cap of 4000, STALLED or ABNORMAL | no path has run; P5 sets it from end values |
+| START NOT AT MINIMUM | a dip below $E_0$ before the highest image beyond $10^{-8} \lvert E_0 \rvert$ | possible: the ends are not stationary (amendment 4 § III (1)), and a row HE may read a direction of negative curvature |
+| B CHANGE UNRESOLVED | B changes between two images with no signal after two rounds | reached by P5 on synthetic sequences |
+| ORDER NOT READ | the first slip signal and the first closure on one image | the static word of S150-96 and S300-96 |
+| LATTICE SLIP | a slip signal first | the static word of S500-96 |
+| CLOSURE AFTER EXIT | the first closure past the exit | reached by P5 |
+| UNRESOLVED CLOSURE, PRINT | a closure first, $\rho_t \lt 1.25 h$ at $k_u$ | the likely closure word: every read of record at 96 lies below 1.25 h |
+| GAP CLOSURE, PRINT | a closure first, $\rho_t \ge 1.25 h$ at $k_u$, with the conditions on B and on robustness of test 10 of § 6 (f) | needs 1.71 (K = 300) to 2.31 (K = 1000) times the design radius, above every onset read of record at 96: **reachable, not expected** |
+
+**Part a of OW64-2 (reading (ii)), on the ends at 96** (amendment 4 § I): MET is reached by a relaxed straight core ($\rho_{ii}$ = 1.022 to 1.041), by a point closure of one spacing in the vacuum region (2.05 to 7.42) and by a point closure at the core's least gap of two or three spacings (1.51 to 14.15); NOT MET by a point closure at the core's least gap of one spacing (0.098, 0.170, 0.342 at K = 300, 500, 1000). Both words are reachable at each K on the row's own image 0, and which one is set by the size and the place of the closing core against the spacing (the sentence of amendment 3 § IV, kept). The NOT SCORED words follow the path words above; BARRIER BELOW FLOOR needs a first closure within 0.2 of $E_0$.
+
+**Part b of OW64-2, per pair at 96.** With $r_1$ and $r_2$ the reads of $\rho_t$ at $k_u$ in spacings at the lower and the higher K (one spacing for both), the band rule gives:
+
+| Word | Reads That Reach It | Against The Design At 96 |
+| --- | --- | --- |
+| NOT SCORED, NOT RUN; NOT SCORED, ONE K; NOT SCORED | no path row; path rows at one K (the trim); a path word other than the two closure words | reachable by the trim and by the path words |
+| LATTICE-LIMITED | $r_1 \lt 1.0$ or $r_2 \lt 1.0$ | the likely word on every pair |
+| NOT RESOLVED, POINT CORE | both at least 1.0, a point at $k_u$ | needs both reads at least 1.37 (K = 300), 1.56 (500) or 1.85 (1000) times design |
+| NOT RESOLVED | both at least 1.0, the band holding the predicted ratio and 1: for one, $r_1 = r_2 = 1.0$ on 300 and 500 or on 500 and 1000 | the same |
+| NOT MET | both at least 1.0, the band without the predicted ratio: $r_1 = r_2 = 1.0$ on 300 and 1000 (band 0.76 to 1.32 against 0.740); $r_1 = 1.0$ with $r_2 \gt 1.101$ on 500 and 1000, $r_2 \gt 1.150$ on 300 and 500 | the same |
+| MET | the band holding the predicted ratio and not 1: $r_2 = 1.0$ with $r_1 \ge 1.305$ on every pair, and at most 1.47, 1.54 or 1.74 by pair (the audit of this amendment) | needs 1.79 (K = 300) or 2.03 (K = 500) times design at the lower K; the reader returns $\rho_t$ in steps (the lowest value at or above one spacing is 1.021), which raises these to 1.333 spacings, 1.82 and 2.07 times design |
+
+**Named.** Every word of part b other than LATTICE-LIMITED and the NOT SCORED words is reachable by the rule but not in the geometry of record: at 96, LATTICE-LIMITED **cannot be expected to fail** on any pair. The author expected as much of these grids: the ratio "will most likely read "not resolved" whichever pair runs" (the author's phrase, not the plan's word NOT RESOLVED, which needs both reads at one spacing). It is reported with "untested on this grid" (row 29 of § III) and is not evidence for or against the prediction. GAP CLOSURE, PRINT is reachable and not expected. The labels of the rows HE are unchanged with their reachability (amendment 4 § III (6)).
+
+### V. What the cut set cannot show
+
+| Limit | Reason | Filed |
+| --- | --- | --- |
+| No least action over paths, and no lowering of the action near the string | method 2 not run; the only action is a minimum-energy path's, which on the toy of P1 lies 56 percent above the least action (0.1589 against 0.1020, fact 12) | [M5.67](m5_67_task_details.md) |
+| No read of how $\Delta E$, $S$, $k_u$, $\rho_t$, the budget by term or the words change with the grid | one grid | M5.67 |
+| The grid with the larger cores: the one design ratio of the path rows above one spacing (K = 300, $N$ = 144, 1.10) and the grid of the one core of record at the gate (S300-144) | the rows at 144 cut on cost; the author: "The lowest $K$ has the largest core, so it is the most informative row for the budget" (the budget by term of OW64-2, not a compute budget), and the largest core of the rows was at 144 | M5.67 |
+| Part b of OW64-2 as a test | LATTICE-LIMITED cannot be expected to fail at 96 (§ IV); cores of 1.25 spacings need 164 to 223 nodes (amendment 4 § II), and under the band rule of amendment 3 MET needs more than that: about 2.5 spacings at the lower K for the pair 300 and 500, 1.9 for 500 and 1000 (the audit of this amendment) | M5.67 (the rows on finer grids, which state this limit) |
+| GAP CLOSURE, PRINT | not expected at 96 (§ IV) | M5.67 |
+| The Hessian print on the ends with the larger cores | the rows HE at 144 left out | M5.67 |
+| Any row trimmed at launch | the projection (§ II) | listed in the record; M5.67 |
+
+### VI. What was known, faults, deviations, not computed, open to the author
+
+**Known when this was written:** the plan, amendments 1 to 4, the records of stages S and S2, the author's answers up to 2026-12-04, and the maintainers' decision of 2026-12-04. Nothing of the path stage had run and no script of it existed. **The cut was made on cost alone, before any path read:** which rows run follows from the units of § 12 and the cap, not from a number any path could give. It was not blind to the design table of § 4 and the reads of stage S, which show that it removes the grid with the larger cores (§ V), nor to the plan-time reads of amendment 4 § I on the ends at 144, among them the one point closure that reads NOT MET (K = 300, in the vacuum region), which no path row of the cut set starts from; 96 was kept over 144 on cost (a path row at 144 costs 3.4 times one at 96 in node-evaluations, with about 3.4 times its memory).
+
+**The fault this amendment answers.** § 12 sized the path rows (two rows, $4.1 \times 10^{12}$), amendment 3 § III raised them to six ($1.2 \times 10^{13}$), and amendment 4 § III (9) left the wall cap to the go: no section set the size against a limit, so the queue frozen for the go could not run within any cap one go holds, and its cut order would have removed most of it. The note on two goes split the rows without sizing either go. **The rule here:** every go of this task states the size of what it covers at its caps in the units of § 12, holds what it plans under 48 hours across the range of an estimate from a class of record, measures again in its first unit, and trims before the launch by a cut order fixed in advance (§§ I, II).
+
+**Deviations.** None at the plan. **The audit.** This amendment was audited in a fresh context before the go (no blocker; four major findings, among them the size of the refinement and the wording of the trim; fourteen minor); all were folded and the folds were not audited again.
+
+**Not computed.** Method 2 at every K, with P1 (b), P1 (c), P3 and XE7; the path rows at $N$ = 144; the rows HE at 144; path rows on finer grids (amendment 4 § II); PATH1000-96 where the projection trims it; a least action over paths, or a lowered action; any comparison of grids or of methods; any machine rate or time in this file other than the cap; and everything amendment 4 § V lists. The first four are filed in [M5.67](m5_67_task_details.md).
+
+**Open to the author.** Nothing has to be asked before the go; the plan post of the stage states the cut and asks whether the set is the most useful one for one go. For the results post of the path stage: the cut and its reason (cost); the action of each path as the action of a minimum-energy path, an upper bound that no lowering tested; part b expected LATTICE-LIMITED at 96 and recorded as untested on this grid; the backlog task M5.67.
