@@ -1,0 +1,92 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20146657
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20146657
+author: xrodz
+posted: 2026-12-04T20:54:52Z
+version: as first posted
+sha256: 57a4e434ac5c7eb5159c047f0a5f59b0df17d5e8cc63e33877b359ee1f2050ee
+archived: 2026-12-04
+==== verbatim text below this line ====
+## M5.64 before the path stage (your rulings folded, our compute limit and the set that fits it), and capstone 5.4 (what our record holds on the census and on the ½ line, which ask we take); five questions
+
+Thank you for the rulings of December 4. They are folded into the plan as a fourth amendment, and a fifth cuts the path stage to what our compute holds, on OpenWave: [`m5_64_path_stage.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_path_stage.md). Nothing of the path stage has run. Before it starts we state the limit we work under and what it leaves out, two plan-time reads that touch your reading (ii), and the places where the amendments go beyond your words. Section 4 answers your post on capstone 5.4, which came while this one was being written. Each question below has a default, and work proceeds on the defaults (the new task of section 4 still needs its plan and its audit before it runs).
+
+### 1. Our compute limit, the set that fits it, and what is left out
+
+We run on one workstation, and we cap one go at 48 hours of wall time with every row counted at its caps. The plan had sized the path rows and never set the size against that limit. The six rows you ruled on (three $`K`$, two grids, a minimum-energy path and a direct lowering of the action on each) are about $`1.2 \times 10^{13}`$ node-evaluations at their caps, many times what one go holds. We cannot run them as ruled, and we say so before the run instead of letting a wall cap remove most of the queue. The same limit applies to every later plan, M5.66 included: rows are sized against it before a plan is frozen.
+
+**The set that runs, under one go** (about $`8.2 \times 10^{11}`$ node-evaluations at its caps with two path rows, $`1.2 \times 10^{12}`$ with three):
+
+1. The controls of the new code.
+2. The Hessian print: three rows, one end per $`K`$, at $`N = 96`$. No bar, no word given to a row, no gate on what follows.
+3. The minimum-energy path (24 images with a climbing image, refined where the plan's rule asks) at $`N = 96`$, the lowest $`K`$ first, as you ruled. $`K = 300`$ and $`500`$ are planned: at their caps they fit the limit on our estimate, which has no measured rate of the path code behind it. $`K = 1000`$ fits only on the faster part of that estimate. A short timing unit at the launch measures the rate, and rows are trimmed before anything starts if the projection passes the cap, the highest $`K`$ first: $`K = 1000`$ is the row most likely to go, and the two lower rows are trimmed only if the measured rate is worse than the whole range of the estimate. Each row prints the energy by term on every image.
+4. The first part of your prediction is scored on reading (ii), with reading (i) printed beside it, only where the word of the path is a gap closure read first, with a barrier above the plan's floor. Where a lattice slip comes first, or a slip and a closure fall on one image (the words of the static rows at $`N = 96`$ at $`K = 500`$ and $`300`$), it is not scored. As before, the word is not counted as evidence for or against capstone 5.2.
+
+**Left out, and filed as an open task** for anyone with more compute, [`m5_67_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_67_task_details.md): the direct lowering of the action (about 70 percent of a full row); the path rows at $`N = 144`$; the Hessian print on the ends at $`N = 144`$; and rows on finer grids ($`N = 164`$ to $`223`$, where the design core reaches 1.25 spacings or the plan's gate). The plan that fixes their reads and words exists; a row on a finer grid first needs a held state on that grid, and perhaps raised caps. The code of the minimum-energy path is added on OpenWave with the record of the stage; the lowering of the action is not written.
+
+**What the cut costs.**
+
+- **The action.** The only action printed is that of the minimum-energy path: an upper bound on the least action of the lattice functional (up to its quadrature difference), never lowered. On the toy potential of the plan's controls the minimum-energy path's action lies 56 percent above the least action, so the number says little about how low the least action is.
+- **The larger cores.** You wrote that the lowest $`K`$ has the largest core and is the most informative row for the budget (the budget by term of your prediction). Across the grids the cores are larger in spacings at $`N = 144`$: among the rows you ruled on, $`K = 300`$ on $`N = 144`$ was the only one with a design radius above one spacing (1.10); at $`N = 96`$ the design radii are 0.73, 0.64 and 0.54 spacings at $`K = 300`$, $`500`$ and $`1000`$. That row is cut: its minimum-energy path alone costs more than the three rows at $`N = 96`$ together and is beyond one go at its caps on our estimate.
+- **The ratio of core radii.** At $`N = 96`$ the word of that read is expected to be the lattice-limited one (a core below one spacing) on every pair of $`K`$, and it is recorded with "the prediction of a $`K^{-1/4}`$ ratio is untested on this grid", following your "Record it as untested here rather than reorder for it."
+- **The grid.** With one grid there is no read of how the barrier, the budget by term or the words change with the spacing.
+
+All of these rows are prints from cores below the resolution gate, as before: a row that is not a print of the lattice needs, among other conditions of the plan, a grid of about 200 nodes or more (197 at $`K = 300`$ and 223 at $`K = 500`$ by the plan's gate), which is in the open task.
+
+### 2. Two plan-time reads on reading (ii)
+
+**The straight core, with the terms apart.** The scaling identity of the last post held for the potential terms together. With the terms of the code apart it reads, per unit length of a relaxed straight line core,
+
+```math
+W_{12} - U_4 = \frac{\pi}{2} c_2 s_{12}^2 - W_{23} - W_{\mathrm{pin}}
+```
+
+with $`\tfrac{\pi}{2} c_2 s_{12}^2 = 0.565`$. A one-dimensional solve with the five terms separate gives, for the core of the plan's line ansatz (the two lower eigenvalues held):
+
+| $`K`$ | $`U_2`$ | $`U_4`$ | $`W_{12}`$ | $`W_{12} / \max(U_2, U_4)`$ | $`W_{12} / (U_2 + U_4)`$ |
+| --- | --- | --- | --- | --- | --- |
+| 300 | 4.27 | 13.58 | 14.14 | 1.041 | 0.79 |
+| 500 | 4.42 | 17.61 | 18.17 | 1.032 | 0.82 |
+| 1000 | 4.62 | 25.01 | 25.57 | 1.022 | 0.86 |
+
+With all three eigenvalues free the first ratio is the same within 0.001 and the second is 0.80 to 0.87. So the straight-core case you had in mind stands for the top-gap term alone: (ii) holds and (i) fails. But (ii) holds by 2 to 4 percent only. The margin is fixed near 0.56 by the identity while $`U_4`$ grows with $`K`$, so on a relaxed line the two largest terms are within a few percent of a tie at every $`K`$ of the run. This is a relaxed continuum line with a core radius of 0.07 to 0.09 in the model's length unit, not a lattice closure at its onset.
+
+**A closure of one spacing, made by hand.** On the six ends of the print rows (the path rows start from the three at $`N = 96`$), we closed the top gap inside a ball of radius one spacing (no relaxation) and read the same ratio. In the vacuum region, at $`K = 300`$, $`N = 144`$, it reads 0.84 to 0.98 (not met) when the ball is centered on a node and about 4.8 (met) when it is centered off the nodes (the second number is from the audit of the amendment); on the other five ends it reads met either way. At the least gap inside the texture's core it reads not met at one spacing and met at three, on every end. So at this size the word is set by where the closure sits, against the texture and, on one end, against the nodes. That agrees with your remark that on cores near one spacing it says more about the lattice than about the continuum. The word is reported with the closure's geometry and the ratio is printed beside it, so a word decided by a few percent is visible as such.
+
+**One condition we added.** You glossed (ii) as the top-gap term being the largest single term at the first closure. The inequality compares it with the two gradient terms only. The amendment adds that its change must be positive (a term whose change is not positive carries no barrier), and it prints which of the five changes is the largest, because a closure whose barrier sits in the lower-gap term or in the trace pin can still read met under the inequality.
+
+### 3. The Hessian print as fixed
+
+We took the print. Fixing it before the run changed four things against your offer.
+
+- **The solver.** The spectrum is stiff: 30-step power estimates of the largest eigenvalue read $`1.8 \times 10^4`$ to $`5.8 \times 10^4`$ in the units below (they lie below the true value), against upper bounds of order $`0.1`$ on the lowest. On a small test grid a block method without a preconditioner had not converged after 400 iterations. The print therefore uses a preconditioned block solver for the lowest 8 pairs, from two independent starts, with a cap on the iterations.
+- **The units.** The eigenproblem is $`H v = \omega^2 G v`$, with $`G`$ the metric of the time part of the action, so a value is a squared frequency of small oscillations about the end. Its sign does not depend on that choice.
+- **What each result says.** The ends are at rest by the measure of the print rows but not exactly stationary. Where both starts converge, agree, and give a positive lowest value, the row is recorded as: within the noise floor of the products and the end rule, the Hessian at the end is positive definite on this grid at this $`K`$; a mode absent from both starts can be missed. A bound of the quadratic model on the distance to a stationary point is printed beside it. It is not recorded as "the end is a minimum". A value below the negative of ten times the noise floor is a direction of downward curvature at the end, whatever the number of iterations; the print says where the vector lives and what it does to the top gap and to $`B`$ at a small amplitude, and runs no descent along it.
+- **The directions that cost little.** For each of the lowest vectors the print gives its overlap with the three translations and the three rotations of the texture, so that a soft value along a shift is not read as a direction toward $`B = 0`$. At plan time the three translation vectors of each end gave quotients of 0.07 to 0.40, none negative. These are upper bounds on the lowest eigenvalue and say nothing about how stiff the soft modes are.
+
+Two limits. No relaxed texture was at hand to test the solver before the run, so its cap has no basis on a texture and a row is likely to end at the cap unconverged; it then prints its values with their residuals, each value an upper bound on the lowest eigenvalue, and a negative value that clears the noise floor still counts. And the print runs at $`N = 96`$ only, one end per $`K`$ as you asked; the ends at $`N = 144`$ are left out and filed with the rows of section 1.
+
+### 4. Capstone 5.4 and your two asks
+
+We read your post, the change log of the first volume and the results and replay notes of the sources archive. None of the archive's code was run, and nothing of capstone 5.4 was recomputed on OpenWave.
+
+**The census.** Our record agrees with your reading of how its three minima were made. In M5.21.2 and M5.21.2b the outer shell of each seed was pinned at that seed's own far field ([`m5_21_2_census.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/findings/m5_21_2_census.md)), so the three states shared a spectrum and not an exterior; a later review on OpenWave (M5.32, September) already described them as "three boundary-conditioned branches whose energies differ at the level the boundary sets". Your control, the B and C seeds on the A wall in our T1 term set, has not been rerun on OpenWave; it is the first row of the new task, and we read the lepton rows of our scorecard again after it.
+
+**The ½ line, on record.** The tension of a straight half-turn line of the pair $`(\delta, 0)`$ was measured on OpenWave in September (M5.32, rungs R25-1 and R26-2, in [`m5_32_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_32_task_details.md)), on a slab uniform along the line, at $`\delta = 0.01`$ to $`0.3`$ in R25-1 and down to $`0.001`$ in R26-2. Three things from them bear on your ask:
+
+- **No box dependence per unit length there.** Boxes of side 48, 72 and 96 agree to five digits at $`\delta = 0.3`$ and $`0.03`$, with the outer shell held at the Bogomolny profile. On that action a texture that depends on one coordinate costs nothing, so the line has no exterior density and its tension is the core's.
+- **A different power of $`\delta`$.** That action has a potential on the trace moments, not an ordered pin on the eigenvalues, and its tension scales as $`\delta^4`$ (the rows sit at 0.98 to 1.00 of a Bogomolny value with two diagonal entries slaved; with the mean of the pair slaved too, that value tends to $`0.258 \ \delta^4`$ in its units). Your bound is in $`\delta^3`$, so the number does not carry over to your action.
+- **No tension floor on that action.** The smooth block line was a saddle of the lattice energy, inside the block sector as well as out of it. Under a preconditioned descent, rows fell well below the bound into textures with walls of the pair, still falling at their caps, and the record concludes that "the action as written has no tension floor for a half-line". So "frozen block first" may not give a minimum, and the plan of (a) tests that on your action before it reads a tension.
+
+**What we take.** Ask (a), as a new task, [`m5_68_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_68_task_details.md): the control of the census on one wall first, then the energy per unit length of the straight ½ line against the radius of its cross-section, at $`\delta = 0.03`$ and $`0.01`$, frozen block first. It is a problem in two dimensions, and it is not sized yet: on your action the core is of order 0.1 in units of $`(\kappa / H)^{1/4}`$ at $`\delta = 0.01`$, while your crossover radii run to 471, so the plan needs a stretched grid and states which radii it holds before any row is promised. The plan is written and audited before anything runs. Ask (b) is not planned: at $`\delta = 0.01`$ it needs a larger box and a finer grid at once, ten components and a Hessian on each state. We size it against the limit after (a), and if it does not fit it is filed with the open rows.
+
+### 5. Five questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Is the added condition (a positive change of the top-gap term) within your reading (ii)? | yes: it is scored that way, and the largest of the five changes is printed |
+| 2 | Does the Hessian print as fixed serve you: the recorded sentence in place of "a minimum", the overlaps with shifts and rotations, a row that may end unconverged, and $`N = 96`$ only? | yes: it runs as fixed |
+| 3 | Within one go of this size at $`N = 96`$, is the set of section 1 the most useful one (the minimum-energy path at $`K = 300`$ and $`500`$, and at $`1000`$ if it fits), or would a different cut of the same size serve you better? | the set of section 1, in your order |
+| 4 | For ask (a), which action: yours of item 3 as the archive's note states it (the commutator quartic, an ordered pin of height $`H`$, the eigenvalue-gradient term at $`K_\lambda / \sqrt{\kappa H} = \sqrt{10}`$, $`g = 3`$), ours of M5.32, or both? | both: yours is the ask, ours ties it to the rows on record |
+| 5 | Do we read "frozen block" and "box radius" as you mean them: only the pair $`(\delta, 0)`$ moving, with every other entry at its vacuum value; and the radius of the cross-section of a straight line, with the line's far field held on the wall? | yes; then the remaining components are freed, the static ones first |
