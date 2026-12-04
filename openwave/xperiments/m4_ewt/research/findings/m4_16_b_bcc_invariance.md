@@ -8,13 +8,13 @@
 
 ---
 
-## 1. Formula Inputs & Radial Cancellation
+## 1. Formula Inputs & Amplitude Cancellation
 
 In the M4.7 engine, $\alpha_G$ is computed from inputs that carry no separation, so the engine assigns it one value at every scale. Whether M4's equations make the coupling vary is not tested here and stays open ([M4.16 § 6](m4_16_running_coupling.md#6-road-to-partial-validation-running-coupling)).
 
 - **Algebraic Cancellation of the Wave Amplitude $x$:** For $S_{\text{total}}(x) = 4\pi(\pi x)^2 + \pi x(\pi x) + \pi x^2 = x^2 A_\pi$ with $A_\pi = 4\pi^3 + \pi^2 + \pi$, the ratio
   $$\frac{x^2}{S_{\text{total}}(x)} = \frac{1}{A_\pi}$$
-  is independent of the wave amplitude $x$ for any $x > 0$. This cancellation is the algebraic identity behind the independence of $\alpha_{\text{geom}}$ from the wave amplitude, not from a radial separation.
+  is independent of the wave amplitude $x$ for any $x > 0$. The length that cancels is the wave amplitude, not a radial separation; this is why $A_\pi$, and so $\alpha_{\text{geom}} = 1/(A_\pi - \varepsilon_M)$, carries no amplitude.
 - **Global BCC Coupling Formula:** The coupling is computed from global invariants without a radial coordinate $r$:
   $$\alpha_G = \frac{\alpha_{\text{geom}}}{A_\pi^4 N_{\text{geom}}^3 K_{WC} \sqrt{N_{\nu,\text{eff}}}}$$
   where $\alpha_{\text{geom}}$, $A_\pi$, $N_{\text{geom}}$, $K_{WC} = 10$, and $N_{\nu,\text{eff}}$ (from `gravity_sector`) are scale-independent lattice/sector quantities.
@@ -26,7 +26,7 @@ In the M4.7 engine, $\alpha_G$ is computed from inputs that carry no separation,
 
 | Item | Classification | Result / Status |
 | :--- | :--- | :--- |
-| $x^2 / S_{\text{total}}(x) = 1 / A_\pi$ | **Algebraic identity** | Verified for any wave amplitude $x > 0$ (`test_r_cancels_in_ratio`). |
+| $x^2 / S_{\text{total}}(x) = 1 / A_\pi$ | **Algebraic identity** | Holds for any $x > 0$ by algebra; the test checks seven values from `1e-35` to `1e10` (`test_r_cancels_in_ratio`). |
 | `alpha_g_bcc()` signature & repeatability | **Property of the formula** | Accepts no radial parameter, by construction (`test_no_radial_parameter_in_formula`); returns the same value on repeated evaluation (`test_alpha_g_repeatable_evaluation`). |
 | CODATA comparison | **Numerical benchmark** | $\alpha_G(\text{BCC}) = 1.7526511766 \times 10^{-45}$ vs. CODATA $1.7518107074 \times 10^{-45}$; relative error `0.047977 %` (`test_alpha_g_matches_codata`). |
 
@@ -34,7 +34,7 @@ In the M4.7 engine, $\alpha_G$ is computed from inputs that carry no separation,
 
 ## 3. Reference Numerical Output (Verified against `m4_16_b_bcc_invariance.py`)
 
-- $x^2 / S_{\text{total}}(x)$ evaluated at any test amplitude: `7.297336344065e-03`
+- $x^2 / S_{\text{total}}(x)$ at the script's sample value `2.50e-15`: `7.297336344065e-03`
 - $1 / A_\pi$ ($A_\pi = 4\pi^3 + \pi^2 + \pi$): `7.297336344065e-03`
 - $\alpha_G\text{ (BCC)}$: `1.7526511766e-45`
 - $\alpha_G\text{ (CODATA)}$: `1.7518107074e-45`
@@ -61,4 +61,4 @@ The $\alpha_G$ column is the single engine value, the same on every row; only $(
 - **Question:** Does the gravitational coupling $\alpha_G$ run with scale?
 - **Answer:** The engine's formula has no scale input. Whether M4's equations make the coupling vary stays open ([M4.16 § 6](m4_16_running_coupling.md#6-road-to-partial-validation-running-coupling)).
 - Unlike the post-hoc boundary onset profiles examined in M4.16, $\alpha_G$ in the M4.7 engine is computed from global lattice invariants with no separation among its inputs, so the engine assigns it one value at every scale by construction; this note evaluates no M4 equation at a separation $r$. Distance dependence in gravitational interaction enters through the $1/r^2$ geometric factor, with `0.047977 %` relative difference vs. CODATA.
-- The gravitational coupling alpha_G is a function of the local effective density N_nu,eff. In the uniform vacuum (N_nu,eff = N_nu,stat) it is constant everywhere. In regions with a different effective energy or medium state (modeled via a different N_nu,eff), the formula yields a different value. This is not QFT running with momentum or energy scale, but a dependence on the local medium state implied by the definition of N_nu,eff, while any dynamical derivation of how that state varies in space remains an open question.
+- The gravitational coupling $\alpha_G$ is a function of $N_{\nu,\text{eff}}$. In the uniform vacuum, where the statutory background density takes its vacuum value $N_{\nu,\text{stat}}$ and $N_{\nu,\text{eff}} = N_{\nu,\text{stat}} / X_{\text{eff}}$ (with $X_{\text{eff}}$ from `compute_X_eff`), it is constant everywhere. In a region with a different medium state, which would correspond to a different $N_{\nu,\text{eff}}$, the formula would yield a different value. That would not be QFT running with momentum or energy scale but a dependence on the local medium state. The M4.7 engine computes one global $N_{\nu,\text{eff}}$, the wave engine's local density $\rho(r)$ does not feed $\alpha_G$, and how that state would vary in space remains an open question.
