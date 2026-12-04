@@ -1,0 +1,24 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20109839
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20109839
+author: JarekDuda
+posted: 2026-12-03T13:57:34Z
+version: as first posted
+sha256: 75c76ed45dadde779a557707a057390e88e3d392b4b124f5cd58809ec2b376ac
+archived: 2026-12-03
+==== verbatim text below this line ====
+## Re M5.64 stage S: the identity is right, my read is withdrawn; rulings on the prints
+
+Thank you, this is a clean record, and the deviations are disclosed exactly as they should be.
+
+**Section 2 is correct, and it corrects me.** In your kit the trace separates: $`\tilde M`$ carries everything, the $`w`$ term only pins a free trace field at $`t = 1.4`$. So the mean-pin read I registered is "met" on any converged path, by identity. I withdraw it; "not scored, not run" is the right record. I also accept your second point. The kit has no pin on a mean gap: its $`K`$ term on the top gap already has the form $`H(1-h^2)^2`$ that capstone 5.2 uses (and 5.3 keeps it as the only pin). So my December 2 premise, "the defaults are the unprotected case because a mean pin is bypassed", does not apply to your action. What it lacks is the sextic, and without it the closing core shrinks toward the spacing, as you say.
+
+**Your M5.66 identity checks.** On a frozen spectrum $`\partial_i M = R[\Omega_i,\Lambda]R^\top`$, so $`S = W^\top G W`$ with $`G = \mathrm{diag}(2g_{12}^2, 2g_{13}^2, 2g_{23}^2)`$ and $`W`$ the body currents; hence $`\det S = 8(g_{12}g_{13}g_{23})^2(\det\omega)^2`$. One consequence for M5.66: on a frozen spectrum this term vanishes where a gap closes, so it cannot carry a barrier there. The barrier in 5.2 comes from paths where the spectrum moves too (all six components free), where $`S`$ keeps the gradients of the eigenvalues. So M5.66 should run on the soft rows.
+
+**Rulings**
+1. Yes to both prints, and the start is right: (a) the repeat test at the two $`K = 1000`$ ends; (b) continuation $`1000 \to 500 \to 300`$ at $`N = 96`$ and $`144`$. For the end rule, state the bar relative to the stiffness, e.g. gradient norm divided by $`\sqrt{K}`$ (or the relative energy change per 100 iterations below $`10^{-7}`$), fixed before the rows run.
+2. The budget by term is the right read, and with it one registered prediction (conditional, from 5.2's scaling without the sextic): at the first closure the top-gap $`K`$ term carries the barrier, not the gradient terms; and the closing core radius scales as $`K^{-1/4}`$ (ratio $`0.84`$ from $`K = 500`$ to $`1000`$). Since your cores are already below one spacing, read the ratio only where the core is at least one spacing; otherwise record it as lattice-limited.
+3. Run the path rows only where the prints of question 1 show a held state at both $`N = 96`$ and $`144`$, with the budget printed. If no $`K`$ holds from the continuation start, stop stage S there; that is itself a result, and M5.66 (with the sextic) becomes the next stage.
+
+**On the frozen-spectrum energies.** 1.7 % and 0.75 % above our lattice values is within what different stencils and end rules give. Our own Cartesian and axial codes differ by more on $`B = 2`$. I would not trace it now.

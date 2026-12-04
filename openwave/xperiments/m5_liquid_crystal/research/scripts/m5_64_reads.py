@@ -608,6 +608,217 @@ def static_word(reads, end_word, cut, h, signal="narrow", order_rule="first", no
     return out
 
 
+# ----------------------------------------------------------------------------- the word of a print row (amendment 3)
+
+def print_word(reads, rec, signal="narrow"):
+    """Amendment 3, section II: the word of a print row (stage S2), by the first test that holds.
+
+    reads: the row's own history from its start (dicts of read_state). rec, the end record: cut (bool), not_run (bool),
+    end_word (AT REST, NOT AT REST, CAPPED, CUT), h, repeat (the repeat test's dict with "passed", or None when it did
+    not run), eps, G (printed).
+        1  cut before its end                                                     CUT
+        2  not run by the rule of section II                                      NOT RUN, START NOT HELD
+        3  tests 2 and 3 of section 5 (A2) on the row's own history                B NOT READ AT END, or the LOST word
+        4  B = 1 at the end, AT REST, no narrow slip signal and no top-gap
+           closure at the end, the repeat test passed                             HOLDS
+        5  any other case                                                         no label (with the prints)
+    Test 3 is static_word itself (unchanged); its test 4 (HELD) is replaced by test 4 above."""
+    sk = "slip_narrow" if signal == "narrow" else "slip_wide"
+    rt = rec.get("repeat")
+    prints = dict(end_word=rec.get("end_word"), eps=rec.get("eps"), G=rec.get("G"),
+                  repeat=None if rt is None else dict(passed=rt.get("passed"), checks=rt.get("checks")))
+    if rec.get("cut"):
+        return dict(word="CUT", test=1, signal=signal, prints=prints)
+    if rec.get("not_run"):
+        return dict(word="NOT RUN, START NOT HELD", test=2, signal=signal, prints=prints)
+    if not reads:
+        return dict(word="no label", test=5, signal=signal, prints=prints, note="no read in the history")
+    w = static_word(reads, rec.get("end_word"), False, rec["h"], signal)
+    if w["word"] == "B NOT READ AT END" or w["word"].startswith("LOST"):
+        w.update(test=3, prints=prints)
+        return w
+    end = reads[-1]
+    B_end = end["B"]
+    out = dict(k_u=w.get("k_u"), k_q=w.get("k_q"), k_b=w.get("k_b"), k_n=w.get("k_n"), signal=signal,
+               end_word=rec.get("end_word"), prints=prints)
+    clauses = dict(B_is_1=isinstance(B_end, int) and not isinstance(B_end, bool) and B_end == 1,
+                   at_rest=rec.get("end_word") == "AT REST", no_slip_at_end=end[sk] == 0, no_closure_at_end=not end["closure"],
+                   repeat_passed=bool(rt is not None and rt.get("passed") is True))
+    out["clauses"] = clauses
+    if all(clauses.values()):
+        out.update(word="HOLDS", test=4)
+        return out
+    out.update(word="no label", test=5, last_B=B_end)
+    return out
+
+
+def holds_at_k(w96, w144):
+    """Amendment 3, section II: HOLDS AT K if both grids read HOLDS; otherwise no label."""
+    return "HOLDS AT K" if (w96 == "HOLDS" and w144 == "HOLDS") else "no label"
+
+
+def _syn_read(B=1, closure=False, narrow=0, wide=None, rho=None, r_E=2.0):
+    """A synthetic read: only the keys the word tables use."""
+    return dict(B=B, closure=bool(closure), slip_narrow=int(narrow), slip_wide=int(narrow if wide is None else wide),
+                rho_t=rho, texture=dict(r_E=r_E))
+
+
+def print_word_check():
+    """The word-table check of print_word (a script check of the code, not a control of the plan): synthetic histories
+    and end records; each of the five tests reached, and for each test one input that must not reach it."""
+    h = 0.1
+    rest_ok = dict(passed=True, checks=dict(energy=True))
+    rest_bad = dict(passed=False, checks=dict(energy=False))
+    held = [_syn_read(), _syn_read(), _syn_read()]
+
+    def rec(**kw):
+        base = dict(cut=False, not_run=False, end_word="AT REST", h=h, repeat=rest_ok, eps=1e-11, G=1e-2)
+        base.update(kw)
+        return base
+    lost_slip = [_syn_read(), _syn_read(narrow=5), _syn_read(B=0)]
+    lost_closure = [_syn_read(), _syn_read(closure=True, rho=0.2), _syn_read(B=0)]
+    lost_unres = [_syn_read(), _syn_read(closure=True, rho=0.05), _syn_read(B=0)]
+    lost_order = [_syn_read(), _syn_read(closure=True, narrow=3, rho=0.2), _syn_read(B=0)]
+    lost_nosig = [_syn_read(), _syn_read(), _syn_read(B=0)]
+    notread = [_syn_read(), _syn_read(B="NOT READ")]
+    cases = [
+        # (name, reads, record, signal, word that must be given, word that must not be given)
+        ("1 reached: cut", held, rec(cut=True, end_word="CUT", repeat=None), "narrow", "CUT", None),
+        ("1 not reached: the same history, not cut", held, rec(), "narrow", "HOLDS", "CUT"),
+        ("2 reached: not run", [], rec(not_run=True, end_word=None, repeat=None), "narrow", "NOT RUN, START NOT HELD", None),
+        ("2 not reached: run, held", held, rec(), "narrow", "HOLDS", "NOT RUN, START NOT HELD"),
+        ("2 below 1: cut wins over not run", [], rec(cut=True, not_run=True, end_word="CUT", repeat=None), "narrow", "CUT", None),
+        ("3 reached: B NOT READ AT END", notread, rec(), "narrow", "B NOT READ AT END", None),
+        ("3 reached: LOST, SLIP", lost_slip, rec(), "narrow", "LOST, SLIP", None),
+        ("3 reached: LOST, CLOSURE", lost_closure, rec(), "narrow", "LOST, CLOSURE", None),
+        ("3 reached: LOST, UNRESOLVED CLOSURE", lost_unres, rec(), "narrow", "LOST, UNRESOLVED CLOSURE", None),
+        ("3 reached: LOST, ORDER NOT READ", lost_order, rec(), "narrow", "LOST, ORDER NOT READ", None),
+        ("3 reached: LOST, NO SIGNAL", lost_nosig, rec(), "narrow", "LOST, NO SIGNAL", None),
+        ("3 reached with a failed repeat test and NOT AT REST: the LOST word stands", lost_slip,
+         rec(end_word="NOT AT REST", repeat=rest_bad), "narrow", "LOST, SLIP", None),
+        ("3 not reached: B lost on the way and back to 1 at the end", [_syn_read(), _syn_read(B=0), _syn_read()], rec(), "narrow",
+         "HOLDS", "LOST"),
+        ("4 reached: HOLDS", held, rec(), "narrow", "HOLDS", None),
+        ("4 not reached: repeat test failed", held, rec(repeat=rest_bad), "narrow", "no label", "HOLDS"),
+        ("4 not reached: repeat test not run", held, rec(repeat=None), "narrow", "no label", "HOLDS"),
+        ("4 not reached: NOT AT REST", held, rec(end_word="NOT AT REST"), "narrow", "no label", "HOLDS"),
+        ("4 not reached: CAPPED", held, rec(end_word="CAPPED"), "narrow", "no label", "HOLDS"),
+        ("4 not reached: a narrow slip signal at the end", held[:-1] + [_syn_read(narrow=2)], rec(), "narrow", "no label", "HOLDS"),
+        ("4 not reached: a top-gap closure at the end", held[:-1] + [_syn_read(closure=True, rho=0.2)], rec(), "narrow", "no label",
+         "HOLDS"),
+        ("4 narrow against wide: an exempt signal at the end holds narrow", held[:-1] + [_syn_read(narrow=0, wide=4)], rec(), "narrow",
+         "HOLDS", None),
+        ("4 narrow against wide: the same reads no label wide", held[:-1] + [_syn_read(narrow=0, wide=4)], rec(), "wide", "no label",
+         "HOLDS"),
+        ("5 reached: AT REST, B = 1, repeat failed", held, rec(repeat=rest_bad), "narrow", "no label", None),
+        ("5 not reached: HOLDS input", held, rec(), "narrow", "HOLDS", "no label"),
+    ]
+    rows = []
+    ok = True
+    for name, reads, r, sig, want, must_not in cases:
+        w = print_word(reads, r, sig)
+        good = w["word"] == want and (must_not is None or not w["word"].startswith(must_not))
+        ok &= bool(good)
+        rows.append(dict(case=name, word=w["word"], test=w.get("test"), want=want, must_not=must_not, good=bool(good)))
+        print("print_word check:", name, "->", w["word"], "(test %s)" % w.get("test"), "ok" if good else "NO", flush=True)
+    hk = [holds_at_k("HOLDS", "HOLDS"), holds_at_k("HOLDS", "no label"), holds_at_k("LOST, SLIP", "HOLDS"), holds_at_k("CUT", "CUT")]
+    hk_ok = hk == ["HOLDS AT K", "no label", "no label", "no label"]
+    ok &= hk_ok
+    print("HOLDS AT K check:", hk, "ok" if hk_ok else "NO", flush=True)
+    tests_reached = sorted({q["test"] for q in rows if q["good"]})
+    return dict(rows=rows, holds_at_k=hk, tests_reached=tests_reached, met=bool(ok and tests_reached == [1, 2, 3, 4, 5]))
+
+
+# ----------------------------------------------------------------------------- an added print of stage S2: roughness
+
+def roughness(f):
+    """The grid-scale roughness of a field f on the grid (a scalar per node, shape (N, N, N), or a matrix per node,
+    shape (N, N, N, 3, 3), Frobenius norm). For each lattice direction i, over the nodes n whose two neighbors along i
+    are both inside the grid (both sums over the same nodes):
+        rho_i = sum_n |f(n + e_i) - 2 f(n) + f(n - e_i)|^2 / sum_n |f(n + e_i) - f(n)|^2
+    and rho the same ratio with numerator and denominator summed over the three directions. A field smooth on a length L
+    reads about (h / L)^2; a node-to-node alternation reads 4; white noise reads 3. A print with no bar."""
+    f = np.asarray(f, float)
+    num = []
+    den = []
+    for ax in range(3):
+        n = f.shape[ax]
+        a = np.take(f, np.arange(2, n), axis=ax)
+        b = np.take(f, np.arange(1, n - 1), axis=ax)
+        c = np.take(f, np.arange(0, n - 2), axis=ax)
+        num.append(float(((a - 2 * b + c) ** 2).sum()))
+        den.append(float(((a - b) ** 2).sum()))
+    per = [num[i] / den[i] if den[i] > 0 else None for i in range(3)]
+    tot = sum(num) / sum(den) if sum(den) > 0 else None
+    return dict(rho=tot, rho_dir=per, num=sum(num), den=sum(den))
+
+
+def roughness_reads(M):
+    """The roughness print on one state M (N, N, N, 3, 3): (a) M; (b) the sorted eigenvalues l1 >= l2 >= l3; (c) the
+    gaps g12 and g23; (d) the minor block M - l1 e1 e1^T (skipped where the top gap closes at a node, h < 0.06)."""
+    lam, F = frames(M)
+    hg = lam[..., 0] - lam[..., 1]
+    out = dict(M=roughness(M), l1=roughness(lam[..., 0]), l2=roughness(lam[..., 1]), l3=roughness(lam[..., 2]),
+               g12=roughness(hg), g23=roughness(lam[..., 1] - lam[..., 2]), h_min=float(hg.min()))
+    if float(hg.min()) >= H_TH:
+        e1 = F[..., :, 0]
+        Nb = M - lam[..., 0][..., None, None] * np.einsum("...i,...j->...ij", e1, e1)
+        out["minor"] = roughness(Nb)
+    else:
+        out["minor"] = None
+        out["minor_skipped"] = "the top gap closes at a node (h < 0.06)"
+    return out
+
+
+def roughness_check():
+    """A script check of roughness on synthetic fields at N = 24 and 48: a smooth Gaussian (rho falling as h^2), the
+    seed's matrix field, the Gaussian plus a checkerboard of growing amplitude (rho rising toward 4), white noise (3)."""
+    out = dict(rows=[])
+    sm = {}
+    for N in (24, 48):
+        x, h, X, Y, Z = EN.mesh(N)
+        g = np.exp(-(X * X + Y * Y + Z * Z) / (2 * 1.5 ** 2))
+        cb = (-1.0) ** (np.arange(N)[:, None, None] + np.arange(N)[None, :, None] + np.arange(N)[None, None, :])
+        rg = roughness(g)["rho"]
+        rs = roughness(EN.field_of_q(EN.tex_q(X, Y, Z)))["rho"]
+        sm[N] = dict(h=h, gauss=rg, seed=rs)
+        out["rows"].append(dict(N=N, h=h, field="Gaussian, width 1.5", rho=rg))
+        out["rows"].append(dict(N=N, h=h, field="the seed's matrix field (noise-free)", rho=rs))
+        for amp in (1e-3, 1e-2, 1e-1, 1.0):
+            out["rows"].append(dict(N=N, h=h, field=f"Gaussian + checkerboard {amp:g}", rho=roughness(g + amp * cb)["rho"]))
+        out["rows"].append(dict(N=N, h=h, field="checkerboard alone", rho=roughness(cb)["rho"]))
+        rng = np.random.default_rng(6409)
+        out["rows"].append(dict(N=N, h=h, field="white noise", rho=roughness(rng.standard_normal((N, N, N)))["rho"]))
+    hr = (sm[48]["h"] / sm[24]["h"]) ** 2
+    out["ratio_48_24"] = dict(gauss=sm[48]["gauss"] / sm[24]["gauss"], seed=sm[48]["seed"] / sm[24]["seed"], h2=hr)
+    for r in out["rows"]:
+        print("roughness check: N %d %-40s rho %.5g" % (r["N"], r["field"], r["rho"]), flush=True)
+    print("roughness check: rho(48) / rho(24): Gaussian %.4f, seed %.4f; (h48 / h24)^2 = %.4f" % (
+        out["ratio_48_24"]["gauss"], out["ratio_48_24"]["seed"], hr), flush=True)
+    return out
+
+
+def main_s2():
+    """Stage S2 modes (amendment 3): --print-word-check --out FILE."""
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--print-word-check", action="store_true")
+    ap.add_argument("--roughness-check", action="store_true")
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    if a.roughness_check:
+        res = roughness_check()
+        if a.out:
+            Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+            Path(a.out).write_text(json.dumps(jsonable(res), indent=1) + "\n")
+        return
+    if a.print_word_check:
+        res = print_word_check()
+        print("print_word check", "passed" if res["met"] else "FAILED", "tests reached", res["tests_reached"], flush=True)
+        if a.out:
+            Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+            Path(a.out).write_text(json.dumps(jsonable(res), indent=1) + "\n")
+
+
 # ----------------------------------------------------------------------------- synthetic fields of the controls
 
 def profile(kind, r_true, K=300.0, rs=None):
@@ -1261,4 +1472,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--print-word-check" in sys.argv or "--roughness-check" in sys.argv:
+        main_s2()
+    else:
+        main()
