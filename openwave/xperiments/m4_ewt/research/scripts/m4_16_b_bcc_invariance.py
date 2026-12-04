@@ -16,9 +16,7 @@ Key points verified in this script:
 3. The engine's single coupling value (the formula has no scale input,
    so it is the same at every r by construction), listed beside the
    1/r^2 geometric dilution of two-body gravitational force.
-4. Consistency with null results from short-range gravity tests
-   (such as torsion-balance and space-based equivalence tests) and
-   agreement with CODATA reference data.
+4. Agreement with CODATA reference data.
 """
 
 import inspect
@@ -206,13 +204,6 @@ if __name__ == "__main__":
     for r_m in (1e-10, 1.0, 1e10, 1e26):
         force_ratio = (r_0 / r_m) ** 2
         print(f"  {r_m:14.2e} {ag:20.10e} {force_ratio:16.4e}")
-    print()
-
-    print("Experimental context:")
-    print("  Short-range tests of gravitational inverse-square behavior")
-    print("  (such as torsion-balance and space-based experiments) report")
-    print("  null results within experimental bounds, consistent with the")
-    print("  engine's single alpha_G value (this script does not test running).")
     print()
 
     print("Summary:")
