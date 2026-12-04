@@ -2,7 +2,7 @@
 
 > Opened 2026-11-30 from the author's posts of that day on discussion #186: the release of capstone 5.0 ([discussioncomment-20035493](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20035493), 19:43 UTC), which names the barrier as a place "Where your stacks could decide fastest", and the answer to the interim post of M5.62 ([discussioncomment-20036120](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20036120), 20:17 UTC), which puts it first after that task and gives it a form that can be coded. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: staged (2026-12-02), amended twice the same day and a third time on 2026-12-03 (the three amendment sections); stage S ran under the go of 2026-12-02.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
+**Status: staged (2026-12-02), amended twice the same day and a third time on 2026-12-03 (the three amendment sections); stage S ran under the go of 2026-12-02 and stage S2 (the print rows) under the go of 2026-12-03.** The plan at the end of this document (§ TASK PLANNING) freezes every row, rule and word before any run; nothing runs before its audit, the author's answer to its questions or the user's ruling to run on the defaults, and the user's go.
 
 ## The ask (2026-11-30)
 
@@ -994,3 +994,225 @@ In the units of § 12 (node-evaluations of equation (1) with its gradient): a PB
 ### VII. What was known, deviations, not computed
 
 **Known when this was written:** all of stage S (above), the author's answer of 2026-12-03, and the plan-time probes of § I and § IV. **Not known:** any repeat test on the K = 1000 ends, and any descent at K = 500 or 300 from them. **Deviations:** none at the plan. **Not computed:** capstone 5.3, named by the author and not read; the differences of the frozen-spectrum energies from the author's lattice values (the author: "I would not trace it now"); the Newton decrement beyond its diagonal estimate (the soft modes it misses are left to the repeat test); the protected barrier of M5.66; any number in physical units.
+
+## FINDINGS OF STAGE S2 (2026-12-03)
+
+Stage S2 alone ran, under the go of 2026-12-03 at 15:20 UTC: the six print rows of amendment 3 § II and control C10. No path row ran under this go. The plan in force was §§ 1 to 13, amendments 1 and 2, and amendment 3, frozen at commit `6d9654bd` before the go. The words below are given by the word table of amendment 3 § II and by nothing else, with the narrow slip signal of record and the word under the wide signal beside it. Every number is in lattice units. One print was added after the rows started (section 5 below); it gives no word.
+
+**Lead.** All six print rows read HOLDS, under the narrow and the wide signal alike.
+
+| K | Rows | Words | HOLDS AT K |
+| --- | --- | --- | --- |
+| 1000 | PA1000-96, PA1000-144 (print (a): the stored ends of stage S, no descent) | HOLDS; HOLDS | HOLDS AT K |
+| 500 | PB500-96, PB500-144 (print (b): from the K = 1000 ends) | HOLDS; HOLDS | HOLDS AT K |
+| 300 | PB300-96, PB300-144 (print (b): from the K = 500 ends) | HOLDS; HOLDS | HOLDS AT K |
+
+By the rule of amendment 3 § III, **print path rows run at K = 300, 500 and 1000**, two rows per K ($N$ = 96 and 144), queued from K = 300 upward, image 0 the end of that K's print row on that grid. They need a go of the path stage, before which P1 to P5, C9 and history (3) of A2 run (D1). No path row ran under this go.
+
+**What HOLDS says, and what it does not.** HOLDS says that a lattice state with B = 1 is at rest by the rest measure of § I and returns under the repeat test, from this start, with closing cores below the gate of § 4. It does not exclude a saddle: the rest measure is zero at a saddle, and it is not shown that the repeat test leaves a weakly unstable direction within its second continuation, which is capped at 2000 iterations and stopped after 290 to 347 on these rows. HOLDS does not show that these states are local minima of the lattice functional: nothing in this record tells a local minimum from a state on which the minimizer stopped. It is not METASTABLE AT K and not a branch of the model. The words of stage S stand as written (K = 150, 300 and 500 NOT METASTABLE AT K for descents from the seed, K = 1000 no label). A loss of B in stage S from the seed does not exclude a local minimum with B = 1 at the same K, and the rows here are descents from another start.
+
+### 1. The equations as coded
+
+The rest measure of a state (equation (7) of § I), with $G_n$ the gradient density of $E$ at node $n$ as a symmetric matrix, $d_n$ its diagonal in the node's eigenframe and $\omega_n$ its three off-diagonal entries times $\sqrt 2$:
+
+$$
+\varepsilon = \frac{h^3}{2} \sum_n \Big[ d_n^{\mathsf T} H_\lambda^{-1} d_n + \frac{\lVert \omega_n \rVert^2}{\kappa_L} \Big] ,
+\qquad \kappa_L = \frac{12 c_2}{h^2}
+$$
+
+$$
+H_\lambda = \kappa_L \mathbf{1} + \frac{8 K}{s_{12}^2} a a^{\mathsf T} + \frac{8 K}{s_{23}^2} b b^{\mathsf T} + \frac{2 w}{9} u u^{\mathsf T} ,
+\qquad a = (1, -1, 0) , \quad b = (0, 1, -1) , \quad u = (1, 1, 1)
+$$
+
+A print row's continuation ends AT REST if it ended at a stop other than the cap with $\varepsilon \le 10^{-10} \max(\lvert E \rvert, 1)$. The added print of section 5 reads, for a field $f$ on the grid and each lattice direction $i$, over the nodes whose two neighbors along $i$ lie inside the grid (both sums over the same nodes):
+
+$$
+\rho_i [f] = \frac{\sum_n \lVert f(n + e_i) - 2 f(n) + f(n - e_i) \rVert^2}{\sum_n \lVert f(n + e_i) - f(n) \rVert^2}
+$$
+
+and $\rho [f]$ the same ratio with both sums taken over the three directions (Frobenius norm for a matrix field).
+
+**Equation-to-code map** (new code of stage S2; the continuation, the repeat test, the energy and every reader of stage S are unchanged and listed in the findings of stage S):
+
+| Term Or Read | Function | File |
+| --- | --- | --- |
+| $\kappa_L$ and $H_\lambda$ | `rest_matrix` | [`m5_64_static.py#L840`](../scripts/m5_64_static.py#L840) |
+| $\varepsilon$, equation (7), and the bar | `rest_measure` | [`m5_64_static.py#L850`](../scripts/m5_64_static.py#L850) |
+| The shift of control C10 (b) | `shifted_x` | [`m5_64_static.py#L882`](../scripts/m5_64_static.py#L882) |
+| The check of the stored ends | `check_stored_ends` | [`m5_64_static.py#L894`](../scripts/m5_64_static.py#L894) |
+| Control C10 | `control_C10` | [`m5_64_static.py#L909`](../scripts/m5_64_static.py#L909) |
+| The six rows (§ II): start, continuation, end word, repeat test, gate of PB300 | `build_print_rows`, `do_print` | [`m5_64_static.py#L824`](../scripts/m5_64_static.py#L824), [`#L965`](../scripts/m5_64_static.py#L965) |
+| The word of a print row (§ II) and HOLDS AT K | `print_word`, `holds_at_k` | [`m5_64_reads.py#L613`](../scripts/m5_64_reads.py#L613), [`#L655`](../scripts/m5_64_reads.py#L655) |
+| $\rho_i$ and $\rho$; the four field sets of the added print | `roughness`, `roughness_reads` | [`m5_64_reads.py#L734`](../scripts/m5_64_reads.py#L734), [`#L756`](../scripts/m5_64_reads.py#L756) |
+| The words from the histories, HOLDS AT K, the K of the path rows, the summary | `print_words`, `s2_roughness`, `main_s2` | [`m5_64_report.py#L321`](../scripts/m5_64_report.py#L321), [`#L483`](../scripts/m5_64_report.py#L483), [`#L506`](../scripts/m5_64_report.py#L506) |
+
+### 2. The script checks and control C10
+
+Every check below ran on the task's scripts before the first print row started. Control C10 was met at 15:30 UTC; the four first rows started at 15:57 UTC.
+
+| Check | Read |
+| --- | --- |
+| Regression of stage S (a check of the code) | The scripts only gained functions and command-line modes; no function of stage S changed. The self-tests C1, C1b, C2, C3, C4, C5, C7, C7b, C7c, C8, C9 and R1 to R3 (C6 was not rerun), with their failing inputs, gave results equal key for key to the control files of stage S, and the report regenerated [`m5_64_stage_s.json`](../data/m5_64_stage_s.json) and the three plots of stage S byte for byte from the run folder of stage S |
+| Word-table check of `print_word` (a check of the code, not a control of the plan) | 24 synthetic histories and end records: each of the five tests of § II reached (CUT; NOT RUN, START NOT HELD; B NOT READ AT END and the five LOST words; HOLDS; no label), each beside an input that must not reach it (the same history not cut; a run held start; B lost on the way and 1 at the end; the repeat test failed or not run; NOT AT REST; CAPPED; a narrow slip signal or a closure at the end; the HOLDS input for test 5); CUT wins over NOT RUN; HOLDS AT K on four pairs |
+| The stored ends | at K = 1000 through this code, the end of S1000-96 reads $E$ = 1483.1631204058 and the end of S1000-144 1483.5534949527, equal to the $E$ of their end files (1483.163 and 1483.553 in the findings of stage S) to every printed digit |
+
+| Control C10 | Tries | Read | Plan Time | The Failing Input And What It Read |
+| --- | --- | --- | --- | --- |
+| (a) the stored ends pass | 1, met | $\varepsilon / \lvert E \rvert$ = $8.51 \times 10^{-13}$ ($N$ = 96), $4.07 \times 10^{-13}$ (144), against the bar $10^{-10}$ | $8.5 \times 10^{-13}$, $4.1 \times 10^{-13}$ | |
+| (b) the inputs that must fail | 1, met | shifted by one node along $x$: $1.06 \times 10^{-4}$, $7.05 \times 10^{-5}$; moved $10^{-3}$ of the way: $4.56 \times 10^{-7}$, $8.76 \times 10^{-8}$; all four fail | $1.1 \times 10^{-4}$, $7.1 \times 10^{-5}$; $4.6 \times 10^{-7}$, $8.8 \times 10^{-8}$ | these inputs are the failing inputs of the bar |
+| (c) the estimate against what it estimates | 1, met | $\varepsilon$ over the energy excess on each end plus the repeat test's perturbation: 1.051, 1.116 (band 0.8 to 1.25) | 1.05, 1.12 | the K terms dropped from $H_\lambda$: 128.4 and 55.4, out of the band, fails |
+
+C10 checks the instrument on the two ends that print (a) reads, not those rows.
+
+### 3. The rows
+
+| Row | Start | Iterations, Restarts | End | $G$ | $\varepsilon / \max(\lvert E \rvert, 1)$ | Repeat Test | B At The End | Word (Narrow) | Wide |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA1000-96 | the stored end of S1000-96 | none (no descent) | AT REST | $7.1 \times 10^{-3}$ | $8.51 \times 10^{-13}$ | passed: $\lvert \Delta E \rvert / E = 2.4 \times 10^{-12}$, $h_{\min}$ moved $1.1 \times 10^{-8}$, centroid $1.7 \times 10^{-6} h$ | 1 (Hopf 0.99883, degree 1) | HOLDS | HOLDS |
+| PA1000-144 | the stored end of S1000-144 | none (no descent) | AT REST | $9.8 \times 10^{-3}$ | $4.07 \times 10^{-13}$ | passed: $4.7 \times 10^{-12}$, $2.5 \times 10^{-10}$, $5.9 \times 10^{-6} h$ | 1 (0.99950, 1) | HOLDS | HOLDS |
+| PB500-96 | the end of S1000-96 plus $10^{-4}$ (6406), $E$ = 1479.722 at K = 500 | 1623, three restarts | AT REST | $6.3 \times 10^{-3}$ | $6.37 \times 10^{-13}$ | passed: $3.3 \times 10^{-12}$, $4.6 \times 10^{-8}$, $2.1 \times 10^{-6} h$ | 1 (0.99875, 1) | HOLDS | HOLDS |
+| PB500-144 | the end of S1000-144 plus $10^{-4}$ (6406), $E$ = 1480.259 | 2114, three restarts | AT REST | $4.6 \times 10^{-2}$ | $9.49 \times 10^{-13}$ | passed: $1.4 \times 10^{-11}$, $2.6 \times 10^{-8}$, $6.0 \times 10^{-6} h$ | 1 (0.99947, 1) | HOLDS | HOLDS |
+| PB300-96 | the end of PB500-96 plus $10^{-4}$ (6407), $E$ = 1466.951 at K = 300 | 2007, one restart (with no iteration) | AT REST | $4.2 \times 10^{-3}$ | $4.57 \times 10^{-13}$ | passed: $4.0 \times 10^{-12}$, $4.7 \times 10^{-9}$, $2.6 \times 10^{-6} h$ | 1 (0.99856, 1) | HOLDS | HOLDS |
+| PB300-144 | the end of PB500-144 plus $10^{-4}$ (6407), $E$ = 1467.583 | 2932, three restarts | AT REST | $2.1 \times 10^{-2}$ | $5.65 \times 10^{-13}$ | passed: $9.5 \times 10^{-12}$, $1.6 \times 10^{-7}$, $6.1 \times 10^{-6} h$ | 1 (0.99939, 1) | HOLDS | HOLDS |
+
+Some points on the table:
+
+| Point | Read |
+| --- | --- |
+| Ends | No row was CUT, CAPPED, CRASHED or relaunched, and each PB300 row ran because its PB500 row read HOLDS |
+| Signals | At every read of every row (one read of the stored end for each PA row; 167, 216, 203 and 298 reads for the PB rows, every 10 iterations and at every stop) B read 1, with no non-identity plaquette, no ambiguous link (least link margin 0.838 to 0.916), no top-gap or lower-gap closure, and no narrow or wide slip signal: $k_q$, $k_u$, $k_b$ and $k_n$ do not exist on any row |
+| The ends | $h_{\min}$ 0.590, 0.590 (K = 1000), 0.577, 0.577 (500), 0.545, 0.546 (300); the least $g_{23}$ 0.396, 0.396, 0.391, 0.391, 0.380, 0.380; $r_E$ 2.637, 2.638, 2.574, 2.576, 2.434, 2.444. The top gap stayed above 0.54 at every node of every end, far from the closure threshold of 0.06 |
+| The repeat tests | Every second continuation stopped after 290 to 347 iterations with its gradient gate above $10^{-3}$ (the minimizer's stops at the floor of the energy's precision), as in stage S. The kinds clause found no new kind on any row, and no exempt class I plaquette was read at either end. Under § I the six second ends read $\varepsilon / \max(\lvert E \rvert, 1)$ = $1.66 \times 10^{-12}$, $9.40 \times 10^{-13}$, $6.09 \times 10^{-13}$, $6.71 \times 10^{-13}$, $2.41 \times 10^{-13}$ and $4.86 \times 10^{-13}$ (rows in the order of the table; read in the audit of this record and reproduced), all AT REST |
+| The gradient gate | Printed, not used: $G$ at the ends ran from $4.2 \times 10^{-3}$ to $4.6 \times 10^{-2}$, above the bar $10^{-3}$ that § 5 used for stage S. The end rule of the print rows is the rest measure of § I, which the six ends passed by factors of about 100 to 240 below its bar |
+
+**The five terms of the energy at each end** (prints; $E = U_2 + U_4 + W_{12} + W_{23} + W_{\mathrm{pin}}$):
+
+| Row | $U_2$ | $U_4$ | $W_{12}$ | $W_{23}$ | $W_{\mathrm{pin}}$ | $E$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA1000-96 | 650.617 | 823.942 | 6.432 | 2.172 | $6.4 \times 10^{-14}$ | 1483.163 |
+| PA1000-144 | 652.712 | 822.285 | 6.397 | 2.160 | $2.2 \times 10^{-13}$ | 1483.553 |
+| PB500-96 | 630.471 | 824.393 | 14.409 | 4.818 | $7.6 \times 10^{-13}$ | 1474.092 |
+| PB500-144 | 632.926 | 822.552 | 14.287 | 4.778 | $6.7 \times 10^{-13}$ | 1474.544 |
+| PB300-96 | 588.268 | 829.430 | 31.662 | 10.331 | $6.2 \times 10^{-13}$ | 1459.691 |
+| PB300-144 | 592.825 | 826.617 | 30.829 | 10.078 | $6.2 \times 10^{-13}$ | 1460.349 |
+
+![The four descents of print (b): the energy with the rest measure at the start and at the end (dots; the bar dotted), the least top gap h_min and the least lower gap, the Hopf read, and the narrow and wide slip counts with the closure count, at every read. Every row reads HOLDS.](../plots/m5_64_s2_histories.png)
+
+![The node plane nearest z = 0: the top gap h at the start and at the end of each print row (color scale 0.54 to 0.605) and the energy density at the end. For the PA rows the start is the end (no descent). Every row reads HOLDS.](../plots/m5_64_s2_sections.png)
+
+### 4. HOLDS AT K and the path rows
+
+| K | Words ($N$ = 96, 144) | HOLDS AT K |
+| --- | --- | --- |
+| 300 | HOLDS, HOLDS | HOLDS AT K |
+| 500 | HOLDS, HOLDS | HOLDS AT K |
+| 1000 | HOLDS, HOLDS | HOLDS AT K |
+
+The rule of amendment 3 § III gives print path rows at K = 300, 500 and 1000, the lowest first, each from the end of that K's print row on that grid (for K = 1000 the stored ends that print (a) read). Every number of such a row would be a print from a core below the gate; reported rows remain none. The words of this section give no word to the table of § 5, and the record of stage S stands.
+
+### 5. An added print: the grid-scale roughness of the soft sector (not in the frozen plan)
+
+**Why it was added.** On 2026-12-03 at 19:04 UTC the author posted on discussion #186 ([discussioncomment-20117021](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20117021); [thread record](m5_32_convo.md)) that their action gives commuting gradients of the soft (minor-block) sector "no static cost", that the quadratic gradient term of the kit on all six components "probably already prevents this", and: "If a run shows energy draining into grid-scale soft texture, this is the reason." The print reads whether the ends of the print rows carry texture at the grid scale. It was added after that post and after five of the six rows had ended (PA1000-96, PA1000-144, PB500-96, PB300-96, PB500-144), and defined when all six had ended. It has no threshold and gives no word. The same post repeats, for a lattice, "test the scaling, not the number", with $H$ "chosen so the core spans at least 2 spacings"; that sentence concerns the protected barrier of [M5.66](m5_66_task_details.md), where it is recorded, and it changes no rule of the path rows of § 4, whose design ratios (0.54 to 1.10) stay below the gate.
+
+**What it reads.** The ratio $\rho$ of section 1 on (a) $M$, (b) the sorted eigenvalue fields $\lambda_1 \ge \lambda_2 \ge \lambda_3$, (c) the gaps $g_{12}$ and $g_{23}$, and (d) the minor block $M_{\mathrm{minor}} = M - \lambda_1 e_1 e_1^{\mathsf T}$, with $e_1$ the top eigenvector per node. (d) is defined because the top gap is open at every node of these fields ($h_{\min}$ in the table). A field smooth on a length $L$ reads about $(h / L)^2$, which falls as $h^2$ under refinement; a node-to-node alternation reads 4; white noise reads 3. A script check on synthetic fields showed the reader:
+
+| Field | $N$ = 24 | $N$ = 48 |
+| --- | --- | --- |
+| Gaussian of width 1.5 | 0.1752 | 0.04309 (ratio 0.246; $(h_{48} / h_{24})^2$ = 0.239) |
+| The seed's matrix field, without noise (a texture at coarse spacing) | 1.802 | 0.649 (ratio 0.360 against 0.239: not in the $h^2$ regime at these spacings) |
+| The same plus a checkerboard of amplitude $10^{-3}$, $10^{-2}$, $10^{-1}$, 1 | 0.200, 1.67, 3.94, 3.999 | 0.143, 2.90, 3.985, 3.9998 |
+| A checkerboard alone | 4 | 4 |
+| White noise | 3.005 | 2.997 |
+
+**The ends** ($\rho$ summed over the three directions; the values per direction are in the summary JSON):
+
+| Row | $M$ | $\lambda_1$ | $\lambda_2$ | $\lambda_3$ | $g_{12}$ | $g_{23}$ | $M_{\mathrm{minor}}$ | $h_{\min}$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA1000-96 | 0.0542 | 0.0268 | 0.0283 | 0.0266 | 0.0269 | 0.0270 | 0.0477 | 0.590 |
+| PA1000-144 | 0.0239 | 0.0117 | 0.0120 | 0.0117 | 0.0117 | 0.0118 | 0.0212 | 0.590 |
+| PB500-96 | 0.0563 | 0.0295 | 0.0317 | 0.0292 | 0.0298 | 0.0294 | 0.0493 | 0.577 |
+| PB500-144 | 0.0247 | 0.0127 | 0.0131 | 0.0127 | 0.0127 | 0.0127 | 0.0219 | 0.577 |
+| PB300-96 | 0.0615 | 0.0385 | 0.0431 | 0.0377 | 0.0392 | 0.0376 | 0.0533 | 0.545 |
+| PB300-144 | 0.0268 | 0.0160 | 0.0169 | 0.0158 | 0.0162 | 0.0156 | 0.0235 | 0.546 |
+
+| K | Ratio $\rho(144) / \rho(96)$: $M$, $\lambda_1$, $\lambda_2$, $\lambda_3$, $g_{12}$, $g_{23}$, $M_{\mathrm{minor}}$ | $(h_{144} / h_{96})^2$ |
+| --- | --- | --- |
+| 1000 | 0.440, 0.436, 0.422, 0.438, 0.434, 0.438, 0.444 | 0.441 |
+| 500 | 0.439, 0.431, 0.412, 0.433, 0.428, 0.432, 0.444 | 0.441 |
+| 300 | 0.436, 0.417, 0.391, 0.420, 0.413, 0.415, 0.441 | 0.441 |
+
+Every end reads $\rho$ between 0.012 and 0.062 on every field set, two orders below the 3 to 4 of noise and alternation, and each ratio between the grids lies between 0.39 and 0.444 against 0.441. The start fields of the PB rows carry the seeded perturbation of the plan ($10^{-4}$), which raises their $\rho$ by construction: on the eigenvalue and gap fields of those starts it reads 2.3 to 3.0, on $M$ and $M_{\mathrm{minor}}$ 0.022 to 0.057 (in the JSON). **What the print can say:** it reads texture at the grid scale on the stored ends; it does not read where energy went during a descent, and it has no bar.
+
+### 6. Scores and the record of the end rule
+
+**The author's prediction OW64-2** is read on path rows only. No path row ran under this go, so its record is NOT SCORED, NOT RUN. OW64-1 stays withdrawn by its author. Nothing else is scored.
+
+**The end rule is the plan's** (§ I), and it is neither of the two examples the author gave: $G / \sqrt{K}$ weighs a rotation as if K stiffened it, and the relative energy change per 100 iterations was met on the histories of stage S long before the states stopped moving. **It was not blind** to the four ends of stage S that kept B = 1 (H72, H96, S1000-96, S1000-144): the rule and its bar were fixed after those ends were read, and all four met it at plan time. The two K = 1000 ends are the inputs of print (a), so the rest measure of their word was known before the run, and their word was decided by the repeat test alone. **A limit of the rule as it met these rows:** every stop of the minimizer at the floor of the energy's precision read so far passes the rest measure by a factor of 60 or more (the four ends of stage S, the six ends here and the six second ends of the repeat tests), so on these rows AT REST never separated one stop from another; the word HOLDS of the PB rows was in practice set by B kept with no signal at any read and by the repeat test.
+
+### 7. Deviations
+
+| # | Sentence Concerned | What Was Done |
+| --- | --- | --- |
+| D1 | § 7, the order of the controls (repeated from stage S) | Under the go for stage S2 alone, no path row runs: the controls P1 to P5 and history (3) of A2 were not run. |
+| S2-R1 | Amendment 3 § II, test 3: "on the row's own history from its start"; print (a): "no descent" | The history of a PA row is one read, of the stored end at K = 1000 (its start and its end). The repeat test's second continuation carries no reads, as in stage S. |
+| S2-R2 | The smoke of the new code before the rows | The smokes ran on grids of 20 and 24 nodes per axis, on fields that are not stored ends of stage S, as descents to their stop or cap, to reach the branches of the row code; their output was discarded and never read for a word. |
+| S2-A1 | ADDED PRINT, the grid-scale roughness of the soft sector (section 5) | Not in the frozen plan. Added after the author's post of 2026-12-03 19:04 UTC and after five of the six rows had ended, defined when all six had ended; read on the stored starts and ends only; no threshold, no word, and no effect on any word of this stage. |
+
+### 8. What this does not show
+
+**These are the plan's limits, repeated, and the limits of this stage.** One action, with the plan's choices of § 2; one history of starts (the kit's seed descended at K = 1000 in stage S to the stored ends, which carry no label there, then continued to 500 and 300); one box of half-width 6 with held faces; grids of 96 and 144 nodes per axis.
+
+**HOLDS is not a barrier and not a branch of the model.** It does not exclude a saddle, it is not METASTABLE AT K, and the closing cores at these K are below the gate of § 4 on these grids (design ratios 0.54 to 1.10).
+
+**The rest measure is a diagonal estimate.** It misses soft modes (at plan time it read the true excess of a shifted end low by a factor of about 4); the repeat test is kept beside it for that reason.
+
+**The words of stage S stand.** The descents of stage S from the seed lost B at K = 150, 300 and 500; the rows here started from the stored K = 1000 ends of stage S (no label there; HOLDS in print (a)) and kept B = 1. Neither record says what another start would do.
+
+**No path was computed:** no action, no $\Delta E$, no closure sheet, no budget by term, and no read of OW64-2. **No number here bounds a decay or a rate:** a classical unwinding without a lepton "is not a decay" (the author, 2026-12-01). The floor of capstone 5.1 is not tested. No number is in physical units.
+
+**What was known.** Capstone 5.3, named in amendment 3 as not read, was released on 2026-12-03; its Sec. I.0c was read by the maintainers after the rows started. Nothing of the rows depends on it.
+
+**Not computed.** A reported barrier of the model; stage P (the paths, P1 to P5, the print path rows); the budget by term and OW64-2; rows at $N$ = 192 and above; the line knot; the sextic $c_6 (B^0)^2$ and the floor test; K outside 300 to 1000 for print rows; other starts, boxes and faces; any dynamics; any number in physical units; any cell of the scorecard.
+
+### 9. The local arrays and how to regenerate them
+
+Every heavy array is kept local in `research/checkpoints/m5_64/s2/` (ignored by git). The summary JSON [`m5_64_stage_s2.json`](../data/m5_64_stage_s2.json) and the two plots are tracked. Commands run from `research/scripts/` with the conda environment's Python and `-I`; every run is deterministic (seeded generators 6402, 6406 and 6407, one thread) and reads the stored ends of stage S in `research/checkpoints/m5_64/s/rows/`.
+
+| Array | Command |
+| --- | --- |
+| `rows/<ROW>/cont/end.npz`, `stop.npz`, `history.jsonl`, `repeat/end.npz`, `rows/<ROW>.end.json` | `python -I m5_64_static.py --print-row <ROW> --deadline <EPOCH>` for each row (`--list-s2` prints them), PB300-N after PB500-N on its grid |
+| `controls/C10_try1.json`, `controls/C10.json` | `python -I m5_64_static.py --c10 --tag try1` |
+| `checks/print_word_check.json`, `checks/roughness_check.json` | `python -I m5_64_reads.py --print-word-check --out <FILE>` and `python -I m5_64_reads.py --roughness-check --out <FILE>` |
+| Summary JSON, the added print and the two plots | `python -I m5_64_report.py --s2` |
+
+### 10. The checks of this record
+
+The record was checked twice in fresh contexts before it was presented: a recomputation of its numbers with separate code on the stored fields (the energies and their terms, the gradient, the rest measure written from equation (7), the gaps, the Hopf read and the plaquettes of the six ends, the starts and their seeded perturbation, the repeat tests' clauses, control C10, the added print), and an audit of the rules as applied, with a neutral brief. Neither found a word, a score or a deciding number wrong. Their corrections are folded above: four last digits and one comparator of section 5, the list of self-tests that ran, the second ends under § I, the seed row of the roughness check, and the limits stated in the lead, in section 6 and in section 8. Not recomputed by the checks: the degree read of the lift, the signals at the reads between the ends (the stored values were read), and the two plots.
+
+## TASK REVIEW OF STAGE S2 (2026-12-03; approved 2026-12-03)
+
+**Task Duration:** 07:38 (from the go at 10:20 to the review at 17:58, local time of 2026-12-03)
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| K | Rows | Outcome | Word |
+| --- | --- | --- | --- |
+| 1000 | PA1000-96, PA1000-144 | ✅ the stored ends of stage S read at rest and passed the repeat test, B = 1, $E$ = 1483.163 and 1483.553 | HOLDS, HOLDS: HOLDS AT K |
+| 500 | PB500-96, PB500-144 | ✅ descents from the K = 1000 ends kept B = 1 at every read, ended at rest and passed the repeat test, $E$ = 1474.092 and 1474.544 | HOLDS, HOLDS: HOLDS AT K |
+| 300 | PB300-96, PB300-144 | ✅ descents from the K = 500 ends, the same, $E$ = 1459.691 and 1460.349 | HOLDS, HOLDS: HOLDS AT K |
+
+Control C10 was met at its first try, before any row started. At every read of every row B read 1 with no slip signal, no closure and no plaquette; the top gap stayed above 0.54. The rule of amendment 3 § III gives print path rows at K = 300, 500 and 1000; none ran. A recomputation in a fresh context with separate code reproduced the energies and their terms, the gradients, the rest measure, the gaps, the Hopf reads, the starts, the repeat tests, control C10 and the added print (no blocker, no major, four last digits corrected). An adversarial audit in a fresh context found no blocker and no major, and ten minor corrections of wording and limits, all folded; the folds were not audited again.
+
+**Issues / blockers.** (1) HOLDS does not exclude a saddle, and nothing in the record tells a local minimum of the lattice functional from a state on which the minimizer stopped; the second continuation of each repeat test ran 290 to 347 iterations (family: unvalidated instrument, in part). (2) The rest measure did not separate one stop from another on these rows: every stop of the minimizer read so far passes it by a factor of 60 or more, so the word was in practice set by B kept with no signal and by the repeat test (family: unfalsifiable check on the real rows; control C10 shows the measure failing on synthetic edits). (3) The end rule was not blind to the two K = 1000 ends, whose word rested on the repeat test alone. (4) The closing cores are below the gate at all three K on these grids, so a path row from these states is a print.
+
+**Deviations from plan.** D1 (the path controls not run under this go); the readings S2-R1 and S2-R2; and one added print, S2-A1 (the grid-scale roughness of the soft sector), not in the frozen plan, added after the author's post of 2026-12-03 19:04 UTC and after five rows had ended, with no threshold and no word.
+
+**Action needed.** A results post to the author: the six words and their limits; the end rule, which is neither of the author's two examples, with its reason and the gradient reads beside it; the added print; and the questions that the path stage needs answered (path rows at three K or at the pair the author's ratio names; which reading of "carries" is theirs; which form of the sextic [M5.66](m5_66_task_details.md) runs). The path stage needs its own go, with its controls before its rows.
+
+**Scope.** The result licenses statements about six lattice rows of one action, one history of starts and one box on two grids: these states are at rest by the plan's measure and return under a small seeded perturbation. It licenses no statement about a metastable branch of the model, a barrier, a path or a decay.
+
+**Findings.** Started from the K = 1000 ends of stage S, the B = 1 texture stays at rest at K = 1000, 500 and 300 on both grids, with no slip or closure signal at any read and every repeat test passed, where the descents of stage S from the seed had lost B at K = 300 and 500. By the author's ruling of 2026-12-03 the path rows are called for at the K that hold; no path ran and no barrier is measured.
+
+**Research docs created / updated.** This document (the findings of stage S2, this review); scripts [`m5_64_static.py`](../scripts/m5_64_static.py), [`m5_64_reads.py`](../scripts/m5_64_reads.py), [`m5_64_report.py`](../scripts/m5_64_report.py) (additions only); summary [`m5_64_stage_s2.json`](../data/m5_64_stage_s2.json); plots [`m5_64_s2_histories.png`](../plots/m5_64_s2_histories.png) (the key plot) and [`m5_64_s2_sections.png`](../plots/m5_64_s2_sections.png); the [roadmap](../m5_roadmap.md) row and change-log; the note on capstone 5.3 in [M5.66](m5_66_task_details.md); the [thread record](m5_32_convo.md) and the [archive](../archive/d186/).

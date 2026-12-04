@@ -800,6 +800,332 @@ def do_time(N, kind):
     print(f"N {N} kind {kind}: evaluation {te:.3f} s, read {tr:.3f} s (B {r['B']})", flush=True)
 
 
+# ----------------------------------------------------------------------------- stage S2 (amendment 3): the print rows
+#
+# The rest measure (equation (7)): with G_n the gradient density of E at node n as a symmetric matrix (dE/dm / h^3, the
+# off-diagonal components halved), in the node's eigenframe d_n its diagonal and w_n its three off-diagonal entries
+# times sqrt 2,
+#     eps = (h^3 / 2) sum_n [ d_n^T H^-1 d_n + |w_n|^2 / kappa_L ],
+#     kappa_L = 12 c2 / h^2,  H = kappa_L 1 + (8 K / s12^2) a a^T + (8 K / s23^2) b b^T + (2 w / 9) u u^T,
+#     a = (1, -1, 0), b = (0, 1, -1), u = (1, 1, 1).
+# A print row's continuation ends AT REST if it ended at a stop other than the cap with eps <= 1e-10 max(|E|, 1), NOT AT
+# REST if it ended at a stop above that bar, CAPPED and CUT as in section 5. The continuation (run_cont) is unchanged.
+# The repeat test (repeat_test, unchanged) runs on every end that is AT REST and reads B = 1. The word: m5_64_reads.
+# print_word.
+
+S2_WORK = Path(os.environ.get("M564_S2_WORK", str(WORK.parent / "s2")))
+S2_ROWS = S2_WORK / "rows"
+C10_FILE = S2_WORK / "controls" / "C10.json"
+REST_BAR = 1e-10
+PRINT_AMP = 1e-4
+STOPS = ("CONVERGED", "BAND", "ABNORMAL")
+
+
+def build_print_rows():
+    """Amendment 3, section II. start: ("s", row of stage S) or ("s2", print row) or ("file", path); seed: the generator
+    of the start's perturbation (None: no descent, print (a)); gate: the print row whose word must be HOLDS."""
+    R = {}
+    for N in (96, 144):
+        cap = 15000 if N == 144 else 10000
+        R[f"PA1000-{N}"] = dict(kind="soft", K=1000, N=N, cap=REPEAT_CAP, print="a", start=("s", f"S1000-{N}"), seed=None, gate=None)
+        R[f"PB500-{N}"] = dict(kind="soft", K=500, N=N, cap=cap, print="b", start=("s", f"S1000-{N}"), seed=6406, gate=None)
+        R[f"PB300-{N}"] = dict(kind="soft", K=300, N=N, cap=cap, print="b", start=("s2", f"PB500-{N}"), seed=6407,
+                               gate=f"PB500-{N}")
+    return R
+
+
+PRINT_ROWS = build_print_rows()
+
+
+def rest_matrix(K, h, keep_K=True):
+    kl = 12.0 * EN.C2 / h ** 2
+    a = np.array([1.0, -1.0, 0.0])
+    b = np.array([0.0, 1.0, -1.0])
+    u = np.ones(3)
+    kk = float(K) if keep_K else 0.0
+    return kl, (kl * np.eye(3) + (8.0 * kk / EN.S12 ** 2) * np.outer(a, a) + (8.0 * kk / EN.S23 ** 2) * np.outer(b, b)
+                + (2.0 * EN.W_PIN / 9.0) * np.outer(u, u))
+
+
+def rest_measure(row, z, keep_K=True):
+    """Equation (7) on the state z of a soft row: the diagonal estimate of the energy above the nearby stationary state.
+    keep_K False drops the K terms from H (the failing input of control C10 (c))."""
+    assert row.spec["kind"] == "soft", "the rest measure is defined on the soft rows"
+    z = np.asarray(z, float).reshape(row.shape)
+    p = row.evaluate(z.reshape(-1))
+    h = row.h
+    h3 = h ** 3
+    gd6 = p["grad"].reshape(row.shape) / h3
+    half = np.where(Q.OFF, 0.5, 1.0)
+    Gm = EN.from6(gd6 * half)
+    M = EN.from6(z)
+    lam = np.empty(M.shape[:3] + (3,))
+    F = np.empty(M.shape)
+    EN.eig_field(np.ascontiguousarray(M), lam, F)
+    Gt = np.einsum("...ia,...ij,...jb->...ab", F, Gm, F)
+    d = np.stack([Gt[..., 0, 0], Gt[..., 1, 1], Gt[..., 2, 2]], -1)
+    om2 = 2.0 * (Gt[..., 0, 1] ** 2 + Gt[..., 0, 2] ** 2 + Gt[..., 1, 2] ** 2)
+    mask = np.zeros(M.shape[:3], bool)
+    mask[1:-1, 1:-1, 1:-1] = True
+    kl, H = rest_matrix(row.K, h, keep_K)
+    Hi = np.linalg.inv(H)
+    e_spec = 0.5 * h3 * float((np.einsum("...i,ij,...j->...", d, Hi, d) * mask).sum())
+    e_rot = 0.5 * h3 * float((om2 / kl * mask).sum())
+    E = float(p["E"])
+    eps = e_spec + e_rot
+    bar = REST_BAR * max(abs(E), 1.0)
+    return dict(E=E, parts={k: float(p[k]) for k in ("U2", "U4", "W12", "W23", "Wpin")}, G=float(np.abs(p["grad"]).max() / h3),
+                eps=eps, eps_spectrum=e_spec, eps_rotation=e_rot, eps_rel=eps / max(abs(E), 1.0), bar=bar, passes=bool(eps <= bar),
+                kappa_L=kl, K=row.K, keep_K=bool(keep_K))
+
+
+def shifted_x(z, shape):
+    """Each interior node at index i >= 2 along x takes the value of node i - 1 (control C10 (b))."""
+    z = np.asarray(z, float).reshape(shape)
+    z2 = z.copy()
+    z2[2:-1] = z[1:-2]
+    return z2.reshape(-1)
+
+
+def stored_end(name):
+    return np.asarray(np.load(WORK / "rows" / name / "cont" / "end.npz", allow_pickle=False)["z"], float).reshape(-1)
+
+
+def check_stored_ends():
+    """The stored inputs: the energy at K = 1000 of each stored end through this code against the E of its end file."""
+    out = {}
+    for N in (96, 144):
+        name = f"S1000-{N}"
+        ef = json.loads((WORK / "rows" / f"{name}.end.json").read_text())
+        row = Row(dict(kind="soft", K=1000, N=N, cap=10000))
+        E = float(row.evaluate(stored_end(name), False)["E"])
+        out[name] = dict(E_code=E, E_end_file=ef["E"], abs_diff=abs(E - ef["E"]), printed_code=f"{E:.3f}", printed_record=f"{ef['E']:.3f}",
+                         equal_to_printed_digits=f"{E:.3f}" == f"{ef['E']:.3f}", end_word_stage_s=ef["end"], B_end=ef["end_read"]["B"])
+        print("stored end", name, "E code %.10f end file %.10f diff %.2e" % (E, ef["E"], abs(E - ef["E"])), "printed", f"{E:.3f}", flush=True)
+    out["met"] = bool(all(v["equal_to_printed_digits"] for v in out.values()))
+    return out
+
+
+def control_C10(tag):
+    """Control C10 (amendment 3, section I): (a) the stored ends of S1000-96 and S1000-144 pass the rest measure at
+    K = 1000; (b) the same ends shifted by one node along x, and moved 1e-3 of the way to that shift, fail it; (c) on
+    each end plus the repeat test's perturbation (1e-4, generator 6402), eps over the energy excess lies in [0.8, 1.25].
+    The failing input of (c): the K terms dropped from H."""
+    plan = {96: dict(a=8.5e-13, shift=1.1e-4, mix=4.6e-7, c=1.05, c_noK=128.0), 144: dict(a=4.1e-13, shift=7.1e-5, mix=8.8e-8, c=1.12, c_noK=55.0)}
+    res = dict(tag=tag, started=time.time(), stored_ends=check_stored_ends(), rows=[])
+    ok = res["stored_ends"]["met"]
+    for N in (96, 144):
+        row = Row(dict(kind="soft", K=1000, N=N, cap=10000))
+        z = stored_end(f"S1000-{N}")
+        a = rest_measure(row, z)
+        zs = shifted_x(z, row.shape)
+        b1 = rest_measure(row, zs)
+        zm = z + 1e-3 * (zs - z)
+        b2 = rest_measure(row, zm)
+        zp = row.perturbed(z, REPEAT_SEED, REPEAT_AMP)
+        cp = rest_measure(row, zp)
+        cpk = rest_measure(row, zp, keep_K=False)
+        excess = cp["E"] - a["E"]
+        ratio = cp["eps"] / excess
+        ratio_noK = cpk["eps"] / excess
+        good = dict(a_passes=a["passes"], b_shift_fails=not b1["passes"], b_mix_fails=not b2["passes"], c_in_band=bool(0.8 <= ratio <= 1.25))
+        fail_shown = dict(c_noK_out_of_band=bool(not (0.8 <= ratio_noK <= 1.25)))
+        ok &= all(good.values())
+        rr = dict(N=N, a=dict(eps_rel=a["eps_rel"], eps=a["eps"], G=a["G"], E=a["E"], passes=a["passes"]),
+                  b_shift=dict(eps_rel=b1["eps_rel"], G=b1["G"], passes=b1["passes"]), b_mix=dict(eps_rel=b2["eps_rel"], G=b2["G"], passes=b2["passes"]),
+                  c=dict(excess=excess, eps=cp["eps"], ratio=ratio, eps_noK=cpk["eps"], ratio_noK=ratio_noK),
+                  good=good, failing_input_shown=fail_shown, plan_time=plan[N])
+        res["rows"].append(rr)
+        print("C10 N", N, "(a) eps/E %.2e passes %s | (b) shift %.2e passes %s, mix %.2e passes %s | (c) ratio %.3f, K dropped %.1f"
+              % (a["eps_rel"], a["passes"], b1["eps_rel"], b1["passes"], b2["eps_rel"], b2["passes"], ratio, ratio_noK),
+              "| plan time", plan[N], flush=True)
+    res["met"] = bool(ok)
+    res["failing_input_shown"] = bool(all(r["failing_input_shown"]["c_noK_out_of_band"] for r in res["rows"]))
+    res["finished"] = time.time()
+    return res
+
+
+def s2_start_field(spec, rows_dir):
+    kind, src = spec["start"]
+    if kind == "s":
+        return stored_end(src), dict(source=f"stage S end of {src}", end_word=json.loads((WORK / "rows" / f"{src}.end.json").read_text())["end"])
+    if kind == "s2":
+        e = json.loads((rows_dir / f"{src}.end.json").read_text())
+        z = np.asarray(np.load(rows_dir / src / "cont" / "end.npz", allow_pickle=False)["z"], float).reshape(-1)
+        return z, dict(source=f"stage S2 end of {src}", end_word=e.get("end"))
+    z = np.asarray(np.load(src, allow_pickle=False)["z"], float).reshape(-1)
+    return z, dict(source=f"file {Path(src).name}", end_word="ABNORMAL")
+
+
+def s2_end(ef, d, log):
+    write_json(ef, d)
+    log(f"END {d.get('end')} word {d.get('word')} (wide {d.get('word_wide')})")
+
+
+def do_print(name, deadline, specs=None, rows_dir=None, c10_file=C10_FILE):
+    """One print row of stage S2 (amendment 3, section II), resumable; its end file rows/NAME.end.json carries the
+    end word and the word of the row (narrow, the wide beside)."""
+    specs = specs if specs is not None else PRINT_ROWS
+    rows_dir = rows_dir if rows_dir is not None else S2_ROWS
+    spec = specs[name]
+    ef = rows_dir / f"{name}.end.json"
+    if ef.exists():
+        print("already ended:", json.loads(ef.read_text()).get("end"))
+        return
+    work = rows_dir / name
+    log = make_logger(work / "log.txt")
+    log(f"starts {name} {json.dumps(spec)} deadline {deadline:.0f}")
+    base = dict(row=name, stage="S2", spec=spec, N=spec["N"], K=spec["K"], h=float(EN.grid(spec["N"])[1]))
+    cut_rec = dict(cut=True, end_word="CUT")
+    if time.time() >= deadline and not (work / "started.json").exists():
+        d = dict(base, end="CUT", reason="not started before the wall cap", word="CUT", word_wide="CUT")
+        s2_end(ef, d, log)
+        return
+    if c10_file is not None:
+        c10 = json.loads(c10_file.read_text()) if c10_file.exists() else {}
+        if not c10.get("met"):
+            log("control C10 is not met: no print row starts")
+            sys.exit(3)
+    if spec.get("gate"):
+        g = json.loads((rows_dir / f"{spec['gate']}.end.json").read_text())
+        if g.get("word") != "HOLDS":
+            d = dict(base, end="NOT RUN", word="NOT RUN, START NOT HELD", word_wide="NOT RUN, START NOT HELD",
+                     gate=dict(row=spec["gate"], word=g.get("word"), end=g.get("end")))
+            s2_end(ef, d, log)
+            return
+    if not (work / "started.json").exists():
+        write_json(work / "started.json", dict(started=time.time()))
+    row = Row(spec)
+    z_src, src_info = s2_start_field(spec, rows_dir)
+    guard = power_guard(log)
+    hist_f = work / "cont" / "history.jsonl"
+    if spec["print"] == "a":
+        z_start = z_end = z_src
+        if not hist_f.exists():
+            r = row.read(z_end, 0, "start (the stored end)")
+            r["E_model"] = float(row.evaluate(z_end, False)["E"])
+            dd = lean_read(r)
+            dd["wall"] = time.time()
+            hist_f.parent.mkdir(parents=True, exist_ok=True)
+            hist_f.write_text(json.dumps(dd) + "\n")
+        c = dict(end="no descent", source=src_info, iteration=0)
+        stopped = src_info["end_word"] not in ("CAPPED", "CUT", "CRASHED", "NOT RUN")
+        end_word0 = None if stopped else ("CAPPED" if src_info["end_word"] == "CAPPED" else "no stop")
+    else:
+        z_start = row.perturbed(z_src, spec["seed"], PRINT_AMP)
+        cr_f = work / "cont_result.json"
+        if cr_f.exists():
+            c = json.loads(cr_f.read_text())
+        else:
+            c = run_cont(row, z_start, spec["cap"], work / "cont", deadline, log, guard)
+            if c["end"] != "CUT":
+                write_json(cr_f, c)
+        if c["end"] == "CUT":
+            d = dict(base, continuation=c, end="CUT", reason=c.get("reason"), word="CUT", word_wide="CUT",
+                     note="the state is saved in cont/ (ckpt.npz, state.json)")
+            s2_end(ef, d, log)
+            return
+        z_end = np.asarray(np.load(work / "cont" / "end.npz", allow_pickle=False)["z"], float).reshape(-1)
+        stopped = c["end"] in STOPS
+        end_word0 = None if stopped else c["end"]
+    hist = [json.loads(ln) for ln in hist_f.read_text().splitlines() if ln.strip()]
+    rm = rest_measure(row, z_end)
+    rm0 = rest_measure(row, z_start) if spec["print"] == "b" else rm
+    end_word = ("AT REST" if rm["passes"] else "NOT AT REST") if end_word0 is None else end_word0
+    log(f"rest measure at the end: eps {rm['eps']:.3e} eps/max(|E|,1) {rm['eps_rel']:.3e} G {rm['G']:.3e} E {rm['E']:.10f}: {end_word}")
+    B_end = hist[-1]["B"] if hist else None
+    rt = None
+    if end_word == "AT REST" and B_end == 1:
+        rt_f = work / "repeat_result.json"
+        if rt_f.exists():
+            rt = json.loads(rt_f.read_text())
+        else:
+            log("the end is AT REST and reads B = 1: the repeat test runs")
+            rt = repeat_test(row, z_end, work / "repeat", deadline, log, guard)
+            if rt.get("end") != "CUT":
+                write_json(rt_f, rt)
+        if rt.get("end") == "CUT":
+            d = dict(base, continuation=c, rest=rm, end="CUT", reason="the repeat test was cut at the wall cap", word="CUT", word_wide="CUT")
+            s2_end(ef, d, log)
+            return
+        log(f"repeat test {'passed' if rt['passed'] else 'failed'}: {json.dumps(RD.jsonable(rt['checks']))} dE_rel {rt['dE_rel']:.3e}")
+    rec = dict(cut=False, not_run=False, end_word=end_word, h=row.h, repeat=rt, eps=rm["eps"], G=rm["G"])
+    wn = RD.print_word(hist, rec, "narrow")
+    ww = RD.print_word(hist, rec, "wide")
+    d = dict(base, source=src_info, continuation=c, end=end_word, word=wn["word"], word_wide=ww["word"], word_detail=wn,
+             word_detail_wide=ww, rest=rm, rest_start=rm0, E=rm["E"], parts=rm["parts"], G=rm["G"], B_end=B_end,
+             repeat_test=rt, repeat_ran=rt is not None, reads=len(hist), end_read=hist[-1] if hist else None,
+             history_file=str(hist_f.relative_to(rows_dir.parent)),
+             end_field=str((work / "cont" / "end.npz").relative_to(rows_dir.parent)) if spec["print"] == "b" else f"stage S {src_info['source']}")
+    s2_end(ef, d, log)
+
+
+def smoke_s2(deadline, N=20, Rc=4.0, K=500, K2=300, tag=""):
+    """The smoke of the S2 code on N <= 24 (output discarded, never read for a word): SB500 from a seed of compact
+    radius Rc on N (not a stored end of stage S at its grid), SB300 gated on it, SA (print (a) mechanics) on the end of
+    SB500."""
+    assert N <= 24
+    sm = S2_WORK / "smoke" / (tag or f"N{N}")
+    rows_dir = sm / "rows"
+    rows_dir.mkdir(parents=True, exist_ok=True)
+    src = sm / "seed.npz"
+    x, h, X, Y, Z = EN.mesh(N)
+    m6 = EN.to6(EN.field_of_q(EN.tex_q(X, Y, Z, 1, Rc)))
+    np.savez(src, z=m6.reshape(-1))
+    specs = dict(SB500=dict(kind="soft", K=K, N=N, cap=3000, print="b", start=("file", str(src)), seed=6406, gate=None),
+                 SB300=dict(kind="soft", K=K2, N=N, cap=3000, print="b", start=("s2", "SB500"), seed=6407, gate="SB500"),
+                 SA=dict(kind="soft", K=K, N=N, cap=REPEAT_CAP, print="a", start=("s2", "SB500"), seed=None, gate=None))
+    for n in ("SB500", "SB300", "SA"):
+        do_print(n, deadline, specs=specs, rows_dir=rows_dir, c10_file=None)
+        e = json.loads((rows_dir / f"{n}.end.json").read_text())
+        print("smoke", n, "end", e.get("end"), "word", e.get("word"), "wide", e.get("word_wide"),
+              "eps_rel", (e.get("rest") or {}).get("eps_rel"), "B", e.get("B_end"), "repeat", (e.get("repeat_test") or {}).get("passed"), flush=True)
+
+
+def main_s2():
+    """Stage S2 modes (amendment 3):
+        --print-row NAME --deadline EPOCH     run (or resume) one print row; end file s2/rows/NAME.end.json
+        --c10 --tag try1                      control C10 (with the check of the stored ends); s2/controls/C10_<tag>.json,
+                                              and s2/controls/C10.json (the gate of the rows)
+        --stored-ends                         the check of the stored ends alone
+        --smoke-s2                            the smoke on N = 20 in s2/smoke (discarded)
+        --list-s2"""
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--print-row")
+    ap.add_argument("--deadline", type=float)
+    ap.add_argument("--c10", action="store_true")
+    ap.add_argument("--tag", default="try1")
+    ap.add_argument("--stored-ends", action="store_true")
+    ap.add_argument("--smoke-s2", action="store_true")
+    ap.add_argument("--list-s2", action="store_true")
+    ap.add_argument("--smoke-n", type=int, default=20)
+    ap.add_argument("--smoke-rc", type=float, default=4.0)
+    ap.add_argument("--smoke-k", type=float, default=500.0)
+    ap.add_argument("--smoke-k2", type=float, default=300.0)
+    a = ap.parse_args()
+    if a.list_s2:
+        for k, v in PRINT_ROWS.items():
+            print(k, v)
+        return
+    if a.stored_ends:
+        print(json.dumps(RD.jsonable(check_stored_ends()), indent=1))
+        return
+    if a.smoke_s2:
+        smoke_s2(time.time() + 3600, N=a.smoke_n, Rc=a.smoke_rc, K=a.smoke_k, K2=a.smoke_k2, tag=a.tag if a.tag != "try1" else "")
+        return
+    if a.c10:
+        res = control_C10(a.tag)
+        write_json(S2_WORK / "controls" / f"C10_{a.tag}.json", res)
+        write_json(C10_FILE, res)
+        print("C10", "met" if res["met"] else "NOT MET", "| failing input shown:", res["failing_input_shown"], flush=True)
+        return
+    if a.print_row:
+        assert a.deadline is not None, "--deadline EPOCH is required"
+        do_print(a.print_row, a.deadline)
+        return
+    print(main_s2.__doc__)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--row")
@@ -842,4 +1168,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if any(f in sys.argv for f in ("--print-row", "--c10", "--stored-ends", "--smoke-s2", "--list-s2")):
+        main_s2()
+    else:
+        main()
