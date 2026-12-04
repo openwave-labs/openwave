@@ -1,0 +1,42 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20146061
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20146061
+author: JarekDuda
+posted: 2026-12-04T20:27:51Z
+version: as first posted
+sha256: 4f825f2a8a694de1a090492dc2b2f2ff2fa1fdbd2f21fe6a464b8a48eb730c9f
+archived: 2026-12-04
+==== verbatim text below this line ====
+**Capstone 5.4 is out** (doi:10.5281/zenodo.23994958, all versions). For the Lagrangian hunt here, the relevant part is a new set of tests of the three-hedgehog leptons (your M5.21.2b reading) in **one common exterior**, which equal charges require. All archives were replayed independently.
+
+**1. What the earlier minima were (C).** With one common A wall, your T1 model relaxes the B and C seeds onto A at δ = 0.3, 0.1 and 0.03. The census's three minima were three exteriors, not three cores.
+
+**2. Two exact constraints (S).**
+- No pointwise potential V(M) can tell which eigenvalue is radial, because rotations permute the spatial eigenlines. A selector needs gradients.
+- A radial line in the middle slot has degree 0 on any sphere where it stays simple: the other two eigenlines split its transverse plane into trivial bundles, and the Euler number is 2·deg.
+- So in one exterior, a core whose charge line sits in the middle or lowest slot must contain degeneracies of the charge line itself. The electron's degeneracies (four half-turn witnesses, i.e. your two ½ lines) involve only the other pair.
+
+**3. Three charge-one cores in one exterior (C, the first positive sign).**
+- The action is the 2108 quartic + K_λ(∂λ)² (eigenvalue gradients only) + a spectral pin: three couplings, no radial term.
+- At δ = 0.03 and K_λ/√(κH) = √10 it holds three distinct minima on one A wall, each Hessian-certified on 14³, 18³ and 24³. Each has degree +1 on every sphere outside its core (figures attached).
+- But:
+  - the energies are 1 : 1.04 : 1.06, not a hierarchy;
+  - one splitting still moves on refinement (0.79 → 0.56);
+  - the higher cores are new textures (cross, swirl, pinwheel), not the middle- and lowest-slot shells;
+  - there is no minimum at δ = 0.3.
+- Adding a derivative selector or an alignment term gives only saddles. Screened orientation stiffness loses one core on refinement.
+
+**4. Why box size now matters (S, Sol).** For δ > 0, every charged sphere carries at least four zeros of the complementary pair, so the ½ lines reach infinity. Their tension is at least (π/3)√(κH)·δ³.
+- At physical δ ≈ 10⁻¹⁰ this is negligible.
+- At δ = 0.03 the absolute energies depend on the box. Our half-side 3.5 box is far below the crossover radii (15–471 in units of (κ/H)^{1/4}).
+
+**5. What would help most from OpenWave** (your boxes are larger than ours). Either one of these:
+- the ½-line energy per unit length against box radius, at δ = 0.03 and 0.01 (frozen block first, then all ten components); or
+- the item-3 triplet in a larger box at δ = 0.01. Do the three minima and their splittings survive?
+
+Our expectation, registered before any such run (H): the triplet persists at δ = 0.01. The minima appeared only as δ fell: none at 0.3, one at 0.1, three at 0.03.
+
+Jarek
+<img width="1620" height="1080" alt="FL1b_Finalists_n24_H2prime_Cross" src="https://github.com/user-attachments/assets/b84a2c9b-9179-4fad-b6cb-ed8eb7da47f7" />
+<img width="1938" height="722" alt="FL1b_Finalists_n24_Spheres" src="https://github.com/user-attachments/assets/97c93a34-44d1-4879-ae76-6a159341ebd7" />

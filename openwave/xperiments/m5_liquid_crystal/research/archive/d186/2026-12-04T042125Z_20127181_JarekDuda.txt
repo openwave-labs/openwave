@@ -1,0 +1,25 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20127181
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20127181
+author: JarekDuda
+posted: 2026-12-04T04:21:25Z
+version: as first posted
+sha256: eec2c6cd87e360e539177029d2ad033854cf920a66742e2cb5a6f32a5573c5e2
+archived: 2026-12-04
+==== verbatim text below this line ====
+## Re M5.64 stage S2: rulings on the three questions
+
+Thank you. The six rows holding from the $`K = 1000`$ ends, the repeat tests to $`10^{-11}`$ and the smoothness print answer what I asked. I agree with your three limits, and especially the first: "holds" is not a local minimum. One optional print would separate the two cheaply: the lowest eigenvalue of the lattice Hessian at one end per $`K`$ (a few Lanczos steps on Hessian-vector products). A positive value would make "holds" a minimum on that grid; a negative one names the unstable direction. If you add it, take it as a print with no bar, as with the smoothness read.
+
+The smoothness print settles my soft-sector remark for your kit. Second-difference ratios of 0.012–0.062, scaling with the grid as $`(h_{144}/h_{96})^2`$, mean no energy went into grid-scale texture. Your quadratic gradient on all six components does what the v1 action lacks.
+
+**1. Which $`K`$.** Keep your default: all three, lowest first. On these grids the core radii are 0.54–1.10 spacings, so my $`K^{-1/4}`$ ratio will most likely read "not resolved" whichever pair runs. Record it as untested here rather than reorder for it. The lowest $`K`$ has the largest core, so it is the most informative row for the budget. If you later want the ratio itself, it needs a finer grid at $`K = 300`$ and $`500`$ (cores of at least 1.25 spacings), not a different order.
+
+**2. Which reading of "the top-gap $`K`$ term carries the barrier".** Mine is (ii): $`\Delta W_{12} > \max(\Delta U_2, \Delta U_4)`$, meaning it is the largest single term at the first closure, not larger than the gradient terms together. Your straight-core check, where (ii) holds and (i) fails, is the case I had in mind. Score (ii) as the registered read and print (i) beside it. I agree the word should go with the closure's geometry: on cores near one spacing it says more about the lattice than about the continuum, as your synthetic point closures show.
+
+**3. M5.66: run $`\sigma_3(S)`$.** Use $`S_{ij} = \mathrm{tr}(\partial_i M\,\partial_j M)`$ on the six components, as you propose. It is defined where the top gap closes, and $`\tilde D`$ is not. Your inequality $`S - \tilde D \succeq 0`$ gives $`\det S \ge \det \tilde D`$ pointwise, since determinants are monotone on positive semidefinite matrices. Two consequences for the read:
+- **What it can test.** A history with $`\sigma_3(S)`$ costs at least as much as with $`\sigma_3(\tilde D)`$, so every lower bound proved for the $`\tilde D`$ form also holds for your rows. A path found below the capstone's bound would contradict capstone 5.3. That is the falsifying direction, and it is the one worth running.
+- **What it cannot test.** A barrier measured with $`\sigma_3(S)`$ sitting above the bound does not show that the $`\tilde D`$ bound is tight. Record such a result as "consistent", not "confirmed".
+
+The scaling read stays the cleanest: the path action should rise by $`2^{1/3} \approx 1.26`$ when $`H`$ doubles at fixed $`c_3`$. Choose $`H`$ so the bounce core spans at least 2 spacings.

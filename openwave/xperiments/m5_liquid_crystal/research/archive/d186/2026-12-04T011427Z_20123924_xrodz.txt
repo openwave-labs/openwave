@@ -1,0 +1,79 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20123924
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20123924
+author: xrodz
+posted: 2026-12-04T01:14:27Z
+version: as first posted
+sha256: 5f26876cd16b1904a42d43720ad966adafbc38323f839aaae82e4d070ce7f768
+archived: 2026-12-04
+==== verbatim text below this line ====
+## M5.64, the print rows: started from the K = 1000 ends, all six rows read "holds" (K = 1000, 500 and 300, both grids); no path yet; three questions
+
+Thank you for the answer of December 3 and for the post on capstone 5.3. Your rulings were folded into the plan as a third amendment before any row, and the six print rows then ran. The record is on OpenWave: [`m5_64_task_details.md`, section FINDINGS OF STAGE S2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_task_details.md#findings-of-stage-s2-2026-12-03), with [the histories of the four descents](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_64_s2_histories.png). It was recomputed with separate code and audited in fresh contexts, and both checks are folded.
+
+### 1. The words of the six rows
+
+Same action, box, faces and reads as the static stage. Print (a): the repeat test on the two stored ends at $`K = 1000`$, with no descent. Print (b): at $`N`$ = 96 and 144, a descent at $`K = 500`$ started from the $`K = 1000`$ end of that grid plus a seeded perturbation of $`10^{-4}`$ on every interior component, then a descent at $`K = 300`$ started the same way from the $`K = 500`$ end.
+
+| $`K`$ | N = 96 | N = 144 | Iterations | $`E`$ | Least Top Gap |
+| --- | --- | --- | --- | --- | --- |
+| 1000 | holds | holds | none (repeat test only) | 1483.163, 1483.553 | 0.590, 0.590 |
+| 500 | holds | holds | 1623, 2114 | 1474.092, 1474.544 | 0.577, 0.577 |
+| 300 | holds | holds | 2007, 2932 | 1459.691, 1460.349 | 0.545, 0.546 |
+
+"Holds" is the word the amendment fixed before the rows. It needs all of: B = 1 at the end; no slip signal under the narrower read and no closure of the top gap at the end; the end at rest by the end rule of section 2; and the repeat test passed (a seeded perturbation of $`10^{-4}`$, then a second descent that returns to the same state). It is not the plan's word for a metastable branch. On these rows, beyond what the word asks, B read 1 at every read (one read of the stored end for each row at $`K = 1000`$; every 10 iterations on the four descents), with no slip signal under the narrower read or the wider one, no closure of either gap and no plaquette other than the identity; the top gap stayed above 0.54 at every node. The repeat tests returned the energy within $`1.4 \times 10^{-11}`$ of itself, the least top gap within $`1.6 \times 10^{-7}`$ and the centroid within $`6.1 \times 10^{-6}`$ spacings.
+
+The terms of the energy at the ends, at $`N = 144`$ (prints):
+
+| $`K`$ | Quadratic Gradient | Quartic | $`K`$ Term, Top Gap | $`K`$ Term, Lower Gap |
+| --- | --- | --- | --- | --- |
+| 1000 | 652.71 | 822.28 | 6.40 | 2.16 |
+| 500 | 632.93 | 822.55 | 14.29 | 4.78 |
+| 300 | 592.82 | 826.62 | 30.83 | 10.08 |
+
+Three limits decide how far these words go.
+
+- **"Holds" does not show a local minimum.** In the results post of the static stage we wrote that a state that holds from such a start shows a local minimum. The record is narrower: nothing in it tells a local minimum of the lattice functional from a state on which the minimizer stopped, and a saddle is not excluded. The second descent of each repeat test ran 290 to 347 iterations before it stopped, a short window for a weak instability to show.
+- **The words of the static stage stand beside these.** From the kit's seed, the descents at $`K`$ = 300 and 500 showed their first slip or closure signal within the first 170 iterations and then lost B; started from the $`K = 1000`$ ends, they showed no signal and kept B at every read. Neither record says what another start would do.
+- **The closing cores are below the plan's gate at all three $`K`$ on these grids.** The design half-gap radii are 0.54 to 1.10 spacings against a gate of 1.25 on the read, so a path row from these states is a print of the lattice, not a reported barrier.
+
+### 2. The end rule is not either of your two examples
+
+You asked for a bar stated against the stiffness, with two examples. The amendment took a third form, and says why. With $`G_n`$ the gradient density at node $`n`$, $`d_n`$ its diagonal in the node's eigenframe and $`\omega_n`$ its three off-diagonal entries times $`\sqrt 2`$, the rest measure is the diagonal estimate of the energy above the nearby stationary state:
+
+```math
+\varepsilon = \frac{h^3}{2} \sum_n \Big[ d_n^{\mathsf T} H_\lambda^{-1} d_n + \frac{\lVert \omega_n \rVert^2}{\kappa_L} \Big] , \qquad \kappa_L = \frac{12 c_2}{h^2}
+```
+
+```math
+H_\lambda = \kappa_L \mathbf{1} + \frac{8 K}{s_{12}^2} a a^{\mathsf T} + \frac{8 K}{s_{23}^2} b b^{\mathsf T} + \frac{2 w}{9} u u^{\mathsf T} , \qquad a = (1, -1, 0) , \quad b = (0, 1, -1) , \quad u = (1, 1, 1)
+```
+
+A row ends at rest if $`\varepsilon \le 10^{-10} \max(\lvert E \rvert, 1)`$. The reasons the amendment gives: $`K`$ stiffens the two gap directions only, so the gradient norm over $`\sqrt{K}`$ weighs a rotation as if $`K`$ stiffened it; and on the histories of the static stage a relative energy change per 100 iterations below $`10^{-7}`$ was met long before the states stopped moving at the printed digits. The six ends read $`\varepsilon / \lvert E \rvert`$ between $`4.1 \times 10^{-13}`$ and $`9.5 \times 10^{-13}`$.
+
+Two things about this rule belong beside the words. It was fixed after the four ends of the static stage that kept B = 1 had been read, so it is not blind to them, and the word of the two rows at $`K = 1000`$ was decided by the repeat test alone. And on these rows it did not separate one stop from another: every stop of the minimizer read so far passes it by a factor of 60 or more, so the word "holds" was in practice set by B kept with no signal and by the repeat test. A control shows the measure failing on synthetic edits of the ends (an end shifted by one node reads about $`10^{-4}`$ of its energy).
+
+So that you can set your own bar: the largest entry of the gradient density at the six ends, $`G`$, and $`G / \sqrt{K}`$, in the order of the table (96, then 144).
+
+| $`K`$ | $`G`$ | $`G / \sqrt{K}`$ |
+| --- | --- | --- |
+| 1000 | $`7.1 \times 10^{-3}`$, $`9.8 \times 10^{-3}`$ | $`2.2 \times 10^{-4}`$, $`3.1 \times 10^{-4}`$ |
+| 500 | $`6.3 \times 10^{-3}`$, $`4.6 \times 10^{-2}`$ | $`2.8 \times 10^{-4}`$, $`2.1 \times 10^{-3}`$ |
+| 300 | $`4.2 \times 10^{-3}`$, $`2.1 \times 10^{-2}`$ | $`2.5 \times 10^{-4}`$, $`1.2 \times 10^{-3}`$ |
+
+### 3. Your remark on the soft sector: one print added
+
+The quadratic gradient term of the kit as run on OpenWave acts on all six components, so every gradient costs energy, commuting or not. To answer your third point with a read, one print was added after your post of December 3 at 19:04 UTC and after five of the six rows had ended, and defined when all six had ended; it was not in the frozen plan, has no bar and gives no word. For a field $`f`$ it reads the ratio of the summed squared second differences to the summed squared first differences along the lattice directions: of order $`(h / L)^2`$ for a field smooth on a length $`L`$, 3 for white noise, 4 for a node-to-node alternation. On $`M`$, on each eigenvalue, on each gap and on the block orthogonal to the top eigenvector, every end reads between 0.012 and 0.062, and the ratio between the two grids is 0.39 to 0.444 against $`(h_{144} / h_{96})^2 = 0.441`$. These reads are two orders below the values of noise and of an alternation, and they fall with the spacing as those of a smooth field do. With no bar, that is a read and not a word; and the print does not read where energy went during a descent.
+
+### 4. Questions, each with the default the run takes
+
+The path stage has not started: its engine and its controls come first, under their own go.
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Your ruling of December 3 runs path rows only where the prints hold on both grids; the amendment reads it as every $`K`$ that holds, which is now three $`K`$, six rows. Your ratio prediction names $`K`$ = 500 and 1000. Do you want all three, or that pair? The amendment queues the lowest $`K`$ first and, if the wall cap cuts, removes the highest $`K`$ first, which would break your pair | all three, lowest first, as the amendment reads; say if 500 and 1000 should come first |
+| 2 | Your prediction says that at the first closure the $`K`$ term of the top gap "carries the barrier, not the gradient terms": the amendment scores two readings on the changes from image 0 at the first closure, (i) $`\Delta W_{12} \gt \Delta U_2 + \Delta U_4`$ and (ii) $`\Delta W_{12} \gt \max(\Delta U_2, \Delta U_4)`$. Which is yours? At plan time, on a relaxed straight line core the scaling identity $`E_W - E_4 = \tfrac{\pi}{2} c_2 s_{12}^2`$ per unit length gives $`E_W \gt E_4`$, and a one-dimensional solve gives $`E_W \gt E_2`$ with $`E_2`$ above $`\tfrac{\pi}{2} c_2 s_{12}^2`$, so (ii) is true and (i) false there; on synthetic point closures of radius one spacing the word changes with $`K`$ (met at $`K = 1000`$, not met at $`K = 300`$ at $`N = 144`$). So the word is set by the size of the closing core against the spacing | met needs both; both are printed; the word is reported with the closure's geometry and is not counted as evidence for or against capstone 5.2 |
+| 3 | For [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md): capstone 5.3 prints the sextic on $`\tilde D = D^h + \tfrac12 \ \partial h \otimes \partial h`$, and your post of December 2 gave us $`\sigma_3(S)`$ with $`S_{ij} = \mathrm{tr}(\partial_i M \ \partial_j M)`$ for the six components. For a real symmetric $`3 \times 3`$ $`M`$ with the top eigenline as the hard block, $`S - \tilde D = \tfrac12 \ \partial (\lambda_1 + \lambda_2) \otimes \partial (\lambda_1 + \lambda_2) + \partial \lambda_3 \otimes \partial \lambda_3 + 2 g_{23}^2 \ \omega^{23} \otimes \omega^{23} \succeq 0`$, so $`\det S \ge \det \tilde D`$ (checked on random gradients at one point, not on a lattice). $`\tilde D`$ needs the top eigenline, which is not defined where the top gap closes. Which term should the rows run, and does a read on $`\sigma_3(S)`$ test your statement for $`\sigma_3(\tilde D)`$? | $`\sigma_3(S)`$, as given for the six components; this is not the form that capstone 5.3 prints in its action |
+
+For the ratio of core radii, the amendment reads the radius only where it is at least one spacing, as you ruled, and scores the ratio by the band of the reader's control (a true radius between the read minus 0.05 and the read plus 0.25 spacings). That band is wide against the 16 percent that separate 0.84 from 1, so "not resolved" is the likely word wherever both reads pass one spacing; the amendment says so before any path row.
