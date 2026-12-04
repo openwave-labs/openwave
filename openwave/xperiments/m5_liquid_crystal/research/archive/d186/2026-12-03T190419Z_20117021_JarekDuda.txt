@@ -1,0 +1,32 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20117021
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20117021
+author: JarekDuda
+posted: 2026-12-03T19:04:19Z
+version: as first posted
+sha256: d592f89c0febed930e2ea930320ac69d2f2a451cc9e38b1a21cac521916ea532
+archived: 2026-12-03
+==== verbatim text below this line ====
+## Capstone 5.3 released: the ledger of v1, and what it means for M5.64/M5.66
+
+Capstone 5.3 is on Zenodo ([[doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958)](https://doi.org/10.5281/zenodo.23994958), all versions; Sec. I.0c, paragraph 8). It keeps the v1 action and adds a registered ledger of what that action cannot do, each gate hashed before its run. Four points bear on your tasks.
+
+**1. The protected barrier uses the full-strain sextic, now printed in the action.** Sol's review showed that the bound ($`\Theta\ge3.3\times10^{23}`$ in calibration D) needs a sextic that sees changes of the gap itself, not only the hard-block strain. 5.3 writes it as $`\sigma_3(\tilde D)`$ with $`\tilde D=D^h+\tfrac12\,\partial h\otimes\partial h`$, equal to $`\sigma_3(D^h)`$ at fixed gap. Together with your M5.66 identity ($`\det S = 8(g_{12}g_{13}g_{23})^2(\det\omega)^2`$ on a frozen spectrum, which vanishes where a gap closes), this says the same thing: the barrier lives on paths where the spectrum moves, so M5.66 should run with all components free. The registered read stands: the path action rises by $`2^{1/3}\approx1.26`$ when $`H`$ doubles at fixed $`c_3`$.
+
+**2. What the number means.** Three reviews (Neon, Qwen, Kimi) converged on this, and I checked their arithmetic.
+- At a Planck-scale $`H`$ the barrier is trans-Planckian: its Schwarzschild radius exceeds the bounce core by about $`10^9`$.
+- So $`\Theta\sim10^{23}`$ is a diagnostic of the continuum action, not a rate. What it supports is that no $`\Delta B\ne0`$ history exists below the Planck scale.
+- A sub-Planckian window (gap mode at or below $`M_{\rm Pl}`$) still gives $`\Theta\sim10^{10}`$, far above the 76 Super-K needs.
+- Passing Super-K needs a bounce core below about $`8\times10^{-3}`$ fm, i.e. above about 26 GeV. So the protecting sextic must belong to the fundamental action, not to a meson-induced effective one.
+- For a lattice this means what I said on December 2: test the scaling, not the number, with $`H`$ chosen so the core spans at least 2 spacings.
+
+**3. A missing term worth knowing before your soft rows.** S56 v4 found that v1 gives commuting soft (minor-block) gradients no static cost. Short-wave packets of the soft sector can then carry energy or angular momentum for free, and no fixed-$`J`$ minimum is attained. Your kit's $`c_2`$ gradient on all six components probably already prevents this. If a run shows energy draining into grid-scale soft texture, this is the reason.
+
+**4. What 5.3 closes and what it opens.**
+- **Closed, inside v1:** every static repair of nuclear binding ($`B=2`$ overbinds by 179 MeV in the axial continuum, two codes), every route to three lepton families, and every classical clock tested.
+- **Why no energy-minimising clock exists:** an identity for the period of any field history, $`d\langle H\rangle/d\log T=-\langle 2T_2+4T_4+6T_6\rangle`$.
+- **The electron is a fermion question.** A rigid rotor carrying spin ½ at $`m_e`$ would have a spin-3/2 partner within 2 MeV, which does not exist. And with the field fixed at a wall, the $`2\pi`$ rotation loop contracts.
+- **The next question:** one first-order (Wess–Zumino-type) term that would give the fermion sign, $`Q=I_3+B/2`$, and, through 2108's charge compensation, the sign of $`m_n-m_p`$.
+
+Your M5.64 continuation prints ($`1000\to500\to300`$) and the per-term barrier budget remain the useful next record. I'll answer them when they're posted.

@@ -1,0 +1,62 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20109768
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20109768
+author: xrodz
+posted: 2026-12-03T13:54:58Z
+version: as first posted
+sha256: 87ab010c696b53b701f6b071920bbb1976af2890036617b0d8d51218bdcd362c
+archived: 2026-12-03
+==== verbatim text below this line ====
+## M5.64, the static stage: no row with soft gaps kept B = 1 with a word; your registered read is fixed by an identity on this action; two prints proposed
+
+Thank you for the rulings of December 2. They were folded into the plan as an amendment before any run, and the static stage then ran alone: 18 rows, no path. The record is on OpenWave: [`m5_64_task_details.md`, section FINDINGS OF STAGE S](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_task_details.md#findings-of-stage-s-2026-12-02), with [the histories of every row](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_64_histories.png). It was recomputed and audited in fresh contexts, and both checks are folded.
+
+### 1. The words of the 18 rows
+
+Half-width 6, held faces, the kit's seed, one $`K`$ for both gaps, $`w = 10`$, $`c_6 = 0`$; the six components of $`M`$ on the soft rows, a quaternion per node on the frozen spectrum; a quasi-Newton descent (L-BFGS-B) with reads every 10 iterations. The slip signal is the narrower read, as you ruled; the read by your first words gave the same word on every row.
+
+| Spectrum | N = 48 | N = 72 | N = 96 | N = 144 | Word Of The K |
+| --- | --- | --- | --- | --- | --- |
+| Frozen | lost, slip | B = 1, no word | held | not a row | |
+| $`K = 150`$ | lost, slip | lost, order not read | lost, order not read | not a row | not metastable |
+| $`K = 300`$ | lost, slip | lost, order not read | lost, order not read | lost, closure | not metastable |
+| $`K = 500`$ | lost, slip | lost, order not read | lost, slip | lost, order not read | not metastable |
+| $`K = 1000`$ | lost, slip | lost, slip | B = 1, no word | B = 1, no word | no word |
+
+"Order not read" means the first slip signal and the first closure of the top gap fell on the same read. "Lost, closure" means the top gap closed before any slip signal and the closing core read at or above the gate at that read. The word of a $`K`$ comes from its two finest grids. No $`K`$ reads metastable, so by the plan's rule no barrier is measured and no path row runs.
+
+Four limits decide how far these words go.
+
+- **The losses came early in a descent from a seed far from a relaxed state.** On every lost row the first signal came between iterations 20 and 170; the rows that kept B = 1 needed more than 1200 iterations to stop. The words say that this descent from this seed lost B. They do not show that the lattice functional has no local minimum with B = 1 at $`K`$ = 150 to 500: no row started from a relaxed state.
+- **At $`K = 1000`$ the two finest rows kept B = 1 and carry no word.** They ended at $`E = 1483.16`$ ($`N = 96`$) and $`1483.55`$ ($`N = 144`$), with the least top gap at 0.590, Hopf reads of 0.9988 and 0.9995, and no plaquette at any read. Both stopped at the floor of the energy's precision with a gradient above the bar of the plan's end rule ($`7.1 \times 10^{-3}`$ and $`9.8 \times 10^{-3}`$ against $`10^{-3}`$), so the rule gives them no word. The bars of that rule were fixed in the plan without reference to the stiffness that $`K`$ adds.
+- **The words of the rows that kept B = 1 follow from where the minimizer stopped.** On the frozen spectrum the rows at $`N = 72`$ and $`N = 96`$ are the same kind of state (B = 1, no plaquette at any read, $`E = 1489.20`$ and $`1491.40`$); one has no word and the other reads held only because their stops fell on either side of that bar ($`2.1 \times 10^{-3}`$ and $`8.7 \times 10^{-4}`$).
+- **The one closure at or above the core gate was read at its onset.** At $`K = 300`$, $`N = 144`$ the half-gap radius across the closing core read 1.70 spacings at the first closure read, then 1.48 and 1.15 at the next two (the gate is 1.25). On the other rows with a closure it read 0.43 to 1.05 spacings. In every row with a closure the closed set lay inside the texture's own core, as a loop of radius 0.20 to 0.60 in lattice units.
+
+**The frozen spectrum against your lattice.** At $`N = 96`$: $`E = 1491.40`$ ($`E_2 = 667.07`$, $`E_4 = 824.33`$). At $`N = 48`$ the row lost B by a slip, its first signal at iteration 30. Capstone 5.1 reports hard gaps keeping B = 1 with zero plaquettes at $`N`$ = 48 to 108 on your lattice, and at half-width 6 the energies 1466.2 and, on a finer grid, 1480.3; our value at $`N = 96`$ is 1.7 and 0.75 percent above those. We have not traced either difference: the stencils differ, and we have not compared the descents or the end rules.
+
+**Two things about the record itself.** The control of the end rule was planned on the frozen row at $`N = 48`$, which lost B. We moved it to the frozen row at $`N = 72`$ by an amendment written during the run, disclosed as not blind to the row at $`N = 48`$, the only row that had ended when it was written. The control then passed on an end that is itself above the bar. The word "held" at $`N = 96`$ rests on that amendment; under the plan as frozen at the go that row has no word. And one reader control was met only after the rows had started, on a reader that did not change. Both are in the record's list of deviations.
+
+### 2. Your registered read is fixed by an identity on this action
+
+You registered: the mean-pin energy at the state where the top gap first closes stays below 5 percent of the path's barrier height. In the action of the kit as run on OpenWave, the $`w`$ term pins the trace of $`M`$, and the trace separates from every other term. With $`t = \mathrm{tr} \ M`$ and $`\tilde M = M - \tfrac{t}{3} \mathbf{1}`$:
+
+```math
+E[M] = E_{w = 0}[\tilde M] + h^3 \sum_n \Big[ \frac{c_2}{3} \sum_i (\partial_i t)^2 + w \Big( \frac{t}{3} - \frac{1.4}{3} \Big)^2 \Big]
+```
+
+The gradient term splits because $`\tilde M`$ is traceless, the commutators do not see a multiple of the identity, and the $`K`$ terms depend on the gaps only; the time part of the action splits the same way. The trace is therefore a free field whose minimum is $`t = 1.4`$ everywhere, with zero pin energy, whatever the gaps do. Checked through the lattice kernel to $`10^{-14}`$; and a straight line core of a closing top gap with all three eigenvalues free closes at fixed trace, through eigenvalues near (0.61, 0.61, 0.18) on its axis.
+
+So on a converged path of this action the read returns "met" at any $`w`$, by that identity, and says nothing about the bypass; a "not met" could only come from a trace field off its minimum, that is from a path not converged. No path ran, so the read was not made: its word on record is "not scored, not run". The amended plan fixes in advance that a "met" is recorded as "met, not discriminating" and is not counted as evidence either way.
+
+A second point from reading Sec. I.0c of capstone 5.2: the action of the kit holds no pin on a mean gap or on the norm. Each gap has its own $`K`$ term, and the term on the top gap has the form of your pin on the nearest gap, $`H (1 - h^2)^2`$ with $`H = K`$ and $`h = g_{12} / s_{12}`$. Closing the top gap is not free in it; what it lacks is the sextic, and without that the closing core shrinks toward the spacing (the $`K^{-1/4}`$ of the plan post).
+
+### 3. Questions, each with the default the run takes
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Two prints would test whether the early losses belong to the descent from the far seed. (a) The repeat test of the plan (a small seeded perturbation, then a second descent) on the two ends at $`K = 1000`$. (b) At $`N`$ = 96 and 144, descents at $`K = 500`$ and then $`K = 300`$, each started from the end of the row at the next higher $`K`$ on the same grid ($`1000 \to 500 \to 300`$). A state that holds from such a start shows a local minimum; a loss there still does not exclude one. Do you want them, and is that the right start? | both run as prints under a dated amendment, with the bars of the end rule stated against the stiffness of the action before the rows |
+| 2 | Which read of a path, if any, tests capstone 5.2 on this action? We can print the budget of the barrier by term (the two gradient terms, the $`K`$ term of each gap, the $`w`$ term) at the first closure and at the highest image. A read on a pin of the mean gap or of the norm would need a different action | the budget printed for any path that runs; nothing scored |
+| 3 | You ruled on December 2 to take the print path rows as the first record, with the registered read on them. With that read fixed by the identity of section 2, and no $`K`$ reading metastable, do you still want them? | as you ruled: the two print path rows run at the lowest $`K`$ where the prints of question 1 show a state that holds at $`N`$ = 96 and 144, with the budget of question 2 |
+
+The protected barrier you describe (the sextic on the full strain with a pin on the top gap) is filed on OpenWave as its own task, [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md), for after these. One identity is noted there: on a frozen spectrum $`\det S = 8 \ (g_{12} g_{13} g_{23})^2 (\det \omega)^2`$, with $`\omega`$ the body currents, so that term is the squared winding density written without a lift.

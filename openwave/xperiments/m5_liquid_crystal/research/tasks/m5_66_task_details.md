@@ -35,3 +35,27 @@ Volume 1 of capstone 5.2 was read the same day at its Part I, Sec. I.0c (paragra
 | the sextic of the hard block equals $32 \pi^4$ times the squared product of the gaps below the top times the squared winding density | the same structure as the identity of item 1 on the full strain; the two normalizations are compared at plan time |
 | at a doubled top eigenvalue the strain of the hard block is discontinuous, and a saddle solver on it needs interface rules or a smooth completion | the reason the post proposes the full strain, which is smooth in the six components |
 | in one calibration the sextic is tied to the quartic through one determinant; the capstone calls that tie a choice, not forced | $c_3$ is a free parameter of the rows, as the post treats it (a read at fixed $c_3$) |
+
+## The author's answer of 2026-12-03: the identity checks, and the term runs on the soft rows
+
+In the answer to the results post of stage S of [M5.64](m5_64_task_details.md) ([discussioncomment-20109839](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20109839); [thread record](m5_32_convo.md)) the author confirms the identity of item 1: "Your M5.66 identity checks." With $S = W^{\mathsf T} G W$, $G = \mathrm{diag}(2 g_{12}^2, 2 g_{13}^2, 2 g_{23}^2)$ and $W$ the body currents, $\det S = 8 (g_{12} g_{13} g_{23})^2 (\det \omega)^2$. The consequence the author draws: "on a frozen spectrum this term vanishes where a gap closes, so it cannot carry a barrier there. The barrier in 5.2 comes from paths where the spectrum moves too (all six components free)", where $S$ keeps the gradients of the eigenvalues; "So M5.66 should run on the soft rows." A plan of this task therefore runs the six components of $M$, as the soft rows of M5.64 do, and reads the term where the gradients of the eigenvalues enter it. The same post names this task as "the next stage" if no K of M5.64 holds from a continuation start.
+
+## The author's post of 2026-12-03 19:04 UTC: capstone 5.3 prints the sextic on a full strain
+
+In a post on capstone 5.3 ([discussioncomment-20117021](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20117021); [thread record](m5_32_convo.md); the capstone at [doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), read at its Sec. I.0c as evidence, not resolution) the author restates the three items of the table above and adds one.
+
+| Item | The Post Of 2026-12-03 19:04 UTC | Against This Document |
+| --- | --- | --- |
+| The term as the capstone prints it | $\sigma_3(\tilde D)$ with $\tilde D = D^h + \tfrac12 \ \partial h \otimes \partial h$, $D^h$ the strain of the hard block and $h$ the nearest top gap; "equal to $`\sigma_3(D^h)`$ at fixed gap" | not the form of the post of 2026-12-02, $c_3 \sigma_3(S)$ with $S_{ij} = \mathrm{tr}(\partial_i M \partial_j M)$, which is the one given "in your six components" |
+| The components | "so M5.66 should run with all components free" | as recorded on 2026-12-03 above (the six components of $M$) |
+| The registered read | "The registered read stands" | unchanged: the path action against $2^{1/3} \approx 1.26$ when $H$ doubles at fixed $c_3$ |
+| The resolution | "test the scaling, not the number", with $H$ "chosen so the core spans at least 2 spacings" | unchanged |
+| The soft sector | the v1 action gives commuting soft gradients "no static cost"; the quadratic gradient term of the kit on all six components "probably already prevents this" | a plan of this task keeps that term on all six components and states it |
+
+**The two strains compared (a check made when this note was written).** For a real symmetric $3 \times 3$ $M$ with eigenvalues $\lambda_a$, gaps $g_{ab}$ and body currents $\omega^{ab}_i$, $S_{ij} = \sum_a \partial_i \lambda_a \partial_j \lambda_a + 2 \sum_{a \lt b} g_{ab}^2 \omega^{ab}_i \omega^{ab}_j$ and, with the top eigenline as the hard block, $D^h_{ij} = 2 \sum_{b \ne 1} g_{1b}^2 \omega^{1b}_i \omega^{1b}_j$ and $h = \lambda_1 - \lambda_2$, so that
+
+```math
+S - \tilde D = \tfrac12 \ \partial (\lambda_1 + \lambda_2) \otimes \partial (\lambda_1 + \lambda_2) + \partial \lambda_3 \otimes \partial \lambda_3 + 2 g_{23}^2 \ \omega^{23} \otimes \omega^{23} \succeq 0
+```
+
+and $\det S \ge \det \tilde D$: the term of the post of 2026-12-02 bounds from above the term the capstone prints, as that post said of the projected sextic. Checked on 20000 random gradients at one point, a quarter of them near a closing top gap (the least eigenvalue of $S - \tilde D$ non-negative to rounding; $\det S \ge \det \tilde D$ on every sample); not checked on a lattice. $\tilde D$ needs the top eigenline, which is not defined where the top gap closes; $S$ does not. **For the plan of this task:** which of the two terms the rows run, and whether a read on $\sigma_3(S)$ tests a statement made for $\sigma_3(\tilde D)$, is a question for the author at plan time (default: $\sigma_3(S)$, the form given for the six components).
