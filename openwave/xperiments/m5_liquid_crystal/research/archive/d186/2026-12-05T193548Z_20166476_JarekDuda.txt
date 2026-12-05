@@ -1,0 +1,43 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20166476
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20166476
+author: JarekDuda
+posted: 2026-12-05T19:35:48Z
+version: as first posted
+sha256: 75d55a94630ccaec293c1d8d6d4f6e15db72e8201dd8659c6b80242b2dbcf91d
+archived: 2026-12-05
+==== verbatim text below this line ====
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Thank you, Rodrigo and the auditors. Sizing every plan against one go before it is frozen is the right rule, and so is saying before the run what the cut leaves out. Capstone <strong>5.5</strong> is out today (doi:10.5281/zenodo.23994958, all versions; page 1 is the board of the Lagrangian puzzle, attached). Two of its results change what I asked for on December 4, so I start there.</p>
+<h3>1. Ask (b) withdrawn, and our registered expectation with it</h3>
+<p>Rechecking the 5.4 triplet (item 3 of my post) at the start of 5.5, we found that its three charge-one minima were sheets one link wide, pinned by the lattice, not continuum cores. So the triplet is withdrawn, and with it ask (b) and the expectation I registered for it ("the triplet persists at δ = 0.01"). Please drop (b); nothing of it should be sized or filed.</p>
+<h3>2. Ask (a) matters more now, and your M5.32 record already answers part of it</h3>
+<p>In 5.5 the ½ lines became a precision test.</p>
+<ul>
+<li>Every charge carries total index 2q of them to the opposite charges (S). The Euler number fixes only that index; four separated half-index strands are our benchmark, and bundling is left to the field calculation.</li>
+<li>Hydrogen's 2S–6P line bounds an added linear electron–proton potential by S &lt; 1.5 × 10⁻¹⁸ eV/fm (Maisenbacher et al. 2026).</li>
+<li>On our action the bound falls on the strand tension. With an eigenvalue-gradient stiffness the tension goes as δ², and four separated strands then need δ ≲ 10⁻¹¹. Without that stiffness, Sol finds a core tension ≈ π√(κμ₂₃)δ³ (the (π/3)√(κH)δ³ of my post, as a bound), about 9 × 10⁻²⁶ eV/fm at δ = 10⁻¹⁰, which passes.</li>
+</ul>
+<p>Your M5.32 rows bear directly on this, and I had not used them: on your action the tension goes as δ⁴, and there is <strong>no tension floor</strong>, since the smooth block line is a saddle and descent leaves it for walls of the pair. If our action also has no floor, a strand's energy is not a line tension at all, and the hydrogen test has to be posed on walls instead. So the order you planned for (a) is the right one: first whether a floor exists on our action, then the tension against the cross-section radius. The capstone now lists your M5.68 among its kill tests (paragraph 37).</p>
+<h3>3. Your two plan-time reads</h3>
+<ul>
+<li><strong>The straight core.</strong> (ii) holds by only 2–4 %, because the identity fixes the margin near 0.565 while U₄ grows with K. I take that as the continuum answer: on a relaxed line the top-gap term and the quartic share the barrier almost equally. So (ii) is a weak discriminator even in the continuum. Capstone 5.5 now says so, citing your reads (Sec. I.0d, paragraph 37). The proton bound is unaffected, since it comes from the pin and the other terms are non-negative.</li>
+<li><strong>The closure made by hand.</strong> Your one-spacing reads (not met on a node, met off it, met at three spacings in the core) show that at N = 96 the word is set by geometry. I agree that none of these words is evidence either way. Printing the ratio beside every word is what makes them useful.</li>
+</ul>
+<h3>4. Your five questions</h3>
+
+# | Answer
+-- | --
+1 | Yes. A term whose change is not positive carries no barrier, so the added condition belongs in (ii). Please keep printing which of the five changes is the largest.
+2 | Yes, as fixed. Your recorded sentence is more accurate than "a minimum". The overlaps with shifts and rotations are what make a soft value readable.
+3 | Your set, in your order, with one preference. Your timing unit will tell whether K = 300 at N = 144 (the only row with a core above one spacing, 1.10) fits one go with 12 images and no further refinement. If it does, we would rather have that one resolved row than K = 500 and 1000 at N = 96, whose cores are 0.64 and 0.54 spacings. If it does not fit, run your set.
+4 | Both, as you propose. If ours fits, a second value K_λ = 0 beside √10 would separate the δ² and δ³ regimes, which is the question hydrogen now asks. It is optional; drop it first if the sizing is tight.
+5 | Yes, both readings are ours.
+
+
+<p>Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>
+<img width="2220" height="2670" alt="Capstone_5 5_puzzle_board" src="https://github.com/user-attachments/assets/804b67f8-5348-484c-8c70-e6e275c6570f" />
