@@ -1,8 +1,8 @@
-# M5.68, amendment 2 of the plan: the polar instrument and the one-dimensional solver
+# M5.68, amendments 2 and 3 of the plan: the polar instrument, the one-dimensional solver, and the read off the null spans
 
 > A part of the record of [M5.68](m5_68_task_details.md), three charge-one cores in one exterior and the tension of a ½ line against the box. The plan and amendment 1 are in the task document; section, equation, fact, test and control numbers that name no file refer to it. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Why a second file.** With this amendment the task document passed the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source). The amendment was written into the task document on 2026-12-05 and moved here unchanged the same day, before it was made public.
+**Why a second file.** With this amendment the task document passed the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source). The amendment was written into the task document on 2026-12-05 and moved here unchanged the same day, before it was made public. Amendment 3, which closes amendment 2's open finding and releases the polar units, follows it here.
 
 ## PLAN AMENDMENT 2 (2026-12-05; the polar instrument and the one-dimensional solver, frozen before any polar or one-dimensional row)
 
@@ -237,3 +237,148 @@ The amended one-dimensional rows cost about a quarter of the plan's line (ratio 
 | the one-dimensional solver at the walls 15 to 471 at plan time | those are R1 rows; § VI's end word reads each |
 
 **Open to the author.** None; question 6 stands with its default.
+
+## PLAN AMENDMENT 3 (2026-12-05; the polar Hessian read off the null spans, and the release of the polar units, frozen before any polar row)
+
+Amendment 2 left one finding open (its audit paragraph): its direct reader reads the lowest 8 values of a Hessian whose null families are not deflated, so the values of those families crowd out a negative value off them, and no polar unit is released until a later amendment defines the read off the null spans. This amendment defines that read at both couplings and on action (ii) (§ I, § II), restates the labels and the two-grid rule on it (§ III), adds its controls (§ IV), releases the polar units with the order of their controls and their sizes (§ V), and lists what it replaces (§ VI) and what was known (§ VII). Amendment 2 stands except where § VI names a sentence. No polar row had run when this was written. **Plan-time probes:** dense Hessians of symmetric lines converged in one dimension (amendment 2 § VI) on toy polar grids of 24 to 60 radii by 8 angles, off the rows' grids, at stages a1, a2 and a3; no relaxation in two dimensions.
+
+**Audit (2026-12-05).** The amendment was audited in a fresh context by the auditor of amendment 2, who reproduced the exact deflation (15), control C25, the constrained values at $K_\lambda = 0$ on the toys, the equal counts and the factorization arithmetic, and found no blocker, 2 major findings (the penalty's bias on the values off the span grows with the number of radii, so the toy margin of C26 did not carry to the rows' grids and values were to be compared; the memory count of the read at $K_\lambda = 0$, stage a3, wrong in its formula and incomplete) and 4 minor ones (an expectation of amendment 1 and a sentence of amendment 2 contradicted by the toy reads and not listed, missing rows of the table of replaced sentences, the one-percent clause against the bias, this paragraph). All were folded; the folds were not verified again.
+
+### I. The read off the null spans
+
+**The spans held out.** Per stage, $S$ is the span the plan and amendments 1 and 2 call null or held: the integer Nyquist directions (amendment 2 § II); the radial twist $T_{tw}$ of (7) at $\sqrt{10}$ and on action (ii); at $K_\lambda = 0$ the family (10) (which holds $T_{tw}$ as its number-0 members); and at a3 $T_{td}$ of (7). The read is of the Hessian on the $G$-orthogonal complement of $S$, with the plan's metric $G$ (the area weight per node and component):
+
+```math
+N_c(\sigma) = \# \left\lbrace \lambda \lt \sigma : \ Z^{\mathsf T} H Z \ y = \lambda \ y \right\rbrace , \qquad Z^{\mathsf T} G Z = 1 , \quad Z^{\mathsf T} G B_S = 0 \qquad (14)
+```
+
+($B_S$ a basis of $S$). $N_c(-10\varphi)$ is the count of negative values off the span; the lowest 8 off the span come from bisection on $N_c$, as in amendment 2 § III.
+
+**Ring-local spans: an exact deflation.** The Nyquist directions are one vector per ring and periodic component, $T_{tw}$ one vector per ring, $t_k = \sum_j e_{(k,j)} \otimes [J, \tilde M_{kj}]$, and $T_{td}$ one vector per node: each basis vector lives on one ring. With $Q_k$ a $G$-orthonormal basis of ring $k$'s part, $P_S = \sum_k Q_k Q_k^{\mathsf T} G$ is block diagonal over the rings, and
+
+```math
+H_S = (1 - P_S)^{\mathsf T} H (1 - P_S) + s \ G P_S : \quad D'_k = (1 - P_k)^{\mathsf T} D_k (1 - P_k) + s \ G_k P_k , \quad C'_k = (1 - P_k)^{\mathsf T} C_k (1 - P_{k+1}) \qquad (15)
+```
+
+keeps the block-tridiagonal form, and for $\sigma \lt s$ (the largest diagonal of $G^{-1/2} H G^{-1/2}$) its count below σ is $N_c(\sigma)$ exactly (the span reads at $s$). This is the whole read at $\sqrt{10}$ and on action (ii), and it costs no factorization and no memory beyond amendment 2 § VIII.
+
+**The family (10) at $K_\lambda = 0$: a penalty over pairs of rings.** A column of (10) for the stream function of a node of ring $k$ touches ring $k$ (its derivative in φ) and rings $k \pm 1$ (its centered difference in ρ): it is not local to a ring. **Why the bordered count of amendment 2's third fold failed:** in the bordered matrix ordered ring by ring, the multiplier of a stream function of number 0 on ring $k$ (constant in φ) has no entry in ring $k$ (its φ derivative vanishes and its centered radial difference touches only the neighbors), so ring $k$'s diagonal block is singular and a block factorization without pivoting breaks down; the count it gave (57 against 0) was that breakdown. The read used here replaces the constraint by a penalty, with the stream functions of each ring in a real Fourier basis without the Nyquist number, the columns taken off the Nyquist directions and scaled to $G$-unit norm:
+
+```math
+H_P = H_S + G B W B^{\mathsf T} G , \qquad W = \mathrm{diag} \left( w \ d_{k(c)} \right) , \ w = 10^{3} , \qquad N_c(\sigma) \approx \# \left\lbrace \text{generalized values of } (H_P, G) \text{ below } \sigma \right\rbrace \qquad (16)
+```
+
+($d_k$ the largest diagonal of $G_k^{-1/2} D_k G_k^{-1/2}$ on ring $k$, $k(c)$ the ring of column $c$). $G B W B^{\mathsf T} G$ couples rings at most two apart, so $H_P$ is block tridiagonal over super-blocks of two rings, read by the same block factorization and bisection. The count is exact once the penalty lifts every span direction above σ, which (16)'s weight does on every toy below; the values off the span carry a bias of order $1/w$ toward lower values.
+
+**Validation** (dense constrained solve on the complement of (10) and of the Nyquist directions, against the dense penalty count and the block count over super-blocks; $K_\lambda = 0$, δ = 0.03, the line converged in one dimension, 8 angles; σ = $-2 \times 10^{-3}$, 0, 0.005, 0.01, 0.02, 0.05, 0.1):
+
+| Toy (Stage, Radii) | Columns, Rank | Counts Below $-2 \times 10^{-3}$ And 0 (Constrained, Penalty Dense, Penalty Block) | Counts At σ From 0.005 To 0.1 | Lowest Value Off The Span (Constrained; Block Penalty) |
+| --- | --- | --- | --- | --- |
+| a1, 40 | 266, 266 | 0, 0, 0 and 0, 0, 0 | equal at every σ | $7.79 \times 10^{-3}$; $7.70 \times 10^{-3}$ (1.2 percent low) |
+| a1, 60 | 406, 406 | 0, 0, 0 and 0, 0, 0 | equal up to 0.05; at 0.1: 4, 6, 6 | $1.554 \times 10^{-2}$; $1.501 \times 10^{-2}$ (3.4 percent low) |
+| a2, 24 | 154, 154 | 6, 6, 6 and 6, 6, 6 | equal at every σ | $-0.40850$; within $4.7 \times 10^{-8}$ |
+| a2, 40 | 266, 266 | 6, 6, 6 and 6, 6, 6 | equal at every σ | $-0.37397$; within $1.4 \times 10^{-8}$ |
+| a3, 24 | 330, 308 (with $T_{td}$) | 12, 12, 12 and 12, 12, 12 | equal at every σ | $-0.40855$; within $6.5 \times 10^{-7}$ |
+
+Every count at σ ≤ 0 (the counts the labels use, at $-10\varphi$) is exact on every toy; above 0.05 the penalty can lift a span direction too little (one toy, at 0.1). A weight of $10^{6}$ in place of $10^{3}$ removed the value's bias ($1.1 \times 10^{-5}$) but the block count lost exactness above 0.02 by round-off (6 against 4): $w = 10^{3}$ is kept. **The bias grows with the radii** (the auditor: the penalized lowest value at a1 fell below the constrained one by 0.3, 0.9, 2.4, 9.5, 26 and 45 percent at 24, 40, 60, 100, 150 and 200 radii, while the counts stayed equal at every σ; the span's smallest relative singular value fell from $6.7 \times 10^{-3}$ to $6.8 \times 10^{-4}$), so **at $K_\lambda = 0$ the labels rest on counts only:** a value off the span read through (16) is printed as "penalized value, biased low; not compared" and is never quoted as a value of the Hessian; the two-grid rule at $K_\lambda = 0$ compares the label, the count off the span and the dominant $\lvert n \rvert$ of the vectors below the floor, not values (§ III). **The guard of every PH0 read, in the run:** the count off the span below the test's floor, $N_c(-10\varphi)$, is read at two penalties, $w$ and $10 w$; if the two counts differ, the read is READER FAILED and no label is given (the plan's rule for a reader that fails). It costs one more count, one factorization of the super-blocks, per PH0 end. **A limit:** the exactness of the count on the rows' grids was not shown at plan time; it is guarded by that double read, nothing more.
+
+**The span's own values** (test 4a's discretization values) are read separately and printed: the restriction of $H$ to the ring-local spans is block tridiagonal (one or $N_\varphi$ unknowns per ring) and read by the same bisection; at $K_\lambda = 0$ the count of (10)'s negative values is printed as the count below $-10\varphi$ of $H$ with the Nyquist directions alone deflated, less $N_c(-10\varphi)$.
+
+### II. Cost and memory of the read
+
+| Read | Factorization | Memory, From Array Sizes, At a3 |
+| --- | --- | --- |
+| $\sqrt{10}$, action (ii): (15) | as amendment 2 (ring blocks of $N_\varphi n_c$) | as amendment 2 § VIII: $9.8 \times 10^8$ bytes on G1, $8.3 \times 10^8$ on G2 |
+| $K_\lambda = 0$: (16) | super-blocks of $2 N_\varphi n_c$ over $(N_\rho - 2)/2$ of them: four times the work of one of amendment 2 | below |
+
+**The complete count** (8 bytes a number; $m = N_\varphi n_c$; $F = N_\rho - 2$ free rings): the ring blocks $D, C$, $2 F m^2$; the super-blocks of (16), $2 \cdot \tfrac{F}{2} (2m)^2 = 4 F m^2$; one value's factors (the eigenvectors of every Schur complement, kept for its inverse iteration), $F m^2$ on ring blocks and $\tfrac{F}{2} (2m)^2 = 2 F m^2$ on super-blocks; $B$ of (10), sparse, $(N_\varphi - 1) F$ columns of $3 m$ entries each at 12 bytes; field, gradients and vectors, under $10^7$ bytes; a workspace allowance of 25 percent on the total. The read at $K_\lambda = 0$ runs in this order: assembly; the Nyquist-only count and the span's own values on the ring blocks; the super-blocks built from the ring blocks; the ring blocks freed; the penalized counts and values. The peak is the larger of the build ($2 F m^2 + 4 F m^2 + B$) and the read ($4 F m^2 + 2 F m^2 + B$), both $6 F m^2 + B$:
+
+| Unit (Stage, Grid) | $F$, $m$ | Peak Count | With 25 Percent | Under 2 GiB ($2.15 \times 10^9$) |
+| --- | --- | --- | --- | --- |
+| $\sqrt{10}$ or (ii), a3 or a2, G1 (15) | 398, 320 | $3 F m^2$: $9.8 \times 10^8$ | $1.22 \times 10^9$ | yes |
+| the same, G2 | 598, 240 | $8.3 \times 10^8$ | $1.03 \times 10^9$ | yes |
+| $K_\lambda = 0$, a1, G1 / G2 | 398, 96 / 598, 72 | $2.2 \times 10^8$ / $1.9 \times 10^8$ (with $B$) | under $2.8 \times 10^8$ | yes |
+| $K_\lambda = 0$, a2, G1 | 398, 224 | $9.6 \times 10^8$ + $B$ $1.0 \times 10^8$ | $1.32 \times 10^9$ | yes |
+| $K_\lambda = 0$, a2, G2 | 598, 168 | $8.1 \times 10^8$ + $0.8 \times 10^8$ | $1.12 \times 10^9$ | yes |
+| $K_\lambda = 0$, a3, G1 (400 radii) | 398, 320 | $1.96 \times 10^9$ + $1.4 \times 10^8$ | $2.62 \times 10^9$ | **no** |
+| $K_\lambda = 0$, a3, G2 (600 radii) | 598, 240 | $1.65 \times 10^9$ + $1.1 \times 10^8$ | $2.20 \times 10^9$ | **no** |
+| $K_\lambda = 0$, a3, G1' (300 radii by 32 angles) | 298, 320 | $1.47 \times 10^9$ + $1.0 \times 10^8$ | $1.96 \times 10^9$ | yes |
+| $K_\lambda = 0$, a3, G2' (450 radii by 24 angles) | 448, 240 | $1.24 \times 10^9$ + $0.8 \times 10^8$ | $1.65 \times 10^9$ | yes |
+
+**So the key at $K_\lambda = 0$, stage a3 (both δ) runs on reduced radial grids, chosen before the run:** G1' = 300 radii by 32 angles and G2' = 450 radii by 24 angles, the same span and inner and outer rings, the ratio 1.5 of § V of amendment 2 kept; its PS0, PR0, PH0 and C19 run there, and its words are printed with "(on 300 and 450 radii)". Every other key keeps G1 and G2. The declared size of every polar unit is its complete count with the allowance, and the launcher checks it against the go's 2 GiB per process before the unit starts.
+
+### III. The labels and the two-grid rule on the read
+
+| Test (§ 4.4, Amendment 1 § III) | Condition On The Read Of § I |
+| --- | --- |
+| 3, NEGATIVE DIRECTION | $N_c(-10\varphi) \ge 1$ and a vector off the span below $-10\varphi$ of class OTHER (at $K_\lambda = 0$ every vector off (10) is OTHER) |
+| 4a, along the twist ($\sqrt{10}$, (ii)) or the area-preserving family (0) | $N_c(-10\varphi) = 0$ and the span's lowest value below $-10\varphi$ |
+| 4, along soft directions | $N_c(-10\varphi) \ge 1$ and every vector off the span below $-10\varphi$ of class EXTERIOR ANGLE |
+| 5, NO NEGATIVE DIRECTION | $N_c(-10\varphi) = 0$ and the span's lowest value at or above $-10\varphi$ |
+| completeness | when $N_c(-10\varphi) \gt 8$, the values below $-10\varphi$ are read up to 32 so that each is classed; if more than 32 and none of the 32 is OTHER, no label |
+
+The class FLAT no longer arises off the span. **The two-grid rule of amendment 2 § V, restated:** label 5 on both grids stands (its condition is a count, $N_c = 0$, and needs no comparison of values); label 4a on both grids stands, its span values printed and not compared; labels 3 and 4 stand when the same on both grids, with, at $\sqrt{10}$ and on (ii), the lowest value off the span within 1 percent and its dominant number the same and at most 11 (11.5), the counts $N_c$ printed and not compared; at $K_\lambda = 0$ they stand when the same on both grids with the same count $N_c(-10\varphi)$ and the same dominant $\lvert n \rvert$ of the vectors below the floor, at most 11, values not compared (the one-percent clause of amendment 2 § V does not apply to the penalized values: § I); any other pair reads NOT RESOLVED IN THE GRID, and the cases of NOT COMPARED stand.
+
+### IV. Controls of the read
+
+| # | Control | Known Answer And Bar | The Input That Fails It (Plan Time) | Guards |
+| --- | --- | --- | --- | --- |
+| C25 (new; C23 names a row set) | a negative value off the span below many span values: the converged toy line at $\sqrt{10}$, δ = 0.03, a1, 24 and 48 radii by 8 angles | $N_c(-2 \times 10^{-3}) \ge 1$, the lowest value of (15) by the block reader within $10^{-10}$ of the largest value of the dense deflated solve, at number 1. Plan time: $N_c$ = 10 and 20; lowest $-2.53 \times 10^3$ and $-3.48 \times 10^3$ at number 1 (the auditor's code: $-2.54 \times 10^3$, $-3.49 \times 10^3$); errors $4.7 \times 10^{-12}$ and $3.7 \times 10^{-12}$, margins above 20 | the undeflated lowest-8 read: all 8 in $T_{tw}$ (weight 1.00), so no vector off the span is read and test 4a would be given | PH at $\sqrt{10}$ and on (ii) |
+| C26 (new, on counts) | the penalty read (16) against the dense constrained solve, at $K_\lambda = 0$ | on toys up to the largest the probes afforded: the count at every σ of the validation, σ ≤ 0 included, equal to the dense constrained count, at $w$ and at $10 w$; values not compared. Plan time: at a1, 100 radii by 8 angles, the counts at every σ ($-2 \times 10^{-3}$ to 0.1) equal at $w = 10^{3}$ and at $10^{4}$ (block and dense penalty alike); at a2, 60 radii, $w = 10^{3}$, equal at every σ up to 0.05 (6 at σ ≤ 0), 188 against 186 at 0.1, and at $10^{4}$ equal at every σ; the toys of § I as listed there. Its failing input reproduced: at $w = 10^{2}$ on 100 radii the penalized counts are 2 and 6 against the constrained 0 and 2 at σ = 0.02 and 0.05 | the weight $w = 10^{2}$ (the auditor: at 100 radii the penalized count 6 against the constrained 2 at σ = 0.05); the bordered count without pivoting (57 against 0); the count with $T_{tw}$ alone deflated (24 and 28 against 0 on 40 and 60 radii) | PH0, with the double read of § I in the run |
+| C21 (amended) | the known sign at $K_\lambda = 0$, a1 | part (i) as amendment 2 § IV (fails on the old angular form); part (ii) on the read (16): $N_c(-2 \times 10^{-3}) = 0$ on its toys. Plan time (ii): 0 on 40 and 60 radii (the dense constrained solve; lowest values $+7.8 \times 10^{-3}$ and $+1.6 \times 10^{-2}$) | (i) the old angular form; (ii) the count with $T_{tw}$ alone deflated (24, 28). The old angular form does not fail (ii): its artifact directions fall in its own (10) (0 at 8 and 16 angles), so (i) stays | PH0 at a1, C17 (c) |
+
+### V. The release
+
+**Which units run** (under amendments 2 and 3): PS, PR, PH at $\sqrt{10}$ (a1, a2, a3, both δ) and on action (ii) (a1, a2, both δ); PS0, PR0, PH0 at $K_\lambda = 0$ (a1, a2, a3, both δ); each on G1 and on G2 (amendment 2 § V); the C19 units on the PS0 ends on G1 and G2. PHD stays retired. **Order:** before any polar unit, once each, in this order, every control of the polar instrument, with the one rule of § 5 (three tries; a control not met withholds every read it guards):
+
+| Control | Defined In | Plan-Time Number | Failing Input |
+| --- | --- | --- | --- |
+| C24 (the one-dimensional solver's known numbers) | amendment 2 § VI | $1.2168226 \times 10^{-3}$ against $1.21682 \times 10^{-3}$ | the library-default stop ($3.1 \times 10^{-4}$ high at $R$ = 8) |
+| C6 (polar part, rerun) | amendment 2 § IV | the plan's bar $10^{-7}$ | the plan's |
+| C20 (amended) | amendment 2 § IV | $2.6 \times 10^{-12}$, $3.4 \times 10^{-12}$ | the couplings between rings dropped |
+| C21 (amended) | amendment 2 § IV, § IV here | (i) none below the bar, $-8.0 \times 10^{-8}$; (ii) 0 | (i) the old angular form; (ii) $T_{tw}$ alone |
+| C22 | amendment 2 § IV | $8.8 \times 10^{-8}$, $7.7 \times 10^{-8}$ at $K_\lambda = 0$ | the plan's step |
+| C25, C26 | § IV here | above | above |
+
+Then, per end: C9 (per ring) on every end a Hessian reads; C19 on each PS0 end (G1 and G2); C17 (a), (b), (c) after the ends at $K_\lambda = 0$, a1. **Sizes:** node-evaluations as amendment 2 § VIII ($1.52 \times 10^{10}$; the penalty and the deflation add no gradient evaluation); factorizations in units of one at G1 of the same stage: at $\sqrt{10}$ and on (ii) unchanged (10 keys: 5000 on G1, 3150 on G2), at $K_\lambda = 0$ four times as heavy, the key at a3 on the reduced grids (three quarters of the rings): 11000 on G1 and G1', 6930 on G2 and G2', and the double read of § I, one more super-block factorization per end (12 ends, about 50 units): about 26100 in all, against 13000 in amendment 2 § VIII (a ratio of 2.0). The reduced grids lower the node-evaluations of the key at a3 at $K_\lambda = 0$: about $1.48 \times 10^{10}$ in all, against $1.52 \times 10^{10}$. **The release rule:** at the release the launcher projects the queue again with these units at these sizes; if the projection passes the go's wall cap of 48 hours, the units of trim item (0) (those at $K_\lambda = 0$) are removed first ("trimmed at release"), then the items of § 9 that have not started, in order; if it still passes, the polar units read NOT RUN with that reason.
+
+### VI. Which sentences this amendment replaces
+
+| Section | As It Stands | Replacement |
+| --- | --- | --- |
+| amendment 2 § III, the reader | "the direct reader of amendment 1 § III, with (13), the deflation above, and the bisection tolerance $10^{-11}$" | the same, reading $N_c$ and the lowest values off the span by (15) at $\sqrt{10}$ and on (ii) and by (16) at $K_\lambda = 0$; the span's own values read separately (amendment 3 § I) |
+| amendment 2 § III, "What a Hessian can mean near the axis", its last sentences | "a label decided by a value off the null span needs that value to agree; label 4a ... needs the same label and no value off the span below its floor on either grid" | the same, with "off the span" read by amendment 3 § I |
+| amendment 2 § V, the rows of PH | as written | amendment 3 § III |
+| amendment 2 § V, the bases | "1 percent on a Hessian value off the null span" | the same, applied to the lowest value off the span read by amendment 3 § I; label 5 compares no value |
+| amendment 2 § IX, the closed-gate row | "at $\sqrt{10}$ the line adds "(the gate was expected closed before any polar row: amendment 2 § X)"" | the same; with the read of amendment 3 the expectation rests on the deflated toy reads of amendment 3 § VII |
+| amendment 2 § X, "What is reachable at $\sqrt{10}$" | "the expected PH labels at every stage at $\sqrt{10}$ are NEGATIVE DIRECTION on each grid ... 4a needs no negative value off the span" | with the read of amendment 3, the expected labels at $\sqrt{10}$ are NEGATIVE DIRECTION on each grid (the number-1 value off the span, below many twist values, C25), NOT RESOLVED IN THE GRID for the pair unless that value agrees within 1 percent; TENSION READ is not expected to be reachable at $\sqrt{10}$; the gate is neither loosened nor tightened |
+| amendment 2 § X, E2 and E9 | as written | they stand, now on the read of amendment 3; E10 (new, a registered expectation written after the toy read of § VII, not blind): PH0 at a2 and a3 reads NEGATIVE DIRECTION on each grid, about 60 percent |
+| amendment 1 § IV, E6 | "E6, C17 (a) and (b) are met, and PR0 at a2 and a3 reads STAYS SYMMETRIC, with PH0 test 5 or 4a" | the part on PH0 is withdrawn: the toy reads of amendment 3 § VII (values off (10) at a2 and a3) contradict it, and PH0 at a2 and a3 is not blind; E10 replaces it; the rest of E6 stands |
+| amendment 2 § X, the end of "What is reachable at $\sqrt{10}$" | "At $K_\lambda = 0$, stage a1 remains a control (theorem (8)), and a2 and a3 remain open." | At $K_\lambda = 0$, stage a1 remains a control (theorem (8)); at a2 and a3 the toy lines already carry values off (10) (amendment 3 § VII), so their PH0 labels are not blind, while their PR0 words remain open |
+| amendment 2 § VIII, the polar units' line and the memory line | "$`1.52 \times 10^{10}`$ and 13000 factorizations"; "$`9.8 \times 10^8`$ bytes on G1 and $8.3 \times 10^8$ on G2, under the go's 2 GiB" | amendment 3 § V (about $1.48 \times 10^{10}$ and 26100) and § II (the complete count; the key at $K_\lambda = 0$, a3, on reduced grids) |
+| amendment 1 § III, test 3 and test 4a at $K_\lambda = 0$ | "a vector whose part off (10), at least 0.1 of its weight, has a recomputed quotient below $-10 \varphi$"; "quotients below $-10 \varphi$ only on vectors at least half in $T_{sd}$" | test 3: $N_c(-10\varphi) \ge 1$ on the read (16), read at two penalties; test 4a: $N_c(-10\varphi) = 0$ and a value of the span below $-10\varphi$ (amendment 3 § III) |
+| amendment 2's audit paragraph, "no polar unit is released" | "Until a later amendment defines the constrained read, ... no polar unit is released" | amendment 3 defines it; the polar units are released by § V here |
+
+### VII. What was known, faults, deviations, not computed
+
+**Known when this was written.** The plan, amendments 1 and 2 and their audits; the drafter's toy reads of amendment 2's third fold and of this amendment; no polar row had run; the one-dimensional rows and the lattice rows at $\sqrt{10}$ were being released under amendment 2, and part 0 and the lattice rows at $K_\lambda = 0$ were running under the plan, none of whose files the drafter read. **Toy reads that bear on words of the run:** at $\sqrt{10}$, a1, the number-1 value off the twist span (C25's numbers, the auditor's $-2.54 \times 10^3$ to $-6.17 \times 10^3$ from 24 to 192 radii); at $K_\lambda = 0$, a1, no value off (10) below $-2 \times 10^{-3}$ (C21 (ii)); at $K_\lambda = 0$, a2 and a3, values off (10) ARE negative on the toy lines: 6 below $-2 \times 10^{-3}$ at a2 on 24 and 40 radii (lowest $-0.409$, $-0.374$), 12 at a3 on 24 radii (lowest $-0.409$), read while validating (16). **Therefore not blind:** in addition to amendment 2 § X, PH0 at a2 (and so at a3, whose a2 block is a principal block). **The gate at $\sqrt{10}$** is expected closed (§ VI, the row of amendment 2 § X).
+
+**Faults this amendment answers.**
+
+| Fault | Family (§ 8) | Rule Here |
+| --- | --- | --- |
+| the lowest-8 read crowded by the null families, so a negative value off the span is not read | a check that cannot fail | the read off the span (14) to (16); C25 |
+| a bordered count factored without pivoting, singular on a stream function of number 0 | an unvalidated instrument | the penalty (16) over pairs of rings, validated against the dense constrained solve; C26 |
+| C21 restated on the constrained count cannot fail on the old angular form | a check that cannot fail | C21 keeps its part (i); part (ii) fails on the twist-only deflation |
+
+**Deviations.** As in amendment 2; this amendment was written during the go and its units are released into the running queue by a maintainer's act after its adoption.
+
+**Not computed.**
+
+| Item | Why |
+| --- | --- |
+| the read (16) on the rows' grids at plan time | blindness: no probe on a polar row's grid |
+| the read (15) on action (ii) at plan time | no converged toy line of action (ii) was read; C25 is at $\sqrt{10}$ only, and C9 and C20 guard the reader there |
+| an exact constrained read at $K_\lambda = 0$ (bordered with pivoting, or a local basis of the complement) | the penalty's counts matched the dense constrained counts on every toy; its values are biased low by an amount that grows with the radii (§ I) and are not compared |
+| the exactness of the penalized count on the rows' grids | not shown at plan time (blindness and size); guarded in the run by the double read at $w$ and $10 w$ (§ I) |
+| the key at $K_\lambda = 0$, a3, on 400 and 600 radii | its complete memory count passes 2 GiB per process (§ II); it runs on 300 and 450 radii |
