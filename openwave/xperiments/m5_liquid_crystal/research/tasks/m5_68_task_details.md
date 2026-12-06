@@ -739,3 +739,33 @@ Amendment 2 is in [`m5_68_amendment_2.md`](m5_68_amendment_2.md) (a second file,
 ## FINDINGS (2026-12-06; in their own file)
 
 The record of the run is in [`m5_68_findings.md`](m5_68_findings.md): the run, the findings of part 0 and the findings of part a, with their controls, tables, plots, limits and deviations. In brief: part 0 is mostly a null (18 of 22 grafts NOT CONVERGED; no word on the author's statement); part a gives the energy per unit length of the symmetric continuous-core line, RESOLVED on the author's action at three couplings, and states no tension (every gate closed: the polar Hessian was not run); the lattice words are withheld.
+
+## TASK REVIEW (2026-12-06; approved the same day)
+
+**Task Duration:** 20:42 (from the go of 2026-12-05 to the review of 2026-12-06; one go)
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| Read | Status |
+| --- | --- |
+| The energy per unit length of the symmetric continuous-core line on the author's action, RESOLVED at every wall radius at three couplings: over the bound (4) at $R$ = 128, 43.036 and 110.18 at $K_\lambda = \sqrt{10}$, 24.200 and 60.677 with the factor ½, 1.0000020 at 0; exponents in δ of 2.1443, 2.1633 and 3. Recomputed by an independent quadrature | ✅ measured |
+| The kicked symmetric line at $\sqrt{10}$ in the frozen block returned to the symmetric line on two grids, at both δ | ✅ measured |
+| No tension is stated: all 16 gates are closed, because a gate needs a Hessian label and the polar Hessian was not run | ⚠️ not read |
+| Part 0, the census on one wall: 18 of 22 grafts NOT CONVERGED at their caps; three descriptive words at δ = 0.03; no word for or against the author's statement | ⚠️ mostly a null |
+| In the one converged group, the C seed ended on the center-inverted image of the A end ($2 \times 10^{-5}$ from it); the plan's distance does not allow for the box's symmetries, so ONTO A was withheld | 🔶 a limit of the rule, stated |
+| The lattice words are withheld (control C11 not met). Prints: every lattice end kept an open core; most arms were still falling at their caps, far below the bound, through many walls | ⚠️ prints only |
+| With more components free (stages a2, a3) every kicked polar relaxation was still falling at its cap | ⚠️ prints only |
+
+**Issues / blockers.** The polar Hessian reader was not usable (an unvalidated instrument): audits in a fresh context found a blocker in it at each of five passes, and its rows were not run. The caps were too short for the lattice rows, the polar rows at a2 and a3 and most of part 0 (a descent's stop read as an end is the family; here the rules withheld the words). Control C11 is not met: its sentence in the plan pairs one object with another object's known answer. Two controls cannot be shown to fail on their named inputs (C8, C13). The continuation of part 0 cannot trigger when the reference row itself is still falling, and its distance ignores the box's symmetries.
+
+**Deviations from plan.** The timing unit ran twice (the first did not hold the load). Amendments 2 and 3 were written during the go, before the rows they rule. The polar Hessian units were not run. The polar relaxation units ran in a second pass. Two changes of word code were made after the ends were read, both ordered by the audit of the record and both toward saying less (the guard of C11 on the lattice words and crossover; two words read NOT CONVERGED by the plan's order of tests). The readings declared before the rows are listed in the [findings](m5_68_findings.md).
+
+**Action needed.** The results go to the author in one post on the thread. Proposed follow-ups, each a task of its own: the polar Hessian reader, built and validated on the rows' grids; a control of the census on one wall with longer caps, a distance that allows for the box's symmetries and a continuation that fires when the reference row is the unconverged one; the lattice and the a2, a3 relaxations run to convergence. The lepton row of the scorecard ([`MODELS.md`](../../../../../MODELS.md)) was read again after part 0 and is unchanged: part 0 does not move it.
+
+**Scope.** This licenses the energies of the symmetric, continuous-core straight ½ line on the stated discretization and their scaling in δ. It does not license a tension, a statement that the line is or is not a minimum (beyond the one kicked return), anything on one exterior at δ = 0.3 and 0.1, or anything at physical δ.
+
+**Findings.** On the author's action the energy per unit length of the symmetric ½ line is resolved; it scales as $\delta^{2.14}$ with the eigenvalue-gradient term at $\sqrt{10}$ and as $\delta^3$ without it, where it equals the author's bound. Whether that line is the minimum is not settled: no Hessian was read, and with more components free every descent left the symmetric line and was still falling when its cap ended. The one-wall control of the census did not converge at most settings; where it did, one seed relaxed onto the mirror image of the reference.
+
+**Research docs created / updated.** [`m5_68_findings.md`](m5_68_findings.md) (the run, part 0, part a); [`m5_68_amendment_2.md`](m5_68_amendment_2.md) (amendments 2 and 3); scripts [`m5_68_census.py`](../scripts/m5_68_census.py), [`m5_68_terms.py`](../scripts/m5_68_terms.py), [`m5_68_radial.py`](../scripts/m5_68_radial.py), [`m5_68_lattice.py`](../scripts/m5_68_lattice.py), [`m5_68_report.py`](../scripts/m5_68_report.py); data [`m5_68_part0.json`](../data/m5_68_part0.json), [`m5_68_parta.json`](../data/m5_68_parta.json); plots `../plots/m5_68_*.png` (key: [`m5_68_r1_energy.png`](../plots/m5_68_r1_energy.png), [`m5_68_polar_histories.png`](../plots/m5_68_polar_histories.png), [`m5_68_lattice_ladder.png`](../plots/m5_68_lattice_ladder.png)); the working recipes and anti-recipes it adds are in [`m5_theory_canonical.md`](../m5_theory_canonical.md) §§ 5.2 and 6.
+
