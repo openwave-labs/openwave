@@ -2,7 +2,7 @@
 
 > Rebuilt by [`archive_discussion.py`](../../../../../../dev_docs/utils/archive_discussion.py) on each run. One row per post, oldest first; an edited post lists one file per version. What the files are and how they are made: [`README.md`](README.md).
 
-Posts: 201. Files: 228. Latest post: 2026-12-06T17:42:08Z.
+Posts: 202. Files: 229. Latest post: 2026-12-06T20:46:40Z.
 
 No longer in the live thread at the last run: none.
 
@@ -209,3 +209,4 @@ No longer in the live thread at the last run: none.
 | 2026-12-04T20:54:52Z | xrodz | comment | [as posted](2026-12-04T205452Z_20146657_xrodz.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20146657) |
 | 2026-12-05T19:35:48Z | JarekDuda | comment | [as posted](2026-12-05T193548Z_20166476_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20166476) |
 | 2026-12-06T17:42:08Z | JarekDuda | comment | [as posted](2026-12-06T174208Z_20185957_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20185957) |
+| 2026-12-06T20:46:40Z | xrodz | comment | [as posted](2026-12-06T204640Z_20189070_xrodz.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20189070) |
