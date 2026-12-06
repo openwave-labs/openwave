@@ -35,7 +35,7 @@ tail -n +11 <file> | shasum -a 256
 | Each post is its author's | The posts are public and are copied with their author's login and a link to the original. Copying them here claims nothing about them |
 | Run at every landing | The tool runs whenever a post is made on the thread from OpenWave or a new post is read, and its new files ride that pull request |
 
-**What it does not hold.** Images and files attached to posts are links to GitHub's servers and are not copied. The edit history is what the API returned on the day of the copy. A copy kept by one party of a thread is that party's record: the date of a file is the date of its commit in this repository, not a third party's timestamp.
+**What it does not hold.** Images and files attached to posts are links to GitHub's servers and are not copied. A picture that carries content its post's text does not is filed by hand in [`attachments/`](attachments/_ATTACHMENTS.md), with the checksum of the original; the tool does not rebuild that folder. The edit history is what the API returned on the day of the copy. A copy kept by one party of a thread is that party's record: the date of a file is the date of its commit in this repository, not a third party's timestamp.
 
 **How to run it.**
 

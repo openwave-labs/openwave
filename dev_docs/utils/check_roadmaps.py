@@ -17,7 +17,8 @@ Checks, per roadmap file:
 4. Status icon: in a task table (first column `TaskID`), every row's first cell
    opens with the icon of the region the table sits in, then a space, then the ID:
    🔶 under IN PROGRESS (🔶🔶 for a task in progress over several days, waiting for
-   a later day), 🚧 under BACKLOG or LATER, ✅ under DONE. A section that is
+   a later day), 🚧 under NEXT, COMPUTE HELP WANTED, BACKLOG or LATER, ✅ under DONE.
+   A section that is
    none of these (a phase table, say) inherits the region of the last one above it.
    The Description does not open with one of these three icons: the status is said
    once, beside the ID. A `(none)` placeholder row carries no icon.
@@ -63,7 +64,7 @@ def region_of(title, current):
     t = title.upper()
     if t.startswith("IN PROGRESS"):
         return "progress"
-    if t.startswith(("BACKLOG", "LATER")):
+    if t.startswith(("NEXT", "COMPUTE HELP WANTED", "BACKLOG", "LATER")):
         return "backlog"
     if t.startswith("DONE"):
         return "done"

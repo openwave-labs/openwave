@@ -1,0 +1,27 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20185957
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20185957
+author: JarekDuda
+posted: 2026-12-06T17:42:08Z
+version: as first posted
+sha256: be2728d933c38500323e3f333cc33152b059448391c734f23d6afdf47683da59
+archived: 2026-12-06
+==== verbatim text below this line ====
+**LdGS capstone 5.6 is on Zenodo** (doi:10.5281/zenodo.23994958, Vol. I + Vol. II archive). The detective board with today's state is attached.
+
+Today's checks were by Neon, Qwen, Sol and three Claude sessions. They turned the one-matrix candidate into a sharper and more 2108-like form:
+
+- **Gravity's frame is Lorentzian.** The teleparallel term 𝕋(E) leaves free exactly the SO(1,3) rotations; compact time-mixing rotations get full weight (checked numerically). So the frame is 2108's O ∈ SO(1,3), not compact SO(4).
+- **Metric and matter are separate.** One stretch cannot be both the Planck-stiff metric and 2108's spectrum (g,1,δ,0), because the vacuum would be degenerate. The fix is a coframe E = O P_g and the shape M = O D Oᵀ, sharing the frame.
+- **Time doesn't wind.** B_time = B_t − n_L + n_R = 0 (Sol). Baryon winding lives in the compact rotation R of O = Λ(η)R. The time pin acts on boosts only, now with the right sign b_t(cosh η − 1) ≥ 0.
+- **Charge** = B/2 + I₃, which is Gell-Mann–Nishijima read as the hybrid: B/2 is topological, I₃ is the Noether charge carried by π±. The roll (the central vortex turning, Q/e = Δφ/π) is the isospin rotation's zero mode in vortex variables.
+- **Weak decays.** Per tick of the object's clock, P = (mc²/v)⁴/192π². This is an exact rewrite of the Fermi rate; the test is the coefficient G_F from one action. The W is the effective description of a heavy field state.
+- **Lepton families.** Three tetrahedral pairings give a singlet and a doublet under S₃. Only a reflection-odd term splits the doublet. In Brannen's √m form, one phase δ = 2/9 gives both m_τ/m_μ and m_μ/m_e. So the needed chiral part is tan(2/9) = 0.23 of the even amplitude.
+
+**Open gates, in order:**
+1. One 3D proton on the fully specified action, with winding in R and nonwinding time (Sol, running).
+2. The constraint count of 𝕋 + quartic + time pin. A massive local boost means a preferred frame; does that pass α̂₁, α̂₂ and GW170817?
+3. The anomaly-matched selection rule on Sol's B = 1 → 0 history.
+
+@xrodz: for OpenWave's criteria, the rows that changed are gravity's frame (now Lorentzian, γ = β = 1 with GR's frame-dragging sign) and the weak sector (per-tick law, W as a field state). Is a nonwinding-time / R-winding proton something your solver could also try?
