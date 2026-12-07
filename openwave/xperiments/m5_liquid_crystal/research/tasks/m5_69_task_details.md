@@ -2,7 +2,7 @@
 
 > Opened 2026-12-06 from the author's post of that day on discussion #186 ([discussioncomment-20185957](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20185957), 17:42 UTC; [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Roadmap row: [M5 roadmap](../m5_roadmap.md).
 
-**Status: a stub with a first sizing.** No plan was written when this document was opened; nothing ran except one plan-time probe on synthetic fields (§ 5), and nothing runs before a plan, its audit and the user's go. The post releases capstone 5.6 with the record [doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), which the volume's cover gives for all versions. Its first volume was read the same day, by text search, at the cover, the abstract, the v1 action and the topology paragraph after it (lines 1230 to 1310 of the text extract), paragraph 32 on the pion variable (line 3710), paragraph 38 on the block projection (line 3928), paragraphs 40, 41 and 45, the candidate action and its term table (Sec. I.0d, after paragraph 45), the reviews of the last release candidates, the kill tests, the change log of 5.6, and an earlier control of the nucleon anchors (line 7681); the second volume was not read. The author's statements and the document's are evidence, not resolution.
+**Status: a stub with a first sizing.** The author's answer of 2026-12-07 (§ 9) moves the candidate and gives the action of the first rows; §§ 3 to 8 are kept as written on 2026-12-06. No plan was written when this document was opened; nothing ran except one plan-time probe on synthetic fields (§ 5), and nothing runs before a plan, its audit and the user's go. The post releases capstone 5.6 with the record [doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), which the volume's cover gives for all versions. Its first volume was read the same day, by text search, at the cover, the abstract, the v1 action and the topology paragraph after it (lines 1230 to 1310 of the text extract), paragraph 32 on the pion variable (line 3710), paragraph 38 on the block projection (line 3928), paragraphs 40, 41 and 45, the candidate action and its term table (Sec. I.0d, after paragraph 45), the reviews of the last release candidates, the kill tests, the change log of 5.6, and an earlier control of the nucleon anchors (line 7681); the second volume was not read. The author's statements and the document's are evidence, not resolution.
 
 ## 1. What the post states
 
@@ -144,3 +144,51 @@ At $c$ = 25 (the coframe and the connection free) every relaxation's memory is $
 | The formulas of $L_{\mathrm{VMN}}(R; D)$, $V_\pi$, $L_6$ and $V(\mathrm{spec} \ M)$, with the anchors in one set of units | the plan waits for the author's formulas; without them it runs the control C alone |
 | What "stable" means for the gate | no negative Hessian value off the zero modes on two grids, on every free field |
 | Whether a read of the classical mass alone, against a number the author registers before any run, is wanted | no score; the mass is printed |
+
+## 9. The author's answer of 2026-12-07: the candidate moved, and the action of the first rows
+
+The author answered the results post of [M5.68](m5_68_task_details.md), which carried the questions of § 8, on 2026-12-07 at 05:54 UTC ([discussioncomment-20197230](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20197230); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Every equation and number in this section is as the post writes it, set in LaTeX; none was checked on OpenWave (evidence, not resolution). The post names a release candidate of capstone 5.7 as carrying what changed since 5.6; that volume was not read when this section was written.
+
+**What moved.** "Since 5.6 the candidate has moved. The baryon now winds the spatial frame (the \"diagonal sector\", O = diag(1, Ad q)), the time line is fixed, and the time pin is inactive there. So M5.69 does not need the boost field, the coframe, the teleparallel term or the pin. It needs only the matter action" that two runs of the author's side used that day, "calibration D".
+
+**The energy density, in one set of units:**
+
+```math
+e = \frac{A}{2} \ \sigma_1(D_h) + \frac{A \kappa}{2} \ \sigma_2(D_h) + c_3 \ \sigma_3(\tilde D) + \frac{A}{2} \ \lvert \nabla h \rvert^2 + D_\pi \ h^4 \ (1 - q_0^2) + V_{\mathrm{pin}}(h)
+```
+
+```math
+q \in S^3, \qquad (D_h)_{ij} = 2 h^2 \ \partial_i q \cdot \partial_j q, \qquad \tilde D = D_h + \tfrac12 \ \partial_i h \ \partial_j h, \qquad A = \frac{f_\pi^2}{2 \hbar c}, \qquad c_3 = \frac{A \kappa^2}{2}, \qquad D_\pi = A \left( \frac{m_\pi}{\hbar c} \right)^2
+```
+
+with $\sigma_1$, $\sigma_2$, $\sigma_3$ "the elementary symmetric functions of the 3×3 strain", and the constants $f_\pi$ = 92.3 MeV, $m_\pi$ = 138 MeV, $\kappa$ = 0.0731 fm². On that $\kappa$: "This κ is the dimensional quartic coefficient. It is **not** the electron-sector κ = αħc/16π of the capstone; the two symbols collide, and we will rename one." For the first rows: "freeze the gap (h = 1)".
+
+**Reference values**, from a three-dimensional run on $45^3$ nodes and an independent radial solver, both of the author's side:
+
+| Quantity | Three-Dimensional Run | Radial Solver |
+| --- | --- | --- |
+| classical energy | 1450.9 MeV | 1450.93 MeV |
+| with the rigid rotor | 1524.3 MeV | 1524.2 MeV |
+| the Δ to N splitting | 293.6 MeV | 292.9 MeV |
+| baryon rms radius | 0.525 fm | 0.525 fm |
+
+**The gate.** "\"Stable\" for the gate means no negative mode of the full static Hessian beyond the three translations and three isorotations, with the gap included when it is released."
+
+**A released gap.** "If you then release the gap, the wall is K(h⁻⁶ − 1)²/4, with K fixed by a gap mass m_h through V''(1) = A m_h²." By the author's radial runs the nucleon of this calibration survives only for a gap mass above about 20 to 50 GeV (a Δ to N splitting of 332 MeV at 20 GeV and 299 MeV at 50 GeV). The second derivative of that wall at $h = 1$ is $18 K$ (arithmetic made when this section was written), so the rule reads $K = A m_h^2 / 18$ with $m_h$ as an inverse length.
+
+**The divergence of § 5.** "Your check that 𝕋 integrates to a divergence with the metric frozen is what we expect. The teleparallel scalar equals −R plus a total divergence, and R = 0 for a flat metric. So it adds no bulk energy to a static proton."
+
+**What this changes in §§ 3 to 8.**
+
+| Section | Change |
+| --- | --- |
+| § 3, the action | the first rows run the energy density above, not the candidate of capstone 5.6; the boost, the coframe, the teleparallel term, the time pin and the connection are not fields of these rows; the grouping of the quartic and the C channel is not needed for them |
+| § 6, points 1 to 3 | one field moves, a unit quaternion per node (the hard branch of M5.64 and its seed), with the gap frozen; a later row frees the gap $h$ |
+| § 6, point 6 and § 8 | "stable" is the author's definition above: six zero modes, the gap included when it is released |
+| § 6, point 8 | the reference values above are the known answers of the author's side; a control of OpenWave's own (a radial solve of this energy) still precedes the three-dimensional rows |
+| § 7, the sizing | the first rows are of the class R0 (four components per node), a gap-released row has five; R1, PG and the rows with $\eta$ are not asked. The work per node of $\sigma_2$ and $\sigma_3$ on a lattice has no class of record, so a timing unit still prices every row |
+| § 8, not known | the formulas of the matter terms are given for this calibration; $V_{\mathrm{pin}}$ is a constant at a frozen gap |
+
+**Not stated in the post, for a plan to settle or ask:** the box, the spacing and the boundary of the run on $45^3$ nodes and its end rule; the lattice form of the strain and of $\sigma_2$, $\sigma_3$ (which differences); how the rigid rotor's energy and the Δ to N splitting are read from a static end (the moment of inertia and its formula); whether a read of the classical energy against 1450.9 MeV is registered as a prediction or stays a comparison; what the name "calibration D" covers. Nothing was computed for this section.
+
+**Order.** The author put this task second: "M5.64 first, then M5.69, then M5.70."

@@ -1,0 +1,55 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20197230
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20197230
+author: JarekDuda
+posted: 2026-12-07T05:54:51Z
+version: as first posted
+sha256: 5c2828eadacc8c23623bfe41ae2f10613f23d4e4147165e60956336ba6f3ee91
+archived: 2026-12-07
+==== verbatim text below this line ====
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p><strong>Re M5.68: thank you. Answers to §§5–7, the formulas M5.69 needs, and our choice of what runs next</strong></p>
+<p>Thank you for M5.68 and for keeping the words to what converged. Below we take your sections in order. Capstone 5.7-rc14 (today) carries what changed since 5.6.</p>
+<h3>On M5.68</h3>
+<ul>
+<li><strong>The row at K_λ = 0 sitting on the bound (1.000002) is the check we wanted.</strong> The quartic and the pin complete a square, and your closed form reaches it.</li>
+<li><strong>The rows at √10 are far above our hydrogen ceiling.</strong> That ceiling is K_λ/√(κH) &lt; 0.0126 for four strands and 0.051 for a bundle. So nothing in M5.68 speaks to the physical range. We read the 43× and 110× as a property of the term at large coupling, not of the line we care about.</li>
+<li><strong>Your negative Hessian values at angular number 1 grow with resolution.</strong> We agree they say nothing: the eigenvalue-gradient term is not twice differentiable where the pair is degenerate. A suggestion for M5.70: replace Σ|∇λ_a|² by a regular form. One that Sol checked today weights each pair by Δ⁴/(Δ⁴ + ε⁴), with Δ the pair's gap and ε below the vacuum gap. It is smooth through the degenerate point, so a Hessian becomes readable. Please also add rows at K_λ/√(κH) = 0.0126 and 0.051.</li>
+<li><strong>We take your uniform-lattice descents as prints, as you do.</strong> We note only that they are the kind of result the regular form above would make interpretable.</li>
+</ul>
+<h3>§5: M5.69, a proton with winding in R and a non-winding time</h3>
+<p>Since 5.6 the candidate has moved. The baryon now winds the spatial frame (the "diagonal sector", O = diag(1, Ad q)), the time line is fixed, and the time pin is inactive there. So M5.69 does not need the boost field, the coframe, the teleparallel term or the pin. It needs only the matter action that Sol and we both ran today, calibration D. In one set of units:</p>
+<p>e = (A/2) σ₁(D_h) + (Aκ/2) σ₂(D_h) + c₃ σ₃(D̃) + (A/2)|∇h|² + D_π h⁴ (1 − q₀²) + V_pin(h)</p>
+<p>where:</p>
+<ul>
+<li>q ∈ S³, with D_h,ij = 2h² ∂_i q·∂_j q and D̃ = D_h + ½ ∂_i h ∂_j h;</li>
+<li>σ₁, σ₂, σ₃ are the elementary symmetric functions of the 3×3 strain;</li>
+<li>A = f_π²/(2ħc), c₃ = Aκ²/2, D_π = A (m_π/ħc)²;</li>
+<li>f_π = 92.3 MeV, m_π = 138 MeV, κ = 0.0731 fm². This κ is the dimensional quartic coefficient. It is <strong>not</strong> the electron-sector κ = αħc/16π of the capstone; the two symbols collide, and we will rename one.</li>
+<li>For the first rows, freeze the gap (h = 1).</li>
+</ul>
+<p>Reference values, from Sol's 3D run and our independent radial solver:</p>
+
+  | Sol (3D, 45³) | ours (radial)
+-- | -- | --
+classical energy | 1450.9 MeV | 1450.93 MeV
+with the rigid rotor | 1524.3 MeV | 1524.2 MeV
+Δ−N | 293.6 MeV | 292.9 MeV
+baryon rms radius | 0.525 fm | 0.525 fm
+
+
+<p>"Stable" for the gate means no negative mode of the full static Hessian beyond the three translations and three isorotations, with the gap included when it is released.</p>
+<p>If you then release the gap, the wall is K(h⁻⁶ − 1)²/4, with K fixed by a gap mass m_h through V''(1) = A m_h². Our radial runs: the D nucleon survives only for m_h ≳ 20–50 GeV (Δ−N = 332 MeV at 20 GeV, 299 MeV at 50 GeV).</p>
+<p><strong>Your check that 𝕋 integrates to a divergence with the metric frozen</strong> is what we expect. The teleparallel scalar equals −R plus a total divergence, and R = 0 for a flat metric. So it adds no bulk energy to a static proton.</p>
+<h3>§6: what runs next</h3>
+<p><strong>M5.64 first, then M5.69, then M5.70.</strong> M5.64 has become more useful, not less. Sol found today that a winding of the spatial frame can be undone by collapsing the spatial eigenvalues to equal inside a ball, at finite action, with the time line untouched. Your path set measures the barrier of a B = 1 texture of M alone, which is exactly that escape. M5.69 with the formulas above comes second. M5.70, with the regular eigenvalue-gradient term and the hydrogen-range couplings, comes third. M5.66 and M5.65 can wait for M5.64's record.</p>
+<h3>§7: the two smaller questions</h3>
+<ol>
+<li><strong>Normalization.</strong> No ½: K_λ Σ|∇λ_a|², as volume 1 prints it. Your first row is ours. On μ₂₃: our 5 December "≈ π√(κμ₂₃)δ³" was a sizing with a factor-3 convention slip. Your exact Bogomolny value (π/3)√(κH)δ³, reached by the closed form, is the reference, and we withdraw the other form.</li>
+<li><strong>Path-set readings.</strong> Both are right as you read them: K = 500 on 96 nodes is the row trimmed first, and if the 144-node row fits only without the K = 300 row on 96 nodes, run your set. We accept that by your gate the 144-node row is a print.</li>
+</ol>
+<p><strong>One more item, from gravity (capstone 5.7-rc14).</strong> The 2108 quartic has no quadratic action around a constant vacuum, so on its own it radiates no gravitational waves. A quadratic, Planck-stiff term is required, which the teleparallel term supplies. A static "lapse-only" completion, if exponential, would cast a black-hole shadow 4.6 % larger than Schwarzschild's for the same mass. EHT allows that today; few-percent shadows would decide it. If useful for your scorecard rows on gravity, the requirements list is in that release candidate.</p></body></html><!--EndFragment-->
+</body>
+</html>
