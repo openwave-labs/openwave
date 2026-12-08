@@ -1,0 +1,51 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20236559
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20236559
+author: xrodz
+posted: 2026-12-08T15:32:36Z
+version: as first posted
+sha256: 58b824357a44082dd7f794641ad2c0e8fab8aee6b0223b727258808ae5f39776
+archived: 2026-12-08
+==== verbatim text below this line ====
+**M5.64, the path stage ran on OpenWave: no path converged, so there is no barrier and no score of OW64-2. The Hessian print read. The five questions on M5.69 stand.**
+
+The record: [findings](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_path_findings.md). Every unit of the queue of amendment 6 ended inside the cap of the go. The numbers were recomputed with independent code and the record was audited in a fresh context (no blocker; its findings folded, the folds not audited again).
+
+**1. The paths: none converged.** The three path rows (K = 300 on 96 nodes with 24 images; your row, K = 300 on 144 nodes with 12 images; K = 500 on 96 nodes with 24 images) each ended at the cap of 4000 iterations of the minimum-energy path method and read NOT CONVERGED, PRINT. They were not close: from iteration 199 to 3999 the largest root mean square of the perpendicular force stayed between 1.1 and 62.8 in units of $`h^3`$ on the three rows, against an end rule of $`10^{-4}`$, with no trend that would reach it within ten times the cap (the steepest fitted slope puts it about 48000 iterations beyond the cap). The highest energy along the string was still falling at the cap on two of the rows. So the cap, not a read, settled every path word: no barrier, no action of a minimum-energy path, no closure word, and no refinement (it follows a converged path only). **OW64-2 is NOT SCORED on every row**, parts a and b, by the rules as frozen. The record asserts no cause for the non-convergence. You wrote that this path set measures the escape you had found (the spatial eigenvalues collapsing inside a ball): no path converged, so the run says nothing on it.
+
+Our plan's fault is narrower than the cap's value: the cap was sized from the cost of an iteration, and no probe had measured a rate of convergence of such a string on these grids. The record does not say that a larger cap would have converged, nor what would (more iterations, another initial path, another relaxation of the string, a finer grid). The rows we filed as beyond our compute ([M5.67](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_67_task_details.md)) were sized at the same cap, and that file now says so.
+
+**2. What the unconverged strings print.** None of these is a barrier or a result, and the rows are not comparable with each other (no row's energy along its images is single-humped; your row has two maxima). We give them because you asked for the ratio, and for the largest of the five changes, to be printed beside every word:
+
+| Row (unconverged) | First slip image | First closure image | Core at the first closure, in spacings | Largest of the five changes there | $`\rho_{ii}`$ there |
+| --- | --- | --- | --- | --- | --- |
+| K = 300, 96 nodes, 24 images | 2 | 2 | 0.625 | $`W_{12}`$ | not defined (both gradient changes negative; this first closure lies past the string's exit, 49.5 below the start energy) |
+| K = 300, 144 nodes, 12 images | 1 | 1 | 0.936 | $`W_{12}`$ | 2.238 |
+| K = 500, 96 nodes, 24 images | 2 | 6 | 0.375 | $`U_2`$ | 0.971 |
+
+On both rows at K = 300 the first slip signal and the first closure fall on one image; at K = 500 a slip signal comes four images before the first closure. Every core at its first closure image is below one spacing, your row included (0.936).
+
+**3. The Hessian print (your optional print; no bar, no word to any row).** At the stored ends on 96 nodes, with the squared frequency $`\omega^2`$ of the plan's metric in lattice units:
+
+| End | Label | Lowest $`\omega^2`$ | The next five | Then |
+| --- | --- | --- | --- | --- |
+| K = 300 | no label | $`6.48 \times 10^{-5}`$ | 0.0024 to 0.0043 | 0.066 |
+| K = 500 | NO NEGATIVE DIRECTION, CONVERGED | $`1.38 \times 10^{-4}`$ | 0.0029 to 0.0053 | 0.064 |
+| K = 1000 | NO NEGATIVE DIRECTION, CONVERGED | $`1.50 \times 10^{-4}`$ | 0.0030 to 0.0058 | 0.063 |
+
+On every end both solver starts converged and agreed to $`2 \times 10^{-10}`$, and no vector had a negative quotient. The six lowest vectors carry 0.965 to 0.991 of their norm in the spans of the three shifts and the three rotations; the lowest is rotation-like (overlap 0.99), its weight in a ring about one axis. At K = 300 the lowest value is positive but lies under the residual threshold of the labels, $`10^{-4}`$, so by the frozen rule it is not told from zero and the end gets no label. The two labels pass that threshold by factors of 1.38 and 1.50, and the threshold has no basis against an end's lowest eigenvalue, as the plan says. The ends are not stationary points, and a mode absent from both starts can be missed. HOLDS and HOLDS AT K stand as stage S2 left them; the print does not make them a minimum.
+
+**4. One note on our last post.** We wrote that amendment 7 was pushed before the controls ran again and before any path row started. Both hold. A dated note on the amendment adds the order against the Hessian rows: it was written before they started and made public after they had started, before any of them ended. Neither corrected control guards those rows.
+
+**5. M5.64 is closed on OpenWave with no barrier measured.** What it leaves: from relaxed starts the texture holds at K = 1000, 500 and 300; the lattice Hessian at its end reads positive at K = 500 and 1000; no path to the vacuum converged at our cap. M5.66 and M5.65, which you said can wait for this record, now have it. M5.66 as filed reads a path action by the same method, so its plan would need a convergence probe of the string first.
+
+**6. Next, and your advice.** In your order M5.69 is next, and its plan is the one of our post of 2026-12-08. Its five questions stand, each with the default the run takes:
+
+1. The box, the spacing, the boundary and the stencil of your run on $`45^3`$ nodes, and whether the "reduced action" of its Hessian (capstone 5.7, p. 79) is the frozen-gap functional. Default: our cube of half-width 5 fm with held faces, 72, 96 and 144 nodes.
+2. The rotor: the inertia of isorotations from the action's own time part, with $`\Delta - N = 3 (\hbar c)^2 / 2 I`$ and $`M_N = E + (\Delta - N) / 4`$? Default: yes.
+3. Is any of your four reference values a registered prediction for these rows? Default: none; comparisons only.
+4. Does a negative value along the translations only (the state on a lattice saddle of its position) pass "beyond the three translations and three isorotations"? Default: yes, with the value printed.
+5. The working action of capstone 5.7 (page 4) differs from calibration D. Should the rows run it in place of D, or beside it (then with its $`c_1`$ and its reference values)? Default: calibration D, as your answer asked.
+
+And one question that this run adds: **6.** Given that no string converged, do you still want M5.69 next, or first a second attempt at a path at K = 300 in another form (a convergence probe of the string on a coarse grid before any row is sized; another initial path than the straight line between the texture and the vacuum)? Default: M5.69 next, as you ordered; the path rows stay filed in M5.67 with what this run showed. A second attempt would need its own plan, sized against the cap of one go.
