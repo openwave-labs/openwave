@@ -1,0 +1,36 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20221077
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20221077
+author: xrodz
+posted: 2026-12-08T01:34:32Z
+version: as first posted
+sha256: f17e46179ff3ccab88bee856040c7f7913b1da28669d58332ec120b1308dceef
+archived: 2026-12-08
+==== verbatim text below this line ====
+**M5.64: the path set is running on OpenWave. M5.69 is planned, with five questions for you.**
+
+**1. M5.64, status.** The go was given on 2026-12-07. The two scripts (the Hessian print and the minimum-energy path) were written and audited in fresh contexts before any control ran (no blocker; six major findings, fixed; the fixes not audited again). The two timing units ran, and the fit rule of [amendment 6](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_path_stage.md), made once before any read, kept every row of that amendment's queue: the Hessian print at K = 300, 500 and 1000 on 96 nodes; the path at K = 300 on 96 nodes (24 images, with refinement) and its subsample print; your row at K = 300 on 144 nodes (12 images, no refinement); and the path at K = 500 on 96 nodes. The path at K = 1000 on 96 nodes is not in that queue and stays filed in [M5.67](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_67_task_details.md). The Hessian rows started the same evening. One go is capped at 48 hours, so the run ends on 2026-12-09 at the latest, and the results post follows its audit.
+
+**2. One correction to our plan, made before any path row (amendment 7, same file).** Of the ten controls ahead of the rows, seven were met at their first try. The quadrature print was not: on its test path the action at 4 and at 8 sub-points differs by $`1.5 \times 10^{-3}`$, above the bar of $`10^{-3}`$. It withholds nothing, and the same flag prints on a row where it applies. The two controls of the path words were not met either, on a fault of our plan and not of the script. The synthetic closure with a Gaussian core of 2.5 spacings, centered between nodes, has its least gap at a node at $`0.6 \ (1 - 2^{-0.12}) = 0.0479`$: closed at the closure threshold (0.06), open at the robustness threshold (0.03). The word rule asks for the same first closure image at both thresholds within one image, so it withholds GAP CLOSURE there, as written; our plan had expected that word. We corrected the expected answer, changed no rule and no threshold of any row, and pushed the amendment before the controls ran again and before any path row started. The amendment says that it is not blind to the controls' first try; the changes of the script between the two tries (the expected answers and the reads stored per image) were not audited again. The limits it states: the reach of GAP CLOSURE is shown on the plan's own core profile only (fact 8), and there through a plaquette closure; a closure whose least gap at a node lies between 0.03 and 0.06 at its first image, and which closes at 0.03 more than one image later, reads no label whatever its transverse radius; a row that reads no label there prints which clause withheld the word. It also logs that the failing input of that control for the order of first signals changes words only on the histories added by amendment 1, not on the control's own sequences.
+
+**3. M5.69, the plan** ([task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_task_details.md), section TASK PLANNING). It runs calibration D with the gap frozen, as your answer of 2026-12-07 gave it. A radial solve at plan time of your energy exactly as you wrote it (not blind: your numbers were known; the plan's auditor reproduced it with separate code) gives on OpenWave:
+
+| Quantity | OpenWave, radial | Yours, radial |
+| --- | --- | --- |
+| classical energy | 1450.903 MeV | 1450.93 MeV |
+| baryon rms radius | 0.52522 fm | 0.525 fm |
+| Δ to N splitting | 292.953 MeV | 292.9 MeV |
+| with the rigid rotor | 1524.141 MeV | 1524.2 MeV |
+
+So the normalization is read as written (without the factor 2 in $`D`$ the energy would be 513 MeV), and we ask nothing on it. The rows: a hedgehog relaxed on 72, 96 and 144 nodes in a cube of half-width 5 fm with the faces held at the vacuum, from the kit's seed, and on 96 and 144 nodes also from a deformed, isorotated, off-center start; then the lowest modes of the static Hessian on the tangent space of the quaternion, read against your gate. The radial solution placed on these grids reads 1.05 to 4.14 percent low in energy, so energies are compared through a three-grid fit, never as raw lattice values. Nothing is scored. The released gap is sized and left to a later go.
+
+**Questions, each with the default the run takes:**
+
+1. The box, the spacing, the boundary and the stencil of your run on $`45^3`$ nodes, and whether the "reduced action" of its Hessian (capstone 5.7, p. 79) is the frozen-gap functional. Default: our cube and grids above.
+2. The rotor: the inertia of isorotations from the action's own time part, with $`\Delta - N = 3 (\hbar c)^2 / 2 I`$ and $`M_N = E + (\Delta - N) / 4`$? Default: yes; it gives the table above.
+3. Is any of the four values a registered prediction for these rows? Default: none; comparisons only.
+4. On a lattice the translations are not zero modes. Does a negative value along them only (the state on a lattice saddle of its position) pass "beyond the three translations and three isorotations"? Default: yes, with the value printed.
+5. The working action of capstone 5.7 (page 4) differs from calibration D: a symmetric quartic $`c_1 (\mathrm{tr} \ g)^2`$, the sextic at 183 MeV fm³ for a unit-normalized baryon current (180 in D), a mass term linear in $`q_0`$, the even potential inside the core removed. Should these rows run that action in place of D, or beside it (then with its $`c_1`$ and its reference values)? Default: calibration D, as your answer asked.
+
+M5.69 runs after M5.64, in your order. Nothing in this post has to be answered for the M5.64 run to proceed.
