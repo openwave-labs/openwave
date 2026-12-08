@@ -1471,6 +1471,41 @@ def main():
     ap.print_help()
 
 
+def closed_set_shape(M, x):
+    """The top-closed set of section 3 (g) (the top-closed nodes and the centres of the resolved J and K plaquettes,
+    as read_state builds it) and its size: the largest distance from its centroid (the extent of read_state) and the
+    largest distance between two of its members. Path stage (section 6 (e): a point is one node or one plaquette
+    cluster within 2 h)."""
+    h = x[1] - x[0]
+    lam, F = frames(M)
+    q = quats(F)
+    hg = lam[..., 0] - lam[..., 1]
+    top_open = hg >= H_OPEN
+    PL = plaquettes_of(links_of(q))
+    pts = []
+    tc = hg < H_TH
+    if tc.any():
+        pts.append(np.stack([x[a] for a in np.nonzero(tc)], -1))
+    for (i, j), p in PL.items():
+        c = CLS[p]
+        res = ((c == 3) | (c == 4)) & corners_any(~top_open, i, j)
+        if res.any():
+            pts.append(plaquette_centres(np.argwhere(res), i, j, x[0], h))
+    if not pts:
+        return dict(count=0, extent=None, largest_pair=None)
+    P = np.concatenate(pts)
+    ext = float(np.linalg.norm(P - P.mean(0), axis=1).max())
+    if len(P) > 4000:
+        from scipy.spatial import ConvexHull
+        try:
+            P = P[ConvexHull(P).vertices]
+        except Exception:  # noqa: BLE001  (a flat set: every member kept)
+            pass
+    from scipy.spatial.distance import pdist
+    pair = float(pdist(P).max()) if len(P) > 1 else 0.0
+    return dict(count=int(len(np.concatenate(pts))), extent=ext, largest_pair=pair)
+
+
 if __name__ == "__main__":
     if "--print-word-check" in sys.argv or "--roughness-check" in sys.argv:
         main_s2()
