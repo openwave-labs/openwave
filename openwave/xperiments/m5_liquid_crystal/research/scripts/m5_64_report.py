@@ -7,6 +7,8 @@ control C6 is met (on the first hard row, in the order H72, H96, whose end reads
 end word is the band without SETTLED, and HELD, which needs CONVERGED or SETTLED, is not given.
 
     python m5_64_report.py      writes data/m5_64_stage_s.json and plots/m5_64_*.png
+    python m5_64_report.py --path                    the path stage: data/m5_64_path_stage.json, plots/m5_64_path_*.png
+    python m5_64_report.py --path --regress-all DIR  stages S and S2 regenerated into DIR
 """
 
 import os
@@ -543,8 +545,304 @@ def main_regress(outdir):
     main()
 
 
+# ----------------------------------------------------------------------------- the path stage (amendments 4 to 7)
+#
+# The words and prints of the path rows are read from their end files (written by m5_64_path.py by the frozen rules);
+# this part adds the scores of OW64-2 (part a per row, part b per pair of K by m5_64_path.part_b), the labels of the
+# rows HE (read from their end files), the expectations XE6 and XE8, the end-rule quantities at the last iteration and
+# their histories (from the rows' logs and read histories), the summary JSON and the plots. Every number of a path row
+# is a print from a string that did not meet its end rule.
+#
+#     python m5_64_report.py --path                    writes data/m5_64_path_stage.json and plots/m5_64_path_*.png
+#     python m5_64_report.py --path --regress-all DIR  regenerates the stage S and S2 summaries into DIR
+
+P_STAGE = RESEARCH / "checkpoints" / "m5_64" / "p"
+PATH_DATA = RESEARCH / "data" / "m5_64_path_stage.json"
+PATH_ROWS = ("PATH300-96", "PATH300-144-12", "PATH500-96")
+PATH_ALL = PATH_ROWS + ("PATH1000-96",)
+HE_ROWS = ("HE300-96", "HE500-96", "HE1000-96")
+PATH_COLORS = {"PATH300-96": "#257de0", "PATH300-144-12": "#f2a600", "PATH500-96": "#00b894"}
+UNCONV = "print of an unconverged string (method 1 CAPPED)"
+
+
+def p_end(rid):
+    f = P_STAGE / "rows" / rid / "end.json"
+    return json.loads(f.read_text()) if f.exists() else None
+
+
+def path_log_history(rid):
+    """The rows' log lines every 100 iterations: the largest rms of the perpendicular force over the movable images
+    (over h^3) and the FIRE step over its largest, at the end test of the iteration before."""
+    out = []
+    for ln in (P_STAGE / "rows" / rid / "log.txt").read_text().splitlines():
+        if "] it " in ln and " rms " in ln:
+            p = ln.split("] it ")[1].split()
+            out.append(dict(iteration=int(p[0]), rms_over_h3=float(p[2]), ci=None if p[4] == "None" else int(p[4]), dt_over_dtmax=float(p[6])))
+    return out
+
+
+def path_read_history(rid):
+    """The reads of method 1 every 10 iterations (history.jsonl): per iteration the energy of each image by the
+    readers' energy density, and the per-image reads."""
+    d = P_STAGE / "rows" / rid
+    fixed = json.loads((d / "fixed_reads.json").read_text())
+    by = {}
+    for ln in (d / "history.jsonl").read_text().splitlines():
+        if not ln.strip():
+            continue
+        try:
+            r = json.loads(ln)
+        except json.JSONDecodeError:
+            continue
+        by.setdefault(r["iteration"], {})[r["image"]] = r
+    return fixed, by
+
+
+def path_row_summary(rid):
+    e = p_end(rid)
+    if e is None or e.get("end") == "NOT RUN" or "per_image" not in e:
+        return dict(id=rid, end=None if e is None else e.get("end"), reason=None if e is None else e.get("reason"), ran=False)
+    P = e["images"]
+    h = e["h"]
+    fixed, by = path_read_history(rid)
+    E0r = fixed["0"]["texture"]["E"]
+    hist_dE = []
+    for it in sorted(by):
+        row = by[it]
+        if len(row) + 2 < P:
+            continue
+        Es = [E0r] + [row[k]["texture"]["E"] for k in range(1, P - 1) if k in row] + [fixed[str(P - 1)]["texture"]["E"]]
+        hist_dE.append(dict(iteration=it, dE=max(Es) - E0r, E=Es))
+    log = path_log_history(rid)
+    st = e["string"]
+    win = st["dE"][-201:]
+    last = log[-1] if log else {}
+    end_rule = dict(
+        rms_over_h3_last=last.get("rms_over_h3"), rms_bar=1e-4, rms_at_iteration=(last.get("iteration", 1) - 1) if last else None,
+        climbing_largest_over_h3="not stored (the end test's value was kept in memory only)", climbing_bar=1e-4,
+        barrier_change_last_200=(max(win) - min(win)) if win else None, barrier_change_bar_rel=1e-6,
+        barrier_change_rel=((max(win) - min(win)) / abs(win[-1])) if win else None,
+        dt_over_dtmax_last=st["dt"] / st["dtmax"], stall_count=st["stall"], climbing_image=st.get("ci"))
+    a = e["action"]
+
+    def rename(sg):
+        # the end files' k_b is the first image with an integer B other than 1; the k_b of section 3 (f) counts NOT READ
+        # too and equals k_n. No word uses either.
+        sg = dict(sg)
+        sg["k_integer_B_not_1"] = sg.pop("k_b", None)
+        sg["k_n_first_B_not_1_NOT_READ_included"] = sg.pop("k_n", None)
+        return sg
+    sn, sw = rename(e["signals_narrow"]), rename(e["signals_wide"])
+    out = dict(id=rid, ran=True, K=e["K"], N=e["N"], images=P, h=h, end=e["end"], end_word_method1=e["end_word_method1"],
+               iterations=e["iterations"], evals=e["evals"], word=e["word"], word_test=e["word_detail"].get("test"),
+               word_wide=e["word_wide"], E=e["E"], E_minus_E0=[v - e["E"][0] for v in e["E"]], ell=e["ell"],
+               climbing_image=e["climbing_image"], dE=e["dE"], dE_highest=e["dE_highest"],
+               action=dict(S=a["S"], S_coarse=a["S_coarse"], subdivisions=a["subdivisions"], quad_diff_rel=a["quad_diff_rel"],
+                           quadrature_not_settled=a["quadrature_not_settled"], s_exit=a["s_exit"], ell_exit=a["ell_exit"], L=a["L"],
+                           dip=a["dip"], start_not_at_minimum=a["start_not_at_minimum"]),
+               signals_narrow=sn, signals_wide=sw, B=[p["B"] for p in e["per_image"]], closure=[bool(p["closure"]) for p in e["per_image"]],
+               slip_narrow=[p["slip_narrow"] for p in e["per_image"]], slip_wide=[p["slip_wide"] for p in e["per_image"]],
+               h_min=[p["h_min"] for p in e["per_image"]], g23_min=[p["g23_min"] for p in e["per_image"]],
+               k_u_record=e.get("k_u_record"), k_q_record=e.get("k_q_record"), sheet=e.get("sheet"), budget=e.get("budget"),
+               part_a=e.get("ow64_2_part_a"), part_b_read=e.get("part_b_read"), part_b_144=e.get("ow64_2_part_b"), a3=e.get("a3"),
+               refinement=e.get("refinement"), triggers=PB.refine_segments(
+                   [dict(B=p["B"], closure=p["closure"], slip_narrow=p["slip_narrow"], slip_wide=p["slip_wide"]) for p in e["per_image"]], "narrow")[1],
+               end_rule=end_rule, log_history=log, dE_history=[dict(iteration=d["iteration"], dE=d["dE"]) for d in hist_dE],
+               E_snapshots={str(d["iteration"]): d["E"] for d in hist_dE if d["iteration"] in (0, 500, 1000, 2000, 3000, 3990)},
+               power_lam_max=e["power"]["lam_max"], dtmax=e["dtmax"], counts=e["counts"], guards=e.get("guards"),
+               stored_end_check=e.get("stored_end_check"), losses=e.get("losses"))
+    return out
+
+
+def ow64_2_scores(rows):
+    """Part a per row (amendment 3 section IV, amendment 4 section I); part b per pair of K at 96 (amendment 5 row 27,
+    amendment 6 row 17) and at 144 (one K)."""
+    pa = {rid: (rows[rid].get("part_a") if rows[rid]["ran"] else dict(word="NOT SCORED, NOT RUN", test=1)) for rid in PATH_ALL}
+
+    def pb_in(rid):
+        r = rows[rid]
+        if not r["ran"]:
+            return None
+        rb = r.get("part_b_read") or {}
+        return dict(K=r["K"], word=r["word"], rho_t=rb.get("rho_t"), h=r["h"], point=rb.get("point"))
+    pairs = {}
+    for a, b in (("PATH300-96", "PATH500-96"), ("PATH300-96", "PATH1000-96"), ("PATH500-96", "PATH1000-96")):
+        w = PB.part_b(pb_in(a), pb_in(b))
+        pairs[f"{a} and {b}"] = w
+    pairs["N = 144 (one K)"] = dict(word="NOT SCORED, ONE K", test=2, print=rows["PATH300-144-12"].get("part_b_144"))
+    return dict(part_a=pa, part_b=pairs)
+
+
+def hessian_labels():
+    """The labels of the rows HE as their end files carry them (amendment 4 section III (6))."""
+    out = {}
+    for rid in HE_ROWS:
+        e = p_end(rid) or {}
+        runs = e.get("runs") or {}
+        out[rid] = dict(label=e.get("end"), test=e.get("label_test"), phi=e.get("phi"), nu=e.get("nu"), products=e.get("products"),
+                        lowest={k: (v or {}).get("lowest") for k, v in runs.items()}, run_ends={k: (v or {}).get("end") for k, v in runs.items()},
+                        H3=e.get("H3"))
+    return out
+
+
+def path_expectations(rows):
+    """XE6 and XE8 of section 9 (amendment 5 row 35, amendment 6 row 26: on every path row that ran)."""
+    xe6 = {rid: rows[rid]["word"] for rid in PATH_ROWS if rows[rid]["ran"]}
+    ok6 = all(w in PB.CLOSURE_WORDS for w in xe6.values())
+    xe8 = {}
+    for rid in PATH_ROWS:
+        r = rows[rid]
+        ku = r.get("k_u_record")
+        if not r["ran"] or not ku:
+            continue
+        r_half = {300.0: 0.0923, 500.0: 0.0812, 1000.0: 0.0682}[r["K"]]
+        pair = ku.get("largest_pair")
+        xe8[rid] = dict(shape=ku.get("shape"), largest_pair=pair, extent_from_centroid=ku.get("extent"), three_r_half=3 * r_half,
+                        least_bound_on_reach_from_closure_point=None if pair is None else pair / 2,
+                        within=bool(ku.get("shape") == "point" or (pair is not None and pair / 2 <= 3 * r_half)))
+    ok8 = all(v["within"] for v in xe8.values())
+    return dict(XE6=dict(words=xe6, score="met" if ok6 else "contradicted"),
+                XE8=dict(rows=xe8, score="met" if ok8 else "contradicted",
+                         note="read on the first closure image of each row; every row is an unconverged string"))
+
+
+def path_controls():
+    out = {}
+    for c in ("H1", "H2", "H3-PB300-144", "P1a", "P1a12", "P2", "P4", "P5", "A2-H3", "C9"):
+        d = P_STAGE / "controls" / c
+        r = json.loads((d / "result.json").read_text()) if (d / "result.json").exists() else {}
+        out[c] = dict(met=r.get("met"), tries=r.get("try"))
+    return out
+
+
+def path_plot_energy(rows, path):
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.2), constrained_layout=True)
+    for ax, rid in zip(axes, PATH_ROWS):
+        r = rows[rid]
+        for it, Es in sorted(r["E_snapshots"].items(), key=lambda kv: int(kv[0])):
+            if int(it) == 0:
+                continue
+            ax.plot(range(len(Es)), np.array(Es) - Es[0], lw=1, alpha=0.6, label=f"iteration {it}")
+        ax.plot(range(r["images"]), r["E_minus_E0"], color=INK, lw=2, marker="o", ms=3, label="iteration 4000 (end)")
+        ax.axhline(0, color=INK2, lw=0.6, ls=":")
+        if r["climbing_image"] is not None:
+            ax.axvline(r["climbing_image"], color="#c0392b", lw=0.8, ls="--", label="climbing image")
+        if r["signals_narrow"]["k_u"] is not None:
+            ax.axvline(r["signals_narrow"]["k_u"], color="#8e44ad", lw=0.8, ls="-.", label="first closure image")
+        mx0 = max(r["E_snapshots"]["0"]) - r["E_snapshots"]["0"][0] if "0" in r["E_snapshots"] else None
+        ax.set_title(f"{rid}: E - E0 along the images\n(the linear initial path, not drawn, peaks at {mx0:.0f})\n{UNCONV}",
+                     fontsize=8, color=INK)
+        ax.set_xlabel("image", fontsize=8)
+        ax.set_ylabel("E - E0 (lattice units)", fontsize=8)
+        ax.tick_params(labelsize=7)
+        ax.legend(fontsize=6)
+    fig.savefig(path, dpi=80)
+    plt.close(fig)
+
+
+def path_plot_endrule(rows, path):
+    fig, axes = plt.subplots(3, 3, figsize=(14, 9), constrained_layout=True)
+    for j, rid in enumerate(PATH_ROWS):
+        r = rows[rid]
+        L = r["log_history"]
+        it = [d["iteration"] - 1 for d in L]
+        axes[0, j].semilogy(it, [d["rms_over_h3"] for d in L], color=PATH_COLORS[rid], marker=".")
+        axes[0, j].axhline(1e-4, color="#c0392b", ls="--", lw=0.8, label="bar 1e-4")
+        axes[0, j].set_title(f"{rid}: largest rms of the perpendicular force / h^3\n{UNCONV}", fontsize=8)
+        axes[1, j].semilogy(it, [d["dt_over_dtmax"] for d in L], color=PATH_COLORS[rid], marker=".")
+        axes[1, j].axhline(1e-3, color="#c0392b", ls="--", lw=0.8, label="STALLED below 1e-3")
+        axes[1, j].set_title(f"{rid}: FIRE step / its largest (every 100 iterations)", fontsize=8)
+        dh = [d for d in r["dE_history"] if d["iteration"] >= 300]
+        axes[2, j].plot([d["iteration"] for d in dh], [d["dE"] for d in dh], color=PATH_COLORS[rid], lw=1)
+        axes[2, j].axvline(500, color=INK2, ls=":", lw=0.8, label="the climb starts")
+        axes[2, j].set_title(f"{rid}: dE = max E - E0 of the images (every 10 iterations, from 300)\n{UNCONV}", fontsize=8)
+        for i in range(3):
+            axes[i, j].tick_params(labelsize=7)
+            axes[i, j].set_xlabel("iteration", fontsize=7)
+            axes[i, j].legend(fontsize=6)
+    fig.savefig(path, dpi=80)
+    plt.close(fig)
+
+
+def path_plot_sections(rows, path):
+    picks = []
+    for rid in PATH_ROWS:
+        r = rows[rid]
+        ku = r["signals_narrow"]["k_u"]
+        kh = r["dE_highest"]["image"]
+        cp = (r.get("k_u_record") or {}).get("closure_point")
+        for lab, k in (("image 0", 0), (f"highest image {kh}", kh), (f"first closure image {ku}", ku), (f"last image {r['images'] - 1}", r["images"] - 1)):
+            picks.append((rid, lab, k, cp))
+    fig, axes = plt.subplots(3, 4, figsize=(14, 10.5), constrained_layout=True)
+    for ax, (rid, lab, k, cp) in zip(axes.ravel(), picks):
+        r = rows[rid]
+        if k is None:
+            ax.set_axis_off()
+            continue
+        N = r["N"]
+        x, h = EN.grid(N)
+        m6 = np.load(P_STAGE / "rows" / rid / "final" / f"x_{k}.npy", allow_pickle=False).reshape(N, N, N, 6)
+        z0 = cp[2] if cp else 0.0
+        kz = int(np.argmin(np.abs(x - z0)))
+        lam = lam_of(np.ascontiguousarray(EN.from6(m6[:, :, kz:kz + 1])))[:, :, 0]
+        im = ax.imshow((lam[..., 0] - lam[..., 1]).T, origin="lower", extent=[x[0], x[-1], x[0], x[-1]], cmap="Blues_r", vmin=0, vmax=0.65)
+        if cp:
+            ax.plot(cp[0], cp[1], "x", color="#c0392b", ms=6)
+        ax.set_xlim(-4, 4)
+        ax.set_ylim(-4, 4)
+        ax.set_title(f"{rid}, {lab}: top gap h, z = {x[kz]:.3f}\n{UNCONV}", fontsize=7)
+        ax.tick_params(labelsize=6)
+        fig.colorbar(im, ax=ax, shrink=0.75).ax.tick_params(labelsize=6)
+    fig.savefig(path, dpi=72)
+    plt.close(fig)
+
+
+def main_path(data=None, plots=None):
+    data = Path(data) if data else PATH_DATA
+    plots = Path(plots) if plots else PLOTS
+    rows = {rid: path_row_summary(rid) for rid in PATH_ALL}
+    sub = p_end("SUBSAMPLE300")
+    he_file = P_STAGE / "hb" / "he_summary.json"
+    proj = json.loads((P_STAGE / "run" / "projection.json").read_text())
+    tim = {u: json.loads((P_STAGE / "timing" / f"{u}.json").read_text()) for u in ("a", "b")}
+    out = dict(task="M5.64", stage="path", note="every number of a path row is a print from a string that did not meet its end rule; "
+                                                 "none is a barrier or an action of a minimum-energy path; the rows at K = 300 on the two grids are not comparable",
+               rows=rows, subsample=sub, scores=ow64_2_scores(rows), hessian_labels=hessian_labels(), expectations=path_expectations(rows),
+               controls=path_controls(),
+               run=dict(fit_rule_test=proj["fit_rule_test"], m=proj["derived"]["m"], reads_at_once_96=proj["derived"]["reads_96"],
+                        reads_at_once_144=proj["derived"]["reads_144"], trimmed={}, not_queued=proj["ends_written_at_launch"],
+                        timing_counts={u: dict(products=t.get("products"), iterations=t.get("iterations"), evals=t.get("evals"),
+                                               reads_at_once=t.get("reads_at_once"), failed=t.get("failed")) for u, t in tim.items()}),
+               hessian=json.loads(he_file.read_text()) if he_file.exists() else None)
+    for rid in PATH_ROWS:
+        out["rows"][rid].pop("log_history_full", None)
+    data.parent.mkdir(parents=True, exist_ok=True)
+    data.write_text(json.dumps(RD.jsonable(out), indent=1) + "\n")
+    path_plot_energy(rows, plots / "m5_64_path_energy.png")
+    path_plot_endrule(rows, plots / "m5_64_path_endrule.png")
+    path_plot_sections(rows, plots / "m5_64_path_sections.png")
+    print("written", data, "and the three plots", flush=True)
+    return out
+
+
+def main_regress_all(outdir):
+    """The regression of stages S and S2: both summaries and their plots regenerated into outdir (the tracked files are
+    not touched)."""
+    outdir = Path(outdir)
+    (outdir / "s").mkdir(parents=True, exist_ok=True)
+    (outdir / "s2").mkdir(parents=True, exist_ok=True)
+    main_regress(outdir / "s")
+    main_s2(data=outdir / "s2" / "m5_64_stage_s2.json", plots=outdir / "s2")
+
+
 if __name__ == "__main__":
-    if "--regress" in sys.argv:
+    if "--path" in sys.argv:
+        import m5_64_path as PB  # noqa: E402
+        if "--regress-all" in sys.argv:
+            main_regress_all(sys.argv[sys.argv.index("--regress-all") + 1])
+        else:
+            main_path()
+    elif "--regress" in sys.argv:
         main_regress(sys.argv[sys.argv.index("--regress") + 1])
     elif "--s2" in sys.argv:
         main_s2()
