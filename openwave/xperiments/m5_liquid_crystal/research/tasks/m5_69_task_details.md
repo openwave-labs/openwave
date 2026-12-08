@@ -2,7 +2,7 @@
 
 > Opened 2026-12-06 from the author's post of that day on discussion #186 ([discussioncomment-20185957](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20185957), 17:42 UTC; [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Roadmap row: [M5 roadmap](../m5_roadmap.md).
 
-**Status: planned on 2026-12-07, audited, not run.** The author's answer of 2026-12-07 (§ 9) moved the candidate and gave the action of the first rows; the staged plan of those rows is the section TASK PLANNING at the end of this document, audited in two passes. §§ 3 to 8 are kept as written on 2026-12-06, when no plan existed. Nothing ran except plan-time probes (§ 5, and the probes the plan lists), and nothing runs before the user's go. The post releases capstone 5.6 with the record [doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), which the volume's cover gives for all versions. Its first volume was read the same day, by text search, at the cover, the abstract, the v1 action and the topology paragraph after it (lines 1230 to 1310 of the text extract), paragraph 32 on the pion variable (line 3710), paragraph 38 on the block projection (line 3928), paragraphs 40, 41 and 45, the candidate action and its term table (Sec. I.0d, after paragraph 45), the reviews of the last release candidates, the kill tests, the change log of 5.6, and an earlier control of the nucleon anchors (line 7681); the second volume was not read. The author's statements and the document's are evidence, not resolution.
+**Status: planned on 2026-12-07, audited, not run; amended on 2026-12-08.** The author's answer of 2026-12-08 took four defaults of the plan's questions and changed one (a negative value along the translations); amendment 1, at the end of this document, folds it. The author's answer of 2026-12-07 (§ 9) moved the candidate and gave the action of the first rows; the staged plan of those rows is the section TASK PLANNING at the end of this document, audited in two passes. §§ 3 to 8 are kept as written on 2026-12-06, when no plan existed. Nothing ran except plan-time probes (§ 5, and the probes the plan lists), and nothing runs before the user's go. The post releases capstone 5.6 with the record [doi:10.5281/zenodo.23994958](https://doi.org/10.5281/zenodo.23994958), which the volume's cover gives for all versions. Its first volume was read the same day, by text search, at the cover, the abstract, the v1 action and the topology paragraph after it (lines 1230 to 1310 of the text extract), paragraph 32 on the pion variable (line 3710), paragraph 38 on the block projection (line 3928), paragraphs 40, 41 and 45, the candidate action and its term table (Sec. I.0d, after paragraph 45), the reviews of the last release candidates, the kill tests, the change log of 5.6, and an earlier control of the nucleon anchors (line 7681); the second volume was not read. The author's statements and the document's are evidence, not resolution.
 
 ## 1. What the post states
 
@@ -628,3 +628,194 @@ Never trimmed: the controls, RH-72, RH-96 with their repeat tests, HE-RH-96. A t
 | the author's grid and stencil | not stated in the volume (Q1) |
 | any number scored | no prediction registered (§ 8) |
 | any cell of the scorecard | only a ruling of the repo owner |
+
+## The author's answer of 2026-12-08: the questions of the plan ruled, one default changed
+
+The author answered on 2026-12-08 at 15:38 UTC ([discussioncomment-20236694](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20236694); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)), to the two posts of OpenWave of that day, which carried the five questions of § 10 of the plan and a sixth on the order of the tasks. Nothing of the answer was checked on OpenWave beyond the arithmetic of question Q2 (evidence, not resolution).
+
+| # | The Author's Words | What It Changes |
+| --- | --- | --- |
+| Q1, the box | "Box: we cannot give it yet." The archive of the run on $45^3$ nodes has not reached the author, the capstone says it is not replayed, and the author is asking for its box, spacing, boundary and stencil. The plan's default "is better than a single grid, so please take it." | none: the grid, the box and the stencil of § 4 stand. No row reproduces the author's grid, as § 4 states |
+| Q1, the reduced action | for the Planck-stiff pin "it is the frozen-gap functional (h = 1, time line fixed), which is what M5.69 runs"; for the inverse-gap pin the Hessian of the author's side included the gap field: "that belongs to the released-gap stage."; the value +0.498 of page 79 "is in preconditioned units, not ω²" and is not to be compared with OpenWave's numbers | none on the rows. The row "stable" of § 3a is read with the author's definition of the reduced action. The plan sets no value of the author's Hessian beside a value of § 6 |
+| Q2, the rotor | "Yes." The inertia comes from the action's own time part, quartic and sextic included, with the two formulas of the plan; "Your 1524.141 = 1450.903 + 292.953/4 is the check." | none: equations (6) and (7) stand |
+| Q3, a registered prediction | "None registered. Comparisons only." | none: § 8 stands, nothing is scored |
+| Q4, a negative value along the translations | "Yes, with two conditions." "Print the value." "Pass it as a translation only if the vector's overlap with the three shifts is at least 0.95, and if its size shrinks from 72 to 96 to 144 nodes (a lattice-position effect should)." "A negative value that does not shrink with the spacing is not a translation, and we would want it reported as a fail." | **the default of the plan changes.** Label 5 of § 6 passed every negative value that stayed inside the soft span. Amendment 1 below folds the conditions |
+| Q5, the action | "Calibration D only." The working action of capstone 5.7 "is not the current candidate for the nucleon"; since 5.7 the hadronic work of the author's side "has moved to dynamical ρ, ω cards, so a second action would cost a go without deciding anything". One collision of symbols is noted: the $\kappa$ of calibration D is a quartic coefficient, not that of the electron sector | none: the rows run calibration D. The notation line of the plan already separates the two |
+| The order (the sixth question) | "M5.69 next, as ordered." | none: this task is the next go |
+
+For a later attempt at the path of [M5.64](m5_64_task_details.md) the same answer suggests a constrained descent at fixed size in place of a string. It is recorded in the task document of M5.64 and noted in [M5.67](m5_67_task_details.md), and it is no part of this task.
+
+## PLAN AMENDMENT 1 (2026-12-08; the author's answer on a negative value along the translations folded; frozen before any run)
+
+**What this amendment is.** The author's answer of 2026-12-08 (the section above) takes the defaults of Q1, Q2, Q3 and Q5 of § 10 as written and changes that of Q4: a negative value along the translations passes the gate only under two conditions, and is reported as a fail when it does not shrink with the spacing. This amendment writes those conditions as rules of § 6, moves one Hessian unit in the queue and out of the trim of § 13, and adds one control. It changes no row, grid, seed, cap or bar of the plan; what it changes is named in §§ III and IV, and no sentence of the plan is edited. It was written after the answer and before any go. Nothing ran on a row's object. The numbers of § V come from the closed forms of control H5 and from a short script of separate code run when the amendment was written.
+
+### I. The author's rule and how OpenWave reads it
+
+| The Author's Words | The Reading | What In The Reading Is A Choice |
+| --- | --- | --- |
+| "Print the value." | as the plan: every recomputed quotient below $-10 \varphi$ is printed with its vector's weights on the soft spans, $g^{\mathsf T} v$ and the ratio of § 6 | none |
+| "the vector's overlap with the three shifts is at least 0.95" | the weight $o_t = \lVert P_t u \rVert_G^2$ of § 6, lowered by what the vector's residual leaves open (equation (12)), is at least 0.95; such a negative vector is named a **CLEAN TRANSLATION** | the overlap is read as the weight, the measure the plan and the record of M5.64 call the overlap, not as the norm (a norm of 0.95 is a weight of 0.9025, so the weight is the stricter reading); the lower bound in place of the measured weight |
+| "its size shrinks from 72 to 96 to 144 nodes (a lattice-position effect should)" | the size $a_N$ of § II is the magnitude of the negative value itself, read on the Hessian units of the ends of RH-72, RH-96 and RH-144; it shrinks when, at each of the two steps to a finer grid, it falls at least in proportion to the spacing | "shrinks with the spacing" is read as a fall at least in proportion to the spacing. Two other readings are excluded: any resolved decrease, which a size falling more slowly than the spacing would meet, and a higher power of the spacing, for which there is no basis. The margin of a step |
+| "A negative value that does not shrink with the spacing is not a translation, and we would want it reported as a fail." | test 4a of § III: a unit fails when its own size is resolved as not shrinking from the next coarser grid, whatever the class of its negative vector | the fail is given to the grid whose value did not shrink, not to every grid of the chain; a level size counts as not shrinking; a step inside its margin, or from a grid that is not read, gives no word |
+| (not in the answer) | a negative value that is not a CLEAN TRANSLATION and stays inside the soft span reads no word where test 4a does not fail it. This includes a negative value along an isorotation, which label 5 of the plan passed | the answer names the translations only; the amendment does not pass what the answer does not name |
+
+### II. The size, the margin, the steps, and the weight's lower bound
+
+**A negative vector** of a Hessian unit is a stored Ritz vector of run A or run B whose quotient, recomputed with fresh products at two steps as in § 6, is below $-10 \varphi$ at both; its value is the mean of the two.
+
+**The size** $a_N$ of the unit on the end of RH-$N$ ($N$ = 72, 96, 144) is the largest magnitude among the values of its negative vectors, and zero when it has none. It is READ when the end is a HEDGEHOG END, H3 and H4 are met, both runs are CONVERGED and agree, and no vector meets test 4. It is NOT READ otherwise: the unit trimmed, cut or at its cap, a control not met, or the end failing by test 4. A zero says that two converged runs returned no negative vector, with the limit of § 6: a mode absent from both starts can be missed.
+
+**The gradient term.** For a symmetry of the energy with generator $X$, the second derivative of the energy along the orbit vanishes at every field, stationary or not, which gives the value of $H$ on the reference vector $X q$ in terms of the projected gradient $g$:
+
+```math
+(X q)^{\mathsf T} H \ (X q) = - g \cdot X^2 q , \qquad \gamma_N = \max \left( \max_i \frac{\lvert g \cdot D_i^2 q \rvert}{t_i^{\mathsf T} G \ t_i} , \ \max_a \frac{\lvert g \cdot T_a^2 q \rvert}{r_a^{\mathsf T} G \ r_a} \right) \qquad (11)
+```
+
+with $D_i^2$ the central second difference along axis $i$ and the sums over the interior nodes. The identity is exact for the isorotations with the faces held (§ 6 of the plan prints the same term) and holds for the translations up to the lattice and the box. So an end that is not at rest carries, on each soft direction, a value of the order of $\gamma_N$ that has nothing to do with the spacing. $\gamma_N$ costs no product and is printed for every end.
+
+**The margin** of a step from a grid $c$ to the next finer grid $f$ sums what each of the two sizes leaves open: the floor of the products, the gradient term, and $\varepsilon_N$, the largest residual among the lowest 10 pairs of both runs of the unit (a Ritz value lies within its residual of an eigenvalue):
+
+```math
+m_{cf} = 10 \max(\varphi_c, \varphi_f) + \gamma_c + \gamma_f + \varepsilon_c + \varepsilon_f , \qquad \rho_{cf} = \frac{h_f}{h_c} = \frac{N_c - 1}{N_f - 1}
+```
+
+so $\rho$ = 71/95 from 72 to 96 nodes and 95/143 from 96 to 144.
+
+| Step Word | Rule |
+| --- | --- |
+| NOT READ | $a_c$ or $a_f$ is NOT READ; tested first |
+| DOWN | $a_c = a_f = 0$; or $a_f \gt 0$ and $a_f \le \rho_{cf} \ a_c - m_{cf}$; or $a_f = 0$ and $10 \varphi_f \le \rho_{cf} \ a_c - m_{cf}$ |
+| UP | $a_f \gt 0$ and $a_f \ge \rho_{cf} \ a_c + m_{cf}$ |
+| FLAT | otherwise |
+
+A zero on the finer grid is DOWN only when the largest value it can hide, $10 \varphi_f$, lies under the line with its margin. The two steps, from 72 to 96 and from 96 to 144, are printed with their sizes, margins and, where both sizes are above zero, the observed order $\ln(a_c / a_f) / \ln(h_c / h_f)$, a print.
+
+**The weight's lower bound.** A Ritz vector of residual $r$ has its direction fixed only to an angle of about $\arcsin(r / \mathrm{gap})$, so the split of a vector between the translations and the isorotations is not a read when the two families lie close. The gap of a negative vector is the distance from its Ritz value to the nearest Ritz value of another pair, among the lowest 10 of its run, that is not of class TRANSLATION-LIKE. The weight that the vector is shown to have is
+
+```math
+o_t^{-} = \cos^2 \left( \min \left( \frac{\pi}{2} , \ \arccos \sqrt{o_t} + \arcsin \min \left( 1 , \frac{r}{\mathrm{gap}} \right) \right) \right) \qquad (12)
+```
+
+and a negative vector is a CLEAN TRANSLATION when $o_t^{-} \ge 0.95$. Beside every negative vector $o_t$, $o_r$, $r$, the gap and $o_t^{-}$ are printed. The projected quotient $\rho_\perp$ of the plan removes both soft spans at once and does not depend on this split.
+
+### III. The tests of § 6 as amended
+
+Tests 1, 2, 4, 7 and 9 of § 6 stand as written, and the order is 1, 2, 3, 4, 4n, 4a, 5, 5a, 6, 7, 8, 9. Tests 3, 6 and 8 stand with one change of wording each: on an end where H4 is not met (test 3), tests 4 to 5a and 7 are not reached; where tests 6 and 8 say "no label of tests 3 to 5", they now read "no label of tests 3 to 5a".
+
+| Test | Condition | Label | The Author's Gate On This Grid |
+| --- | --- | --- | --- |
+| 4n (new) | control H6 (§ V) is not met, and the unit holds a negative vector | NEGATIVE WITHIN THE SOFT SPAN, RULE NOT CONTROLLED (tests 4a, 5 and 5a not reached) | no word |
+| 4a (new) | the unit is that of RH-96 or RH-144 and holds a negative vector; the step into its grid from the next coarser one reads UP | NEGATIVE WITHIN THE SOFT SPAN, NOT SHRINKING WITH THE SPACING, with the step printed | FAILS |
+| 5 (replaces test 5) | the conditions of test 5 as the plan wrote them, with at least one negative vector; every negative vector of both runs is a CLEAN TRANSLATION; both steps read DOWN | NEGATIVE ALONG THE TRANSLATIONS ONLY, SHRINKING WITH THE SPACING | PASSES |
+| 5a (new) | the conditions of test 5 as the plan wrote them, with at least one negative vector, and test 5 as amended is not met | NEGATIVE WITHIN THE SOFT SPAN, NOT PASSED AS A TRANSLATION, with each reason printed: a negative vector with $o_t^{-} \lt 0.95$; a step that does not read DOWN, with its word | no word |
+
+**Notes on the tests.** A step into a grid needs the size READ there, so test 4a is reached only when the unit's own runs are CONVERGED and agree; a unit at its cap with a negative vector inside the soft span reads test 8 as in the plan. Test 4a asks for no class and for none of the conditions of test 5: a negative value of any soft family that does not shrink fails. A unit that fails by test 4 has no size, so tests 4 and 4a cannot both be met. The unit of RH-72 has no coarser grid and cannot read label 4a. As the plan wrote test 5, an end with no negative value met it and took label 5 before test 7, with the same gate word (PASSES); tests 5 and 5a now need a negative vector, so such an end reads label 7.
+
+**The task word.** The states of § 6 stand: P is a HEDGEHOG END whose gate reads PASSES, F one whose gate reads FAILS (test 4 or 4a), U one whose gate gives no word, which now includes labels 4n and 5a. The table of the task word stands. The label of HE-RH-72 stays a print and never enters the word; its size enters through the two steps only.
+
+**The RD rows.** The steps are those of the three RH units. On the Hessian unit of an RD end, tests 4a and 5 are not reached; where the conditions of test 5 as the plan wrote them hold with a negative vector, the unit reads label 5a with the reason "two grids, another lattice position", and otherwise the plan's tests apply. The magnitudes of the negative values of the RD units are printed. The labels of the RD ends are prints and never enter the task word, as in the plan.
+
+### IV. The queue, the trim and the cost
+
+**HE-RH-72 now carries a read of the steps.** Three sentences of § 13 change, and nothing else of that section:
+
+| Rule Of § 13 | As The Plan Wrote It | As Amended |
+| --- | --- | --- |
+| The order in which the other Hessian runs start | HE-RH-96, HE-RD-144, HE-RD-96, HE-RH-72 | HE-RH-96, HE-RH-72, HE-RD-144, HE-RD-96 |
+| The trim | item 4 removes HE-RH-72; never trimmed: the controls, RH-72, RH-96 with their repeat tests, HE-RH-96 | item 4 is struck and HE-RH-72 joins the units never trimmed. The other items keep their order and their numbers |
+| What the wall cap removes first | the RD Hessians and HE-RH-72, then the Hessian runs at 144 | the RD Hessians, then the Hessian runs at 144 |
+
+HE-RH-72 is $4.4 \times 10^{9}$ node-evaluations at its caps, 2 percent of the total, and is not on the longest chain; keeping it takes that much from what the trim can remove. If the projection still passes five eighths of the cap with the list spent, the rule of § 13 stands: the go does not start. If item 6 or 7 of the trim removes the unit at 144, the step into 144 reads NOT READ; the task word is then already lost to that item. **Cost:** the gradient term of (11) needs no product, and the sizes, residuals and gaps are read from what the units already store. The total and the longest chain of § 13 stand.
+
+### V. The control of the new rule
+
+H6 has six parts. It runs with H5, before any Hessian unit, under the rule of § 7: not met after three tries, no read from tests 4a, 5 and 5a (test 4n says what such a unit reads). Every answer below was computed when the amendment was written, by a script that is not the task's.
+
+| Part | Input | Known Answer And Threshold | An Input That Fails It | It Guards |
+| --- | --- | --- | --- | --- |
+| (a) the weight, its lower bound, the gap | the toy of H5 with the built vectors $u = \sqrt{o} \ \hat t + \sqrt{1 - o} \ w$ at $o$ = 0.96 and 0.94; five pairs of a weight and a ratio $r / \mathrm{gap}$; one list of Ritz values with classes | the toy: quotients $-9.37621$ and $-9.06432$, $\rho_\perp$ = 5.59466 in both, to $10^{-5}$. The bound (12), to $10^{-5}$: (0.96, 0) gives 0.96000, clean; (0.94, 0) gives 0.94000, not clean; (0.964, 0.095) gives 0.92039, not clean; (0.99, 0.05) gives 0.97761, clean; (0.99, 0.15) gives 0.93844, not clean. The list $-1.0$, $-0.8$, 0.2, 0.3, 0.4 (in $10^{-4}$ fm⁻²) of classes T, T, I, O, T: the gap of the first pair is $1.2 \times 10^{-4}$ | the overlap read as a norm (the vector at $o$ = 0.94 has a norm of 0.96954 and reads clean); the measured weight in place of the bound (the third pair reads clean); the gap to the nearest pair of any class ($2 \times 10^{-5}$) | test 5 |
+| (b) the identity of (11) | a toy energy on unit quaternions with an exact isorotation symmetry (links to second and fourth order, the mass term of (8)), on $6^3$ periodic nodes at a random field that is not stationary | the value of $H$ on the isorotation reference vector, by second differences of the energy along the retraction, equals $- g \cdot T_a^2 q$ over the vector's squared norm to $10^{-4}$ relative (when the amendment was written: $-0.180424$ against $-0.180425$) | the gradient taken without its projection (27.807 on the same field) | equation (11) |
+| (c) the two halves of $\gamma$ | $8^3$ nodes on the cube of half-width 1 fm; the field $q = (\cos f, \sin f \ \hat r)$ about the point (0.03, 0.02, 0.01) fm with $f = \pi e^{-4 r^2}$; in place of the gradient, the tangent part of $A h^3 w$ with $w = (\sin(x + 2 y), \cos(y - z), \sin(3 z + x), \cos(x y))$; $T_a$ the generator that turns the two imaginary components other than $a$; every product is the Euclidean one of the four components, summed over the interior nodes | the three translation terms 0.0017353283, 0.018673648, 0.0088554427 and the three isorotation terms 0.011130424, 0.021846557, 0.014414155 fm⁻², so $\gamma$ = 0.021846557, to $10^{-7}$ relative | the metric without its factor 2 (0.043693113); the translations alone (0.018673648) | $\gamma_N$ in the margin |
+| (d) the size | six built records of a unit (the two-step quotients of the vectors of runs A and B, $\varphi = 10^{-6}$) | the table below | the larger of the two steps in place of their mean (u1 reads $3.2 \times 10^{-4}$); a vector below the floor at one step counted (u2 reads $1.75 \times 10^{-5}$); run A alone (u6 reads $1.1 \times 10^{-4}$) | $a_N$ and when it is READ |
+| (e) the steps | the eighteen triples below | the step words of the table | named in the table's last column | the steps of tests 4a, 5, 5a |
+| (f) the labels | the twenty built cases below | the labels of the table | "any" in place of "every" in test 5 (case 6 reads label 5); tests 5 and 5a before test 4a (cases 3, 8 and 16 read label 5a); a class asked by test 4a (case 8 reads label 5a) | tests 4n, 4a, 5, 5a and their order |
+
+The records of part (d), each pair being the quotient of one vector at the two steps:
+
+| Record | Run A | Run B | Other | Size |
+| --- | --- | --- | --- | --- |
+| u1 | $(-3.0, -3.2) \times 10^{-4}$; $(2, 2) \times 10^{-5}$ | $(-2.9, -2.9) \times 10^{-4}$ | | $3.1 \times 10^{-4}$ |
+| u2 | $(-3.0, -0.5) \times 10^{-5}$ | none | | 0 |
+| u3 | $(5, 5) \times 10^{-5}$ | $(6, 6) \times 10^{-5}$ | | 0 |
+| u4 | $(-3.0, -3.2) \times 10^{-4}$ | none | a run at its cap | NOT READ |
+| u5 | $(-3.0, -3.2) \times 10^{-4}$ | $(-4.0, -4.4) \times 10^{-4}$ | a vector meets test 4 | NOT READ |
+| u6 | $(-1.0, -1.2) \times 10^{-4}$ | $(-4.0, -4.4) \times 10^{-4}$ | | $4.2 \times 10^{-4}$ |
+
+The triples of part (e), with $\varphi = 10^{-6}$ on each grid and $\gamma = \varepsilon = 0$ unless stated; the last column gives the two step words a wrong rule would read:
+
+| Triple | $a_{72}$ | $a_{96}$ | $a_{144}$ | 72 To 96 | 96 To 144 | A Wrong Rule It Catches |
+| --- | --- | --- | --- | --- | --- | --- |
+| A | $3 \times 10^{-4}$ | $10^{-4}$ | 0 | DOWN | DOWN | |
+| B | $3 \times 10^{-4}$ | $10^{-4}$ | $2 \times 10^{-5}$ | DOWN | DOWN | |
+| C | 0 | 0 | $2 \times 10^{-4}$ | DOWN | UP | |
+| D | 0 | $10^{-4}$ | 0 | UP | DOWN | |
+| E, a level size | $3 \times 10^{-4}$ | $10^{-4}$ | $10^{-4}$ | DOWN | UP | any decrease read as shrinking (DOWN, FLAT) |
+| F, a slow fall | $1.2 \times 10^{-2}$ | $1.1 \times 10^{-2}$ | $1.05 \times 10^{-2}$ | UP | UP | any decrease read as shrinking (DOWN, DOWN) |
+| G | $3 \times 10^{-4}$ | $10^{-4}$ | $6.5 \times 10^{-5}$ | DOWN | FLAT | no margin (DOWN, DOWN) |
+| H | $3 \times 10^{-4}$ | $10^{-4}$ | $7.0 \times 10^{-5}$ | DOWN | FLAT | no margin (DOWN, UP) |
+| I | not read | $10^{-4}$ | $3 \times 10^{-4}$ | NOT READ | UP | a missing grid that silences the other step |
+| J, $\varphi_{144} = 10^{-5}$ | $3 \times 10^{-3}$ | $10^{-3}$ | $6.0 \times 10^{-4}$ | DOWN | FLAT | the smaller floor in the margin (DOWN, DOWN) |
+| K, $\gamma_{144} = 2 \times 10^{-4}$ | $3 \times 10^{-3}$ | $10^{-3}$ | $5.5 \times 10^{-4}$ | DOWN | FLAT | the margin without $\gamma$ (DOWN, DOWN) |
+| L | 0 | 0 | 0 | DOWN | DOWN | |
+| M | $10^{-1}$ | $7.49 \times 10^{-2}$ | 0 | UP | DOWN | the ratio taken as $N_c / N_f$ (DOWN, DOWN) |
+| N, $\varphi_{144} = 10^{-5}$ | $3 \times 10^{-4}$ | $10^{-4}$ | 0 | DOWN | FLAT | any zero on the finer grid read as DOWN (DOWN, DOWN) |
+| O | $10^{-4}$ | $2 \times 10^{-4}$ | $10^{-4}$ | UP | DOWN | |
+| P, $\varepsilon_{144} = 2 \times 10^{-4}$ | $3 \times 10^{-3}$ | $10^{-3}$ | $5.5 \times 10^{-4}$ | DOWN | FLAT | the margin without $\varepsilon$ (DOWN, DOWN) |
+| Q | $10^{-4}$ | $10^{-4}$ | $6.5 \times 10^{-5}$ | UP | FLAT | |
+| R | $10^{-4}$ | $2.5 \times 10^{-5}$ | 0 | DOWN | FLAT | a zero tested against the line without $10 \varphi_f$ (DOWN, DOWN) |
+
+The cases of part (f). Unless stated, the unit is that of RH-96, H4 and H6 are met, both runs are CONVERGED and agree, the six-count is met, every OTHER is above $\tau$, each negative vector has $r / \mathrm{gap}$ = 0.01, and both steps read DOWN:
+
+| Case | Negative Vectors ($o_t$) | The Steps, 72 To 96 And 96 To 144 | Label |
+| --- | --- | --- | --- |
+| 1 | one with $\rho_\perp \lt -10 \varphi$ | NOT READ, NOT READ | 4, FAILS |
+| 2 | one, 0.97 | DOWN, DOWN | 5, PASSES |
+| 3 | one, 0.97 | UP, DOWN | 4a, FAILS |
+| 4 | one, 0.97 | FLAT, DOWN | 5a, a step |
+| 5 | one, 0.90 | DOWN, DOWN | 5a, the weight |
+| 6 | two, 0.97 and 0.60 | DOWN, DOWN | 5a, the weight |
+| 7 | one, 0.964 with $r / \mathrm{gap}$ = 0.095 | DOWN, DOWN | 5a, the weight |
+| 8 | one, 0.10 (an isorotation) | UP, DOWN | 4a, FAILS |
+| 9 | none | not asked | 7, PASSES |
+| 10 | one, 0.97 | NOT READ, DOWN | 5a, a step |
+| 11 | one, 0.97; the six-count not met | DOWN, DOWN | 9, no label |
+| 12 | one, 0.97; a run at its cap | NOT READ, NOT READ | 8, NOT CONVERGED AT CAP |
+| 13 | one, 0.97; H6 not met | DOWN, DOWN | 4n, RULE NOT CONTROLLED |
+| 14 | one, 0.97; the unit of RH-144 | UP, DOWN | 5a, a step |
+| 15 | one, 0.97 | DOWN, UP | 5a, a step |
+| 16 | one, 0.97; the unit of RH-144 | NOT READ, UP | 4a, FAILS |
+| 17 | one, 0.97; the unit of RH-72 | UP, DOWN | 5a, a step |
+| 18 | one, 0.97; the six-count not met | UP, DOWN | 4a, FAILS |
+| 19 | one, 0.90 | FLAT, DOWN | 5a, the weight and a step |
+| 20 | one, 0.97; H6 not met; a run at its cap | NOT READ, NOT READ | 4n, RULE NOT CONTROLLED |
+
+Every step word and each of the labels 4n, 4a, 5 and 5a is reached by a built input. Not reached by any control: the order of test 4 before test 4a, which no input can tell apart (a unit that meets test 4 has no size).
+
+### VI. What the rule cannot tell
+
+1. **The box.** The held faces act on the translations as well as the lattice does (the volume reads "three box-lifted translations" on its calibration A, another action; § 3a). A term of the box has no reason to fall with the spacing, and no run estimated its size or its sign on this action. The size $a_N$ is the magnitude of a negative value in which the two terms are summed: a positive box term makes it fall faster than the lattice term alone and hides a lattice term smaller than itself; a negative box term is a floor under the size.
+2. **A size that settles above zero.** The line of a step excludes a fall slower than the spacing, not a floor. A size of the form $L + c h^2$ with a floor $L$ above a third of $a_{144}$ can read DOWN at both steps (one example, computed when the amendment was written: $L = 5 \times 10^{-5}$ and $c$ = 0.01764 give the sizes 4.00, 2.45 and 1.36 in $10^{-4}$ fm⁻², DOWN and DOWN). Three grids give two steps, not a limit; the observed order of each step is printed for the reader.
+3. **The lattice position.** Where a relaxed end sits against the nodes is not controlled from grid to grid: the seed is centered between nodes on every grid, and where a descent ends is not known. A hedgehog on a minimum of its position at 72 nodes and on a saddle at 96 gives a step UP, and the rule then reads FAILS at 96, by the author's words. The offset of the energy centroid from the nearest node, in spacings, is printed beside each size.
+4. **The rate.** A lattice-position term that falls more slowly than the spacing over these three grids reads UP and fails. The proportional line is OpenWave's reading (§ I).
+5. **The end's own gradient.** A SETTLED end is a HEDGEHOG END with the gate $G$ up to $10^{-2}$, and its soft values carry the term of (11). The margin holds that term for the reference vectors; for a Ritz vector that mixes the soft directions it is an estimate, not a bound. On ends with a large $\gamma_N$ the steps read FLAT and the rule gives no word.
+6. **The margin against small sizes.** With residuals near the bar $\tau = 10^{-4}$ fm⁻² the margin of a step is near $2 \times 10^{-4}$ fm⁻² or above, and a negative value smaller than that can neither pass nor fail: the rule reads label 5a. The residuals are printed. A tighter end rule of the solver would be a change of the plan and is not made here.
+7. **The weight near a crossing.** Where a negative translation value lies close to an isorotation value, the bound (12) falls under 0.95 and the end reads label 5a: the rule cannot pass such a value however clean it is. The bound takes the reference span of the translations, built by central differences, as the translations.
+8. **A zero size.** $a_N = 0$ says that two converged runs found no negative vector on that grid, not that none exists (§ 6).
+9. **The isorotations.** A negative value along an isorotation that test 4a does not fail reads label 5a and no word, where label 5 of the plan passed it. The isorotation values are of the order of $\gamma_N$, which is printed; how they compare with the floor on a relaxed end was not checked.
+10. **The choices of § I** are OpenWave's readings of the answer, not the author's words, and are reported as such with the record of the rows.
+
+### VII. What was known, the audits, and what is not added
+
+**Known when the amendment was written:** the answer of 2026-12-08, the plan and its two audits, and the sentence of the volume on calibration A quoted in § 3a. No row, control or timing unit of this task had run. **Not blind:** the inputs of H6 were chosen to reach each word and each label, and their answers were computed before the amendment was frozen. **No expectation is added to § 9:** the drafter has no basis for the sign of a translation value on a relaxed end of (8). XE6 stands as written.
+
+**The audits.** The amendment was audited twice in a fresh context under a neutral brief. The first pass read an earlier form (1 blocker, 4 major, 9 minor): the size was then read on the reference vectors, whose own error depends on the spacing, and the rule was rewritten on the negative value itself. The second pass (2 blockers, 3 major, 7 minor) found a zero that passed without its margin, a weight that passed inside the angle the solver's residual leaves open, and a fail given to every grid of the chain; all are folded in the text above. The numbers, sizes, step words and labels of § V were then recomputed from the text of §§ II and III alone by a separate check: no disagreement, and five points of wording folded (the wrong rules of the triples named with both step words, triple M moved off its line, the products of part (c) stated, cases 19 and 20 added). The folds of the second pass and of that check were not audited again.
