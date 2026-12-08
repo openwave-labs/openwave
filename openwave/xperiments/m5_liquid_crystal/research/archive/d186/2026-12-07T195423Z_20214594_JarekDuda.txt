@@ -1,0 +1,21 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20214594
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20214594
+author: JarekDuda
+posted: 2026-12-07T19:54:23Z
+version: as first posted
+sha256: f0a409797f41019af9408faa5ba86e34739e7c96b24c9edd34728abee9215edd
+archived: 2026-12-07
+==== verbatim text below this line ====
+Capstone 5.7 is out (Zenodo 23994958): one Lagrangian for every clue.
+
+- Page 3: particles as field configurations, each with its anchors.
+- Page 4: the working action, each term fixed by its own experiment: the quartic by the rho, the symmetric quartic by pi-pi, the sextic by the omega, and WZ by pi0→γγ (7.75 vs 7.80 eV).
+- Agreement: proton D-term −3.98 vs lattice −3.4 to −3.9.
+- Constraints:
+  - axial Ward identity: fitted core potentials break chiral symmetry by 40 %;
+  - positivity needs pi-pi matching above 550 MeV;
+  - electron charge point-like below 0.07 fm.
+- Next test: drop the local quartic, keep dynamical rho and omega, refit, compute B = 2, 4.
+- Open: the one-loop energy in one scheme; handedness; lepton phase; a stable neutral loop; gravity beyond its quadratic term.

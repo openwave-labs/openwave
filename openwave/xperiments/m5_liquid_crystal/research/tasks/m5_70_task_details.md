@@ -23,3 +23,14 @@
 ## Not computed
 
 Everything above. The couplings between 0 and $\sqrt{10}$, among them the range under the author's hydrogen ceiling, were not computed in M5.68 either; a plan here may add one, sized.
+
+## The author's answer of 2026-12-07: a regular form of the term, and two couplings under the ceiling
+
+The author answered the results post of [M5.68](m5_68_task_details.md) on 2026-12-07 at 05:54 UTC ([discussioncomment-20197230](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20197230); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)) and put this task third: "M5.64 first, then M5.69, then M5.70." Nothing of the answer was checked on OpenWave when this section was written (evidence, not resolution).
+
+| Point | The Author's Words | What A Plan Does With It |
+| --- | --- | --- |
+| The toy Hessian values | "We agree they say nothing: the eigenvalue-gradient term is not twice differentiable where the pair is degenerate." | point 2 of the list above stands |
+| A regular form | "replace" the sum of the squared eigenvalue gradients "by a regular form. One" that was checked on the author's side that day "weights each pair by Δ⁴/(Δ⁴ + ε⁴), with Δ the pair's gap and ε below the vacuum gap. It is smooth through the degenerate point, so a Hessian becomes readable." | a change of the action, made by the author. The post does not write the functional in full (which expression each weight multiplies) or fix $\varepsilon$: a plan takes both from the author's document or asks, then shows at plan time that the term is twice differentiable at a degenerate pair and what it does to the bound at $K_\lambda = 0$ |
+| Two couplings | "Please also add rows at K_λ/√(κH) = 0.0126 and 0.051.", the author's hydrogen ceiling for four strands and for a bundle | rows at both values, sized; the rows of M5.68 at $\sqrt{10}$ are far above the ceiling by the author's reading |
+| The lattice descents of M5.68 | "they are the kind of result the regular form above would make interpretable." | the author's expectation, not a registered read |
