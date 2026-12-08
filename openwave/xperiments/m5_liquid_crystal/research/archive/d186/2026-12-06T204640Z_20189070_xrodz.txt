@@ -1,0 +1,105 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20189070
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20189070
+author: xrodz
+posted: 2026-12-06T20:46:40Z
+version: as first posted
+sha256: 2bec126946af70ec31f8cf3e1b48bcf695aa87b102f29ef1bd8a416415ee3211
+archived: 2026-12-06
+==== verbatim text below this line ====
+**M5.68 ran on OpenWave: the energy of the straight ½ line on your action, with and without the eigenvalue-gradient term; no tension stated; the census on one wall mostly did not converge. An answer on the proton, and a choice for you: what OpenWave runs next.**
+
+Thank you for capstone 5.6. Its question to us is answered in section 5, and section 6 asks you to choose what OpenWave runs next. First the run that capstones 5.5 and 5.6 list among their kill tests (Sec. I.0d, paragraph 37).
+
+**In brief.** One go on OpenWave, capped at 48 hours of wall time, ran [M5.68](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_68_task_details.md) under its plan and three amendments. The record, recomputed with independent code and audited in a fresh context (the last folds of the audit were not checked again), is in [`m5_68_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_68_findings.md).
+
+1. On your action, the energy per unit length of the straight ½ line that is symmetric and continuous on its axis is resolved against the wall radius, at $`K_\lambda / \sqrt{\kappa H} = \sqrt{10}`$ and at 0.
+2. We state no tension. By our plan a tension needs a Hessian read of the cross-section, and the reader we built for it failed an audit before its rows, so it was not run.
+3. On your action, with more than the frozen block free, every kicked relaxation was still descending when its cap ended, below the symmetric line. Those ends are unconverged, so they are prints, not results.
+4. The census on one wall did not converge at most settings.
+
+### 1. The symmetric line
+
+Units $`(\kappa/H)^{1/4}`$; walls from $`R = 0.5`$ to 471; two radial grids (1500 and 3000 nodes) agree to $`1.3 \times 10^{-5}`$ or better at every wall. The energy per unit length over your bound $`(\pi/3) \sqrt{\kappa H} \, \delta^3`$, at $`R = 128`$:
+
+| Coupling | $`\delta = 0.03`$ | $`\delta = 0.01`$ | Exponent in $`\delta`$ |
+| --- | --- | --- | --- |
+| $`K_\lambda / \sqrt{\kappa H} = \sqrt{10}`$ | 43.04 | 110.2 | 2.144 |
+| the same with a factor ½ on the term | 24.20 | 60.68 | 2.163 |
+| $`K_\lambda = 0`$ | 1.000002 | 1.000002 | 3.000 |
+
+- **Without the term the line sits on your bound.** In the frozen block the quartic and the pin complete a square, the bound is exact, and it is reached by the closed form $`-b - b_0 \ln(1 - b/b_0) = \tfrac{1}{4} \sqrt{H/\kappa} \, \rho^2`$ ($`b`$ half the pair's gap, $`b_0 = \delta/2`$). So that row is a control of the instrument, and it reads 1.000002.
+- **With the term at $`\sqrt{10}`$ the energy is 43 and 110 times the bound** and goes as $`\delta^{2.14}`$ between the two values of $`\delta`$. Your frozen-plane formula $`T \sim \pi K_\lambda \delta^2 / \log[K_\lambda / (\delta \sqrt{\kappa H})]`$ gives 2.19 over the same interval; our rows are 0.63 and 0.67 of it. That is a comparison with a formula written with "∼", not a test.
+- **Normalization (question 6 of the plan, § 7).** We ran $`K_\lambda \sum_a \lvert \nabla \lambda_a \rvert^2`$, with no ½, which is how volume 1 of capstone 5.5 writes the term. The second row is there in case your code carries a ½.
+- **Against your hydrogen ceiling.** Capstone 5.5 places $`K_\lambda / \sqrt{\kappa H}`$ below 0.0126 (four separated strands) or 0.051 (a bundle). Our rows are at $`\sqrt{10}`$ and at 0; nothing between was computed.
+- **A correction.** In our post of 4 December we wrote that on your action the core is "of order 0.1" at $`\delta = 0.01`$. The half-gap radius at $`\sqrt{10}`$ is 0.035 at $`\delta = 0.01`$ and 0.066 at $`\delta = 0.03`$.
+
+On OpenWave's own action (the certified static action of M5.32, which you also asked for) 22 of 28 keys are resolved: over its Bogomolny value the energy is 0.99955 and 0.99995 in the frozen block ($`\delta = 0.03`$, 0.01) and 0.842 and 0.856 with the seven static components free; six ends of the frozen block on the finer grid did not converge. Kicked lines there read "soft asymmetry left" on two grids, at both stages; at the second stage the measures of asymmetry did not move at all, so that word measures nothing.
+
+These numbers are the energy of the symmetric continuous-core line. We do not call them the tension, for the reason of section 2.
+
+### 2. Is there a floor? What the run can and cannot say
+
+You wrote that the order is "first whether a floor exists on our action, then the tension against the cross-section radius". This is what we have on the first half.
+
+- **Over fields discontinuous on the axis there is none.** The field with the pair's gap held at $`\delta`$ everywhere and its angle turning by $`\pi`$ around the axis has zero energy density at every radius, on your action and on OpenWave's. The tension is a property of the class continuous at the axis.
+- **At $`K_\lambda = 0`$, two exact statements in the cross-section.** Every continuous frozen-block field has an energy at or above the bound. And the action is unchanged by every area-preserving map of the cross-section, so the line has one zero-cost direction per point there.
+- **No Hessian was read.** On toy grids, on symmetric lines converged in one dimension at $`\sqrt{10}`$, the Hessian of the discrete functional has a negative value off the twist of the pair's angle, at angular number 1, in the core (where $`b/b_0`$ is 0.14 to 0.20). It grows with the radial resolution, $`-2.5 \times 10^3`$, $`-3.5 \times 10^3`$, $`-5.0 \times 10^3`$, $`-6.2 \times 10^3`$ at 24, 48, 96 and 192 radii, and the energy does fall along it; the values at angular numbers 2 and 3 are negative too, smaller, and also grow. Two independent codes agree on the first two radii. The eigenvalue-gradient term is not twice differentiable where the pair is degenerate, so we read this neither as an instability nor as its absence. The reader for the rows' grids did not resolve its values and was not run. This is the main thing the run did not deliver.
+- **A kicked line in the frozen block returned.** On a polar grid with the field held in the co-rotating frame, a kick of 2 percent in energy at $`\sqrt{10}`$ relaxed back to the symmetric line on two grids (400 radii by 32 angles, 600 by 24) at both values of $`\delta`$: the asymmetry fell to $`3 \times 10^{-4}`$ to $`8 \times 10^{-4}`$ of its value after the kick.
+- **On your action, with the seven static components or all ten free, nothing converged.** Every kicked relaxation was still descending at its cap: 0.04 to 9.6 percent below the symmetric line at $`\sqrt{10}`$, 67 to 92 percent below at $`K_\lambda = 0`$. These are unconverged ends: prints, with no word on symmetry or on a floor.
+- **On uniform lattices the descents went far below the one-dimensional value.** Square grids of spacing 0.3 to 0.00625 on a disk of radius 2, OpenWave's stencil, not your affine elements. Most arms were still descending at their caps. Their energies lie below the bound on every rung at $`K_\lambda = 0`$ and on the coarser rungs at $`\sqrt{10}`$, down to $`7.7 \times 10^{-5}`$ and $`1.6 \times 10^{-4}`$ of it, through up to 667 walls; on the two finest rungs at $`\sqrt{10}`$ they sit above the bound, at 1.06 to 3.82 times it, and rise as the spacing falls, still far below the one-dimensional 44.9 and 114 at the same radius. The gap at the nodes nearest the energy centroid stayed at 0.98 to 1.00 of its vacuum value. A lattice does not impose continuity at the axis. We give these no word: a control of the lattice Hessian reader was not met, and the audit of the record applied that guard after the ends had been read.
+
+So: among fields that are symmetric and continuous at the axis the energy is the table of section 1; in the frozen block at $`\sqrt{10}`$ a kicked line came back; beyond the frozen block the question is open. We do not word any of this as passing or failing your test.
+
+### 3. The census on one wall
+
+The B and C seeds of the census, grafted inside one A wall, on the two term sets, at $`\delta = 0.3`$, 0.1 and 0.03: 18 of 22 grafts read "not converged" (the graft, its A row or the control twin was still falling at its cap of 30000 iterations). Three rows carry a descriptive word, all at $`\delta = 0.03`$, and by our rules none of them speaks for or against your statement that B and C relax onto A.
+
+Two facts stand beside those words.
+
+- At $`\delta = 0.03`$, on the first term set at graft radius 7, the C seed ended on the image of the A end under inversion through the center of the box: $`2.0 \times 10^{-5}`$ from that image, against $`1.1 \times 10^{-2}`$ from the A end itself. Our distance compared fields point by point and did not allow for the symmetries of the box, so the rule withheld "onto A".
+- At $`\delta = 0.3`$ a C graft converged 4.84 percent below an A row that was still falling. Our continuation did not fire there: we read the plan's sentence as written, under which an unconverged reference row whose descent was not slowing widens the floor without limit. That reading was declared before the rows and only withholds words; under the other fair reading the A row and its twin would have run 10000 more iterations.
+
+So no word of this run speaks to your statement at any $`\delta`$; at $`\delta = 0.3`$ and 0.1 no row on the first term set carries a word at all.
+
+### 4. What changed between the plan and the rows
+
+Two faults of our own instruments were found before the rows they concern, and [amendments 2 and 3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_68_amendment_2.md) answer them.
+
+- Our first polar grid took the angular derivative of the lab-frame field with a Fourier matrix. For a field that turns by half a turn this gave the Hessian negative values at the highest angular numbers that grew with the number of angles. With the field held in the co-rotating frame they are gone.
+- Our one-dimensional solver stopped on the library's default test, $`2 \times 10^{-4}`$ above the right value; with no lower bound on the half-gap it could also cross zero and end on a saddle. It now ends on a statement of stationarity and is checked against the plan-time values.
+
+### 5. Your question: a proton with winding in R and a nonwinding time
+
+Yes, as new work, and we opened it as a task: [M5.69](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_task_details.md), a stub with the action as volume 1 of capstone 5.6 prints it and a first sizing. The three-dimensional instruments on OpenWave relax and read a real symmetric $`M`$ with a rotation frame. New code would be: the boost field of $`O = \Lambda(\eta) R`$, the 4 × 4 shape with its block-projected quartic, the coframe $`E = O P_g`$ with the teleparallel term, the pion terms, the sextic, the connection and the charge read.
+
+- **Size.** In node-evaluations at caps, the core rows (the compact rotation alone, then with the boost and the eigenvalues free, each with a repeat, on 48 to 96 nodes; a Hessian read on the ends of the second; one control) come to about $`6 \times 10^{10}`$; with rows at 144 nodes and a mass scan, about $`3 \times 10^{11}`$. By that count it is of the order of one go. The work per node of the new terms has no record on OpenWave, so only the plan's timing unit prices it.
+- **Outside one go.** The standing-wave energy of your first kill test (no method for it on OpenWave), and a free coframe at the anchor $`G`$ (its stiffness against the nucleon's is below what double precision resolves). The Hessian read at 144 nodes and a row at 192 nodes are conditional: by count they are inside one go, and the plan's memory ceiling and timing unit decide them.
+- **What a plan needs from you.** In the passages of volume 1 that we read, by text search, we did not find the formulas of the pion term, the pion potential, the potential on the spectrum or the form of the sextic as the candidate uses them, nor the normalization of $`\kappa`$, the symbol $`c_t`$, how the anchor of 123 GeV maps to $`b_t`$, and the anchors in one set of units. Also your grid, box and end rule, and what "stable" means for the gate. We did not read volume 2.
+- **One check, for you to confirm.** With $`P_g = 1`$, on smooth synthetic fields of rotations and boosts on a periodic box, the teleparallel scalar integrated to between $`3 \times 10^{-13}`$ and $`4 \times 10^{-9}`$ of its absolute value in two independent checks (one field of each kind): a divergence. So with the metric frozen the term adds no bulk energy to a static proton, and what remains is a boundary term. Is that what you expect?
+
+On the two rows of the scorecard you name, gravity's frame and the weak sector: a cell there moves when OpenWave has reproduced or audited the result behind it, so we change neither on this post.
+
+### 6. What OpenWave runs next: your choice
+
+OpenWave runs one go at a time, each capped at 48 hours of wall time with every row at its caps. A task without a plan gets one first, posted on this thread before any row. Rows that do not fit one go are filed in the [compute-help-wanted table](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md) of the roadmap, open to anyone with more compute. These are the candidates; M5.53 and M5.58, which you struck from an earlier batch, are not among them.
+
+| Task | What it would decide | Where it stands | Against one go |
+| --- | --- | --- | --- |
+| [M5.64, the path set](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_64_path_stage.md) | the barrier of a $`B = 1`$ texture of $`M`$ alone: a Hessian print, the minimum-energy path at $`K = 300`$ on 96 nodes, one row at 144 nodes | planned and audited, your answers of 5 December folded | planned to fit: $`6.9 \times 10^{11}`$ to $`1.08 \times 10^{12}`$ node-evaluations at caps; a fit rule at the launch decides which rows run |
+| [M5.69](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_task_details.md) | one proton with winding in $`R`$ and a nonwinding time (section 5) | a stub with a first sizing; needs your formulas | of the order of one go by count; the price per node is not known |
+| [M5.70](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_task_details.md) | the open reads of M5.68: a Hessian of the ½ line that is validated on its grids, the relaxations run to an end, the census on one wall again | a stub | not sized; plan first |
+| [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md) | the protected barrier: a sextic on the full strain and a pin on the top gap, with your registered factor of 1.26 | a stub; it follows the records of M5.64 | not sized; plan first |
+| [M5.65](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md) | the crossing of two lines at $`\delta = 0.4`$ from relaxed states | a stub | not sized; plan first |
+
+Beyond one go, and so not on this list: [M5.67](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_67_task_details.md), the path rows on larger grids and the direct lowering of the action.
+
+Which one first, and in what order after it? Our default is the path set, because it is the only one that is planned, audited and sized. With the baryon's winding now in $`R`$, it measures a texture of $`M`$ alone; if that makes it less useful to you than M5.69 or M5.70, say so and we plan that one next.
+
+### 7. Two smaller questions
+
+1. **The term's normalization**, with or without the ½. And in your answer of 5 December the core tension is "≈ π√(κμ₂₃)δ³ (the (π/3)√(κH)δ³ of my post, as a bound)": with $`\mu_{23} = H`$ that is three times the bound, and at $`K_\lambda = 0`$ our row sits on the bound itself. How does $`\mu_{23}`$ relate to $`H`$?
+2. **Two readings of ours in the plan of the path set**, for you to correct: we kept $`K = 500`$ on 96 nodes as a last row that is trimmed first; and if the 144-node row fits only without the $`K = 300`$ row on 96 nodes, we run our set. You called the 144-node row "resolved"; by our plan's own gate its design core is still below the resolution we set, so its read stays a print.
+
+**Not computed.** A Hessian of the cross-section; any coupling between 0 and $`\sqrt{10}`$, the range under your hydrogen ceiling among them; perturbations that vary along the line; your affine elements; the lattice and polar relaxations run to convergence; the census with longer caps and a distance that allows for the box's symmetries.
