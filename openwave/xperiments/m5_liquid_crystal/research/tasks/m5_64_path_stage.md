@@ -1,8 +1,8 @@
-# M5.64, the path stage: amendments 4 to 6 of the plan
+# M5.64, the path stage: amendments 4 to 7 of the plan
 
 > A part of the record of [M5.64](m5_64_task_details.md), the gap-closing barrier of a B = 1 texture on the real frame. The plan, amendments 1 to 3 and the records of stages S and S2 are in the task document; section, equation, fact and control numbers that name no file refer to it. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Why a second file.** The task document reached the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source with an error). Amendment 4 was written into the task document on 2026-12-04 and moved here unchanged the same day, with two phrases of its opening paragraph reworded to name the task document. Amendment 5 was written here on 2026-12-04, and amendment 6 on 2026-12-05.
+**Why a second file.** The task document reached the number of formulas that the repository host typesets on one page (the formulas past about 1270 on a page are shown as source with an error). Amendment 4 was written into the task document on 2026-12-04 and moved here unchanged the same day, with two phrases of its opening paragraph reworded to name the task document. Amendment 5 was written here on 2026-12-04, amendment 6 on 2026-12-05, and amendment 7 on 2026-12-07, during the go of the stage.
 
 ## PLAN AMENDMENT 4 (2026-12-04; frozen before the Hessian print and the path rows)
 
@@ -574,3 +574,69 @@ With all reads at once the row at 144 would need 42 GB. **What the count costs:*
 **Open to the author.** Nothing has to be asked before the go. For the results post of the path stage: (1) the edge case of § II, the row at 144 fitting only without PATH300-96; default: the author's words, "If it does not fit, run your set." (2) PATH500-96 runs after the row at 144 when the go holds both; default: as fixed, the first unit trimmed. (3) "resolved": by the plan's gate the row is a print (§ I), and its first closure image can lie about an eleventh of the path past the onset (§ IV); default: reported as a print, with the reads of both images beside the word.
 
 **Note of 2026-12-07 (appended; no sentence above is changed).** The author answered the three points of § VII on 2026-12-07, before any row of the stage ran, and each default stands: [the record](m5_64_task_details.md), its section on the author's answer of that day.
+
+## PLAN AMENDMENT 7 (2026-12-07; two known answers of the path-word controls corrected after their first try, before any path row)
+
+> Adopted by the maintainers on 2026-12-07, before any path row started. Audited in a fresh context before it was adopted: no blocker; three major findings (the reason given for the profile of fact 8 was inverted; the definition of met let a wrong robust read pass; met said nothing of the failing inputs) and seven minor, all folded; a second pass by the same auditor on the folds found one major (a sentence that claimed the pinned numbers test a robust read that ignores the nodes, which they do not) and three minor, all folded; the last folds were not audited again.
+
+This amendment was written during the go of the path stage, after the path-side controls of place 1 (P1 (a), P1 (a12), P2, P4, P5, history (3) of A2, C9) had their first try and before any path row started; H2 and H3 on the end of PB300-144 had been met at their first try, and H1 was running. It corrects one known answer of control P5 and one of history (3) of A2, both on the Gaussian core, where the plan's expected word contradicts test 10 of § 6 (f) as written (§§ I to III). **It changes no rule of any row:** § 6 (f), § 3 and every threshold stand as they are; the correction is to what two synthetic sequences are expected to read. It is **not blind** to the first tries of P5 and of history (3), which are reads of synthetic fields through the readers; no path row and no row HE had started when it was written. It also records, with no change of rule, what else the first tries of the path-side controls showed (§ IV). Every other sentence of §§ 1 to 13 and of amendments 1 to 6 stands.
+
+### I. What the first try read
+
+Controls P5 and history (3) of A2 ran once each on the task's script, at $N$ = 96, with the sequences of § 7 and of amendment 1 A2 (control ids `P5` and `A2-H3`; the result files are local, their numbers are in the findings).
+
+| Sequence | Profile | Expected By The Plan | Read At Try 1 |
+| --- | --- | --- | --- |
+| GAP CLOSURE (the seed melted at true $2.5 h$, then unwound) | fact 8 | GAP CLOSURE | GAP CLOSURE |
+| the same | Gaussian | GAP CLOSURE | no label (test 11) |
+| history (3): that sequence with the resolved ring from image 1 | fact 8 | GAP CLOSURE narrow, LATTICE SLIP wide | as expected |
+| the same | Gaussian | GAP CLOSURE narrow, LATTICE SLIP wide | no label narrow, LATTICE SLIP wide |
+| every other sequence of P5 (UNRESOLVED CLOSURE, LATTICE SLIP, CLOSURE AFTER EXIT, START NOT AT MINIMUM, B CHANGE UNRESOLVED, NOT CONVERGED, and B CHANGE BETWEEN IMAGES, NOT REFINED of amendment 6), both profiles where the plan gives both | | each its word | each its word |
+| history (4), the thin ring | both | LATTICE SLIP under both reads | as expected |
+
+On both Gaussian sequences the first image with a top-gap closure at the threshold of § 3 (a) is image 2, by closed nodes; the first image with a closure at the robustness threshold is image 4, by plaquettes of class J or K, which the robustness read counts as the first read does (for P5 from the run's log; for history (3) inferred from its stored reads, which show the plaquettes from image 4 on, and stored as such only by the second try); the closure interval is images 2 to 7. The read of $\rho_t$ at image 2 is 2.32 spacings on P5's sequence (the run's log; the file of that try stores no reads per image) and 2.011 on history (3) (its try file), both above the gate of test 9. The two clauses of test 10 on B hold (B reads 1 on image 1, the last image before the closure, and 0 on image 8, the first after the closure interval). The clause "the same $k_u$ within one image ... at the robustness thresholds" does not, so test 10 is not met and test 11 gives no label. No defect of the script was found, and the controls were not run again unchanged (§ 7).
+
+### II. The rule as written gives no label on that field
+
+The Gaussian core of these sequences scales both gaps by $p(d) = 1 - 2^{-(d / 2.5 h)^2}$, $d$ the distance from the centre: a true half-gap radius of $2.5 h$. On the even grid the centre lies between nodes, so the nearest nodes are at $d = \frac{\sqrt 3}{2} h$, and the least top gap at a node of the fully melted core is
+
+```math
+h_{\min} = s_{12} \ p \Big( \frac{\sqrt 3}{2} h \Big) = 0.6 \ \Big( 1 - 2^{-0.12} \Big) = 0.0479
+```
+
+on P5's sequence (0.0497 on history (3), where the ring is present; the audit of this amendment), which lies between the closure threshold $0.1 \ s_{12} = 0.06$ and the robustness threshold $0.05 \ s_{12} = 0.03$ of § 3 (a). A core of this shape and size, centred between nodes, has nodes closed at the first threshold and none at the second at every image where it is only melted; the robust read sees its first closure two images later, when the unwinding makes plaquettes of class J or K. Test 10 asks for the same $k_u$ within one image at both thresholds, so by the rule as written the word is withheld; no other reading of that clause gives the word, since a robust closure is always a closure and the two first images differ by two (the audit of this amendment). **Why the profile of fact 8 reads GAP CLOSURE:** it is nearly linear at its axis (§ 3 (d)), not quadratic as the Gaussian is, so at the same true radius its gap at the nearest nodes is 0.1115 (the audit of this amendment, from the stored line core of stage S), above both thresholds: no node closes at either. Its closure is first read at image 4, through plaquettes of class J or K during the unwinding, at both thresholds alike, so the two first images agree. The word is thus reached on fact 8 through a plaquette closure, and on no sequence of P5 or of the histories does a node close at the robustness threshold (§ IV).
+
+**The fault is in the plan's known answer, not in the rule or the script.** § 7 expected GAP CLOSURE on both profiles, and amendment 1 A2 expected it under the narrow read of history (3) on both. Neither sequence had been run when those sentences were written (the path controls were deferred to this go, deviation D1 of the records of stages S and S2), and the arithmetic above was not done.
+
+### III. The correction
+
+| Section | Old Known Answer | New Known Answer |
+| --- | --- | --- |
+| § 7, P5, the GAP CLOSURE sequence on the Gaussian | GAP CLOSURE | no label by test 11, with all of: tests 1 to 9 not met; both B clauses of test 10 met; $k_u$ = 2, by closed nodes at the threshold 0.06; the first image with a robust closure 4; the least top gap at a node on image 2 within $10^{-3}$ of 0.0479 |
+| Amendment 1 A2, history (3) on the Gaussian, narrow read | GAP CLOSURE | the same, with the least node gap within $10^{-3}$ of 0.0497 |
+| the same, wide read | LATTICE SLIP | unchanged |
+| every other known answer of P5, of history (3) and of history (4) | | unchanged |
+
+**Met** means that every sequence reads its known answer of this table and of § 7, the two corrected ones with every clause of their row: a no label reached through another test, with a B clause of test 10 not met, with another $k_u$ or first robust image, or with a least node gap outside its bar, is not the known answer. The numbers pin one side of the robust read: with a node threshold at or above 0.0479 it would give the first robust image 2, not 4. They do not test the other side: a robust read that ignored the nodes, or used a lower threshold, returns the same values, since no node of these sequences closes at 0.03 (§ IV). That side of the robust read is controlled by no sequence of the plan, and the least node gap at $k_u$ is printed on every path row so that the read can be recomputed from the stored images. Both controls take their second try with this table; between the tries the only changes of the script are the table of expected answers and the stored reads per image (closure at both thresholds, the least node gap, B, both slip counts, $\rho_t$). **The failing inputs** are unchanged and are recorded beside `met`, which is set from the known answers alone: the gate on the equivalent-volume radius and the read with refinement taken as run fail as the plan says; the reversed order rule is the deviation of § IV. The words of § 6 (f) are given on the path rows only if P5 and history (3) are both met: amendment 5 § II names P5, and place 1 of the queue runs it as "P5 with history (3) of A2", the histories P5 gained by amendment 1.
+
+**What was not done, and why.** The Gaussian was not moved onto a node, widened or deepened, and no twin grid was added to P5: changing an input until the expected word appears would fit the control to its answer. The robustness clause was not loosened: it is a rule of the rows.
+
+### IV. What the same tries show, with no change of rule
+
+| Fact | Where It Stands |
+| --- | --- |
+| The reach of GAP CLOSURE through the readers is shown on the profile of fact 8 only, and there through a plaquette closure: on no sequence of P5 or of the histories does a node close at the robustness threshold, so the word's reach through a node closure that is robust on the same image is not shown. A closure whose least node gap at $k_u$ lies between 0.03 and 0.06, and which closes at 0.03 more than one image later, reads no label, whatever its $\rho_t$. So a no label by test 11 on a path row is printed with $k_u$, the first image with a robust closure, $\rho_t$ and the least node gap at $k_u$, and the findings say which clause of test 10 withheld the word | a limit of GAP CLOSURE on every path row; UNRESOLVED CLOSURE (test 9, the closure word the record makes likely at 96) is tested before test 10 and does not use the robustness read |
+| P5's failing input "the order of § 3 (f) reversed" changes no word of P5's own sequences: none of them has a slip signal and a closure on different images. It changes words on histories (3) and (4): on the profile of fact 8, the wide word of (3) and both words of (4) become GAP CLOSURE; on the Gaussian, the wide word of (3) and both words of (4) become no label, and the narrow word of (3) stays no label | a deviation, logged: the order rule is shown able to fail through the histories P5 gained by amendment 1, not through P5's own sequences, and not through the narrow word of history (3) on the Gaussian |
+| P4, the quadrature on the linear path from the seed to the vacuum at $N$ = 48 with 6 images, read 4 against 8 at $1.46 \times 10^{-3}$ and 8 against 16 at $1.26 \times 10^{-3}$, above the $10^{-3}$ of § 6 (a): QUADRATURE NOT SETTLED on that path | P4 is a print (amendment 5 § II) and withholds nothing; the rule of § 6 (a) prints the same flag on a row where it applies |
+| In P1 (a12), the failing input "the standard reset that row 3 replaces" failed with no image moved, as amendment 6 says, and ended STALLED, not CAPPED: the script has the STALLED test of § 6 (b), which the plan-time code did not | a deviation, logged |
+| In the print of P1 (a) at 32 images, the reset that moves the climbing image ended CAPPED with a least separation of 1.000 of the mean and no fold, where the plan-time code read a fold (0.085, amendment 6 § III row 10); at 12 images the fold appears as P1 (a12) states (0.030) | a deviation, logged; amendment 6 § III row 2 already states that this outcome depends on the implementation |
+
+### V. What was known, deviations, not computed, open to the author
+
+**Known when this was written:** the plan and amendments 1 to 6; the author's confirmation of 2026-12-07; the two timing units (wall times and counts only) and the fit rule's outcome (test 1 of amendment 6 § II: every place of the queue runs); the first try of the seven path-side controls of place 1, and of H2 and of H3 on the end of PB300-144 (both met). **Not blind:** to those tries, P5 and history (3) included. **Not known:** any Hessian product, path, image or read of a row.
+
+**Deviations.** The second try of P5 and of history (3) runs under a known answer corrected after the first try; § 7 allows only a defect of the script to change between tries, and this amendment is the dated change of the plan that makes the exception. The exception covers three changes of the script and no other: the two corrected answers, the reads stored per image, and the checks that compare the pinned values of § III.
+
+**Not computed.** P5 or history (3) on an odd grid or with a core centred on a node; any change of the robustness thresholds; the reach of GAP CLOSURE on a Gaussian core.
+
+**Open to the author.** Nothing has to be asked before the rows. For the results post: the correction and its reason; that the robustness clause can withhold GAP CLOSURE on a core of 2.5 spacings whose profile is steep at its centre, so that word carries the limit of § IV.
