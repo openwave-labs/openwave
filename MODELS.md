@@ -93,7 +93,7 @@ Each criterion's simplest passing test sits in its own companion table right bel
 
 ### Simplest Test per Criterion
 
-The cheapest concrete experiment that would earn each row, so every claim and every 🚧 alike names what would settle it. Like `regime`, the test is a property of the criterion, not of any model. The priority ordering (which tests are most decisive to run first within each domain) and its provenance live in the platform task record ([`dev_docs/tasks/t1_task_details.md`](dev_docs/tasks/t1_task_details.md)).
+The cheapest concrete experiment that would earn each row, so every claim and every 🚧 alike names what would settle it. Like `regime`, the test is a property of the criterion, not of any model. Where a test names a mechanism or a route, neither is required: another route to the row's reading is read by the same bar, and a result on the named one keeps the credit it has. The priority ordering (which tests are most decisive to run first within each domain) and its provenance live in the platform task record ([`dev_docs/tasks/t1_task_details.md`](dev_docs/tasks/t1_task_details.md)).
 
 | Criteria | simplest test |
 | --- | --- |
@@ -118,7 +118,7 @@ The cheapest concrete experiment that would earn each row, so every claim and ev
 | Deuteron (binding + quadrupole) | m_d < m_p + m_n; the electric quadrupole moment |
 | Nuclear structure (levels, halos) | binding curve, levels, halo-nuclei lifetimes |
 | Mesons (π, K) | π/K states; strange decays (Λ⁰ → p + π⁻) |
-| Dark matter candidate | a stable neutral massive state |
+| Dark matter candidate | a stable neutral massive state; or the excess gravity of galaxies from the model's own source, amount and profile never fitted |
 | | |
 | **FORCES** | |
 | Electric force (Coulomb 1/r, electrostatics) | far-field 1/r potential at charge e; the strength (α) credited only when it follows from the model's own mechanism, never fitted |
@@ -148,7 +148,7 @@ One table per model, column order of the matrix. Each row is the evidence behind
 | --- | --- |
 | Per-model tables in this section | 65 words of prose per summary cell |
 | At-a-glance matrix ([Summary Status](#summary-status)) | none: status icons, and no prose at all, which the linter enforces |
-| [Simplest test per criterion](#simplest-test-per-criterion) | none needed: one short clause per row, observed maximum 12 words |
+| [Simplest test per criterion](#simplest-test-per-criterion) | none needed: one short clause per row |
 | [Score-board](#summary-count) | none: counts only, each tallied against the rows |
 
 Each matrix icon must match the status tag of the same criterion in the model's own table. That rule, the score-board tallies, the `regime` values, the simplest-test table (non-empty per criterion, criteria-synced with the matrix), every row's column count, and every criteria count or column tally stated in a live doc elsewhere in the repository are linted by [`dev_docs/utils/check_models_md.py`](dev_docs/utils/check_models_md.py), which a maintainer runs before merging anything that touches this file or restates its counts ([`dev_docs/PR_REVIEW_STANDARDS.md § 7.1`](dev_docs/PR_REVIEW_STANDARDS.md#71-the-modelsmd-linter)).
