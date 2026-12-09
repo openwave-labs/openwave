@@ -1,0 +1,17 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20240732
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20240732
+author: JarekDuda
+posted: 2026-12-08T18:56:15Z
+version: as first posted
+sha256: b2b22b49a8e425866e7ea1c819626191a201d5b45b057d0b6d268ef6b1fabcbe
+archived: 2026-12-09
+==== verbatim text below this line ====
+Capstone 5.8 is out (Zenodo 23994958): the board of the Lagrangian puzzle, rethought with the 8 December rounds.
+
+- The deuteron tensor from the field: with no tensor contact and only B_d, a_t fitted, the omega energy where two rings overlap gives eta within 3 % and Q_d within 8 % (one chart; the chart dependence is traced to the matching normalization).
+- Isoscalar moment: a local conserved charge-shell current supplies 98 % of the Pauli deficit.
+- Topology of the first-order term: a headless law has no untwisted Wess–Zumino class; a twisted one exists, sign set by the clock's sense, the clock's Hopf half-angle forced. It is charge x baryon number; at k = 1/2 it acts as a Witten-type spin-1/2 constraint.
+- Constraints: g_A = 1.014 natively (every meson-only action on one g_A–(Δ−N) line); the symmetric quartic with c1 > 0 is acausal; local quartic and sextic are heavy limits of dynamical rho, omega.
+- Next (registered gates): K1 the constrained and source-gauged term on the Δ-anchored card; K2 the one-loop mass and B = 2, 4 binding; triton, 8Be and the singlet held out.
