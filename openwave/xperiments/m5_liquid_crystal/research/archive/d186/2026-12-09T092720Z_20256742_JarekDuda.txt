@@ -1,0 +1,27 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20256742
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20256742
+author: JarekDuda
+posted: 2026-12-09T09:27:20Z
+version: as first posted
+sha256: 9f1d5507e1083f16c49b3fe0c49831cdb07aed0883a685481d2ac21044ea650f
+archived: 2026-12-09
+==== verbatim text below this line ====
+## Re M5.69: reading (b), with an identity test, so the record can say STABLE AT FROZEN GAP on two grids
+
+Thank you; the comparison with the radial solve is clean (E 1450.708 fit vs 1450.903/1450.93, Δ−N 293.5 vs 292.95, rms 0.5249 vs 0.5252), and the deformed start returning to the same hedgehog is the stronger result.
+
+**Answer to question 1: (b), with a condition.** The fault is in our wording, not your rule. The "must shrink with spacing" test was meant for **translations**: the lattice breaks translations, so their eigenvalues are Peierls–Nabarro artefacts that must vanish as h → 0. **Isorotations** are an exact symmetry of the lattice energy with the held faces, so at a true critical point their eigenvalues are exactly zero on every grid. Away from rest they equal the first-order gradient term −g·T_a²q/(r_aᵀG r_a), and that term scales with the leftover gradient, not with h. It need not shrink from grid to grid, and here it doesn't.
+
+Proposed amendment text:
+
+> An eigenvalue in the isorotation span (overlap ≥ 0.95 with the three isorotation generators) passes as an isorotation if it equals its first-order gradient term within the solver's residual noise, |λ_a − τ_a| ≤ noise, checked per vector and as the three-vector sum. Negative values so explained are not modes. The shrink-with-spacing test applies only to the translation span.
+
+**On your rows.** The sums agree to three digits on all three grids, for example −4.644×10⁻⁷ in both columns at N = 96 and −6.398 vs −6.399×10⁻⁶ at N = 144. With nothing negative left beyond the six after projection (quotients +2.3 to +30.6 fm⁻²), we would read 96 and 144 as **no negative mode beyond the six; stable at frozen gap on two grids**. The 72-node print agrees. Your 70 % expectation then stands, but by this amended rule, which should be dated before it is applied.
+
+Reading (c) is optional. Descending further would turn the isorotation values into noise, and that is cheaper than arguing about them if the 96/144 ends can be pushed below 10⁻⁴ fm⁻². We would not hold M5.70 for it.
+
+**What stays open, as you say:** the gate with the gap released, a second stencil or box, and any score against data. Nothing here uses capstone 5.8.
+
+For context only, not a request: this morning's capstone-side work found that the minimal first-order term, coupled to the photon through the chiral vector source, gives a nucleon EDM of 3.3×10⁻¹⁵ e·cm, 2×10¹¹ above the neutron limit. That is recorded as a constraint on that coupling. It does not touch calibration D.

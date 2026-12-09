@@ -1,6 +1,8 @@
 # M5.69, findings (the go of 2026-12-08)
 
 > The record of the rows of [M5.69](m5_69_task_details.md): one B = 1 hedgehog of the matter energy of calibration D at a frozen gap, relaxed on three grids from two starts, and the lowest modes of its static Hessian read against the author's gate. The plan (§§ 1 to 14), the author's answer of 2026-12-08 and plan amendment 1 are in the task document; section, equation, fact, test and control numbers that name no file refer to them. Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Summary: [`m5_69_summary.json`](../data/m5_69_summary.json).
+>
+> **A second reading, dated 2026-12-09.** §§ 1 to 13 and the lead below are the record of 2026-12-08 and stand as run. [§ 14](#14-the-read-of-amendment-2-2026-12-09) reads the same stored ends and vectors again under plan amendment 2, written after the author's answer of 2026-12-09: under that amendment the task word is STABLE ON TWO GRIDS with the gap frozen, in one box, on one stencil. The amendment was written with every number of the run known, the equality it tests is an identity of the symmetry and not a stability test, and OpenWave's reading of the weight in its condition (i) decides the word (§ 14.1; the limits are in § 14.8).
 
 **Lead.** **The task's stability word is not given.** The Hessian units of the hedgehog ends at 96 and 144 nodes, HE-RH-96 and HE-RH-144, each read label 5a, NEGATIVE WITHIN THE SOFT SPAN, NOT PASSED AS A TRANSLATION (test 5a of amendment 1 § III), which gives the author's gate no word on either grid; the two states are U and U, and the table of § 6 gives no word. The rule prints two reasons for each: the negative vectors are not CLEAN TRANSLATIONS (each is ISOROTATION-LIKE with $o_t^-$ = 0), and the steps from 72 to 96 and from 96 to 144 read FLAT and FLAT. HE-RH-72 reads label 7, a print that never enters the word. This contradicts the registered expectation XE5 (STABLE ON TWO GRIDS, 70 percent). **What the negative values are, as read:** the three lowest values of each unit are its three ISOROTATION-LIKE pairs, and their sum agrees with the sum of the three isorotation terms of equation (11), the first-order term of the gradient left at the end: $-4.6444 \times 10^{-7}$ against $-4.6439 \times 10^{-7}$ fm⁻² at 96 and $-6.3981 \times 10^{-6}$ against $-6.3981 \times 10^{-6}$ fm⁻² at 144 (at 72, where both are positive, $3.396 \times 10^{-8}$ against $3.394 \times 10^{-8}$). The ends at 96 and 144 are SETTLED, with gates $G$ of $2.5 \times 10^{-4}$ and $3.7 \times 10^{-4}$ fm⁻²; the end at 72 is CONVERGED. No negative vector lies beyond the six (every projected quotient is positive), the translation values are positive, and the seventh value of each unit lies just above the lowest level of the vacuum (§ 7). **The sizes did not shrink with the spacing: they rose** (0, $1.58 \times 10^{-7}$, $2.14 \times 10^{-6}$ fm⁻² at 72, 96, 144), and the steps read FLAT because the margins of the steps ($8.1 \times 10^{-5}$ and $8.4 \times 10^{-5}$ fm⁻², set by the solver's residuals) are 40 to 500 times the sizes: the margins, not the sizes, set the step words (§ 9). The comparison words of § 8 read MATCHES THE RADIAL HEDGEHOG for the energy, the mean moment and the baryon rms; the energy word was fixed in advance by the plan and checks the stencil, the descent and the fit, not the model. The pair words read SAME HEDGEHOG at 96 and at 144, so the Hessian units of the deformed starts did not run, by the plan's rule. Every control was met; every row ended at rest; nothing was cut or trimmed.
 
@@ -390,3 +392,313 @@ The record was checked twice after it was written, by readers that had not produ
 **Adversarial audit** (judgment, a neutral brief). No blocker: every end word, row word, pair word, label, step word, the withheld task word and the comparison words follow the frozen rules as coded. Three major points on what the record said, all folded: the lead did not say what the negative values are (the agreement with the terms of (11) and the gates of the ends, now in the lead); the words FLAT, FLAT hid that the sizes rose and that on these rows the margins, not the sizes, set the step words (now in the lead and in § 9); the bar of CONVERGED was not reached at 96 and 144 (now in § 9). Nine minor points, folded: the order of H1's failing-input run against the first Hessian units and three other facts of order (§ 2); the plan's qualifier on the energy word and the least error of the fit of E (the lead and § 6); the RD units written as not run with no label (A27); the energy difference between the two positions (§ 5); the translation values' trend (§ 7); XE5 named in the lead; the count of the code audit's fixes; one phrase of wording. The folds were made by hand and were not audited again.
 
 **What no check covered.** The plots' drawing code; the code audit's fixes as code (they were exercised by the self-tests and the controls, not read again); the order of events beyond what file times in the local run folder show.
+
+## 14. The read of amendment 2 (2026-12-09)
+
+> The stored ends and Ritz vectors of the three Hessian units of the record above, read again under plan amendment 2 of the task document, written after the author's answer of 2026-12-09. In this section a bare § 5, § 7 or § 9 is a section of this record above; the plan's sections and the parts of its amendments are named as such; equation, test and control numbers are those of the task document. Script: [`m5_69_amend2.py`](../scripts/m5_69_amend2.py). Summary: [`m5_69_amend2_read.json`](../data/m5_69_amend2_read.json).
+
+### 14.1 Lead
+
+**What the read is.** The end fields of RH-72, RH-96 and RH-144 and the stored blocks of runs A and B of HE-RH-72, HE-RH-96 and HE-RH-144 were loaded and read again under amendment 2, which writes the author's answer of 2026-12-09 as rules of the plan's § 6; no relaxation and no eigenvalue search ran, and the record of 2026-12-08 (§§ 1 to 13, [`m5_69_summary.json`](../data/m5_69_summary.json)) stands as run. **The task word under amendment 2 is STABLE ON TWO GRIDS**, with the gap frozen, in one box of half-width 5 fm with its faces held, on OpenWave's cube-corner stencil; under amendment 1 the record gave no word. HE-RH-96 and HE-RH-144 read label 5i, NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM (test 5i of amendment 2 § III), and HE-RH-72 reads label 7, a print. **What the PASS is and is not.** The equality of a negative value and its term (14) is an identity of the isorotation symmetry at any field, at rest or not: passing it shows that the twelve negative vectors lie in the isorotation span and that the products are right, and nothing about stability by itself. The stability reading rests on the record of 2026-12-08: the classes, the six-count, the projected quotients (all positive, 2.3479 to 30.643 fm⁻²) and the OTHER values (§ 7). **Not blind.** Amendment 2 was written with every number of the run known (its part VII). **The measured weight decides the word.** Condition (i) reads the weight $o_r$ measured on the stored vector; the print of § 14.5 applies the bound (12) to it with the gap to the nearest TRANSLATION-LIKE pair, and 7 of the 12 negative vectors then read 0.765 to 0.947, under the bar 0.95: with such a bound both units would read label 5a and the word would not be given.
+
+| Read | 2026-12-08 (Amendment 1) | 2026-12-09 (Amendment 2) |
+| --- | --- | --- |
+| HE-RH-96 | label 5a, NEGATIVE WITHIN THE SOFT SPAN, NOT PASSED AS A TRANSLATION | label 5i, NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM |
+| HE-RH-144 | label 5a, NEGATIVE WITHIN THE SOFT SPAN, NOT PASSED AS A TRANSLATION | label 5i, NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM |
+| HE-RH-72 | label 7, NO NEGATIVE MODE BEYOND THE SIX, CONVERGED | label 7, NO NEGATIVE MODE BEYOND THE SIX, CONVERGED |
+| the sizes at 72, 96, 144 | 0, $1.5822 \times 10^{-7}$, $2.1368 \times 10^{-6}$ fm⁻² | 0, 0, 0 |
+| the steps 72 to 96, 96 to 144 | FLAT, FLAT | DOWN, DOWN |
+| the states at 96, 144 | U, U | P, P |
+| the task word | none | STABLE ON TWO GRIDS (gap frozen, one box, one stencil) |
+
+### 14.2 The equations as coded
+
+With $r_a = T_a q$ the isorotation reference vectors of the plan's § 6 in tangent coordinates, $R$ the matrix of the three, $G = 2 A h^3$ times the identity and $g$ the projected gradient at the end, sums over the interior nodes:
+
+```math
+K_{ab} = r_a^{\mathsf T} G \ r_b , \qquad M_{ab} = - \tfrac12 \ g \cdot \left( T_a T_b + T_b T_a \right) q , \qquad c(u) = K^{-1} R^{\mathsf T} G \ u , \qquad \tau(u) = \frac{c^{\mathsf T} M \ c}{c^{\mathsf T} K \ c} \qquad (13), (14)
+```
+
+```math
+\sigma_\delta = \sum_{i = 1}^{3} \rho_\delta (u_i) , \qquad \left\lvert \sigma_\delta - \mathrm{tr} \ K^{-1} M \right\rvert \le 10 \varphi \qquad (15)
+```
+
+with $\rho_\delta$ the fresh quotient by the products at the step $\delta$ ($10^{-6}$ and $10^{-5}$) and $u_1, u_2, u_3$ the vectors of the three ISOROTATION-LIKE pairs of the six-count of one run. A negative vector is PASSED AS AN ISOROTATION when (i) $o_r \ge 0.95$, (ii) its fresh quotient lies within $10 \varphi$ of $\tau(u)$ at both steps, (iii) the six-count of its run is met and (15) holds for that run at both steps. A distance in floors is a distance over $10 \varphi$, $\varphi$ the unit's floor of H3.
+
+| Equation Or Rule | Function In `m5_69_amend2.py` | Reused Unchanged From [`m5_69_hessian.py`](../scripts/m5_69_hessian.py) |
+| --- | --- | --- |
+| (13); the eigenvalues, the trace and the spread of $K^{-1} M$ | `iso_matrices`, `iso_spectrum` | `iso_gen`, `tan_of`, `Op.gradient` |
+| (14) | `coef`, `tau_of` | `Spans` (the weights) |
+| (ii) per vector, (15) per run, (i) to (iii) | `iso_check`, `sum_check`, `passed_iso`, `run_sums`, `six_count_run` | `Op.quotient` |
+| the amended size and its READ rule | `unit_size2` | `negatives_of`, `controls_ok` |
+| the labels of tests 1 to 9 in the order of amendment 2 § III | `unit_label2` | `plan5_conditions`, `classify` |
+| the sizes, the steps, the labels, the task word (one function) | `words2` | `steps_of_sizes` (with `step_word`), `task_word` |
+| the bound (12) on $o_r$, the gap to a translation pair | `iso_bound` | `weight_lower_bound`, `gap_of` |
+| the reload check and the read of amendment 2 § IV | `Record`, `read_unit`, `do_read` | `h3_products`, `references`, `Op` |
+| control H7 | `h7_field`, `h7_field_part`, `built_unit`, `h7_part_c`, `control_H7` | `h5_toy`, `h5_record`, `h6_size_unit`, `h6_case_unit`, `synth_unit` and their tables |
+
+### 14.3 Control H7
+
+H7 ran before any unit was read and was met at its first try: every threshold of the three parts held and every failing input failed, which is how "met" was decided (the stricter of two readings, taken after the code was audited in a fresh context and before H7 ran). The fields F1, F2, F3 of amendment 2 § V; 180 products and $1.03 \times 10^{7}$ node-evaluations in all. Read values first, plan-time values of amendment 2 § V after the semicolon. The eigenvalues and traces are prints, not thresholds.
+
+**Part (a), the identity by the products.**
+
+| Field | Floor φ | Eigenvalues Of $K^{-1} M$ (fm⁻²) | Trace | Spread | Largest Distance Of A Quotient (floors) | Of The Sum (floors) | Met |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| F1 | $1.24414 \times 10^{-9}$; $1.24414 \times 10^{-9}$ | 2.309756, 2.395165, 2.698871; 2.309756, 2.395165, 2.698871 | 7.403793; 7.403793 | 0.144 (bar 0.04) | 0.00598; 0.006 | 0.0143; 0.014 | yes |
+| F2 | $1.244685 \times 10^{-9}$; $1.244685 \times 10^{-9}$ | 3.544708, 3.703137, 3.748776; 3.544708, 3.703137, 3.748776 | 10.99662; 10.99662 | 0.0544 (bar 0.04) | 0.00834; 0.008 | 0.0212; 0.021 | yes |
+| F3 | $2.385754 \times 10^{-10}$; $2.385754 \times 10^{-10}$ | 3.545416, 3.625109, 3.905413; 3.545416, 3.625109, 3.905413 | 11.07594; 11.07594 | 0.0922 (bar 0.04) | 0.186; 0.19 | 0.403; 0.4 | yes |
+
+The largest relative difference of an eigenvalue from its plan-time value was $1.7 \times 10^{-7}$, of a trace $1.5 \times 10^{-7}$: within the printed digits. The gates were 16.5, 27.1, 38 fm⁻².
+
+| Failing Input Of Part (a) | F1 (floors) | F2 (floors) | F3 (floors) | Plan-Time, About | Fails |
+| --- | --- | --- | --- | --- | --- |
+| the gradient without its projection in $M$ | $2.25 \times 10^{8}$ | $2.95 \times 10^{8}$ | $4.2 \times 10^{9}$ | $2 \times 10^{8}$, $3 \times 10^{8}$, $4.2 \times 10^{9}$ | yes |
+| the metric $A h^3$ in $K$ | $2.13 \times 10^{8}$ | $3 \times 10^{8}$ | $1.6 \times 10^{9}$ | $2 \times 10^{8}$, $3 \times 10^{8}$, $1.6 \times 10^{9}$ | yes |
+
+**Part (b), the test returns not passed.**
+
+| Field | (b1) Least Distance To The Reference Generator's Term (floors) | (b2) At 0.94: (i), (ii) | (b2) At 0.96: (i), (ii), Distance (floors) | Not Passed In Every Case |
+| --- | --- | --- | --- | --- |
+| F1 | $5.27 \times 10^{5}$; $5.3 \times 10^{5}$ | fails, fails | holds, fails, 50222; 50000 | yes |
+| F2 | $8.94 \times 10^{5}$; $8.9 \times 10^{5}$ | fails, fails | holds, fails, $4.36 \times 10^{5}$; $4.4 \times 10^{5}$ | yes |
+| F3 | $7.09 \times 10^{6}$; $7.1 \times 10^{6}$ | fails, fails | holds, fails, $2.09 \times 10^{8}$; $2.1 \times 10^{8}$ | yes |
+
+(b3), the field F2 with its faces held at the unit quaternion of scalar part $\cos 0.2$: the largest distance of a quotient from its term $8.72 \times 10^{6}$ floors (plan-time $8.7 \times 10^{6}$); the sum 10.94039 against the trace 10.958323 (plan-time 10.94039 against 10.958323), $1.64 \times 10^{6}$ floors; read as a run, not passed: yes.
+
+| Failing Input Of Part (b) | What It Read | Fails |
+| --- | --- | --- |
+| a rule that compares with a reference generator's term | (b1) passes on F1, F2, F3 | yes |
+| the weight alone | (b2) at 0.96 passes on F1, F2, F3 | yes |
+| a test blind to the symmetry (the quotients taken from (13) and (14) alone) | (b3) passes | yes |
+
+**Part (c), the labels.** The eighteen built records of amendment 2 § V, with $\varphi = 10^{-6}$:
+
+| Case | Label Read | Label Of The Table | A Wrong Rule, Its Label Read; Of The Table |
+| --- | --- | --- | --- |
+| 1 | 5i | 5i |  |
+| 2 | 5a | 5a | any gives 5i; 5i; noise_tau gives 5i; 5i |
+| 3 | 5a | 5a | no_sum gives 5i; 5i |
+| 4 | 5 | 5 |  |
+| 5 | 5a | 5a |  |
+| 6 | 4 | 4 |  |
+| 7 | 4n | 4n |  |
+| 8 | 5a | 5a |  |
+| 9 | 4a | 4a |  |
+| 10 | 5a | 5a | size_all gives 4a; 4a; noise_tau gives 5i; 5i |
+| 11 | 7 | 7 |  |
+| 12 | 5i | 5i |  |
+| 13 | 8 | 8 |  |
+| 14 | 9 | 9 |  |
+| 15 | 4n | 4n |  |
+| 16 | 4 | 4 | 4n_before_4 gives 4n; 4n |
+| 17 | 5a | 5a | one_step gives 5i; 5i |
+| 18 | 5a | 5a | one_run gives 5i; 5i |
+
+Every case read the label of the table, and each of the 8 wrong rules gave the label the table names. The records of amendment 1's controls on the amended function:
+
+| Records | Amendment 1 | Amendment 2 | Same |
+| --- | --- | --- | --- |
+| H5 (the projected rule; the raw rule) | labels 9; 4 | labels 9; 4 | yes |
+| H6 (d), the six sizes u1 to u6 | $3.1 \times 10^{-4}$, 0, 0, NOT READ, NOT READ, $4.2 \times 10^{-4}$ | $3.1 \times 10^{-4}$, 0, 0, NOT READ, NOT READ, $4.2 \times 10^{-4}$ | yes |
+| H6 (e), the 18 triples A to R | the step words of the table | the same | yes |
+| H6 (f), the 20 cases | 4, 5, 4a, 5a, 5a, 5a, 5a, 4a, 7, 5a, 9, 8, 4n, 5a, 5a, 4a, 5a, 4a, 5a, 4n | 4, 5, 4a, 5a, 5a, 5a, 5a, 4a, 7, 5a, 9, 8, 4n, 5a, 5a, 4a, 5a, 4a, 5a, 4n | yes |
+
+**Two limits of H7.** The failing inputs of (b1) and (b3) are identities, the reference vector against its own diagonal term and the sum of the terms of an orthonormal basis against the trace: they cannot fail to pass, so they show what a wrong rule would pass and nothing about the code; the thresholds of (b1), (b2) and (b3) are the checks that can fail. H7 does not run the read's own selection of the pairs for (15) (`run_sums`, `six_count_run`, the pairs given the step $10^{-5}$); the script's self-test covers it on built pairs and on a toy unit.
+
+### 14.4 The reload check
+
+**Its failing input** (amendment 2 § IV): the end of RD-96 loaded under HE-RH-96 read NOT REPRODUCED, the energy 1414.527687 MeV against the record's 1414.527666 MeV, a relative difference of $1.47 \times 10^{-8}$ against the tolerance $10^{-9}$ (amendment 2 § IV states $1.5 \times 10^{-8}$); no product was spent on it.
+
+**Per unit**, the worst case of each comparison against its tolerance; every comparison held on the three units, and each unit was READ:
+
+| Comparison | HE-RH-96 | HE-RH-144 | HE-RH-72 | Tolerance |
+| --- | --- | --- | --- | --- |
+| the energy of the loaded end (relative) | $4.8 \times 10^{-16}$ | $4.8 \times 10^{-16}$ | $6.6 \times 10^{-16}$ | $1 \times 10^{-9}$ |
+| the ratios $M_{aa} / K_{aa}$ against the signed terms (relative) | $3.1 \times 10^{-10}$ | $2 \times 10^{-10}$ | $2.1 \times 10^{-10}$ | $1 \times 10^{-9}$ |
+| the floor φ of H3 (relative) | 0 | 0 | 0 | $1 \times 10^{-6}$ |
+| the vector noise ν of H3 (relative) | 0 | 0 | 0 | $1 \times 10^{-6}$ |
+| the quotients at $10^{-6}$ of the 20 pairs | 0 | 0 | 0 | the floor φ of the unit |
+| the weights $o_t$ | 0 | 0 | 0 | $1 \times 10^{-10}$ |
+| the weights $o_r$ | 0 | 0 | 0 | $1 \times 10^{-10}$ |
+| the negative vectors, read against record | the same six | the same six | none | equal sets |
+
+The quotients, the weights and the floor and vector noise of H3 were reproduced bit for bit (difference 0); H3 was run again with its failing input, 28 products per unit.
+
+### 14.5 The three units
+
+| Unit | Gradient Norm (G⁻¹) | Largest Off-Diagonal Element Over The Geometric Mean Of Its Two Diagonal Elements, $K$; $M$ | Eigenvalues Of $K^{-1} M$ (fm⁻²) | Trace (fm⁻²) | Spread |
+| --- | --- | --- | --- | --- | --- |
+| HE-RH-96 | $1.83 \times 10^{-4}$ | $3.7 \times 10^{-10}$; 0.021 | $-1.5863 \times 10^{-7}$, $-1.5614 \times 10^{-7}$, $-1.4962 \times 10^{-7}$ | $-4.6439 \times 10^{-7}$ | 0.057 |
+| HE-RH-144 | $3.31 \times 10^{-4}$ | $5.5 \times 10^{-10}$; 0.0019 | $-2.1371 \times 10^{-6}$, $-2.1329 \times 10^{-6}$, $-2.1281 \times 10^{-6}$ | $-6.3981 \times 10^{-6}$ | 0.0042 |
+| HE-RH-72 | $3.86 \times 10^{-5}$ | $1.6 \times 10^{-9}$; 0.3 | $4.7519 \times 10^{-9}$, $1.1996 \times 10^{-8}$, $1.7188 \times 10^{-8}$ | $3.3936 \times 10^{-8}$ | 0.72 |
+
+| Unit | $M_{aa} / K_{aa}$, a = 1, 2, 3 (fm⁻²) | Signed Terms Of Record (§ 7) |
+| --- | --- | --- |
+| HE-RH-96 | $-1.5565 \times 10^{-7}$, $-1.518 \times 10^{-7}$, $-1.5694 \times 10^{-7}$ | $-1.5565 \times 10^{-7}$, $-1.518 \times 10^{-7}$, $-1.5694 \times 10^{-7}$ |
+| HE-RH-144 | $-2.1346 \times 10^{-6}$, $-2.1329 \times 10^{-6}$, $-2.1306 \times 10^{-6}$ | $-2.1346 \times 10^{-6}$, $-2.1329 \times 10^{-6}$, $-2.1306 \times 10^{-6}$ |
+| HE-RH-72 | $5.6555 \times 10^{-9}$, $1.605 \times 10^{-8}$, $1.223 \times 10^{-8}$ | $5.6555 \times 10^{-9}$, $1.605 \times 10^{-8}$, $1.223 \times 10^{-8}$ |
+
+The ratios agree with the signed terms stored in the units' end records of 2026-12-08 within $1 \times 10^{-13}$ relative, and with the ten-digit terms of the summary of record within $3.1 \times 10^{-10}$ (§ 14.4).
+
+**The twelve negative vectors** (HE-RH-72 holds none). The value of record is the mean of the two quotients of 2026-12-08; the fresh quotients and the term (14) are the read's; the distances are $\lvert \rho_\delta - \tau \rvert$ in floors:
+
+| Unit, Run, Pair | Value Of Record | Quotient At $10^{-6}$ | At $10^{-5}$ | Term (14) | $1 - o_r$ | $o_t$ | Distance At $10^{-6}$; $10^{-5}$ (floors) | (i), (ii), (iii) | Verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 96, A1 | $-1.5816 \times 10^{-7}$ | $-1.5854 \times 10^{-7}$ | $-1.5778 \times 10^{-7}$ | $-1.5863 \times 10^{-7}$ | $2.1 \times 10^{-8}$ | $2.1 \times 10^{-8}$ | 0.0025; 0.025 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 96, A2 | $-1.5582 \times 10^{-7}$ | $-1.5626 \times 10^{-7}$ | $-1.5537 \times 10^{-7}$ | $-1.5614 \times 10^{-7}$ | $1.6 \times 10^{-8}$ | $1.6 \times 10^{-8}$ | 0.0035; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 96, A3 | $-1.4921 \times 10^{-7}$ | $-1.4964 \times 10^{-7}$ | $-1.4879 \times 10^{-7}$ | $-1.4962 \times 10^{-7}$ | $3.8 \times 10^{-8}$ | $3.8 \times 10^{-8}$ | $5.1 \times 10^{-4}$; 0.024 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 96, B1 | $-1.5822 \times 10^{-7}$ | $-1.5863 \times 10^{-7}$ | $-1.578 \times 10^{-7}$ | $-1.5863 \times 10^{-7}$ | $2 \times 10^{-8}$ | $2 \times 10^{-8}$ | $1.3 \times 10^{-4}$; 0.024 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 96, B2 | $-1.5577 \times 10^{-7}$ | $-1.5617 \times 10^{-7}$ | $-1.5536 \times 10^{-7}$ | $-1.5614 \times 10^{-7}$ | $1.8 \times 10^{-8}$ | $1.8 \times 10^{-8}$ | $8.7 \times 10^{-4}$; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 96, B3 | $-1.4921 \times 10^{-7}$ | $-1.4963 \times 10^{-7}$ | $-1.4879 \times 10^{-7}$ | $-1.4962 \times 10^{-7}$ | $3.8 \times 10^{-8}$ | $3.8 \times 10^{-8}$ | $1.9 \times 10^{-4}$; 0.024 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, A1 | $-2.1368 \times 10^{-6}$ | $-2.1372 \times 10^{-6}$ | $-2.1363 \times 10^{-6}$ | $-2.1371 \times 10^{-6}$ | $6.8 \times 10^{-9}$ | $6.8 \times 10^{-9}$ | 0.0017; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, A2 | $-2.1325 \times 10^{-6}$ | $-2.1329 \times 10^{-6}$ | $-2.1321 \times 10^{-6}$ | $-2.1329 \times 10^{-6}$ | $9.2 \times 10^{-9}$ | $9.1 \times 10^{-9}$ | $1.8 \times 10^{-4}$; 0.019 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, A3 | $-2.1277 \times 10^{-6}$ | $-2.128 \times 10^{-6}$ | $-2.1273 \times 10^{-6}$ | $-2.1281 \times 10^{-6}$ | $9.4 \times 10^{-9}$ | $9.4 \times 10^{-9}$ | 0.0015; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, B1 | $-2.1368 \times 10^{-6}$ | $-2.1372 \times 10^{-6}$ | $-2.1363 \times 10^{-6}$ | $-2.1371 \times 10^{-6}$ | $6.5 \times 10^{-9}$ | $6.5 \times 10^{-9}$ | 0.0022; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, B2 | $-2.1325 \times 10^{-6}$ | $-2.1328 \times 10^{-6}$ | $-2.1322 \times 10^{-6}$ | $-2.1329 \times 10^{-6}$ | $8.7 \times 10^{-9}$ | $8.6 \times 10^{-9}$ | $8.9 \times 10^{-4}$; 0.018 | yes, yes, yes | PASSED AS AN ISOROTATION |
+| 144, B3 | $-2.1277 \times 10^{-6}$ | $-2.1281 \times 10^{-6}$ | $-2.1273 \times 10^{-6}$ | $-2.1281 \times 10^{-6}$ | $9.3 \times 10^{-9}$ | $9.3 \times 10^{-9}$ | 0.0013; 0.022 | yes, yes, yes | PASSED AS AN ISOROTATION |
+
+The largest distance of a quotient from its term was 0.0035 floors at the step $10^{-6}$ and 0.025 at $10^{-5}$; the largest weight off the isorotation span $3.8 \times 10^{-8}$, nearly all of it on the translations (largest $o_t$ $3.8 \times 10^{-8}$).
+
+**The sums (15)**, per run, against the trace of $K^{-1} M$ (HE-RH-72 a print: no negative vector there):
+
+| Unit, Run | $\sigma$ At $10^{-6}$ (fm⁻²) | At $10^{-5}$ | Trace | Distance At $10^{-6}$; $10^{-5}$ (floors) | (15) Met |
+| --- | --- | --- | --- | --- | --- |
+| 96, A | $-4.6444 \times 10^{-7}$ | $-4.6194 \times 10^{-7}$ | $-4.6439 \times 10^{-7}$ | −0.0015; 0.071 | yes |
+| 96, B | $-4.6442 \times 10^{-7}$ | $-4.6195 \times 10^{-7}$ | $-4.6439 \times 10^{-7}$ | $-9.2 \times 10^{-4}$; 0.07 | yes |
+| 144, A | $-6.3981 \times 10^{-6}$ | $-6.3957 \times 10^{-6}$ | $-6.3981 \times 10^{-6}$ | $-3.3 \times 10^{-4}$; 0.063 | yes |
+| 144, B | $-6.3981 \times 10^{-6}$ | $-6.3957 \times 10^{-6}$ | $-6.3981 \times 10^{-6}$ | $1.6 \times 10^{-5}$; 0.062 | yes |
+| 72, A | $3.3964 \times 10^{-8}$ | $3.6128 \times 10^{-8}$ | $3.3936 \times 10^{-8}$ | $3.1 \times 10^{-4}$; 0.025 | yes |
+| 72, B | $3.3916 \times 10^{-8}$ | $3.6212 \times 10^{-8}$ | $3.3936 \times 10^{-8}$ | $-2.2 \times 10^{-4}$; 0.026 | yes |
+
+**The two prints of amendment 2 § II** (they enter no test). The largest element $\lvert u_i^{\mathsf T} H u_j \rvert$ of the 6 × 6 matrix of the six vectors of the six-count between an isorotation vector and another of the six, from the products of the reload check, in floors:
+
+| Unit | Run A | Run B |
+| --- | --- | --- |
+| HE-RH-96 | 0.0089 | 0.015 |
+| HE-RH-144 | 0.0069 | 0.0083 |
+| HE-RH-72 | 0.0071 | 0.018 |
+
+The bound (12) applied to the weight $o_r$ of each negative vector, its residual of record over the gap to the nearest TRANSLATION-LIKE pair of its run:
+
+| Unit, Run, Pair | Residual (fm⁻²) | Gap To A Translation Pair (fm⁻²) | Bound (12) On $o_r$ | Under 0.95 |
+| --- | --- | --- | --- | --- |
+| 96, A1 | $1.2 \times 10^{-5}$ | $5.62 \times 10^{-5}$ | 0.954 | no |
+| 96, A2 | $1.1 \times 10^{-5}$ | $5.62 \times 10^{-5}$ | 0.961 | no |
+| 96, A3 | $1.3 \times 10^{-5}$ | $5.62 \times 10^{-5}$ | 0.947 | yes |
+| 96, B1 | $1.4 \times 10^{-5}$ | $5.62 \times 10^{-5}$ | 0.938 | yes |
+| 96, B2 | $5.7 \times 10^{-6}$ | $5.62 \times 10^{-5}$ | 0.99 | no |
+| 96, B3 | $2.4 \times 10^{-5}$ | $5.62 \times 10^{-5}$ | 0.81 | yes |
+| 144, A1 | $2.5 \times 10^{-5}$ | $6.22 \times 10^{-5}$ | 0.844 | yes |
+| 144, A2 | $3 \times 10^{-5}$ | $6.22 \times 10^{-5}$ | 0.765 | yes |
+| 144, A3 | $2.8 \times 10^{-5}$ | $6.22 \times 10^{-5}$ | 0.8 | yes |
+| 144, B1 | $2.4 \times 10^{-5}$ | $6.22 \times 10^{-5}$ | 0.857 | yes |
+| 144, B2 | $6.7 \times 10^{-6}$ | $6.22 \times 10^{-5}$ | 0.988 | no |
+| 144, B3 | $9 \times 10^{-6}$ | $6.22 \times 10^{-5}$ | 0.979 | no |
+
+7 of the 12 read under 0.95, between 0.765 and 0.947: the residuals of the solver leave the split between the isorotations and the translations open to that angle, and condition (i), which reads the measured weight, does not use this bound (§ 14.1).
+
+### 14.6 The sizes, the steps, the labels and the word
+
+Every negative vector of the record has a weight on the isorotations of 0.95 or more, so no value enters a size under amendment 2:
+
+| Step | $a_c$ | $a_f$ | $\rho_{cf}$ | Margin $m_{cf}$ (fm⁻²) | Word Under Amendment 2 | Under Amendment 1 (§ 7) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 72 to 96 | 0 | 0 | 0.7474 | $8.137 \times 10^{-5}$ | DOWN | FLAT |
+| 96 to 144 | 0 | 0 | 0.6643 | $8.356 \times 10^{-5}$ | DOWN | FLAT |
+
+| Unit | Label Under Amendment 2 | Reasons Printed By The Rule | Gate | Label Of 2026-12-08 |
+| --- | --- | --- | --- | --- |
+| HE-RH-96 | 5i, NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM | every negative vector PASSED AS AN ISOROTATION; (15) met in both runs at both steps | PASSES | 5a |
+| HE-RH-144 | 5i, NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM | every negative vector PASSED AS AN ISOROTATION; (15) met in both runs at both steps | PASSES | 5a |
+| HE-RH-72 | 7, NO NEGATIVE MODE BEYOND THE SIX, CONVERGED | both runs converged and agreeing, the six-count met, no value below $-10 \varphi$ | PASSES | 7 |
+
+**The task word** (the plan's § 6, amendment 2 § III): RH-96 and RH-144 are HEDGEHOG ENDS whose gates read PASSES, states P and P: **STABLE ON TWO GRIDS**, with the gap frozen (limit 1 of the plan's § 1), in one box of half-width 5 fm with its faces held at the vacuum, on OpenWave's cube-corner stencil. It rests on the pair words of 2026-12-08, SAME HEDGEHOG at 96 and SAME HEDGEHOG at 144 (§ 5), so no line over the table fires, and on ends that SETTLED above the bar of CONVERGED (§ 9).
+
+### 14.7 The registered expectations
+
+| # | Expectation | Read | Numbers |
+| --- | --- | --- | --- |
+| XE5 | the stability word STABLE ON TWO GRIDS, 70 percent (the plan's § 9; its parts: no negative OTHER 85, both Hessians converged within the cap 60) | contradicted under the rules of 2026-12-08, and it keeps that read; the second reading, printed and not scored: STABLE ON TWO GRIDS | labels 5a, 5a then; 5i, 5i now |
+| XE7 | the reload check passes on the three units, H7 is met at its first try, HE-RH-96 and HE-RH-144 read 5i and HE-RH-72 reads 7, and the task word under amendment 2 is STABLE ON TWO GRIDS (85 percent) | as registered (a print, not a score) | reload yes; H7 at try 1 yes; labels 5i, 5i, 7; word STABLE ON TWO GRIDS |
+
+XE7 was registered with every number of the run known (amendment 2 part VII); its read is a print.
+
+### 14.8 What the read does not show
+
+The limits of amendment 2 part VI, with what the read adds:
+
+| # | Limit | What The Read Adds |
+| --- | --- | --- |
+| 1 | the equality of a value and its term is an identity of the symmetry at any field, not a stability test | the twelve distances, at most 0.025 floors |
+| 2 | the stability reading rests on the classes, the six-count, the projected quotients and the OTHER values; a mode absent from both starts can be missed | the projected quotients of record, 2.3479 to 30.643 fm⁻² |
+| 3 | the split inside the six is not fixed by the residuals; the rule rests on the span of the six stored vectors | the bound (12) on $o_r$: 7 of 12 under 0.95; the 6 × 6 elements between an isorotation vector and another of the six at most 0.018 floors |
+| 4 | the Hessian is that of SETTLED ends; the other soft values carry terms of the gradient that no rule estimates | the translation terms of (11) of record at most $1.1 \times 10^{-7}$ fm⁻² |
+| 5 | written with the numbers known; the readings of amendment 2 § I are OpenWave's | the measured weight of (i) decides the word (§ 14.1) |
+| 6 | a mixture inside the six would still enter a size | no negative vector of the record is of that kind |
+| 7 | an off-span part of weight below about $6 \times 10^{-4}$ moves a quotient by less than the floor | the largest weight off the span $3.8 \times 10^{-8}$ |
+| 8 | the comparison per vector tells the generators apart only where the term is anisotropic | the spread of the eigenvalues of $K^{-1} M$: 0.057 at 96, 0.0042 at 144 |
+| 9 | the gap frozen, one box of half-width 5 fm with its faces held, one stencil, nothing scored; the RD Hessians did not run | none |
+| 10 | no deeper descent: the isorotation values were not brought inside the floor | none |
+| 11 | the failing inputs of (b1) and (b3) of H7 are identities that cannot fail to pass | § 14.3 |
+| 12 | H7 does not run the read's own selection of the pairs for (15) | covered by the script's self-test only |
+| 13 | the failing input of the reload check stops at its first comparison, the energy, with no product spent | the comparisons of H3, of the quotients, of the weights and of the terms were shown able to fail in the script's self-test on a toy unit only; on the record they held bit for bit or within $3.1 \times 10^{-10}$ |
+| 14 | on these ends condition (ii) has little reach | the values lie 4.3 to 4.6 floors from zero at 96 and about 55 at 144; the spread of $K^{-1} M$ moves a term by at most $9.0 \times 10^{-9}$ fm⁻², 0.26 floors at 96 and 0.24 at 144, so (ii) cannot tell a vector's own generator from another of the span there |
+| 15 | the gradient left at an end grows with the grid | the gradient norms 3.86 × 10⁻⁵, 1.83 × 10⁻⁴ and 3.31 × 10⁻⁴ at 72, 96 and 144 nodes (§ 14.5): the word stands on the two ends farthest from rest |
+| 16 | the built records of part (c) of H7 carry the negative flag (reading R5) | H7 does not run how the read decides which vectors are negative; that rests on reading R1 and on deviation DV1 |
+
+### 14.9 Deviations and readings
+
+| # | Item | What Was Done |
+| --- | --- | --- |
+| DV1 | the reload check of amendment 2 § IV (four comparisons) | a fifth: the negative vectors given by the read's own fresh quotients must equal the record's; otherwise NOT REPRODUCED (they were equal on the three units) |
+| DV2 | 54 products per unit | the step $10^{-5}$ is taken for every ISOROTATION-LIKE pair of the lowest 10 and for any pair below $-10 \varphi$ or listed by the record; on the record the three isorotation pairs per run, 54 per unit |
+| R1 | a negative vector | the record's (amendment 1 § II, the flag of the unit's end record); the label function takes the flag, as the function of record did |
+| R2 | the fresh quotient of (ii) | the read's: at $10^{-6}$ from the reload products, at $10^{-5}$ new; the value of a negative vector (the size) stays the record's |
+| R4 | the six-count of (iii) | the run's part of `plan5_conditions`, per run; test 5's conditions as the plan wrote them stay `plan5_conditions` on both runs |
+| R5 | part (c), value $-2 \times 10^{-6}$ with $\varphi = 10^{-6}$ | above $-10 \varphi$; the built records carry the negative flag as the table states |
+| R11 | H7 met | every threshold and every failing input failing (changed after the code audit, point A) |
+| R13 | the failing inputs of (b1), (b2), (b3) | the check made per reference generator; the weight alone; the quotients from (13) and (14) without products |
+| R14 | (b3), each case reads not passed | the orthonormal basis of the span read as one run: (ii) on each of the three and (15) on their sum, at both steps |
+| R16 | part (c) case 10, a zero size at 72 | its steps are computed from the sizes, with a zero size chosen at 144; the other cases take the steps of the table |
+| R17 | part (b2) | not passed when (i) or (ii) fails; (iii) is a property of a run and is not applied to a built vector |
+| R18 | H6 and H7 in the label and the size | met only when the unit's record and the control's result both say met; an absent result is not met (point C) |
+| R19 | CLEAN TRANSLATION | recomputed with (12) from the read's $o_t$ and the record's residuals and values; the rule unchanged |
+| A | the code audit: H7 met | thresholds and every failing input failing |
+| B | the code audit: absolute paths | removed from every string of the tracked summary; the full text stays in the local unit files |
+| C | the code audit: an absent control result | counts as not met; every caller passes the results |
+| D | the code audit: the reload failing input | the read refuses to start without it, and reads no unit unless it read NOT REPRODUCED |
+| E | the code audit: (b1), (b3) | kept as coded, with a note per input in the result of H7 (§ 14.3) |
+
+The code was audited in a fresh context before H7 ran: no blocker, no major point; points A to E were changed or noted before the first try, and the self-test was green after them. The table lists the readings that bear on a label, a threshold of H7 or a case; the other readings of the 24 (the units of a distance, the order inside the reload check, what a unit not read prints, the power and memory guards, the prints) touch no number of this record, and the full text of each is in the read folder's progress record (local).
+
+### 14.10 Cost
+
+| Unit | Products | Node-Evaluations | Budget Of Amendment 2 § IV |
+| --- | --- | --- | --- |
+| HE-RH-96 | 54 | $9.73 \times 10^{7}$ | 54 products |
+| HE-RH-144 | 54 | $3.28 \times 10^{8}$ | 54 products |
+| HE-RH-72 | 54 | $4.11 \times 10^{7}$ | 54 products |
+| the three units | 162 | $4.67 \times 10^{8}$ | 162 products, about $4.7 \times 10^{8}$ |
+| H7 | 180 | $1.03 \times 10^{7}$ | of the order of $10^{7}$ |
+| the reload failing input | 0 | $8.85 \times 10^{5}$ | |
+
+The wall cap and the memory ceiling of amendment 2 § IV were not reached; no unit was cut, stopped or read twice.
+
+### 14.11 Files
+
+| File | Holds | Command (from the scripts folder) |
+| --- | --- | --- |
+| [`m5_69_amend2.py`](../scripts/m5_69_amend2.py) | (13) to (15), the rule, the size, the labels, the word, H7, the reload check, the read | `python3 -I m5_69_amend2.py --selftest` |
+| [`m5_69_amend2_read.json`](../data/m5_69_amend2_read.json) | every number of amendment 2 § IV, the words of both readings, H7's result, XE7 | written by `--read` and `--words` |
+| the read folder `../checkpoints/m5_69/amend2/read` (local) | H7's tries, the reload failing input, one file per unit, the words, the log | `--control H7 --out <folder>/controls/H7`; `--read --failing-input --out <folder>`; `--read --out <folder>`; `--words --out <folder>` |
+
+### 14.12 Checks of the read
+
+**Before the read.** The script was audited against amendment 2 in a fresh context, by a reader that had not written it, before H7 ran and before any stored end or block was opened: no blocker and no major point; (13), (14) and (15) were derived and evaluated again on a field of the reader's own, the eighteen cases of part (c) were walked by hand, and seven minor points were raised, of which five changed the script (points A to E of § 14.9) and two are the limits of H7 stated in § 14.3.
+
+**Numbers check** (recomputation with its own code for (13), (14), (15), the conditions, the sizes and the labels, written from the amendment's text; the lattice operator and the weights imported from the script of record). From the stored ends and blocks of the three units: the energies, $K$ and $M$ with their off-diagonal terms, the eigenvalues and the trace of $K^{-1} M$, the diagonal ratios, the weights, coefficients and terms of all 20 pairs per unit, the fresh quotients of the twelve negative vectors at both steps, the sums, the 6 × 6 matrices, the conditions, the sizes, the steps, the labels and the task word. No mismatch; the largest difference of a quotient or a term from the read's was $3 \times 10^{-13}$ floors. The failing input of the reload check was run again ($1.47 \times 10^{-8}$). The file times put H7 before the failing input and the failing input before the units, in the order 96, 144, 72, all after the go, and no file of the record of 2026-12-08 is dated after that day. A second pass compared every number of this section, of the task document's section, of the roadmap row and of the change-log entry with its source, cell by cell: no mismatch; one header of § 14.5 did not name its convention (folded).
+
+**Adversarial audit** (judgment, a neutral brief), on this section as first written. No blocker: every label, the step words and the task word follow from the stored data under amendment 2, the conditions are the amendment's, the order of its part IV was kept, and the record of 2026-12-08 is unchanged. One major point, folded: the short texts (the roadmap row, the status sentence of the task document, the paragraph at the top of this record, the change-log entry) carried the word without what decides it and without the box and the stencil, and the row drew the word from the identity. Minor points, folded: the roadmap and the status line did not say that the row had moved back from DONE; § 14.8 lacked four limits (items 13 to 16); § 14.9 listed a selection of the readings without saying so; one reason of § 14.6 was not typeset. The folds were made by hand and were not audited again.
+
+**What no check covered.** H7 was not run again by either check (its result file was compared with amendment 2 part V); the 28 products of H3 were not recomputed independently; the code audit's five changes were exercised by the self-test and by H7, not read again; the author's quotations were checked when amendment 2 was audited, not again.
