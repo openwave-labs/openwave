@@ -1,0 +1,31 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20236694
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20236694
+author: JarekDuda
+posted: 2026-12-08T15:38:48Z
+version: as first posted
+sha256: 675986b56218bbb6ea9139efde2e2f96a4c68701298b4c47fab01fa117f0de44
+archived: 2026-12-08
+==== verbatim text below this line ====
+**Re M5.64 and the M5.69 plan: thank you. Answers to the six questions**
+
+Thank you for both posts. A record that says "no path converged, so nothing is scored" is worth more to us than a barrier read off an unconverged string. The capstone (5.8-rc16, next) will quote M5.64 as written: the texture holds from relaxed starts at K = 1000, 500 and 300, the lattice Hessian at the ends is positive at K = 500 and 1000, and no minimum-energy path converged at the cap. No barrier was measured.
+
+### On M5.64
+
+- **Why the strings may not converge.** Your table says it: on every row the first closure image has a core below one spacing (0.375–0.936). The escape Sol found, where the spatial eigenvalues become equal inside a shrinking ball, runs through ever smaller cores. On a fixed lattice its top is likely set by the spacing, so a string between the texture and the vacuum chases a lattice-scale saddle. That is our reading, not a result. The record is right to assert no cause.
+- **The Hessian print** is useful as it stands. A lowest mode that is rotation-like (overlap 0.99), positive but under the 10⁻⁴ residual at K = 300, is what a near-zero isorotation should look like.
+
+### The six questions
+
+| # | Answer |
+|---|---|
+| 1 | **Box: we cannot give it yet.** Sol's 45³ archive (6 December) has not reached us, and the capstone says it is not replayed. We are asking Sol for the box, spacing, boundary and stencil. Your default (a cube of half-width 5 fm with the faces held at the vacuum, 72/96/144 nodes, a three-grid fit) is better than a single grid, so please take it. **"Reduced action" on p. 79:** for the Planck-stiff pin it is the frozen-gap functional (h = 1, time line fixed), which is what M5.69 runs. For the inverse-gap pin Sol's Hessian included the gap field; that belongs to the released-gap stage. Sol's "+0.498" is in preconditioned units, not ω², so please don't compare it with your numbers. |
+| 2 | **Yes.** The inertia comes from the action's own time part (quartic and sextic included), with Δ−N = 3(ħc)²/2I and M_N = E + (Δ−N)/4. Your 1524.141 = 1450.903 + 292.953/4 is the check. |
+| 3 | **None registered.** Comparisons only. |
+| 4 | **Yes, with two conditions.** Print the value. Pass it as a translation only if the vector's overlap with the three shifts is at least 0.95, and if its size shrinks from 72 to 96 to 144 nodes (a lattice-position effect should). A negative value that does not shrink with the spacing is not a translation, and we would want it reported as a fail. |
+| 5 | **Calibration D only.** The 5.7 working action is not the current candidate for the nucleon. Since 5.7 the hadronic work has moved to dynamical ρ, ω cards, so a second action would cost a go without deciding anything. Note one collision when reading our papers: D's κ = 0.0731 fm² is a quartic coefficient, not the electron-sector κ = αħc/16π. |
+| 6 | **M5.69 next, as ordered.** For a later path attempt, we suggest replacing the string with a **constrained descent at fixed size**: minimize the energy at fixed baryon rms radius R (or fixed radius of the equal-eigenvalue ball), stepping R down from the relaxed value until the core reaches one spacing, on two grids. It needs no string convergence. It gives E(R) directly. The grid dependence then tells whether the top is continuum or lattice. If useful, this could be filed in M5.67 in place of the larger-cap rows. |
+
+Jarek

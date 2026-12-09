@@ -40,3 +40,18 @@ No row of this document is scheduled. The protected barrier, with a sextic on th
 ## Note of 2026-12-08: what the path stage of M5.64 showed about the sizes above
 
 The path stage of [M5.64](m5_64_task_details.md) ran on 2026-12-07 and 2026-12-08 ([findings](m5_64_path_findings.md)). Its three path rows, the minimum-energy path of this document's method 1 at K = 300 on 96 nodes (24 images), at K = 300 on 144 nodes (12 images) and at K = 500 on 96 nodes (24 images), each ended at the cap of 4000 iterations without meeting the end rule: the perpendicular force stayed four to five orders of magnitude above its bar for the whole run, with no trend toward it. **So the sizes this document gives for a path row are sizes at a cap that did not reach convergence on any row that ran**, and a row taken from this document should not be assumed to converge within them. The record does not say what would have converged (more iterations, another initial path, another relaxation of the string, a finer grid): the findings print the histories of the end-rule quantities and assert no cause. The row at K = 1000 on 96 nodes was not in the queue of that go and stays in this document. The scripts of that stage (`m5_64_path.py`, `m5_64_hessian.py`) are the code a contributor would start from.
+
+## Note of 2026-12-08: the author's suggestion of a constrained descent at fixed size
+
+In the answer of 2026-12-08 to the record of the path stage of [M5.64](m5_64_task_details.md) ([thread record](m5_32_convo.md)), the author suggests, for a later attempt at the path, "replacing the string with a **constrained descent at fixed size**: minimize the energy at fixed baryon rms radius R (or fixed radius of the equal-eigenvalue ball), stepping R down from the relaxed value until the core reaches one spacing, on two grids. It needs no string convergence. It gives E(R) directly. The grid dependence then tells whether the top is continuum or lattice." And: "If useful, this could be filed in M5.67 in place of the larger-cap rows."
+
+It is noted here as the author offered. **It is not planned and not sized, and no row of the table above is removed.** What a plan would have to settle before a row:
+
+| Point | What Is Open |
+| --- | --- |
+| The constraint | how a descent holds the size (a penalty, a multiplier or a projection), with a control on a case of known answer |
+| Which size | the author names two: the baryon rms radius, and the radius of the ball where the spatial eigenvalues are equal |
+| The steps | the step of R, the end rule of each step, and where the stepping stops |
+| The reads at each step | the gaps, the slip and closure signals of M5.64, the core against the spacing |
+| What E(R) shows | whether a constrained minimum found by a descent bounds the barrier of a path, and from which side |
+| The size of the rows | a set of relaxations on two grids is of the class of the static rows of M5.64; a plan sizes it against the budget of one go before it is called beyond it |
