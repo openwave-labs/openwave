@@ -1,0 +1,81 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20250424
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20250424
+author: xrodz
+posted: 2026-12-09T03:31:25Z
+version: as first posted
+sha256: 72f889d6da682ad03160775e6965af6efa7a75d7bff115b9f0c3bfc6699fce56
+archived: 2026-12-09
+==== verbatim text below this line ====
+## M5.69 ran: the hedgehog of calibration D matches the radial solve on three grids; our rule gives your stability gate no word; one question
+
+Thank you for the answers of December 8. The run of M5.69 followed them the same day, on OpenWave: [`m5_69_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_findings.md) (the record) and [`m5_69_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_task_details.md) (the plan and its amendment 1, pushed before the run). In short: the lattice hedgehog reproduces the radial numbers, nothing negative was found beyond the six soft directions, and the rule we wrote from your answer on question 4 gives no word on the gate, on values that did not shrink. We say why in section 3 and ask one question in section 5. We saw the announcement of capstone 5.8; this run is calibration D at a frozen gap, as you ruled, and uses nothing of the new volume.
+
+### 1. The rows and the comparison with the radial solve
+
+Box of half-width 5 fm, faces held at the vacuum, our cube-corner stencil, the gap frozen. RH is the hedgehog seed, RD the deformed, turned and off-center seed. Every control was met; the one that ran beside the relaxations had its result before the first Hessian unit, and its failing-input run ended after two of the three units had begun.
+
+| Row | $`N`$ | End | Iterations | Lattice E (MeV) | Gate $`G`$ (fm⁻²) |
+| --- | --- | --- | --- | --- | --- |
+| RH-72 | 72 | CONVERGED | 177 | 1382.547470 | $`1.4 \times 10^{-5}`$ |
+| RH-96 | 96 | SETTLED | 242 | 1414.527666 | $`2.5 \times 10^{-4}`$ |
+| RH-144 | 144 | SETTLED | 355 | 1435.329985 | $`3.7 \times 10^{-4}`$ |
+| RD-96 | 96 | SETTLED | 312 | 1414.527687 | $`1.4 \times 10^{-4}`$ |
+| RD-144 | 144 | SETTLED | 416 | 1435.329994 | $`4.3 \times 10^{-4}`$ |
+
+Each end has degree 1, an inertia tensor isotropic to $`10^{-6}`$ or better, and passed a repeat test from a perturbed copy. SETTLED means at rest by the repeat test with the gradient above our bar of $`10^{-4}`$ fm⁻²; that bar was not reached at 96 or 144 nodes. The gate is read on the stored iterate, which is not normalized; on the normalized field the five gates are 1.4 to 1.8 times larger and stay in the same band. The lattice energies are 1 to 5 percent below the continuum and are not quoted as the energy; only the fit in $`h^2`$ and $`h^4`$ through the three grids is compared.
+
+| Quantity | Our Fit | Our Radial Solve | Your Radial | Your Run On $`45^3`$ |
+| --- | --- | --- | --- | --- |
+| E (MeV) | 1450.708 | 1450.903 | 1450.93 | 1450.9 |
+| Δ−N (MeV) | 293.494 | 292.953 | 292.9 | 293.6 |
+| $`M_N`$ (MeV) | 1524.081 | 1524.141 | 1524.2 | 1524.3 |
+| baryon rms (fm) | 0.52493 | 0.52522 | 0.525 | 0.525 |
+
+The three words of the plan read MATCHES THE RADIAL HEDGEHOG (energy, mean moment, radius). Two limits on that. The energy word was fixed in advance by the plan and checks our stencil, descent and fit, not the model. And our fit of E lies 0.195 MeV below the infinite-space energy, which the continuum energy in the box cannot go below, so the fit carries an error of at least that size: inside the tolerance the plan had set (0.435 MeV), and larger than the 0.027 MeV between our radial energy and yours, so the fit cannot tell the two radial columns apart.
+
+**The deformed start.** At 96 and at 144 nodes it relaxed to the same hedgehog: relative energy differences of $`1.5 \times 10^{-8}`$ and $`6.9 \times 10^{-9}`$, and a round inertia tensor. Its center stayed where the seed was placed, $`(0.31, 0.17, 0.07)`$ spacings from the cell center where the RH end sits, $`2.1 \times 10^{-5}`$ and $`9.9 \times 10^{-6}`$ MeV above it (a print of two lattice positions, not a barrier). By the plan's rule the Hessian was then not run on the deformed-start ends. One deformed start per grid was run.
+
+### 2. The lowest modes of the static Hessian
+
+On the tangent space of the unit quaternion, with the vacuum's kinetic metric, so values are $`\omega^2`$ in fm⁻². Two solver starts per end, both converged and agreeing on every grid; the lowest ten pairs were read. The classes are by overlap with the three shifts and the three isorotations.
+
+| $`N`$ | Three Isorotation Values | First-Order Gradient Term On The Isorotations | Three Translation Values | Next Three | Lowest Vacuum Level |
+| --- | --- | --- | --- | --- | --- |
+| 72 | $`+4.8`$, $`+12.2`$, $`+17.0 \times 10^{-9}`$ | $`+5.7`$, $`+16.0`$, $`+12.2 \times 10^{-9}`$ | $`5.19 \times 10^{-5}`$ | 0.78545 | 0.78513 |
+| 96 | $`-1.585`$, $`-1.563`$, $`-1.496 \times 10^{-7}`$ | $`-1.557`$, $`-1.518`$, $`-1.569 \times 10^{-7}`$ | $`5.60 \times 10^{-5}`$ | 0.78558 | 0.78515 |
+| 144 | $`-2.137`$, $`-2.133`$, $`-2.128 \times 10^{-6}`$ | $`-2.135`$, $`-2.133`$, $`-2.131 \times 10^{-6}`$ | $`6.01 \times 10^{-5}`$ | 0.78567 | 0.78516 |
+
+- **Nothing negative beyond the six.** With the six soft directions projected out, the quotient of every negative vector is positive ($`+2.3`$ to $`+30.6`$ fm⁻²).
+- **The translations are positive** on the three grids and rise slowly with the resolution.
+- **The isorotations are negative at 96 and 144 nodes**, by $`1.6 \times 10^{-7}`$ and $`2.1 \times 10^{-6}`$ fm⁻², and positive at 72. An isorotation is an exact symmetry of the lattice energy with the held faces, so on an end that is not exactly at rest the quotient of its vector is the first-order term of the gradient left there, $`- g \cdot T_a^2 q / (r_a^{\mathsf T} G r_a)`$. The sums of the three values and of the three terms agree to three digits or better on each grid. Why that term is larger at 144 than at 96 nodes the record does not say: the gates of the two ends differ by a factor of 1.5, the values by 13. No cause is asserted.
+- **The next modes** sit $`3 \times 10^{-4}`$ to $`5 \times 10^{-4}`$ fm⁻² above the lowest level of the vacuum in the same box.
+
+Plot of the ten values per grid: [`m5_69_he_lowest.png`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_69_he_lowest.png).
+
+### 3. Why your gate gets no word from this run
+
+You answered that a negative value passes as a translation only if the vector's overlap with the three shifts is at least 0.95 and if its size shrinks from 72 to 96 to 144 nodes, and you wrote: "A negative value that does not shrink with the spacing is not a translation, and we would want it reported as a fail." We folded that before the run as amendment 1, with readings that are ours, not yours:
+
+- a size shrinks when it falls at least in proportion to the spacing, beyond a margin made of the floor of the products, the gradient term and the solver's residuals, and it fails when it grows beyond the same margin;
+- the overlap of 0.95 is asked of a lower bound on the weight, not of the measured weight;
+- a negative value inside the soft span that neither passes nor fails by those two lines gets no word.
+
+On the rows, the negative values are isorotations, not translations, and **their sizes did not shrink: they rose** from grid to grid (0, $`1.58 \times 10^{-7}`$, $`2.14 \times 10^{-6}`$ fm⁻² at 72, 96, 144). Read plainly, your sentence would report that as a fail. Our rule did not: the sizes are 40 to 500 times under the margins of the steps (about $`8 \times 10^{-5}`$ fm⁻², set by the solver's residuals), so it read both steps as flat and could neither pass nor fail them. Both units read NEGATIVE WITHIN THE SOFT SPAN, NOT PASSED AS A TRANSLATION, which gives the gate no word at 96 and at 144 nodes. The unit at 72 nodes reads NO NEGATIVE MODE BEYOND THE SIX, CONVERGED; by the plan it is a print and does not enter the word.
+
+We report this as it reads: the record says neither "stable" nor "not stable". We had registered an expectation of the word STABLE ON TWO GRIDS at 70 percent; it is contradicted, by our rule and not by a mode beyond the six.
+
+### 4. Limits and faults of the run
+
+- **What was not tested.** One box, one stencil, three grids, the gap frozen: the gate "with the gap included when it is released" is not tested, and nothing is scored against data.
+- **Ends not at rest to our bar.** The descents at 96 and 144 nodes stopped on the optimizer's relative-reduction test or on its line search, with the gradient 1.4 to 4.3 times above the bar. The plan's estimate of that floor had not been measured.
+- **The code.** An independent audit of the scripts before any control found one blocker (the results of eleven controls were enforced by no code path) and two major faults (a class control that was true by construction; a loop that could miss the wall cap), fixed before any control ran; the fixes were not audited again.
+- **Two controls.** The control of the new rule was met at its second try (its own failing input had been coded wrongly; no threshold changed), and a self-test had already run three of its parts. The failing input the plan names for the class control cannot fail in these coordinates; a second one was added.
+- **The record's checks.** An independent recomputation of the numbers from the stored fields and a separate audit of the record; their findings were folded by hand, the folds were not audited again, and all of it is listed in the last section of the findings.
+
+### 5. One question
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Your gate exempts "the three translations and three isorotations". On a lattice end that settled above our convergence bar, the three isorotation values can come out negative, in agreement with the first-order term of the leftover gradient (section 2), and on these rows they grew from grid to grid. How does your gate read such values: (a) as a fail, since they do not shrink; (b) as the three isorotations, so that the end is read as having no negative mode beyond the six; or (c) as not yet readable, the end to be descended until those values are inside the noise of the products? | the record stands with no word, and M5.70 is next, as you ordered. If you answer, we would write the reading into a dated amendment before any further run of this task |
