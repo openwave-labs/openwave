@@ -44,7 +44,7 @@ Pre-registration, for review. It governs nothing until the maintainer's go. **Se
 | Development (2026-11-22, extended 2026-12-04) | as in M8.20, the rigid families only, at unregistered points; no point M8.20.1 registers is read in development, at any cutoff, and none read in development is registered afterwards; C3 at `ε = 2`, `N = 16` excepted for questions 1 and 2 alone, as your answer excepts it | § The split, and the development record |
 | The drift (2026-11-30) | control 9's allowance and its conditions, as admitted | M8.20's § THE CONTROLS and § Known outcomes; test 4 |
 
-- **Word budget.** About 7,300 words, inside § 12.2's cap of about 8,000.
+- **Word budget.** About 7,700 words, inside § 12.2's cap of about 8,000.
 - **ID.** The ruling fixes M8.20.1. The BACKLOG row of the pull request that files it allocates it (`ROADMAP_STANDARDS.md` § 6).
 - **Inherited.** Every rule of M8.20's terms that this document does not change governs here. M8.20's governing text is its terms as merged at `53c3a48a`, [`m8_20_task_details.md`](https://github.com/openwave-labs/openwave/blob/53c3a48a775a00e4da7ce7a072686cd78bd070aa/openwave/xperiments/m8_mit/research/tasks/m8_20_task_details.md), SHA-256 `ea42bab2dedcb522bafc8b1f9cad90ac9d76acb75c4b769e149406c09b825114`, the file whole. Where that text names this task, its ID, folder, page, `DEVLOG.md`, pins, seeds, freeze, go or record, they are M8.20.1's; M8.20's own development entries, record and outcomes stay M8.20's, and are named in § Known outcomes. Inherited unchanged:
   - THE INSTRUMENT AND THE ARM: the instrument at its pin, the arm at MIT `d14d06be` with its equation, stepper, step and FFT cubic, and Verlet's cross-check;
@@ -65,7 +65,7 @@ Pre-registration, for review. It governs nothing until the maintainer's go. **Se
   2. **test 2's checks of the line** (§ THE TESTS BEFORE THE FREEZE: WHAT CHANGES);
   3. **#771's rule,** written in (§ MUTATION ARMS: WHAT IS ADDED);
   4. **the record,** which keeps every fitted eigenvalue at every step with its admission (§ DEFINITION OF DONE: WHAT IS ADDED);
-  5. **the known outcomes:** M8.20's record and the diagnostic, none of it new evidence, with the choices made knowing them (§ Known outcomes);
+  5. **the known outcomes:** M8.20's record, the diagnostic and the development readings since the filing, none of it new evidence, with the choices made knowing them (§ Known outcomes);
   6. **its own identity, terms, review, freeze, seeds and go,** under its own manifest pin, its directions at C3 drawn afresh, as the arm's last (§ THE VERDICT, STOPPING AND OUTCOMES: WHAT CHANGES; § FROZEN VALUES: WHAT IS NEW; § THE FREEZE, THE GUARD AND THE RUN: WHAT CHANGES).
 
   As the return's point 2 and the ruling's § 2 ask, the stated limits gain what the qualification claims, and does not claim, under the line (§ STATED LIMITS: WHAT IS ADDED). The new code is M8.20's as frozen, with these changes, in a folder of its own (§ THE INSTRUMENT AND THE ARM: WHAT CHANGES).
@@ -197,12 +197,19 @@ The ruling's "The prototype" condition, in the form admitted: as in M8.20, with 
 
 **Read with the terms** (the ruling, § 3): the drift's size, near 7.3 × 10⁻⁶ (INFERRED), and M8.20's line admitting 2 of the 8 drift reads, each with its source above; and test 2's other registered results and the replacement checks (§ THE TESTS BEFORE THE FREEZE: WHAT CHANGES).
 
+**The development readings since the filing** on #780 are known outcomes too, as the answer of 2026-11-22 asks and the [answer of 2026-12-09](https://github.com/openwave-labs/openwave/pull/780#issuecomment-7563451455) applies it, each run logged in M8.20.1's [`DEVLOG.md`](https://github.com/dmobius3/mode-identity-theory/blob/798afe8dc742ff4af2c11710b6f8888728b95002/files/tools/files/openwave/files/m8-20-1/DEVLOG.md), entries 26 and 27, at MIT `798afe8d`. Two runs read the rigid families, both from M8.20's development seed 7301818 and at development points (entry 26):
+- **The plumbing smoke,** over 5 time units: `R3` at `‖φ‖²` = 0.5 and `N = 16`, with the broken pair's arm, and `R1` at 2 and `N = 24`. It scored nothing complete: `R3`'s score found no eligible ratio, and `R1`'s had no `N = 16` score to depend on; the arm was red. Its lines are those of M8.20's first smoke, in its `DEVLOG.md` entry 60, but the read times and Verlet's read at `R3`. There, at `h₀`, Verlet's cross-check fitted the stored imaginary group of size 2 with an eigenvalue 0.00187 off the imaginary axis, 0.32 `b_g`, and the other group 0.36 `b_g` off its axis, 0.15 and 0.21 on the floor's refit. The class line admitted the read, which M8.20's line, at a tenth of `b_g`, refused in M8.20's three smokes on that seed: the admission failing in `R3` that M8.20's § Known outcomes records.
+- **The plumbing pass,** with member stand-ins, every control passing: the rigid families' context at `‖φ‖²` = 0.5 and `N = 16`, control 9 in `R3` at `h₀/32` on the allowance alone and the kick at half its factor red; and the rigid reads in `R1` and `R3` at `‖φ‖²` = 0.5 and 2, at `N` = 16 and 24, over 30 time units, every score passing, the ratios 4.0001 to 4.0006, both arms red. Verlet's read at `R3` at 0.5 and `N = 16` was admitted there, as M8.20's line admitted it in M8.20's second pass on that seed.
+
+No other run logged since the filing evolved or read a rigid family. Test 1, run twice from M8.20's development seed 7300808 (entries 26 and 27), evolved development states alone with the cubic off, as `dry.py` lists them, its floors and ceilings byte for byte M8.20's both times; test 2 read synthetic linear systems carrying the stored records' spectra, 390 of 390 checks passing, the class line's among them; test 3 loaded the stored records; and the other tests ran on stand-ins, synthetic records and temporary trees.
+
 **The choices made knowing them, each with the readings it was chosen from:**
 - **The class line,** at `b_g`, fixed at 2026-12-04T15:51:21Z, before anything in M8.20.1's folder ran, knowing M8.20's record at C3, the triple 0.133 `b_g` off its axis at `h₀`, and test 2's, rounding splitting the triple up to 1.9 × 10⁻⁴ `b_g` and its refusals at 0.2 `b_g`. It classes as real the eigenvalue that failed. The synthetic diagnostic, the Jacobian and the reads came after it.
 - **Test 2's checks of the line,** at 0.5 and 2 `b_g` with an arm at a tenth of `b_g`, knowing the synthetic diagnostic's cases (its record, § 2): test 2's five pass under M8.20's line; under the candidate its C3 and C2a cases at 0.2 `b_g` are admitted; the three new cases fail under M8.20's line, pass under the candidate, and fail with the pairs check left out.
 - **#771's rule,** written in knowing M8.20's stop.
 - **The record's eigenvalues,** kept knowing that M8.20's record kept, at the refused read, the admission's message alone.
 - **The directions at C3,** drawn afresh from this task's own seed, knowing that the diagnostic's two seeds sample them and do not settle them.
+- **None, knowing the smoke and the pass** (entry 26): after them the code changed only where control 6 writes its fits, with that change's tests, and in the list of development seeds, neither touching Verlet's read or the class line.
 
 ### Ownership and run format
 
@@ -219,6 +226,7 @@ M8.20's, with these:
 | #767's approval and #771's review | readings 3 to 5 and the policy; M8.20's verdict and the arm's rule |
 | M8.20's [`RECORD.md`](https://github.com/dmobius3/mode-identity-theory/blob/9ad1ccc1764134c504c53d9b8ace7a43a1694af2/files/tools/files/openwave/files/m8-20/record/RECORD.md) at MIT `9ad1ccc1`; its [folder](https://github.com/dmobius3/mode-identity-theory/tree/5f7f45d7b9f0afd25927026ed3abcb702ab74a58/files/tools/files/openwave/files/m8-20) at MIT `5f7f45d7`, its code as frozen under the manifest pin `e110ac2c…`; and its [`DEVLOG.md`](https://github.com/dmobius3/mode-identity-theory/blob/3348af02bd2994b1ec55a841b0bd902a85d74522/files/tools/files/openwave/files/m8-20/DEVLOG.md) at MIT `3348af02` | M8.20's outcomes; the new code's base; test 2's registered results |
 | M8.20.1's [folder](https://github.com/dmobius3/mode-identity-theory/tree/b9b4c37537c7e995e6669e3b29089728b949089a/files/tools/files/openwave/files/m8-20-1) at MIT `b9b4c375`: its `DEVLOG.md`, entries 1 to 24, the synthetic diagnostic's record, and the Jacobian's and the reads' code and outputs | the diagnostic's outcomes; the class line's time |
+| M8.20.1's `DEVLOG.md`, entries 26 and 27, at MIT `798afe8d`, with its runs' outputs in [`run/dev/runs/`](https://github.com/dmobius3/mode-identity-theory/tree/798afe8dc742ff4af2c11710b6f8888728b95002/files/tools/files/openwave/files/m8-20-1/run/dev/runs) | the development readings since the filing |
 
 ## THE INSTRUMENT AND THE ARM: WHAT CHANGES
 
