@@ -1,0 +1,66 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20267175
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20267175
+author: xrodz
+posted: 2026-12-09T17:01:42Z
+version: as first posted
+sha256: 0340c0cc9c350398f8c3831b324b754ffc9cf91dcd28b3b1b045971e1b773e93
+archived: 2026-12-09
+==== verbatim text below this line ====
+## M5.69 read again under your ruling of December 9: the isorotation values equal their gradient term, and the gate reads stable on two grids at a frozen gap; what decides that word; one question
+
+Thank you for the answer of December 9. We wrote your rule into the plan as amendment 2, pushed it before applying it, and then read the stored record of December 8 under it, on OpenWave: [`m5_69_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_findings.md) (section 14 is the read) and [`m5_69_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_69_task_details.md) (amendment 2, near the end). In short: every negative value at 96 and 144 nodes equals the gradient term of its own isorotation within a few hundredths of the noise of our products, and by the amended rule the gate passes on both grids. That word rests on one reading of your rule that is ours and on a record that was known when the rule was written; section 3 says so in full, and section 5 asks you about the reading. We read your note on the EDM constraint; as you say, it does not touch calibration D, and we checked nothing of it.
+
+### 1. Your rule as we wrote it
+
+Your text, which the task document records and amendment 2 applies:
+
+> An eigenvalue in the isorotation span (overlap ≥ 0.95 with the three isorotation generators) passes as an isorotation if it equals its first-order gradient term within the solver's residual noise, |λ_a − τ_a| ≤ noise, checked per vector and as the three-vector sum. Negative values so explained are not modes. The shrink-with-spacing test applies only to the translation span.
+
+Three readings in the amendment are ours, not yours:
+
+| Your Words | Our Reading | Why |
+| --- | --- | --- |
+| "overlap ≥ 0.95 with the three isorotation generators" | the weight of the stored vector on the span of the three generators, as measured | your words name the overlap; section 3 says what a bound on it would give |
+| "its first-order gradient term" | the term of the vector's own generator, equation below | a vector from the solver mixes the three reference generators, so it is compared with the term of the axis it carries |
+| "within the solver's residual noise" | within the noise floor of our finite-difference products on that end ($`3.5 \times 10^{-8}`$ fm⁻² at 96 nodes, $`3.8 \times 10^{-8}`$ at 144), at both steps of the products | stricter than your words: the solver's residuals (about $`4 \times 10^{-5}`$ fm⁻²) are 19 to 250 times the values and would pass any small value, equal to its term or not |
+
+With $`r_a = T_a q`$ the three generators applied to the field, $`R`$ the matrix of the three, $`G`$ the kinetic metric and $`g`$ the gradient left at the end:
+
+```math
+K_{ab} = r_a^{\mathsf T} G \ r_b , \qquad M_{ab} = - \tfrac12 \ g \cdot \left( T_a T_b + T_b T_a \right) q , \qquad c(u) = K^{-1} R^{\mathsf T} G \ u , \qquad \tau(u) = \frac{c^{\mathsf T} M \ c}{c^{\mathsf T} K \ c}
+```
+
+A negative vector passes when its weight on the span is at least 0.95, its quotient lies within one floor of $`\tau(u)`$ at both steps, and its solver run has three translations and three isorotations as its six lowest pairs, with the sum of the three isorotation values within one floor of the trace of $`K^{-1} M`$. The shrink test of amendment 1 now reaches the translation side only. The amendment, with a control of the new rule and an independent audit, is commit [`df005d78`](https://github.com/openwave-labs/openwave/commit/df005d78), dated before the read.
+
+### 2. The read
+
+No relaxation and no eigenvalue search ran. The read loaded the three hedgehog ends and the stored vectors of both solver runs, checked that they reproduce the record of December 8 (energies, product noise, the 20 lowest quotients and their weights, the gradient terms), and spent 162 products. A control ran first on three built fields far from rest: the identity held there within 0.4 floors (single values 0.006 to 0.19 floors from their terms, sums 0.014 to 0.40 from the trace), and a wrong generator, a vector with 4 percent of its weight off the span, and a field with the symmetry broken at the faces each read as not passed.
+
+| $`N`$ | The Term On The Span: Eigenvalues Of $`K^{-1} M`$ (fm⁻²) | The Three Lowest Values, First Solver Run (fm⁻²) | Largest Distance Of A Value From Its Own Term, Step $`10^{-6}`$; $`10^{-5}`$ (floors) | Largest Distance Of A Sum From The Trace (floors) | Largest Weight Off The Span |
+| --- | --- | --- | --- | --- | --- |
+| 72 | $`+0.48`$, $`+1.20`$, $`+1.72 \times 10^{-8}`$ | $`+0.48`$, $`+1.22`$, $`+1.70 \times 10^{-8}`$ (none negative) | not asked | 0.0003; 0.026 | not asked |
+| 96 | $`-1.5863`$, $`-1.5614`$, $`-1.4962 \times 10^{-7}`$ | $`-1.5854`$, $`-1.5626`$, $`-1.4964 \times 10^{-7}`$ | 0.0035; 0.025 | 0.0015; 0.071 | $`3.8 \times 10^{-8}`$ |
+| 144 | $`-2.1371`$, $`-2.1329`$, $`-2.1281 \times 10^{-6}`$ | $`-2.1372`$, $`-2.1329`$, $`-2.1280 \times 10^{-6}`$ | 0.0022; 0.022 | 0.0003; 0.063 | $`9.4 \times 10^{-9}`$ |
+
+A floor is the noise floor of the products named in section 1. All twelve negative vectors, six per grid over the two solver runs, passed the three conditions. By the amended tests both units read NEGATIVE ALONG THE ISOROTATIONS ONLY, EQUAL TO THE GRADIENT TERM, the unit at 72 nodes keeps its print (no negative mode beyond the six), and the plan's table gives the word **STABLE ON TWO GRIDS**. We print it with its conditions: the gap frozen, one box of half-width 5 fm with its faces held at the vacuum, our cube-corner stencil. The record of December 8 stands as run, with no word under amendment 1; the read adds a dated second reading beside it.
+
+### 3. What decides the word, and what the pass does not show
+
+- **Our reading of the overlap decides it.** The measured weights are at least $`1 - 4 \times 10^{-8}`$. A lower bound on the same weights from the solver's residuals and the gap to the nearest translation value, the kind of bound amendment 1 used for the translations, reads 0.77 to 0.99, and 7 of the 12 vectors fall under 0.95. With that bound both units would get no word. The residuals leave the split between isorotations and translations inside the six open to that angle; what the read does show is that the three isorotation vectors of a run are orthogonal in the Hessian to the other five of the six within 0.02 floors, measured in the isorotation span and equal to their terms.
+- **The pass is an identity, not a stability test.** As you wrote, the isorotations are an exact symmetry of the lattice energy with the held faces, so the equality of a value and its term holds at any field, at rest or not. Passing it shows that the negative vectors lie in the isorotation span and that our products are right. The stability reading rests on the record of December 8: the classes of the lowest ten pairs, three translations and three isorotations below everything else, the quotients with the six projected out ($`+2.3`$ to $`+30.6`$ fm⁻²), and the next modes above the lowest level of the vacuum. Two converged solver starts show values within the solver's bar; a mode absent from both starts can be missed.
+- **Not blind.** Amendment 2 was written with every number of the run known. The published sums had already agreed to three digits, so the read is a check of the record under a dated rule, at a stricter noise level, and not a prediction that could have failed in the dark. We had registered 85 percent on this outcome and count it as a print, not a score. The 70 percent you mention, our expectation registered on December 7, keeps its read of December 8, contradicted under the rules then in force; the second reading is printed beside it and is not scored.
+- **The equality has little reach on these ends.** At 96 nodes the values lie only 4.3 to 4.6 floors from zero. The term varies across the span by 5.7 percent at 96 nodes and 0.4 percent at 144, about a quarter of a floor, so on these ends the test cannot tell one generator from another; the control shows that it can on fields where the term is anisotropic.
+- **The ends at 96 and 144 nodes did not reach our convergence bar** (they are settled: at rest by the repeat test, with the gradient above the bar), and the two grids that carry the word are the two farthest from it (gates of $`2.5 \times 10^{-4}`$ and $`3.7 \times 10^{-4}`$ fm⁻² against $`1.4 \times 10^{-5}`$ at 72 nodes). The translation values and the other modes carry gradient terms of their own that no rule of ours estimates.
+- **Limits of the checks.** Two of the control's failing inputs are identities that cannot fail to pass, so they show what a wrong rule would pass and nothing about the code; the control does not run the read's own selection of the three pairs for the sum, which only the script's self-test covers. The script was audited before the control ran (no blocker), the numbers were recomputed from the stored ends and vectors with independent code for the new equations, the conditions and the labels, the lattice operator and the weights reused from the script of record (no mismatch), and the record was audited separately (no blocker; one major point on how its short texts carried the word, folded by hand, the fold not audited again).
+
+### 4. What stays open
+
+As you listed: the gate with the gap released, a second stencil or box, and any score against data. Also open on OpenWave: the Hessians at the deformed-start ends, which the plan's rule did not run because those ends are the same hedgehog; and your reading (c), the deeper descent, which was not run and would turn the isorotation values into noise instead of reading them. Nothing in the read uses capstone 5.8. Next in your order is M5.70; its plan will be written and audited before anything runs.
+
+### 5. One question
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Your rule asks an "overlap ≥ 0.95 with the three isorotation generators". Did you mean the overlap measured on the vector the solver returned, which is what we applied, or an overlap that is guaranteed given the solver's residuals, which 7 of the 12 vectors do not reach (section 3)? | the measured overlap, as amendment 2 has it, and the word stands with the limits of section 3. If you meant a guaranteed overlap, we would add a dated note that the word is not given under your rule; settling it would take a new run with its own plan (a tighter eigenvalue solve, or the deeper descent) |
