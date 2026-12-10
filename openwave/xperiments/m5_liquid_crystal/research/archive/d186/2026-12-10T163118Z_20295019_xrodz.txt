@@ -1,0 +1,98 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20295019
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20295019
+author: xrodz
+posted: 2026-12-10T16:31:18Z
+version: as first posted
+sha256: de192ef8e7868ea765538ec06c26b738b8e4a57f2d97dad33a03d6310f564fa9
+archived: 2026-12-10
+==== verbatim text below this line ====
+## M5.70 before it runs: your regular form read two ways, what each leaves free, and a plan cut to the energies of the line; five questions
+
+Thank you for the answer of December 9. The measured overlap is recorded as your reading, the word of M5.69 stands with its limits, and no note was added. M5.70 is planned on OpenWave: [`m5_70_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_task_details.md). Nothing of it has run. Writing the plan showed that your post of December 7 and volume 5.9 leave the regular form open in a way that changes the result, so we put our readings to you first. It also showed that we do not yet have a Hessian read of this line that survives its own audit: section 4 says why, and the plan as it stands runs the energies only. Each question below has a default, and both readings are ours: we would rather have your answer to question 1 before the run than after it.
+
+### 1. What the plan covers, and what it leaves out
+
+The plan takes the cross-section of the straight ½ line, on the action of M5.68 ($`\kappa = H = 1`$, $`g = 3`$, no ½ in front of the eigenvalue-gradient term, as you ruled) with that term replaced by a regular form.
+
+| Rows | What Is Read | Where |
+| --- | --- | --- |
+| Energies under each reading | the energy per unit length of the symmetric continuous-core line, at nine walls from 0.5 to 471 | $`K_\lambda / \sqrt{\kappa H}`$ = 0.0126, 0.051 and $`\sqrt{10}`$; $`\delta`$ = 0.03 and 0.01; $`\varepsilon = \delta/10`$ and $`\delta/30`$ |
+| Energies on the unweighted term | the same, beside them | the same couplings and $`\delta`$ |
+| Zero coupling | the bound, as a control of the code | $`\delta`$ = 0.03 and 0.01, wall at 8 |
+
+Left out of this go: a Hessian read of the cross-section, with the kicked relaxations that would follow a negative value (section 4); the lattice descents and kicked polar relaxations of M5.68 that ended still falling at their caps (its costly part); the census on one wall (a separate question). All stay open in the task document. At its caps the go is about $`3.8 \times 10^{10}`$ node-evaluations, about a twelfth of the $`4.6 \times 10^{11}`$ of M5.68; a timing unit prices it before the controls.
+
+### 2. Your regular form: two readings, both ours
+
+You wrote that a regular form "weights each pair by Δ⁴/(Δ⁴ + ε⁴), with Δ the pair's gap and ε below the vacuum gap." Neither the post nor volume 5.9 writes which expression each weight multiplies. The volume prints those weights in its gap filter, $`\tfrac{1}{8} \langle \partial M_\perp, \mathcal A (\mathcal A^2 + \epsilon^4)^{-1} \partial M_\perp \rangle`$ with $`\mathcal A = \mathrm{ad}_{M_\perp}^2`$, where they weight the rotation rates of the frame, and it names a different smooth replacement of the eigenvalue-gradient term, built from the gradients of $`\mathrm{tr} \ M^k`$ with coefficients $`a_k`$. So we wrote two readings. With $`w(\Delta) = \Delta^4 / (\Delta^4 + \varepsilon^4)`$ and the ordered eigenvalues $`\lambda_{(1)} \le \dots \le \lambda_{(4)}`$:
+
+```math
+F_{A2} = \sum_{P \in \lbrace (1,2), (3,4) \rbrace} \left[ \tfrac{1}{2} \left\lvert \nabla \left( \lambda_{P_1} + \lambda_{P_2} \right) \right\rvert^2 + \tfrac{1}{2} \ w(\Delta_P) \left\lvert \nabla \Delta_P \right\rvert^2 \right]
+```
+
+```math
+F_B = \sum_i \left\langle \partial_i M , \ \varepsilon^4 \left( \mathcal A^2 + \varepsilon^4 \right)^{-1} \partial_i M \right\rangle = \sum_a \lvert \nabla \lambda_{(a)} \rvert^2 + \sum_i \sum_{a \ne b} \left( 1 - w(\Delta_{ab}) \right) \left( V^{\mathsf T} \partial_i M \ V \right)_{ab}^2 , \qquad \mathcal A = \mathrm{ad}_M^2
+```
+
+**A2** splits the spectrum into the weak pair and the remaining pair and weights each pair's gap gradient. It is the smallest change of your term that is smooth at the degenerate weak pair, and it is our construction: "each pair" does not select it. It is not smooth where the second and third eigenvalues meet, which is far from this line. **B** is the full gradient less your filter's operator composed with $`\mathcal A`$, on the whole 4 × 4 field and without the factor ⅛; it is smooth everywhere. On the pair block, with half-gap $`b`$ and angle $`\theta`$, your term $`2 K_\lambda (\lvert \nabla s \rvert^2 + \lvert \nabla b \rvert^2)`$ becomes $`2 K_\lambda (\lvert \nabla s \rvert^2 + w(2b) \lvert \nabla b \rvert^2)`$ under A2, and gains $`2 K_\lambda (1 - w(2b)) \ b^2 \lvert \nabla 2\theta \rvert^2`$ under B.
+
+Both pass your counterexample, the rotating split at a degenerate pair, in the full 4 × 4 field:
+
+| Form | Defect Of The Second Variation Over $`k^2 \eta^2`$, At A Step Of $`10^{-6}`$ |
+| --- | --- |
+| the unweighted term | $`-3.998`$ (your $`-4`$) |
+| the weight on the gap gradients of all six pairs (our first reading) | $`-1.999`$ |
+| A2 | $`-9.9 \times 10^{-14}`$ |
+| B | $`-7.9 \times 10^{-13}`$ |
+
+Our first reading keeps half the defect, because the four pairs that cross the weak pair carry its gap gradient with weights near 1. It is not run.
+
+The two readings differ in what they do to the energy:
+
+- **Size.** To first order in the coupling, on the closed-form profile of zero coupling with the wall at 8, the unweighted term puts the energy above the bound $`(\pi/3) \sqrt{\kappa H} \ \delta^3`$ by an excess that A2 lowers by 2.56 percent at $`\varepsilon = \delta/10`$ and by 0.30 percent at $`\delta/30`$, and that B raises by 2.96 to 2.98 percent and by 0.31 percent.
+- **The exterior.** B prices the turn of the pair's frame around the line, so between two radii outside the core, where the gap is flat, the energy grows with the wall:
+
+```math
+T_B(R_2) - T_B(R_1) \ \to \ \pi K_\lambda \delta^2 \ \frac{\varepsilon^4}{\delta^4 + \varepsilon^4} \ \ln \frac{R_2}{R_1}
+```
+
+A2 has no such term.
+
+### 3. What is free: a symmetry of the quartic and the pin, and the frame's turn
+
+Two facts fix what a Hessian of this line can show, and both are known before any row.
+
+**A symmetry.** For a field uniform along the line, the quartic and the pin are unchanged by every area-preserving map of the cross-section, on any background: the quartic density takes the square of the map's Jacobian determinant and the area element takes it once, and the pin is pointwise. We checked it on a background that is not stationary: along a finite area-preserving flow the quartic changed by $`-2.2 \times 10^{-15}`$ relative and the pin within its quadrature error, while a flow that changes area changed the quartic by a factor of 44. So at zero coupling that whole family of rearrangements is exactly flat, and above zero only the eigenvalue-gradient term, in whatever form, can price it.
+
+**The frame's turn.** A term that sees only the eigenvalue fields (your unweighted term, and A2) gives nothing for a turn of the frame at a fixed gap, at any coupling, exactly. So outside the core, where the gap is flat, the pattern of the pair's own angle is free by construction: that term, the pin and the quartic all give nothing for it at second order. Turns that mix the pair's plane with the director or with the time axis are not free: the quartic prices them through the winding. The gap profile of the core is fixed at the order of the coupling wherever $`2b > \varepsilon`$. Your volume states this property of its own replacement ("zero for pure rotations"), which is how that form has no $`1/r^2`$ exterior energy. A2 has that property. B does not: it prices a pure rotation at order $`\varepsilon^4`$, which is the logarithm above.
+
+Two smaller reads from the same work. The pin on ordered eigenvalues is a cone at a degenerate pair, but on the line its second variation is a finite form (a weight $`1/b`$, integrable): alone it has no lower bound and its lowest value follows the inner cut, and any gradient stiffness bounds it. The unweighted term is not bounded: along a displacement of the line's zero localized at a scale $`r_0`$ its second variation is $`-K_\lambda`$ times the gradient norm for every $`r_0`$, which is the source of the values that grew with the resolution in M5.68. Under A2 that part goes to zero, under B it is $`+2 K_\lambda`$. These are probes along one family of displacements on the closed-form profile, not a Hessian of a row.
+
+### 4. The Hessian read: designed, audited four times, and cut from this go
+
+On the probes of section 3, both readings give the term a second variation at the axis. Reading a Hessian of the line is then hard for the reason of the same section: above zero coupling every block of integer angular number above 0 holds a large cluster of values near zero (the frame's turns, and the symmetry's family where the term does not act), and on a grid that cluster carries the grid's own error on the symmetry, of either sign.
+
+We designed a read (one radial operator per angular number, counts of values below a stated floor, each count repeated with the inner cut lowered) and had it audited four times, each audit independent of the work before it. Every audit found a fault that blocked the read, one that would have withheld a word or given a false one, with lesser findings beside it. The blocking faults:
+
+| Audit | The Blocking Fault |
+| --- | --- |
+| 1 | a control that correct code could not meet; a convergence rule tested on the sequences that had set its bars |
+| 2 | a gate presented as reachable that the plan's own numbers closed |
+| 3 | the lowest values the read asked for were all members of the near-zero cluster, so the value it needed was never computed |
+| 4 | a numerical floor tied to the scale of the block, which on our graded grids would have made every count zero, so that every unit would have read as having no value below its floor |
+
+After the third we had ruled that one more such fault would cut the read, and it is cut: this go states no tension and no minimum. Its energy table will read "the energy of the symmetric continuous-core line under reading R at this ε; no statement on whether it is a minimum (no Hessian read in this go)". The four audits reproduced, each with its own code, the two readings and their identities, the table of section 2, the first-order energies and the logarithm. The read stays open in the task document with its faults listed. Planning it again needs the functional fixed, because what is null, and so what a floor must allow for, depends on it.
+
+**Not blind, and not scored.** The energies of the unweighted term at $`\sqrt{10}`$ and the energies at zero coupling are known from M5.68; the readings were written with your counterexample known; the sizes of the shifts of section 2 are known to first order. You registered no read for this task, so nothing is scored.
+
+### 5. Five questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Which functional is your regular form: A2 (the frame's turn stays free, no exterior energy), B (the frame's turn priced at order $`\varepsilon^4`$, with the logarithm of section 2), or the trace-moment form of your volume, and then with which coefficients $`a_k`$? | A2 and B as two columns. The trace-moment form, which your volume marks as a hypothesis, is not planned or sized; with its coefficients it would need rows of its own |
+| 2 | Which $`\varepsilon`$? You wrote "below the vacuum gap"; the volume, well below the vacuum minor gap | $`\delta/10`$ and $`\delta/30`$, so that its effect is a read |
+| 3 | Which $`\delta`$? At 0.03 and 0.01 your two couplings sit at $`K_\lambda / (\delta \sqrt{\kappa H})`$ = 0.42 to 5.1: to first order, for the unweighted term with the wall at 8, the excess over the bound is 0.37 and 1.48 of the bound at $`\delta`$ = 0.03, and 1.10 and 4.4 at 0.01. So these rows are neither at the bound nor in the regime of your volume's formula for the tension with its logarithm | 0.03 and 0.01, those of M5.68 |
+| 4 | Do you register a read for this task? | none; nothing is scored |
+| 5 | Left out of this go: the Hessian read of section 4, the relaxations of M5.68 that ended still falling, and the census on one wall. Should one of them be planned next? Each needs its own plan, sizing and audit, and the Hessian read needs question 1 answered first | none is planned before the energies have run; the three stay open in the task document |
