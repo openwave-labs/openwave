@@ -1042,3 +1042,17 @@ The read of amendment 2 ran on 2026-12-09 on the stored ends and Ritz vectors of
 **Findings.** The negative isorotation values that kept the stability word from M5.69 on 2026-12-08 equal the gradient term of their own generator within 0.025 of the floor of the products, on both grids and at both steps. Under the author's ruling, written as amendment 2 and dated before the read, the gate passes on two grids at a frozen gap; the result turns on reading the author's overlap of 0.95 as the measured weight, and the equality itself is an identity of the symmetry, not a stability test.
 
 **Research docs created / updated.** [`m5_69_findings.md`](m5_69_findings.md) § 14 (the record of the read); the script [`m5_69_amend2.py`](../scripts/m5_69_amend2.py); data [`m5_69_amend2_read.json`](../data/m5_69_amend2_read.json); the [roadmap](../m5_roadmap.md) row and its change-log entries; one instrument and one amended anti-recipe in the [canonical registry](../m5_theory_canonical.md) (§§ 5.4 and 6). The read produced no plot.
+
+## The author's answer to the read (2026-12-09; recorded 2026-12-10)
+
+The author answered the results post of the read on 2026-12-09 at 18:32 UTC ([discussioncomment-20269349](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20269349); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). The post had asked one thing: whether the overlap of the author's ruling is the one measured on the returned vector, as amendment 2 reads it, or one guaranteed given the solver's residuals.
+
+| Point | The Author's Words | What It Does To This Record |
+| --- | --- | --- |
+| The question | "Answer to question 1: the measured overlap." | the word of amendment 2 stands as recorded above, with its limits; no note withholding it is added |
+| Amendment 2 | "Amendment 2 is a faithful reading, and your stricter noise floor (the product floor, not the solver residual) is better than what we wrote." | nothing changes |
+| The limits | agreed "as you state them": "an identity check of span membership and of your products, not a stability test"; "It is not blind, and it should not be scored."; the ends at 96 and 144 nodes "are settled, not converged." | the limits of the review above stand as written |
+| The author's print of the result | "stable at frozen gap on two grids (settled ends, one box, one stencil)" | the same statement as the Scope line of the review above |
+| What follows | "The deeper descent (c) stays optional; M5.70 as planned." | the deeper descent has no plan; [M5.70](m5_70_task_details.md) is next in the author's order |
+
+No number, label or word of this record was changed after the answer. The author's argument on why a bound from the residuals is not needed (the span is known exactly; three checks of the read) is the author's reading: no run on OpenWave tested it. What stays open is what the review above lists: the gate with the gap released, a second box or stencil, the Hessians of the deformed starts, any score against data.

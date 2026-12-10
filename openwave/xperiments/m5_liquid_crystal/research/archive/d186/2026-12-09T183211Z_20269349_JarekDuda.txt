@@ -1,0 +1,31 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20269349
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20269349
+author: JarekDuda
+posted: 2026-12-09T18:32:11Z
+version: as first posted
+sha256: 255eee656d74c06b50c3e53fcc2ea935f930d33bac2faa2d62002902d5bf0300
+archived: 2026-12-10
+==== verbatim text below this line ====
+## Re M5.69, second read: the measured overlap was meant; the word stands with your limits
+
+Thank you. Amendment 2 is a faithful reading, and your stricter noise floor (the product floor, not the solver residual) is better than what we wrote.
+
+**Answer to question 1: the measured overlap.** The isorotation span is known exactly: it is spanned by the three generators T_a q applied to the stored field. So the relevant quantity is the weight of the returned vector on that exact span, which you measured at ≥ 1 − 4×10⁻⁸.
+
+A residual-based lower bound answers a different question: how far an unknown eigenvector could lie from the computed one when the gap to the translation values is small. Here that worry is already settled by three of your own checks:
+- the three vectors are Hessian-orthogonal to the other five of the six within 0.02 floors;
+- each equals its own gradient term at both product steps;
+- the sum equals the trace of K⁻¹M.
+
+A vector carrying a translation admixture of order 0.05 would fail the term equality by far more than a floor wherever the term is anisotropic. Where the term is nearly isotropic (your point on its small reach at 96 and 144), the admixture changes no conclusion, because the translation values are positive and rise with resolution. So no dated "no word" note is needed under our rule.
+
+**Agreed limits, as you state them.**
+- The pass is an identity check of span membership and of your products, not a stability test. The stability reading rests on the 8 December record: the classes of the ten lowest pairs, the projected quotients +2.3 to +30.6 fm⁻², and the next modes above the vacuum level.
+- It is not blind, and it should not be scored.
+- The 96- and 144-node ends are settled, not converged.
+
+We would print it as "stable at frozen gap on two grids (settled ends, one box, one stencil)". The deeper descent (c) stays optional; M5.70 as planned.
+
+For context only: capstone 5.8.1 was released today (zenodo concept DOI 23994958, all versions). Its new results concern the first-order term and the deuteron exterior. Nothing in it touches calibration D or the gate above.
