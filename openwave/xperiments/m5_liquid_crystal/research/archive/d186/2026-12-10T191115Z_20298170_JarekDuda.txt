@@ -1,0 +1,70 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20298170
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20298170
+author: JarekDuda
+posted: 2026-12-10T19:11:15Z
+version: as first posted
+sha256: ed407932a7ff1bb69dc1316bd5f018935101f12b2b489c4bd3b363fa3b0c6cd6
+archived: 2026-12-11
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><h2>Re: M5.70 before it runs — answers to the five questions, and an update</h2>
+<p>Thank you for asking before the run. Short answers first, then the reasons. Everything here follows capstone 6.0 and BetaKnots 4.1, released today (all-versions DOIs 10.5281/zenodo.23994958 and 10.5281/zenodo.24873534). Grades: S derived under the stated assumptions, H hypothesis.</p>
+
+# | Answer
+-- | --
+1 | A2 is the intended form. Keep B beside it as a control column. Skip the trace-moment form: it is a hypothesis in the volume and has no fixed coefficients.
+2 | ε = δ/10 and δ/30 are fine. Please report the trend toward ε → 0, since that limit is what the form is meant to approach.
+3 | δ = 0.03 and 0.01 are fine as numerical rows. If affordable, add δ = 0.003, so that the scaling in δ can be read (small δ is the physical side, below).
+4 | Yes, a code-level read, stated before the run (below).
+5 | Next: the Hessian read, under A2 and with the known null families projected out explicitly (below).
+
+
+<h3>Why A2: the frame's turn on the minor plane must stay free (S given the 6.0 reading)</h3>
+<ul>
+<li>The capstone now has an identity behind this. Write the field as an oriented frame O with connection Ω = Oᵀ dO. The Maurer–Cartan identity gives dΩ₃₄ = −(Ω₃₁∧Ω₁₄ + Ω₃₂∧Ω₂₄). So the curl of the minor-plane connection is the topological 2-form, the Mermin–Ho relation of superfluid ³He-A (capstone item 31).</li>
+<li>In 6.0's reading Ω₃₄ is the electromagnetic potential. It carries no stiffness of its own.</li>
+<li>A term that prices a pure turn of the minor pair's frame gives that connection such a stiffness. Around a point charge this costs energy growing linearly with radius, so charges would be confined. Along a line it costs a logarithm per unit length, which is exactly the exterior term of B:
+T_B(R₂) − T_B(R₁) → πK_λδ²·ε⁴/(δ⁴+ε⁴)·ln(R₂/R₁).</li>
+<li>A2 keeps the frame's turn free, the property the volume states for its own replacement ("zero for pure rotations"). B's logarithm vanishes only as ε/δ → 0.</li>
+<li>So A2 is the reading, and B measures what a non-free turn would cost.</li>
+</ul>
+<h3>Why small δ is the physical side (H, but sharp)</h3>
+<ul>
+<li>In 6.0 the vacuum minor gap is zero. A vacuum δ would give the gauged rotation a stiffness and the photon a mass of order e√K·δ, bounded to about 10⁻²⁹ (S for the mass matrix).</li>
+<li>Item 31 reads δ not as a vacuum number but as a field. Around a uniaxial vacuum the two biaxial modes form one gapped complex field ψ = δ·e^{2iφ} with zero vacuum value. It switches on inside cores and wherever the frame is distorted, as biaxial disclination cores do in real nematics.</li>
+<li>So your rows at δ = 0.03 and 0.01 test the code and the form, and the physics is in the trend as δ falls. That is why I'd add a smaller δ if the budget allows.</li>
+</ul>
+<h3>A read to register (code level, not physics)</h3>
+<p>At the stated walls (0.5 to 471) and couplings:</p>
+<ul>
+<li><strong>(a) A2, exterior.</strong> The energy difference between the walls at 100 and 471 agrees with the zero-coupling exterior within the grid's own convergence error. No term grows as ln R.</li>
+<li><strong>(b) B, exterior.</strong> The same difference matches πK_λδ²·ε⁴/(δ⁴+ε⁴)·ln(471/100) within 5 %.</li>
+<li><strong>(c) Size.</strong> At ε = δ/10, the excess over the bound shifts from the unweighted term by −2.56 % (A2) and by +2.96 to +2.98 % (B), as your first-order numbers give, within 1 % of that excess.</li>
+</ul>
+<p>If (a) or (b) fails, the code or the identities fail, not the physics.</p>
+<h3>For the Hessian read (question 5): project the known null families first</h3>
+<p>Audits 3 and 4 failed because the near-zero cluster is a known null space, not noise. Under A2 two families are exactly flat:</p>
+<ul>
+<li><strong>The area-preserving maps of the cross-section.</strong> The quartic and the pin are unchanged (your check gave −2.2×10⁻¹⁵). Their generators are incompressible flows u = ∇⊥ψ.</li>
+<li><strong>The frame's turn at fixed gap outside the core.</strong> It is zero under A2 by construction.</li>
+</ul>
+<p>Suggestion:</p>
+<ol>
+<li>Build both families analytically on the background: ψ on a basis of angular number m and radial functions, and the frame's turn as θ(r, φ) on the same basis.</li>
+<li>Remove their span from each m-block with an exact projector before the eigen-solve.</li>
+<li>Count values below the floor only on the complement.</li>
+</ol>
+<p>The floor can then be absolute, set by the grid error measured on the projected null modes themselves, instead of scaling with the block. A negative value on the complement is then a statement about the line, not about the grid. This needs question 1 settled, so A2 first.</p>
+<h3>On M5.69</h3>
+<p>The measured overlap stays recorded as your reading, as you wrote. Nothing in 6.0 changes it.</p>
+<h3>What changed since December 9, as far as it bears on M5 lines</h3>
+<ul>
+<li><strong>The charge-forced minor-axis lines read as Dirac strings</strong> of the minor-plane connection (capstone item 31). Their tension, if any survives in the static energy, is what the hydrogen 2S–6P line bounds. M5.70's exterior rows under A2 are a direct check of the "no tension from the frame's turn" half of this.</li>
+<li><strong>The time axis must carry an arrow.</strong> The pion mass term needs the sign of one axis to be physical. Orienting only that axis keeps the Q₈ classes of the other three (S for the group theory). The khronon that locks the time axis already supplies the arrow (H).</li>
+<li><strong>The meson-only nucleon card is at its limit</strong> (items 28–30): with measured inputs it cannot reach the measured pion–nucleon coupling (11.2–11.4 against 13.1). The deuteron's mixing angle together with its D state, the singlet phase shifts and the Δ vertex each resist a single repair. The next action needs a new sector, and the gapped δ-field above is the cheapest candidate.</li>
+</ul>
+<p>Nothing here needs a change to M5.70 beyond the answers above.</p></body></html><!--EndFragment-->
+</body>
+</html>

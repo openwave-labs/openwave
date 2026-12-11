@@ -2,7 +2,7 @@
 
 > Opened 2026-12-06 when [M5.68](m5_68_task_details.md) was closed with no tension stated ([findings](m5_68_findings.md)). Roadmap row: [M5 roadmap](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status.** This document was opened as a stub, with no plan. A plan of part a alone was written on 2026-12-10 ([TASK PLANNING](#task-planning-2026-12-10-staged-the-words-are-frozen-before-any-run) below) and audited four times that day; by the cut of its § 0 the go it describes runs the energy rows alone, and the Hessian read of the cross-section stays open. Nothing runs before the user's go. Parts b and c have no plan and are not sized against the compute budget: a plan sizes its rows first, and rows beyond one go of 48 hours are named for the roadmap's COMPUTE HELP WANTED table.
+**Status.** This document was opened as a stub, with no plan. A plan of part a alone was written on 2026-12-10 ([TASK PLANNING](#task-planning-2026-12-10-staged-the-words-are-frozen-before-any-run) below) and audited four times that day; by the cut of its § 0 the go it describes runs the energy rows alone, and the Hessian read of the cross-section stays open. The author answered the plan's five questions on 2026-12-10 ([the answer, recorded](#the-authors-answer-to-the-five-questions-2026-12-10-recorded-2026-12-11)): the first reading is the form meant, the second a control, and a read is registered. Nothing runs before an amendment that folds that answer and the user's go. Parts b and c have no plan and are not sized against the compute budget: a plan sizes its rows first, and rows beyond one go of 48 hours are named for the roadmap's COMPUTE HELP WANTED table.
 
 ## What M5.68 left open
 
@@ -479,3 +479,44 @@ The record names no scorecard row ([`MODELS.md`](../../../../../MODELS.md)) for 
 | the Hessian of a descended end (KR) | not planned |
 
 This section changes no sentence above it.
+
+## The author's answer to the five questions (2026-12-10; recorded 2026-12-11)
+
+The author answered the plan post on 2026-12-10 at 19:11 UTC ([discussioncomment-20298170](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20298170); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Evidence, not resolution: nothing of the answer was checked on OpenWave when this section was written. The answer rests on a version of the author's volume (6.0, of 10 December 2026) that was not read on OpenWave at that time. This section records; it changes no rule of the plan above. An amendment, dated before any run, folds the answer into the rows, the controls and the budget.
+
+| # | Question Of § 9 | The Author's Answer | What An Amendment Does With It |
+| --- | --- | --- | --- |
+| 1 | which functional | "A2 is the intended form. Keep B beside it as a control column. Skip the trace-moment form: it is a hypothesis in the volume and has no fixed coefficients." | A2 becomes the reading of the rows, B a control column; both were already columns of rows E, so no row changes |
+| 2 | ε | "ε = δ/10 and δ/30 are fine. Please report the trend toward ε → 0, since that limit is what the form is meant to approach." | the ε read of § 7 (the two sizes against the ε = 0 column and the exponent) is that trend on two points; whether a third, smaller ε is added is settled in the amendment |
+| 3 | δ | "δ = 0.03 and 0.01 are fine as numerical rows. If affordable, add δ = 0.003, so that the scaling in δ can be read" | rows at δ = 0.003 are sized against the budget and guarded by the zero-coupling control at that δ before they are promised |
+| 4 | a registered read | "Yes, a code-level read, stated before the run" (the table below) | the read is recorded word for word, with the readings OpenWave makes of its terms; the task is no longer without a registered read, and the read is not blind (its part (c) quotes numbers of the plan) |
+| 5 | the parts left out | "Next: the Hessian read, under A2 and with the known null families projected out explicitly" | not in this go (§ 0 stands); the read is planned after the energies, under its own audit and go |
+
+**The read the author registered**, "code level, not physics", "At the stated walls (0.5 to 471) and couplings". The author adds: "If (a) or (b) fails, the code or the identities fail, not the physics."
+
+| Part | The Author's Words | What The Plan As Posted Holds | What An Amendment Settles |
+| --- | --- | --- | --- |
+| (a) | "A2, exterior. The energy difference between the walls at 100 and 471 agrees with the zero-coupling exterior within the grid's own convergence error. No term grows as ln R." | walls at 32, 128 and 471, none at 100; a zero-coupling row (EC) at the wall 8 alone | a wall at 100 on rows E and E0; zero-coupling rows at the walls the read uses; what "the grid's own convergence error" is on a difference of two solves |
+| (b) | "B, exterior. The same difference matches πK_λδ²·ε⁴/(δ⁴+ε⁴)·ln(471/100) within 5 %." | control C-7 holds the tail (19) at the largest coupling and ε = δ/10, between the walls 32 and 471, to one percent | the size of the formula against the grids' error on each key, computed before the run: at the small couplings and at ε = δ/30 the formula is a small fraction of the line's energy, so a rule stated before the run says on which keys a match to 5 percent can be read at all |
+| (c) | "Size. At ε = δ/10, the excess over the bound shifts from the unweighted term by −2.56 % (A2) and by +2.96 to +2.98 % (B), as your first-order numbers give, within 1 % of that excess." | those numbers are of first order in the coupling, on the closed-form profile of zero coupling, with the wall at 8 (§ 1 row 13); the rows are relaxed solves at couplings up to $`\sqrt{10}`$ | the wall and the rows on which (c) is taken, the reading of the tolerance, and a control in which the code's functional on the closed form returns the first-order numbers themselves |
+
+**The reasons the author gives** (the author's, with the author's grades; none tested on OpenWave):
+
+| Point | The Author's Words |
+| --- | --- |
+| why A2 (graded as derived, given the reading of 6.0) | with the field written as an oriented frame, the curl of the connection on the minor plane is "the topological 2-form"; in 6.0 that connection "is the electromagnetic potential. It carries no stiffness of its own."; a term that prices a pure turn of the minor pair's frame gives it one: "Along a line it costs a logarithm per unit length, which is exactly the exterior term of B"; "So A2 is the reading, and B measures what a non-free turn would cost." |
+| small δ (graded a hypothesis) | "In 6.0 the vacuum minor gap is zero."; δ is read "not as a vacuum number but as a field" that "switches on inside cores and wherever the frame is distorted"; "So your rows at δ = 0.03 and 0.01 test the code and the form, and the physics is in the trend as δ falls." |
+| what the exterior rows check | the rows under A2 are called "a direct check" of one half of the reading of the minor-axis lines in 6.0: no tension from the frame's turn |
+| M5.69 | "The measured overlap stays recorded as your reading, as you wrote. Nothing in 6.0 changes it." |
+
+**The author's suggestion for the Hessian read.** "Audits 3 and 4 failed because the near-zero cluster is a known null space, not noise. Under A2 two families are exactly flat": the area-preserving maps of the cross-section and "The frame's turn at fixed gap outside the core". The steps proposed: build both families analytically on the background, per angular number; "Remove their span from each m-block with an exact projector before the eigen-solve"; "Count values below the floor only on the complement", with an absolute floor "set by the grid error measured on the projected null modes themselves".
+
+**A note of OpenWave's on the first family** (algebra, written with the answer; not audited, no run). What was checked at plan time (C-0) is that the quartic and the pin do not change along an area-preserving map. The eigenvalue-gradient term is not covered by that check, under any reading. The shear $`(x, y) \to (x + a \sin y, \ y)`$ preserves area, and for a field $`f`$ that depends on the radius alone
+
+```math
+\int \lvert \nabla \tilde f \rvert^2 = \int \lvert \nabla f \rvert^2 + a^2 \int \cos^2 y \ (\partial_x f)^2 , \qquad \tilde f(x, y) = f(x - a \sin y, \ y)
+```
+
+(the cross term vanishes by the parity of $`f`$ in $`x`$). Every term of A2 is of this kind on the symmetric line, where the eigenvalues depend on the radius alone: the gradient of a pair's sum, and the weighted gradient of a pair's gap, which is the gradient of a function of the gap. So above zero coupling this member of the family costs energy at second order in $`a`$, in proportion to the coupling: the family is flat at $`K_\lambda = 0`$, and above it at least this member is lifted, not null. A projector that removes a span which is not null can hide a negative value of the full form (the lowest value on a complement is never below the lowest value of the whole). A plan of the read therefore checks, before any projector is used, which of the two families is null on each row's background, and for a span that is only nearly null uses a count that stays exact, such as a count on the span added to a count on its Schur complement.
+
+**What follows.** An amendment of this plan, written and audited before any run; then the user's go for the energy rows; then the results, with the registered read, on the thread. The Hessian read is planned after that, with the functional now fixed.
