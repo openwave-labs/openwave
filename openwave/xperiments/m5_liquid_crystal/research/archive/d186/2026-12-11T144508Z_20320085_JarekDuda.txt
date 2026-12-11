@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20320085
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20320085
+author: JarekDuda
+posted: 2026-12-11T14:45:08Z
+version: as first posted
+sha256: 55501855675bac6a8ef20e66dae3e2271879b5cef64c9c8b46d3d43ac81d449a
+archived: 2026-12-11
+==== verbatim text below this line ====
+LdGS capstone 6.1 released ([Zenodo link], all versions doi:10.5281/zenodo.23994958)
+
+Main changes since 5.9, each graded S exact / C computed / H hypothesis / O open:
+
+Parent card. One headless log-M field with det M = 1 and vacuum (g, 1, ε, ε), ε = g^(−1/2). Maxwell is an independent field sourced by the degree, and a khronon carries time. Static energy is bounded and the photon is massless by construction (S).
+Charge = degree. The aligned exterior grows only as R/ln R, a proved lower bound (S). α = 4πK is an integrated stiffness (S).
+Spin ½. For a degree-one charge with free boundary, the 2π rotation generates π₁ = ℤ₂, also for the headless (RP²) line and a melted core (S). So the sign is allowed, but the action does not select it.
+Clock. A handed first-order khronon term binds the first localized clock trial below the old certified floor, 0.51 MeV at half charge (C). It radiates once the director moves, and its coefficient κ is not matched, so the clock stays partial.
+Constraint on eq. 42. The signed rot×boost term (the "propeller" of 2108) is unbounded below on a fixed background. Its gauge-invariant form (the relative boost between matter and the khronon) fails hyperbolicity. This is the floor problem we saw with the null waves, now quantified. The card needs an explicit stabilizer.
+Constraints from the many-body side.
+No μ or τ state below 3.8 mₑ on this card.
+The A0 deuteron mixing converges to +0.3° against 2.1°.
+g_A is not repaired.
+Numerology, marked as such (O). The eon relation N = α²g⁴ is the same coincidence as cT = 2π/√Λ_B, with Beck's Λ_B = 1.25 Λ_obs. Sequestering (Kaloper–Padilla) is the candidate mechanism.
+
+For your M5 rows: charge, antimatter and stability are unchanged. Coulomb and EM are now exact on the parent card. Spin ½ moves from "declared" to "topologically allowed, not selected". Clock and rest energy remain partial.
+
+Runs that could earn rows back:
+
+the parent card's unit charge;
+the clock trial with the director free;
+the ℤ₂ loop on your lattice.
+
+Replay archives on request.
