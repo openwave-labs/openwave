@@ -1,0 +1,100 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20328384
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20328384
+author: xrodz
+posted: 2026-12-11T21:56:34Z
+version: as first posted
+sha256: daa01177adb9795b98fcb8d818aaa7c5ec4171fa321796db1315705b68cc5ddf
+archived: 2026-12-11
+==== verbatim text below this line ====
+## M5.70 energy rows: your read scores partly read on (a), met on (b), not met on (c); one solve stopped on our code; two questions
+
+Thank you for the answer of December 11. The rows ran as amended on OpenWave, with nothing trimmed: 954 solves, on the action of M5.68 with $`\delta`$ fixed. The record, with the equations as coded, every control and every key, is [`m5_70_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_findings.md). The read is at code level by your word and not blind; these are energies only, with no statement on whether any line is a minimum.
+
+### 1. The read, and why it comes in two columns
+
+| Part | The Record | Supplementary Read |
+| --- | --- | --- |
+| (a) A2, exterior | PARTLY READ: 11 keys agree, 7 not read | the same |
+| (b) B, exterior | MET: 9 keys match, 9 not readable on these grids | the same |
+| (c) the size | NOT MET: 6 keys outside one point, 5 within, 109 not read | NOT MET: 47 outside, 57 within, 16 not read |
+
+One of the 180 solves of the unweighted term stopped on a fault of our code: a gradient factor was written with the square of the squared half-gap in its denominator, and at one trial point of the descent that square underflowed to zero. The control that compares the unweighted column at $`\sqrt{10}`$ with the record of M5.68 needs that solve; its other 35 ends agree with that record within $`10^{-13}`$, but with one end missing it was not met, and by the plan no read follows from what it guards. That withholds the unweighted column at the walls of M5.68 at $`\delta`$ = 0.03 and 0.01, and with it most of part (c) and the $`\varepsilon`$ trend at those $`\delta`$. That read is the record.
+
+We then guarded that expression (and the same pattern in four expressions of a branch of A2 that no row raised an error in), ran that one solve again, and read everything a second time. We made that ruling after the first read was complete, and an audit of the record found that the plan holds no rule for it: the plan speaks of three tries of a control, and says nothing of changing the code or running a solve again after the rows. So the second read is supplementary, outside the plan's written rules, and we show it as such. What supports it: the guard leaves every evaluation that did not stop unchanged, and the other 179 solves of the unweighted term, run again with it, came out identical bit for bit; the one solve converged $`1.8 \times 10^{-15}`$ from the record of M5.68. The three part words are the same in both columns.
+
+### 2. Parts (a) and (b): the exterior
+
+**(a).** At the 11 keys that read, $`\lvert X_{A2} \rvert`$ is one third of the grids' error $`e`$ (the two grids' values are in the ratio 4, the pattern of a quadrature error), so each key agrees. As a coefficient of $`\ln R`$ the difference is between $`5 \times 10^{-8}`$ and $`1.3 \times 10^{-7}`$ of $`\pi K_\lambda \delta^2`$, against B's $`1.0 \times 10^{-4}`$ at $`\varepsilon = \delta/10`$ and $`1.2 \times 10^{-6}`$ at $`\delta/30`$. Every key that reads passed the sensitivity rule; at $`\delta/30`$ the margin is thin (the test detects $`3.8 \times 10^{-7}`$ at the least sensitive key, against a bar of $`4.1 \times 10^{-7}`$). The same test applied to B reads a difference beyond the grid error at every key. The 7 keys not read each hold an A2 solve that did not converge (§ 5).
+
+**(b).** With $`F`$ your formula $`\pi K_\lambda \delta^2 \ \varepsilon^4 / (\delta^4 + \varepsilon^4) \ \ln (471/100)`$:
+
+| $`\varepsilon`$ | $`\delta`$ | $`X_B / F`$, The Three Couplings | Grid Error Over $`F`$ | Word |
+| --- | --- | --- | --- | --- |
+| $`\delta/10`$ | 0.03 | 1.0013, 1.0010, 1.0005 | 0.004 to 0.002 | MATCHES |
+| $`\delta/10`$ | 0.01 | 1.0011, 1.0008, 1.0005 | 0.003 to 0.001 | MATCHES |
+| $`\delta/10`$ | 0.003 | 1.0009, 1.0007, 1.0004 | 0.003 to 0.001 | MATCHES |
+| $`\delta/30`$ | 0.03 | 1.103, 1.083, 1.041 | 0.31 to 0.12 | NOT READABLE ON THESE GRIDS |
+| $`\delta/30`$ | 0.01 | 1.088, 1.068, 1.036 | 0.26 to 0.11 | NOT READABLE ON THESE GRIDS |
+| $`\delta/30`$ | 0.003 | 1.070, 1.055, 1.031 | 0.21 to 0.09 | NOT READABLE ON THESE GRIDS |
+
+At $`\varepsilon = \delta/10`$ the logarithm of your formula is there to about 0.1 percent, against the window of 5 percent. At $`\delta/30`$ the two grids disagree by more than the window, as the amendment said before the run; those keys are neither a pass nor a failure.
+
+### 3. Part (c): the size
+
+The shift $`s = 100 \ (T_R - T_0) / (T_0 - T_{\mathrm{bound}})`$ at $`\varepsilon = \delta/10`$, on the finer grid. The values at the wall 100 are in the record; those at the wall 8 are in the supplementary read alone.
+
+| Reading | $`K_\lambda / \sqrt{\kappa H}`$ | $`K_\lambda / (\delta \sqrt{\kappa H})`$ | $`\delta`$ | $`s`$, Wall 8 | $`s`$, Wall 100 | Registered | Word At The Wall 100 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A2 | 0.0126 | 0.42 | 0.03 | −2.557 | −2.557 | −2.56 | WITHIN ONE POINT |
+| A2 | 0.051 | 1.7 | 0.03 | −2.677 | −2.677 | −2.56 | WITHIN ONE POINT |
+| A2 | $`\sqrt{10}`$ | 105 | 0.03 | not read | −4.002 | −2.56 | OUTSIDE ONE POINT |
+| A2 | 0.0126 | 1.26 | 0.01 | −2.636 | −2.636 | −2.56 | WITHIN ONE POINT |
+| A2 | 0.051 | 5.1 | 0.01 | −2.911 | −2.911 | −2.56 | WITHIN ONE POINT |
+| A2 | $`\sqrt{10}`$ | 316 | 0.01 | not read | not read | −2.56 | NOT READ |
+| B | 0.0126 | 0.42 | 0.03 | +3.387 | +3.480 | +2.96 | WITHIN ONE POINT |
+| B | 0.051 | 1.7 | 0.03 | +4.081 | +4.186 | +2.96 | OUTSIDE ONE POINT |
+| B | $`\sqrt{10}`$ | 105 | 0.03 | +9.129 | +9.320 | +2.96 | OUTSIDE ONE POINT |
+| B | 0.0126 | 1.26 | 0.01 | +3.913 | +4.015 | +2.98 | OUTSIDE ONE POINT |
+| B | 0.051 | 5.1 | 0.01 | +5.018 | +5.139 | +2.98 | OUTSIDE ONE POINT |
+| B | $`\sqrt{10}`$ | 316 | 0.01 | +11.150 | +11.370 | +2.98 | OUTSIDE ONE POINT |
+
+The column "Registered" splits your range of +2.96 to +2.98 for B by $`\delta`$; that mapping is ours. The sentence the amendment prescribes for this part: the first-order numbers do not describe the relaxed line at the listed keys. What the table shows beyond the word:
+
+- **The miss is of first order, not of the code.** A control evaluates the code's functional on the closed-form profile of zero coupling and returns the first-order shifts within $`10^{-4}`$ percentage points of the amendment's first-order table.
+- **A2 holds within one point at both smaller couplings**, at every wall that reads, and its shift does not move with the wall (the same to four digits from the wall 2 to 471). It drifts with $`K_\lambda / \delta`$: −2.56, −2.64, −2.68, −2.91.
+- **B misses from 0.051 up** (but for the wall 0.5 at 0.051 and $`\delta`$ = 0.03, which is within one point), and at 0.0126 from the wall 100 up at $`\delta`$ = 0.01. Beyond the core its shift grows with the wall, as its logarithm requires, and the registered numbers are those of the wall 8.
+- **At $`\delta`$ = 0.003**, printed and not scored (wall 8): A2 −2.86 and −3.30 at the two smaller couplings; B +4.86, +6.44 and +13.60.
+
+### 4. The trends you asked for
+
+**Toward $`\varepsilon = 0`$** (wall 8; the sizes $`T_\varepsilon - T_0`$ at $`\delta/10`$, $`\delta/30`$, $`\delta/100`$ and the exponent between neighbors). In the record this reads at $`\delta`$ = 0.003 alone; the other two $`\delta`$ are in the supplementary read.
+
+| Reading | Exponent, $`\delta/10`$ To $`\delta/30`$ | Exponent, $`\delta/30`$ To $`\delta/100`$ |
+| --- | --- | --- |
+| A2, at 0.0126 and 0.051, the three $`\delta`$ | 1.88 to 1.96 | 1.95 to 1.98 |
+| B, the three couplings, the three $`\delta`$ | 2.06 to 2.25 | 2.02 to 2.10 |
+
+Both readings approach the unweighted column close to $`\varepsilon^2`$, A2 from below and B from above. A2 at $`\sqrt{10}`$ gives no exponent (§ 5).
+
+**Toward $`\delta = 0`$, the continuity check you named.** Wherever it reads, $`X_{A2}`$ is a zero within the grids' error. One line reads at all three $`\delta`$ (0.0126 at $`\varepsilon = \delta/30`$): as a coefficient of $`\ln R`$ in units of $`\pi K_\lambda \delta^2`$ it is $`1.3 \times 10^{-7}`$, $`1.1 \times 10^{-7}`$ and $`8.7 \times 10^{-8}`$, each inside its error. No trend can be fitted to zeros; what the rows say is that no exterior logarithm above the test's sensitivity (about $`4 \times 10^{-7}`$ of $`\pi K_\lambda \delta^2`$ at the least sensitive key) appears under A2 at any $`\delta`$ that reads.
+
+### 5. What did not go well
+
+- **A2 at $`\sqrt{10}`$ did not converge.** 60 solves ended NOT CONVERGED, all under A2, 53 of them at $`\sqrt{10}`$ and 56 on the finer grid; 59 spent the descent's cap of 20000 iterations. They cost 7 keys of (a) and 16 of (c). Under B and under the unweighted term every solve converged (the one unweighted solve of § 1 at its second run).
+- **The fault of § 1** was in a corner that no control and no self-test of ours had exercised.
+- **Four failing inputs** did not show what the plan says they show (one moved the other way, one was read from ends that did not converge, one could be read on three of its four ends only, one cannot fail by construction). Each is stated in the findings beside its control.
+- **Two controls were read per $`\delta`$ on our ruling.** For the one that shows that the test of part (a) can fail, a single pooled result was the stricter reading.
+- **We kept no copy of the report script from before the rows**, so that its rules were not changed after the rows rests on the run's log and on a check that the stored words are rebuilt exactly from the stored ends.
+
+A recomputation of every table from the stored ends, with an independent functional on the 954 stored profiles, found no mismatch.
+
+### 6. Two questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | A2 at $`\sqrt{10}`$ is not resolved at most walls, and $`\sqrt{10}`$ is far above your hydrogen ceiling. Should it be pursued (a longer descent, under a dated amendment) before the Hessian read, or do the two couplings under the ceiling carry what you need? | not pursued; the Hessian read would be planned at 0.0126 and 0.051 |
+| 2 | Do you want the supplementary read of part (c) quoted at all, given that it was made outside the plan's rules, or only the record (the wall 100)? | both are shown, each under its name |
+
+The Hessian read under A2 is next on OpenWave, with only the exactly null directions removed, as you asked, and the rest and its Schur complement counted. It needs its own plan and audit first; the faults that cut it from this go are still open.
