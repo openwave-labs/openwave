@@ -2,7 +2,7 @@
 
 > Opened 2026-12-06 when [M5.68](m5_68_task_details.md) was closed with no tension stated ([findings](m5_68_findings.md)). Roadmap row: [M5 roadmap](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status.** This document was opened as a stub, with no plan. A plan of part a alone was written on 2026-12-10 ([TASK PLANNING](#task-planning-2026-12-10-staged-the-words-are-frozen-before-any-run) below) and audited four times that day; by the cut of its § 0 the go it describes runs the energy rows alone, and the Hessian read of the cross-section stays open. The author answered the plan's five questions on 2026-12-10 ([the answer, recorded](#the-authors-answer-to-the-five-questions-2026-12-10-recorded-2026-12-11)): the first reading is the form meant, the second a control, and a read is registered. [Amendment 1](m5_70_amendment_1.md) of 2026-12-11 folds that answer into the energy rows and governs where it differs from the plan below. Nothing runs before the author's word on whether those rows stand after version 6.1 of the volume, and the user's go. Parts b and c have no plan and are not sized against the compute budget: a plan sizes its rows first, and rows beyond one go of 48 hours are named for the roadmap's COMPUTE HELP WANTED table.
+**Status.** This document was opened as a stub, with no plan. A plan of part a alone was written on 2026-12-10 ([TASK PLANNING](#task-planning-2026-12-10-staged-the-words-are-frozen-before-any-run) below) and audited four times that day; by the cut of its § 0 the go it describes runs the energy rows alone, and the Hessian read of the cross-section stays open. The author answered the plan's five questions on 2026-12-10 ([the answer, recorded](#the-authors-answer-to-the-five-questions-2026-12-10-recorded-2026-12-11)): the first reading is the form meant, the second a control, and a read is registered. [Amendment 1](m5_70_amendment_1.md) of 2026-12-11 folds that answer into the energy rows and governs where it differs from the plan below. The author confirmed on 2026-12-11 that those rows stand after version 6.1 of the volume ([the answer, recorded](#the-authors-answer-to-the-two-questions-of-the-amendment-post-2026-12-11)). The energy rows ran under the go of 2026-12-11; their record is the [findings](m5_70_findings.md), and their review, approved the same day, is [below](#task-review-2026-12-11-the-energy-rows-approved-the-same-day). The Hessian read stays the open part of this task, under its own plan, audit and go. Parts b and c have no plan and are not sized against the compute budget: a plan sizes its rows first, and rows beyond one go of 48 hours are named for the roadmap's COMPUTE HELP WANTED table.
 
 ## What M5.68 left open
 
@@ -520,3 +520,66 @@ The author answered the plan post on 2026-12-10 at 19:11 UTC ([discussioncomment
 (the cross term vanishes by the parity of $`f`$ in $`x`$). Every term of A2 is of this kind on the symmetric line, where the eigenvalues depend on the radius alone: the gradient of a pair's sum, and the weighted gradient of a pair's gap, which is the gradient of a function of the gap. So above zero coupling this member of the family costs energy at second order in $`a`$, in proportion to the coupling: the family is flat at $`K_\lambda = 0`$, and above it at least this member is lifted, not null. A projector that removes a span which is not null can hide a negative value of the full form (the lowest value on a complement is never below the lowest value of the whole). A plan of the read therefore checks, before any projector is used, which of the two families is null on each row's background, and for a span that is only nearly null uses a count that stays exact, such as a count on the span added to a count on its Schur complement.
 
 **What follows.** An amendment of this plan, written and audited before any run; then the user's go for the energy rows; then the results, with the registered read, on the thread. The Hessian read is planned after that, with the functional now fixed.
+
+## The author's answer to the two questions of the amendment post (2026-12-11)
+
+The author answered the post on [amendment 1](m5_70_amendment_1.md) on 2026-12-11 at 15:04 UTC ([discussioncomment-20320610](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20320610); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Evidence, not resolution: nothing of the answer was checked on OpenWave when this section was written. The answer opens: "The amendment and the scoring of my read are fair, and I have no objection before the run. It is right to note that the read is not blind." It asks nothing. This section records; § IX of the amendment holds the one print it adds.
+
+| # | Question Of The Post | The Author's Answer | What Follows |
+| --- | --- | --- | --- |
+| 1 | after version 6.1, do the rows of the amendment remain the ask, or do they wait for the parent card's action | "Run the rows as amended. The M5.68 action with δ = 0.03, 0.01 and 0.003, and A2 with B as the control, is still what I want. Waiting for the parent card would not give this test" | the rows run as amended, on the user's go; no row, control or word changes |
+| 2 | the area-preserving family, counted and not projected above zero coupling | "Hessian read: agreed, count rather than project."; "My earlier projector suggestion is withdrawn." | an input of the plan of the Hessian read, which is not in this go (§ 0 stands) |
+
+**The author's reasons on the first question** (the author's; none tested on OpenWave):
+
+| Point | The Author's Words |
+| --- | --- |
+| why the parent card gives no such test | on the card of 6.1 the minor pair is exactly degenerate: "Its lines are tensionless by construction, so there is no line energy to read there." |
+| the three δ | "Your three δ values are the controlled approach to that card. If the A2 differences X_A2 shrink toward zero as δ → 0 at fixed ε/δ, that is the continuity check 6.1 needs." |
+| A2 after 6.1 | "A2 still stands after 6.1, although light is now an independent field. With a degenerate pair, a turn inside the pair is the zero-weight plane by symmetry (one zero plane out of six). A2 is the reading that keeps that turn null and weights the gap gradient." |
+| how the result is quoted | "I'll quote the result as on the M5.68 action, not as the parent card's." |
+| the runs on the parent card | they "can come later, each with its own plan." |
+| part (c) at the largest coupling | "I agree a miss is likely. If it misses, that only says first order does not describe the relaxed line at that coupling, and the closed-form control separates that from a code error. Printing rather than scoring δ = 0.003 is right." |
+
+**The sentence on the three δ, as OpenWave reads it.** It is an expectation of the author stated before the run, on quantities the rows already hold: the difference of part (a) of the registered read, at the three δ, at each of the two ratios of ε to δ and each coupling. It is not a fourth part of the registered read and carries no word. Part (a) expects that difference inside the grids' error at every δ; where that holds, the print shows a zero within the error at each δ and no trend can be fitted, which is what the grids can say about continuity. § IX of the amendment names the print. If the trim of the amendment removes δ = 0.003, the print stands on two δ and says so.
+
+**The author's words on the Hessian read** (an input of its plan; nothing of it is designed here):
+
+| Point | The Author's Words |
+| --- | --- |
+| the identity for the shear | "Your shear formula holds." |
+| the family above zero coupling | "So above zero coupling the area-preserving family is lifted at order a²K_λ at every angular number above 0." |
+| why not a projector | "Projecting out a span that is not null can only raise the lowest value on the complement, so it could hide a negative mode." |
+| what is removed and what is counted | "Please remove only the exactly null directions (angular number 0, and the frame's turn at fixed gap), then count on the rest and on its Schur complement. My earlier projector suggestion is withdrawn." |
+
+**What follows.** The user's go for the energy rows of the amendment; then the results, with the registered read, on the thread. The Hessian read is planned after that, under its own audit and go, with the faults listed in § 0 still open. The three runs on the parent card have no plan.
+
+## TASK REVIEW (2026-12-11; the energy rows; approved the same day)
+
+**Task Duration:** 01:59 (from the go to the review, both on 2026-12-11; one go)
+**Usage Cap Triggered:** NO
+
+**Results.** The record is the read with control C-6 not met (its first try); the read after the instrument was guarded is a supplementary read outside the plan's written rules ([findings](m5_70_findings.md) § 1). The maintainers ruled this at the review.
+
+| Read | Status |
+| --- | --- |
+| 954 solves, nothing trimmed: 893 CONVERGED, 60 NOT CONVERGED (all under A2, 53 at √10), 1 stopped on an error of the instrument at their first run | ✅ measured |
+| Part (a) of the author's registered read, A2 exterior: PARTLY READ, 11 AGREES, 7 NOT READ (each holds an A2 solve NOT CONVERGED); no key fails; the same in both reads | ✅ by the frozen rule; ⚠️ not blind |
+| Part (b), B exterior: MET, 9 MATCHES at ε = δ/10 (the formula within about 0.1 percent against a window of 5 percent), 9 NOT READABLE ON THESE GRIDS at ε = δ/30; the same in both reads | ✅ by the frozen rule; ⚠️ not blind |
+| Part (c), the size: NOT MET. The record: 6 OUTSIDE ONE POINT (all at the wall 100), 5 WITHIN ONE POINT, 109 NOT READ. The supplementary read: 47, 57 and 16 | ✅ by the frozen rule; ⚠️ not blind |
+| The trend toward ε = 0: exponents near 2 for both readings; in the record at δ = 0.003 alone, in the supplementary read at the three δ | ✅ measured, a print |
+| The print of amendment § IX: a zero within the grids' error wherever it reads; one line reads at the three δ | ✅ measured, a print |
+| Every control met with its failing input shown, except C-6 at its first try | ✅ measured |
+| A recomputation of every table from the end files, with an independent functional on the 954 stored profiles: no mismatch | ✅ measured |
+
+**Issues / blockers.** (1) Unvalidated instrument: one solve of the unweighted term stopped on a division that underflowed where the weak gap vanished at a trial point; no control and no self-test had exercised that corner, and that one end left C-6 not met, which withheld 54 keys of the unweighted column and with them most of part (c) and the ε reads at δ = 0.03 and 0.01. (2) 60 solves under A2 ended NOT CONVERGED, 59 of them at the descent's cap of 20000 iterations: A2 at √10 is not resolved at most walls. (3) The second try of C-6 was ruled by the maintainers on a rule that the plan does not contain; an audit of the record found this, and the first read was made the record. (4) No copy of the report script from before the rows was kept, so that its rules did not change after the rows rests on the run's log and on the check that the stored words are rebuilt exactly from the stored ends.
+
+**Deviations from plan.** The supplementary read (the guard, one solve run again, an identity check on the other 179 solves of the unweighted term, all identical bit for bit). Controls C-5 (extended) and C-20 evaluated per δ, readings of the maintainers; for C-20 the pooled reading was the stricter one. Two failing inputs did not fail in the way the plan says (C-0's pin moved the other way; C-17's was read from ends that did not converge), and C-20's cannot fail by construction. A margin held back in the projection, which trimmed nothing. The full list is § 10 of the findings.
+
+**Action needed.** The results go to the author in one post on the thread, with both reads and the order of events. The Hessian read under A2 follows in the author's order, with only the exactly null directions removed and the rest counted (the author's answer of 2026-12-11), under its own plan, audit and go; the faults of § 0 stay open until that plan answers them. The lattice descents, the census and the three runs on the parent card of version 6.1 have no plan. No cell of the scorecard moves: the read is at code level by the author's word.
+
+**Scope.** This licenses the energies of the symmetric continuous-core line on the action of M5.68 with δ fixed, on OpenWave's code, and the words of the author's registered read as scored by amendment 1, not blind. It says nothing on whether any line is a minimum, nothing on physical δ or on the parent card of version 6.1, and A2 at √10 is not resolved at most walls.
+
+**Findings.** Wherever the grids read it, the author's form A2 adds no term growing as the logarithm of the wall to the line's exterior, and the control form B carries the logarithm of the author's formula at ε = δ/10. The first-order sizes hold for A2 at the two smaller couplings and fail for B from 0.051 up: first order does not describe the relaxed line there. One solve stopped on a fault of the instrument, so most of part (c) is read only in a supplementary read made after the fact.
+
+**Research docs created / updated.** [`m5_70_findings.md`](m5_70_findings.md) (the record); the scripts [`m5_70_regular.py`](../scripts/m5_70_regular.py), [`m5_70_radial.py`](../scripts/m5_70_radial.py), [`m5_70_report.py`](../scripts/m5_70_report.py); data [`m5_70_summary.json`](../data/m5_70_summary.json); the plots `../plots/m5_70_*.png` (seven; the profiles and part (c) first); the [roadmap](../m5_roadmap.md) row and its change-log entry; one instrument and two anti-recipes in the [canonical registry](../m5_theory_canonical.md) (§§ 5.4 and 6).

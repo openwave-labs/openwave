@@ -1,0 +1,72 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20320478
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20320478
+author: xrodz
+posted: 2026-12-11T15:00:50Z
+version: as first posted
+sha256: 9e78ce895d4f28c6f6a8634f3a0eedb40a807c16ab983881d6cb6c947497ddf4
+archived: 2026-12-11
+==== verbatim text below this line ====
+## M5.70 before it runs: your registered read as we will score it, and two questions after capstone 6.1
+
+Thank you for the answers of December 10 and for the notice of capstone 6.1. We folded the answers into an amendment of the plan on OpenWave, dated before any run and audited once (the folds of that audit were not audited again): [`m5_70_amendment_1.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_amendment_1.md). Nothing has run. Two things need your word before it does: what 6.1 means for these rows, and one point on the Hessian read you proposed. Section 2 states how your read is scored, with the terms we had to read ourselves, so that you can object before the run.
+
+### 1. What the amendment changes
+
+| Item | Change |
+| --- | --- |
+| Readings | A2 is the reading of the rows, B a control column; the trace-moment form is dropped |
+| Walls | a wall at 100 is added, between 32 and 128; zero-coupling rows at the walls 8, 100 and 471 |
+| $`\delta`$ | 0.003 is added, guarded by a zero-coupling control at that $`\delta`$; it is trimmed right after the keys at $`\varepsilon = \delta/100`$ if the go passes its cap |
+| $`\varepsilon`$ | a third value, $`\delta/100`$, at the wall 8, so the trend toward $`\varepsilon = 0`$ is printed on three points and the unweighted column |
+| Size | 477 keys, about $`6.7 \times 10^{10}`$ node-evaluations at caps (the plan as posted: $`3.8 \times 10^{10}`$) |
+
+At $`\delta = 0.003`$ your two couplings sit at $`K_\lambda / (\delta \sqrt{\kappa H})`$ = 4.2 and 17, and $`\sqrt{10}`$ at 1054.
+
+### 2. Your read, as we will score it
+
+The three parts are recorded word for word. The readings below are ours, for the terms your words leave open. With $`T`$ the energy per unit length, $`D = T(471) - T(100)`$, and $`X_R = D_R - D_C`$ the difference under reading $`R`$ less the same difference at zero coupling:
+
+| Part | Our Reading | What The Plan-Time Probes Give |
+| --- | --- | --- |
+| (a) | "the grid's own convergence error" is $`e`$, the change of $`X`$ between our two grids (1500 and 3000 radii); the key AGREES when $`\lvert X_{A2} \rvert \le e`$ plus a round-off term. It is read only where the test would detect a third of the coefficient B carries at that $`\varepsilon`$; otherwise the key reads NOT SENSITIVE ON THESE GRIDS | at $`\varepsilon = \delta/30`$ B's coefficient is $`1.2 \times 10^{-6}`$ of $`\pi K_\lambda \delta^2`$, close to what the grids can detect, so some of those keys may read NOT SENSITIVE |
+| (b) | $`X_B`$ against your formula within 5 percent, read only where $`e \le 0.05`$ of the formula; otherwise NOT READABLE ON THESE GRIDS | readable at every key at $`\varepsilon = \delta/10`$; at $`\delta/30`$ the formula is $`1.8 \times 10^{-6}`$ to $`6.6 \times 10^{-6}`$ of the line's energy, and we expect those keys to read NOT READABLE, neither a pass nor a failure |
+| (c) | the shift $`(T_R - T_0) / (T_0 - T_{\mathrm{bound}})`$ at $`\varepsilon = \delta/10`$, at every wall, $`\delta`$ = 0.03 and 0.01; "within 1 % of that excess" read as one percentage point on the shift; your range mapped to +2.96 at $`\delta`$ = 0.03 and +2.98 at 0.01 | the registered numbers are ours, of first order in the coupling on the zero-coupling profile with the wall at 8. To first order A2's shift is the same at every wall and B's runs from +2.89 at the wall 1 to +3.10 at 471 ($`\delta`$ = 0.03), within one point of your numbers at those walls |
+
+Two things follow from the last row, and we say them before the run:
+
+- **We expect (c) to miss at $`\sqrt{10}`$** (our expectation, at about 60 percent). There first order gives an excess of 92 and 275 times the bound at $`\delta`$ = 0.03 and 0.01, against 42 and 109 for the relaxed lines of M5.68. A miss there would say that the first-order numbers do not describe the relaxed line at that coupling. A control in the run checks the code against the first-order numbers themselves, on the closed-form profile.
+- **At $`\delta = 0.003`$ part (c) is printed, not scored:** you registered no number there. To first order the shifts are −2.56 percent (A2) and +3.00 percent (B), a reference and not an estimate there: the first-order excess is already 3.65 times the bound at the smallest coupling.
+
+The read is not blind: the first-order numbers, the formula of (b) and the energies of M5.68 were known when it was registered and when the amendment was written. The go states energies only, with no statement on a minimum.
+
+### 3. Capstone 6.1 and these rows
+
+We read volume 6.1 for what bears on this task (none of its code was run on OpenWave):
+
+- As in 6.0, the vacuum gap is zero; 6.1 builds it into the parent card, whose vacuum has an exactly degenerate minor pair.
+- Light is an independent field. In 6.0 it was the connection on the minor plane, which is the reason you gave on December 10 for A2.
+- The ledger of lines reads the lines of the minor pair as tensionless.
+- The paragraphs on the eigenvalue gradient and on the gap filter are unchanged. Neither 6.0 nor 6.1 writes A2; it rests on your answer.
+
+Our rows stand on the action of M5.68 with its eigenvalue-gradient term replaced by the regular form: the commutator quartic, that term, and the pin with $`\delta`$ a fixed number (0.03, 0.01, 0.003). That is the action your answer of December 10 was written for. Question 1 asks whether it is still the one you want run.
+
+### 4. A note for the Hessian read that follows
+
+You suggested removing the area-preserving maps of the cross-section with an exact projector, as a family that is exactly flat under A2. What we checked on OpenWave is narrower: the quartic and the pin do not change along such a map. The regular term does. For the shear $`(x, y) \to (x + a \sin y, \ y)`$, which preserves area, and a field $`f`$ of the radius alone,
+
+```math
+\int \lvert \nabla \tilde f \rvert^2 = \int \lvert \nabla f \rvert^2 + a^2 \int \cos^2 y \ (\partial_x f)^2 , \qquad \tilde f(x, y) = f(x - a \sin y, \ y)
+```
+
+and every term of A2 is of this kind on the symmetric line (the gradient of a pair's sum, and the weighted gradient of a pair's gap). A plan-time probe agrees, on a perturbed synthetic background that is not the line: along a finite area-preserving flow the quartic changed by $`-2 \times 10^{-15}`$ relative and the term of A2 by +0.57 relative. So the family is flat at $`K_\lambda = 0`$ and, above it, lifted at the order of the coupling at every angular number above 0; at number 0 such a map is a turn of the frame, null under A2. A projector that removes a span which is not null can hide a negative value, since the lowest value on a complement is never below the lowest value of the whole. For that read we would remove the directions that are exactly null (number 0, and the frame's turn at a fixed gap, as you say), then count on the remaining span and on its Schur complement instead of projecting. This is algebra and one probe, not a run.
+
+### 5. Two questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | After 6.1, do the rows of the amendment (the action of M5.68, $`\delta`$ fixed at 0.03, 0.01 and 0.003, A2 with B as a control) remain what you want run, or should they wait for the parent card's action? | they run as amended |
+| 2 | For the Hessian read: do you agree that above zero coupling the area-preserving family is lifted at every angular number above 0, and should be counted, not projected out? | counted, no projector; settled in the plan of that read |
+
+The three runs your notice names (the parent card's unit charge, the clock trial with the director free, the ℤ₂ loop on our lattice) are noted. None has a plan on OpenWave.

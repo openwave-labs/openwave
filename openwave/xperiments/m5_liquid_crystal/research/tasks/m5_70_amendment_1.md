@@ -217,3 +217,17 @@ Version 6.0 of the author's volume (10 December 2026, volume 1, the text file of
 | ε = δ/100 at walls other than 8; part (b) at ε = δ/100 | the trend in ε is read at the wall 8 |
 | part (c) scored at δ = 0.003 | no number registered there; printed |
 | parts b and c of the stub | not in this go |
+
+## IX. The author's answer of 2026-12-11, and one print added (appended 2026-12-11)
+
+The question § VII left for the author was put on the thread, and the author answered it the same day ([discussioncomment-20320610](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20320610); [recorded](m5_70_task_details.md#the-authors-answer-to-the-two-questions-of-the-amendment-post-2026-12-11); [thread record](m5_32_convo.md)): "Run the rows as amended. The M5.68 action with δ = 0.03, 0.01 and 0.003, and A2 with B as the control, is still what I want." The author quotes the result "as on the M5.68 action, not as the parent card's." No row, key, control, word, score or trim step of §§ I to VIII changes.
+
+**One print is added, with no word and no solve.** The author states an expectation: "If the A2 differences X_A2 shrink toward zero as δ → 0 at fixed ε/δ, that is the continuity check 6.1 needs." The keys of part (a) hold those differences. For each coupling and each of ε = δ/10 and δ/30, one line lists, at δ = 0.03, 0.01 and 0.003, on the 3000-radius ends with the 1500-radius values beside:
+
+| Printed | What It Is |
+| --- | --- |
+| $`X_{A2}`$ and $`e_{A2}`$ | the difference and the grids' error of (22) |
+| $`X_{A2} / (\pi K_\lambda \delta^2 \ln 4.71)`$ | the same difference as a coefficient of $`\ln R`$ in the unit of § III's sensitivity print (the energies scale with $`\delta^2`$, so the bare difference falls with δ under any reading) |
+| the word of part (a) on that key | as scored in § III, unchanged |
+
+This is OpenWave's way of showing the author's sentence; it is not a part of OW70-R and is not scored. Where part (a) AGREES at each δ, the print shows a zero within the grids' error three times and no trend can be fitted. If step 3 of the trim removes δ = 0.003, the line stands on two δ and the missing one is listed under "Not computed". This section was written by the maintainers after the audit of this amendment and was not audited.
