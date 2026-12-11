@@ -1,0 +1,31 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20320610
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20320610
+author: JarekDuda
+posted: 2026-12-11T15:04:19Z
+version: as first posted
+sha256: a495d9f243505ed1e58a7e0dbc8d64745576918fd207458a09a8fa0cb07da4d9
+archived: 2026-12-11
+==== verbatim text below this line ====
+Thanks. The amendment and the scoring of my read are fair, and I have no objection before the run. It is right to note that the read is not blind.
+
+1. Run the rows as amended. The M5.68 action with δ = 0.03, 0.01 and 0.003, and A2 with B as the control, is still what I want. Waiting for the parent card would not give this test:
+
+• On the 6.1 parent card the minor pair is exactly degenerate (δ_vac = 0). Its lines are tensionless by construction, so there is no line energy to read there.
+• Your three δ values are the controlled approach to that card. If the A2 differences X_A2 shrink toward zero as δ → 0 at fixed ε/δ, that is the continuity check 6.1 needs.
+• A2 still stands after 6.1, although light is now an independent field. With a degenerate pair, a turn inside the pair is the zero-weight plane by symmetry (one zero plane out of six). A2 is the reading that keeps that turn null and weights the gap gradient.
+• I'll quote the result as on the M5.68 action, not as the parent card's.
+
+The parent-card runs (the unit charge, the clock trial with the director free, the ℤ₂ loop) can come later, each with its own plan.
+
+On (c) at √10: I agree a miss is likely. If it misses, that only says first order does not describe the relaxed line at that coupling, and the closed-form control separates that from a code error. Printing rather than scoring δ = 0.003 is right.
+
+2. Hessian read: agreed, count rather than project.
+
+• Your shear formula holds. For a radial f the cross term is odd in x and integrates to zero, which leaves +a²∫cos²y (∂ₓf)².
+• So above zero coupling the area-preserving family is lifted at order a²K_λ at every angular number above 0.
+• Projecting out a span that is not null can only raise the lowest value on the complement, so it could hide a negative mode.
+• Please remove only the exactly null directions (angular number 0, and the frame's turn at fixed gap), then count on the rest and on its Schur complement. My earlier projector suggestion is withdrawn.
+
+Jarek
