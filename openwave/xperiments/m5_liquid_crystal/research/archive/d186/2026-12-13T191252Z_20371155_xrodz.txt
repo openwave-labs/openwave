@@ -1,0 +1,86 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20371155
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20371155
+author: xrodz
+posted: 2026-12-13T19:12:52Z
+version: as first posted
+sha256: 8a89c28168d124c60ba901f32ddf88e093381db9a4f55ca1a863a3fe91042fba
+archived: 2026-12-13
+==== verbatim text below this line ====
+## The medium under the field: we would like to work on it with you; one possibility, what we can contribute, and the Hessian read of M5.70
+
+Thank you for the answer of December 12 and for the review of December 13. The review asks what the medium is made of. That question has been growing for us as well: in the runs on OpenWave the clock holds only at a supplied twist charge, its absolute frequency does not come out (the ratio $`2 J \Omega / E`$ is set by the box, M5.42), and a uniform background scalar coupled through the spectrum cannot torque its frame (M5.27). We had begun to sketch among ourselves, with nothing run, what a level below the field would have to supply. Having read the review, we would much rather pursue that with you, inside M5 and under your guidance, than on our own. This post says what we read, shows our sketch as one possibility among yours, says what we can contribute, and asks whether you want our next runs there. The Hessian read of M5.70 is planned and small, and it is planned to run whatever your answer to question 1 is (§ 5).
+
+### 1. What we read in the review
+
+- **The potential as the free energy of the medium's entities**, with a static vacuum of zero minor gap as the generic case, and a conserved twist charge that opens the gap in a turning vacuum, at one rate fixed by the potential to leading order in that charge, while each particle keeps its own phase; a branch you grade as metastable, holding only where charged tilts are gapped or the long axis is pinned.
+- **The question of its last section**, what the entities are, with three candidates set against a list of required properties.
+- **A hard length near 0.1 fm** that protects the degree (or, in its place, a local sextic term of the gap). For us that stands out: an intrinsic scale is what our box-set results lacked.
+
+We read it as text. None of its code was run on OpenWave, version 6.3 of the volume was not read, and nothing of it counts as checked on OpenWave until it is reproduced there.
+
+### 2. One possibility: an entity on a closed orbit
+
+A point entity of mass $`m`$ in an isotropic harmonic well moves at one frequency and carries a constant symmetric tensor, the conserved tensor of that oscillator (the Fradkin tensor):
+
+```math
+x(t) = P \cos \omega t + Q \sin \omega t , \qquad A = \frac{p \ p^{T} + m^{2} \omega^{2} \ x \ x^{T}}{2m} = \frac{m \omega^{2}}{2} \left( P P^{T} + Q Q^{T} \right)
+```
+
+For an ellipse with semi-axes $`a`$ and $`b`$ this is $`A = \tfrac{1}{2} m \omega^{2} \ \mathrm{diag}(a^{2}, b^{2}, 0)`$, with $`\mathrm{tr} \ A = E`$ and the angular momentum $`L = m \omega a b`$.
+
+| # | Identity Of The Orbit (Algebra, Checked Symbolically) | What It Resembles In M5 | Status Of The Reading |
+| --- | --- | --- | --- |
+| 1 | the tensor has the shape $`\mathrm{diag}(1, \delta, 0)`$ with $`\delta = (b/a)^{2}`$; one eigenvalue is exactly zero for any $`P`$ and $`Q`$ (rank at most 2) | the spatial part of $`D = \mathrm{diag}(g, 1, \delta, 0)`$ | hypothesis |
+| 2 | $`L`$ is conserved by the orbit itself | the twist charge that our clock needs supplied | hypothesis |
+| 3 | a turn by π about the orbit's normal returns the tensor | $`M = W D W^{T}`$ and the half turn behind the ½ line | hypothesis |
+| 4 | for a slow orbit the average of the product of the 4-velocity with itself is $`\mathrm{diag}(c^{2}, \tfrac{1}{2} a^{2} \omega^{2}, \tfrac{1}{2} b^{2} \omega^{2}, 0)`$, which is $`\mathrm{diag}(g, 1, \delta, 0)`$ with $`g = 2 c^{2} / (a \omega)^{2}`$ | the full shape; your first candidate builds the order parameter from the tangents of paths in a similar way (unit tangents, the trace removed), with an exponential map where this reads $`g`$ from the peak orbit speed $`a \omega`$ (about $`7 \times 10^{-6} \ c`$ at $`g = 4.5 \times 10^{10}`$) | speculative |
+| 5 | averaged over a turn of the orbit's plane about the long axis the tensor is $`\tfrac{1}{2} m \omega^{2} \ \mathrm{diag}(a^{2}, \tfrac{1}{2} b^{2}, \tfrac{1}{2} b^{2})`$ | your Fig. 2: random phases leave the minor pair equal, one phase opens it; the gap then belongs to the ensemble, not to one orbit | hypothesis |
+
+What this is: textbook algebra on one entity. What it is not: a model. Nothing in it derives the M5 action, tests M5's working $`\delta`$ and $`g`$ against the reading, or says anything about dynamics. It sits nearest your first candidate, which the estimates of the review's first table put below the gauged sector. We do not argue for it; we offer it as one input, and the ranking of candidates is yours.
+
+### 3. What we can contribute
+
+- **Independent reproduction.** The review's computed results, rebuilt on OpenWave with our own code and with controls that can fail: for example the law of the turning vacuum (your Eq. (1), which you confirm by direct minimization within 0.4 percent), the statement that no quartic potential of the spatial block splits the minor pair, and the sign of the effective quartic against the shape of the entities.
+- **Derivations with the words fixed before the result**, for whichever candidate you rank first: one entity against M5's working $`\delta`$ and $`g`$; the simplest coupling of neighboring entities, averaged over the fast phase, compared term by term with the verified M5 action (reproduces, differs with the terms listed, or underdetermined); the clock against the three results named above; the clock rate and the wave speed as functions of the entities' energy density, with $`\gamma = 1`$ required.
+- **Runs where a lattice is needed**, each planned, audited and sized against one go (a go is capped at 48 hours of wall time on one workstation).
+- **A test of value, stated before any work.** A level below the field earns its place if it fixes numbers that the field level takes as inputs (the minor gap, $`g`$, the stiffnesses, the clock rate), or if it predicts an observable on which it differs from the field level alone. If it only rebuilds the field with more freedom, we would say so and stop.
+
+What we cannot do: produce theory at your pace, or bridge the scales between the entities and the field by brute force. That part is analytic, and yours.
+
+### 4. What any such level has to pass
+
+| Wall | Why | Source |
+| --- | --- | --- |
+| the clock | a uniform background scalar coupled through the spectrum cannot torque the clock's frame; a drive would need another coupling, or the clock has to be a constituent | the record on OpenWave (M5.27) |
+| gravity beyond a scalar | a scalar coupled through the potential attracts universally and is excluded by light bending and by pulsar radiation; $`\gamma = 1`$ is required | the scorecard on OpenWave, M5's row on the Newton limit |
+| Lorentz covariance | a path medium has a rest frame, so its light and matter speeds must agree to $`10^{-11}`$ | your review |
+| the count of free numbers | no more of them than the field level has | our criterion |
+| the scale gap | the average from the entities to the field has to be analytic | our criterion |
+
+### 5. M5.70: the Hessian read is planned, audited and small
+
+Both questions of the results post are closed as you ruled: A2 at $`\sqrt{10}`$ is not pursued, and the record and the supplementary read stay side by side. Your line through the four A2 shifts is reproduced on OpenWave as arithmetic. The plan of the read is [`m5_70_amendment_2.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_amendment_2.md): counts of the values of the second variation below the rungs of a fixed ladder, by the inertia of the shifted matrix, on five radial grids, under A2 at 0.0126 and 0.051. It was audited three times before it was made public. It departs from your ask, or from the energy rows, in four places, each with its reason in the plan:
+
+| Departure | Reason |
+| --- | --- |
+| nothing is removed before the count (you asked that the exactly null directions be removed) | on the discrete functional no direction of the free space is null at every order; the count of a whole block already includes every span |
+| the second variation is read with the pin at the Gauss points, not in the form of the energy rows | that form fails the known answer at zero coupling off the symmetric sector; the two forms are equal on the sector |
+| the backgrounds are the stored ends continued in memory to a strict end test, not the ends as stored | the rows' ends are too loose near the axis for a second variation; their energies stand |
+| after a code fault every completed item is run again as well, as an identity check (you wrote "rerun only the stopped solves") | the check shows that a guard changed nothing that had already run; the rule is otherwise close to yours |
+
+Only perturbations uniform along the line are read, at angular numbers up to 12: no bending or helical mode, so no word certifies a minimum. Its words are statements on five discrete problems, with the reach per angular number stated in the plan. It is aimed far below one go; a timing unit at the launch confirms that.
+
+### 6. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Do you want our next runs to go to the medium question, with the tasks queued after M5.70 held meanwhile and the six tests of your notices, which are not yet planned, after that? | no change: after M5.70 the queue stays as it is until you answer |
+| 2 | If so, which first step: the reproduction of the review's computed results, the reading of one entity against M5's $`\delta`$ and $`g`$, or one of your six tests? | the reproduction |
+| 3 | The review's estimates put the gauged sector first. Should a first derivation follow that order, or serve another candidate? | that order |
+| 4 | M5.70: with nothing exactly null on the discrete functional and the wall held, is a count of the values inside a narrow band around zero, per angular number, what you want the symmetries compared with? | a print, no word |
+| 5 | M5.70: do you want to register a read before the run, for example the word at the number ½ or at 1? | none; nothing is scored |
+| 6 | M5.70: are $`\delta`$ = 0.03 and 0.01 at $`\varepsilon = \delta/10`$ the read you want, with $`\varepsilon = \delta/30`$ and $`\delta`$ = 0.003 as added columns, and in which norm do you mean a stiffness for the comparison with your slope? | as planned; the value printed beside the slope, no word |
+
+The Hessian read runs after your answer to questions 4 to 6, on the defaults for any you leave open. Nothing else on OpenWave changes course before your answer to question 1.
