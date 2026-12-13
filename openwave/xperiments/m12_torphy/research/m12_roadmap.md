@@ -1,0 +1,47 @@
+# M12 / TORPHY (TORUS PHYSICS), ROADMAP
+
+> Column roadmap. Index of work only; results live in the task documents. Live: [IN PROGRESS](#in-progress). Queued: [BACKLOG](#backlog). Closed: [DONE](#done). Reading rules: [§ CONVENTIONS](#conventions). The author creates and orders the tasks here.
+
+## IN PROGRESS
+
+| TaskID | Title | Description | Gated By |
+| --- | --- | --- | --- |
+
+## BACKLOG
+
+> The certification gate first, maintainer-run. Every later row is the author's to create, in the pull request that brings the task.
+
+| TaskID | Title | Description | Gated By |
+| --- | --- | --- | --- |
+| 🚧 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | STAGED 2026-12-13. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged (the axis step then taken from the author's answer, or the default) + the plan's audit + maintainer go |
+
+## STATUS AT A GLANCE (2026-12-13)
+
+| Question | Answer |
+| --- | --- |
+| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)). The column's pages and its `MODELS.md` column arrive with the scaffold ([T13](../../../../dev_docs/tasks/t13_task_details.md)). No cell is tested |
+| What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [M12.1 document](tasks/m12_1_task_details.md#the-system-the-authors-specification-restated) |
+| What kind of column? | Tier 2 as filed: evolution equations written directly. A maintainer check found them to be the Hamilton equations of one energy function |
+| What is outside the column? | By the author's last comment: the application's two checks; the lattice, the dimension and the couplings are postulates. The closed-form invariants and the declared metric were declared beside the earlier pin, read as holding for this one |
+| Who runs what? | Maintainers run M12.1. The author runs and brings every later task, on the author's own compute. Maintainers review, at maintainer pace |
+
+## CONVENTIONS
+
+> Standing reading rules. Dated events live in [§ CHANGE-LOG](#change-log).
+
+**Spec of record.** Until the scaffold brings the canonical document, the specification of record is the author's comment of 2026-12-13 on discussion #790, restated with its hash in the [M12.1 document](tasks/m12_1_task_details.md). The column scores one pinned candidate at a time: a changed equation is a new candidate with its ancestry kept.
+
+**Task IDs.** `M12.<n>`, allocated by whoever creates the row, in the same pull request ([`ROADMAP_STANDARDS.md`](../../../../dev_docs/ROADMAP_STANDARDS.md) § 6). Every script, data file and finding carries the id of a registered row.
+
+**Mode of work.** Headless first. No launcher and no GUI until a cell exists.
+
+**Standing rules.** Terms before runs: a result that will claim a cell files its gates and inputs first. The run record stays in the author's repository at a pinned public commit; the pull request brings the method note ([`METHOD_NOTE.md`](../../../../dev_docs/METHOD_NOTE.md)) and a small script that regenerates the headline number. Adversarial audit on substantive claims ([`AI_HYGIENE.md`](../../../../AI_HYGIENE.md) § 1). One pull request per concern.
+
+## DONE
+
+| TaskID | Title | Description | Completed |
+| --- | --- | --- | --- |
+
+## CHANGE-LOG
+
+**COLUMN ADMITTED, ROADMAP STAGED AHEAD OF THE SCAFFOLD (2026-12-13).** The application on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) was admitted as M12 on the field system the author wrote out in the thread that day, after the first description of the process was withdrawn. Every row opens at 🚧. M12.1 is registered as the certification gate, from the author's own offer, and it asks the author for one definition (how an axis step of the stepping scheme is taken), with a default if none arrives before the scaffold is merged. The scaffold, the `MODELS.md` column, the roster and the invitation are the platform task [T13](../../../../dev_docs/tasks/t13_task_details.md).
