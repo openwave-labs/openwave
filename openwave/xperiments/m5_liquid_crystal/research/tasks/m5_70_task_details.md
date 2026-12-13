@@ -656,4 +656,4 @@ The author answered the post that carried the plan on 2026-12-13 at 19:23 UTC ([
 
 **On the departures of the plan** the answer says nothing; the post stated them with their reasons, and the read runs with them as planned.
 
-**What follows.** The user's go for the Hessian read. By the same answer the next runs after this task go to the question of the medium under the field, and the tasks queued behind this one are held; that route's tasks are opened in the roadmap by a later landing.
+**What follows.** The user's go for the Hessian read. By the same answer the next runs after this task go to the question of the medium under the field, and the tasks queued behind this one are held; that route's tasks are opened in the roadmap by a later landing. The go was given on 2026-12-13, and the route was filed the same day as the series [M5.71](m5_71_task_details.md).
