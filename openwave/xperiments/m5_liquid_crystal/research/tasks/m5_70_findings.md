@@ -752,6 +752,7 @@ Every reading of an ambiguous sentence and every deviation that touches a word, 
 | A2 at √10 at most walls | its solves end NOT CONVERGED on 3000 radii; the keys read NOT RESOLVED |
 | bending or helical modes, fields varying along the line | the sector (5) only |
 | physical δ, the parent card of version 6.1, the author's discretization | not in these rows (amendment §§ VII to IX) |
+| the profile of an end at its first nodes (added 2026-12-13) | found while the Hessian read was planned ([amendment 2](m5_70_amendment_2.md) § XII): on several stored ends the first node's half-gap sits at the value of the closed-form seed while other ends of the same key moved off it, and the solver's end test rests on a difference quotient that is not accurate at the first nodes. The energies and the words of this record stand: by the solver's own measure every end is within about $`10^{-13}`$ of its energy, and in a zero-coupling check, continuing ends of that kind to their stationary profile changed the energy by $`2 \times 10^{-13}`$ to $`4 \times 10^{-12}`$ of itself, more than four orders of magnitude below the grids' error on the differences that part (a) reads. The change was not measured on the rows' own ends; the record of the Hessian read prints it per end. A second variation cannot be read on these ends as stored |
 
 ## 12. Not computed
 

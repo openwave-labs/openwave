@@ -1,0 +1,47 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20347924
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20347924
+author: JarekDuda
+posted: 2026-12-12T19:11:34Z
+version: as first posted
+sha256: 19ee582de059e45631435d35befcd6e8eb4c12435b58ff4d6cd72bfd7f01041d
+archived: 2026-12-13
+==== verbatim text below this line ====
+**LdGS 6.2 and three companions released (12 Dec 2026)**
+
+- Capstone 6.2: https://doi.org/10.5281/zenodo.23994958
+- BetaKnots 6.0: https://doi.org/10.5281/zenodo.24873534
+- Effective vortices 9.0: https://doi.org/10.5281/zenodo.24584652
+- de Broglie clock 3.0: https://doi.org/10.5281/zenodo.24246614
+
+(All-versions DOIs. The four papers share one ledger table of observables by action. The cover board is attached.)
+
+**What is new in the nucleon sector** (S = exact, C = computed, H = hypothesis):
+- **Baryon number** is the winding of the top eigenline u of M. The kinetic family g⁻²ⁿ tr(∂Mⁿ∂Mⁿ) tends to 2|∂u|², the Skyrme term. It puts zero stiffness on the charge director, as the hydrogen and helium bounds on lines between bound charges require (S).
+- **2108's quartic** is the Skyrme term of u. Coulomb comes from Maxwell (S).
+- **The Vortex Model of the Nucleus (v18)** lives in the same sector: its quaternion is u, and its nucleon card reproduces to four digits (C).
+- **The anchored nucleon.** With f_π and Δ−N fixed from experiment: e = 4.26, M = 1629 MeV, g_A = 0.90. With dynamical ρ, ω, g_A = 1.01–1.04 (C).
+- **The effective level** takes the measured pion coupling as input. It gives (C):
+  - the deuteron's η within 0.4–2% and Q_d within 3%;
+  - the Δ width;
+  - the valley of β stability (39 nuclides, 0.8–1.2 charge units rms, nothing fitted);
+  - α at 28.2 MeV and 1.672 fm.
+- **The proton** is protected by the medium's own top-gap barrier, with nothing imported (C for the thresholds, H for the reading):
+  - with the sextic, the pin needs H ≥ (291 GeV)⁴;
+  - the quartic alone, melting at the Planck scale, gives a decay action of 73.6 against Super-K's 76;
+  - tensor-sector dark solitons need (213–274 GeV)⁴;
+  - both scales sit near the electroweak scale.
+
+**Constraints:**
+- Every time-even bosonic term tested keeps g_A on one line with Δ−N. Spatial rings carry no axial current, and the ring's half-turn label can be shrunk away: the fermion sign comes from the chiral degree.
+- Static B = 2 binds by 140–143 MeV.
+
+**Three tests that your relaxations could run directly:**
+1. **Photon gate.** In the δ_vac = 0 vacuum (degenerate minor pair), is the pair's twist mode a linear massless mode with two polarizations, coupled to the degree current? If so, the independent Maxwell field is no longer needed.
+2. **Proton unwinding.** What is the energy of the saddle where the top gap closes at one point and the degree changes, and how does it scale with the top-gap stiffness? This compares directly with our Θ(H).
+3. **The missing g_A term.** What Berry phase does the degenerate minor pair pick up when transported around a charged core? This is the one native candidate left for the term linear in the rotation that g_A needs.
+
+A column of your numbers in the shared ledger would be welcome.
+
+cc @xrodz @vantasnerdan @mjmikulski

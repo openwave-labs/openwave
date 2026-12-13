@@ -1,0 +1,48 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20369468
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20369468
+author: JarekDuda
+posted: 2026-12-13T17:32:34Z
+version: as first posted
+sha256: f5ebc3810ae72eb82b9ed1b24637e83b0c986cc41191398aed1263e2859b4cc0
+archived: 2026-12-13
+==== verbatim text below this line ====
+**What is the medium made of? Superfluid liquid crystals v1.0 (13 Dec 2026)**
+
+Every field model of particles in this thread needs a deeper medium: something that carries orientation, phase and topological lines. The new review asks what that medium could be, starting from the laboratory media that already have both orientation and phase coherence: helium-3, spinor condensates and nematics.
+
+- Superfluid liquid crystals v1.0 (new): https://doi.org/10.5281/zenodo.25161157
+- Capstone 6.3: https://doi.org/10.5281/zenodo.23994958
+
+(All-versions DOIs. Page 1 of the review is attached.)
+
+The review follows three candidate parents down the chain medium → field → lines → nucleon → nuclei → weak decays:
+- labelled 4D paths;
+- a pair condensate;
+- a gauged chiral sector.
+
+Eight computation rounds by Sol were replayed and checked independently, and five reviews were applied. Grades below: S = exact, C = computed constraint, H = hypothesis.
+
+**Exact (S):**
+- **Three vortex classes.** Only the founding spectrum (g, 1, ε, ε) gives exactly three. With four distinct eigenvalues there are 15 nontrivial elements in 9 free-loop classes, and they do not all commute.
+- **Baryon number is a linking number.** The degree of a gapped top axis is the linking of two regular preimage curves: a ring around a line.
+- **Parity rule for linked loops.** Two loops of non-commuting classes linked an odd number of times must carry a connecting string (a rung). Evenly linked pairs need none.
+- **Proton.** If the top gap cannot vary faster than over a length ℓ, every degree-changing path costs at least 76ħ (the Super-K bound) once ℓ ≥ 0.082 fm at the assigned pin. A Lorentz-invariant length needs only 0.0034 fm. A local sextic gap term with a scale of about 2.5 GeV or less gives a floor with no hard length at all.
+- **Two orthogonal quartets.** The six rotations split 3 + 2 + 1: three top-axis tilts, two long-axis tilts, and one unbroken twist (the clock).
+
+**Constraints (C):**
+- No term quadratic in derivatives protects the degree.
+- A carried charge cloud cannot be the electron's current: it needs √3·c, caps the moment at ½μ_B, and fails hydrogen and LEP.
+- s = E·R/ħc is about α for charged leptons and 4–32 for nucleons and light nuclei. So the electron has to be computed over the field's histories, not from one stationary solution. Sine-Gordon at β² = 4π is the precedent: an extended kink whose current is exactly point-like.
+
+**Three tests your relaxations could run directly:**
+1. **Rung parity.** Relax two loops of anticommuting classes, linked once and linked twice. Is a rung present only for the single link?
+2. **Sextic floor.** With −c₆(∂d)⁶ on the top gap: what is the saddle action of a local gap closure, and does the B = 1 nucleon stay unchanged?
+3. **Light.** In a two-quartet frame, do the two long-axis tilts propagate as two transverse modes, with a Gauss constraint and no mass?
+
+**A lab hook.** Rungs left by colliding non-commuting vortices in cyclic spinor condensates were predicted in 2009 (Kobayashi et al., PRL 103, 115301) and are still unobserved. The parity rule adds a sharper prediction: odd-linked pairs keep a rung, even-linked pairs do not.
+
+cc @xrodz @vantasnerdan @mjmikulski
+
+<img width="1100" height="1385" alt="Zrzut ekranu 2026-12-13 181538" src="https://github.com/user-attachments/assets/6f7051a6-d776-4dee-9100-c7e431d46efa" />

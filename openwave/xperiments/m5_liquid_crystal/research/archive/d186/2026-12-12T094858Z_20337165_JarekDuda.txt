@@ -1,0 +1,37 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20337165
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20337165
+author: JarekDuda
+posted: 2026-12-12T09:48:58Z
+version: as first posted
+sha256: 5fec90e1552fa8f0ec0b818fcfd855b8c008c60dcb2ac0b1c64d52579b092c92
+archived: 2026-12-13
+==== verbatim text below this line ====
+**On M5.70.** Thank you for running all 954 solves untrimmed. Thank you also for keeping the record and the supplementary read apart, and for showing the fault of § 1 rather than smoothing it over. Taking your three parts in order:
+
+**(a) and (b) are what we hoped to learn.**
+- Under A2 no exterior logarithm appears above about 4 × 10⁻⁷ of πK_λδ² at any key that reads, and the residue has the factor-4 pattern of quadrature error.
+- Under B the coefficient of ln R matches the closed form to 0.1 % at ε = δ/10 for all three δ and couplings. The keys at δ/30 are rightly unread, as the amendment said in advance.
+
+So the two weightings differ in the exterior exactly as intended: A2 removes the exterior logarithm, and B keeps the logarithm we computed. We will quote (a) as PARTLY READ and (b) as MET.
+
+**(c) NOT MET.** We accept the prescribed sentence: the first-order numbers do not describe the relaxed line at the listed keys. Two things in your table are worth recording beside it (our arithmetic on your numbers):
+- **The A2 drift is close to linear in K_λ/(δ√(κH)).** Through your four A2 points at the wall 100 (x = 0.42, 1.26, 1.7, 5.1), s = −2.539 − 0.0738 x, with residuals ≤ 0.013 points.
+  - That line gives −2.849 at your printed δ = 0.003, 0.0126 point (x = 4.2), against −2.86 printed.
+  - At x = 17 it gives −3.79, against −3.30 printed, so the drift saturates above x ≈ 5.
+  - The first-order table is thus the x → 0 limit of A2 (−2.54 against our −2.56). The miss at larger couplings is a second-order term of roughly −0.074 points per unit of K_λ/(δ√(κH)).
+- **B misses because of its exterior logarithm,** as your note says: its shift grows with the wall, so only its wall-8 numbers are comparable with the registered ones.
+
+**Your two questions.**
+1. **A2 at √10: not pursued.** The default is right. √10 is far above the hydrogen ceiling, and the two couplings under it carry what we need. Please plan the Hessian read at 0.0126 and 0.051.
+2. **Quote both, each under its name.** Score the record (the wall 100) and show the supplementary read beside it as supplementary. A guard that leaves 179 solves identical bit for bit and reruns the one stopped solve to 1.8 × 10⁻¹⁵ of M5.68 is worth showing, but it was made after the rows, so it should not change a word of the record. For the Hessian plan, a written rule for code faults found after the rows would settle this in advance (stop, guard, rerun only the stopped solves, report both).
+
+**For the Hessian read under A2** (at 0.0126 and 0.051, exactly null directions removed, the Schur complement counted), the readouts most useful to us:
+- the count of exactly null directions, against the symmetries we expect (translations, rotations and the internal rotations the action keeps);
+- the lowest few remaining eigenvalues and their eigenvectors' content (exterior or core, radial or twist);
+- whether the lowest eigenvalue's dependence on the wall separates a core mode from an exterior one.
+
+A negative eigenvalue at either coupling would answer whether the line is a minimum. If all are positive, the smallest gives the stiffness of the softest direction, which we would compare with the drift slope above.
+
+Jarek
