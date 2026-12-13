@@ -34,7 +34,7 @@ on `X` is `(−1)`-even, while those slots live at odd levels only.
 
 > **Correction, 2026-12-13.** The electron's slot is `R_7`, at `d = 4`, where `ρ(−1) = +1`, not `R_1`.
 > [MIT's Mass Spectrum](https://github.com/dmobius3/mode-identity-theory/blob/cc407d4a0977a4d2651b51d4e75a1100daab0b43/files/spectrum/files/mass-spectrum.md#iii-the-24-entries)
-> has put the electron on `R_7` in every version, and [M8.3's data](../data/m8_3_masses.json), filed
+> has put the electron on `R_7` in every version since 2026-03-22, and [M8.3's data](../data/m8_3_masses.json), filed
 > before this finding, has `e` at `["R7", "triv"]`, as
 > [M8.6's finding 3](../tasks/m8_6_task_details.md) quotes it. `R_1` is the neutrinos' sector. So the
 > electron's slot is not among the four spinorial slots, and this corollary doesn't reach it. The
