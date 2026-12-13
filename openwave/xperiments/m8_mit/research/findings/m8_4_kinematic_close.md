@@ -32,6 +32,16 @@ nontrivial McKay slot.
 among them the electron slot `R_1` at `d = 1`, are absent for the simplest reason: everything
 on `X` is `(−1)`-even, while those slots live at odd levels only.
 
+> **Correction, 2026-12-13.** The electron's slot is `R_7`, at `d = 4`, where `ρ(−1) = +1`, not `R_1`.
+> [MIT's Mass Spectrum](https://github.com/dmobius3/mode-identity-theory/blob/cc407d4a0977a4d2651b51d4e75a1100daab0b43/files/spectrum/files/mass-spectrum.md#iii-the-24-entries)
+> has put the electron on `R_7` in every version since 2026-03-22, and [M8.3's data](../data/m8_3_masses.json), filed
+> before this finding, has `e` at `["R7", "triv"]`, as
+> [M8.6's finding 3](../tasks/m8_6_task_details.md) quotes it. `R_1` is the neutrinos' sector. So the
+> electron's slot is not among the four spinorial slots, and this corollary doesn't reach it. The
+> theorem above does, since `R_7` is one of the eight nontrivial slots, and the result is unchanged.
+> The [roadmap's change-log entry](../m8_roadmap.md#change-log) of 2026-08-18 and the check script's
+> docstring and its check B line carry the same slip.
+
 **Control.** Sections of the flat twisted bundle `E_ρ` over `X` draw exactly on the
 `ρ`-isotype of the cover tower and first occur at `n = d(ρ)`: the T-a ladder is realized,
 with eigenvalue ladder `d(ρ)(d(ρ)+2)/R²`, precisely in the twisted sectors. The target
