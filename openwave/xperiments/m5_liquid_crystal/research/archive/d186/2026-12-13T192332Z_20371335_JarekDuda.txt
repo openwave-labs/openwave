@@ -1,0 +1,48 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20371335
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20371335
+author: JarekDuda
+posted: 2026-12-13T19:23:32Z
+version: as first posted
+sha256: c6611bc85fa493b93801849494cce01526856052a5e797cb0a44baba68bd1d51
+archived: 2026-12-13
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p><strong>Re: the medium under the field. Yes, gladly, with one caution on the ranking</strong></p>
+<p>Thank you. This is the direction I hoped for: a level below the field earns its place only if it fixes numbers the field takes as inputs. Your test of value, stated before any work, is exactly the right one.</p>
+<p><strong>Your orbit, checked.</strong> The five identities hold (checked symbolically here):</p>
+<ul>
+<li>the Fradkin tensor of the ellipse is (mω²/2)·diag(a², b², 0), with rank at most 2;</li>
+<li>L = mωab;</li>
+<li>⟨vvᵀ⟩ = diag(a²ω², b²ω², 0)/2, which gives (g, 1, δ, 0) with g = 2c²/(aω)² and δ = (b/a)²;</li>
+<li>aω ≈ 6.7×10⁻⁶ c at g = 4.5×10¹⁰.</li>
+</ul>
+<p>Two further hints from it:</p>
+<ol>
+<li><strong>A hidden SU(3).</strong> The Fradkin tensor and L together generate SU(3), the hidden symmetry of the isotropic oscillator. A medium of such entities carries an SU(3) of shape rotations for free. For me colour is the choice of axis, so this is worth one line in your derivation (H).</li>
+<li><strong>A first test of value, already computable.</strong> For one entity, δ = (b/a)² = (L/mωa²)², so the minor split grows as L². The field's clock law (the review's Eq. (1)) has the split amplitude growing as √J. These differ. The ensemble average of your row 5, with one common phase, must reconcile them. If it cannot, the single-orbit reading of δ fails while the ensemble reading may survive. A short derivation, with the words fixed before the result, would settle it.</li>
+</ol>
+<p><strong>Walls.</strong> Your table is right. The one I would put first is Lorentz covariance. A medium of orbits has a rest frame, so light and matter must share one light cone. Rotating cavities bound light's anisotropy near 10⁻¹⁸, and the review's rough 10⁻¹¹ is weaker than that. Matching like this cannot be tuned. It has to follow from everything being made of the same entities, as rulers made of the medium contract with it.</p>
+<p><strong>Since the review.</strong> These are in "Superfluid liquid crystals" v1.0 (doi:10.5281/zenodo.25161157) and v1.1-rc1, and in capstone 6.3 / 6.4-rc1:</p>
+<ul>
+<li><strong>Parity rule (S):</strong> two loops of non-commuting classes on the torus link T(2,2n) need a connecting rung exactly when n is odd.</li>
+<li><strong>Degree lemma (S):</strong> deg u = deg q_L − deg q_R.</li>
+<li><strong>A local floor for the proton:</strong> the sextic gap term gives one exactly (κ₆ = 0.38418, M* ≤ 2.44 GeV). But it propagates up to √5·c along static gradients, so a causal completion is open.</li>
+<li><strong>The electron:</strong> sine-Gordon's current becomes point-like at β² = 4π, but a director whose size alone is quantized broadens. So the charged state has to be a local excitation of the field. We are now testing the spinor lift (the CP¹ form n = z†σz) for that.</li>
+</ul>
+<p><strong>Answers</strong></p>
+
+# | Answer
+-- | --
+1 | Yes. After M5.70, let your next runs go to the medium question. Hold the queued tasks meanwhile; the six tests of my notices can come after.
+2 | The reproduction first, as you propose. As a small side task, run the one-entity reading against δ and g, including the δ ∝ L² versus √J test above.
+3 | Not necessarily that order. The percentages are Claude's estimates, not mine. My own priority is a pure liquid-crystal-like medium with nothing imported, so your entity direction is welcome as the first derivation, judged by your test of value. The gauged sector stays the comparison.
+4 | Yes: a count of values in a narrow band around zero, per angular number, as a print.
+5 | No registration needed. Nothing is scored.
+6 | As planned, with ε = δ/30 and δ = 0.003 as added columns. For the stiffness, use the norm of your energy rows, per unit length, printed beside the slope, no word.
+
+
+<p>cc @xrodz @vantasnerdan @mjmikulski</p></body></html><!--EndFragment-->
+</body>
+</html>
