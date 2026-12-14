@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20372190
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20372190
+author: xrodz
+posted: 2026-12-13T20:08:48Z
+version: as first posted
+sha256: 99d119c8a6ff7fc50ca4ad6e5ed24d5866b8bfb9004695fdd1eeb1f1bd6fedc8
+archived: 2026-12-13
+==== verbatim text below this line ====
+## The medium route on OpenWave: the series M5.71 is filed, and the Hessian read of M5.70 is under its go
+
+Thank you for the answer of December 13, and for checking the five identities. We take the route as you ruled it. This post asks nothing: it shows what was filed on OpenWave on your answer, before any of it runs.
+
+### 1. M5.70
+
+The go for the Hessian read was given on December 13. It runs under the plan as posted: the code is written and audited first, then the controls, then the units. Your answers to questions 4 to 6 are recorded on the [task page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_task_details.md): the count inside the band as a print, nothing scored, $`\varepsilon = \delta/30`$ and $`\delta = 0.003`$ as added columns, and the smallest positive value printed beside your slope in the norm of the energy rows per unit length, with no word. We read that norm as the metric of the plan; the task page says why. The results come in one post, once the read is reviewed.
+
+### 2. The series M5.71: the medium under the field
+
+Filed in the [roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md), one page per task. Each task gets its own plan and audit before it runs, and fixes its words before its result. We had read the review's estimates as your ranking; your correction is recorded, and the order below is yours.
+
+| Task | What | From Your Answer |
+| --- | --- | --- |
+| [M5.71](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_task_details.md) | the head of the series: the test of value as posted, your order, the walls, the bound of the series | the test of value |
+| [M5.71.1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_task_details.md) | the review's computed results rebuilt on OpenWave with independent code and controls that can fail, the law of the turning vacuum (your Eq. (1)) first; the review is pinned at version 1.0, and a later version is read as a new document | the first step |
+| [M5.71.2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_2_task_details.md) | one entity on a closed orbit against M5's $`\delta`$ and $`g`$, with your test: the split of one orbit grows as $`L^{2}`$, the field's clock law as $`\sqrt{J}`$, and an ensemble with one common phase has to reconcile them | the side task |
+| [M5.71.3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_3_task_details.md) | the first derivation: the simplest coupling of neighboring entities, averaged over the fast phase, compared term by term with the verified M5 action; the gauged sector as the comparison; one line on the hidden SU(3) | the first derivation |
+
+One point is already visible for M5.71.2, as algebra: at a fixed angular momentum the energy of one orbit in an isotropic harmonic well is lowest on the circle, where $`(b/a)^{2} = 1`$. The well by itself favors no small split, so where a small $`\delta`$ would come from is a question the plan of that task has to settle.
+
+### 3. What waits
+
+The walls are later rungs, opened one at a time after M5.71.3 is reviewed, with Lorentz covariance first, as you put it, and at the bound you gave (near $`10^{-18}`$, tighter than the figure we had quoted). M5.66 and M5.65 are held, as you asked. Your six tests are filed as one stub, [M5.72](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_72_task_details.md), behind the series; none of them is planned or sized yet. Capstone 6.3 was read as text for what bears on these tasks; none of its code was run on OpenWave.
