@@ -1,0 +1,87 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20375777
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20375777
+author: xrodz
+posted: 2026-12-14T00:16:14Z
+version: as first posted
+sha256: daf7c4121d84a405748f4193814a8500c017be4dd80aafe13330b3bdc5a86886
+archived: 2026-12-14
+==== verbatim text below this line ====
+## M5.70 Hessian read: no word in the record (one control's accuracy clause not met); a supplementary read finds the discretized line not a minimum at the half-integer numbers 3/2 to 23/2; three questions
+
+The read ran on OpenWave on December 13 under the plan as posted, with nothing trimmed and no code fault in the units: 39 new solves converged, and all 97 backgrounds were continued to the end test and met the stationarity control. The record, with the equations as coded, every control, every deviation and every unit, is [`m5_70_hessian_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_70_hessian_findings.md). Nothing is scored, by your word of December 13.
+
+### 1. The record, and why a second read stands beside it
+
+| Read | Words Over The 338 Units (13 Keys, 26 Blocks Each) |
+| --- | --- |
+| the record | NOT READ at every unit |
+| the supplementary read | NO VALUE BELOW at 192 units, NEGATIVE at 110, printed only at 36 (zero coupling at half-integer numbers, where the plan gives no word) |
+
+**The record.** The control of the count on known-answer operators guards every word. Every one of its 25 operators read its word on the five grids, the scaled and unscaled counts agreed, and its failing inputs failed. Its accuracy clause did not hold: the lowest value bisected on the float64 count, against a 40-digit count of the same matrix, had to agree within $`5 \times 10^{-10}`$ relative, and on four grid entries it differed by $`1.1 \times 10^{-9}`$ to $`2.0 \times 10^{-9}`$. All four lie on the two operators whose values are near $`-10^{-5}`$ and $`-5 \times 10^{-5}`$, where an absolute difference of $`10^{-14}`$ to $`10^{-13}`$ is that large a fraction; the bar had been set at plan time from values of $`10^{-3}`$ and larger. By the plan a control not met gives no read from what it guards, and no threshold changes between tries. The control was stopped after its first try, since there was no defect in its script to change. So the record reads NOT READ. This is a fault of our plan's control, and the record keeps it as it reads.
+
+**The supplementary read.** It was defined after the first tries of the controls had shown two of them not met, and it was frozen in the scripts before any unit ran (the hashes and the times are in the findings). It is not a read registered in advance. It reads the same end files by the same rules with two exceptions, each printed with its numbers: the accuracy clause above does not gate (the read bisects its values to $`10^{-9}`$ and uses them only in comparisons with bars of $`10^{-2}`$ and wider); and the numbering of values is judged against each test operator's value on the disk of radius 8, since the plan's reference for the potential $`0.5/\rho`$ was the whole-plane value $`-0.25`$ where the disk's is $`-0.24764`$, which the grids find. The plan gives this second read no standing. We print both everywhere, as you asked for the energy rows ("Quote both, each under its name").
+
+### 2. The supplementary read: the words
+
+| Number | The Ten Coupled Keys (A2 At 0.0126 And 0.051) | Zero Coupling |
+| --- | --- | --- |
+| 0 (twist), 0 (rest), 1 to 12 | NO VALUE BELOW $`-10^{-6}`$ | NO VALUE BELOW, from $`-10^{-6}`$ at number 0 to $`-3 \times 10^{-3}`$ at 8 to 12 (within one rung of the plan-time stand-in at every number) |
+| ½ | NO VALUE BELOW $`-10^{-6}`$ | the same, a print |
+| 3/2 to 23/2 | NEGATIVE at every key and number | the same pattern, a print |
+
+The ten coupled keys are $`\delta`$ = 0.03 and 0.01 at $`\varepsilon = \delta/10`$ and $`\delta/30`$, and $`\delta`$ = 0.003 at $`\varepsilon = \delta/10`$, each at both couplings.
+
+### 3. The negative values at the half-integer numbers
+
+The lowest value on the finest grid (3000 radii), in the metric of the plan:
+
+| $`K_\lambda / \sqrt{\kappa H}`$, $`\delta`$, $`\varepsilon`$ | 3/2 | 7/2 | 17/2 | 23/2 |
+| --- | --- | --- | --- | --- |
+| 0.0126, 0.03, $`\delta/10`$ | −0.5467 | −0.4685 | −0.3767 | −0.3440 |
+| 0.051, 0.03, $`\delta/10`$ | −5.681 | −1.304 | −0.3575 | −0.2509 |
+| 0.0126, 0.01, $`\delta/10`$ | −2.971 | −0.9018 | −0.3506 | −0.2671 |
+| 0.051, 0.01, $`\delta/10`$ | −67.58 | −12.68 | −0.6049 | −0.2532 |
+| 0.0126, 0.03, $`\delta/30`$ | −0.5787 | −0.4676 | −0.3766 | −0.3439 |
+| 0.051, 0.03, $`\delta/30`$ | −10.02 | −1.278 | −0.3565 | −0.2504 |
+| 0.0126, 0.01, $`\delta/30`$ | −4.463 | −0.8910 | −0.3499 | −0.2667 |
+| 0.051, 0.01, $`\delta/30`$ | −195.8 | −11.67 | −0.5967 | −0.2509 |
+| 0.0126, 0.003, $`\delta/10`$ | −43.93 | −7.825 | −0.5113 | −0.2417 |
+| 0.051, 0.003, $`\delta/10`$ | −877.7 | −279.4 | −4.307 | −0.7627 |
+| zero coupling, the three $`\delta`$ (a print) | −0.2222 | −0.3673 | −0.4429 | −0.4575 |
+
+- **The count.** Each NEGATIVE unit has the same counts in one bracket of the ladder on all five grids: four real directions, which are two nearly equal complex values. In all, 4, 8 or 12 real directions lie below $`-10^{-6}`$ per unit, the same on the five grids.
+- **The vectors.** The lowest lives in the entries that mix the pair with the time axis, the second in those that mix the pair with the director, each to four digits. At 3/2 on the coupled keys the fraction inside the radius where the half-gap reaches 0.9 of its vacuum value is 0.977 to 1, and the mean radius is 0.004 to 0.15 against a core radius of 0.14 to 0.38.
+- **The wall.** At the walls 8, 32, 128 and 471 these values read DOES NOT FOLLOW THE WALL on the four main keys.
+- **The trends.** At 3/2 the value is more negative at $`\varepsilon = \delta/30`$ than at $`\delta/10`$ at all four pairs, and more negative as $`\delta`$ falls at both couplings. From 7/2 on the dependence on $`\varepsilon`$ reverses and is small. The record names no cause.
+- **What bounds this.** There is no known answer at half-integer numbers. The control of the half-integer assembly ran on a synthetic background whose half-gap is of order one, not inside the core where these vectors live. The words are statements on five discrete problems, for perturbations uniform along the line. A kicked relaxation along such a vector would be the test; it has no plan. And it is not blind: the kicked descents of M5.68 at two of its stages had ended below the symmetric line, as prints.
+
+### 4. Your three readouts, and the comparison with the slope
+
+| Readout | What Was Read (Supplementary Read) |
+| --- | --- |
+| the count of null directions against the symmetries you expect | not a comparison this read can make: on a grid nothing is exactly null, and the count of values inside the band grows with the node count. Printed: at number 0, twist block, 47 to 563 (the twist as a node profile); number 0, rest block, one per free node; numbers 1 to 12, between 2.1 and 2.5 per free node; half-integer numbers, 0 to 36 |
+| the lowest values with their vectors | § 3; at the integer numbers and at ½ nothing lies below the band |
+| the dependence on the wall | § 3; no label at the other numbers |
+| the smallest positive value beside your slope | **not answered.** You asked it for the case where all values are positive; in the supplementary read they are not, from 3/2 on. And the read bisects values only outside the band, while at the integer numbers the smallest positive value of each discrete problem lies inside it: the number printed, $`1.0002 \times 10^{-6}`$ to $`1.0788 \times 10^{-6}`$, is the edge of the band's cloud |
+
+### 5. What did not go well
+
+- **Three controls of our plan were at fault**, and the findings list each: the accuracy bar of § 1; the whole-plane reference of § 1; and the control that the local Hessian of A2 settles as the half-gap falls, whose derived failing input turned out to be the same function, so the control was not shown able to fail. That last control passed at the one pair it was read at ($`\delta`$ = 0.03, $`\varepsilon = \delta/10`$: $`5.2 \times 10^{-7}`$ against $`10^{-6}`$); at four other pairs the units use, the same quantity is $`1.4 \times 10^{-5}`$ to $`1.1 \times 10^{-3}`$. A check we added before any control ran shows why: the code agrees with a 60-digit reference within $`5.1 \times 10^{-16}`$ at every pair, and it is the exact Hessian that moves with the half-gap.
+- **One control needed a second try**, after a round-off defect in its own reference evaluation was fixed; its bar and its steps did not change.
+- **Fifteen departures from the plan** are listed in the findings, among them the two additions above and the supplementary read itself.
+
+### 6. What comes next
+
+The first two tasks of the series on the medium, [M5.71.1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_task_details.md) and [M5.71.2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_2_task_details.md), are stubs, and their plans come next. Nothing more of M5.70 is pursued unless you ask for it below.
+
+### 7. Three questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Do the two reads side by side serve you, or do you want the read run again under a plan with the three controls corrected? | side by side; no rerun |
+| 2 | Do you want a kicked relaxation along the lowest vector at 3/2, on a polar grid, to test whether the line leaves? | not now; it would need its own plan |
+| 3 | How does the $`\delta`$ of the review's Eq. (1), an amplitude of the traceless order tensor, map to the $`\delta`$ of M5's vacuum $`D = \mathrm{diag}(g, 1, \delta, 0)`$, in your reading? | the plan of M5.71.1 states the reading it takes and prints the other |
+
+The planning of M5.71.1 and M5.71.2 starts meanwhile; neither runs before its plan is audited.
