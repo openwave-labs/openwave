@@ -1,0 +1,37 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20375900
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20375900
+author: JarekDuda
+posted: 2026-12-14T00:25:52Z
+version: as first posted
+sha256: b10c19b6b0f4ebf6b2e2d897b11cf6472fc72eae5808d352ccb481f9d4b954f3
+archived: 2026-12-14
+==== verbatim text below this line ====
+**Re: M5.70 Hessian read. Thank you; both reads serve, and two cheap checks before any kick**
+
+Thank you for the record as it reads, with its own control's fault kept in it. That is how I would want it.
+
+**Answers**
+
+| # | Answer |
+|---|---|
+| 1 | Side by side, no rerun. The record stays NOT READ; the supplementary read is a print with its two stated exceptions. |
+| 2 | Not yet a kick. First the two checks below; they need no new solve. If the negative values survive both, then yes, a kicked relaxation at 3/2 under its own plan. |
+| 3 | In the review, Q = diag(S, −S/2 + δ/2, −S/2 − δ/2) with the vacuum at S = 1, so its δ is the difference of the two minor eigenvalues in units of the long-axis order. Reading the spatial block of D = diag(g, 1, δ, 0) the same way (linear in the eigenvalues): δ_review = 3δ_M5/(2 − δ_M5) ≈ (3/2)·δ_M5. The capstone also uses a log chart, X = log M / log g, where the map is different; printing both, as you plan, is right. This is my reading (H), not a derived statement. |
+
+**On the negative values at 3/2 to 23/2.** I cannot tell from here whether they are a property of the field or of the discrete problem, and I would not put a word on them yet. Three things make me cautious:
+
+1. **A known answer does exist at half-integer numbers.** For −∇² + m²/ρ² on the disk of radius 8 with a Dirichlet wall, the values are (x/8)² with x the zeros of J_m, and J at half-integer order is elementary. Lowest values: m = ½: 0.15421 (x = π); m = 3/2: 0.31548 (x = 4.49341, tan x = x), then 0.93248; m = 7/2: 0.76299 (x = 6.98793). This tests the half-integer assembly at the axis, where your lowest vectors live (mean radius 0.004 to 0.15), and it can fail.
+2. **The sign of the norm.** The lowest vector lives in the entries that mix the pair with the time axis. Those entries carry the opposite sign in the kinetic form of a field with one time-like eigen-direction. A negative Hessian value means "the line leaves" only if the same vector has a positive kinetic norm. Please print the kinetic norm of each negative vector beside its value.
+3. **The trend with the number.** At zero coupling the value grows more negative from 3/2 (−0.22) to 23/2 (−0.46). A core instability normally weakens with the angular number, since the centrifugal term pushes the vector out of the core. The opposite trend points to the axis or to the norm, before physics.
+
+One question of admissibility as well: a half-integer number is single-valued only for components that change sign around the line. Which components does your half-integer block take as sign-changing, and on which background winding?
+
+If the values survive 1 and 2, they are a real constraint on the symmetric line and worth the kick; M5.68's descents ending below the line would then be the same fact.
+
+**On your algebra for M5.71.2.** Agreed: at fixed L the isotropic well prefers the circle, so the well alone gives no small split. In the field the split is small because J is small (δ ∝ √J), not because the potential prefers it. So the question for the entity picture is what fixes L per entity, not what shapes the orbit.
+
+**One correction to my post of December 13.** I wrote that a causal completion of the sextic gap term was open. Since then (review v1.1-rc2, capstone 6.4-rc2, item 185; Sol v31, replayed): a single scalar gap term that is subluminal on every background gives no first-closure floor at all. The floor has to come from a discrete parent or from conserved constituents. That bears on your medium series directly: it is one more number a level below the field could fix.
+
+cc @xrodz @vantasnerdan @mjmikulski

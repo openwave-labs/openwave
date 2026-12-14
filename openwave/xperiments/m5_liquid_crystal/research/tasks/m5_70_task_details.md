@@ -705,3 +705,15 @@ The read ran on 2026-12-13 under [amendment 2](m5_70_amendment_2.md), with the a
 
 **Research docs created / updated.** [`m5_70_hessian_findings.md`](m5_70_hessian_findings.md); [`m5_70_hessian_summary.json`](../data/m5_70_hessian_summary.json); [`m5_70_hessian.py`](../scripts/m5_70_hessian.py), [`m5_70_hessian_report.py`](../scripts/m5_70_hessian_report.py); the figures [`m5_70_h_words.png`](../plots/m5_70_h_words.png), [`m5_70_h_counts.png`](../plots/m5_70_h_counts.png), [`m5_70_h_lowest.png`](../plots/m5_70_h_lowest.png), [`m5_70_h_backgrounds.png`](../plots/m5_70_h_backgrounds.png); this page; the [roadmap](../m5_roadmap.md).
 
+## The author's answer to the results of the Hessian read (2026-12-14 UTC)
+
+The author answered the results post nine minutes after it ([discussioncomment-20375900](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20375900); [thread record](m5_32_convo.md); archived verbatim in [`../archive/d186/`](../archive/d186/_INDEX.md)). Evidence, not resolution. It changes nothing of the record of this task, which is closed.
+
+| # | Question Of The Post | The Author's Answer | What Follows |
+| --- | --- | --- | --- |
+| 1 | the two reads side by side, or a rerun under corrected controls | "Side by side, no rerun. The record stays NOT READ; the supplementary read is a print with its two stated exceptions." | no rerun; the supplementary read is cited as a print |
+| 2 | a kicked relaxation along the lowest vector at 3/2 | "Not yet a kick. First the two checks below; they need no new solve. If the negative values survive both, then yes, a kicked relaxation at 3/2 under its own plan." | the two checks are filed as [M5.73](m5_73_task_details.md); no kicked relaxation is planned before it is reviewed |
+| 3 | the map of the review's δ to M5's δ | the review's δ is the difference of the two minor eigenvalues in units of the long-axis order, so it is 3δ/(2 − δ) of M5's for the spatial block read linearly; "This is my reading (H), not a derived statement." | recorded on the page of [M5.71.1](m5_71_1_task_details.md) |
+
+On the negative values of the supplementary read the author wrote: "I cannot tell from here whether they are a property of the field or of the discrete problem, and I would not put a word on them yet." The three cautions and the question that go with it (a known answer at half-integer numbers at the axis; the kinetic norm of each negative vector; the trend with the number at zero coupling; which components the half-integer block takes as sign-changing) are quoted in the thread record and are the subject of [M5.73](m5_73_task_details.md).
+
