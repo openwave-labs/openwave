@@ -657,3 +657,51 @@ The author answered the post that carried the plan on 2026-12-13 at 19:23 UTC ([
 **On the departures of the plan** the answer says nothing; the post stated them with their reasons, and the read runs with them as planned.
 
 **What follows.** The user's go for the Hessian read. By the same answer the next runs after this task go to the question of the medium under the field, and the tasks queued behind this one are held; that route's tasks are opened in the roadmap by a later landing. The go was given on 2026-12-13, and the route was filed the same day as the series [M5.71](m5_71_task_details.md).
+
+## The Hessian read (2026-12-13): run under amendment 2
+
+The read ran on 2026-12-13 under [amendment 2](m5_70_amendment_2.md), with the author's answers of the section above beside it. Its record is [`m5_70_hessian_findings.md`](m5_70_hessian_findings.md), with the summary [`m5_70_hessian_summary.json`](../data/m5_70_hessian_summary.json) and the scripts [`m5_70_hessian.py`](../scripts/m5_70_hessian.py) and [`m5_70_hessian_report.py`](../scripts/m5_70_hessian_report.py).
+
+| Point | What The Findings State |
+| --- | --- |
+| the record | every one of the 338 units reads NOT READ: control C-21 was not met in its value-accuracy part (four grid entries on the two known-answer operators with values of order $`10^{-5}`$), and by the plan's § VII a control not met gives no read from what it guards |
+| the supplementary read | a second read under its own name, defined and frozen in the scripts before any unit ran, with two stated exceptions; the plan grants it no standing and it is not the record. It reads no value below $`-10^{-6}`$ at the numbers 0 to 12 and at ½ at every coupled key, and NEGATIVE at the half-integer numbers 3/2 to 23/2 at every coupled key |
+| the run | 39 new solves converged; all 97 backgrounds were continued and met the stationarity control; no code fault; nothing trimmed |
+| the author's readouts | printed under the supplementary read; the smallest positive value was not resolved (it lies inside the band), so the comparison with the slope is not answered |
+
+## TASK REVIEW (2026-12-13; the Hessian read; approved the same day)
+
+**Task Duration:** 03:09 (from the go to the review, both on 2026-12-13; one go)
+**Usage Cap Triggered:** NO
+
+**Results.** The record is the plan's, applied as written: with control C-21 not met in its value-accuracy part, every unit reads NOT READ. A supplementary read stands beside it under its own name; the plan grants it no standing ([findings](m5_70_hessian_findings.md) § 2). The maintainers decided this before any unit ran.
+
+| Read | Status |
+| --- | --- |
+| 136 items, nothing trimmed, no code fault: 39 new solves CONVERGED; 97 backgrounds continued, the stationarity control met on each | ✅ measured |
+| The record: 338 of 338 units NOT READ (C-21: 1.1e-9 to 2.0e-9 against a bar of 5e-10 on four grid entries of the two operators with values of order $`10^{-5}`$) | ✅ by the frozen rule |
+| The supplementary read, numbers 0 to 12 and ½: NO VALUE BELOW $`-10^{-6}`$ at every coupled key | 🔶 a supplementary read, not the record |
+| The supplementary read, ν = 3/2 to 23/2: NEGATIVE at every coupled key (110 units), the same counts in one bracket on the five grids, DOES NOT FOLLOW THE WALL; the lowest vectors in the pair-to-time and pair-to-director entries, in the core | 🔶 a supplementary read, not the record; no known answer at half-integer numbers |
+| Zero coupling at half-integer numbers: the same pattern, printed only | ⚠️ a print, no word by the plan |
+| The author's comparison of a smallest positive value with the slope: not answered (the value lies inside the band and was not resolved) | ❌ not computed |
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| C-21's value-accuracy bar was set at plan time from values of $`10^{-3}`$ and larger; it was not met on values of order $`10^{-5}`$, and the frozen rule withheld every word | resolution mistaken for accuracy |
+| C-22's known answer for one operator was the whole-plane value, not the value on the disk the grids discretize | unvalidated instrument |
+| C-25 (d)'s derived failing input is the same function: the control was not shown able to fail | unfalsifiable check |
+| C-25 (d) was met at the one (δ, ε) pair it was read at; at four other pairs the units use the same quantity lies above its bar, by the exact function's own dependence on the half-gap | artifact read as result |
+| The assembly at half-integer numbers was validated on a background with a half-gap of order one, not inside the core where the NEGATIVE vectors lie | unvalidated instrument |
+
+**Deviations from plan.** Listed in full in the [findings](m5_70_hessian_findings.md) § 9 (15 deviations, 31 readings). The main ones: the supplementary read and a disk-referenced judgment of the numbering were added after the first tries of the controls were known and before any unit ran; a supplementary accuracy check of the local Hessian was added before any control ran, with a stricter rule; one control got a second try after a defect of its own reference evaluation was fixed, its bar and steps unchanged; the scripts were frozen and hashed before the timing unit and the controls; the run's files carry a stricter string than the plan's for the readouts of a unit that is not read.
+
+**Action needed.** One results post on the thread. A kicked relaxation along a NEGATIVE vector would test the supplementary read's word; it needs its own plan and has none. The faults of the plan's controls named above are for any later read of this kind.
+
+**Scope**: the second variation of the discrete functional among perturbations uniform along the line, at the numbers 0 to 12 and ½ to 23/2, on five radial grids at the wall 8; the record gives no word, the supplementary read gives its words under two stated exceptions; neither gives a statement on bending or helical modes, on the continuum operator outside the brackets, or on a smallest positive value.
+
+**Findings.** Under the frozen plan the Hessian read gives no word, because one control's accuracy clause was not met. A supplementary read of the same end files finds no negative value at the integer numbers and at ½, and finds the symmetric line not a minimum of the discretized functional against half-integer tilts of the pair plane toward the time axis and toward the director, at every coupled key.
+
+**Research docs created / updated.** [`m5_70_hessian_findings.md`](m5_70_hessian_findings.md); [`m5_70_hessian_summary.json`](../data/m5_70_hessian_summary.json); [`m5_70_hessian.py`](../scripts/m5_70_hessian.py), [`m5_70_hessian_report.py`](../scripts/m5_70_hessian_report.py); the figures [`m5_70_h_words.png`](../plots/m5_70_h_words.png), [`m5_70_h_counts.png`](../plots/m5_70_h_counts.png), [`m5_70_h_lowest.png`](../plots/m5_70_h_lowest.png), [`m5_70_h_backgrounds.png`](../plots/m5_70_h_backgrounds.png); this page; the [roadmap](../m5_roadmap.md).
+
