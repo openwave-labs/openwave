@@ -1,0 +1,60 @@
+{
+  "omega_continuous": 0.5192147208930287,
+  "rooms": {
+    "solver": {
+      "omega_hat": 0.5192263650541481,
+      "omega_recomputed_from_series": 0.5192263650542336,
+      "recompute_difference": 8.548717289613705e-14,
+      "max_constraint": 1.6745987449907733e-11,
+      "max_norm_change": 8.54805115579893e-12,
+      "control": {
+        "omega_hat": 0.31243673498203517,
+        "max_constraint": 0.0001905659902059588,
+        "max_norm_change": 8.693934461234676e-12
+      },
+      "relative_offset_from_continuous": 2.242648494132915e-05
+    },
+    "audit": {
+      "omega_hat": 0.5192263650556022,
+      "omega_recomputed_from_series": 0.5192263650556022,
+      "recompute_difference": 0.0,
+      "max_constraint": 2.9486043598078715e-14,
+      "max_norm_change": 1.176836400218484e-14,
+      "control": {
+        "omega_hat": 0.31243673479966555,
+        "max_constraint": 0.00019056597726980606,
+        "max_norm_change": 7.327471925888674e-15
+      },
+      "relative_offset_from_continuous": 2.2426487741755707e-05
+    }
+  },
+  "gates": {
+    "recompute": {
+      "pass": true,
+      "rule": "stated omega_hat equals the series recompute within 1e-11"
+    },
+    "G1": {
+      "pass": true,
+      "difference": 1.4540590953515675e-12,
+      "series_max_difference": 5.291526646787311e-13
+    },
+    "G2": {
+      "pass": true
+    },
+    "G3": {
+      "pass": true
+    },
+    "G4": {
+      "pass": true,
+      "rejected": {
+        "solver": true,
+        "audit": true
+      }
+    },
+    "G5": {
+      "pass": true,
+      "band": 0.005
+    }
+  },
+  "verdict": "pass"
+}

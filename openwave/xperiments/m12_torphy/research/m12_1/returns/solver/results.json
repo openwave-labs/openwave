@@ -1,0 +1,12 @@
+{
+ "omega_hat": "5.1922636505414810e-01",
+ "max_constraint": "1.6745987449907733e-11",
+ "max_norm_change": "8.5480511557989303e-12",
+ "constraint_at_time_zero": "1.6729239521451333e-16",
+ "control": {
+  "omega_hat": "3.1243673498203517e-01",
+  "max_constraint": "1.9056599020595880e-04",
+  "max_norm_change": "8.6939344612346758e-12",
+  "verdict": "BROKEN: max_constraint 1.906e-04 > 1e-10; omega_hat off linear theory by 3.983e-01 relative > 0.01"
+ }
+}
