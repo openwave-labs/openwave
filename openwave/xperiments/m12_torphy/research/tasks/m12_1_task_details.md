@@ -158,6 +158,58 @@ Appended, not rewritten: the plan above stands as staged, and this section recor
 
 The solver and the audit agent see neither hash, as before. The blindspot row on the reveal now reads with the replacement hash, also posted on 2026-12-13.
 
+### Amendment 2 (2026-12-14, before launch): what the plan left to be stated at PLAN
+
+Appended, not rewritten. The plan above said the size of the run, the band of G5 and the ordering of commits and merges would be stated before launch; they are stated here, with the packet and the scripts that judge the returns. G1 to G4 and G6 are unchanged.
+
+**The rooms.**
+
+| Item | Value |
+| --- | --- |
+| Rooms | Two, headless, launched with [`clean_room_launch.sh`](../../../../../dev_docs/utils/clean_room_launch.sh) under [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) § 3.4: the solver room, then the audit room. The audit room receives three of the solver's files in a `solver/` folder at its launch (`solve.py`, `results.json`, `d_series.json`; not its report or manifest), hashed and scanned for withheld words first (below), and must save its own result and control before opening them |
+| Model | `claude-opus-5-5` in both rooms, passed to the launch script explicitly. The error-prone part is the exact axis flow with its link phases and the exact time integral of the current; a stage taken wrong is caught by G1 but costs a rerun |
+| Interpreter | The platform's dedicated room environment, passed to the launch script explicitly: Python 3.12.14 with `numpy` 2.5.3, `scipy` 1.18.1, `sympy` 1.14.0 and `mpmath` 1.3.0, and no other project installed. The launch script refuses an interpreter that can import the platform; the library versions were read by hand |
+| Shape | The two rooms run in sequence by design, since the audit room reads the solver's returns. Inside a room, one process; the computation is a few thousand sites over 4,000 steps and needs no parallel pool or GPU |
+| Size | Each room session is expected to take under ninety minutes, and the whole run, copy-out included, under four hours of wall time |
+
+**The packet.** Four files under [`../m12_1/packet/`](../m12_1/packet/): `TASK.md`, `TASK_AUDIT.md` and their two opening prompts, checked by [`../scripts/m12_1_packet_check.py`](../scripts/m12_1_packet_check.py) (output [`../data/m12_1_packet_check.json`](../data/m12_1_packet_check.json)). The check scans for withheld names and words, admits only the integers the task needs, rejects any decimal literal (with or without a leading digit) and any run of eight or more hexadecimal characters, and is mutation-tested: eight planted violations, eight caught. With `--words-only` it scans the solver's returns before the handoff to the audit room for the names of the framework, its author and this platform and for hash-like runs, after setting number tokens aside, and checks that `d_series.json` holds number strings only; tested clean on synthetic returns and red on planted names and hashes. Every hit is read and logged, and a hit that names the framework, its author or this platform, or states a recalled value, stops the handoff until it is resolved and logged as a deviation. The solver's ordinary vocabulary (density, mode, frequency and the like) is not gated on: the designer reads `solve.py` before the handoff. A hint written only with allowed integers would pass the scan; the packet itself was read for such hints by the plan's audit. The packet restates the system, the preparation and the scheme in plain notation, with the axis stage taken by reading (a) and the constraint and norm read on the raw evolution (Amendment 1).
+
+| Withheld from both rooms | Why |
+| --- | --- |
+| The name of the framework, its author, this platform and the column | Independence: the implementers work from the written system alone |
+| The continuous-time frequency of § "The independence protocol", its formula and its value | It fixes the leading digits of the answer |
+| Both commitment hashes, the reference value and the tolerances of G1 and G6 | The comparison is done by the designer after the commitment |
+| Any word naming a mode, a branch, a frequency or the physical reading of the fields (method words such as "gauge change" and "current" stay, since the task needs them) | A structural hint is a target by another route |
+
+The two routes: the solver room is told to take each axis stage by diagonalizing the hopping matrix of each line; the audit room is told not to, and is offered a gauge change onto one closing link followed by a Fourier transform. Both rooms run the broken stepper of G4 and state, before running it, what would show it broken.
+
+**How the returns are judged.** [`../scripts/m12_1_compare_rooms.py`](../scripts/m12_1_compare_rooms.py), written before any room opens, reads the returns and judges G1 to G5. It recomputes each room's $\widehat\omega$ from its saved series with the task's formula and requires the stated value to match within $10^{-11}$ (summation order alone moves the arccos by a few $10^{-13}$). The constraint, norm and control numbers are read as the rooms state them; to check them, the designer snapshots and hashes each room's returns at copy-out, reruns `./py solve.py` once inside the room's own sandbox, and requires the regenerated values to match the snapshot at the precision the gates read: $\widehat\omega$ within $10^{-12}$, and the same pass or fail on G2, G3 and G4 (a byte match is recorded when it holds; threaded linear algebra need not repeat bit for bit). The results file's shape is fixed in the packet. Its self-test builds synthetic returns: the clean set passes, each of six planted defects (G1, G2, G3, G4, G5 and the recompute) turns its own gate red, and a control rejected by its $\widehat\omega$ alone passes G4.
+
+**The band of G5.** $\lvert \widehat\omega / \omega - 1 \rvert \le 5 \times 10^{-3}$, with $\omega$ the continuous-time frequency above at $\bar\rho = 1 + \epsilon^2/2$ ($\omega = 0.519215$). The step size gives $(\omega h)^2 = 6.7 \times 10^{-4}$, and a symmetric splitting is expected to shift the frequency at a fraction of that, of order $(\omega h)^2/24$; the band is far wider, so it is very unlikely to fail a correct run. It is a coarse check: it catches a missing or mis-timed S stage or a wrong sign of $\lambda$ (shifts of percent order) and does not see an error confined to the hopping term's quartic part. The nonlinear shift is of order $\epsilon^2$ and does not enter.
+
+**Ordering, declared before launch.** No deviation from [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) § 14: each step is merged before the next begins, because the comparison involves the author's file.
+
+| # | Merged change or step | Before |
+| --- | --- | --- |
+| 1 | This amendment, the packet, the packet check and its output, the comparison script | the rooms open |
+| 2 | The rooms run | |
+| 3 | The commitment: both rooms' returns, their hashes, the environment records, the manifests, the transcript checks, and G1 to G5 by the comparison script | the file is requested |
+| 4 | A comment on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) asking the author for the file | the reveal |
+| 5 | The adjudication: G6 by the designer's own transcription of the revealed value, the hash checked against the replacement commitment, comparison mutations on both sides; the method note; the roadmap row | the results comment on #790 |
+
+**Read before any gate, declared now.**
+
+| Event | Reading |
+| --- | --- |
+| The audit room's transcript shows a file in `solver/` read before its step-one files and control were saved, or a step-one file changed after | G1 is not independent: reported so, and a new audit room runs from the same packet |
+| The two rooms' `solve.py` and reports show the same route for the axis stage | G1 is reported as not independent, with the same remedy |
+| G2 or G3 fails in one room only | That room's raw evolution differs from the other's: reported with both rooms' numbers and its `solve.py` examined; G1 and G6 are read as usual |
+| G2 or G3 fails in both rooms while G1 passes and G4 rejects | A result about the raw evolution in double precision over this run, reported with both rooms' numbers: the $10^{-10}$ thresholds were the author's, and the author's own code carries roundoff guards. It is not read as an implementation failure, and G6 still runs |
+| A room's regenerated values do not match its snapshot at that precision | That room's numbers are not used until the difference is explained, and the event is logged |
+| An error that keeps the constraint and the norm | Not exercised by a control: the only control breaks the constraint. Such an error is caught by G1 against the other route, and by G5 when its shift reaches the band |
+
+**Teardown.** After the commitment merges: the rooms are unlocked and deleted, with the two harness folders named after their paths; the transcripts are kept outside the repository and their SHA-256 recorded here.
+
 ## DEVIATIONS LOG
 
 Not run.

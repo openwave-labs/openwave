@@ -1,6 +1,6 @@
 # T13: Onboard M12 (TorPhy, Torus Physics)
 
-> Platform task **T13**. Status: 🔶 **IN PROGRESS** since 2026-12-14 (staged 2026-12-13) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) · The column's roadmap: [`m12_roadmap.md`](../../openwave/xperiments/m12_torphy/research/m12_roadmap.md) · The column's first task: [M12.1](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md).
+> Platform task **T13**. Status: ✅ **CLOSED 2026-12-14** (staged 2026-12-13, started and closed 2026-12-14, on the repo owner's approval) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) · The column's roadmap: [`m12_roadmap.md`](../../openwave/xperiments/m12_torphy/research/m12_roadmap.md) · The column's first task: [M12.1](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md).
 
 ## PLANNING
 
@@ -69,6 +69,19 @@
 | 2026-12-14 | The pull request also carries a dated amendment to the [M12.1 document](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md) | The same comment confirmed the axis reading, asked for raw evolution in G2 and G3, and reported the reference commitment's salt lost with a replacement hash. The amendment records them before any packet is built |
 | 2026-12-14 | The specification of record is two comments, not one | The generator, the action and the scope are in the author's second comment; the canonical records both hashes |
 
-## FINDINGS
+## FINDINGS (2026-12-14)
 
-Not started.
+| Deliverable | Where | State |
+| --- | --- | --- |
+| 1. The scaffold file set | [`m12_torphy/`](../../openwave/xperiments/m12_torphy/__M12_model_briefing.md): briefing with a hero placeholder, canonical, background, platform pointers, agent orientation, `_CITATIONS.md`, the empty run folders; landed by [#802](https://github.com/openwave-labs/openwave/pull/802) | ✅ |
+| 2. The canonical | [`m12_theory_canonical.md`](../../openwave/xperiments/m12_torphy/research/m12_theory_canonical.md): the pinned equations as the author wrote them, the energy function and the action as the author's own (tier 1, see the deviations log), the hashes of the two comments | ✅ |
+| 3. The fields the thread gives | Particle criterion, assigned charge, first targets with their falsifiers, the ledger of inputs: from the author's answer of 2026-12-13 | ✅ |
+| 4. The `MODELS.md` column | "TorPhy (M12)" after M8, every row at 🚧, each cell with a link line; `check_models_md.py` clean | ✅ |
+| 5. The roster | `README.md` § Model Authors, and both tables of `CLAUDE.md` | ✅ |
+| 6. The verbatim copy of #790 | [`archive/d790/`](../../openwave/xperiments/m12_torphy/research/archive/d790/_INDEX.md): seven posts, with a README | ✅ |
+| 7. The invitation | Sent to `fiedorowiczsz-eng` at the `read` role on 2026-12-14, pending the author's acceptance | ✅ sent |
+| 8. The hand-over note | [discussioncomment-20393347](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20393347), body equal to the audited draft | ✅ |
+
+**Checks.** An independent adversarial audit read the scaffold against the thread and the sources; its findings (attributions to the author's papers that belong to the application, an overstated recompute, a particle stated as absent rather than not claimed, one quote paraphrased) were folded in and re-checked. The note had its own audit. The four pages with math were read on GitHub after the merge, every formula rendered.
+
+**Not done here.** M12.1 is the column's next task, on its own plan audit and go.

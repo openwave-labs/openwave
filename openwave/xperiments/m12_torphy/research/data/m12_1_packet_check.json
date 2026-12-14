@@ -1,0 +1,37 @@
+{
+  "files": {
+    "TASK.md": {
+      "sha256": "b9cb839781b356309e90f05e196c200f86a2153f4541a965563981efdb4de79d",
+      "bytes": 6323
+    },
+    "TASK_AUDIT.md": {
+      "sha256": "d9c3ce9dd1ac856ec3da4c86ee4161158df56279409b2bf45799dbf682d1ac96",
+      "bytes": 7681
+    },
+    "OPENING_PROMPT.md": {
+      "sha256": "95661eee4f73de9e810aa1ad829cb4f9ddf38c51fd01a24e9f5fbbd3f1dc22cd",
+      "bytes": 140
+    },
+    "OPENING_PROMPT_AUDIT.md": {
+      "sha256": "d4ea55e1c9d883f3e5077eafefcaeb71aa56108982ea49202c5a15e6bf620f2e",
+      "bytes": 146
+    }
+  },
+  "mutations": {
+    "a framework name": "caught",
+    "a mode word": "caught",
+    "a decimal value": "caught",
+    "an undeclared integer": "caught",
+    "a commitment word": "caught",
+    "a decimal with no leading digit": "caught",
+    "a bare hex hash": "caught",
+    "a frequency word": "caught"
+  },
+  "violations": {
+    "TASK.md": [],
+    "TASK_AUDIT.md": [],
+    "OPENING_PROMPT.md": [],
+    "OPENING_PROMPT_AUDIT.md": []
+  },
+  "verdict": "clean"
+}
