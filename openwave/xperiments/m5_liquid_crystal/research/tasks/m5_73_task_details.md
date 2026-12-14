@@ -2,7 +2,7 @@
 
 > Opened 2026-12-14 (UTC) on the author's answer to the results post of the Hessian read of [M5.70](m5_70_task_details.md) ([discussioncomment-20375900](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20375900), 2026-12-14 00:25 UTC; [thread record](m5_32_convo.md)). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). The record it checks: [`m5_70_hessian_findings.md`](m5_70_hessian_findings.md), whose supplementary read found negative values of the second variation at the half-integer numbers 3/2 to 23/2.
 
-**Status: planned and staged on 2026-12-14 (UTC), audited once and revised the same day.** The checks, the bars, the words and the controls of the TASK PLANNING below were fixed before any check ran on a stored file of M5.70; nothing runs before the plan's audit and the user's go. No new solve of a line is made: the checks use known-answer problems, a constructed background and the stored files of M5.70.
+**Status: run and closed on 2026-12-14 (UTC): the negative values read SURVIVE BOTH under the plan's rule, with one disclosed reading of the plan ([findings](m5_73_findings.md); the review is at the end of this page).** It was planned and staged the same day, audited once and revised. The checks, the bars, the words and the controls of the TASK PLANNING below were fixed before any check ran on a stored file of M5.70; nothing runs before the plan's audit and the user's go. No new solve of a line is made: the checks use known-answer problems, a constructed background and the stored files of M5.70.
 
 ## TASK PLANNING (2026-12-14; staged: the words are fixed before any check)
 
@@ -351,3 +351,38 @@ The author would not put a word on the negative values before two checks (eviden
 5. **Words fixed before the checks.** Per check, met or not met against its bar. For the negative values, one of: they survive both checks (the count and the assembly hold their known answers at the axis, and a vector of positive kinetic norm carries a negative value); they do not survive, with the check named; not decided, with what is missing. What follows from each: a kicked relaxation gets its own plan only on the first.
 6. **The trend with the number at zero coupling**: what the two checks say about it, printed; no explanation is offered that a check does not carry.
 7. **Scripts.** The read of M5.70 and its stored files unchanged; new code in its own script; controls with failing inputs for anything new.
+
+## TASK REVIEW (2026-12-14 UTC; approved the same day)
+
+**Task Duration:** 01:55 (from the go to the review; one go)
+**Usage Cap Triggered:** NO
+
+**Results.** The run ended with no code fault, every control met at its first try under one frozen set of scripts, and the stored files of M5.70 unchanged between the two listings ([findings](m5_73_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| Check A, the count at the author's operators ($`m`$ = ½, 3/2, 7/2 on the five grids): MET; the exact disk values inside the grids' spread, relative errors on the finest grid $`2.4 \times 10^{-5}`$ to $`7.8 \times 10^{-5}`$ | ✅ measured |
+| Check B (i), the assembly on a constructed background with a closed form: MET; counts equal at every shift, values within $`6.2 \times 10^{-11}`$ (bar $`10^{-8}`$), free node blocks within $`6.9 \times 10^{-15}`$ (bar $`10^{-12}`$) | ✅ measured, under reading 3 (the held wall node printed, not judged) |
+| Check B (iii), the energy along each stored negative vector by an independent lab-frame evaluation: MET at all 402 vectors of the coupled keys and at the 90 zero-coupling vectors (prints); the failing input read NOT MET | ✅ measured |
+| The kinetic norm under $`\tfrac{1}{2} \mathrm{tr} (\eta \dot M \eta \dot M)`$: in every unit the lowest vector negative, the second positive with a nearly equal value | ⚠️ a print; its outcome was held by the record of M5.70 before the run |
+| The negative values: SURVIVE BOTH | ✅ by the frozen rule, under reading 3 |
+| The zero-coupling values against $`-(2\nu - 1)^2 / 8\nu^2`$: within $`5.5 \times 10^{-5}`$ at every number and key | 🔶 a description of printed numbers, no derivation |
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The plan's sentence for B-i-2 ("every node block of the assembly") did not exclude the held wall node, whose block carries the boundary term the closed form leaves out; the word rests on the reading that judges the free nodes, as the plan-time probe did | unvalidated instrument |
+| B (iii) evaluates the same discrete functional as the read; it cannot speak for the continuum operator | wrong diagnostic for the regime |
+| The kinetic norm could not fail: its outcome was known from the stored contents | unfalsifiable check (kept as a print for that reason) |
+| The failing input of B (iii) on the stored background sat 0.028 from 1, against 0.31 on the plan-time toy: it failed by the rule, with a much smaller margin than planned | resolution mistaken for accuracy |
+
+**Deviations from plan.** Listed in the [findings](m5_73_findings.md) § 10 (20 rows). The main ones: reading 3 above, laxer than the plan's words; five values per block judged in B-i-1 where the plan names three; the report script and its two statistics were written after the words; the second listing of the stored files was taken before the words were written; the local launcher was not among the hashed scripts; the recomputed vectors were not stored.
+
+**Action needed.** One results post on the thread, with three questions. By the author's word a kicked relaxation at 3/2 gets its own plan; it is written after the author's answers.
+
+**Scope**: the second variation of the discrete functional along the 492 stored negative vectors of the supplementary read of M5.70 on their own backgrounds, with the count at half-integer order and the block's assembly checked against known answers on the read's grids; it does not license a value of the continuum operator, a count beyond the vectors read, an instability under a dynamics of record, or any change to the record of M5.70, which stays NOT READ.
+
+**Findings.** The author's two checks were run with no new solve. The count and the assembly hold their known answers at the axis, an independently written energy reproduces every stored negative value read, and in each coupled key a vector of positive kinetic norm carries a negative value: under the plan's rule the negative values survive both checks, with one disclosed reading of the plan that is laxer than its words.
+
+**Research docs created / updated.** [`m5_73_findings.md`](m5_73_findings.md); [`m5_73_summary.json`](../data/m5_73_summary.json); [`m5_73_checks.py`](../scripts/m5_73_checks.py), [`m5_73_report.py`](../scripts/m5_73_report.py); the figure [`m5_73_energy_ratio.png`](../plots/m5_73_energy_ratio.png); this page; the [roadmap](../m5_roadmap.md).
