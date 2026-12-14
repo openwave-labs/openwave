@@ -17,7 +17,7 @@
 
 | TaskID | Title | Description | Owner | Gated By |
 | --- | --- | --- | --- | --- |
-| 🚧 [M8.20.1](tasks/m8_20_1_task_details.md) | The time arm's second and last qualification on M8.16.1's instrument | Qualify the time arm a second and last time, as M8.20's terms with six changes: the admission's class line at `b_g`, from a tenth, test 2 checking it on the mirror's pattern, #771's rule on an arm written in, every fitted eigenvalue kept, the known outcomes named, and its own review, freeze, seeds and go. No MODELS.md cell movement or change to M8.7's gate | author-proposed and author-run, maintainer-adjudicated | registration and go ([#512](https://github.com/openwave-labs/openwave/discussions/512#discussioncomment-20214681)) |
+| 🚧 [M8.20.1](tasks/m8_20_1_task_details.md) | The time arm's second and last qualification on M8.16.1's instrument | Qualify the time arm a second and last time, as M8.20's terms with six changes: the admission's class line at `b_g`, from a tenth, test 2 checking it on the mirror's pattern, #771's rule on an arm written in, every fitted eigenvalue kept, the known outcomes named, and its own review, freeze, seeds and go. No MODELS.md cell movement or change to M8.7's gate | author-proposed and author-run, maintainer-adjudicated | the maintainers' adjudication of the run ([method note](findings/m8_20_1_method_note.md)) |
 
 ## LATER (gated)
 
