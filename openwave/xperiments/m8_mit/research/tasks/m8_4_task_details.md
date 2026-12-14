@@ -123,7 +123,7 @@ discretization work, which is not a repair to P1A and does not reopen its outcom
 1. **THE KINEMATIC CLOSE (2026-08-18).** Native single-valued fields on S³/2I carry none of
    the 8 nontrivial McKay slots at any harmonic level: every quotient field lifts
    2I-invariant, and the isotypic projectors annihilate invariant content. The spinorial
-   half, the electron slot included, is absent by center parity alone; the control realizes
+   half is absent by center parity alone; the control realizes
    the full `n = d` ladder in the twisted sectors. OQ1's native branch closes negative by
    theorem, with no dynamics run. Record:
    [`../findings/m8_4_kinematic_close.md`](../findings/m8_4_kinematic_close.md) +
