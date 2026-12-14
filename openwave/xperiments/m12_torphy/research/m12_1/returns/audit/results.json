@@ -1,0 +1,12 @@
+{
+  "omega_hat": "5.19226365055602157e-01",
+  "max_constraint": "2.94860435980787150e-14",
+  "max_norm_change": "1.17683640021848397e-14",
+  "constraint_at_time_zero": "1.67292395214513334e-16",
+  "control": {
+    "omega_hat": "3.12436734799665550e-01",
+    "max_constraint": "1.90565977269806057e-04",
+    "max_norm_change": "7.32747192588867427e-15",
+    "verdict": "broken: max_constraint above 1e-10; omega_hat more than 1% from the linear prediction 0.5192"
+  }
+}

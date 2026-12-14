@@ -6,6 +6,7 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🔶 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | Rooms opened 2026-12-14. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged + the plan's audit + maintainer go |
 
 ## BACKLOG
 
@@ -13,7 +14,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🚧 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | STAGED 2026-12-13. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged + the plan's audit + maintainer go |
 
 ## STATUS AT A GLANCE (2026-12-14)
 
@@ -47,3 +47,5 @@
 **COLUMN ADMITTED, ROADMAP STAGED AHEAD OF THE SCAFFOLD (2026-12-13).** The application on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) was admitted as M12 on the field system the author wrote out in the thread that day, after the first description of the process was withdrawn. Every row opens at 🚧. M12.1 is registered as the certification gate, from the author's own offer, and it asks the author for one definition (how an axis step of the stepping scheme is taken), with a default if none arrives before the scaffold is merged. The scaffold, the `MODELS.md` column, the roster and the invitation are the platform task [T13](../../../../dev_docs/tasks/t13_task_details.md).
 
 **SCAFFOLD LANDED, THE AUTHOR'S FOUR ANSWERS FOLDED IN (2026-12-14).** The author answered the admission reply's four questions on the thread on 2026-12-13 ([discussioncomment-20374344](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344)): the axis stage is reading (a), in IEEE double precision; the scope and the ledger for the pinned system; the energy function adopted as the generator, with the action, so the column files as tier 1; and the label "TorPhy (M12)" with the folder `m12_torphy`. The author also reported that the salt of the reference commitment posted for M12.1 was lost, and offered a replacement commitment; M12.1 records both in a dated amendment before any packet exists. The scaffold of [T13](../../../../dev_docs/tasks/t13_task_details.md) brought the column's pages and its `MODELS.md` column, every row at 🚧.
+
+**M12.1: THE ROOMS RAN, G1 TO G5 RECORDED (2026-12-14).** Two headless clean rooms implemented the pinned system and the stepping scheme from the packet alone, by two different routes for the axis stage (a direct diagonalization, and a gauge change with a Fourier transform). Their frequencies agree to $1.5 \times 10^{-12}$, the constraint and the norm hold in both, the broken control is rejected in both, and both sit inside the band of the linear frequency. The record is the [commitment](findings/m12_1_commitment.md), merged before the author's reference file is requested. G6, the comparison with that file, is the next step. No `MODELS.md` cell moves.
