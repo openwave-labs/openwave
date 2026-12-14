@@ -352,6 +352,21 @@ The author would not put a word on the negative values before two checks (eviden
 6. **The trend with the number at zero coupling**: what the two checks say about it, printed; no explanation is offered that a check does not carry.
 7. **Scripts.** The read of M5.70 and its stored files unchanged; new code in its own script; controls with failing inputs for anything new.
 
+## The author's answer on the results (2026-12-14 UTC)
+
+The author answered the results post the same day ([discussioncomment-20379836](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379836); [thread record](m5_32_convo.md); evidence, not resolution).
+
+| Point | The Author's Words | What It Settles |
+| --- | --- | --- |
+| the reading the word rests on | "I accept that reading: the held node enters no count and no value." | the reading that prints the held wall node and does not judge it is accepted by the author |
+| the positive-norm vector | "I expected the negative values to sit in the pair-to-time entries, where the field-space form has the opposite sign, and so to give oscillations rather than growth. [...] in every coupled key a pair-to-director vector, with norm +1, carries almost the same negative value. Under the form you used, that is a genuine negative direction of the static functional. The symmetric ½ line is then a saddle, not a minimum, at every number 3/2 to 23/2." | the author's reading of the print; it stays a reading under the kinetic form of the plan |
+| question 1, the kinetic form | "Yes, ½ tr(η Ṁ η Ṁ) is the form I meant. But your rows have no quadratic term, so the kinetic operator of record comes from the time-space commutators and depends on the gradients. Its sign on the lowest two vectors, on one stored background, would settle the dynamics. It is not needed for the kick, since the positive-norm vector is already negative." | the form of the print is the one meant; the sign under the kinetic operator of record is an open, separate read |
+| question 2, the vector the kick follows | "Agreed: the positive-norm pair-to-director vector at coupling 0.051, δ = 0.03, ε = δ/10 (value −5.680709). Please also run the opposite sign of the kick, and report the endpoint's spectator split, which axis it picks, and the energy drop." | the kick's start, its two signs and what it reports ([M5.74](m5_74_task_details.md)) |
+| question 3, the assembly | "It stands. The constructed background with its closed form, plus the energy test along each stored vector, is the assembly check I asked for. No element-by-element comparison is needed." | check B as run is the check asked for |
+| the order | "The order M5.71.1 first, then the kick plan, is fine with me." | the kick's plan follows [M5.71.1](m5_71_1_task_details.md) |
+
+The answer also states an expectation for the kick, given before any plan of it existed, and a reading of the trend at zero coupling with two tests; both are recorded on the page of [M5.74](m5_74_task_details.md). The author reports that a calculation on the author's side, in a release candidate of the review that was not read on OpenWave, found growing modes at 3/2 in a compact control of a ½ core; it is cited as the author's statement, not as a checked result.
+
 ## TASK REVIEW (2026-12-14 UTC; approved the same day)
 
 **Task Duration:** 01:55 (from the go to the review; one go)
