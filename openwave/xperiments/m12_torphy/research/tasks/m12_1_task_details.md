@@ -1,6 +1,6 @@
 # M12.1: THE CERTIFICATION GATE, blind recompute of a longitudinal density-oscillation frequency
 
-> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: 🚧 **STAGED 2026-12-13**, not run. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
+> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: 🔶 **ROOMS RAN 2026-12-14**: G1 to G5 are recorded in the [commitment](../findings/m12_1_commitment.md); G6 follows the author's reference file. Staged 2026-12-13. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
 
 ## TASK PLANNING (2026-12-13, registered at staging; the checks are frozen at PLAN, before the run)
 
@@ -212,8 +212,46 @@ The two routes: the solver room is told to take each axis stage by diagonalizing
 
 ## DEVIATIONS LOG
 
-Not run.
+Logged as they happened on 2026-12-14; the full table, with what was done about each, is [§ 4 of the commitment](../findings/m12_1_commitment.md#4-deviations-and-disclosures-logged-as-they-happened).
+
+| # | Event |
+| --- | --- |
+| 1 | Both rooms derived the continuous-time linear frequency on their own and used it as a reference for their control. The packet withheld it; each manifest states it was derived in the session, and no computed number depends on it |
+| 2 | The solver room's first run command, which also wrote a log file, was refused automatically; it ran the script alone |
+| 3 | The audit room's first attempt to write a helper script by shell redirection was refused automatically; it used the write tool |
+| 4 | The audit room appended to its report by a shell redirection inside the room, outside the interpreter's sandbox |
+| 5 | The audit room's helper script imported both rooms' scripts as modules, which left two bytecode cache folders, one of them in `solver/`; the handed-over files and the room's own step-one files are unchanged by hash |
+| 6 | Both rooms read the interpreter wrapper, and the solver room also the sandbox profile; no returned file carries an absolute path |
+| 7 | The audit room's report stated the wall time of its run; that phrase is redacted in the published copy, with both hashes in the commitment |
+
+Of the six events declared in Amendment 2 ("Read before any gate"), none of the first five occurred. The sixth (an error that keeps the constraint and the norm) is not exercised by a control and cannot be shown absent; G1 and G5 found none.
 
 ## FINDINGS
+
+### The rooms (2026-12-14): G1 to G5
+
+The record is the [commitment](../findings/m12_1_commitment.md): what each room returned, the transcript checks, the environment, the manifests and every hash. The returns are under [`../m12_1/returns/`](../m12_1/returns/); the gates were judged by [`../scripts/m12_1_compare_rooms.py`](../scripts/m12_1_compare_rooms.py) (output [`../data/m12_1_compare_rooms.json`](../data/m12_1_compare_rooms.json)).
+
+| Check | Verdict | Number |
+| --- | --- | --- |
+| G1 (the gate) | ✅ | The two routes give $\widehat\omega$ = 0.51922636505414810 (direct diagonalization) and 0.519226365055602157 (gauge change and Fourier transform): a difference of $1.454 \times 10^{-12}$, against $10^{-9}$ |
+| G2 | ✅ | Largest constraint residual $1.67 \times 10^{-11}$ and $2.95 \times 10^{-14}$, against $10^{-10}$ |
+| G3 | ✅ | Largest relative change of the norm $8.55 \times 10^{-12}$ and $1.18 \times 10^{-14}$, against $10^{-10}$ |
+| G4 (the control) | ✅ | The broken stepper is rejected in both rooms: constraint residual $1.9 \times 10^{-4}$ |
+| G5 | ✅ | Both rooms a relative $2.24 \times 10^{-5}$ above the continuous-time linear frequency, against a band of $5 \times 10^{-3}$ |
+| G6 | not run | After the commitment is merged and the author's file is requested |
+
+The maintainers reran each room's script once inside its own sandbox: the results and the series came back byte-identical in both rooms.
+
+One thing the rooms measured that the plan did not ask for: on the raw evolution, the constraint and norm residuals depend on the route's arithmetic. The diagonalization route loses about $2.2 \times 10^{-15}$ of the norm per step; extended linearly, its norm would cross $10^{-10}$ after about 47,000 steps and its constraint after about 24,000. The Fourier route stays at $10^{-14}$. The cause of the drift is the rooms' untested hypothesis.
+
+The session transcripts stay outside the repository, on the maintainers' machine. Their SHA-256, recorded here as Amendment 2 asks:
+
+| Transcript | SHA-256 |
+| --- | --- |
+| solver | `7a6c475b21f3fdb7379d1c9499285d386a5d6c4dc63ab5d3a9753831cad4299a` |
+| audit | `8e7586b6ca72ca52c27e5b4ebf968e534ecc7570dca1d733756081348f196af8` |
+
+### G6 and the close-out
 
 Not run.
