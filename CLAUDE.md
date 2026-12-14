@@ -50,6 +50,7 @@ Claims about this repository that cannot be traced to a runnable script or a res
 | Marc Fleury | Toroidal-Beltrami electron | M7 (fused with the Ouroboros chaoiton) |
 | Blake Shatto | Mode Identity Theory (spectral geometry + representation theory) | M8 |
 | Bernhard Mueller | Observer Patch Holography (observers and records on a twelve-port carrier screen) | M10 |
+| Szymon Fiedorowicz | Torus Physics (a C² phase pair on a three-dimensional lattice with a dynamical U(1) field) | M12 |
 
 ### Known Challenges & Limitations
 
@@ -70,6 +71,7 @@ Claims about this repository that cannot be traced to a runnable script or a res
 | `openwave/xperiments/m8_mit/` | Mode Identity Theory (Shatto), a top-down spectral-geometry column |
 | `openwave/xperiments/m9_emergent_gravity/` | NSM (McGwier), a gravity-certification column: entanglement bookkeeping on SM + Einstein-Cartan |
 | `openwave/xperiments/m10_oph/` | OPH (Mueller), Observer Patch Holography: a local repair and memory law on a screen of twelve-port carriers (update rules, no action); particle stability partial, every other criterion not yet tested |
+| `openwave/xperiments/m12_torphy/` | TorPhy (Fiedorowicz), Torus Physics: a pair of complex amplitudes per site of a periodic 3D lattice, coupled through a dynamical U(1) field, tier 1 (an action in phase-space form); every criterion not yet tested |
 | `openwave/common/`, `i_o/`, `validations/`, `video_export/` | Shared utilities, rendering, physics-invariant tests |
 
 Refer to `README.md` and `SYS_ARCH.md` for the full Modules Structure and Objects Map.

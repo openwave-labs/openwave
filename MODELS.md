@@ -23,6 +23,7 @@ Current Models in the platform:
 - **[M8 - MIT](openwave/xperiments/m8_mit/__M8_model_briefing.md)** (Mode Identity Theory, Blake Shatto top-down model, spectral geometry + representation theory);
 - **[M9 - NSM](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md)** (New Standard Model, Bob McGwier gravity-certification column: gravity as entanglement bookkeeping on the Standard Model minimally coupled to Einstein-Cartan)
 - **[M10 - OPH](openwave/xperiments/m10_oph/__M10_model_briefing.md)** (Observer Patch Holography, Bernhard Mueller, with Mario Poneder as co-author of the column: observers as feedback loops on a holographic screen of twelve-port icosahedral carriers, with a local repair and memory law and no action)
+- **[M12 - TorPhy](openwave/xperiments/m12_torphy/__M12_model_briefing.md)** (Torus Physics, Szymon Fiedorowicz: a pair of complex amplitudes on every site of a periodic three-dimensional lattice, coupled through a dynamical U(1) gauge field, first order in time, with an action in phase-space form)
 
 Every file reference is an active link to the file in this repository (under `openwave/xperiments/`). Rows are grouped by domain: particles, forces, waves + quantum emergence.
 
@@ -30,13 +31,13 @@ Every file reference is an active link to the file in this repository (under `op
 
 **Column order:** models are sequenced by their validated + partial count (✅ + ⚠️), highest first; ties break toward more ✅ (validated), then fewer ❌ (honest negatives). The order updates as validations land. A ❌ is a result, not an embarrassment: documented negatives (with the scripts that produced them) are part of the platform's value.
 
-| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| ✅ validated in-platform | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 1 | 1 | 0 |
-| ❌ honest negative | 2 | 0 | 3 | 3 | 0 | 0 | 0 |
-| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 31 |
-| **Total criteria** | **31** | **31** | **31** | **31** | **31** | **31** | **31** |
+| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [TorPhy<br>(M12)](openwave/xperiments/m12_torphy/__M12_model_briefing.md) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ✅ validated in-platform | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 1 | 1 | 0 | 0 |
+| ❌ honest negative | 2 | 0 | 3 | 3 | 0 | 0 | 0 | 0 |
+| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 31 | 31 |
+| **Total criteria** | **31** | **31** | **31** | **31** | **31** | **31** | **31** | **31** |
 
 ### Summary Status
 
@@ -50,46 +51,46 @@ Magnetism carries no standalone row by design: the magnetic force of currents is
 
 Each criterion's simplest passing test sits in its own companion table right below ([§ Simplest Test per Criterion](#simplest-test-per-criterion)), keeping this matrix to icons.
 
-| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | regime |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **PARTICLE - ELECTRON** | | | | | | | | |
-| Charge quantization | ⚠️ | ⚠️ | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | static |
-| Electron rest energy (mass) | ⚠️ | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | static |
-| de Broglie clock (Zitterbewegung) | ⚠️ | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | dynamic |
-| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | dynamic |
-| Magnetic moment μ (g ≈ 2, magnetostatics) | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Angular momentum J (spin ℏ/2) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Spin-½ statistics (720° double cover) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| | | | | | | | | |
-| **PARTICLE - FULL SPECTRUM** | | | | | | | | |
-| Antimatter + annihilation | ✅ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Neutrinos (neutral states) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Neutrino oscillations (PMNS) | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Lepton mass spectrum (μ, τ) | ⚠️ | 🚧 | ❌ | ❌ | 🚧 | 🚧 | 🚧 | static |
-| Quarks | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Baryons: bound state (p, n) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Baryons: mass ordering + charge profile | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Baryons: exact masses | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Deuteron (binding + quadrupole) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Nuclear structure (levels, halos) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Mesons (π, K) | 🚧 | 🚧 | 🚧 | ❌ | 🚧 | 🚧 | 🚧 | static |
-| Dark matter candidate | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | static |
-| | | | | | | | | |
-| **FORCES** | | | | | | | | |
-| Electric force (Coulomb 1/r, electrostatics) | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Lorentz covariance (+ Coulomb = EM) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Strong force: confinement | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Running coupling | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| Weak force: muon decay | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Weak force: beta decay (n → p) | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | both |
-| Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
-| | | | | | | | | |
-| **WAVES + QUANTUM EMERGENCE** | | | | | | | | |
-| EM waves (Maxwell) | 🚧 | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Quantum wave equation (Klein-Gordon) | ⚠️ | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Orbital quantization (atomic structure) | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | [M12](#torphy-m12) | regime |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **PARTICLE - ELECTRON** | | | | | | | | | |
+| Charge quantization | ⚠️ | ⚠️ | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Electron rest energy (mass) | ⚠️ | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| de Broglie clock (Zitterbewegung) | ⚠️ | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | dynamic |
+| Magnetic moment μ (g ≈ 2, magnetostatics) | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Angular momentum J (spin ℏ/2) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Spin-½ statistics (720° double cover) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| | | | | | | | | | |
+| **PARTICLE - FULL SPECTRUM** | | | | | | | | | |
+| Antimatter + annihilation | ✅ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Neutrinos (neutral states) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Neutrino oscillations (PMNS) | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Lepton mass spectrum (μ, τ) | ⚠️ | 🚧 | ❌ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Quarks | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Baryons: bound state (p, n) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Baryons: mass ordering + charge profile | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Baryons: exact masses | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Deuteron (binding + quadrupole) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Nuclear structure (levels, halos) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Mesons (π, K) | 🚧 | 🚧 | 🚧 | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Dark matter candidate | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| | | | | | | | | | |
+| **FORCES** | | | | | | | | | |
+| Electric force (Coulomb 1/r, electrostatics) | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Lorentz covariance (+ Coulomb = EM) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Strong force: confinement | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Running coupling | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| Weak force: muon decay | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Weak force: beta decay (n → p) | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | both |
+| Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
+| | | | | | | | | | |
+| **WAVES + QUANTUM EMERGENCE** | | | | | | | | | |
+| EM waves (Maxwell) | 🚧 | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Quantum wave equation (Klein-Gordon) | ⚠️ | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
+| Orbital quantization (atomic structure) | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
 
 ### Simplest Test per Criterion
 
@@ -466,6 +467,50 @@ Deep dive: [`m8_theory_canonical.md`](openwave/xperiments/m8_mit/research/m8_the
 | EM waves (Maxwell) | 🚧 [not yet tested]<br>No field model of radiation: no declared or returned field is identified with electromagnetism. The photon is kept as Standard Model content, its masslessness assigned to edge-only propagation. M8.1.1 verified the untwisted coexact gap on S³/2I, 4/R², the bottom of the transverse spectrum a supplied Maxwell field would have on the arena; none is returned<br>[`m8_1_1_method_note.md`](openwave/xperiments/m8_mit/research/findings/m8_1_1_method_note.md)<br>→ moves with: a returned field whose equations are Maxwell's, with two transverse polarizations propagating at c |
 | Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>No field equation for physical matter, derived or declared; supplying one on S³/2I is the M8 program's central goal. The slot action, a massless cubic Klein–Gordon equation there, is motivated, not derived, and not the physical matter action. Its free levels, ω²/c² = k(k+2)/R², are the declared operator's: installed, not emergent<br>[`m8_background.md`](openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: the dispersion of small perturbations about a selected state, read in a time evolution of the model's own matter dynamics, giving ω² = k² + m² with the relation and m returned, not installed |
 | Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: atoms are carried over with the Standard Model's particle content, not derived. Nothing binds a charge: there is no field equation for physical matter (see Quantum wave equation) and nothing acting between charges (see Electric force). The orbital is "the standing wave resolved at one atomic nucleus", a picture with no levels<br>[`m8_background.md`](openwave/xperiments/m8_mit/research/m8_background.md)<br>→ moves with: discrete levels of a charge bound by a returned force, on a selected state, read against hydrogen's −1/n² series for orbits well inside the arena |
+
+## TorPhy (M12)
+
+Deep dive: [`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) (spec of record, the generator and the scoring rule) · [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) (the gap map + onboarding evaluation of record) · [`m12_roadmap.md`](openwave/xperiments/m12_torphy/research/m12_roadmap.md) (tasks and gates) · [model briefing](openwave/xperiments/m12_torphy/__M12_model_briefing.md)
+
+Every row is at 🚧. The column is scored on one pinned candidate: a pair of complex amplitudes on a periodic three-dimensional lattice, coupled through a dynamical U(1) field with a lattice Maxwell term, generated by one energy function ([`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) § 3). No particle is claimed on the pinned system. The closed formulas, the exponential clock metric and the standalone potentials named in the application and the thread are declared outside the candidate and not scored ([`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) § 8).
+
+| Criteria | Status + result summary |
+| --- | --- |
+| **PARTICLE - ELECTRON** | |
+| Charge quantization | 🚧 [not yet tested]<br>Assigned, not returned: both components carry one input coupling q, and Gauss's law ties the electric field to q(ρ − ρ̄) against a fixed neutralizing background. No unit of charge is derived on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Electron rest energy (mass) | 🚧 [not yet tested]<br>Not addressed: no particle state on the pinned system, so no rest energy to read. A candidate would have to stay localized, with finite size and excess energy, in free evolution. The mass ratios in the application come from closed formulas declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| de Broglie clock (Zitterbewegung) | 🚧 [not yet tested]<br>Not addressed: no particle state on the pinned system (see Electron rest energy), so no particle clock to read.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Particle stability (Derrick escape) | 🚧 [not yet tested]<br>Not addressed: no localized state is claimed, and the pinned system has no Skyrme term. The criterion a candidate must meet: localized, finite size and excess energy, in free evolution, after perturbations and as the box grows.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested]<br>Not addressed: no particle state (see Electron rest energy), so no moment to read.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Angular momentum J (spin ℏ/2) | 🚧 [not yet tested]<br>Not addressed: no particle state. The two components form a doublet under a global U(2) of the pinned equations, a symmetry of the declared field, not a spin returned by a state.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Spin-½ statistics (720° double cover) | 🚧 [not yet tested]<br>Not addressed: no particle state (see Electron rest energy).<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| **PARTICLE - FULL SPECTRUM** | |
+| Antimatter + annihilation | 🚧 [not yet tested]<br>Not addressed: no particle state is claimed. Both components carry the same charge q, and the charge density q(ρ − ρ̄) is measured against a fixed neutralizing background.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Neutrinos (neutral states) | 🚧 [not yet tested]<br>Not addressed: no particle state, and no neutral matter field: both components carry the same charge.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Neutrino oscillations (PMNS) | 🚧 [not yet tested]<br>Not addressed on the pinned system. The reactor angle (2/9)/√2, sin²θ₁₃ = 0.02449 against a measured 0.0220, is a closed formula of the application, declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md), [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) § 4 |
+| Lepton mass spectrum (μ, τ) | 🚧 [not yet tested]<br>Not addressed on the pinned system. The ratios 1 : 206.770 : 3477.47 at phase 2/9 are closed formulas of the application, declared outside the candidate; they reproduce, and they are the same numbers as M10's lepton register.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md), [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) § 4 |
+| Quarks | 🚧 [not yet tested]<br>Not addressed: no particle state, and one charge value for both components. The fractional charges from anomaly cancellation in the application are declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Baryons: bound state (p, n) | 🚧 [not yet tested]<br>Not addressed: no quark or particle state (see Quarks).<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Baryons: mass ordering + charge profile | 🚧 [not yet tested]<br>Not addressed: no baryon state (see Baryons: bound state).<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Baryons: exact masses | 🚧 [not yet tested]<br>Not addressed: no baryon state. The proton-to-electron ratio 6π⁵ = 1836.118 in the application is a closed formula declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md), [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) § 4 |
+| Deuteron (binding + quadrupole) | 🚧 [not yet tested]<br>Not addressed: no nucleon state. The positive quadrupole from a 4 × 4 tensor operator in the application is algebraic and outside the candidate; a full three-dimensional two-soliton relaxation that gives Q_d ≤ 0 is the author's falsifier for it.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Nuclear structure (levels, halos) | 🚧 [not yet tested]<br>Not addressed: no nucleon or deuteron state (see Deuteron). The magic numbers in the application and the standalone nuclear potentials are declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Mesons (π, K) | 🚧 [not yet tested]<br>Not addressed: no quark or baryon state (see Quarks; Baryons: bound state).<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Dark matter candidate | 🚧 [not yet tested]<br>Not addressed: no particle state and no gravity on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| **FORCES** | |
+| Electric force (Coulomb 1/r, electrostatics) | 🚧 [not yet tested]<br>Not yet computed. A dynamical U(1) field with a lattice Maxwell term is part of the pinned system, sourced by q(ρ − ρ̄). The Maxwell term and the coupling are supplied. The author's first target: the potential of a resolved source, with no stable 1/r range as the falsifier.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Lorentz covariance (+ Coulomb = EM) | 🚧 [not yet tested]<br>Not addressed: the matter equation is first order in time, a gauged lattice evolution of Schrödinger type, and the Maxwell term is declared. No boost behavior is computed.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Strong force: confinement | 🚧 [not yet tested]<br>Not addressed: the only gauge field is one U(1); there is no color field.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Running coupling | 🚧 [not yet tested]<br>Not addressed: q is a fixed input, and no scale dependence is computed.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Weak force: muon decay | 🚧 [not yet tested]<br>Not addressed: no particle state and no weak sector on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Weak force: beta decay (n → p) | 🚧 [not yet tested]<br>Not addressed: no nucleon state and no weak sector on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Gravity: Newton limit (GEM) | 🚧 [not yet tested]<br>Not addressed: the pinned system has no gravity. The exponential clock metric of the application is declared outside the candidate, and its post-Newtonian values β = γ = 1 follow from that declared metric.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md), [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) § 4 |
+| Gravity: local metric phenomena | 🚧 [not yet tested]<br>Not addressed on the pinned system. On the declared exponential metric, outside the candidate, the critical impact parameter is 2eM, 4.63 percent above Schwarzschild's; a black-hole shadow measurement is the author's falsifier for it.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md), [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) § 4 |
+| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested]<br>Not addressed: no gravity or cosmology on the pinned system. The vacuum-suppression formula of the application is declared outside the candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| **WAVES + QUANTUM EMERGENCE** | |
+| EM waves (Maxwell) | 🚧 [not yet tested]<br>Not yet computed. The lattice Maxwell term of the pinned system is supplied, not derived, so free propagation reads an installed field. The author's first target: transverse propagation in vacuum, with a gap that persists at long wavelength as the falsifier.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Not addressed: the matter equation is first order in time, and no relativistic matter wave equation is claimed. The certification gate recomputes one frequency of the stepping scheme and moves no cell.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: no particle state and no bound charge on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 
 ## Reading the table
 

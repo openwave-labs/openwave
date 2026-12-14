@@ -1,0 +1,51 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20329284
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20329284
+author: fiedorowiczsz-eng
+posted: 2026-12-11T22:56:55Z
+version: as first posted
+sha256: bd28fac0cbc1ca022e586e80036adcd208b8bd59b99ecc91cd8da6060e02dbe9
+archived: 2026-12-14
+==== verbatim text below this line ====
+Hi @xrodz, thank you for the rapid first pass and for checking the formulas and Lean source directly at `5a7bb5e`.
+
+Everything in your parameter-count note, the M5 deuteron cell status (`🚧`, not ❌), and the trademark wording point is well taken — and `M12` works for us. Before replying here, I updated our public labels and pushed commit [`5d4d3d1`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497) (`Verify SSOT` and Pages deployed cleanly):
+
+- `torusphysics.com/#openwave`, `README.md`, `TORUS_PHYSICS_AI_BRIEFING.md`, and the MCP card now read explicitly **"External Mapping onto the 31 OpenWave Criteria (Candidate M12 · Not a Platform Score)"**, noting explicitly that Torus Physics is independent of OpenWave, has no platform column today, and would open at `31 × 🚧`.
+- `Score vs M5` / `failing OpenWave #16` wording has been removed.
+
+Here are clear answers to your two questions, pinned to commit **`5d4d3d1`**:
+
+---
+
+### 1. Specification of record and document mapping (`5d4d3d1`)
+
+The bedrock URL typo is fixed (`papers/` instead of `paper`): https://github.com/fiedorowiczsz-eng/torus-physics/tree/5d4d3d1/papers.
+
+The specification of record at [`5d4d3d1`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497) is **`papers/PAPER0_PRIMORDIAL_CREATION_UNIT.md`** together with the machine-verified formal spec **`lean4/TorusPhysics/Spec.lean`** and transition ledger **`proof_graph/proof_graph_ssot.json`**, distributed as follows:
+
+| Document at `5d4d3d1` | Role / Claims Backed | Notes for `MODELS.md` |
+| --- | --- | --- |
+| [`papers/PAPER0_PRIMORDIAL_CREATION_UNIT.md`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1/papers/PAPER0_PRIMORDIAL_CREATION_UNIT.md) | **Primary specification of record:** creation unit (`E140`–`E141`), $3+1=4$ / `S³` clock (`E137`–`E138`), chemistry/Koide/zero-Higgs (`E142`–`E149`), weak/nuclear closure (`E150`–`E158`), clock gravity (`E86`–`E87`, `E103`) | Master conceptual map into `lean4/` and `torus_engine/` |
+| [`papers/PAPER3_QUANTUM_GRAVITY_UNIFIED_ACTION.md`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1/papers/PAPER3_QUANTUM_GRAVITY_UNIFIED_ACTION.md) | Unified quadratic Torus stiffness $\mathcal{K}$ (`κ ↔ G`, `E132`–`E136`) and $s_\ell(r)=\sqrt{r^2+\ell^2}$ core regularization | Backs Forces rows 26–27 (gravity) at the action/core level |
+| [`proof_graph/proof_graph_ssot.json`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1/proof_graph/proof_graph_ssot.json) | Exact 158-link machine-verified index tying each claim (`E01`–`E158`) to its Lean 4 theorem and axioms | Interactive map at `https://torusphysics.com/#openwave` |
+| `PAPER1_UNIMODULAR_SKOLEM.md` & `PAPER2_ABC_LOCAL_VS_PASTEN_WEDGE.md` | Pure mathematics only (unimodular `GL(2,ℤ)` Skolem and Pasten `8ℤ ⊋ 16ℤ` `abc` ideals) | Out of scope for `MODELS.md` (back 0 physics rows) |
+
+*(Note: `PAPER0` §1–§7 uses short descriptive titles for companion papers `Paper 1`–`3` alongside direct file links to the exact titles you listed.)*
+
+---
+
+### 2. Which closed dynamical system is M12's own process?
+
+To answer plainly without overclaiming emergence:
+
+1. **The 0D four-line Cayley update (`primordial_creation_unit.py`, `E140`) is purely local single-site kinematics:** it acts on one pair $\Psi_x = (z_{1,x}, z_{2,x}) \in \mathbb{C}^2$, proving why $SU(2)$ coupling and the bilinear wedge interval $\tau^2 = 4\|\Omega\|^2$ are forced at a point. **It does not create spatial dimensions or neighbor couplings on its own.**
+2. **Spatial coupling on the periodic torus $\mathbb{T}^d$ is an explicit postulate of the field model**, so the **pinned dynamical process for M12** is the **second-order covariant $\mathbb{C}^2$ phase-doublet lattice with $U(1)$ / $U(2)$ link variables and 3-term Skyrme static stabilization** (`KowariantnySilnikFazowy` + `T3CechowanieEM` in `torus_engine/layer_b_relativistic.py` and `torus_engine/layer_c_t3_gpe.py`):
+   $$\partial_t^2 \Psi_x = \kappa \sum_{\mu} \bigl(U_{x,\mu}^\dagger \Psi_{x+\mu} + U_{x-\mu,\mu}\Psi_{x-\mu} - 2\Psi_x\bigr) - \mu^2 \Psi_x - \lambda \|\Psi_x\|^2 \Psi_x + (\text{Skyrme } E_4),$$
+   whose slow-envelope limit $|k| \ll \mu$ ($\Psi_x(t) = e^{-i\mu t}\psi_x(t)$) reduces quantitatively (`redukcja_do_gpe`) to our unitary `T³` $SU(2)$ Manakov + Kogut–Susskind Maxwell evolution.
+3. **Consequence for row scoring:**
+   - **Own process for `M12`:** observables computed directly from the closed $\mathbb{C}^2$ covariant lattice (`layer_b` / its verified slow-envelope `layer_c` `T³` limit) count as computed on M12's own process once verified by headless scripts in the repo.
+   - **Declared beside it (`🚧` inherited until emerged):** the exponential clock metric $e^{\mp 2\Phi}$, standalone 1D lattice Dirac/Yukawa/harmonic-oscillator nuclear potentials, and closed algebraic invariants (`m = 1/5` AGM ansatz, phase `2/9`, `6π⁵`) are explicitly **declared beside** the lattice dynamics rather than derived from an unseeded 3D run today — so those rows stay **`🚧` (inherited/analytic targets)** unless and until computed directly from M12's own field process.
+
+Happy to provide any further clarifications before the column decision.

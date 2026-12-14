@@ -12,6 +12,7 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🔶 [T13](tasks/t13_task_details.md) | Onboard M12 (TorPhy, Torus Physics): scaffold, column, roster, invitation | STARTED 2026-12-14, on the author's four answers to the admission reply. One scaffold pull request: the `m12_torphy` file set around the staged [roadmap](../openwave/xperiments/m12_torphy/research/m12_roadmap.md), tier 1 from the author's answer, the `MODELS.md` column with every row at 🚧, the roster rows, the M12.1 amendment. Then the collaborator invitation and the hand-over note. | the scaffold pull request merged + the invitation + the hand-over note + repo owner's approval |
 
 ## BACKLOG
 
@@ -19,7 +20,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🚧 [T13](tasks/t13_task_details.md) | Onboard M12 (TorPhy, Torus Physics): scaffold, column, roster, invitation | STAGED 2026-12-13. Admitted on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790), on the field system the author wrote out there. One scaffold pull request: the `m12_torphy` file set around the staged [roadmap](../openwave/xperiments/m12_torphy/research/m12_roadmap.md), the `MODELS.md` column with every row at 🚧, the roster rows. Then the collaborator invitation and the hand-over note. | the admission reply posted on #790 + user "go" |
 | 🚧 [T2](tasks/t2_task_details.md) | MODELS.md normalized score: a fair single number per column | DEFERRED 2026-07-28, same day as the proposal (was M5.30): the score-board already separates covered from not-covered and orders the columns, so a scalar score waits for a critical mass of tested rows. The proposed formula scores silence as average and ranks ❌ below 🚧; the coverage-plus-score-on-attempted repair is unstable at small samples. Analysis and candidate cures in the task doc. | critical mass of tested rows (user call) + [T1](tasks/t1_task_details.md) final criteria set + user "go" |
 | 🚧 [T6](tasks/t6_task_details.md) | SMT-certified discrete topological invariants (contributor offer) | DEFERRED 2026-08-01, on arrival (was issue #298): a contributor's z3 encodings prove per-plaquette winding bounds, torus charge-sum theorems and constructibility in milliseconds when the encoding mirrors the boundary operator. Credible for certified discrete initial conditions and impossibility checks on small lattices, not for the PDE solvers. No consumer in the current program. | a task whose verdict turns on a machine-checked discrete invariant, or wants a certified seed + the contributor's availability |
 
@@ -62,6 +62,8 @@
 | ✅ [T12](tasks/t12_task_details.md) | A verbatim archive of an external discussion thread | Closed 2026-11-25, the day it was filed. `archive_discussion.py` copies a GitHub discussion into plain-text files, one per version of each post, never rewritten, with an index and a self-test that includes an input it must refuse. First archive: discussion #186 of the M5 thread, 168 posts in 190 files. The tool runs at every landing that follows a post | 2026-11-25 |
 
 ## CHANGE-LOG
+
+**T13 STARTED: THE AUTHOR ANSWERED, AND M12 FILES AS TIER 1 (2026-12-14, user go).** The author answered the admission reply's four questions on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344): the axis reading of the stepping scheme, the scope and ledger of the pinned system, the energy function adopted as the generator with its action, and the label. The scaffold takes all four, so the column files as tier 1 rather than the staged default. The author also reported the salt of M12.1's reference commitment lost and posted a replacement hash before any packet existed; M12.1 records both in a dated amendment. Record: [T13](tasks/t13_task_details.md).
 
 **T13 STAGED: M12 IS ADMITTED, AND ITS ONBOARDING IS TWO ROWS (2026-12-13, user decision).** The application on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) went three rounds. The process first named did not match the code at its pin, the author withdrew that description and wrote a replacement field system out in full, and a maintainer check found the written system closed and self-consistent. The repo owner admitted it as M12 on that system, every row at 🚧. The maintainer half of the onboarding is staged as [T13](tasks/t13_task_details.md) here (scaffold, `MODELS.md` column, roster, invitation), because those touch files every column shares. The certification gate is [M12.1](../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md) on the column's own [roadmap](../openwave/xperiments/m12_torphy/research/m12_roadmap.md), staged the same day. Nothing ran at staging.
 

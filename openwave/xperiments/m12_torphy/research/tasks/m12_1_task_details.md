@@ -146,6 +146,18 @@ Stated at PLAN, before launch: the size of the run (wall time, the rooms' model,
 | The clean-room standard | [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) |
 | The previous certification gate of the same shape | [M10.1](../../../m10_oph/research/tasks/m10_1_task_details.md) |
 
+### Amendment 1 (2026-12-14, before any packet was built): the author's answers
+
+Appended, not rewritten: the plan above stands as staged, and this section records what the author answered on 2026-12-13 ([discussioncomment-20374344](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344)). Nothing had been built or run for this task when the answer arrived. G1 to G5 are unchanged.
+
+| Point | What the author answered | What it changes here |
+| --- | --- | --- |
+| The axis stage | Reading (a), in IEEE double precision: on each axis, the exact flow of the whole covariant hopping operator at fixed $A$, all bonds at once; that axis of $E$ changes by $-q$ times the time integral of the oriented current over the same stage | The open point above is closed on reading (a), which was also the default. The restatement of the system and the scheme matches the author's words |
+| Raw evolution | G2 and G3 are evaluated on the raw evolution, with no projection and no norm reset. The author's own code carries roundoff guards for "line closure and total norm" | The room's implementations take no projection and no reset, which is how G2 and G3 read above. The guards are a known difference between the two sides: if G6 shows a gap near the floor G1 measures, they are the first author-gated question |
+| The G6 commitment | The salt of the reference file posted with hash `c20295bb54954568d5dd86fd0383a24a3c8148dca67412a464d6cd921d90ef62` was lost, so that commitment cannot be opened. A replacement file holds the same archived measurement with a fresh salt, SHA-256 `2343f8c43d424ae492268f4bb40ff44fcb639c3667f51a8771eb27295ff81768`. The author keeps the value and the salt private until the independent outputs are committed and the file is requested | The original commitment is recorded with its opening unavailable. G6 verifies the revealed file against the replacement hash, which was posted before any packet or independent output existed, so it binds the comparison the same way. What the record cannot show is that the replacement holds the same value as the original |
+
+The solver and the audit agent see neither hash, as before. The blindspot row on the reveal now reads with the replacement hash, also posted on 2026-12-13.
+
 ## DEVIATIONS LOG
 
 Not run.

@@ -1,0 +1,88 @@
+source: https://github.com/openwave-labs/openwave/discussions/790
+thread: openwave-labs/openwave discussion #790
+kind: opening post
+id: discussion-790
+author: fiedorowiczsz-eng
+posted: 2026-12-11T20:55:07Z
+version: as first posted
+sha256: 5bb70773bc0293af2ec9f255334b36c9e47636d8210b59a1cb7ac28ebd07d16a
+archived: 2026-12-14
+==== verbatim text below this line ====
+Hi @xrodz and everyone,
+
+I am an independent researcher developing **Torus Physics** (*Lekcja modulo*), a framework built from a single object: two quadrature-coupled complex phase oscillations $(z_1, z_2) \in \mathbb{C}^2 \cong \mathbb{R}^4$ evolving by a reversible 4-line discrete update step (`x = nT + r`, separating carryless phase on the torus from integer winding/carry). Reading `MODELS.md`, `ONBOARDING_MODELS.md`, and the M8 (#312) and M10 (#712) threads, I think it could fit cleanly as a candidate column (**M11**), and I would appreciate adversarial testing from the authors here.
+
+Where our approach sits relative to the existing columns: conceptually it shares the wave-soliton and de Broglie clock intuition of M5/M7 (including a 3-term Skyrme static stability bound and a $4\times 4$ nuclear tensor operator enforcing prolate deuteron quadrupole $Q_d > 0$, where M5 currently scores ❌), while on the formal side we have verified the algebraic and analytic derivations in **Lean 4** (`5,012` theorems across `99` modules, `0 sorry`, checked independently by C++ `SafeVerify` and Rust `nanoda`, paired with a 54-test NumPy suite). Interactive map of how our proof links (`E01`–`E158`) correspond to the 31 `MODELS.md` rows: https://torusphysics.com/#openwave
+
+To be plain about what Torus Physics does **not** yet have in-platform: we have not run unseeded 3D Taichi lattice-PDE soliton relaxations inside OpenWave's runner. Following the `T11` / `#712` rule on declared external sources, all 31 cells of a candidate column should open at `🚧` and earn promotions only through headless reproduction scripts and cross-model audits in this repo.
+
+Two small, self-contained checks I can hand over first for blind certification (`M11.1`), before touching anything broader:
+
+1. **Parameter-free AGM coupling & Z_3 lepton/PMNS check (~15 lines of Python):** From forced 3D cardioid period-5 holonomy `m = 1/5` (`j(1/5) = 148176/25`) and the Gauss AGM ratio `y*(m) = AGM(1, sqrt(1-m)) / AGM(1, sqrt(m))` with `q = exp(-pi * y*)`, check `alpha_geom^-1 = y* / (q/sqrt(2) + q^2/3) = 137.05015` (`+0.0103%` residual vs CODATA, kept unadjusted), alongside the `chi = 1/8`, `theta_0 = 2/9` Koide mass ratios (`1 : 206.770 : 3477.47`) and mirror-projected reactor angle `(2/9)/sqrt(2)` (`sin^2 theta_13 = 0.02449` vs experimental `0.0220` — flagged openly below as an honest residual).
+2. **Exponential clock metric & regularized core check (~25 lines analytic/ODE):** For `g_00 = -exp(-2 Phi)`, `g_ij = exp(+2 Phi) delta_ij` with `Phi = GM/(r c^2)` and core `s_l(r) = sqrt(r^2 + l^2)`, verify PPN `(alpha, beta, gamma) = (1, 1, 1)`, photon-ring impact parameter `b_crit = 2 e M` (`+4.63%` above Schwarzschild `3 sqrt(3) M` — a near-term EHT/ngEHT falsifier), and finite radial null tidal curvature `E^2 (M - l) / l^3` at `r = 0`.
+
+I have folded the complete 15-field `STEP 2` model briefing below (including our Section 4 parameter count, honest residuals, and falsifiers) so it does not crowd the thread. I will run the column on BYOC via fork PRs.
+
+Best,
+Szymon Fiedorowicz
+https://github.com/fiedorowiczsz-eng/torus-physics
+
+<details>
+<summary>Torus Physics (M11 candidate) — STEP 2 One-Page Model Briefing (15 required fields, click to expand)</summary>
+
+### 1–5. Identity & Bedrock Papers
+
+| Field | Details |
+| --- | --- |
+| **Model name** | **Torus Physics** (*Lekcja modulo*) — short code: **TorPhy** (candidate column **M11**) |
+| **Author** | **Szymon Fiedorowicz**, independent researcher (sole author of the formalism, Lean 4 codebase, and papers) |
+| **Author contact** | GitHub: **`@fiedorowiczsz-eng`** · Email: `torusphysics@gmail.com` |
+| **Lineage** | Modular phase-clock decomposition (`x = nT + r`) linking de Broglie phase clocks, Skyrme 3D solitons (`E_4 = E_2 + 3E_0`), Fock $S^3$ / Kustaanheimo–Stiefel Hopf projection, Yilmaz / Watt–Misner isotropic exponential clock metric, Koide/Brannen $\mathbb{Z}_3$ phase clock, and Boyle–Turok $n_0=0$ Weyl cancellation. |
+| **Bedrock papers** | Open-access (Apache-2.0 / CC-BY-4.0) in https://github.com/fiedorowiczsz-eng/torus-physics/tree/main/paper : **Paper 0** (*The Primordial Oscillator Postulate*, `paper.md`), **Paper 1** (*Modular Compaction & Complexity*, `paper1_modular_compaction_and_complexity.md`), **Paper 2** (*Quantum Gravity from Phase Strain*, `paper2_quantum_gravity_from_phase_strain.md`), **Paper 3** (*Parameter-Free Matter & Emergent Constants*, `paper3_matter_chemistry_and_emergent_constants.md`). |
+
+### 6–9. Physical Mechanism (`Tier 2` discrete update + `Tier 1` phase-strain/Skyrme static sector)
+
+| Field | Mechanism |
+| --- | --- |
+| **Substrate** | Coupled complex two-component state $\Psi = (z_1, z_2) \in \mathbb{C}^2 \cong \mathbb{R}^4$; unit-norm normalization defines $S^3$ with Hopf projection $\pi: S^3 \to S^2$ and balanced Clifford torus equator $S^1 \times S^1$ ($|z_1|=|z_2|=1/\sqrt{2}$, $\chi = 1/(2\sqrt{2})^2 = 1/8$). |
+| **Dynamics** | Reversible skew-Hermitian Cayley / 4-line quadrature update $\Psi_{n+1} = (I - i\frac{\delta t}{2}H)^{-1}(I + i\frac{\delta t}{2}H)\Psi_n$ preserving $\|\Psi\|_{S^3}=1$ (`E33`, `E140`), plus Continuum/Skyrme phase-strain functional $S_{\text{Torus}}[\Phi, h_{TT}]$ (`E134`–`E136`) fixing gravitational wave coupling $\kappa^2 = 32\pi G/c^4$ from the same action term as Newton's $G$. |
+| **Particle** | Closed stationary winding loops ($kL = 2\pi n$) stabilized in 3D against Derrick collapse (`E54`) by the 3-term Skyrme energy $E(R) = E_2 R + E_4 R^{-1} + E_0 R^3$ (`E126`, strict global minimum at $E_4 = E_2 + 3E_0$) with smooth core $s_\ell(r) = \sqrt{r^2 + \ell^2}$ (`E135`). |
+| **Charge** | $U(1)$ Hopf fiber winding invariance (`E52`), Dirac quantization $2qg/\hbar \in \mathbb{Z}$ (`E101`), and chiral $SU(2)^2 U(1) + U(1)^3 + \text{grav}$ anomaly cancellation (`E98`) uniquely locking $N_c = 3$, $Q \in \{-1, 0, +2/3, -1/3\}$, $\sin^2\theta_W|_{\text{unif}} = 3/8$, and $N_{\text{gen}} = 3$. |
+
+### 10. Free Parameters Ledger (`ONBOARDING_MODELS.md § 4` honesty bar)
+
+- **Forced dimensionless invariants (0 continuous knobs once discrete structural choice is fixed):**
+  `N_c = 3`, `N_gen = 3`, `sin²θ_W = 3/8` (`E98`); Clifford invariant `χ = 1/8` (`b² = 2`, Koide `Q = 2/3`, `E99`/`E147`); 3D cardioid period-5 modular invariant `m = 1/5`, `j(1/5) = 148176/25` (`E146`); tetrahedral/equator invariants `cos θ = -1/3`, `sin²θ_23 = 1/2` (`E137`, `E143`, `E151`); Weyl anomaly minimum `(N_gen, n_0) = (3, 0)` (`E149`); PPN `(1, 1, 1)` & `b_crit/(GM/c²) = 2e` (`E87`, `E103`); Mayer–Jensen magic numbers `2, 8, 20, 28, 50, 82, 126` (`E156`).
+- **Discrete structural / functional-form hypotheses (scored transparently as Category B model choices, not forced uniqueness theorems):**
+  1. Elliptic dressing ansatz $\alpha_{\text{geom}}^{-1}(m) = y^*/(q/\sqrt{2} + q^2/3)$ evaluated at forced $m=1/5$ (`137.05015`).
+  2. Koide base holonomy phase $\theta_0 = 2/9$ (`E147`) and mirror projection $\theta_{13} = (2/9)/\sqrt{2}$ (`E151`).
+  3. Proton-to-electron collective scale factor $6\pi^5 = 1836.1181$ on $S^3 \times S^2$ (`E148`).
+  4. Leech $q^{24}$ vacuum suppression with $3/5$ sphere self-energy prefactor (`10^{-122.07}`, `E149`).
+- **Dimensional unit anchors (Category C — required to convert dimensionless ratios to SI/MeV):**
+  1. Overall mass scale (`m_e = 0.51099895 MeV`, fixing `m_μ`, `m_τ`, and `m_p^geom`).
+  2. Macroscopic gravitational / core scales (`G` and core radius `ℓ` in physical meters).
+  3. Effective nuclear / weak Fermi scales (`V_0, r_0` or `v_EW` when quoting MeV/fm binding or cross-sections).
+
+### 11. Honest Residuals & Open Gaps (Kept Unadjusted)
+
+1. **`α_geom⁻¹(1/5) = 137.05015` vs CODATA `137.035999` (`+0.0103%` residual):** No post-hoc radiative tweak applied; functional denominator is an elliptic ansatz, not yet derived from a 3D lattice loop integral.
+2. **Reactor mixing `sin²θ₁₃ = 0.02449` vs PDG `0.0220` (`~11%` relative excess):** Raw `(2/9)/√2` geometric projection overshoots by `0.0025` without RG running / charged-lepton diagonalization.
+3. **Tree-level `g_s = 2` (`E100`) without in-house Schwinger `α/(2π)` soliton loop:** QED anomalous moment is not yet computed dynamically from 3D soliton perturbation.
+4. **Collective proton ratio `6π⁵ = 1836.118` vs CODATA `1836.1527` (`-0.0019%`):** Geometric volume invariant, not yet an unseeded 3-quark 3D lattice relaxation.
+5. **No unseeded 3D Taichi PDE emergence run yet:** All 31 `MODELS.md` rows start at `🚧` inside OpenWave pending headless Python/Taichi scripts.
+
+### 12. Sharp Falsifiers
+
+1. **EHT / ngEHT black-hole shadow (`E87`):** Exponential clock metric predicts $b_{\text{crit}} = 2eM$ (`+4.63%` wider than GR Schwarzschild $3\sqrt{3}M$ for $\ell \le 2M$). A spin-constrained VLBI ring measurement excluding `+4.63%` at $>3\sigma$ falsifies the clock-metric gravity sector.
+2. **Two-pulse quantized GW detector asymmetry (`E132`, `E136`):** Predicts quarter-period Fock absorption/emission weights $(0, 8\pi G\hbar\omega^3/(c^2 V))$ locked to Newton's $G$; symmetric classical response or $G_{\text{GW}} \neq G_{\text{Newton}}$ refutes the unified action bridge.
+3. **3D Deuteron PDE quadrupole sign (`E155`):** Algebraic $4\times 4$ tensor $S_{12}$ yields $Q_d > 0$; if full 3D lattice energy minimization of the two-soliton state relaxes to $Q_d \le 0$, our nuclear reduction is falsified.
+4. **Reactor angle `θ₁₃` (`E151`):** If charged-lepton / RG corrections cannot bridge `0.02449 → 0.0220` without adding a free parameter, the `(2/9)/√2` projection fails.
+5. **Second-order PPN light deflection (`E103`):** Scalar-clock 2nd-order coefficient `16/15` vs GR tensor contribution testable by next-gen astrometry (Gaia / BepiColombo).
+
+### 13–15. Formal Artifacts, `MODELS.md` Rows & Help Wanted
+
+- **Artifacts:** Repo: https://github.com/fiedorowiczsz-eng/torus-physics · Interactive 31-row OpenWave proof map: https://torusphysics.com/#openwave · Full machine-checkable digest: https://torusphysics.com/TORUS_PHYSICS_AI_BRIEFING.md
+- **`MODELS.md` rows addressed:** All **31/31 rows** (`7` Electron, `12` Spectrum, `9` Forces, `3` Waves/Quantum) are mapped to Lean 4 theorems (`E33`–`E158`) and `54` NumPy tests (`torus_engine/`), opening at **`31 🚧`** in `MODELS.md` until certified in-repo.
+- **Help wanted:** (1) Blind maintainer/agent recompute of Check 1 & Check 2 for `M11.1`; (2) adversarial audit of our forced-vs-ansatz parameter ledger (especially `invAlphaGeom` and `3/5 · q²⁴`); (3) advice from M5/M8/M10 contributors on porting our 1D/analytic soliton & deuteron `S₁₂` checks into OpenWave's headless 3D lattice scripts.
+
+</details>
