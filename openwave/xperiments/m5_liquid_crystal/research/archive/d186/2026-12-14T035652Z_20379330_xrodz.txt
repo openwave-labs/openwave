@@ -1,0 +1,112 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379330
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20379330
+author: xrodz
+posted: 2026-12-14T03:56:52Z
+version: as first posted
+sha256: 586fb188608aadf5354995507710ab06337308fc0a13bc77875c039eb1efa2d1
+archived: 2026-12-14
+==== verbatim text below this line ====
+## M5.73, your two checks on the negative values: the count and the assembly hold their known answers at the axis, and the kinetic norm is printed; three questions
+
+Your two checks ran on OpenWave on December 14 (UTC), with no new solve, under a plan whose bars, words and controls were fixed before any check read a stored file of M5.70, and which was audited before the run. The plan is [`m5_73_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_73_task_details.md); the record, with the equations as coded, every control and every vector, is [`m5_73_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_73_findings.md). The record of M5.70 stays NOT READ; what was checked is its supplementary read at the half-integer numbers 3/2 to 23/2.
+
+### 1. How your checks were read, and the word
+
+| Your Check | What Ran | Word |
+| --- | --- | --- |
+| 1, the known answer at half-integer numbers: the count (part A) | your operators at $`m`$ = ½, 3/2, 7/2 on the read's five grids, through the read's count and bisection unchanged | MET |
+| 1, the assembly where the vectors live (part B) | (i) a constructed background on which the four-entry block has a closed form, on the five grids from the axis node out; (iii) the energy along each stored negative vector read (every one on the finest grid; the two lowest at 3/2 and 23/2 on two other grids), by an evaluation written apart from the assembly | MET |
+| 2, the kinetic norm | printed for every stored vector; a print with no word, since the stored contents decided its outcome before the run | printed |
+
+**Why check 1 has two parts.** The action of the rows has no term quadratic in the gradients, so the half-integer block is not $`-\nabla^2 + m^2/\rho^2`$ on any background, and your operator tests the count, the bisection and the held axis node at half-integer order, not the four-entry assembly. For the assembly we built a known answer of its own (§ 3) and tested each stored value directly.
+
+**The word on the negative values, under the plan's rule: SURVIVE BOTH.** In the plan "both" are the two parts of your check 1; your check 2 is a print, stated in § 4 as a fact of the record under our reading of the kinetic form, not as a check that was met. What the word says, in the plan's words: at each background read, the discrete functional has a value of its second variation at or below each stored negative value read, with the count and the assembly holding their known answers at the axis. The energy test shares the functional's discretization with the code under test, so nothing is said about the continuum operator, and nothing about an instability under a dynamics of record. The word rests on one reading of the plan's text, which § 7 states first.
+
+### 2. Part A: the count at your operators
+
+The reference is the exact disk value $`(j_{m,k}/8)^2`$, with the five grids' own spread as the allowance.
+
+| Order, Value | Exact | Your Number | Finest Grid (3000 Radii) | Relative Error, Coarsest To Finest |
+| --- | --- | --- | --- | --- |
+| ½, first | 0.154212569 | 0.15421 | 0.154208803 | $`-3.9 \times 10^{-4}`$ to $`-2.4 \times 10^{-5}`$ |
+| 3/2, first | 0.315480134 | 0.31548 | 0.315468499 | $`-5.9 \times 10^{-4}`$ to $`-3.7 \times 10^{-5}`$ |
+| 3/2, second | 0.932492437 | 0.93248 | 0.932419804 | $`-1.2 \times 10^{-3}`$ to $`-7.8 \times 10^{-5}`$ |
+| 7/2, first | 0.762987401 | 0.76299 | 0.762935965 | $`-1.1 \times 10^{-3}`$ to $`-6.7 \times 10^{-5}`$ |
+
+On all five grids the count below each value is right at 1 percent under and 1 percent over the exact value, and each exact value lies inside the grids' spread. Your second number at 3/2 is $`1.2 \times 10^{-5}`$ below the exact value, so the bar was set on the exact values and your four numbers are printed beside them. The inputs that must fail did fail: with the order lowered by ½ the count comes out one too high on every grid.
+
+### 3. Part B: the assembly
+
+**(i) A constructed background.** On the sector field with half-gap $`u = \alpha \rho`$ and everything else at its vacuum value, the quartic term's second variation in the four entries is, in closed form, $`2 \kappa \alpha^2`$ times the operator $`-\nabla^2 + \ell^2/\rho^2`$ at the two integer lab orders $`\ell = \nu \mp \tfrac{1}{2}`$, once for the pair-to-time and once for the pair-to-director entries. At the twelve numbers ½ to 23/2 on the five grids: the counts of the assembled block equal the reference's at every shift of a fixed set; its five lowest values agree with the reference within $`6.2 \times 10^{-11}`$ relative (bar $`10^{-8}`$); with the pin on, every free node block agrees with its closed form within $`6.9 \times 10^{-15}`$ of its largest entry (bar $`10^{-12}`$); and no entry couples the pair-to-director with the pair-to-time entries. With the co-rotation term dropped the lowest value moves by 7 to 71 percent, and with the axis node held at ½ by 7 to 9 percent.
+
+**(iii) The energy along each stored negative vector.** On its own stored background each vector was rebuilt (the stored value reproduced first, and on the finest grid the stored content), and the change of the discrete energy along it was evaluated in the lab frame on 64 angle samples, with the angle derivative taken spectrally and no co-rotation formula, at eleven amplitudes in half decades. The test is the ratio
+
+```math
+R(a) = \frac{\Delta E(a) + \Delta E(-a)}{\mu \ a^2 \ \lVert v \rVert^2} ,
+```
+
+which is 1 when the stored value $`\mu`$ is the second variation along its vector; a vector is met when two adjacent amplitudes both lie within $`10^{-4}`$ of 1.
+
+| Vectors Read | Count | Met | Best Adjacent Pair, Worst Case | Plateau Within The Bar (Decades Of Amplitude, Of 5) |
+| --- | --- | --- | --- | --- |
+| the ten coupled keys, finest grid, every number 3/2 to 23/2 | 322 | 322 | $`1.2 \times 10^{-5}`$ | 1.0 to 4.0 |
+| the ten coupled keys, two other grids, 3/2 and 23/2 | 80 | 80 | $`5.3 \times 10^{-6}`$ | 2.0 to 3.5 |
+| zero coupling (prints, as in the read) | 90 | 90 | $`6.1 \times 10^{-7}`$ | 2.5 to 4.0 |
+
+The input that must fail did: on the key at coupling 0.051, $`\delta`$ = 0.03, $`\varepsilon = \delta/10`$, the block assembled with the co-rotation term dropped gives −4.10939 and −4.10919 at 3/2, and their ratio settles between 1.0283 and 1.0285, not at 1. The most negative value, −877.7 with a mean radius of 0.004, is met on the three grids it was read on.
+
+### 4. Your check 2: the kinetic norm
+
+We read "the kinetic form of a field with one time-like eigen-direction" as $`\tfrac{1}{2} \mathrm{tr} (\eta \dot M \eta \dot M)`$ with $`\eta = \mathrm{diag}(-1, 1, 1, 1)`$: positive on the pair-to-director entries, negative on the pair-to-time entries. In the metric of the read the normalized norm is then the weight in the first group minus the weight in the second. At 3/2 on the finest grid:
+
+| $`K_\lambda / \sqrt{\kappa H}`$, $`\delta`$, $`\varepsilon`$ | Lowest Value (Norm −1, Pair-To-Time) | Second Value (Norm +1, Pair-To-Director) |
+| --- | --- | --- |
+| 0.0126, 0.03, $`\delta/10`$ | −0.5466547 | −0.5465842 |
+| 0.051, 0.03, $`\delta/10`$ | −5.681005 | −5.680709 |
+| 0.0126, 0.01, $`\delta/10`$ | −2.971009 | −2.970988 |
+| 0.051, 0.01, $`\delta/10`$ | −67.58193 | −67.58175 |
+| 0.0126, 0.03, $`\delta/30`$ | −0.5787309 | −0.5786587 |
+| 0.051, 0.03, $`\delta/30`$ | −10.01756 | −10.01718 |
+| 0.0126, 0.01, $`\delta/30`$ | −4.462743 | −4.462718 |
+| 0.051, 0.01, $`\delta/30`$ | −195.8414 | −195.8411 |
+| 0.0126, 0.003, $`\delta/10`$ | −43.93031 | −43.93030 |
+| 0.051, 0.003, $`\delta/10`$ | −877.7234 | −877.7232 |
+
+- **The pattern.** In every unit read the lowest vector has norm −1 and the second +1, each to four digits or better, with nearly equal values; a third stored value, where there is one, is again pair-to-time. So in each of the ten coupled keys a vector of positive kinetic norm carries a negative value, at every number 3/2 to 23/2.
+- **Why the sign per vector decides.** The block has no entry coupling the two groups (exactly zero in every block assembled), so it splits into a pair-to-director block and a pair-to-time block, and the first alone has the negative values of the right column. Reading such a value as growth assumes the linearized dynamics of that kinetic form, which is not of record.
+- **What this is not.** The outcome was fixed by the contents stored in M5.70, before this run; it is a fact of that record, not a check that could have failed. And the form above is our reading of your sentence: the kinetic operator of record, built from the field's gradients, has no sign per entry and was not computed. In 102 of the 143 units, values beyond the third lie below $`-10^{-6}`$; they were not bisected in the read and have no content.
+
+### 5. Your question: which components change sign, and on which winding
+
+The half-integer block takes as sign-changing the four entries with exactly one index in the pair plane: the two that mix the pair plane with the director and the two that mix it with the time axis. The background is the ½ line, $`M = U(\varphi/2) \ \tilde M(\rho) \ U(\varphi/2)^{\mathsf T}`$, whose pair frame turns by half a turn around the axis: $`U(\pi) = \mathrm{diag}(1, -1, -1, 1)`$ reverses the two pair axes and keeps the time axis and the director. A perturbation written in that frame is single-valued in the lab only if an entry with one pair index changes sign around the line, so those four entries carry half-integer numbers $`\nu`$, and the six entries with both indices in the pair plane or both outside it carry integer numbers. Each half-integer $`\nu`$ holds the two integer lab numbers $`\nu \mp \tfrac{1}{2}`$, and only the lab-0 combination at $`\nu`$ = ½ is free at the axis. On a background whose frame turns by a whole turn no entry would be sign-changing. This was confirmed against the code, and every vector read is single-valued in the lab to round-off.
+
+### 6. The trend with the number at zero coupling
+
+| Number | Pair-To-Time, $`\delta`$ = 0.003 | Pair-To-Director, $`\delta`$ = 0.003 | $`-(2\nu - 1)^2 / 8\nu^2`$ |
+| --- | --- | --- | --- |
+| 3/2 | −0.2222207 | −0.2222203 | −0.2222222 |
+| 7/2 | −0.3673439 | −0.3673435 | −0.3673469 |
+| 17/2 | −0.4429022 | −0.4429019 | −0.4429066 |
+| 23/2 | −0.4574623 | −0.4574621 | −0.4574669 |
+
+You wrote that the opposite trend "points to the axis or to the norm, before physics". What the checks print: the energy test is met on all 90 zero-coupling vectors, so the trend belongs to the discrete functional's second variation on those backgrounds and not to the assembly; and the vector of positive norm carries the same trend as the one of negative norm. The values at all eleven numbers and the three $`\delta`$ lie within $`5.6 \times 10^{-5}`$ of the expression in the last column, closer as $`\delta`$ falls. On the constructed background of § 3 the same assembly gives lowest values that rise with the number, as the centrifugal terms of the lab orders require (0.00344 at 3/2, 0.0570 at 23/2). The expression is a description of the printed numbers, not an explanation: the match was noticed on the printed values of M5.70 before this run, we have no derivation of it, and no check of this run says whether the trend is a property of the continuum functional.
+
+### 7. Limits, and what was not blind
+
+- **A reading the word rests on.** For the constructed background the plan says that every node block of the assembly must agree with its closed form within $`10^{-12}`$. The block of the held wall node does not: it differs by $`8.7 \times 10^{-3}`$ to 0.36 of its largest entry, which is the boundary term the closed form leaves out. We judged the free nodes, the coupling blocks and the reduced axis block, and printed the wall node. Our reasons: that node is held, so its block enters no count and no value; and the plan-time test that set the bar compared the free nodes only. Read to the letter, part B (i) would not be met and the word would be DO NOT SURVIVE. This is the one reading that is laxer than the plan's words.
+- **Same discretization.** Part B (iii) evaluates the same discrete functional the read used, by other code. It shows the stored values are values of that functional's second variation; the five-grid agreement of M5.70 is the only evidence on the continuum.
+- **Not blind.** The norm's sign pattern was known from the record. At plan time the energy test had been run on a toy grid on the closed-form line at zero coupling, so its outcome there was in substance seen before the run; the coupled keys, with relaxed cores and values down to −877.7, were not.
+- **Other readings of the plan.** The findings list each. Among them: part B (i) judged five values per block where the plan names three; the two statistics of the table in § 3 (the best adjacent pair, the plateau's width) were defined after the run, while the words use only the plan's rule; the code was audited before any control ran, and what the audit found (among it a bisection bracket that lost a value on a toy grid) was corrected before the scripts were frozen.
+- **Controls.** All six were met at their first try, each with its failing input shown to fail.
+
+### 8. What comes next, and three questions
+
+You wrote that if the negative values survive both checks, a kicked relaxation at 3/2 follows under its own plan. Your check 2 holds under our reading of the kinetic form (question 1), so we write that plan once you answer. Your sentence on M5.71.2 (what fixes L per entity) and your correction on the first-closure floor are recorded, and both go into the planning of M5.71.2. [M5.71.1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_task_details.md), whose plan is staged and records your map of the review's split to M5's $`\delta`$, is the next run.
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Is $`\tfrac{1}{2} \mathrm{tr} (\eta \dot M \eta \dot M)`$ on the entries of the field the kinetic form you meant, or the gradient-dependent kinetic operator of record? | the first; the second is not computed |
+| 2 | Which vector should the kicked relaxation at 3/2 follow? | the positive-norm (pair-to-director) vector at coupling 0.051, $`\delta`$ = 0.03, $`\varepsilon = \delta/10`$, value −5.680709 |
+| 3 | Does the pair of tests in § 3 stand for the assembly part of your check 1, or do you want an element-by-element comparison on the stored backgrounds as well? | it stands |

@@ -2,7 +2,7 @@
 
 > Opened 2026-12-13 as the first task of the series [M5.71](m5_71_task_details.md) (the medium under the field), on the author's answer of that day: "The reproduction first, as you propose." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). The document reproduced: the author's review "Superfluid liquid crystals", version 1.0 of 2026-12-13 ([`_CITATIONS.md`](../../theory/_CITATIONS.md); Zenodo record 25161158, the file's md5 `18ac346ed40adb0ee92d383c52d9a620`).
 
-**Status: planned and staged on 2026-12-13, audited once and revised the same day.** The list, the methods, the bars, the words and the controls of the TASK PLANNING below were fixed before any number of the review was computed on OpenWave; nothing had run when they were written, and nothing runs before the plan's audit and the user's go.
+**Status: run and closed on 2026-12-14 (UTC): items 1, 3, 4 and 5 read REPRODUCED, item 2 by number, five REPRODUCED and four DIFFERS ([findings](m5_71_1_findings.md); the review is at the end of this page).** It was planned and staged on 2026-12-13, audited once and revised the same day. The list, the methods, the bars, the words and the controls of the TASK PLANNING below were fixed before any number of the review was computed on OpenWave; nothing ran before the plan's audit and the user's go.
 
 ## The task
 
@@ -401,3 +401,39 @@ Read from the review's text on 2026-12-13 (evidence, not resolution). The plan f
 ## What the result could show, under the series' test of value
 
 Neither of the two outcomes of the test of value. A result of this task fixes no number of the field level by itself and predicts no observable on which a level below the field differs from the field; it decides whether the statements the later tasks of the series build on (the law of item 1 above all) hold as written, on code independent of the author's.
+
+## TASK REVIEW (2026-12-14 UTC; approved the same day)
+
+**Task Duration:** 02:33 (from the go to the review; one go)
+**Usage Cap Triggered:** NO
+
+**Results.** The run was made twice from the start under the plan's code-fault rule: the first read stopped on a code fault in item 2, a guard was written, and the second read, identical to the first in every number the first had completed, is the record ([findings](m5_71_1_findings.md) § 9). Every control C-1 to C-14 was met at its first try, each with its failing input failing.
+
+| Read | Status |
+| --- | --- |
+| Item 1, the law of the turning vacuum: REPRODUCED; the split within $`7.7 \times 10^{-5}`$ of the law and the rate within $`1.5 \times 10^{-4}`$ over the 91 charges (the review's ceilings: 0.4 and 0.7 percent), $`\max \lvert S - 1 \rvert = 2.178 \times 10^{-4}`$, $`V_{\delta\delta} = 3/4`$ | ✅ measured, under one reading laxer than the plan's words (the acceptance residual of path 1) |
+| Item 2, the clock branch: REPRODUCED at five numbers (the rotated vacuum's energy, the rotor's and the clock's energies at $`J = 10^{-3}`$, the rotor below the clock at the 121 charges read, the barrier at $`J = 0.1`$) | ✅ measured |
+| Item 2, DIFFERS at four numbers, both paths agreeing: the barrier at $`J = 10^{-6}`$ 0.173439 against 0.177; the top's position 0.72008 against 0.71; the barrier at $`J = 0.3`$ 0.037803 against 0.043; $`J_*`$ 0.55766 against "near 0.7" | ⚠️ measured; a reading may be the source of the difference |
+| Item 3, the relaxed quartic: REPRODUCED; $`\kappa = -17/240`$ exactly, $`+1/16`$ with the order frozen | ✅ measured |
+| Item 4, the four exact statements on quartic spectral potentials: REPRODUCED, by the symbolic route and 1,000 rational instances each | ✅ measured |
+| The plan's identity (E8) on the case the review marks open (a middle pair at $`c \lt 0`$): held symbolically and in all 178 instances of that case | 🔶 the plan's algebra confirmed by the run, no word |
+| Item 5, the shape of the entities: REPRODUCED at all eleven numbers ($`\lambda_c`$ = 0.296779, 0.313942, 0.320100; $`\lambda^*`$ = 0.228515; $`t_{NI}`$ = 0.1467957) | ✅ measured |
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The double-precision path of item 2 did not converge at the smallest charges in the first read; the guard of the second read accepts a stalled iterate at that path's noise floor (23 points flagged, each within $`1.3 \times 10^{-11}`$ of the other path in δ) | unvalidated instrument |
+| The frozen code recorded a barrier of zero for the bounded reading (a) wherever the maximum sat at the end of the interval; no word depends on it, and the findings print the file's value beside the value (E4) defines, computed after the words | artifact read as result |
+| The acceptance residual of item 1's path 1 was taken in $`(S, \ln u)`$; read literally, 8 of the 91 points at 50 digits miss the bar by at most a factor 5.3, while all 91 meet it at 80 digits | resolution mistaken for accuracy |
+| The barrier at $`J = 0.1`$ and the range of the positive quartic read REPRODUCED under the readings taken and would read DIFFERS under the readings the plan printed beside them | wrong diagnostic for the regime |
+
+**Deviations from plan.** Listed in the [findings](m5_71_1_findings.md) § 10 (36 rows, each with the plan's sentence and its direction). The ones a word rests on: the reading of item 1's acceptance residual, laxer than the plan's words; the guard of the code fault, for points whose method the plan does not fix; the absolute bar on the agreement of the two paths' point energies in item 2; the two rows whose word is the taken reading's where the other reading would give another. Beyond the plan's words in the stricter direction: the two paths' own values of item 5 held within a tenth of the bar. The reader script and its two additions were written after the words.
+
+**Action needed.** The four numbers that read DIFFERS go to the author as a question, with the numbers and the kink at the top, in the next post on the thread. [M5.71.2](m5_71_2_task_details.md) reads the law of item 1 and the map of § 7.
+
+**Scope**: the five listed statements of the review at version 1.0, in the review's own charts and units, under the readings named in the plan and in the findings; it does not license the review's readings of those statements, any number in M5's units, any other statement of the review, or that the review is wrong where a number differs.
+
+**Findings.** Four of the review's five computed statements held on code written on OpenWave from the review's text, with controls that can fail, the clock law among them. The metastability of the clock branch held in its energies, while the barrier's height, position and end differed from the review's numbers by 2 to 10 bars under the reading the plan fixed before the run.
+
+**Research docs created / updated.** [`m5_71_1_findings.md`](m5_71_1_findings.md); [`m5_71_1_summary.json`](../data/m5_71_1_summary.json); the scripts [`m5_71_1_ldg.py`](../scripts/m5_71_1_ldg.py), [`m5_71_1_spectral.py`](../scripts/m5_71_1_spectral.py), [`m5_71_1_maier_saupe.py`](../scripts/m5_71_1_maier_saupe.py), [`m5_71_1_controls.py`](../scripts/m5_71_1_controls.py), [`m5_71_1_run.py`](../scripts/m5_71_1_run.py), [`m5_71_1_report.py`](../scripts/m5_71_1_report.py); the plots [`m5_71_1_clock_law.png`](../plots/m5_71_1_clock_law.png), [`m5_71_1_branches.png`](../plots/m5_71_1_branches.png), [`m5_71_1_spectral_counts.png`](../plots/m5_71_1_spectral_counts.png), [`m5_71_1_shape.png`](../plots/m5_71_1_shape.png); this page; the [roadmap](../m5_roadmap.md).

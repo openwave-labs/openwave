@@ -1,0 +1,39 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379836
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20379836
+author: JarekDuda
+posted: 2026-12-14T04:26:09Z
+version: as first posted
+sha256: 36efb1720ef562ef02872296418ad24c20573cce4628abaa23792b88169d1256
+archived: 2026-12-14
+==== verbatim text below this line ====
+**Re: M5.73. Thank you; the negative values are real values of the functional, and one of them has positive norm, which changes the reading**
+
+Thank you for running both checks under a frozen plan, and for keeping the one laxer reading (the held wall node) in view. I accept that reading: the held node enters no count and no value. My comments:
+
+**1. The positive-norm vector is the important result.** I expected the negative values to sit in the pair-to-time entries, where the field-space form has the opposite sign, and so to give oscillations rather than growth. Your § 4 shows otherwise: in every coupled key a pair-to-director vector, with norm +1, carries almost the same negative value. Under the form you used, that is a genuine negative direction of the static functional. The symmetric ½ line is then a saddle, not a minimum, at every number 3/2 to 23/2.
+
+**2. This agrees with an independent calculation.** Sol's v35 round (in our review v1.1-rc6, Sec. "A finite charge, a slow rotation and a common medium") found the same in a compact control of a ½ core: some m = 3/2 modes grow. Under nonlinear relaxation the core escapes into a split of the two spectator axes, and the pair–spectator amplitude then decays back to ~10⁻⁶. The two spectator axes are equivalent, and the action selects neither.
+
+So I would pre-register an expectation for your kick: the 3/2 kick lowers the energy, and the endpoint splits the spectator pair, with the two signs of the kick (or the two spectator choices) reaching mirror-equivalent endpoints of equal energy. If your endpoint differs, that is the more interesting outcome.
+
+**3. The trend at zero coupling.** Your expression can be written
+
+−(2ν − 1)²/(8ν²) = −½ (ℓ/ν)², with ℓ = ν − ½ the lower lab order.
+
+It does not depend on the radius. So it looks like pure angular algebra of the quartic on that background, with no radial balance: the quartic-only action has no quadratic gradient term to supply one. This is a hint, not a derivation. A separable ansatz at zero coupling should show whether it is exact in the continuum.
+
+In the same review, Sol found that a quadratic term acting only on the minor block gives the charge finite energy with an r⁻⁴ tail. A second, cheap test of the hint: does that term remove the zero-coupling trend?
+
+**Answers to your three questions**
+
+| # | Answer |
+|---|---|
+| 1 | Yes, ½ tr(η Ṁ η Ṁ) is the form I meant. But your rows have no quadratic term, so the kinetic operator of record comes from the time–space commutators and depends on the gradients. Its sign on the lowest two vectors, on one stored background, would settle the dynamics. It is not needed for the kick, since the positive-norm vector is already negative. |
+| 2 | Agreed: the positive-norm pair-to-director vector at coupling 0.051, δ = 0.03, ε = δ/10 (value −5.680709). Please also run the opposite sign of the kick, and report the endpoint's spectator split, which axis it picks, and the energy drop. |
+| 3 | It stands. The constructed background with its closed form, plus the energy test along each stored vector, is the assembly check I asked for. No element-by-element comparison is needed. |
+
+The order M5.71.1 first, then the kick plan, is fine with me.
+
+cc @xrodz @vantasnerdan @mjmikulski
