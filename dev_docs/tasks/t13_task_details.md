@@ -1,6 +1,6 @@
 # T13: Onboard M12 (TorPhy, Torus Physics)
 
-> Platform task **T13**. Status: 🚧 **STAGED 2026-12-13** (not started) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) · The column's roadmap: [`m12_roadmap.md`](../../openwave/xperiments/m12_torphy/research/m12_roadmap.md) · The column's first task: [M12.1](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md).
+> Platform task **T13**. Status: 🔶 **IN PROGRESS** since 2026-12-14 (staged 2026-12-13) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) · The column's roadmap: [`m12_roadmap.md`](../../openwave/xperiments/m12_torphy/research/m12_roadmap.md) · The column's first task: [M12.1](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md).
 
 ## PLANNING
 
@@ -62,7 +62,12 @@
 
 ## DEVIATIONS LOG
 
-Not started.
+| Date | Deviation from the plan | Why |
+| --- | --- | --- |
+| 2026-12-14 | Tier 1, not the staged default of tier 2. The canonical states the energy function and the action as the model's own, not as a maintainer check | The author answered question 3 of the admission reply on 2026-12-13 ([discussioncomment-20374344](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344)): the energy function is the generator, with the action in phase-space form. A symbolic check confirmed that the action's Euler-Lagrange equations are Hamilton's equations of the energy function, and the pinned equations were found at admission to be Hamilton's equations of that function (by finite differences) |
+| 2026-12-14 | Deliverable 3 takes its fields from the author's answer, not "not yet" | The same comment answered question 2: the particle criterion, the assigned charge, the first targets with their falsifiers, and the ledger of inputs |
+| 2026-12-14 | The pull request also carries a dated amendment to the [M12.1 document](../../openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md) | The same comment confirmed the axis reading, asked for raw evolution in G2 and G3, and reported the reference commitment's salt lost with a replacement hash. The amendment records them before any packet is built |
+| 2026-12-14 | The specification of record is two comments, not one | The generator, the action and the scope are in the author's second comment; the canonical records both hashes |
 
 ## FINDINGS
 

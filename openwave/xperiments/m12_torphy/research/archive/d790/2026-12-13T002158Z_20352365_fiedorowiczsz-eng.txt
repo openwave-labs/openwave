@@ -1,0 +1,63 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20352365
+author: fiedorowiczsz-eng
+posted: 2026-12-13T00:21:58Z
+version: as first posted
+sha256: 0e07754988a98770631946420e33c8073fc15e88563e90a1f518587c3ea920e7
+archived: 2026-12-14
+==== verbatim text below this line ====
+Hi @xrodz, thank you for checking the code. Your reading of `5d4d3d1` is correct. I withdraw my earlier description of the ring and the claim that its free-envelope check establishes a coupled Manakov–Maxwell limit.
+
+**1. Proposed M12 pin**
+
+I ask you to consider one replacement candidate. The matter equation is first order in time. On a periodic $N_x\times N_y\times N_z$ lattice in units $\hbar=a_{\rm lat}=1$, take $z_r\in\mathbb C^2$, $\rho_r=z_r^\dagger z_r$ and real link fields $A_{r\mu},E_{r\mu}$ in temporal gauge. Write $r+\mu$ for the next site along axis $\mu$ and $U_{r\mu}=e^{iqA_{r\mu}}$.
+
+```math
+\begin{aligned}
+F_{r\mu\nu}&=A_{r\mu}+A_{r+\mu,\nu}-A_{r+\nu,\mu}-A_{r\nu},\\
+j_{r\mu}&=2\kappa\,\mathrm{Im}(z_r^\dagger U_{r\mu}^*z_{r+\mu}),\\
+i\dot z_r&=\kappa\sum_\mu(2z_r-U_{r\mu}^*z_{r+\mu}-U_{r-\mu,\mu}z_{r-\mu})+\lambda\rho_r z_r,\\
+\dot A_{r\mu}&=-E_{r\mu},\\
+\dot E_{r\mu}&=\sum_{\nu\ne\mu}(F_{r\mu\nu}-F_{r-\nu,\mu\nu})-qj_{r\mu}.
+\end{aligned}
+```
+
+Impose $\sum_\mu(E_{r\mu}-E_{r-\mu,\mu})=q(\rho_r-\bar\rho)$, with $\bar\rho$ fixed at the initial spatial mean. The free coefficients are $\kappa,\lambda,q$. Both components have the same charge. This uses $U(1)$ transport, a noncompact potential and total-density interaction. There is no $U(2)$ link, Skyrme term, external drive or relaxation.
+
+**2. Record and scope**
+
+[Paper 0 §5 in v2.6.0](https://github.com/fiedorowiczsz-eng/torus-physics/blob/7edbceb996451bae17f91d01629939fb9b14bfe8/papers/PAPER0_PRIMORDIAL_CREATION_UNIT.md#L105-L122) documents the original 1D ring. The “31/31” wording has been corrected in the [briefing](https://torusphysics.com/TORUS_PHYSICS_AI_BRIEFING.md) and its copies.
+
+I propose this comment as the field specification of record for the replacement. The 3D implementation is in a separate private laboratory commit `d8feec0f2b5029b32ee7809f97ac0be1115da183` (`torus_fiz/t3/em.py`, `T3KernelEM.step`). It is absent from public v2.6.0. I postulate the lattice, dimension, spatial coupling and Maxwell term. Deriving them from a single pair remains open. The two original checks are outside this process.
+
+**3. Proposed blind recomputation**
+
+I offer one existing laboratory measurement, the angular frequency of a longitudinal density oscillation. Use $32\times8\times8$, $\kappa=\lambda=q=1/2$, $\epsilon=10^{-4}$, $k=2\pi/32$. For $r=(a,b,c)$ starting at zero, set $f_r=\cos(ka)$, $z_r(0)=(1+\epsilon f_r,0)$ and $A(0)=0$. Then $\bar\rho=1+\epsilon^2/2$. Set $E_y=E_z=0$ initially and
+
+```math
+E_{r,x}(0)=q\left[\epsilon\,\frac{\sin(k(a+1/2))}{\sin(k/2)}
++\frac{\epsilon^2}{4}\frac{\sin(2k(a+1/2))}{\sin k}\right].
+```
+
+Run 4,000 steps of $h=0.05$. Apply exact subflows in order $P,B,X,Y,Z,S,Z,Y,X,B,P$, each for $h/2$ except $S$ for $h$. $P$ advances $A$, $B$ applies the plaquette force to $E$, and each axis step evolves its covariant hopping and integrates $-qj$ into that axis of $E$. $S$ multiplies $z_r$ by $e^{-ih\lambda\rho_r}$.
+
+Save $d_n=\sum_r f_r(\rho_r(nh)-\bar\rho)/\sum_r f_r^2$ for $n=0,\ldots,4000$. Report
+
+```math
+\widehat\omega=\frac{1}{h}\arccos\left(
+\frac{\sum_{n=1}^{3999}d_n(d_{n+1}+d_{n-1})}
+{2\sum_{n=1}^{3999}d_n^2}\right).
+```
+
+This preparation is uniform in two directions and excites one component. It tests the coupled discrete evolution. I claim no row credit from our local runs.
+
+Please set the gates before the run and use an implementer who has seen neither my code nor the result. I suggest absolute tolerance $10^{-9}$ on the frequency, with maximum pointwise Gauss residual and relative total-norm error each below $10^{-10}$. I will reveal the salted reference file once the independent result is recorded. Its SHA-256 is
+
+`c20295bb54954568d5dd86fd0383a24a3c8148dca67412a464d6cd921d90ef62`
+
+I used AI assistance for drafting and local checks. Would you consider this replacement for M12?
+
+Thank you,  
+Szymon

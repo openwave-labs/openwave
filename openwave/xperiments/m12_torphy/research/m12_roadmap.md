@@ -13,23 +13,23 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🚧 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | STAGED 2026-12-13. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged (the axis step then taken from the author's answer, or the default) + the plan's audit + maintainer go |
+| 🚧 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | STAGED 2026-12-13. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged + the plan's audit + maintainer go |
 
-## STATUS AT A GLANCE (2026-12-13)
+## STATUS AT A GLANCE (2026-12-14)
 
 | Question | Answer |
 | --- | --- |
-| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)). The column's pages and its `MODELS.md` column arrive with the scaffold ([T13](../../../../dev_docs/tasks/t13_task_details.md)). No cell is tested |
-| What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [M12.1 document](tasks/m12_1_task_details.md#the-system-the-authors-specification-restated) |
-| What kind of column? | Tier 2 as filed: evolution equations written directly. A maintainer check found them to be the Hamilton equations of one energy function |
-| What is outside the column? | By the author's last comment: the application's two checks; the lattice, the dimension and the couplings are postulates. The closed-form invariants and the declared metric were declared beside the earlier pin, read as holding for this one |
+| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested |
+| What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [canonical](m12_theory_canonical.md) § 3 |
+| What kind of column? | Tier 1: the author adopted the energy function as the generator and wrote the action in phase-space form ([canonical](m12_theory_canonical.md) § 3) |
+| What is outside the column? | By the author's statements: the application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials. The lattice, the dimension, the coupling and the Maxwell term are postulates ([canonical](m12_theory_canonical.md) § 8) |
 | Who runs what? | Maintainers run M12.1. The author runs and brings every later task, on the author's own compute. Maintainers review, at maintainer pace |
 
 ## CONVENTIONS
 
 > Standing reading rules. Dated events live in [§ CHANGE-LOG](#change-log).
 
-**Spec of record.** Until the scaffold brings the canonical document, the specification of record is the author's comment of 2026-12-13 on discussion #790, restated with its hash in the [M12.1 document](tasks/m12_1_task_details.md). The column scores one pinned candidate at a time: a changed equation is a new candidate with its ancestry kept.
+**Spec of record.** [`m12_theory_canonical.md`](m12_theory_canonical.md), drafted from the author's two comments of 2026-12-13 on discussion #790, whose hashes it records. The column scores one pinned candidate at a time: a changed equation is a new candidate with its ancestry kept.
 
 **Task IDs.** `M12.<n>`, allocated by whoever creates the row, in the same pull request ([`ROADMAP_STANDARDS.md`](../../../../dev_docs/ROADMAP_STANDARDS.md) § 6). Every script, data file and finding carries the id of a registered row.
 
@@ -45,3 +45,5 @@
 ## CHANGE-LOG
 
 **COLUMN ADMITTED, ROADMAP STAGED AHEAD OF THE SCAFFOLD (2026-12-13).** The application on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790) was admitted as M12 on the field system the author wrote out in the thread that day, after the first description of the process was withdrawn. Every row opens at 🚧. M12.1 is registered as the certification gate, from the author's own offer, and it asks the author for one definition (how an axis step of the stepping scheme is taken), with a default if none arrives before the scaffold is merged. The scaffold, the `MODELS.md` column, the roster and the invitation are the platform task [T13](../../../../dev_docs/tasks/t13_task_details.md).
+
+**SCAFFOLD LANDED, THE AUTHOR'S FOUR ANSWERS FOLDED IN (2026-12-14).** The author answered the admission reply's four questions on the thread on 2026-12-13 ([discussioncomment-20374344](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344)): the axis stage is reading (a), in IEEE double precision; the scope and the ledger for the pinned system; the energy function adopted as the generator, with the action, so the column files as tier 1; and the label "TorPhy (M12)" with the folder `m12_torphy`. The author also reported that the salt of the reference commitment posted for M12.1 was lost, and offered a replacement commitment; M12.1 records both in a dated amendment before any packet exists. The scaffold of [T13](../../../../dev_docs/tasks/t13_task_details.md) brought the column's pages and its `MODELS.md` column, every row at 🚧.

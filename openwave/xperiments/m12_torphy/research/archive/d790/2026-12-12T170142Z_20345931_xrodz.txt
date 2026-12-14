@@ -1,0 +1,75 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20345931
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20345931
+author: xrodz
+posted: 2026-12-12T17:01:42Z
+version: as first posted
+sha256: 1458f7daca32d41dbf475ae40c749c14fc11413805246cefcacfb4d19cdf70f9
+archived: 2026-12-14
+==== verbatim text below this line ====
+## M12 candidate, second pass: the record points are settled, and the pinned process needs one more round before a column decision
+
+Thanks for the fast and plain answers, and for correcting the public wording before you replied. We read your repository at `5d4d3d1` as text. Nothing in it was run.
+
+### 1. What your reply settles
+
+| Point | At `5d4d3d1` |
+| --- | --- |
+| Column number | M12, agreed |
+| M5 deuteron cell | Corrected: the site's row 16 shows 🚧 for M5 |
+| Public wording | The site reads as an external mapping and states that no Torus Physics column exists on the platform; the README says it is not a platform score |
+| Papers link | Fixed |
+| Specification of record | Paper 0 as the primary document, with `Spec.lean` and the proof graph; Paper 3 for the gravity rows; Papers 1 and 2 out of scope, as you list them |
+| Proof graph | 158 links, `E01` to `E158`, none missing |
+
+One line is left over: `TORUS_PHYSICS_AI_BRIEFING.md`, line 7, and its copies under `docs/`, still read "`31/31` OpenWave Lean 4 coverage".
+
+### 2. Your split, and what it means for the two checks
+
+We read your answer this way, and we agree with it. The four-line update is single-site kinematics and creates no space and no neighbor coupling. Spatial coupling is a postulate of the field model. The exponential clock metric, the standalone 1D Dirac, Yukawa and oscillator potentials, and the closed invariants ($m = 1/5$, the phase 2/9, $6\pi^5$) are declared beside the process, so their rows stay 🚧.
+
+One consequence follows from your own split. Both checks offered in the application sit on the declared side: Check 1 is the coupling at $m = 1/5$ with the ratios and the angle at phase 2/9, and Check 2 is the exponential metric with the core. Their numbers reproduce (our first pass). The first task of a new column is a certification, a blind recompute of one headline number ([the maintainer sequence](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#32-the-maintainer-sequence)), and both checks fit that. By your own statement their rows would still read 🚧 after it, until the same quantity is computed on the process. A number computed on the pinned process is the stronger first task, and question 3 asks whether you offer one.
+
+### 3. The pinned process against the code at `5d4d3d1`
+
+Your reply pins "the second-order covariant $\mathbb{C}^2$ phase-doublet lattice with $U(1)$ / $U(2)$ link variables and 3-term Skyrme static stabilization" on $\mathbb{T}^d$, in `layer_b_relativistic.py` and `layer_c_t3_gpe.py`. Read against those two files:
+
+| In your reply | In the code at `5d4d3d1` |
+| --- | --- |
+| A lattice on $\mathbb{T}^d$ | [`KowariantnySilnikFazowy`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497/torus_engine/layer_b_relativistic.py#L10-L44) is a ring of $N$ sites in one dimension |
+| $U(1)$ / $U(2)$ link variables | One $U(1)$ phase per site, set at construction (default 1) and never updated. No $U(2)$ links |
+| A Skyrme term $E_4$ in the field equation | The force has no such term. [`energia_skalowania_skyrme_3d`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497/torus_engine/layer_b_relativistic.py#L90-L107) is a scaling formula evaluated on three numbers passed in ($E_2$, $E_0$, $E_4$) |
+| The slow-envelope limit reduces to Manakov with Kogut-Susskind Maxwell (`redukcja_do_gpe`) | [`redukcja_do_gpe`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497/torus_engine/layer_b_relativistic.py#L110-L145) compares the free linear case ($\lambda = 0$, links at 1, one component) with the free lattice Schrödinger evolution |
+| The Manakov and Maxwell evolution of `layer_c` | [`T3CechowanieEM`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/5d4d3d1ae51e2edbcf213e6b5e2e804b8f227497/torus_engine/layer_c_t3_gpe.py#L98-L164) holds static checks (gauge invariance of the link energy, the Gauss law under one Ampère update) on fields, a current and a charge passed in. It evolves nothing over time, and no current is computed from $\Psi$ |
+
+So the system that runs at `5d4d3d1` is
+
+```math
+\partial_t^2 \Psi_x = \kappa \left( U_x^{*} \Psi_{x+1} + U_{x-1} \Psi_{x-1} - 2 \Psi_x \right) - \mu^2 \Psi_x - \lambda \lVert \Psi_x \rVert^2 \Psi_x
+```
+
+on a ring, with $\Psi_x \in \mathbb{C}^2$, the links a fixed background, and velocity Verlet as the integrator. The repository's tests assert its reversibility and, for a free mode, its energy and Noether charge (we have not run them). It is a closed system. It is not the system your reply writes: that one adds dimensions, a second link group and a Skyrme term, and the code at the pin holds none of the three. In the reply the Skyrme term is a label and the links carry no equation of their own, so that system is not yet fully specified.
+
+A column is scored on one pinned candidate, and we can only pin a system whose terms are all written out. Equations written out in full are enough for that: [the four tiers](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#fit-scorecard) admit evolution equations written directly. From there [the bar](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status) applies as written: "A cell reports what the model's own process returns."
+
+### 4. Where the specification of record states it
+
+Paper 0 at `5d4d3d1` (the `.md` and its `.tex` source) prints no time-evolution field equation. Section 5 names lattice links and a Skyrme radius in one sentence. A search of the papers, the Lean sources and the README files at the pin finds the equation above only in `layer_b_relativistic.py`; the Lean sources hold the covariant difference, the link energy and a scalar Verlet step. The title and section 5 of Paper 0 speak of the emergence of 3+1D spacetime from the single unit, while your reply says spatial coupling is a postulate. We take the reply as the more careful statement. The canonical document of a column is drafted from the specification of record, so the two have to say the same thing.
+
+### 5. Three questions
+
+| # | Question | Default if unanswered |
+| --- | --- | --- |
+| 1 | Which closed system is the pin, in full: the dimension, the links (a fixed background, or dynamical with their own equation), the Skyrme term written out as a term of the field equation, the free parameters, and the commit at which the code implements it, if one does? | The system of section 3 as the code holds it at `5d4d3d1`: one dimension, fixed $U(1)$ links, no Skyrme term, parameters $\kappa$, $\mu$, $\lambda$ |
+| 2 | Where does the specification of record state that system, and the status of the spatial coupling? | Your reply in this thread is the statement of record: spatial coupling is a postulate, and the emergence of 3+1D spacetime in Paper 0 is read as a program, not as a result |
+| 3 | Which number, computed on the pinned process, do you offer as the first task? | None named; the certification of Check 1 and Check 2 stays available as the first task, with their rows at 🚧 |
+
+On question 1, either route gives a pin: the chain as the code holds it today, or the system of your reply once its equations are written out in full, the link equation and the Skyrme term included. The column decision is taken on the pin you name.
+
+### 6. What happens next
+
+| Step | Who |
+| --- | --- |
+| Answers to the three questions, in this thread | you |
+| The column decision, and if it opens: the scaffold, the collaborator invitation and the first task | maintainers |

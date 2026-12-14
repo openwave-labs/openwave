@@ -1,0 +1,109 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20368182
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20368182
+author: xrodz
+posted: 2026-12-13T16:39:00Z
+version: as first posted
+sha256: 08d465075bdcf245dbae89044334931f90e30544970079bd96f8d57fea498cf2
+archived: 2026-12-14
+==== verbatim text below this line ====
+## Torus Physics is admitted as M12, on the system you wrote out; every row opens at 🚧
+
+Thank you for the plain answers. You confirmed our reading against your own description, withdrew it in the thread, and documented the ring in Paper 0. We read your repository at `7edbceb` (v2.6.0) as text, and nothing in it was run.
+
+### 1. The decision
+
+Torus Physics enters as column M12, short name TorPhy, with every row at 🚧. The column opens on one pinned candidate: the field system of [your comment above](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365).
+
+[The four tiers](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#fit-scorecard) make one case disqualifying: no closed system to integrate, solve or eigen-decompose. Your comment writes a closed system in full, and section 2 reports what we checked on it. As the onboarding guide puts it, "A decision is about testability, not about whether anyone agrees with the physics."
+
+What admission means: a column with every row at 🚧 and no cell earned. Nothing beyond the cells is claimed for any column. In the words of `MODELS.md`, "the platform's claims are the per-criterion cells below and the scripts behind them, nothing more". The short public description is: admitted as M12, every row not yet tested in-platform.
+
+### 2. The pinned system, and what we checked on it
+
+We checked the system as written, with our own script, on identities evaluated at fixed states (a random one, its gauge transform, and your initial data). Nothing was stepped in time, so the recompute of section 3 stays blind.
+
+| Check | Result |
+| --- | --- |
+| Time derivative of the Gauss constraint, from the right-hand sides, at a random state | Zero to rounding ($2 \times 10^{-14}$) |
+| Continuity, $\dot\rho_r$ plus the lattice divergence of $j$ | Zero to rounding |
+| The equations as Hamilton equations of the energy function below | Hold, by finite differences of $H$ |
+| Gauge covariance of the right-hand sides | Holds to rounding |
+| Time derivative of the total norm $\sum_r \rho_r$ | Zero to rounding |
+| Your initial data: $\bar\rho = 1 + \epsilon^2/2$ and the constraint at $t = 0$ | Exact; residual $2 \times 10^{-16}$ |
+
+The energy function, with one plaquette term per pair $\mu \lt \nu$:
+
+```math
+H = \frac{1}{2} \sum_{r,\mu} E_{r\mu}^2 + \frac{1}{2} \sum_{r} \sum_{\mu \lt \nu} F_{r\mu\nu}^2 + \kappa \sum_{r,\mu} \lVert z_{r+\mu} - U_{r\mu} z_r \rVert^2 + \frac{\lambda}{2} \sum_r \rho_r^2
+```
+
+Your equations are $i \dot z_r = \partial H / \partial z_r^\dagger$, $\dot A_{r\mu} = -\partial H / \partial E_{r\mu}$ and $\dot E_{r\mu} = \partial H / \partial A_{r\mu}$. So the system is closed and self-consistent. As filed, the comment states evolution equations and no action, which is tier 2. The equations are canonical Hamilton equations of $H$, so the guarantees of tier 1 are within reach, and question 3 asks whether you state $H$ as the model's own.
+
+**What stays outside the column.** Your last comment places the two checks of the application outside this process, and it says the lattice, the dimension, the spatial coupling and the Maxwell term are postulated, with their derivation from a single pair open. Your earlier reply declared the closed invariants, the exponential metric and the standalone potentials beside the lattice dynamics, and we read that as holding for the new pin as well. Correct us if it does not. The briefing will say so in those terms. None of it is scored, and [the bar](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status) applies as written: "A cell reports what the model's own process returns."
+
+**Ancestry.** The column scores the replacement only. The description you withdrew and the ring of Paper 0 section 5 go into the column's background document as the candidate's history.
+
+### 3. M12.1, the blind recompute you offered
+
+We take it as the column's first task. It is the one run we do ourselves, because an independent check cannot come from the author.
+
+| Step | How |
+| --- | --- |
+| The checks | Frozen in the task document before the run: your three tolerances ($10^{-9}$ on $\widehat\omega$, $10^{-10}$ on the Gauss residual and on the norm), plus a second independent implementation and a deliberately broken stepper that must fail |
+| The implementer | An agent in a context-isolated room ([the standard](https://github.com/openwave-labs/openwave/blob/main/dev_docs/CLEAN_ROOM_STANDARDS.md)), given the written system and scheme and nothing else: not your name, your repository or this thread |
+| The commitment | The room's outputs go into the public record of the repository before anything is compared |
+| The reveal | We then ask you for the salted reference file, verify its SHA-256 against `c20295bb…0ef62` as posted, and compare |
+| The outcome | Agreement or disagreement, both numbers shown. A disagreement is a result, not a failure of the task |
+
+**What it certifies.** That the equations and the scheme, as written, can be implemented by someone who has seen neither your code nor the value, and return your number. As you say, the preparation is uniform in two directions and excites one component. It also keeps every plaquette at zero. On it the B, Y and Z stages act as the identity, so the gate exercises the P, X and S stages and covers the longitudinal, one-component part of the system. It moves no cell.
+
+**For the record, the linear frequency.** Linearizing your equations about the uniform state gives, in continuous time,
+
+```math
+\omega^2 = \kappa^2 K^2 + 2 \lambda \bar\rho \kappa K + 2 \kappa q^2 \bar\rho , \qquad K = 2 - 2\cos k
+```
+
+which a numerical Jacobian of the written right-hand sides confirms. For your parameters it gives $\omega \approx 0.5192$, with the last term carrying about 93 percent of $\omega^2$. It fixes the leading digits only. By our estimate a second-order scheme at $h = 0.05$ shifts the frequency at relative order $(\omega h)^2$, far above $10^{-9}$, so the comparison rests on the exact scheme, and question 1 asks for the one definition the scheme still needs.
+
+### 4. Admission terms
+
+These are the terms the column is admitted on. They follow the terms of [the M10 admission](https://github.com/openwave-labs/openwave/discussions/712#discussioncomment-19595538), with one addition: term 5 says "public", because your implementation of the pinned system is not public today.
+
+1. **Your compute.** The runs, scripts and AI tokens behind every claim are the author's ([bring your own compute](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#bring-your-own-compute-byoc)). The platform supplies the criteria, the scaffold and the review.
+2. **One pull request per concern,** from your fork with DCO sign-off ([setup](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#35-setup-and-the-first-pull-request)), reviewed at maintainer pace.
+3. **You own the roadmap.** You create and order the tasks on the column's roadmap, and every script, data file and finding carries its task id.
+4. **Terms before runs.** A result that will claim a cell files its gates and inputs before the run.
+5. **The record stays with you, in public.** The run record lives in your repository at a pinned public commit. The pull request brings the [method note](https://github.com/openwave-labs/openwave/blob/main/dev_docs/METHOD_NOTE.md) and a small script that regenerates the headline number. Nothing is imported in bulk. M12.1 needs no code from you; a result pull request does need its code public.
+6. **One candidate at a time.** The column scores the system of your comment. A changed equation, an added term or a different lattice is a new candidate, with its ancestry kept.
+7. **What admission means.** A column with every row at 🚧 and no cell earned. The short public description is the one in section 1.
+
+The column carries your name as author. A co-author enters by the steps in [Model co-authors](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#model-co-authors).
+
+### 5. Four questions
+
+| # | Question | Default if unanswered |
+| --- | --- | --- |
+| 1 | How is an axis stage (X, Y, Z) taken: (a) the exact flow of the whole hopping operator of that axis at fixed $A$, all bonds at once, with the exact time integral of the current added to $E$, or (b) exact flows of single bonds in a stated order? If (b), which order, and is it reversed in the second half of the step? | Reading (a), in IEEE double precision. The two readings are different maps and, by our estimate, differ far above $10^{-9}$ |
+| 2 | For the pinned system: what a particle is, where charge comes from, which `MODELS.md` rows it addresses first, its falsifiers and its ledger of inputs. The application gave these for the objects now outside the process | The scaffold writes "not yet" in each field, and they are yours to fill by pull request |
+| 3 | Do you state the energy function of section 2 as the model's own, which files the column as tier 1 (an action principle, here in its phase-space form), or keep the equations as filed (tier 2)? | Tier 2 as filed. The canonical records $H$ as a maintainer check |
+| 4 | Is "TorPhy (M12)" the column label you want, with the folder `m12_torphy`? | Those two |
+
+M12.1 depends on question 1 only. Its packet is built after the scaffold is merged: on your answer if one is here by then, on the default otherwise.
+
+### 6. What happens next
+
+| Step | Who |
+| --- | --- |
+| Scaffold the column from this thread and add M12 to `MODELS.md`, every row at 🚧 | maintainers |
+| External-collaborator invitation to `fiedorowiczsz-eng` | we send, you accept |
+| The answer to question 1 | you |
+| M12.1, the blind recompute | maintainers |
+| Corrections to the briefing and the canonical, the hero image, then your own tasks from M12.2 | you |
+
+The two onboarding tasks are staged: the scaffold as [T13](https://github.com/openwave-labs/openwave/blob/main/dev_docs/tasks/t13_task_details.md) on the platform roadmap, and M12.1 with your specification restated in its [task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md) on the [M12 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_roadmap.md). If the restatement differs from what you meant anywhere, say so here before the packet is built. The briefing will carry a placeholder for its hero image, which is yours to add by pull request.
+
+Not checked in this reply: your private implementation, the Lean sources, the papers beyond Paper 0 section 5, and what the pinned system returns on any row.
+
+Welcome to the table.

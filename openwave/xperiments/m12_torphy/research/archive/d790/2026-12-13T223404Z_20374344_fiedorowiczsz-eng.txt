@@ -1,0 +1,44 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20374344
+author: fiedorowiczsz-eng
+posted: 2026-12-13T22:34:04Z
+version: as first posted
+sha256: bd51e761bcfca86517c45e14ec652caab49a22a44c1b71b004c0c5dc6161e7a0
+archived: 2026-12-14
+==== verbatim text below this line ====
+Hi @xrodz,
+
+Thank you for admitting TorPhy (M12) for testing. I agree that every row starts untested and M12.1 awards no cell.
+
+**1. I confirm (a), IEEE double precision.** On each axis take the exact flow of the entire covariant hopping operator at fixed A, all bonds simultaneously. Update that component of E by −q times the time integral of the oriented current over the same stage. The staged specification matches mine. My code has roundoff guards for line closure and total norm. Please evaluate G2 and G3 on raw evolution without projection or norm resets.
+
+**G6.** I accidentally lost the file containing the original random salt. I recovered the archived measurement, but I cannot open the original commitment. Please preserve that record and mark its opening unavailable.
+
+I prepared a separate v2 file with the same archived measurement and fresh random salt. Its proposed SHA-256 is
+
+`2343f8c43d424ae492268f4bb40ff44fcb639c3667f51a8771eb27295ff81768`
+
+If the blind run has not started, would you be willing to record v2 explicitly in the protocol before launch for G6? If it has started, please keep G1–G5 independent, mark the original G6 opening unavailable and treat any later comparison as a separate exercise.
+
+I will keep the value and salt private until your independent outputs are committed publicly and you request the file.
+
+**2. Scope.** I confirm your exclusions. The periodic 3D lattice, time, two complex amplitudes, link fields, Maxwell term, κ, λ, q, initial state and fixed neutralizing background are inputs. Both components carry the same assigned q. The source is q(ρ − ρ̄). I have no derivation of the unit of charge or a persistent particle on this pin. A particle candidate would have to remain localized with finite size and excess energy in free evolution, after perturbations and as the box grows. The standalone formulas, clock metric and separate potentials in the broader project stay outside this candidate.
+
+After certification I would first check full 3D coupling. My first physical targets would be transverse EM propagation in vacuum and the electrostatic potential. A gap persisting in the long-wavelength vacuum limit or the absence of a stable 1/r range for a resolved source would count against the respective claims. The Maxwell term is supplied.
+
+**3. Action.** Reversible phase evolution motivates Torus Physics. I adopt your section 2 Hamiltonian H, with each plaquette counted once, as the continuous-time generator of this candidate. The symmetric eleven-stage step is a second-order approximation to that flow. In temporal gauge, impose Gauss initially and use Π = −E, with
+
+```math
+S=\int dt\left[\frac{i}{2}\sum_r(z_r^\dagger\dot z_r-\dot z_r^\dagger z_r)-\sum_{r,\mu} E_{r\mu}\dot A_{r\mu}-H\right].
+```
+
+This gives the same equations. Please consider Tier 1 on this basis.
+
+**4.** “TorPhy (M12)” and `m12_torphy` work for me.
+
+I used AI assistance to check the equations and draft this reply.
+
+Thank you,
+Szymon

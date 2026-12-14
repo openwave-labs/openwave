@@ -1,0 +1,94 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20328628
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20328628
+author: xrodz
+posted: 2026-12-11T22:14:17Z
+version: as first posted
+sha256: a2290f93ca21ab8901d7f7dc5e23f775f20a066bc63bdae408af9ab65eada9f8
+archived: 2026-12-14
+==== verbatim text below this line ====
+## Torus Physics, read as an M12 candidate: your numbers reproduce, and two questions come before a column decision
+
+Thanks for the application. All fifteen fields are there, with the residuals and the forced-versus-ansatz split stated up front.
+
+### 1. The column number: M12, not M11
+
+M11 is already allocated to another model, so this application is read as the **M12** candidate. Where the post says M11 and `M11.1`, read M12 and `M12.1`. Nothing else changes with the number.
+
+### 2. First pass: the numbers in your two checks reproduce
+
+We recomputed from the formulas in the post, with our own scripts and none of your code. Reference values are CODATA 2022.
+
+| Quantity | Your post | Our recompute |
+| --- | --- | --- |
+| $j$ at $m = 1/5$ | 148176/25 | 148176/25, exact |
+| $\alpha_{\mathrm{geom}}^{-1}$ at $m = 1/5$ | 137.05015 | 137.050152 |
+| Residual of $\alpha_{\mathrm{geom}}^{-1}$ | +0.0103% | +0.01033%, about $6.7 \times 10^{5}$ standard uncertainties |
+| $m_\mu / m_e$ at phase 2/9 | 206.770 | 206.770316, +9.83 ppm |
+| $m_\tau / m_e$ at phase 2/9 | 3477.47 | 3477.4728 |
+| $\sin^2\theta_{13}$ from $(2/9)/\sqrt{2}$ | 0.02449 | 0.024489 |
+| $6\pi^5$ | 1836.1181 | 1836.118109, -0.00188% |
+| Exponential metric, first post-Newtonian order | $\beta = \gamma = 1$ | $\beta = \gamma = 1$, from the series of $e^{\mp 2U}$ |
+| Critical impact parameter | $2eM$, +4.63% | $2eM$ at $r = 2M$, +4.627% |
+| Tidal component at $r = 0$ with the core | $E^2 (M - \ell)/\ell^3$ | same |
+
+The last row holds for the metric and the component that `CoreRegularization.lean` defines at `5a7bb5e`: the transverse component $R(e, k, e, k) = -E^2 R''/R$ along a radial null ray of $-A \ dt^2 + dr^2/A + R^2 d\Omega^2$, with $A = e^{-2M/s}$, $R = s \ e^{M/s}$ and $s = \sqrt{r^2 + \ell^2}$. On that metric the photon sphere sits at $r = \sqrt{4M^2 - \ell^2}$ and the critical impact parameter stays $2eM$ for $\ell \le 2M$, as you state.
+
+This is a first pass, not the blind certification you offered: the values were in the post. Not checked: your code and tests, the Lean build and its theorem count, the four papers, and the proof map.
+
+### 3. The parameter count, first pass
+
+Your ledger already puts the dressing ansatz, the phase 2/9, $6\pi^5$ and the $q^{24}$ term under model choices, and our count agrees with it. Four notes.
+
+**The coupling is one observable against at least three choices.** The two-term form and its two coefficients are chosen, so under [the parameter-count test](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#the-parameter-count-test) it is a fit, and the second coefficient carries the agreement:
+
+| Denominator | $\alpha_{\mathrm{geom}}^{-1}$ at $m = 1/5$ |
+| --- | --- |
+| $q/\sqrt{2}$ alone | 137.950945 |
+| $q/\sqrt{2} + q^2/2$ | 136.604153 |
+| $q/\sqrt{2} + q^2/3$ | 137.050152 |
+| $q/\sqrt{2} + q^2/4$ | 137.274246 |
+
+An exact match would need $q^2/2.9533$. The value also moves fast with $m$: 99.817 at $m = 1/4$ and 175.859 at $m = 1/6$. So the open question is whether $m = 1/5$ is forced, which is the audit your Help wanted (2) asks for.
+
+**The lepton ratios at phase 2/9 are already on the platform.** They are the numbers of M10's lepton register, recomputed in [the M10 admission reply](https://github.com/openwave-labs/openwave/discussions/712#discussioncomment-19595538) and counted there as a fit. The muon ratio sits 442 standard uncertainties from the CODATA 2022 value.
+
+**$6\pi^5$ is Lenz's coincidence** (Phys. Rev. 82, 554, 1951). The self-evaluation asks what a derivation adds beyond a known coincidence, and your residual 4 already says the volume reading is not yet a relaxation.
+
+**The gravity numbers are properties of a declared metric.** $\beta = \gamma = 1$ and $b_{\mathrm{crit}} = 2eM$ follow from the exponential metric named in your Lineage field. Both are correct. On the platform a declared source is inherited: its row stays 🚧 until the observable is computed on the model's own process ([the bar](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status)). That is your own reading, every row opening at 🚧, and we agree with it.
+
+Every target in Check 1 was measured before its formula was written, so each is a retrodiction. Under [section 1.1](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#11-the-one-question-that-matters-prediction-or-post-fit) those are labelled calibration or fit. The forward items are your falsifiers 1, 2 and 5.
+
+### 4. Two questions before a column decision
+
+| # | Question | Default if unanswered |
+| --- | --- | --- |
+| 1 | Which documents are the specification of record, and at which commit? The Bedrock papers link (`/tree/main/paper`) returns 404, and the titles in that field are not the titles under `papers/` at `5a7bb5e`. Which paper backs which claim? | The four files under `papers/` at `5a7bb5e`, with Paper 0 as the specification of record |
+| 2 | Which closed system is the column's own process? The four-line update acts on one pair $(z_1, z_2)$, with no lattice. The field equations in `torus_engine` (the covariant phase ring with links, the 1D lattice Dirac spinor, Manakov with Kogut-Susskind Maxwell) are standard forms. Are they derived from the update, or declared beside it? | Declared beside it, so every row computed on them is inherited |
+
+The titles under `papers/` at `5a7bb5e` are:
+
+| File | Title |
+| --- | --- |
+| `PAPER0_PRIMORDIAL_CREATION_UNIT.md` | The Primordial Creation Unit: Emergence of Mathematical Structure, 3+1D Spacetime, and Physical Law from a Single Quadrature-Coupled Phase Process |
+| `PAPER1_UNIMODULAR_SKOLEM.md` | A Verified Cutoff and Single-Pass Zero Test for Second-Order Unimodular Integer Recurrences in Lean 4 |
+| `PAPER2_ABC_LOCAL_VS_PASTEN_WEDGE.md` | Attainable Determinants of Local Lifts on `abc` Triples and Integer Leibniz Derivatives in Lean 4 |
+| `PAPER3_QUANTUM_GRAVITY_UNIFIED_ACTION.md` | A Unified Quadratic Torus Action Linking Two-Pulse Gravitational-Wave Vacuum Detection, BMV Entanglement, and Core-Regularized Null Tidal Curvature in Lean 4 |
+
+Question 2 decides what "computed on the model's own process" means for every row of the column, and a column scores one pinned candidate.
+
+### 5. Two points of record
+
+**M5's deuteron cell is 🚧, not ❌.** The post says M5 scores ❌ on the deuteron quadrupole. [The cell](https://github.com/openwave-labs/openwave/blob/cabe1f9224b6fe1c9b96428f002ca7190db7b6ad/MODELS.md#liquid-crystal-m5) reads "tested below the resolution bar; no validation claim": the sign read negative at both resolutions tried, the magnitude is not citable, and the column makes no claim.
+
+**The public wording.** Your site carries the label "OpenWave Benchmark (31/31)" and your README carries "OpenWave `31/31`". Read cold, that is a score. On the platform no Torus Physics column exists today, and one that opens starts with every row at 🚧 (not yet tested in-platform), as your post says. Please word it as a mapping onto the 31 criteria, so that nothing reads as a result or an endorsement of the platform ([`TRADEMARK.md`](https://github.com/openwave-labs/openwave/blob/main/TRADEMARK.md)).
+
+### 6. What happens next
+
+| Step | Who |
+| --- | --- |
+| Answers to the two questions, in this thread | you |
+| The column decision, and if it opens: the scaffold, the collaborator invitation and the first task | maintainers |
+
+The decision is about testability, not about whether anyone agrees with the physics.
