@@ -410,6 +410,8 @@ On the case the review marked open (the findings' paragraph on the middle pair a
 
 The frozen `continue_clock_2d` accepts a point when its Newton iteration converges to a stationary point with a positive definite Hessian, and no line of it compares that point with the one the step started from. The end point that carries the printed 0.78849939 lies on the rotor's minimum and not on the clock's: that number is not the end of the clock branch, and its digits beyond the author's "≈ 0.79" are withdrawn as a printed reading. The review's version 2.0 quotes 0.7885 from this task. Nothing else of this task's record changes: the stored summary keeps the number as it was computed, no word depended on it, and reading (b)'s barriers at the charges 0.1 and 0.3 were reproduced by M5.71.2 on two paths. In the table of the section above, the comparison of the author's "≈ 0.79" with this task's reading stands at two digits, with the fold at 0.7866.
 
+On 2026-12-15 (UTC) the author confirmed the fold with a continuation of the author's own, at 0.7866212, and reports that a release candidate of the review (2.1, not read on OpenWave) states the fold as 0.78662 in place of the quoted 0.7885 ([thread record](m5_32_convo.md); evidence, not resolution).
+
 ## Candidates for the list
 
 Read from the review's text on 2026-12-13 (evidence, not resolution). The plan fixes the list, gives each number's place in the review, and states what the text leaves open.

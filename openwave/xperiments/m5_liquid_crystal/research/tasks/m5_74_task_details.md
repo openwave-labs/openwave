@@ -2,7 +2,7 @@
 
 > Opened 2026-12-14 (UTC) on the author's answer to the results of [M5.73](m5_73_task_details.md) ([discussioncomment-20379836](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379836)): "Agreed: the positive-norm pair-to-director vector at coupling 0.051, δ = 0.03, ε = δ/10 (value −5.680709). Please also run the opposite sign of the kick, and report the endpoint's spectator split, which axis it picks, and the energy drop." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). It follows [M5.70](m5_70_task_details.md), whose supplementary read found the negative values ([findings](m5_70_hessian_findings.md)), and M5.73, whose checks they survived ([findings](m5_73_findings.md)).
 
-**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; not run.** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. Nothing of the task runs before the plan's post, the author's answer to it and the user's go.
+**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; the author answered the plan's questions on 2026-12-15 (UTC), the defaults standing; not run.** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. The plan went to the author in the post of 2026-12-15 (UTC), and the answer of the same day is recorded in [its own section](#the-authors-answers-of-2026-12-15-utc); nothing of the task runs before the user's go.
 
 ## The task
 
@@ -370,6 +370,27 @@ What guards against steering: the grid, the functional, the bars, the caps, the 
 | the time evolution, any kinetic term | a descent of the static functional (§ 4) |
 | a value of the continuum functional; the global minimum | the words license a local minimum of (E1) within the band |
 | the release candidate the author cites | not downloaded, not read |
+
+## The author's answers of 2026-12-15 (UTC)
+
+The plan's five questions (§ 10) went to the author as questions 2 to 6 of the post of 2026-12-15 ([discussioncomment-20408913](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20408913)), whose question 1 belongs to [M5.71.2](m5_71_2_task_details.md). The answer ([discussioncomment-20415072](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20415072); [thread record](m5_32_convo.md); evidence, not resolution) came before any run and closed with "Go ahead with M5.74 on your defaults, with Q1 and Q3 read as above." No word, bar, control, grid or size of §§ 1 to 13 changed.
+
+| § 10 | Post | The Author's Answer | What It Changed In This Plan |
+| --- | --- | --- | --- |
+| 1 | Q2 | "Yes: the change of the two spectator eigenvalues (vacuum 1 and g = 3) in the core, averaged and at its largest." | the default confirmed (E6) |
+| 2 | Q3 | Something else, "and our clause does not transfer". The author's control was a compact four-component core, $`Q = f(r) (S \cos\varphi + T \sin\varphi)`$ with an invariant soft potential $`\lambda (\lVert Q \rVert^{2} - 1)^{2} / 4`$: "Its spectator eigenvalues vanish in the vacuum, and a proper rotation in the spectator plane maps one choice onto the other. That symmetry is what made the two axes equivalent there. The split then grew spontaneously (gap 1.41) while the pair-to-spectator amplitude fell to 2×10⁻⁶." At the key of the kick the vacuum eigenvalues differ (1 and 3), "so no such rotation exists", and the sentence on equivalent axes "was stated for the control, not for the key. Keep the words as fixed." | the default confirmed: the words of § 6 stay as fixed; the sentence "The two spectator axes are equivalent, and the action selects neither" is read as a statement on the control, not on key H-2; the dated opinion below |
+| 3 | Q4 | "Yes: both spectator choices kicked at 3/2. The two signs of one kick are run as a control of the code and a print, as the turn and the flip map them onto each other." | the default confirmed (§§ 3, 6, C-6) |
+| 4 | Q5 | "Yes: the sector each descent stays in, and whether each endpoint is a minimum against the other choice." | the default confirmed (§ 5) |
+| 5 | Q6 | "Yes, as one short task after the kick, with the term and the map as written in our reply to M5.73." | the default confirmed (§ 9) |
+
+**The author's dated opinion, before any run.** With the answer to question 2 of § 10 (question 3 of the post) the author added: "We add a dated note, as an opinion (**H**): we now expect DIFFERENT, with the director-like choice (vacuum 1, nearer the pair) falling further." It speaks on the comparison of the two spectator choices only; the fall and the split of the expectation registered on 2026-12-14 are not withdrawn by it. Both statements stand in the record, each with its date, and the table of § 6 keeps reading the outcomes against the registered expectation. Against the dated opinion, "falling further" is read as the larger drop, $`\Delta E_{\mathrm{dir}} > \Delta E_{\mathrm{time}}`$, both drops being printed by § 5:
+
+| Outcome Of The Two Spectator Choices | Against The Registered Expectation (2026-12-14) | Against The Dated Opinion (2026-12-15) |
+| --- | --- | --- |
+| EQUAL | agrees | differs |
+| DIFFERENT, the drop of the pair-to-director kick the larger | differs | agrees |
+| DIFFERENT, the drop of the pair-to-time kick the larger | differs | differs in the direction |
+| NOT DECIDED | no statement either way | no statement either way |
 
 ## What a plan has to settle
 

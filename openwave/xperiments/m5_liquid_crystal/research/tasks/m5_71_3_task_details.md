@@ -8,6 +8,14 @@
 
 Take the simplest coupling of neighboring entities, each on a closed orbit as read in [M5.71.2](m5_71_2_task_details.md) (in the form that survives that task), average over the fast orbital phase, and compare the resulting energy of the slow variables term by term with the verified M5 action (the registry of record, [`m5_theory_canonical.md`](../m5_theory_canonical.md)).
 
+## The author's suggestion of 2026-12-15 (UTC)
+
+After the results of [M5.71.2](m5_71_2_task_details.md) the author read the two conditions that both classes of uncoupled entities lack as "what the field's own terms supply" ([discussioncomment-20415072](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20415072); [thread record](m5_32_convo.md); evidence, not resolution): B2 by the kinetic term $`\tfrac{1}{2} \mathrm{tr} \ \dot Q^{2}`$ read on a uniform tensor turning about its long axis, B3 by the curvature of the potential along the minor block. B5, the long-axis order held against tilts, the author names as not supplied by the field: the review states a pin as an assumption, not as a result. On an entity's inertia about its long axis the author answered that it is not an input of its own but that kinetic term read on the entity's tensor, $`I_c = 8 \lambda^{2}`$ in the rigid body's normalization.
+
+The suggestion: this task "could take as one member" the uniform tensor with that kinetic term and the potential, "the continuum limit of coupled entities", to check whether the list of M5.71.2 closes, B1 to B4 met and B5 as the stated pin. "This is only a suggestion. Your plan decides."
+
+The plan settles whether that member enters, what it would add to [M5.71.1](m5_71_1_task_details.md), which reproduced the review's law of the turning vacuum on the chart of the uniform tensor, and how it bears on the count of free numbers (point 4 below).
+
 ## What a plan has to settle
 
 1. **The coupling.** Which coupling of neighbors counts as the simplest, written explicitly, with the reason; what a second choice would change is stated, so that a result does not rest on an unnamed choice.

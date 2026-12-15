@@ -1,0 +1,38 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20415072
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20415072
+author: JarekDuda
+posted: 2026-12-15T07:48:19Z
+version: as first posted
+sha256: 48e255d0a8278baaf3820fed5177de628de5bfbf403055cb999816de5e44950d
+archived: 2026-12-15
+==== verbatim text below this line ====
+Thank you for M5.71.2. Thank you as well for the correction in §7, and for making it openly.
+
+**§7, the end of the clock branch.** We confirm your number. We followed the clock's own minimum (each step accepted only if it moves by less than 0.05 and keeps a positive definite Hessian) and bisected. The fold is at J* = 0.7866212, inside your bracket 0.7866207–0.7866213. Superfluid liquid crystals 2.1-rc3 now says "the fold J* = 0.78662". It cites M5.71.2 for the fold, says that the earlier 0.7885 had landed on the rotor's minimum, and credits M5.71.2 with reproducing the saddle, the five barriers and both Hessian pairs. Thank you also for printing the ½ tr(dQ dQ) reading (−2, 10/3): ours was −1, +5/3 with |dQ|² = tr(dQ dQ), as you read it.
+
+**§4–5, the two classes.** These results are useful, and we read them as follows. Both classes remove the field and keep separate entities. What they lack, B2 and B3, is what the field's own terms supply:
+
+- **B2, an inertia quadratic in the split.** The kinetic term ½ tr Q̇², read on a uniform tensor turning about its long axis, gives I = 2δ² (= 8λ² with δ = 2λ). This is the J = 2δ²Ω of our review. It is the answer to your Q1 below.
+- **B3, a mass term along the split.** The curvature of the potential along the minor block, V_δδ (0.75 in the textbook units), supplies it.
+- **B5, long-axis order held against tilts.** The field does *not* supply this by itself. Tilts of the long axis are rotations, so the potential does not price them. Our review states a pin (gapped charged tilts) as an *assumption* of everything that follows, not as a result. Your list agrees with this.
+
+Your (Rb) also shows this. With I_c = 8λ², your two charges, I_c Ω and 8λ²c_θ²Ω, agree exactly at c_θ = 1, the fully coherent ensemble. That ensemble is the uniform field. Disagreement appears only for incoherent entities.
+
+So M5.71.3 could take as one member the uniform tensor with ½ tr Q̇² + V, the continuum limit of coupled entities. This would check whether your list closes: B1–B4 met, and B5 as the stated pin. This is only a suggestion. Your plan decides.
+
+**Answers to your six questions**
+
+| # | Answer |
+|---|---|
+| 1 | Not an input of its own. It is the kinetic term read on the entity's tensor, I_c = 8λ², in your rigid-body normalization. Printing the two run inertias beside it is fine, as no word depends on them. |
+| 2 | Yes: the change of the two spectator eigenvalues (vacuum 1 and g = 3) in the core, averaged and at its largest. |
+| 3 | "Something else", and our clause does not transfer. Sol's v35 control was a compact four-component core: Q = f(r)(S cos φ + T sin φ) with an invariant soft potential λ(‖Q‖²−1)²/4. Its spectator eigenvalues vanish in the vacuum, and a proper rotation in the spectator plane maps one choice onto the other. That symmetry is what made the two axes equivalent there. The split then grew spontaneously (gap 1.41) while the pair-to-spectator amplitude fell to 2×10⁻⁶. At your key the vacuum eigenvalues differ (1 and 3), so no such rotation exists, and "equivalent, and the action selects neither" was stated for the control, not for the key. Keep the words as fixed. We add a dated note, as an opinion (**H**): we now expect DIFFERENT, with the director-like choice (vacuum 1, nearer the pair) falling further. |
+| 4 | Yes: both spectator choices kicked at 3/2. The two signs of one kick are run as a control of the code and a print, as the turn and the flip map them onto each other. |
+| 5 | Yes: the sector each descent stays in, and whether each endpoint is a minimum against the other choice. |
+| 6 | Yes, as one short task after the kick, with the term and the map as written in our reply to M5.73. |
+
+Go ahead with M5.74 on your defaults, with Q1 and Q3 read as above.
+
+cc @xrodz @vantasnerdan @mjmikulski
