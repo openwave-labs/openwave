@@ -1,0 +1,43 @@
+{
+  "reference_file": "m12_1/reference/L47-reference-v2.txt",
+  "bytes": 144,
+  "sha256": "2343f8c43d424ae492268f4bb40ff44fcb639c3667f51a8771eb27295ff81768",
+  "commitment_v2": "2343f8c43d424ae492268f4bb40ff44fcb639c3667f51a8771eb27295ff81768",
+  "opened": true,
+  "open_reason": "hash and transcription match",
+  "header_line": "Torus Physics | proposed M12.1 | L47 | h=0.05 | n=4000",
+  "omega_reference": "0.5192263651",
+  "rooms_results_sha256_match_commitment": true,
+  "post_reveal_reading_not_declared": {
+    "omega_reference_half_unit_last_digit": "5E-11",
+    "solver_within_half_unit": true,
+    "audit_within_half_unit": true
+  },
+  "omega_solver": "0.51922636505414810",
+  "omega_audit": "0.519226365055602157",
+  "tolerance": "1E-9",
+  "G6": {
+    "room": "solver",
+    "difference": "-4.585190E-11",
+    "agree": true,
+    "at_edge": false,
+    "verdict": "agree"
+  },
+  "audit_beside": {
+    "difference": "-4.4397843E-11",
+    "agree": true,
+    "at_edge": false,
+    "verdict": "agree"
+  },
+  "mutations_caught": {
+    "reference value + 2e-9": true,
+    "reference value - 2e-9": true,
+    "solver value + 2e-9": true,
+    "solver value - 2e-9": true,
+    "one byte of the file changed": true,
+    "transcription off in the last digit": true,
+    "solver results.json with an altered value": true,
+    "audit results.json with an altered value": true
+  },
+  "mutations_all_caught": true
+}

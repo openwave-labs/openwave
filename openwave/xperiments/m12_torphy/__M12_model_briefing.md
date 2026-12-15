@@ -72,15 +72,15 @@ in-platform result.
 
 | Sector | Status |
 | --- | --- |
-| The pinned system | Written in full; checked by the maintainers as identities at fixed states (constraint, continuity, Hamilton form, gauge covariance, norm). Nothing stepped in time |
+| The pinned system | Written in full; checked by the maintainers as identities at fixed states (constraint, continuity, Hamilton form, gauge covariance, norm); stepped in time on one preparation by M12.1 |
 | All criteria rows | 🚧 No row is addressed by a result on the pinned system |
-| Certification gate | 🚧 M12.1, planned: a blind recompute of one frequency the author offered, on the author's stepping scheme |
+| Certification gate | ✅ M12.1 closed 2026-12-15: two clean rooms, from the written specification alone, reproduce the author's frequency of a longitudinal density oscillation within $4.6 \times 10^{-11}$ against a tolerance of $10^{-9}$. It certifies the equations and the scheme on one preparation, so no cell moves. Note: [`research/findings/m12_1_method_note.md`](research/findings/m12_1_method_note.md) |
 
 ## Roadmap
 
 | Task | What lands |
 | --- | --- |
-| M12.1 | Certification gate: a blind, maintainer-run recompute of the frequency of a small longitudinal density oscillation on a 32 by 8 by 8 lattice. Certifies the written equations and scheme against the author's number and moves no cell |
+| M12.1 | Certification gate, closed 2026-12-15: a blind, maintainer-run recompute of the frequency of a small longitudinal density oscillation on a 32 by 8 by 8 lattice. The author's number agrees. It certified the written equations and scheme and moved no cell |
 | Later tasks | Created and ordered by the author on [`research/m12_roadmap.md`](research/m12_roadmap.md). The author's stated order: the full three-dimensional coupling, then transverse electromagnetic propagation in vacuum and the electrostatic potential |
 | Rendering | Not before a cell exists. Headless first |
 

@@ -2,7 +2,7 @@
 
 > Rebuilt by [`archive_discussion.py`](../../../../../../dev_docs/utils/archive_discussion.py) on each run. One row per post, oldest first; an edited post lists one file per version. What the files are and how they are made: [`README.md`](README.md).
 
-Posts: 7. Files: 7. Latest post: 2026-12-13T22:34:04Z.
+Posts: 10. Files: 10. Latest post: 2026-12-15T15:42:44Z.
 
 No longer in the live thread at the last run: none.
 
@@ -15,3 +15,6 @@ No longer in the live thread at the last run: none.
 | 2026-12-13T00:21:58Z | fiedorowiczsz-eng | comment | [as posted](2026-12-13T002158Z_20352365_fiedorowiczsz-eng.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365) |
 | 2026-12-13T16:39:00Z | xrodz | comment | [as posted](2026-12-13T163900Z_20368182_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20368182) |
 | 2026-12-13T22:34:04Z | fiedorowiczsz-eng | comment | [as posted](2026-12-13T223404Z_20374344_fiedorowiczsz-eng.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344) |
+| 2026-12-14T15:34:25Z | xrodz | comment | [as posted](2026-12-14T153425Z_20393347_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20393347) |
+| 2026-12-14T16:58:48Z | xrodz | comment | [as posted](2026-12-14T165848Z_20395684_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20395684) |
+| 2026-12-15T15:42:44Z | fiedorowiczsz-eng | reply to discussioncomment-20395684 | [as posted](2026-12-15T154244Z_20426195_fiedorowiczsz-eng.txt) | [live](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20426195) |
