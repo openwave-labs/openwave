@@ -15,6 +15,18 @@
 | 5 | 2026-12-13 | sextic floor | "With −c₆(∂d)⁶ on the top gap: what is the saddle action of a local gap closure, and does the B = 1 nucleon stay unchanged?" |
 | 6 | 2026-12-13 | light | "In a two-quartet frame, do the two long-axis tilts propagate as two transverse modes, with a Gauss constraint and no mass?" |
 
+## Three further tests (the author's notice of 2026-12-15 UTC)
+
+Added on the notice of that day ([discussioncomment-20431430](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20431430); [thread record](m5_32_convo.md); evidence, not resolution), under the same terms as the six above: none was planned or sized when this section was written, and nothing here is promised.
+
+| # | Notice | Test | The Author's Words |
+| --- | --- | --- | --- |
+| 7 | 2026-12-15 | doublet and Zeeman on one state | "For a relaxed charged hedgehog, compute the physical rotation generators and −∂H/∂B on the same two lowest states. Is there a −q r̂ term in the angular momentum?" |
+| 8 | 2026-12-15 | clock branch exponent | "On your M5.71 turning branch, what is s in E ∝ J^s near the clock? s = ½ is what the electron's g requires." |
+| 9 | 2026-12-15 | the 3/2 factor | "If you quantize a nucleon-like winding with the top axis pinned (planar orientation measure), do the axial and isovector moments rise together by about 3/2?" |
+
+Test 8 is on the uniform turning branch that [M5.71.1](m5_71_1_task_details.md) reproduced, so it needs no new field run. Its plan has to state from which state the energy is counted, since the exponent depends on it, and that the branch is uniform while the model in which the review (version 3.0, Sec. 6) relates the exponent to the electron's moment is a twisting one.
+
 ## What a plan has to settle first
 
 1. **The action of each test.** The notices follow capstone 6.2 and 6.3, whose working action is not the action of the runs on OpenWave; each test names the action it runs on, and what a result on it does and does not say about the author's.
