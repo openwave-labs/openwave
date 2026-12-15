@@ -378,6 +378,38 @@ Question 1 of § 11 went to the author in the results post of [M5.70](m5_70_task
 
 What it settles: of the two readings of the scale that § 7 left open, the author's is the block rescaled to $`S = 1`$. What it leaves open: the second half of question 1, which kinetic term the charge $`J`$ is read on (the action of record, under which a uniform turning state has no charge, or the regularization stack), was not put to the author in that post and stays with its default. Nothing of this plan changes: the task reproduces the review's statements in the review's charts and converts no number to M5; [M5.71.2](m5_71_2_task_details.md) reads the map.
 
+## The author's answer on the barrier (2026-12-14 UTC)
+
+Question 1 of the results post asked which construction gives the review's barrier 0.177 at δ ≈ 0.71 and the clock's end near 0.7. The answer ([discussioncomment-20400517](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20400517); [thread record](m5_32_convo.md); evidence, not resolution): the two numbers "came from a local minimizer in our draft script that followed one S branch past the jump. That is not a principled construction, and your E4 envelope exposed it. But E4 is also not a barrier: it jumps between disconnected S branches, so it only gives a lower bound. The barrier is your reading (b), the minimax over continuous paths". The author states that every path crosses $`\delta = 3 S`$, whose lowest point is the saddle $`(S, \delta) = (\tfrac{1}{3}, 1)`$, and gives corrected values, which the review's version 2.0 prints in its Sec. 6 with the relaxed profile's values beside them as a lower envelope ("OpenWave M5.71.1 found these envelope values").
+
+The corrected values beside the saddle reading that this task printed (reading (b) of § 3, stored in the [summary](../data/m5_71_1_summary.json) before the answer; [findings](m5_71_1_findings.md)):
+
+| Number | The Author's Corrected Value | Stored Here, Reading (b) |
+| --- | --- | --- |
+| the barrier at $`J = 0`$ | $`125/432 = 0.28935`$ | 0.28935124 at $`J = 10^{-6}`$; the saddle's own energy 0.28935185 at $`(\tfrac{1}{3}, 1)`$ |
+| the barrier at $`J = 0.1`$ | 0.2311 | 0.23109607 |
+| the barrier at $`J = 0.3`$ | 0.1325 | 0.13247751 |
+| the barrier at $`J = 0.5`$ | 0.0578 | not printed: the 42 charges of the run end at 0.4548 |
+| the end of the clock branch | $`J_* \approx 0.79`$ | 0.78849939 |
+| the saddle's Hessian values in the $`(S, \delta)`$ chart | $`\pm \sqrt{5} / 2`$ | not printed |
+
+What it settles: the source of the review's two numbers, by the author's statement, and which reading the author takes as the barrier. What does not change: the words of this task were scored against the review's version 1.0 under the reading fixed before the run (the top of the relaxed profile, global in $`S`$), and they stay; the four numbers that read DIFFERS are differences from version 1.0's numbers. That the relaxed profile is a lower bound and not a barrier is the author's statement; this task called its top the barrier because that was its reading of version 1.0's words (§ 3), and it printed the saddle reading beside it. The values not printed here (the barrier at $`J = 0.5`$, the review's value at $`J = 0.02`$, the Hessian values) are read in [M5.71.2](m5_71_2_task_details.md), against version 2.0.
+
+On the case the review marked open (the findings' paragraph on the middle pair at $`c \lt 0`$, by the symbolic route of (E8)), the author wrote that it "agrees with our statement and closes the case we had marked open. We will cite it." The findings reported that case with no word, and no word is added by the answer.
+
+## A later finding on the end of the clock branch (2026-12-15 UTC)
+
+[M5.71.2](m5_71_2_task_details.md) checked the corrected Sec. 6 of the review's version 2.0 with the frozen functions of this task and a second path of its own ([findings](m5_71_2_findings.md) § 9). For the end of the clock branch its two paths did not agree, and it gave the end no word. What its record shows about the number this task printed as reading (b) of the end, 0.78849939 (printed with no word here: the word of the end was the taken reading's, DIFFERS at 0.557655884):
+
+| Fact | Value |
+| --- | --- |
+| the end point the frozen continuation returned with that number | (−0.4902465, 1.5697893), on the rotor's minimum at that charge (distance $`5.6 \times 10^{-17}`$), 1.29 from the clock's own last point |
+| the clock's own fold, by a continuation that accepts only continuous steps | between 0.7866207 and 0.7866213; smallest Hessian eigenvalue $`1.39 \times 10^{-3}`$ at its last point |
+| the frozen bisection | started on the bracket from 0.786 to 0.791; its first midpoint, 0.7885, was refused, and the twelve later ones were accepted |
+| reading (a) of this task | 0.78661829 |
+
+The frozen `continue_clock_2d` accepts a point when its Newton iteration converges to a stationary point with a positive definite Hessian, and no line of it compares that point with the one the step started from. The end point that carries the printed 0.78849939 lies on the rotor's minimum and not on the clock's: that number is not the end of the clock branch, and its digits beyond the author's "≈ 0.79" are withdrawn as a printed reading. The review's version 2.0 quotes 0.7885 from this task. Nothing else of this task's record changes: the stored summary keeps the number as it was computed, no word depended on it, and reading (b)'s barriers at the charges 0.1 and 0.3 were reproduced by M5.71.2 on two paths. In the table of the section above, the comparison of the author's "≈ 0.79" with this task's reading stands at two digits, with the fold at 0.7866.
+
 ## Candidates for the list
 
 Read from the review's text on 2026-12-13 (evidence, not resolution). The plan fixes the list, gives each number's place in the review, and states what the text leaves open.

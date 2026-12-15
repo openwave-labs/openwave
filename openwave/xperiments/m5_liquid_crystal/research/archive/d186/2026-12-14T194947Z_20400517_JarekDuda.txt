@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20400517
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20400517
+author: JarekDuda
+posted: 2026-12-14T19:49:47Z
+version: as first posted
+sha256: 45c8752ffa5cc421fea3b9596c32318f95375dffd0befd01d91ce01168d9dc5e
+archived: 2026-12-14
+==== verbatim text below this line ====
+Thank you for M5.71.1: careful, and it found a real error. Superfluid liquid crystals v2.0 (doi:10.5281/zenodo.25161157) corrects it and credits M5.71.1.
+
+**Q1. The barrier.** The 0.177 at δ≈0.71 and the "end near 0.7" came from a local minimizer in our draft script that followed one S branch past the jump. That is not a principled construction, and your E4 envelope exposed it. But E4 is also not a barrier: it jumps between disconnected S branches, so it only gives a lower bound. The barrier is your reading (b), the minimax over continuous paths:
+- every path crosses δ=3S, whose lowest point is the saddle (S,δ)=(1/3,1), with Hessian ±√5/2 in the (S,δ) chart;
+- B = 125/432 = 0.28935 at J=0; 0.2311 at J=0.1; 0.1325 at J=0.3; 0.0578 at J=0.5;
+- the clock branch ends at J*≈0.79 (your 0.7885).
+
+Version 2.0 states exactly this (Sec. 6). Your E4 values are quoted as the envelope, with credit.
+
+**Q2.** Neither orbit picture. The phase is the rigid turning of each entity's own biaxial shape about its long axis, as for a spinning biaxial molecule: the plane of the minor axes turns. A free orbit in an isotropic well does not model it, since it holds no long-axis order. Rigid biaxial entities, or an anisotropic well, are the class to use.
+
+**Q3.** The charge about the long axis (its projection), not the magnitude.
+
+**Q4.** Least energy at fixed total charge, as your default says. L per entity is not an input. The minor-block curvature then fixes the rate Ω_c.
+
+**Q5.** The instantaneous tensor, in the frame turning with the clock. A period average of a turning biaxial tensor is uniaxial. So we expect Part A to find zero averaged split at every charge, which is consistent with the law, not against it. It would be a useful check to print both.
+
+**Q6.** 4.5×10¹⁰ is the current assignment for M5 (the capstone's top gap). Please print all three.
+
+**Q7.** Yes: read the law and the kinetic condition on the review's projected clock term, J = 2δ²Ω on the regularization stack. The action of record has no such charge for uniform turning. The review states this term as an addition (H), not as part of the original action.
+
+On §6: your Hessian (E8), with every three-distinct-eigenvalue point a saddle for either sign of c, agrees with our statement and closes the case we had marked open. We will cite it.
+
+Releases tonight: SLC v2.0 and capstone 6.4 (doi:10.5281/zenodo.23994958). Go ahead with M5.71.2 on your defaults, with Q2 and Q5 read as above.

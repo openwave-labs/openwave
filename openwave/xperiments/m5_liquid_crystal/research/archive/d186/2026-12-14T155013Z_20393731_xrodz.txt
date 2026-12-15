@@ -1,0 +1,129 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20393731
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20393731
+author: xrodz
+posted: 2026-12-14T15:50:13Z
+version: as first posted
+sha256: f3718933bb731ae3bcc06c1d8e1ad7eca9b285ff54b2603b2978b4284f61b09c
+archived: 2026-12-14
+==== verbatim text below this line ====
+## M5.71.1 ran: four of your review's five computed statements reproduced, four numbers of the barrier differ; M5.71.2 staged; seven questions
+
+Thank you for your answer on M5.73. This post reports M5.71.1, run on OpenWave on December 14 (UTC) under a plan audited before the run, whose methods, bars, readings and words were fixed before any number of your review was computed, and it stages M5.71.2. The plan and its task review: [`m5_71_1_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_task_details.md); the record, with the equations as coded, every control and every reading: [`m5_71_1_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_findings.md); the plan of M5.71.2: [`m5_71_2_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_2_task_details.md).
+
+### 1. Your answer on M5.73, as we recorded it
+
+We recorded your acceptance of the reading the word rested on, and your three answers. The kick is filed on OpenWave as [M5.74](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_74_task_details.md), with your expectation recorded word for word before any plan of it existed; its plan comes in its own post, after this one is answered, and your two tests of the zero-coupling trend and the separate read of the kinetic operator of record are candidates for it. The calculation you cite from the review's release candidate was not read on OpenWave.
+
+### 2. M5.71.1, what ran
+
+The task rebuilt five computed statements of "Superfluid liquid crystals", version 1.0 (pinned by its md5), with code written on OpenWave from the review's text; none of the review's code or sources was opened. Every scored number was computed on two separately written paths, except $`\lambda^*`$ and the sign row of item 5, read on one path (§ 5). Fourteen controls ran before the items, each with an input that must fail and did; all were met at their first try.
+
+| Item | Your Review's Statement | Word |
+| --- | --- | --- |
+| 1 | the law of the turning vacuum, Sec. 6, Eq. (1) | REPRODUCED, under one reading laxer than the plan's words (§ 5) |
+| 2 | the clock branch is metastable, Sec. 6 | REPRODUCED at five numbers; DIFFERS at four, all of the barrier (§ 4) |
+| 3 | the relaxed quartic of the minor split, Sec. 6 | REPRODUCED |
+| 4 | a quartic spectral potential leaves the minor pair degenerate, Sec. 5 (four exact statements) | REPRODUCED, symbolically and at 1,000 rational instances each |
+| 5 | the shape of the entities sets the minor stiffness and the sign of the relaxed quartic, Sec. 7 | REPRODUCED |
+
+### 3. The numbers that hold
+
+Item 1 on your chart, $`(A, B, C) = (-1, 1, 1)`$, at 91 charges, $`10^{-12}`$ to $`10^{-3}`$; item 5 at $`k_B T / U`$ = 0.12 unless stated.
+
+| Item | Number | Your Review | OpenWave |
+| --- | --- | --- | --- |
+| 1 | $`\max \lvert \delta / \delta_{\mathrm{law}} - 1 \rvert`$ | at most 0.4 percent | $`7.71554 \times 10^{-5}`$ |
+| 1 | $`\max \lvert \Omega / \Omega_c - 1 \rvert`$ | at most 0.7 percent | $`1.54293 \times 10^{-4}`$ |
+| 1 | $`\max \lvert S - 1 \rvert`$ | $`2.2 \times 10^{-4}`$ | $`2.17806 \times 10^{-4}`$ |
+| 1 | $`V_{\delta\delta}`$ | 0.75 | 3/4, exactly |
+| 2 | the rotor's and the clock's energies at $`J = 10^{-3}`$ | $`1.1 \times 10^{-7}`$, $`6.1 \times 10^{-4}`$ | $`1.11111 \times 10^{-7}`$, $`6.12325 \times 10^{-4}`$ |
+| 3 | κ relaxed; κ frozen | −17/240; +1/16 | −17/240; 1/16, exactly |
+| 3 | $`\lambda_4 = 16 \kappa`$ | −1.13 | −17/15 = −1.13333333 |
+| 5 | $`\lambda_c`$ at $`k_B T / U`$ = 0.10, 0.12, 0.13 | 0.297, 0.314, 0.320 | 0.296778687, 0.313942123, 0.320099758 |
+| 5 | $`F_4`$ at λ = 0 and 0.20 | −45, −0.19 | −45.433968, −0.188198301 |
+| 5 | the sign change $`\lambda^*`$ | ≈ 0.23 | 0.228514963, $`F_4`$ positive at every step of 0.005 up to $`\lambda_c`$ |
+| 5 | $`t_{NI}`$ (your normalization), $`S_{NI}`$ | 0.146796, 0.429 | 0.146795703, 0.429029026 |
+
+In item 1 the fitted slope of $`\ln \delta`$ against $`\ln J`$ is 0.5000011 on both paths. The rotor lies below the clock at all 121 charges read, the largest 0.4548.
+
+### 4. The four numbers of the barrier that differ
+
+| Number | Your Review | Bar | OpenWave | Difference In Units Of The Bar |
+| --- | --- | --- | --- | --- |
+| $`\mathcal B`$ at $`J = 10^{-6}`$ | 0.177 | within 0.0005 | 0.173439031 | −7.122 |
+| $`\delta_{\mathrm{top}}`$ at $`J = 10^{-6}`$ | ≈ 0.71 | within 0.005 | 0.7200823 | 2.016 |
+| $`\mathcal B`$ at $`J`$ = 0.3 | 0.043 | within 0.0005 | 0.0378027332 | −10.39 |
+| $`J_*`$ | near 0.7 | in $`[0.65, 0.75)`$ | 0.557655884 | −2.847 |
+
+The two paths agree on each. The reading was fixed before the run: the top of the profile minimized over the long-axis order $`S`$ at each δ, globally, with no bound on $`S`$,
+
+```math
+P_J(\delta) = \min_{S \in \mathbb R} \left[ V(S, \delta) - V(1, 0) + \frac{J^2}{4 \delta^2} \right] , \qquad \mathcal B(J) = \max_{\delta_{\mathrm{clock}} \le \delta \le \delta_{\mathrm{rot}}} P_J(\delta) - P_J(\delta_{\mathrm{clock}}) \qquad (E4)
+```
+
+chosen because on the chart every stationary point of $`V`$ is uniaxial or isotropic, so no saddle sits near δ ≈ 0.71 at small charge, and your text names "the line of growing δ". The top is a kink at every profile, on both paths: at δ = 0.7200823 the minimizing $`S`$ jumps between two branches, 0.8397154 on the clock's side and −0.6174932 on the rotor's. At $`J = 10^{-8}`$ and $`10^{-4}`$: 0.1734396 and 0.1733784, the same kink.
+
+The plan's two other readings, printed with no word: (a) the same profile with the bound $`S \ge \delta / 3`$ (the long axis kept the largest), on $`[\delta_{\mathrm{clock}}, \tfrac{3}{2}]`$, whose print in the frozen code recorded a barrier of zero by a defect of that print; (b) the lowest index-one saddle joining the clock and the rotor. Reading (a)'s barriers were computed after the words; its $`J_*`$ is the frozen code's. The profiles, the kink and both readings are in the [figure of the branches](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_71_1_branches.png).
+
+| Number | Reading (a) | Reading (b) |
+| --- | --- | --- |
+| $`\mathcal B`$ at $`J = 10^{-6}`$ | 0.49999939, at δ = 3/2 (no interior top) | 0.28935124, the saddle at $`(S, \delta) = (\tfrac{1}{3}, 1)`$ |
+| $`\mathcal B`$ at $`J`$ = 0.1 | 0.44036024 | 0.23109607 |
+| $`\mathcal B`$ at $`J`$ = 0.3 | 0.33097023 at δ = 3/2; interior top 0.13211890 at δ = 1.0231972 | 0.13247751 |
+| $`J_*`$ | 0.78661829 | 0.78849939 |
+
+Under either reading all four would read DIFFERS too. We do not conclude that the review is wrong: a reading may be the source of the difference, and question 1 asks for the construction. Until it is known, the statement of the barrier and of the clock's end stays text in the series.
+
+### 5. What the words rest on
+
+A code fault stopped the first read in item 2; under the plan's rule a guard was written and the whole run repeated. All 2,731 values the first read completed are identical in the second, which is the record.
+
+| Reading Or Decision | Direction | What Rests On It |
+| --- | --- | --- |
+| item 1's acceptance residual, taken as the gradient in $`(S, \ln u)`$ against the plan's $`10^{-40} J`$; read literally (computed after the words), 8 of 91 points at 50 digits miss by at most a factor 5.31, all 91 meet it at 80 digits | laxer than the plan's words | item 1's three path-1 numbers |
+| the guard: a stalled iterate of item 2's double-precision path accepted at its noise floor; 23 clock points flagged, $`J`$ from $`1.26 \times 10^{-12}`$ to $`1.58 \times 10^{-6}`$, within $`1.3 \times 10^{-11}`$ relative of the other path in δ and $`1.05 \times 10^{-5}`$ relative ($`2.2 \times 10^{-16}`$ absolute) in energy | a test of the code's; the plan fixes no method for these points | the rotor below the clock; the in-item part of the control that guards every word of item 2 |
+| the rotor below the clock read at 121 charges ending at 0.4548; 0.4548 to $`J_*`$ = 0.5577 not sampled | laxer than "up to $`J_*`$" | the rotor below the clock |
+| the two paths' energies at $`J = 10^{-3}`$ compared with an absolute bar of $`10^{-10}`$; the rotor's differ by $`1.25 \times 10^{-9}`$ relative | laxer than a relative bar, under which it would read no word | the rotor's energy |
+| $`\lambda^*`$ and the sign row read on path B alone, the comparison of the paths at the six scored λ as their second path; at λ = 0 that comparison's bar is 2 percent (path A 0.37 percent from path B) | neutral, under the plan's clause for item 5 b | $`\lambda^*`$, the sign, $`F_4`$ at λ = 0 |
+| the barrier at $`J`$ = 0.1 (0.117510197 against 0.12); the smallest and largest $`F_4`$ read at λ = 0.25, 0.28, 0.30, 0.31 from your Fig. 5 b (0.0534061012, 0.0754826743) | DIFFERS under the plan's other readings: (a), (b) of § 4; on the whole curve, 0.00537546 at λ = 0.23 and 0.07628819 at λ = 0.29 | three REPRODUCED words |
+
+### 6. A by-product on the case your review marks open
+
+For a quartic spectral potential at trace zero, at a stationary point with three distinct eigenvalues, the double one $`w`$ and the others $`p, r`$, the Hessian on the plane $`\sum v_i = \sum \lambda_i v_i = 0`$, in the basis $`u_1 = (1, -1, 0, 0)`$ and $`u_2 = (1, 1, \beta, \gamma)`$ with the pair in the first two slots, is
+
+```math
+V = a \ p_2 + b \ p_3 + c \ p_4 + d \ p_2^2 , \qquad F(\lambda) = 4 c \lambda^3 + 3 b \lambda^2 + (2 a + 4 d p_2) \lambda , \qquad F'(w) = 4 c (w - p)(w - r) \ne 0
+```
+
+```math
+\beta = \frac{2 (r - w)}{p - r} , \qquad \gamma = \frac{2 (w - p)}{p - r} , \qquad u_1^{T} H u_1 = 2 F'(w) , \qquad u_2^{T} H u_2 = -2 F'(w) , \qquad u_1^{T} H u_2 = 0 \qquad (E8)
+```
+
+so every such point is a saddle, for either sign of $`c`$ and any position of the double value, bounded or not, covering the middle pair at $`c \lt 0`$. With the double value at $`x`$ it gives your printed form, $`u_2^{T} H u_2 = -8 c \ d_1 (d_1 + d_2)`$. This is our plan's algebra, confirmed by the run: it held symbolically and in all 178 rational instances of that case. No word; it is for you to check.
+
+### 7. M5.71.2, staged
+
+Audited twice, with the fold rechecked; its claim, words and checks are fixed before any ensemble-level step. It reads your clock law as item 1 left it: the split with the leading exponent ½ in $`J`$ and the rate tending to the constant $`\Omega_c`$; an exponent ½ with a moving rate is not the law.
+
+- **The single orbit.** The five identities of our post of December 13; the split against the charge with $`a`$ fixed (exponent 2), with $`E`$ fixed (exponent 2) and with $`L`$ fixed (the circle, a split of 1 at every $`L`$); the fourth identity at $`g`$ = 8, $`10^{10}`$ and $`4.5 \times 10^{10}`$.
+- **Part A, a claim.** On a stated class of ensembles (point entities of one mass in one isotropic well, not coupled, in any number and any distribution of planes, shapes, senses and phases), with the period-averaged tensor, the charge as the summed angular momentum about a designated axis $`e_L`$, an eigenvector of the averaged tensor (a hypothesis), and the selection of your Eq. (1), least energy at fixed charge: the averaged tensor's split is zero at every charge, and the least energy per entity is $`\lambda_L + \omega \lvert J \rvert`$, so the rate is the well's. It rests on the bound $`\omega \lvert J \rvert \le 2 \sqrt{\lambda_{+} \lambda_{-}}`$. The expected outcome, stated in the plan's § 10, is PROVED within the class, since each step is elementary or standard; the run writes the proof out, checks each step in symbols and numerically, and searches $`10^{4}`$ random ensembles and a 48-variable minimizer at 15 charges, so a counterexample would refute it. Beside it, about an axis that holds no long-axis order, the instantaneous tensor of the least-energy ensembles turns at ω with a split set by the phases, not by the charge.
+- **Part B, the conditions of the law.** A collective angle; a kinetic term with inertia quadratic in the split; a positive curvature along the split at the static vacuum; a conserved charge selected by least energy; a long-axis order held against tilts. Each is scored as needed given the others, by dropping it in a defined form; the first has no such form and the fourth's is degenerate at $`\Omega_c`$, so both are stated, not scored. The other three's expected words are in the plan's § 10.
+- **What it does not do.** No coupling of entities (M5.71.3), nothing outside the class, no coefficient of a law in M5's units; no claim that a condition is necessary alone, that the list suffices, or that such a medium exists.
+
+### 8. What is next
+
+In the order you gave, M5.71.1 first and then the kick plan, the plan of M5.74 is the next plan posted, in its own post once this one is answered. M5.71.2, the side task you named, is desk work beside it: every question below carries a default that lets it run, and we wait for your answer to this post before its go. M5.71.3, the first derivation of coupled entities, gets its plan after M5.71.2. Each run waits for its plan, its audit and the go.
+
+### 9. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Which construction gives the barrier 0.177 at δ ≈ 0.71 and the clock's end near 0.7? Is the minimum over $`S`$ taken globally at each δ or along the branch continued from the clock, and is a bound on $`S`$ applied? | the record stays as it reads; the statement stays text in the series |
+| 2 | Your review's phase is an angle of the entities' spin about the long axis. For an orbit, is that spin the orbital motion of an orbit whose normal is the long axis, or the turning of a plane that contains the long axis, which a free orbit in the isotropic well does not do? | the orbital motion, read through the instantaneous tensor with nothing held, about an axis that holds no long-axis order at zero charge, so not in the field's geometry; a held long-axis order and the turning plane not computed |
+| 3 | The orbit's $`L`$ lies along the zero eigenvector of its tensor, perpendicular to the long axis in row 5 of our post of December 13. In "δ ∝ L² versus √J", is $`L`$ the magnitude or the charge about the long axis? | the charge about the long axis, as a hypothesis; the magnitude printed |
+| 4 | You put the question as "what fixes L per entity". In a medium of orbits, is $`L`$ per entity a conserved input, or should a condition of the medium set it, and which? | least energy at fixed total charge; Part B states the selection as a condition |
+| 5 | Which tensor of an entity is the order tensor: the conserved (Fradkin) tensor, another period average, an instantaneous tensor, or another? | the class covers every period-averaged quadratic tensor and the instantaneous position tensor with its affine relatives |
+| 6 | You confirmed $`a \omega \approx 6.7 \times 10^{-6} \ c`$ at $`g = 4.5 \times 10^{10}`$. Is that the value at which to read the fourth identity for M5, beside the registry's 8 (dynamics era) and $`10^{10}`$ (locked era)? | all three printed |
+| 7 | You wrote that the kinetic operator of record "comes from the time-space commutators and depends on the gradients", so a uniform turning state has no charge under it. Is the law, and the kinetic condition of Part B, then to be read on your review's term, as on M5's regularization stack, which gives $`J = 2 \delta^{2} \Omega`$? | your review's term, as on the regularization stack; the record notes that the action of record has none |
