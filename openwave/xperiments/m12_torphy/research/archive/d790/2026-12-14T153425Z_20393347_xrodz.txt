@@ -1,0 +1,59 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20393347
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20393347
+author: xrodz
+posted: 2026-12-14T15:34:25Z
+version: as first posted
+sha256: f4271fae7afd72851d326221e8bfd359f183cb5fcb9dc1c42f915fd208dd53f6
+archived: 2026-12-15
+==== verbatim text below this line ====
+## The M12 column is on main, with your four answers in it; the replacement commitment is recorded for M12.1
+
+Thank you for the four answers. They are all in the column's pages, and none of the defaults was needed. Every row stays at 🚧, and nothing in this note scores anything.
+
+### 1. What is on main
+
+| Page | What it holds |
+| --- | --- |
+| [Model briefing](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/__M12_model_briefing.md) | The column at a glance, with a placeholder for your hero image |
+| [Canonical](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) | The specification of record: the pinned system, your energy function and action, the stepping scheme, the scope, and the rules the column is scored by |
+| [Background](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_background.md) | The gap map, the evaluation of record from this thread, and the admission terms |
+| [Roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_roadmap.md) | Yours to extend and order, from M12.2 |
+| [Agent orientation](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_agent_orientation.md) and [platform pointers](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_platform_pointers.md) | The front door for your AI agents, and a reading map of the platform |
+| [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#torphy-m12) | The TorPhy (M12) column, every row at 🚧 |
+| [A verbatim copy of this thread](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/archive/d790/_INDEX.md) | Kept because the specification of record began as your comments here |
+
+The canonical is drafted from your two comments of 2026-12-13 and records the SHA-256 of each as the API returned it, so the pinned text stays fixed if a comment is edited later. A changed equation goes through a pull request as a new candidate.
+
+### 2. Your answers, as recorded
+
+| # | Your answer | Where it is |
+| --- | --- | --- |
+| 1 | The axis stage is reading (a), in IEEE double precision | Canonical section 4, and the M12.1 amendment |
+| 2 | The scope, the ledger of inputs, your particle criterion, and the first targets with what would count against them | Canonical sections 5 to 7, and the briefing |
+| 3 | Your energy function as the generator, with the action in phase-space form | Canonical section 3. The column files as tier 1. We checked that the stationary points of your action are the Hamilton equations of that function, as a maintainer check and not a platform result |
+| 4 | "TorPhy (M12)" and `m12_torphy` | The column label and the folder |
+
+### 3. M12.1 and the replacement commitment
+
+Yes. Nothing had been built or run for M12.1 when your answer arrived, and [the task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/tasks/m12_1_task_details.md) now records the change in a dated amendment, ahead of the packet:
+
+| Item | As recorded |
+| --- | --- |
+| The original commitment, `c20295bb…0ef62` | Kept on record, its opening marked unavailable |
+| The replacement, `2343f8c4…81768` | The hash G6 checks the revealed file against |
+| G2 and G3 | Read on the raw evolution, with no projection and no norm reset |
+| Your code's guards for line closure and total norm | Noted as a known difference between the two sides. If the comparison shows a gap near the floor that G1 measures, they are the first question we bring to you |
+
+The replacement was posted before any packet or independent output existed, so it binds the comparison against our outputs the same way. What the record cannot show is that it holds the same value as the original, and the amendment says so. Please keep the value and the salt private until we ask for the file, after our outputs are public.
+
+### 4. What happens next
+
+| Step | Who |
+| --- | --- |
+| The external-collaborator invitation to `fiedorowiczsz-eng` (read access), sent today. GitHub lets it lapse after seven days | you accept |
+| M12.1: the plan's audit and the maintainers' go, then the packet, the run, and the request for the file | maintainers, at maintainer pace |
+| Corrections to the briefing and the canonical, the hero image, then your own tasks from M12.2 | you, by pull request from your fork |
+
+If anything in the canonical differs from what you meant, say so here or open a pull request.
