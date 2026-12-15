@@ -397,6 +397,19 @@ What it settles: the source of the review's two numbers, by the author's stateme
 
 On the case the review marked open (the findings' paragraph on the middle pair at $`c \lt 0`$, by the symbolic route of (E8)), the author wrote that it "agrees with our statement and closes the case we had marked open. We will cite it." The findings reported that case with no word, and no word is added by the answer.
 
+## A later finding on the end of the clock branch (2026-12-15 UTC)
+
+[M5.71.2](m5_71_2_task_details.md) checked the corrected Sec. 6 of the review's version 2.0 with the frozen functions of this task and a second path of its own ([findings](m5_71_2_findings.md) § 9). For the end of the clock branch its two paths did not agree, and it gave the end no word. What its record shows about the number this task printed as reading (b) of the end, 0.78849939 (printed with no word here: the word of the end was the taken reading's, DIFFERS at 0.557655884):
+
+| Fact | Value |
+| --- | --- |
+| the end point the frozen continuation returned with that number | (−0.4902465, 1.5697893), on the rotor's minimum at that charge (distance $`5.6 \times 10^{-17}`$), 1.29 from the clock's own last point |
+| the clock's own fold, by a continuation that accepts only continuous steps | between 0.7866207 and 0.7866213; smallest Hessian eigenvalue $`1.39 \times 10^{-3}`$ at its last point |
+| the frozen bisection | started on the bracket from 0.786 to 0.791; its first midpoint, 0.7885, was refused, and the twelve later ones were accepted |
+| reading (a) of this task | 0.78661829 |
+
+The frozen `continue_clock_2d` accepts a point when its Newton iteration converges to a stationary point with a positive definite Hessian, and no line of it compares that point with the one the step started from. The end point that carries the printed 0.78849939 lies on the rotor's minimum and not on the clock's: that number is not the end of the clock branch, and its digits beyond the author's "≈ 0.79" are withdrawn as a printed reading. The review's version 2.0 quotes 0.7885 from this task. Nothing else of this task's record changes: the stored summary keeps the number as it was computed, no word depended on it, and reading (b)'s barriers at the charges 0.1 and 0.3 were reproduced by M5.71.2 on two paths. In the table of the section above, the comparison of the author's "≈ 0.79" with this task's reading stands at two digits, with the fold at 0.7866.
+
 ## Candidates for the list
 
 Read from the review's text on 2026-12-13 (evidence, not resolution). The plan fixes the list, gives each number's place in the review, and states what the text leaves open.

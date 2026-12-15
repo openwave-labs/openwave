@@ -190,6 +190,8 @@ What DIFFERS licenses, in the plan's § 8: "a question to the author with the nu
 | § 6, the quadrature at $`80^3`$ and $`112^3`$ | every scored number within $`6.6 \times 10^{-11}`$ of the $`56^3`$ value | the same words | REPRODUCED (same) |
 | § 6, the λ of "+0.05 to +0.075": the whole curve on a step of 0.005 between λ* and $`\lambda_c`$ | the smallest 0.00537546 at λ = 0.23, the largest 0.07628819 at λ = 0.29 | DIFFERS (both) | REPRODUCED (different) |
 
+> Note of 2026-12-15 (UTC): the printed reading (b) of $`J_*`$ in the table above, 0.78849939, was later found not to be the end of the clock branch: its end point lies on the rotor's minimum, and the clock's own fold lies between 0.7866207 and 0.7866213 ([M5.71.2 findings](m5_71_2_findings.md) § 9; the task page's section [A later finding on the end of the clock branch](m5_71_1_task_details.md#a-later-finding-on-the-end-of-the-clock-branch-2026-12-15-utc)). No word of this page depended on it.
+
 So the barrier at $`J = 0.1`$ and the smallest and the largest $`F_4`$ read REPRODUCED under the readings taken and would read DIFFERS under the plan's other readings; the record gives the taken readings' words.
 
 **No number reads NOT REPRODUCIBLE FROM THE TEXT or "no word".**
