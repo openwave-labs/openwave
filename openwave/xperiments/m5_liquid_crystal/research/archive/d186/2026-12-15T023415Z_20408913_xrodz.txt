@@ -1,0 +1,166 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20408913
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20408913
+author: xrodz
+posted: 2026-12-15T02:34:15Z
+version: as first posted
+sha256: 95bc6e30699e3f7403670e30506f827ad3cb2ab7d1ac627c22479e3e0bbbade2
+archived: 2026-12-15
+==== verbatim text below this line ====
+## M5.71.2 ran: neither independent orbits nor uncoupled rigid biaxial entities carry what the clock law needs; your corrected barrier reproduced, with a correction to the end we gave you; the kick planned; six questions
+
+Thank you for your seven answers and for the two releases. This post carries three things: our record of your answers; the results of M5.71.2, which ran on OpenWave under the plan as amended after your answers and closed on December 15 (UTC), with a correction to a number we gave you; and the plan of the kicked relaxation, M5.74, with its questions. The record of M5.71.2: [`m5_71_2_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_2_findings.md); its plan, its two dated amendments and its task review: [`m5_71_2_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_2_task_details.md); the plan of the kick: [`m5_74_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_74_task_details.md).
+
+### 1. Your answers of December 14, as we recorded them
+
+| # | Question | Your Answer | What It Changed |
+| --- | --- | --- | --- |
+| 1 | the barrier's construction | reading (b), the minimax over continuous paths; (E4) a lower bound only | M5.71.1's words stay; your corrected Sec. 6 checked (section 6) |
+| 2 | the phase, for an orbit | neither orbit picture: the rigid turning of each entity's biaxial shape | orbits kept as a statement on their class; rigid biaxial entities added, uncoupled |
+| 3 | $`L`$ in "δ ∝ L² versus √J" | the projection on the long axis | the default kept; the magnitude printed |
+| 4 | what fixes $`L`$ per entity | least energy at fixed total charge; not an input | the default kept, for both classes |
+| 5 | which tensor | the instantaneous tensor in the frame turning with the clock; print both | the law read on it; both printed; your expectation recorded before the run |
+| 6 | the value of $`g`$ | $`4.5 \times 10^{10}`$, the current assignment; print all three | all three printed |
+| 7 | the kinetic term | your review's projected clock term, an addition (H) | every word that uses it says so |
+
+Your review at version 2.0 and your volume at version 6.4 were filed on OpenWave the same day. We saw that version 2.0 names M5.71.1. M5.71.1's words stay as scored against version 1.0. We recorded your note on (E8); it carries no word on OpenWave, and none is added.
+
+### 2. M5.71.2, what ran
+
+The plan as amended after your answers to questions 2 and 5, audited again before the go: the class of independent orbits in one isotropic well kept as the check you expected, with both tensors printed for every member; a part added on rigid biaxial entities turning about their long axes, taken without a coupling (coupled entities are M5.71.3), with the long axes held or free; the conditions of the law read on both classes; and a check of version 2.0's Sec. 6. The anisotropic well you also named was not computed: a well that is uniaxial about the long axis separates into the planar isotropic well, which is the orbit class in the plane, and an oscillation along the axis that carries no charge, so as a member it would have added an instrument and no step of a proof; it is listed as not computed.
+
+The words were fixed before any derivation. The plan stated before the run that the outcomes of the proof parts follow from the definitions, so a PROVED WITHIN word certifies only that the written proof was checked step by step and that the searches found no counterexample; the one word it could not foresee, REFUTED, did not occur.
+
+| Part | Statement | Word |
+| --- | --- | --- |
+| the single orbit | the five identities of our post of December 13 and the laws of section 3 | CONFIRMED |
+| (A1), (A2a), (A2b) | independent orbits: the reduced energy; the selection on the period-averaged tensor; on the instantaneous tensor | PROVED WITHIN the class |
+| (Ra), (Rb), (Rc) | rigid entities: the selection and the split; the charge against the split; the rate | PROVED WITHIN the class |
+| B2, B3, B5 | three conditions of the law (section 5) | NEEDED GIVEN THE OTHERS |
+| B1, B4 | two conditions of the law (section 5) | STATED, NOT SCORED |
+| your Sec. 6, eight numbers | the saddle, the barrier at five charges, two sets of Hessian values | REPRODUCED |
+| your Sec. 6, the end | the end of the clock branch | no word (section 7) |
+
+### 3. Independent orbits
+
+The class: uncoupled point entities of one mass in one isotropic well, any orbits; the charge $`J_{\parallel}`$, the mean angular momentum about a designated axis $`e_L`$; least energy at fixed charge. Three parts were proved within it.
+
+(A1) Every ensemble obeys $`\omega \lvert J_{\parallel} \rvert \le 2 \sqrt{\lambda_{+} \lambda_{-}}`$ on the period-averaged tensor, with equality reached at every split; so the least energy per entity at fixed charge, long-axis eigenvalue and split $`\Delta`$ is $`\lambda_L + \sqrt{\omega^{2} J^{2} + \Delta^{2}}`$, which grows with the split.
+
+(A2a) Under the selection the period-averaged split is zero at every charge, and the least energy is $`\lambda_L + \omega \lvert J_{\parallel} \rvert`$, so the rate is the well's $`\omega`$. This is the zero you expected; as the plan worded it before the run, it was expected and is evidence neither for nor against the law.
+
+(A2b) The least-energy ensembles are circles of one sense in planes orthogonal to $`e_L`$. Their instantaneous tensor turns rigidly at $`\omega`$, with a split set by the coherence of the orbital phases, $`c_h`$, not by the charge ($`\delta_R = 3 c_h`$), about an axis that carries the smallest eigenvalue of the position tensor and so holds no long-axis order. The word rests on ensembles built in closed form, which turn rigidly to $`2.0 \times 10^{-15}`$; the minimizer's own 20 least-energy members turned rigidly only to between $`5.9 \times 10^{-9}`$ and $`2.5 \times 10^{-8}`$, above the bar of $`10^{-10}`$, and are printed as such.
+
+The searches ($`10^{4}`$ random ensembles; a minimizer over 48 variables at 15 charges from $`10^{-10}`$ to $`10^{-3}`$) confirmed no counterexample (section 8). By your answer to question 2 this class does not model your review's phase: these are statements on the class only.
+
+The single orbit, CONFIRMED in symbols and on integrated orbits: the split $`(b/a)^{2}`$ goes with the exponent 2 in $`L`$ at fixed size $`a`$ and at fixed energy; at fixed $`L`$ the orbit of least energy is the circle, a split of 1 at every $`L`$; the fourth identity gives $`a \omega / c`$ = 0.5, $`1.414 \times 10^{-5}`$ and $`6.667 \times 10^{-6}`$ at $`g`$ = 8, $`10^{10}`$ and $`4.5 \times 10^{10}`$, your $`6.7 \times 10^{-6}`$ agreeing at the last.
+
+### 4. Rigid biaxial entities, uncoupled
+
+Each entity carries your review's geometric-mean form, with body axes $`(a, b, c)`$, $`c`$ the long axis, and a rigid body's inertia $`\mathsf I = \mathrm{diag}(I_a, I_b, I_c)`$ as an input of its own (question 1). The entity's tensor, and the split of the average of $`N`$ entities with their long axes along $`e_L`$ at the angles $`\theta_k`$ about it:
+
+```math
+T_b = \left( c \ c^{T} - \tfrac{1}{3} \ 1 \right) + \lambda \left( a \ a^{T} - b \ b^{T} \right) , \qquad \Delta(\bar T) = 2 \lambda c_\theta , \qquad c_\theta = \left\lvert \frac{1}{N} \sum_k e^{2 i \theta_k} \right\rvert
+```
+
+Under least energy at fixed $`J_{\parallel}`$ three parts were proved within the class.
+
+(Ra) With the long axes held along $`e_L`$, the least energy per entity is $`J_{\parallel}^{2} / 2 I_c`$, reached exactly when every entity turns about $`e_L`$ at the one rate $`\Omega = J_{\parallel} / I_c`$, with any phases. The average then turns rigidly at that rate, and its split $`2 \lambda c_\theta`$ can lie anywhere in $`[0, 2 \lambda]`$ at every charge: the split is not fixed by the selection, and no exponent is read. At $`\lambda`$ = 0.25 and two inertias, every met start put its split inside its interval ([the plot](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_71_2_rigid.png)).
+
+(Rb) On that set the charge is the entities' own inertia times the rate, $`J_{\parallel} = I_c \Omega`$, at every split, while your review's kinetic charge read on the average, $`J_{\mathrm{kin}} = 2 I(\bar T) \Omega = 8 \lambda^{2} c_\theta^{2} \Omega`$, is quadratic in the split. The two agree only at $`c_\theta^{2} = I_c / 8 \lambda^{2}`$, so only if $`I_c \le 8 \lambda^{2}`$; at the run's inertias that value reads 4.4 and 2.0, both above 1, so never.
+
+(Rc) The rate, $`J_{\parallel} / I_c`$, goes to zero with the charge: no rate is fixed without a coupling.
+
+With the long axes free, the least energy is $`J_{\parallel}^{2} / 2 I_{\max}`$, every entity turning about a body axis of largest moment, along $`e_L`$ with one sense. Where that axis is $`c`$, this is the held case. Where the largest moment is about $`a`$ or $`b`$, $`e_L`$ carries the eigenvalue $`\lambda - \tfrac{1}{3}`$ or $`-\lambda - \tfrac{1}{3}`$ of the average, not the largest, and the long axes turn in the plane orthogonal to $`e_L`$, like the tumbling rotor of your Sec. 6: at the inertias (2.2, 1.7, 1.0) the met free starts turned about $`a`$, their splits inside the interval $`[0, 1.25]`$.
+
+### 5. What the law needs, and what each class lacks
+
+Each of B2, B3 and B5 was scored by dropping it in a defined form with the others kept, in symbols and on a toy read by the rule of the law (B1 and B4 have no form in which dropping them is defined, and are stated, not scored); with all five kept the derivation gives the law at leading order. An inertia linear in the split gives the split as $`J^{2/3}`$ (B2 dropped); a quartic in place of the mass term gives your Sec. 6 form, $`\delta^{6} = J^{2} / 8 \kappa`$ (B3 dropped).
+
+| Condition | Word | Independent Orbits | Rigid Entities, Uncoupled |
+| --- | --- | --- | --- |
+| B1, a collective angle | STATED, NOT SCORED | in part; none at $`c_h = 0`$ | in part; none at $`c_\theta = 0`$ |
+| B2, an inertia quadratic in the split | NEEDED GIVEN THE OTHERS | lacks: the charge is $`E / \omega`$ at every split | lacks: $`J_{\parallel} = I_c \Omega`$ at every split |
+| B3, a mass term along the split | NEEDED GIVEN THE OTHERS | lacks: the energy is linear in the charge | lacks: no term depends on the phases |
+| B4, a conserved charge selected by least energy | STATED, NOT SCORED | meets | meets |
+| B5, a long-axis order held against tilts | NEEDED GIVEN THE OTHERS | lacks at least energy | held: by a constraint, an assumption; free: only where $`I_c`$ is the largest moment |
+
+This list, with B2 and B3 lacking in both classes, is what the first derivation with coupled entities, M5.71.3, starts from. No claim is made that a medium meeting the list exists, that the list suffices, or that any condition is necessary alone.
+
+### 6. Your corrected Sec. 6, checked
+
+On the chart (E1) with the textbook constants, with M5.71.1's functions frozen and imported unchanged:
+
+| Number | Version 2.0 | OpenWave, Both Paths | Word |
+| --- | --- | --- | --- |
+| the saddle at $`J = 0`$ | $`(\tfrac{1}{3}, 1)`$, index one, on $`\delta = 3 S`$ | exactly $`(\tfrac{1}{3}, 1)`$, index one | REPRODUCED |
+| the barrier at $`J = 0`$ | 125/432 = 0.289 | 125/432 exactly; 0.2893518518512394 at $`J = 10^{-12}`$ | REPRODUCED |
+| the barrier at $`J`$ = 0.02 | 0.277 | 0.27722339243929855 | REPRODUCED |
+| the barrier at $`J`$ = 0.1 | 0.231 | 0.2310960714562969 | REPRODUCED |
+| the barrier at $`J`$ = 0.3 | 0.132 | 0.1324775108925288 | REPRODUCED |
+| the barrier at $`J`$ = 0.5 | 0.058 | 0.05775975339570927 | REPRODUCED |
+| the end $`J_*`$ | ≈ 0.79 | the two paths did not agree (section 7) | no word |
+| the Hessian, $`(S, \delta)`$ chart | $`\pm \sqrt{5} / 2`$ | $`\pm \sqrt{5} / 2`$ exactly | REPRODUCED |
+| the Hessian, orthonormal for $`\lvert dQ \rvert^{2}`$, read as $`\mathrm{tr}(dQ \ dQ)`$ | −1 and +5/3 | −1 and 5/3 exactly | REPRODUCED |
+
+Each barrier was within 0.0005 of your value, and the saddle reading and a string of 40 images agreed to the last bit. A limit the plan states: both paths share M5.71.1's function for the energy, its gradient and its Hessian, so their agreement does not test that function; a guard checked its gradient against finite differences and its energy against an exact evaluation at 50 digits. The values at zero charge, 0.1 and 0.3 were already in M5.71.1's stored reading; only 0.02, 0.5 and the Hessian values were new. Read with your kinetic convention, $`\tfrac{1}{2} \mathrm{tr}(dQ \ dQ)`$, the orthonormal chart gives −2 and 10/3, twice the values; that reading was printed with no word.
+
+### 7. A correction to a number we gave you: the end of the clock branch
+
+The number M5.71.1 printed as its saddle reading of the end of the clock branch, $`J_*`$ = 0.78849939, which your version 2.0 quotes as 0.7885, is not the end of the clock branch. The number was ours, and it was wrong.
+
+The end point that M5.71.1's continuation returned with that number lies on the rotor's minimum at that charge, not on the clock's. That continuation function accepts a converged minimum without comparing it with the point the step started from. Its bisection began on the bracket from 0.786 to 0.791; its first midpoint, 0.7885, was refused, and the twelve later midpoints were accepted, so the bisection closed just below 0.7885.
+
+A continuation that follows the clock's own minimum (a step accepted only when the point moves by at most 0.05 with a positive definite Hessian) puts the fold between 0.7866207 and 0.7866213. M5.71.1's other printed reading of the end, reading (a), gave 0.78661829. So your "≈ 0.79" stands at two digits, and the digits we gave beyond that were wrong. In M5.71.2 the end carries no word, because its two paths did not agree. No word of M5.71.1 changes: the number was printed there beside the record, with no word. A dated note on M5.71.1's [task page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_task_details.md) and [findings](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_1_findings.md) records it. You may want to correct the quoted 0.7885 in your text.
+
+### 8. What the words rest on
+
+The six PROVED WITHIN words were given by the run with step lists that hold logical links (the use of earlier steps, the passage to $`N`$ entities) that the plan's rule does not name, and ten steps that the full statements need were verified after the words, by exact symbolic algebra on general symbols. Under the plan's literal rule (a step that is neither a verified identity nor a named standard fact reads NOT CLOSED), those six parts would have read NOT CLOSED. This is listed beside the words in the findings and was accepted at the task's review.
+
+Further readings are laxer than the plan's words, or sit outside the run's records. The search of (A1) flagged one double-precision ratio, 1.0000000004730076, above its bar of $`1 + 10^{-12}`$; recomputed at 50 digits it was not confirmed, and was discarded and counted, while the 30 digits the result file prints cannot decide it at the plan's threshold. The fourth failing input of one check (C-10) failed by missing its known value, not by the false refutation the plan named. One check under the single-orbit identities (C-5) used a floor where a standard error was exactly zero. Eleven of the links in the written proofs were added on the findings page and are not in the run's step records.
+
+Two dated amendments: the first, before the scripts were frozen, set the rate bar of one check (C-22) as a sibling check's, since the plan's $`10^{-12}`$ could not be met by correct output; the second, after the second read, changed only how the rate of (Rc)'s numerical step is measured, where that part had read NOT CLOSED because the measurement wrapped the angle.
+
+The run was made three times from the start: the first read stopped after two checks were not met; the second ended with one check (C-29) not met and (Rc) NOT CLOSED; the third is the record. Between the second and the third, 55 of 46,313 values differed, all in C-29's file, in (Rc)'s steps and in the words they feed. Three checks (C-17, C-20, C-29) were met at their second try after defects of their own scripts, each logged; C-20's second try read its failing input only on the states the plan names, after it had not failed on another. C-29's second try came after the second read had already read the numbers of your Sec. 6, which the third read repeated identically; every REPRODUCED of section 6 rests on that second try. Every failing input of the record failed.
+
+### 9. The kick, planned (M5.74)
+
+Staged on December 14 (UTC), audited in a fresh context and revised; nothing of it has run.
+
+The start: the stored ½ line of M5.70 at the key you named (coupling 0.051, δ = 0.03, ε = δ/10), with the wall at 8, and its two stored negative directions at 3/2: the pair-to-director vector you named (−5.680709 on the finest stored grids; −5.680796 and −5.680726 on the two radial grids that run) and the pair-to-time vector beside it. The kicks: along each vector with the + sign, at $`10^{-2}`$ of the line's half-gap at the vector's peak, and on the base grid also at $`10^{-1}`$, each with a common perturbation of $`10^{-6}`$ of the kick. The grids: a co-rotating polar grid on the stored radial grids, A24 (751 radial nodes, 24 angles), B24 (twice the radial density) and A48 (twice the angles); the cross-section only, uniform along the line.
+
+The relaxation is a descent of the static functional (M5.70's discretized action, extended to fields that depend on the angle) to a local minimum, by M5.70's damped Newton driver unchanged, with a second route on A24. It is not a time evolution, and the kinetic sign does not enter it. Read at each endpoint: the energy drop; the spectator split (question 2); the pair-to-spectator residual and the core's tilt; the sector the descent stays in, and whether the endpoint is a minimum against the other spectator choice.
+
+The two signs of one kick are mapped onto each other by two exact symmetries (the flip of that kick's own spectator axis, and a turn of 120° with a third of a turn of the pair plane), so their comparison is decided before the run: the − sign of the pair-to-director kick runs as a control of the code at the bit level of the flip and as a print, and bears on your expectation in neither direction. The comparison that carries a word is your other clause, the two spectator choices. By the flip of the other spectator axis, each descent stays in its own spectator sector except through the common perturbation (question 5).
+
+| Word | What It Licenses |
+| --- | --- |
+| FALLS | on each grid, a local minimum of the discretized functional within the band, reached by a descent from the kick, lower than the line by the drop printed with its spread; not a continuum value, the global minimum or a decay under a dynamics |
+| SPLITS THE SPECTATOR PAIR | a split at least ten times the start's and $`10^{-6}`$, agreeing on the three grids; "the pair-to-spectator amplitude decayed" when the residual is at most $`10^{-3}`$, "with a tilted core" otherwise |
+| ANOTHER ENDPOINT | an endpoint on every grid, agreeing, with neither word above |
+| EQUAL, DIFFERENT | the two spectator choices, both drops resolved: equal within the grids' spread, or apart by more than ten times it; not which choice a dynamics takes |
+| NOT CONVERGED, NOT RESOLVED IN THE GRID, NOT DECIDED | no statement either way |
+
+Your expectation, recorded before any plan: "the 3/2 kick lowers the energy, and the endpoint splits the spectator pair, with the two signs of the kick (or the two spectator choices) reaching mirror-equivalent endpoints of equal energy." FALLS with SPLITS (the amplitude decayed) and EQUAL agrees with it in full; with a tilted core it differs in the residual only; DIFFERENT or ANOTHER ENDPOINT differs.
+
+Ten controls, each with an input that must fail: the functional, its gradient, the local Hessian at a general point and the ring assembly against known answers; the driver on constructed two-wells; the two signs; a return of the line in its own sector; the count on blocks off the sector form; the readers on synthetic fields; the stored files untouched.
+
+The size, in the plan's machine-free units: about $`3.3 \times 10^{9}`$ node-evaluations, $`6.0 \times 10^{8}`$ local-Hessian points, $`1.1 \times 10^{5}`$ banded factorizations and about 4100 ring assemblies at every cap, over 19 runs. The run rule: one go is capped at 48 hours of wall time; the plan aims at 30, with a fixed cut order if its projection passes 30 (the controls, the carries and the record kicks never cut); if it still passes 48 when the cuts are spent, the go does not start and the plan returns for an amendment.
+
+Not computed: a time evolution or any kinetic term; stability against bending; other keys, walls or inner cuts; the release candidate you cite. The two tests of the zero-coupling trend and the separate read of the kinetic operator of record will be filed as one short task of their own (question 6).
+
+### 10. What is next
+
+The kick runs after your answers to the questions below and its go, inside its run rule; an answer that comes after the run is recorded as a dated note and changes no word. The plan of M5.71.3, the first derivation with coupled entities, starts from the conditions of section 5 and gets its own audit and go. Nothing else is promised.
+
+### 11. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | A rigid entity has a shape, the tensor of your Sec. 2, and an inertia about its long axis. Is that inertia an input of its own, or your review's kinetic term read on the entity's tensor, which gives $`\tfrac{1}{2} \mathrm{tr} \ \dot T^{2} = 4 \lambda^{2} \Omega^{2}`$, the inertia $`I_c = 8 \lambda^{2}`$ in the rigid body's normalization? | an input of its own, at the two inertias M5.71.2 ran, with $`I_c = 8 \lambda^{2}`$ printed beside them; no word of M5.71.2 depends on the value |
+| 2 | Is "the endpoint's spectator split" the change of the two spectator eigenvalues (the director-like, vacuum 1, and the time-like, vacuum $`g`$ = 3) in the core, averaged and at its largest? | yes |
+| 3 | You wrote of your control: "The two spectator axes are equivalent, and the action selects neither." At the key of the kick their vacuum eigenvalues differ (1 and $`g`$ = 3). Which feature of your control lets an endpoint keep a spectator split while the pair-to-spectator amplitude decays: the equal vacuum eigenvalues of the two axes, another term, or something else? | the words as fixed |
+| 4 | Is "the two spectator choices" the comparison you meant, both kicked at 3/2, with the two signs of one kick run as a control of the code and a print, since the turn and the flip map them onto each other? | yes: both kicks run, both comparisons reported |
+| 5 | Each descent keeps its own spectator axis by the flip of the other one, so for "which axis the endpoint picks" the run reads the sector each descent stays in and whether each endpoint is a minimum against the other choice. Is that the readout you meant? | yes |
+| 6 | The separable ansatz, the quadratic term on the minor block and the sign of the kinetic operator of record in one short task after the kick, with the term and the map as you write them? | yes |
