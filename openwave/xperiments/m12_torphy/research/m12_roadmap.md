@@ -6,24 +6,23 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🔶 [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | Rooms opened 2026-12-14. Blind recompute of one number the author offered on the pinned system: the angular frequency of a small density oscillation on a 32 by 8 by 8 lattice, from the author's written specification, by an implementer who has seen neither the author's code nor the value. Certifies the written equations against the author's implementation, and moves no cell. | [T13](../../../../dev_docs/tasks/t13_task_details.md) scaffold merged + the plan's audit + maintainer go |
 
 ## BACKLOG
 
-> The certification gate first, maintainer-run. Every later row is the author's to create, in the pull request that brings the task.
+> The certification gate, maintainer-run, is closed (M12.1, in DONE). Every later row is the author's to create, in the pull request that brings the task.
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
 
-## STATUS AT A GLANCE (2026-12-14)
+## STATUS AT A GLANCE (2026-12-15)
 
 | Question | Answer |
 | --- | --- |
-| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested |
+| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested. The certification gate, [M12.1](tasks/m12_1_task_details.md), closed 2026-12-15: the written equations and scheme return the author's number |
 | What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [canonical](m12_theory_canonical.md) § 3 |
 | What kind of column? | Tier 1: the author adopted the energy function as the generator and wrote the action in phase-space form ([canonical](m12_theory_canonical.md) § 3) |
 | What is outside the column? | By the author's statements: the application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials. The lattice, the dimension, the coupling and the Maxwell term are postulates ([canonical](m12_theory_canonical.md) § 8) |
-| Who runs what? | Maintainers run M12.1. The author runs and brings every later task, on the author's own compute. Maintainers review, at maintainer pace |
+| Who runs what? | Maintainers ran M12.1, the certification gate. The author runs and brings every later task, on the author's own compute. Maintainers review, at maintainer pace |
 
 ## CONVENTIONS
 
@@ -41,6 +40,7 @@
 
 | TaskID | Title | Description | Completed |
 | --- | --- | --- | --- |
+| ✅ [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | Closed 2026-12-15. Two clean rooms, working from the written specification alone, reproduce the author's revealed frequency to $4.6 \times 10^{-11}$ against a tolerance of $10^{-9}$; no cell moves. Full record: [note](findings/m12_1_method_note.md) + [task](tasks/m12_1_task_details.md) | 2026-12-15 |
 
 ## CHANGE-LOG
 
@@ -51,3 +51,5 @@
 **M12.1: THE ROOMS RAN, G1 TO G5 RECORDED (2026-12-14).** Two headless clean rooms implemented the pinned system and the stepping scheme from the packet alone, by two different routes for the axis stage (a direct diagonalization, and a gauge change with a Fourier transform). Their frequencies agree to $1.5 \times 10^{-12}$, the constraint and the norm hold in both, the broken control is rejected in both, and both sit inside the band of the linear frequency. The record is the [commitment](findings/m12_1_commitment.md), merged before the author's reference file is requested. G6, the comparison with that file, is the next step. No `MODELS.md` cell moves.
 
 **M12.1: G6 AGREES WITH THE AUTHOR'S VALUE (2026-12-15).** The author revealed the reference file on the thread; its hash matches the replacement commitment, and the solver room's frequency is $4.6 \times 10^{-11}$ from the author's value of 0.5192263651, against the tolerance of $10^{-9}$ declared before the reveal. The [method note](findings/m12_1_method_note.md) carries the equations, the code map and all six checks. No `MODELS.md` cell moves; the row moves to DONE on the maintainer's approval.
+
+**M12.1 CLOSED (2026-12-15, maintainer approval).** The terminal review was approved and the row moved to DONE. The certification gate is passed: the written equations and stepping scheme, implemented in clean rooms by two routes, return the author's number on the gate's preparation. No `MODELS.md` cell moves. The next rows are the author's to create.
