@@ -25,7 +25,7 @@ Added on the notice of that day ([discussioncomment-20431430](https://github.com
 | 8 | 2026-12-15 | clock branch exponent | "On your M5.71 turning branch, what is s in E ∝ J^s near the clock? s = ½ is what the electron's g requires." |
 | 9 | 2026-12-15 | the 3/2 factor | "If you quantize a nucleon-like winding with the top axis pinned (planar orientation measure), do the axial and isovector moments rise together by about 3/2?" |
 
-Test 8 is on the uniform turning branch that [M5.71.1](m5_71_1_task_details.md) reproduced, so it needs no new field run. Its plan has to state from which state the energy is counted, since the exponent depends on it, and that the branch is uniform while the model in which the review (version 3.0, Sec. 6) relates the exponent to the electron's moment is a twisting one.
+Test 8 is on the uniform turning branch that [M5.71.1](m5_71_1_task_details.md) reproduced, so it needs no new field run. Its plan has to state from which state the energy is counted, since the exponent depends on it, and that the branch is uniform while the model in which the review (version 3.0, Sec. 6) relates the exponent to the electron's moment is a twisting one. The author's clock paper (version 4.0, § 13; [citations](../../theory/_CITATIONS.md)) states the condition in words that fit this test: where the rate is set by the potential, $`\Omega = E / 2J`$ "is not a virial identity there but the condition that the static core supply an equal mass." A uniform branch has no static core.
 
 ## What a plan has to settle first
 
