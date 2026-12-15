@@ -1,0 +1,26 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20426195
+thread: openwave-labs/openwave discussion #790
+kind: reply to discussioncomment-20395684
+id: 20426195
+author: fiedorowiczsz-eng
+posted: 2026-12-15T15:42:44Z
+version: as first posted
+sha256: 3fb9732a6c54a9923e56050df683914165545d55796dbcfa461c0eb03f0782e6
+archived: 2026-12-15
+==== verbatim text below this line ====
+Hi @xrodz,
+
+Thank you for publishing both independent runs and the G1–G5 checks. I’ve attached the original `L47-reference-v2.txt` for G6, unchanged.
+
+The v2 file contains the frequency exactly as our software recorded it on 8 December 2026, rounded to 10 significant digits.
+
+SHA-256 `2343f8c43d424ae492268f4bb40ff44fcb639c3667f51a8771eb27295ff81768`
+
+The file is 144 bytes, encoded in UTF-8 without a BOM, with LF line endings and a final LF.
+
+I used AI assistance to verify the file and draft this reply.
+
+Thank you,  
+Szymon
+
+[L47-reference-v2.txt](https://github.com/user-attachments/files/36389973/L47-reference-v2.txt)

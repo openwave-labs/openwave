@@ -1,6 +1,6 @@
 # M12.1: THE CERTIFICATION GATE, blind recompute of a longitudinal density-oscillation frequency
 
-> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: 🔶 **ROOMS RAN 2026-12-14**: G1 to G5 are recorded in the [commitment](../findings/m12_1_commitment.md); G6 follows the author's reference file. Staged 2026-12-13. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
+> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: 🔶 **G6 AGREES 2026-12-15**: G1 to G5 are recorded in the [commitment](../findings/m12_1_commitment.md), G6 and the method in the [method note](../findings/m12_1_method_note.md); the row moves to DONE on the maintainer's approval. Staged 2026-12-13. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
 
 ## TASK PLANNING (2026-12-13, registered at staging; the checks are frozen at PLAN, before the run)
 
@@ -239,7 +239,7 @@ The record is the [commitment](../findings/m12_1_commitment.md): what each room 
 | G3 | ✅ | Largest relative change of the norm $8.55 \times 10^{-12}$ and $1.18 \times 10^{-14}$, against $10^{-10}$ |
 | G4 (the control) | ✅ | The broken stepper is rejected in both rooms: constraint residual $1.9 \times 10^{-4}$ |
 | G5 | ✅ | Both rooms a relative $2.24 \times 10^{-5}$ above the continuous-time linear frequency, against a band of $5 \times 10^{-3}$ |
-| G6 | not run | After the commitment is merged and the author's file is requested |
+| G6 | ✅ agree | The solver room's $\widehat\omega$ is $4.585 \times 10^{-11}$ below the author's revealed 0.5192263651, against $10^{-9}$; the audit room's $4.44 \times 10^{-11}$ below (next section) |
 
 The maintainers reran each room's script once inside its own sandbox: the results and the series came back byte-identical in both rooms.
 
@@ -252,6 +252,19 @@ The session transcripts stay outside the repository, on the maintainers' machine
 | solver | `7a6c475b21f3fdb7379d1c9499285d386a5d6c4dc63ab5d3a9753831cad4299a` |
 | audit | `8e7586b6ca72ca52c27e5b4ebf968e534ecc7570dca1d733756081348f196af8` |
 
-### G6 and the close-out
+### G6 and the close-out (2026-12-15)
 
-Not run.
+The file was requested on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20395684) on 2026-12-14, after the commitment was merged as `6da04e3b`. The author attached `L47-reference-v2.txt` to a [reply](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20426195) on 2026-12-15; its bytes are kept as received at [`../m12_1/reference/L47-reference-v2.txt`](../m12_1/reference/L47-reference-v2.txt). Judged by [`../scripts/m12_1_g6_compare.py`](../scripts/m12_1_g6_compare.py) (output [`../data/m12_1_g6_compare.json`](../data/m12_1_g6_compare.json)), under § 8 of the commitment:
+
+| Step | Result |
+| --- | --- |
+| Hash | SHA-256 of the bytes as received equals the replacement commitment `2343f8c4…81768` (Amendment 1) |
+| Screen | `check_pr_safety.py --paths`: no finding; the file was read as bytes, nothing executed |
+| Transcription | `0.5192263651`, typed by hand from a hex dump and checked against the parsed value |
+| G6 | ✅ agree: solver room 0.51922636505414810, difference $-4.585 \times 10^{-11}$; audit room beside it 0.519226365055602157, difference $-4.440 \times 10^{-11}$; tolerance $10^{-9}$; not at the edge |
+| Pins | each room's `results.json` matches its hash in § 7 of the commitment, and the solver's value is the one declared in § 8 |
+| Mutations | eight, all caught: the author's value and the solver's value each moved by $\pm 2 \times 10^{-9}$, one byte of the file changed, a transcription off in the last digit, each room's `results.json` with its value altered |
+
+Read after the reveal and not declared before it: the author's value is written to ten significant digits, half a unit in its last place is $5 \times 10^{-11}$, and both rooms' values lie within it, so the comparison resolves agreement to that precision and no further. The author's round-off guards (Amendment 1) are not in question at the G6 tolerance; an effect of them below about $10^{-10}$ is beyond what the file can show. The method is in the [method note](../findings/m12_1_method_note.md), with the run's [receipt](../data/m12_1_receipt.json).
+
+Teardown, as Amendment 2 declared: after the commitment merged on 2026-12-14, both rooms were unlocked and deleted with their two harness folders. [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) § 10 deletes a room only after the write-up, so this is a departure, disclosed as deviation 8 of the method note; no detail of the write-up needed the rooms. The transcripts, their SHA-256 recorded above, are kept in the run's checkpoint folder in the maintainers' local checkout, outside the tracked tree and kept after close, and that disk is covered by the maintainers' local backups.

@@ -1,0 +1,41 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20395684
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20395684
+author: xrodz
+posted: 2026-12-14T16:58:48Z
+version: as first posted
+sha256: ee33fcaf25419d773746052f1302d1cc2e3a6c0f9435c82cb387592bf1e8b282
+archived: 2026-12-15
+==== verbatim text below this line ====
+## M12.1: our independent outputs are public; please reveal the reference file
+
+The two clean rooms have run, and their outputs are committed on main, so this is the request you asked us to make before the reveal.
+
+### 1. What is on record
+
+[The commitment page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/findings/m12_1_commitment.md) holds what each room returned, the hashes of every file, the transcript checks and the gates G1 to G5. The rooms' own files are in [`returns/`](https://github.com/openwave-labs/openwave/tree/main/openwave/xperiments/m12_torphy/research/m12_1/returns). Two implementers worked from the written system alone, by two different routes for the axis stage: one diagonalizes each line's hopping matrix, the other changes gauge and uses a Fourier transform with shifted momenta.
+
+| Check | Verdict | Number |
+| --- | --- | --- |
+| G1, the two implementations against each other | holds | $\widehat\omega$ differs by $1.5 \times 10^{-12}$, against $10^{-9}$ |
+| G2, the largest constraint residual, raw evolution | holds in both | $1.7 \times 10^{-11}$ and $2.9 \times 10^{-14}$, against $10^{-10}$ |
+| G3, the largest relative norm error, raw evolution | holds in both | $8.5 \times 10^{-12}$ and $1.2 \times 10^{-14}$, against $10^{-10}$ |
+| G4, the broken control | rejected in both | constraint residual $1.9 \times 10^{-4}$ |
+| G5, the band around the linear frequency | inside | a relative $2.2 \times 10^{-5}$ above it, against $5 \times 10^{-3}$ |
+
+Our value of $\widehat\omega$ is on that page, with the saved series it comes from. Nothing here scores anything, and no `MODELS.md` cell moves on any outcome.
+
+### 2. The request
+
+Please reveal the v2 reference file, the one with SHA-256 `2343f8c4…81768`.
+
+| Point | What helps |
+| --- | --- |
+| The file itself | Attached to a comment here as a file, so that we hash the same bytes you hashed. If you paste its content instead, please say how the bytes are formed (encoding, line endings, a final newline or none) |
+| What we do with it | We compute its SHA-256 first. On a match we compare your value with ours at an absolute tolerance of $10^{-9}$ and report both numbers, agree or disagree |
+| The original commitment, `c20295bb…0ef62` | Stays on record with its opening marked unavailable, as you asked |
+
+### 3. What follows
+
+The comparison (G6), a method note with the equations and the map from each equation to the rooms' code, and the roadmap row, in one further change on main; then a results note here.

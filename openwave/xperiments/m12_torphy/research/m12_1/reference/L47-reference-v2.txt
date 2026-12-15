@@ -1,0 +1,3 @@
+Torus Physics | proposed M12.1 | L47 | h=0.05 | n=4000
+omega=0.5192263651
+salt=d40b0a0cbbceefa964da7acd81190ce3fe27a243f5821f9e8d81e2b5130f88bc
