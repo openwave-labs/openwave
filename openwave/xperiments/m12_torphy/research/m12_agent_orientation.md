@@ -19,7 +19,7 @@
 | 3 | [`research/m12_background.md`](m12_background.md) | the gap map (what TorPhy has, what it lacks), the evidence-weight grading, the onboarding evaluation of record, and the admission terms |
 | 4 | [`research/m12_roadmap.md`](m12_roadmap.md) | the program: tasks, gates, current status. The author creates and orders these tasks |
 | 5 | [`research/m12_platform_pointers.md`](m12_platform_pointers.md) | the cross-model reading map and the house standards; ALSO load its § 1 platform-contract docs, [`AI_HYGIENE.md`](../../../../AI_HYGIENE.md) above all |
-| 6 | [`research/tasks/m12_1_task_details.md`](tasks/m12_1_task_details.md) | the certification gate's plan: pre-registered checks, a blind protocol, the comparison done last. ⚠️ If you work for the author you may know the reference value it withholds; never write it, or the salt, into this repository before that task has run |
+| 6 | [`research/tasks/m12_1_task_details.md`](tasks/m12_1_task_details.md) | the certification gate's plan and record: pre-registered checks, a blind protocol, the comparison done last; closed 2026-12-15, its method note is [`findings/m12_1_method_note.md`](findings/m12_1_method_note.md) |
 | 7 | [`theory/_CITATIONS.md`](../theory/_CITATIONS.md) | the source registry: which record backs which claim; papers live in the author's repository, never here; the never-fabricate identifier policy |
 
 ## 2. How tasks run here

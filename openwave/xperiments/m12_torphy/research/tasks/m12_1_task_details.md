@@ -1,6 +1,6 @@
 # M12.1: THE CERTIFICATION GATE, blind recompute of a longitudinal density-oscillation frequency
 
-> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: 🔶 **G6 AGREES 2026-12-15**: G1 to G5 are recorded in the [commitment](../findings/m12_1_commitment.md), G6 and the method in the [method note](../findings/m12_1_method_note.md); the row moves to DONE on the maintainer's approval. Staged 2026-12-13. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
+> Roadmap row: [`../m12_roadmap.md`](../m12_roadmap.md) M12.1 (maintainer-run). Status: ✅ **DONE 2026-12-15**: G1 to G6 hold; the record is the [commitment](../findings/m12_1_commitment.md) and the [method note](../findings/m12_1_method_note.md), the review below. Staged 2026-12-13. Task source: the author's offer and written specification in the application thread, [discussion #790, the comment of 2026-12-13](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365). SHA-256 of that comment's `body` field exactly as the GitHub GraphQL API returned it on 2026-12-13 (UTF-8, 3,925 bytes, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76`.
 
 ## TASK PLANNING (2026-12-13, registered at staging; the checks are frozen at PLAN, before the run)
 
@@ -268,3 +268,39 @@ The file was requested on [discussion #790](https://github.com/openwave-labs/ope
 Read after the reveal and not declared before it: the author's value is written to ten significant digits, half a unit in its last place is $5 \times 10^{-11}$, and both rooms' values lie within it, so the comparison resolves agreement to that precision and no further. The author's round-off guards (Amendment 1) are not in question at the G6 tolerance; an effect of them below about $10^{-10}$ is beyond what the file can show. The method is in the [method note](../findings/m12_1_method_note.md), with the run's [receipt](../data/m12_1_receipt.json).
 
 Teardown, as Amendment 2 declared: after the commitment merged on 2026-12-14, both rooms were unlocked and deleted with their two harness folders. [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) § 10 deletes a room only after the write-up, so this is a departure, disclosed as deviation 8 of the method note; no detail of the write-up needed the rooms. The transcripts, their SHA-256 recorded above, are kept in the run's checkpoint folder in the maintainers' local checkout, outside the tracked tree and kept after close, and that disk is covered by the maintainers' local backups.
+
+## TASK REVIEW (2026-12-15)
+
+Task Duration: 28:45 (from 2026-12-14 11:19 to 2026-12-15 16:04 EST; most of it waiting for the author's file)
+Usage Cap Triggered: NO
+
+Approved by the maintainer on 2026-12-15.
+
+| Result | Outcome |
+| --- | --- |
+| ✅ G1 to G5 | Merged in the commitment (#805) before the file was requested; unchanged |
+| ✅ G6 hash | The revealed file matches the replacement commitment |
+| ✅ G6 comparison | Agree: the solver room's $\widehat\omega$ is $4.585 \times 10^{-11}$ from 0.5192263651, against $10^{-9}$; the audit room's $4.44 \times 10^{-11}$ |
+| ✅ Mutations | Eight of eight caught |
+| ✅ Record | Method note, comparison script and output, receipt, the file as received (#807) |
+
+| Issue | Handling |
+| --- | --- |
+| ⚠️ The rooms were deleted before the write-up, against [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) § 10 | Disclosed as deviation 8 of the method note; no detail of the write-up needed the rooms |
+| ⚠️ The receipt was written at close from the record | Disclosed in the method note, § 6 |
+| ✅ The adversarial audit, two passes | No verdict changed; every finding folded in or answered, in the method note, § 7 |
+
+Action needed: none for this task. The results go to the author on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790); later rows are the author's.
+
+**Findings.** Two clean rooms that saw neither the author's code nor the value reproduced the author's frequency to within $5 \times 10^{-11}$, against a tolerance of $10^{-9}$. That certifies the written equations and stepping scheme against the author's implementation on this preparation; no `MODELS.md` cell moves.
+
+**Research docs created/updated.**
+
+| Doc | Role |
+| --- | --- |
+| [`m12_1_task_details.md`](m12_1_task_details.md) | This record: the plan, the amendments, the findings, this review |
+| [`m12_1_commitment.md`](../findings/m12_1_commitment.md) | The rooms' returns and G1 to G5, before the reveal |
+| [`m12_1_method_note.md`](../findings/m12_1_method_note.md) | The equations, the code map, G1 to G6, what was not computed, the audit record |
+| [`m12_1_g6_compare.py`](../scripts/m12_1_g6_compare.py), [`m12_1_g6_compare.json`](../data/m12_1_g6_compare.json) | G6 and its output |
+| [`m12_1_receipt.json`](../data/m12_1_receipt.json) | What ran |
+| [`m12_roadmap.md`](../m12_roadmap.md) | The row in DONE |

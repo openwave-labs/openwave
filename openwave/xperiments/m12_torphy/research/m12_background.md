@@ -39,8 +39,8 @@ specification of record is [`m12_theory_canonical.md`](m12_theory_canonical.md).
 
 | Layer | Weight | Why |
 | --- | --- | --- |
-| The pinned system | written in full, maintainer-checked as identities | Closed and self-consistent at fixed states (the canonical's § 3 table). Nothing was stepped in time, so [M12.1](tasks/m12_1_task_details.md) runs blind |
-| The author's implementation | author-side, private | Not public at scaffold time and not read. M12.1 compares the written specification with it on one number |
+| The pinned system | written in full, maintainer-checked as identities | Closed and self-consistent at fixed states (the canonical's § 3 table). Nothing was stepped in time at admission, so [M12.1](tasks/m12_1_task_details.md) ran blind; it closed 2026-12-15, with the author's number reproduced |
+| The author's implementation | author-side, private | Not public at scaffold time and not read. M12.1 compared the written specification with it on one number, and they agree (2026-12-15) |
 | The Lean library, the proof graph and the NumPy suite | author-side, not rebuilt here | The application reports 5,012 theorems across 99 modules with no `sorry`, checked by two independent proof checkers (the application). Not reproduced, and most of it concerns objects outside the candidate |
 | The application's two checks | recomputed in the first-pass reply, outside the candidate | The arithmetic reproduces (§ 4); apart from $6\pi^5$, the other closed formulas of the application were not recomputed. That confirms the arithmetic, not the premises, and none of it is scored |
 | The papers | the author's own publication | Recorded in [`../theory/_CITATIONS.md`](../theory/_CITATIONS.md) |
