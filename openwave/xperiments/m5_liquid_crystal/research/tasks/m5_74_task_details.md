@@ -2,7 +2,7 @@
 
 > Opened 2026-12-14 (UTC) on the author's answer to the results of [M5.73](m5_73_task_details.md) ([discussioncomment-20379836](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379836)): "Agreed: the positive-norm pair-to-director vector at coupling 0.051, δ = 0.03, ε = δ/10 (value −5.680709). Please also run the opposite sign of the kick, and report the endpoint's spectator split, which axis it picks, and the energy drop." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). It follows [M5.70](m5_70_task_details.md), whose supplementary read found the negative values ([findings](m5_70_hessian_findings.md)), and M5.73, whose checks they survived ([findings](m5_73_findings.md)).
 
-**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; the author answered the plan's questions on 2026-12-15 (UTC), the defaults standing; not run.** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. The plan went to the author in the post of 2026-12-15 (UTC), and the answer of the same day is recorded in [its own section](#the-authors-answers-of-2026-12-15-utc); nothing of the task runs before the user's go.
+**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; the author answered the plan's questions on 2026-12-15 (UTC), the defaults standing; amended once on 2026-12-15 (UTC), before the scripts were frozen (§ 14, with a correction in § 15); run the same day ([findings](m5_74_findings.md)).** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. The plan went to the author in the post of 2026-12-15 (UTC), and the answer of the same day is recorded in [its own section](#the-authors-answers-of-2026-12-15-utc); the run followed the user's go.
 
 ## The task
 
@@ -370,6 +370,30 @@ What guards against steering: the grid, the functional, the bars, the caps, the 
 | the time evolution, any kinetic term | a descent of the static functional (§ 4) |
 | a value of the continuum functional; the global minimum | the words license a local minimum of (E1) within the band |
 | the release candidate the author cites | not downloaded, not read |
+
+### 14. Amendment 1 (2026-12-15 UTC: after the go, before the scripts were frozen and before anything ran on the stored line)
+
+**What was found.** Three rules of this plan could not be met by correct output, or missed what they were written to read. They were found when the code was audited in a fresh context before the run, on toys and constructed problems.
+
+| # | Rule As Written | What Was Found |
+| --- | --- | --- |
+| 1 | § 4: "an exact step raised the energy, or the endpoint lies above its start \| the flag ENERGY ROSE", which blocks FALLS (§ 6) | near a minimum the last exact steps change the energy by less than the round-off of its evaluation (on toys of the planned size the summed energy carried a relative round-off of order $`10^{-15}`$, and a last exact step moved it by order $`10^{-16}`$), so a comparison with no bound can flag a descent that is correct and take FALLS from it |
+| 2 | C-9 (d): "(E7) finds α within $`10^{-8}`$ of a step and d below $`10^{-12}`$", with (E7) "refined by golden-section search to $`10^{-8}`$ of a step" | d grows linearly with the error of α, so a refinement to $`10^{-8}`$ of a step leaves d of order $`10^{-10}`$ at a shift that is not a point of the scan; the two bars hold together only at a point of the scan, where the second holds by construction |
+| 3 | (E7): "the minimum over α taken on the $`N_\varphi`$ steps and 16 subdivisions of each", with $`\mathcal R_\alpha`$ the spectral shift of the co-rotating samples (§ 5) | the shift by one turn reverses the antiperiodic entries of the co-rotating samples and returns the field only after two turns, so a scan over one turn covers half of the family of shifted copies: two endpoints that are shifted copies of one another through the second turn would have read as different |
+
+**The amendment.**
+
+1. The flag ENERGY ROSE is given when an exact step raises the energy by more than $`10^{-12} \ \lvert E_{\mathrm{line}} \rvert`$ of the run's resolution, or when the endpoint lies above its start by more than that. A smaller rise is recorded with its step and its size and is printed, with the measured round-off of the energy's evaluation beside it, and gives no flag. The bound sits above that round-off and four orders below the $`10^{-8} E_{\mathrm{line}}`$ of the rule of FALLS.
+2. C-9 (d) reads: at a shift on a point of (E7)'s scan, α within $`10^{-8}`$ of a step and d below $`10^{-12}`$; at a shift off the scan's points, α within $`10^{-8}`$ of a step and d at most $`10^{-8}`$. Its failing input is unchanged. No rule of this plan reads d below $`10^{-4}`$.
+3. In (E7) the minimum over α is taken over two turns: $`2 N_\varphi`$ steps with 16 subdivisions of each, then the golden-section refinement as written. The minimum over the first turn alone is printed beside it.
+
+Nothing else of the plan changed: no word, no other bar, no grid, amplitude, seed, cap, control or size (the scan of (E7) is a reader's cost and does not move the sizes of § 8 at their printed digits). The amendment was made on the user's word, before the scripts were frozen: nothing had run on the stored line, no control had run at its own input, and no kicked state existed. The record prints every energy rise against both rules, C-9 (d) against both readings, and (E7) over one turn and over two.
+
+### 15. Correction to § 14 (2026-12-15 UTC, recorded after the run)
+
+§ 14 states that "no control had run at its own input" when the amendment was made. That was wrong. While the code was being built, and before the amendment was written, C-1, C-3, C-4, C-8 and C-9 had been run on inputs that the record later used, with readings the same to the printed digits or of the same order; C-5 had been started and had stopped on an error of its script; C-2 had been run on another input. None of them reads the stored line, so the other two statements of § 14 hold: nothing had run on the stored line, and no kicked state existed. It was found by the audit of the record.
+
+What it bears on is C-9 (d). Its reading off the scan's points, d = $`4.3 \times 10^{-10}`$, was known when the bar there was changed from $`10^{-12}`$ to $`10^{-8}`$, so the change of that bar came after a reading that missed it, and not before any reading, as § 14 says. The reason § 14 gives for the change stands by itself: a search refined to $`10^{-8}`$ of a step cannot return a d below $`10^{-12}`$ there. The consequence is stated beside the words: under the bar as first written C-9 was not met, and since C-9 guards every word, both endpoint words would have read NOT DECIDED ("a guarding control not met") in place of NOT CONVERGED. No word that makes a statement on the line depends on it, since the run gave none.
 
 ## The author's answers of 2026-12-15 (UTC)
 
