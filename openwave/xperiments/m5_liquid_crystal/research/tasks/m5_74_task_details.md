@@ -427,3 +427,40 @@ Each point is settled in the TASK PLANNING above.
 5. **Controls that can fail.** C-1 to C-10, among them the symmetries reproduced by the code, a return on (E1) itself, a constructed two-well with mirror endpoints and its broken version, the count on blocks that are not sector points, the readers on synthetic fields (§ 7).
 6. **The run budget.** About $`3.3 \times 10^{9}`$ node-evaluations at every cap against one go of 48 hours, the plan's aim of 30, the memory rule, the pool shape and the cut order (§ 8).
 7. **The two tests of the zero-coupling trend and the read of the kinetic operator of record.** Out, with the reasons, filed as one short task (§ 9).
+
+## TASK REVIEW (2026-12-15 UTC; approved 2026-12-16)
+
+**Task Duration:** 05:54 (from the go to the review; one go, one read)
+**Usage Cap Triggered:** NO
+
+**Results.** The run went through from one frozen set of scripts: 20 runs, the ten controls met, each failing input failing, the stored files of M5.70 and M5.73 unchanged. Each of the 17 kicked runs spent its damped cap with no endpoint ([findings](m5_74_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| The endpoint of each of the two kicks: NOT CONVERGED | ✅ measured; the words rest on three readings of the plan, each listed with what the other reading gives (findings § 3) |
+| The energy of each kick, and the two spectator choices: NOT DECIDED | ✅ measured |
+| Against the author's registered expectation (2026-12-14) and the dated opinion (2026-12-15): no statement either way | ✅ by the plan's tables |
+| On more angles, after the words: the 13 stops of path I that started with the common perturbation had risen from their start, so their fall on the run's own grid came from sampling the energy at the same angles that carry the field | ⚠️ a read with no word (findings § 8b), confirmed by an independent evaluation at six of the stops |
+| On more angles, after the words: the kick without the perturbation fell to 1.8e-06 of the line's energy below the line, and path II to 1.3e-03 | ⚠️ the same read; neither is an endpoint |
+
+![The energy below the line along every descent, against the damped step, on the run's own grid](../plots/m5_74_descent.png)
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The energy was sampled at the angles that carry the field, so fine angular detail read cheaper than it is; the plan's second evaluation of the energy showed it, and the first form of the findings page did not say so | resolution mistaken for accuracy |
+| § 14 stated that no control had run at its own input before the amendment; several had, the one whose bar changed among them. § 15 corrects it. Under the bar as first written the two endpoint words would have read NOT DECIDED | unvalidated instrument |
+| The descent was slow where it was right: the kick without the perturbation crept for its whole cap, while the second route fell about a thousand times further in 65 evaluations and stopped on a stalled line search | artifact read as result |
+
+**Checks of the record.** The numbers check found no wrong value. The audit of the record found no blocker and 6 major points, its recheck 3 more; all were folded, and the last fold was not checked again.
+
+**Deviations from plan.** Amendment 1 (§ 14) with its correction (§ 15); the script split into two files; the readings of findings § 11, three of them laxer than the plan's words.
+
+**Action needed.** The same question with an energy that cannot fall by its sampling: [M5.75](m5_75_task_details.md). The two tests of the zero-coupling trend and the kinetic operator of record (§ 9): [M5.76](m5_76_task_details.md). The results go to the author in one post.
+
+**Scope**: 17 descents of the discrete functional (E1) at one key and one wall, each stopped at its step cap; no statement on where the line ends, which axis it picks, the equality of the two choices, the continuum, or a motion in time.
+
+**Findings.** The kicked ½ line reached no endpoint on any grid. Most of the apparent fall in energy came from sampling the energy too coarsely in angle; the second route's fall, about 0.13 percent of the line's energy, held on finer sampling, so states of lower energy than the line lie near it. The author's expectation was neither supported nor contradicted.
+
+**Research docs created / updated.** [`m5_74_findings.md`](m5_74_findings.md); [`m5_74_summary.json`](../data/m5_74_summary.json); the scripts [`m5_74_kick.py`](../scripts/m5_74_kick.py), [`m5_74_run.py`](../scripts/m5_74_run.py), [`m5_74_report.py`](../scripts/m5_74_report.py), [`m5_74_angles.py`](../scripts/m5_74_angles.py); the figures [`m5_74_descent.png`](../plots/m5_74_descent.png) and [`m5_74_sections.png`](../plots/m5_74_sections.png); this page.
