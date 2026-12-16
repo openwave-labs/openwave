@@ -2,7 +2,7 @@
 
 > Opened 2026-12-14 (UTC) on the author's answer to the results of [M5.73](m5_73_task_details.md) ([discussioncomment-20379836](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20379836)): "Agreed: the positive-norm pair-to-director vector at coupling 0.051, δ = 0.03, ε = δ/10 (value −5.680709). Please also run the opposite sign of the kick, and report the endpoint's spectator split, which axis it picks, and the energy drop." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). It follows [M5.70](m5_70_task_details.md), whose supplementary read found the negative values ([findings](m5_70_hessian_findings.md)), and M5.73, whose checks they survived ([findings](m5_73_findings.md)).
 
-**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; not run.** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. Nothing of the task runs before the plan's post, the author's answer to it and the user's go.
+**Status: planned and staged on 2026-12-14 (UTC), audited once and revised; the author answered the plan's questions on 2026-12-15 (UTC), the defaults standing; amended once on 2026-12-15 (UTC), before the scripts were frozen (§ 14, with a correction in § 15); run the same day ([findings](m5_74_findings.md)).** The TASK PLANNING below fixed the grid, the carry, the kicks, the relaxation, the readouts, the words, the controls and the budget before any kicked state existed. The plan went to the author in the post of 2026-12-15 (UTC), and the answer of the same day is recorded in [its own section](#the-authors-answers-of-2026-12-15-utc); the run followed the user's go.
 
 ## The task
 
@@ -371,6 +371,51 @@ What guards against steering: the grid, the functional, the bars, the caps, the 
 | a value of the continuum functional; the global minimum | the words license a local minimum of (E1) within the band |
 | the release candidate the author cites | not downloaded, not read |
 
+### 14. Amendment 1 (2026-12-15 UTC: after the go, before the scripts were frozen and before anything ran on the stored line)
+
+**What was found.** Three rules of this plan could not be met by correct output, or missed what they were written to read. They were found when the code was audited in a fresh context before the run, on toys and constructed problems.
+
+| # | Rule As Written | What Was Found |
+| --- | --- | --- |
+| 1 | § 4: "an exact step raised the energy, or the endpoint lies above its start \| the flag ENERGY ROSE", which blocks FALLS (§ 6) | near a minimum the last exact steps change the energy by less than the round-off of its evaluation (on toys of the planned size the summed energy carried a relative round-off of order $`10^{-15}`$, and a last exact step moved it by order $`10^{-16}`$), so a comparison with no bound can flag a descent that is correct and take FALLS from it |
+| 2 | C-9 (d): "(E7) finds α within $`10^{-8}`$ of a step and d below $`10^{-12}`$", with (E7) "refined by golden-section search to $`10^{-8}`$ of a step" | d grows linearly with the error of α, so a refinement to $`10^{-8}`$ of a step leaves d of order $`10^{-10}`$ at a shift that is not a point of the scan; the two bars hold together only at a point of the scan, where the second holds by construction |
+| 3 | (E7): "the minimum over α taken on the $`N_\varphi`$ steps and 16 subdivisions of each", with $`\mathcal R_\alpha`$ the spectral shift of the co-rotating samples (§ 5) | the shift by one turn reverses the antiperiodic entries of the co-rotating samples and returns the field only after two turns, so a scan over one turn covers half of the family of shifted copies: two endpoints that are shifted copies of one another through the second turn would have read as different |
+
+**The amendment.**
+
+1. The flag ENERGY ROSE is given when an exact step raises the energy by more than $`10^{-12} \ \lvert E_{\mathrm{line}} \rvert`$ of the run's resolution, or when the endpoint lies above its start by more than that. A smaller rise is recorded with its step and its size and is printed, with the measured round-off of the energy's evaluation beside it, and gives no flag. The bound sits above that round-off and four orders below the $`10^{-8} E_{\mathrm{line}}`$ of the rule of FALLS.
+2. C-9 (d) reads: at a shift on a point of (E7)'s scan, α within $`10^{-8}`$ of a step and d below $`10^{-12}`$; at a shift off the scan's points, α within $`10^{-8}`$ of a step and d at most $`10^{-8}`$. Its failing input is unchanged. No rule of this plan reads d below $`10^{-4}`$.
+3. In (E7) the minimum over α is taken over two turns: $`2 N_\varphi`$ steps with 16 subdivisions of each, then the golden-section refinement as written. The minimum over the first turn alone is printed beside it.
+
+Nothing else of the plan changed: no word, no other bar, no grid, amplitude, seed, cap, control or size (the scan of (E7) is a reader's cost and does not move the sizes of § 8 at their printed digits). The amendment was made on the user's word, before the scripts were frozen: nothing had run on the stored line, no control had run at its own input, and no kicked state existed. The record prints every energy rise against both rules, C-9 (d) against both readings, and (E7) over one turn and over two.
+
+### 15. Correction to § 14 (2026-12-15 UTC, recorded after the run)
+
+§ 14 states that "no control had run at its own input" when the amendment was made. That was wrong. While the code was being built, and before the amendment was written, C-1, C-3, C-4, C-8 and C-9 had been run on inputs that the record later used, with readings the same to the printed digits or of the same order; C-5 had been started and had stopped on an error of its script; C-2 had been run on another input. None of them reads the stored line, so the other two statements of § 14 hold: nothing had run on the stored line, and no kicked state existed. It was found by the audit of the record.
+
+What it bears on is C-9 (d). Its reading off the scan's points, d = $`4.3 \times 10^{-10}`$, was known when the bar there was changed from $`10^{-12}`$ to $`10^{-8}`$, so the change of that bar came after a reading that missed it, and not before any reading, as § 14 says. The reason § 14 gives for the change stands by itself: a search refined to $`10^{-8}`$ of a step cannot return a d below $`10^{-12}`$ there. The consequence is stated beside the words: under the bar as first written C-9 was not met, and since C-9 guards every word, both endpoint words would have read NOT DECIDED ("a guarding control not met") in place of NOT CONVERGED. No word that makes a statement on the line depends on it, since the run gave none.
+
+## The author's answers of 2026-12-15 (UTC)
+
+The plan's five questions (§ 10) went to the author as questions 2 to 6 of the post of 2026-12-15 ([discussioncomment-20408913](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20408913)), whose question 1 belongs to [M5.71.2](m5_71_2_task_details.md). The answer ([discussioncomment-20415072](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20415072); [thread record](m5_32_convo.md); evidence, not resolution) came before any run and closed with "Go ahead with M5.74 on your defaults, with Q1 and Q3 read as above." No word, bar, control, grid or size of §§ 1 to 13 changed.
+
+| § 10 | Post | The Author's Answer | What It Changed In This Plan |
+| --- | --- | --- | --- |
+| 1 | Q2 | "Yes: the change of the two spectator eigenvalues (vacuum 1 and g = 3) in the core, averaged and at its largest." | the default confirmed (E6) |
+| 2 | Q3 | Something else, "and our clause does not transfer". The author's control was a compact four-component core, $`Q = f(r) (S \cos\varphi + T \sin\varphi)`$ with an invariant soft potential $`\lambda (\lVert Q \rVert^{2} - 1)^{2} / 4`$: "Its spectator eigenvalues vanish in the vacuum, and a proper rotation in the spectator plane maps one choice onto the other. That symmetry is what made the two axes equivalent there. The split then grew spontaneously (gap 1.41) while the pair-to-spectator amplitude fell to 2×10⁻⁶." At the key of the kick the vacuum eigenvalues differ (1 and 3), "so no such rotation exists", and the sentence on equivalent axes "was stated for the control, not for the key. Keep the words as fixed." | the default confirmed: the words of § 6 stay as fixed; the sentence "The two spectator axes are equivalent, and the action selects neither" is read as a statement on the control, not on key H-2; the dated opinion below |
+| 3 | Q4 | "Yes: both spectator choices kicked at 3/2. The two signs of one kick are run as a control of the code and a print, as the turn and the flip map them onto each other." | the default confirmed (§§ 3, 6, C-6) |
+| 4 | Q5 | "Yes: the sector each descent stays in, and whether each endpoint is a minimum against the other choice." | the default confirmed (§ 5) |
+| 5 | Q6 | "Yes, as one short task after the kick, with the term and the map as written in our reply to M5.73." | the default confirmed (§ 9) |
+
+**The author's dated opinion, before any run.** With the answer to question 2 of § 10 (question 3 of the post) the author added: "We add a dated note, as an opinion (**H**): we now expect DIFFERENT, with the director-like choice (vacuum 1, nearer the pair) falling further." It speaks on the comparison of the two spectator choices only; the fall and the split of the expectation registered on 2026-12-14 are not withdrawn by it. Both statements stand in the record, each with its date, and the table of § 6 keeps reading the outcomes against the registered expectation. Against the dated opinion, "falling further" is read as the larger drop, $`\Delta E_{\mathrm{dir}} > \Delta E_{\mathrm{time}}`$, both drops being printed by § 5:
+
+| Outcome Of The Two Spectator Choices | Against The Registered Expectation (2026-12-14) | Against The Dated Opinion (2026-12-15) |
+| --- | --- | --- |
+| EQUAL | agrees | differs |
+| DIFFERENT, the drop of the pair-to-director kick the larger | differs | agrees |
+| DIFFERENT, the drop of the pair-to-time kick the larger | differs | differs in the direction |
+| NOT DECIDED | no statement either way | no statement either way |
+
 ## What a plan has to settle
 
 Each point is settled in the TASK PLANNING above.
@@ -382,3 +427,40 @@ Each point is settled in the TASK PLANNING above.
 5. **Controls that can fail.** C-1 to C-10, among them the symmetries reproduced by the code, a return on (E1) itself, a constructed two-well with mirror endpoints and its broken version, the count on blocks that are not sector points, the readers on synthetic fields (§ 7).
 6. **The run budget.** About $`3.3 \times 10^{9}`$ node-evaluations at every cap against one go of 48 hours, the plan's aim of 30, the memory rule, the pool shape and the cut order (§ 8).
 7. **The two tests of the zero-coupling trend and the read of the kinetic operator of record.** Out, with the reasons, filed as one short task (§ 9).
+
+## TASK REVIEW (2026-12-15 UTC; approved 2026-12-16)
+
+**Task Duration:** 05:54 (from the go to the review; one go, one read)
+**Usage Cap Triggered:** NO
+
+**Results.** The run went through from one frozen set of scripts: 20 runs, the ten controls met, each failing input failing, the stored files of M5.70 and M5.73 unchanged. Each of the 17 kicked runs spent its damped cap with no endpoint ([findings](m5_74_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| The endpoint of each of the two kicks: NOT CONVERGED | ✅ measured; the words rest on three readings of the plan, each listed with what the other reading gives (findings § 3) |
+| The energy of each kick, and the two spectator choices: NOT DECIDED | ✅ measured |
+| Against the author's registered expectation (2026-12-14) and the dated opinion (2026-12-15): no statement either way | ✅ by the plan's tables |
+| On more angles, after the words: the 13 stops of path I that started with the common perturbation had risen from their start, so their fall on the run's own grid came from sampling the energy at the same angles that carry the field | ⚠️ a read with no word (findings § 8b), confirmed by an independent evaluation at six of the stops |
+| On more angles, after the words: the kick without the perturbation fell to 1.8e-06 of the line's energy below the line, and path II to 1.3e-03 | ⚠️ the same read; neither is an endpoint |
+
+![The energy below the line along every descent, against the damped step, on the run's own grid](../plots/m5_74_descent.png)
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The energy was sampled at the angles that carry the field, so fine angular detail read cheaper than it is; the plan's second evaluation of the energy showed it, and the first form of the findings page did not say so | resolution mistaken for accuracy |
+| § 14 stated that no control had run at its own input before the amendment; several had, the one whose bar changed among them. § 15 corrects it. Under the bar as first written the two endpoint words would have read NOT DECIDED | unvalidated instrument |
+| The descent was slow where it was right: the kick without the perturbation crept for its whole cap, while the second route fell about a thousand times further in 65 evaluations and stopped on a stalled line search | artifact read as result |
+
+**Checks of the record.** The numbers check found no wrong value. The audit of the record found no blocker and 6 major points, its recheck 3 more; all were folded, and the last fold was not checked again.
+
+**Deviations from plan.** Amendment 1 (§ 14) with its correction (§ 15); the script split into two files; the readings of findings § 11, three of them laxer than the plan's words.
+
+**Action needed.** The same question with an energy that cannot fall by its sampling: [M5.75](m5_75_task_details.md). The two tests of the zero-coupling trend and the kinetic operator of record (§ 9): [M5.76](m5_76_task_details.md). The results go to the author in one post.
+
+**Scope**: 17 descents of the discrete functional (E1) at one key and one wall, each stopped at its step cap; no statement on where the line ends, which axis it picks, the equality of the two choices, the continuum, or a motion in time.
+
+**Findings.** The kicked ½ line reached no endpoint on any grid. Most of the apparent fall in energy came from sampling the energy too coarsely in angle; the second route's fall, about 0.13 percent of the line's energy, held on finer sampling, so states of lower energy than the line lie near it. The author's expectation was neither supported nor contradicted.
+
+**Research docs created / updated.** [`m5_74_findings.md`](m5_74_findings.md); [`m5_74_summary.json`](../data/m5_74_summary.json); the scripts [`m5_74_kick.py`](../scripts/m5_74_kick.py), [`m5_74_run.py`](../scripts/m5_74_run.py), [`m5_74_report.py`](../scripts/m5_74_report.py), [`m5_74_angles.py`](../scripts/m5_74_angles.py); the figures [`m5_74_descent.png`](../plots/m5_74_descent.png) and [`m5_74_sections.png`](../plots/m5_74_sections.png); this page.

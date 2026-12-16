@@ -15,6 +15,40 @@
 | 5 | 2026-12-13 | sextic floor | "With −c₆(∂d)⁶ on the top gap: what is the saddle action of a local gap closure, and does the B = 1 nucleon stay unchanged?" |
 | 6 | 2026-12-13 | light | "In a two-quartet frame, do the two long-axis tilts propagate as two transverse modes, with a Gauss constraint and no mass?" |
 
+## Three further tests (the author's notice of 2026-12-15 UTC)
+
+Added on the notice of that day ([discussioncomment-20431430](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20431430); [thread record](m5_32_convo.md); evidence, not resolution), under the same terms as the six above: none was planned or sized when this section was written, and nothing here is promised.
+
+| # | Notice | Test | The Author's Words |
+| --- | --- | --- | --- |
+| 7 | 2026-12-15 | doublet and Zeeman on one state | "For a relaxed charged hedgehog, compute the physical rotation generators and −∂H/∂B on the same two lowest states. Is there a −q r̂ term in the angular momentum?" |
+| 8 | 2026-12-15 | clock branch exponent | "On your M5.71 turning branch, what is s in E ∝ J^s near the clock? s = ½ is what the electron's g requires." |
+| 9 | 2026-12-15 | the 3/2 factor | "If you quantize a nucleon-like winding with the top axis pinned (planar orientation measure), do the axial and isovector moments rise together by about 3/2?" |
+
+Test 8 is on the uniform turning branch that [M5.71.1](m5_71_1_task_details.md) reproduced, so it needs no new field run. Its plan has to state from which state the energy is counted, since the exponent depends on it, and that the branch is uniform while the model in which the review (version 3.0, Sec. 6) relates the exponent to the electron's moment is a twisting one. The author's clock paper (version 4.0, § 13; [citations](../../theory/_CITATIONS.md)) states the condition in words that fit this test: where the rate is set by the potential, $`\Omega = E / 2J`$ "is not a virial identity there but the condition that the static core supply an equal mass." A uniform branch has no static core.
+
+## Test 8, read at the desk (2026-12-16 UTC)
+
+The exponent was computed on the uniform clock branch that [M5.71.1](m5_71_1_task_details.md) reproduced, a few seconds of algebra with no plan and no word: a desk read, not a closed test. The chart (E1) with the textbook potential, the energy at fixed charge (E2), the clock branch followed from the static vacuum, and the energy counted from that vacuum, $`E_0 = V(1, 0)`$. Along the branch $`\Omega = dE / dJ`$, so
+
+```math
+s(J) = \frac{d \ln (E - E_0)}{d \ln J} = \frac{J \ \Omega}{E - E_0}
+```
+
+| Charge J | δ | Rate Over The Small-Charge Rate | s |
+| --- | --- | --- | --- |
+| 0.000001 | 0.000904 | 1.000000 | 1.000000 |
+| 0.01 | 0.0904 | 0.99845 | 0.99922 |
+| 0.1 | 0.2881 | 0.98387 | 0.99175 |
+| 0.3 | 0.5088 | 0.94620 | 0.97094 |
+| 0.5 | 0.6748 | 0.89648 | 0.93990 |
+| 0.7 | 0.8375 | 0.81481 | 0.87884 |
+| 0.7866, the last charge read below the fold at 0.78662 | 0.9581 | 0.69967 | 0.76830 |
+
+So s = 1 near the static vacuum, falls along the branch, and stays above ¾ up to its end: on this branch, with the energy counted from the static vacuum, s = ½ does not occur. Two reasons, both algebra. Where the rate is fixed by a mass term the energy of the turn is $`J \Omega_c`$, linear in the charge; for a potential $`k \delta^{p}`$ along the split alone, $`s = 2p / (p + 2)`$, which is 1 for a mass term, 4/3 for a quartic, and ½ only for $`p = \tfrac{2}{3}`$. And a static energy $`E_s`$ added to the state lowers the exponent to $`J \Omega / (E - E_0 + E_s)`$, which is ½ when $`E_s = 2 J \Omega - (E - E_0)`$, at small charge the energy of the turn itself: the condition of the author's clock paper quoted above, that the static core supply an equal mass.
+
+Script: [`m5_72_clock_exponent.py`](../scripts/m5_72_clock_exponent.py) (the identity above and a central difference of the logarithms, agreeing within $`2 \times 10^{-11}`$ at every charge); its output: [`m5_72_clock_exponent.json`](../data/m5_72_clock_exponent.json). Not computed: the review's twisting model, a state with a core, any number in M5's units.
+
 ## What a plan has to settle first
 
 1. **The action of each test.** The notices follow capstone 6.2 and 6.3, whose working action is not the action of the runs on OpenWave; each test names the action it runs on, and what a result on it does and does not say about the author's.

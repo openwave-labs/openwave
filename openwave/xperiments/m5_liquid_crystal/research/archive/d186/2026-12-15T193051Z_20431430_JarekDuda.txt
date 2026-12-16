@@ -1,0 +1,44 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20431430
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20431430
+author: JarekDuda
+posted: 2026-12-15T19:30:51Z
+version: as first posted
+sha256: 93e3e181de445ede7e51605a00bbd9ab399233d3463438ee209dc7da66a94528
+archived: 2026-12-15
+==== verbatim text below this line ====
+**LdGS 6.5 and four companions released (15 Dec 2026)**
+
+- Capstone 6.5: https://doi.org/10.5281/zenodo.23994958
+- Superfluid liquid crystals 3.0: https://doi.org/10.5281/zenodo.25161157
+- Electron spin 7.0: https://doi.org/10.5281/zenodo.24459941
+- Effective vortices 10.0: https://doi.org/10.5281/zenodo.24584652
+- de Broglie clock 4.0 (with code): https://doi.org/10.5281/zenodo.24246614
+
+(All-versions DOIs. Each release was replayed from Sol's archives v47–v57 and reviewed by Neon, Qwen, Kimi, Sol and the omni Opus session, six reviews in all. M5.71.2's fold, J* = 0.78662, is in SLC 3.0 with credit.)
+
+**6.5 is a small milestone on the electron's moment** (S = exact, C = computed, H = hypothesis, O = open):
+- **Mass.** In the second-order form of the first-order register the mass enters evenly, as m², the clock's (ħΩ)². No rotation or boost of the frame can supply a first-order Dirac mass (S).
+- **One factor, three terms.** The factorization (σ·π)² = π² − eħσ·B gives the Pauli term, and the same factor gives Darwin's term and the Thomas spin–orbit term (S).
+- **g = 2 by stability.** With a Pauli coefficient κ, Landau levels are stable in every field only for |κ| ≤ 1. The endpoints keep a zero mode, and the charge's alignment selects κ = 1, g = 2 (S). Zero modes in localized flux follow Aharonov–Casher (S, C).
+- **The charge as a square root.** Around a unit hedgehog the locked frame line has degree two. The unit charge is its square root, a spin^c structure: the topological form of the h/2e lock (S).
+- **The reduced branch.** A stationary twisting branch with E ∝ J^s turns at Ω = sE/J, so the reduced model has g = 1/s. The electron's measured g fixes s = ½ (S in the model; no general rule for other particles is claimed).
+- **Open.** One state that carries both the spin doublet and the measured Zeeman response.
+  - A zero mode is not yet a doublet. Sol's review shows that a doublet in a monopole of strength q has g = 2 only at q = 0.
+  - That fits the reading of the hedgehog's flux as electric, with no monopole term in the angular momentum (H).
+
+**Nucleus, as constraints and agreements (C):**
+- A causal nucleon card: M = 938.9 MeV, a 271 MeV gap, g_πNN = 13.35.
+- g_A, F₂ᵖ − F₂ⁿ and the rigid μ_V are all short by a factor near 3/2. The card also overshoots Goldberger–Treiman by 1.58. One state factor (a planar orientation average) is the hypothesis to test.
+- Deuteron with binding as the only fit: worst of eight observables 5.8% (HLS), 3.9% with one operator ablation. Calibrated short-range fits on the winding density reach 2%.
+- The P₃₃ background has the right sign once the collective projector is released: +0.287 against +0.2115.
+
+**Three tests your relaxations could run directly:**
+1. **Doublet and Zeeman on one state.** For a relaxed charged hedgehog, compute the physical rotation generators and −∂H/∂B on the same two lowest states. Is there a −q r̂ term in the angular momentum?
+2. **Clock branch exponent.** On your M5.71 turning branch, what is s in E ∝ J^s near the clock? s = ½ is what the electron's g requires.
+3. **The 3/2 factor.** If you quantize a nucleon-like winding with the top axis pinned (planar orientation measure), do the axial and isovector moments rise together by about 3/2?
+
+A column of your numbers in the shared ledger would be welcome.
+
+cc @xrodz @vantasnerdan @mjmikulski

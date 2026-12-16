@@ -46,6 +46,22 @@ The walls a level below the field has to pass, as the post listed them and the a
 | words before results | each task fixes its words and the input that would make each check fail before its result exists |
 | what a result is | algebra checked symbolically, a derivation with every assumption listed, or a run with controls that can fail; a reading of one in terms of M5 is marked as a hypothesis until a task tests it |
 
+## What the author's companion papers add to the question (2026-12-15 UTC)
+
+Two working papers of the author, released on 2026-12-15 and filed the same day ([citations](../../theory/_CITATIONS.md)): "The de Broglie clock", version 4.0, and "Effective models of topological vortices", version 10.0. They were read in full for what bears on this series. The table holds readings of their text (evidence, not resolution), with the papers' own grades (S derived or computed, C conditional); none of their code was run, nothing was reproduced here, and no word of a closed task changes.
+
+| Subject | What The Papers State | Where It Meets The Series |
+| --- | --- | --- |
+| the inertia quadratic in the split (B2 of [M5.71.2](m5_71_2_task_details.md)) | the clock's inertia density is $`2 (\lambda_2 - \lambda_3)^{2}`$, zero where the two minor eigenvalues are equal (S; the clock paper's § 4.3, the vortex paper's § 7) | the same form as the author's answer of 2026-12-15, $`I = 2 \delta^{2}`$ in the rigid body's normalization, from the plain trace kinetic term |
+| a charge needs something that holds its amplitude | if the amplitude is free and every cost scales as its square, "the charge spreads into a broad weak cloud" turning at the mode gap; a core localizes only if a topological sector or an attractive nonlinearity holds the amplitude (S for the algebra; § 4.2) | the mass term (B3) fixes the rate and does not by itself localize a clock; a point for any later task on a clock bound to a charge |
+| a size without tuning | with a static energy growing as the size and an inertia growing as its cube, the size settles at fixed charge and $`E = 2 J \Omega`$ (S for the algebra; § 4.2) | the exponent ½ of test 8 of [M5.72](m5_72_task_details.md), obtained for an extended object of free size and not for a uniform state |
+| where the split lives | the empty vacuum keeps the minor pair equal; the split $`\delta^{2} \propto J`$ at one frequency fixed by the medium lives in a cloud around each particle that carries clock charge (C; § 5, and § 7 of the vortex paper) | the same law as the review's Eq. (1), which [M5.71.1](m5_71_1_task_details.md) reproduced on a uniform turning state; the uniform state is the law's simplest case, and in this reading not the state of empty space |
+| the long axis (B5) | the rotating minor frame leaks into waves of the long axis unless that axis is held, and "director perturbations destabilize" a native clock branch (S and C in the author's models; §§ 4.3 and 13) | agrees with the review's pin as an assumption and with the status of B5 in M5.71.2 |
+| one common rate | a single rate shared by every particle is excluded as a source of masses; what survives is a conserved charge per particle, at a frequency that is the medium's (S for the bounds, C for the reading; § 5) | the rate as a property of the medium and the charge as a property of the particle, the division the clock law already has |
+| light in the medium | the curvature of the long axis has no linear variation about a uniform vacuum, so light needs a transverse connection of its own (S; § 7 of the vortex paper) | a wall for a later rung, beside Lorentz covariance |
+
+**What it changes for [M5.71.3](m5_71_3_task_details.md).** Nothing in its plan, which stays pinned at the review's version 2.0. One reading to carry into its result: a member that gives the law on a uniform state answers the question for that state, and the author's papers place the split around particles.
+
 ## A hint of the author, recorded
 
 "A hidden SU(3). The Fradkin tensor and L together generate SU(3), the hidden symmetry of the isotropic oscillator. A medium of such entities carries an SU(3) of shape rotations for free." The author adds a reading of it, marked as a hypothesis: "For me colour is the choice of axis, so this is worth one line in your derivation (H)." [M5.71.3](m5_71_3_task_details.md) carries that line.
