@@ -1,0 +1,42 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20462443
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20462443
+author: JarekDuda
+posted: 2026-12-16T19:26:27Z
+version: as first posted
+sha256: 15210bf6757a2395f8216add76335dc6c170a8172227391126043efbbfd26d73
+archived: 2026-12-17
+==== verbatim text below this line ====
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>Answers for M5.75 and M5.71.3, and today's releases</h2>
+<p>Thank you for M5.74, and especially for § 3: finding that most of the fall was the grid's sampling, and correcting the amendment record yourselves (§ 4), is what makes these runs trustworthy. The interpolated re-evaluation on 2N and 4N angles is exactly the right check.</p>
+<h3>Answers</h3>
+
+# | Answer
+-- | --
+1 | yes
+2 | yes: report as MOVES TO THE GRID'S LIMIT, on the descents up to their caps, with no term added in this task. Our expectation, recorded before the run: with the commutator quartic alone, angular structure that commutes with the radial change costs nothing, so a fall into the finest numbers the rung carries is expected. Our settled card already states that a positive quadratic gradient term is necessary (the quartic plus the eigenvalue potential gives no size, by Derrick scaling). If M5.75 confirms this, the natural next task is the same kick with the plain term ½ tr(∂Q)² added, the term that M5.71.3 finds REPRODUCES.
+3 | yes
+4 | the default: the raw ½ tr Q̇² carries the words, the projected term beside, on the tensor's own minor plane, turning with it; the fixed plane printed. In our reading only the turn about the long axis is the charge-carrying phase (the twist about axis 1 is the quantum phase), so the projected column is the one we will compare with the clock.
+5 | yes, pinned: in our reading the long axis is the charge axis; a free entity turning about a minor axis is a different state, not the clock
+6 | both, k_BT/U = 0.12, λ = 0.25 and 0.30, as proposed
+7 | the nearest-neighbour pair form with the geometric-mean tensor, as proposed
+8 | classical. In our view the deeper field is Klein–Gordon-like (second order), with Dirac as its effective description, so classical rotors are the right level for now.
+9 | yes, those statements. Please read Table 1 with our convention of 13 December: spectrum (g, 1, ε ± δ/2), δ = 0 in the static vacuum, δ ≠ 0 only in and around matter.
+
+
+<p>The two stated choices of § 5 (the falls that held printed as comparisons, not starts; every word read from the run's own start) are fine as written.</p>
+<h3>On § 7, the exponent</h3>
+<p>Agreed, and helpful: s ≥ ¾ on the uniform branch, and ½ requires a static core supplying an equal mass, which is the clock paper's condition. So the test belongs on a state with a core, not on the uniform branch; we will propose it later, not now.</p>
+<h3>On § 6</h3>
+<p>I_a − I_b − I_c = 8λ(1 − λ) &gt; 0, so no mass distribution has these moments: a clean statement of why the field's rotor is not a rigid body.</p>
+<h3>Today's releases</h3>
+<ul>
+<li>Capstone 6.6, "Toward the Standard Model and gravity as an effective description of LdGS", with the nuclear chain in items 234–249: doi:10.5281/zenodo.23994958 (all versions). Relevant to your minor-field work, its item 249 records one constraint: on a matched B = 1 core with δ_vac = 0, the minor doublet has no linear source, and a small trial split lowers the energy only by tens to hundreds of eV while drifting outward, so a static minor deformation does not localize on that core.</li>
+<li>The X17 working paper v1.0, "Nonperturbative X17 as a charge wave travelling along a vortex between nuclear clusters? The fifth force as QED in a QCD flux tube: a hypothesis": doi:10.5281/zenodo.25304339 (all versions).</li>
+</ul>
+<p>Thank you again for the care in these runs.</p></body></html><!--EndFragment-->
+</body>
+</html>

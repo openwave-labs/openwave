@@ -2,7 +2,7 @@
 
 > Opened 2026-12-13 as the third task of the series [M5.71](m5_71_task_details.md) (the medium under the field), on the author's answer of that day: "My own priority is a pure liquid-crystal-like medium with nothing imported, so your entity direction is welcome as the first derivation, judged by your test of value. The gauged sector stays the comparison." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). It follows [M5.71.1](m5_71_1_task_details.md) and [M5.71.2](m5_71_2_task_details.md).
 
-**Status: planned and staged on 2026-12-15 (UTC), audited once and revised; not run.** The members, the clock branch, the average, the claims with their routes, the words with their rules, the checks with their failing inputs and the count of free numbers in the TASK PLANNING below were fixed before any derivation of the averaged energy of coupled entities and before any condition was scored on a member. Nothing runs before the plan's post on the thread with the author's answer, and the user's go. A derivation: symbolic algebra and short scripts, no long run.
+**Status: planned and staged on 2026-12-15 (UTC), audited once and revised; not run.** The members, the clock branch, the average, the claims with their routes, the words with their rules, the checks with their failing inputs and the count of free numbers in the TASK PLANNING below were fixed before any derivation of the averaged energy of coupled entities and before any condition was scored on a member. The plan was posted and answered on 2026-12-16 (UTC), every default standing; nothing runs before the user's go. A derivation: symbolic algebra and short scripts, no long run.
 
 ## The task
 
@@ -15,6 +15,25 @@ After the results of [M5.71.2](m5_71_2_task_details.md) the author read the two 
 The suggestion: this task "could take as one member" the uniform tensor with that kinetic term and the potential, "the continuum limit of coupled entities", to check whether the list of M5.71.2 closes, B1 to B4 met and B5 as the stated pin. "This is only a suggestion. Your plan decides."
 
 The plan settles whether that member enters, what it would add to [M5.71.1](m5_71_1_task_details.md), which reproduced the review's law of the turning vacuum on the chart of the uniform tensor, and how it bears on the count of free numbers (point 4 below).
+
+## The author's answers of 2026-12-16 (UTC)
+
+The plan went out on 2026-12-16 ([discussioncomment-20461095](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20461095)) and the author answered the six questions of § 12 the same day ([discussioncomment-20462443](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20462443); [thread record](m5_32_convo.md); evidence, not resolution). Every default stands: no member, reading, rule, check or word of the plan changes.
+
+| § 12 | The Answer | What It Changes |
+| --- | --- | --- |
+| 1 | the default, with a reading: "only the turn about the long axis is the charge-carrying phase", so the projected column "is the one we will compare with the clock" | nothing in the words; the findings print the projected statuses where they can be compared, and name this reading |
+| 2 | pinned: "the long axis is the charge axis"; a free entity turning about a minor axis "is a different state, not the clock" | nothing: the pinned variants carry the words, the free ones are printed with their own |
+| 3 | both values of $`k_B T / U`$, with $`\lambda`$ = 0.25 and 0.30 | nothing |
+| 4 | the nearest-neighbor pair form with the geometric-mean tensor | nothing |
+| 5 | classical; in the author's view the deeper field is of second order, the Dirac equation its effective description | nothing |
+| 6 | those statements, Table 1 read with the convention of 2026-12-13: the spectrum $`(g, 1, \varepsilon \pm \delta / 2)`$, $`\delta = 0`$ in the static vacuum | a note beside the statements of § 8 (below) |
+
+**The convention, and the action of record.** The capstone 6.6 states the older spectrum $`(g, 1, \delta, 0)`$ as the limit $`\varepsilon = \delta / 2`$ of this convention. The potential of record (R-pot of § 1) has its minimum at that older spectrum with a nonzero $`\delta`$, a static minor split, where the author's convention has none. The comparison object stays the action of record, as § 1 fixes it; the difference is the author's change of the vacuum, not a result of this task, and the findings say so where the static split is compared.
+
+**What is expected is not yet found.** The answer on [M5.75](m5_75_task_details.md) names ½ tr(∂Q)² as "the term that M5.71.3 finds REPRODUCES". That word is the expected one of § 14 for the gradient term, on coherent textures for E-mech and in the mean field for E-mf; it is printed beside the terms of the action of record, not one of them, and this task has not run.
+
+**Gate.** The plan's post and the author's answer are done; what is left is the user's go.
 
 ## TASK PLANNING (2026-12-15; staged: the words are fixed before any derivation)
 
@@ -346,7 +365,7 @@ Seeds: 71311 for every numerical side at random points, 71312 and 71313 as state
 
 ### 12. Questions to the author
 
-None has been put to the author; they go out with the plan's post, and the task runs on the defaults for any left open.
+Put to the author on 2026-12-16 and answered the same day: every default stands ([the answers](#the-authors-answers-of-2026-12-16-utc)).
 
 | # | Question | Default |
 | --- | --- | --- |

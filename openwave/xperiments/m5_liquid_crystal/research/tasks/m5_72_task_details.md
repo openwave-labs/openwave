@@ -49,6 +49,8 @@ So s = 1 near the static vacuum, falls along the branch, and stays above ¾ up t
 
 Script: [`m5_72_clock_exponent.py`](../scripts/m5_72_clock_exponent.py) (the identity above and a central difference of the logarithms, agreeing within $`2 \times 10^{-11}`$ at every charge); its output: [`m5_72_clock_exponent.json`](../data/m5_72_clock_exponent.json). Not computed: the review's twisting model, a state with a core, any number in M5's units.
 
+The author agreed on 2026-12-16 ([discussioncomment-20462443](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20462443)): "the test belongs on a state with a core, not on the uniform branch; we will propose it later, not now." Test 8 waits for that proposal.
+
 ## What a plan has to settle first
 
 1. **The action of each test.** The notices follow capstone 6.2 and 6.3, whose working action is not the action of the runs on OpenWave; each test names the action it runs on, and what a result on it does and does not say about the author's.
