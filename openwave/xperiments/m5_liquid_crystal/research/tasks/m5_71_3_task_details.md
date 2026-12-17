@@ -2,7 +2,7 @@
 
 > Opened 2026-12-13 as the third task of the series [M5.71](m5_71_task_details.md) (the medium under the field), on the author's answer of that day: "My own priority is a pure liquid-crystal-like medium with nothing imported, so your entity direction is welcome as the first derivation, judged by your test of value. The gauged sector stays the comparison." Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). It follows [M5.71.1](m5_71_1_task_details.md) and [M5.71.2](m5_71_2_task_details.md).
 
-**Status: planned and staged on 2026-12-15 (UTC), audited once and revised; not run.** The members, the clock branch, the average, the claims with their routes, the words with their rules, the checks with their failing inputs and the count of free numbers in the TASK PLANNING below were fixed before any derivation of the averaged energy of coupled entities and before any condition was scored on a member. The plan was posted and answered on 2026-12-16 (UTC), every default standing; nothing runs before the user's go. A derivation: symbolic algebra and short scripts, no long run.
+**Status: planned and staged on 2026-12-15 (UTC), audited once and revised; the user's go given on 2026-12-17, amended once before the freeze of the scripts (§ 16) and once after the words of the second read (§ 17); run on 2026-12-17 in three reads, the third the record: [findings](m5_71_3_findings.md), [summary](../data/m5_71_3_summary.json).** The members, the clock branch, the average, the claims with their routes, the words with their rules, the checks with their failing inputs and the count of free numbers in the TASK PLANNING below were fixed before any derivation of the averaged energy of coupled entities and before any condition was scored on a member. The plan was posted and answered on 2026-12-16 (UTC), every default standing, and nothing ran before the user's go. A derivation: symbolic algebra and short scripts, no long run.
 
 ## The task
 
@@ -33,7 +33,7 @@ The plan went out on 2026-12-16 ([discussioncomment-20461095](https://github.com
 
 **What is expected is not yet found.** The answer on [M5.75](m5_75_task_details.md) names ½ tr(∂Q)² as "the term that M5.71.3 finds REPRODUCES". That word is the expected one of § 14 for the gradient term, on coherent textures for E-mech and in the mean field for E-mf; it is printed beside the terms of the action of record, not one of them, and this task has not run.
 
-**Gate.** The plan's post and the author's answer are done; what is left is the user's go.
+**Gate.** The plan's post and the author's answer are done; the user's go was given on 2026-12-17.
 
 ## TASK PLANNING (2026-12-15; staged: the words are fixed before any derivation)
 
@@ -464,6 +464,38 @@ Run on symbols, single entities, the chart's potential, a toy outside the class 
 | any number in M5's units | the scale of the map is open (M5.71.1 § 7) |
 | the orbit classes of M5.71.2's Part A | the author's answer of 2026-12-14 set them aside for the review's phase |
 
+### 16. Amendment 1 (2026-12-17, with the user's go, before the freeze of the scripts)
+
+Three sentences of the plan could not be carried out as written. They were found while the scripts were written and were confirmed by an audit of the code in a fresh context. No bar, member, kinetic term, known answer or word rule changes, and nothing the author answered is touched.
+
+**What had run by then.** No check at its own input, and no member's condition, term or count at the plan's constants. The scripts had been run on constants of their own, from end to end and with words, which is how the first gap was seen; the identities on general symbols, which carry no constants, had been run in the same tests. The hashes of C-15 had been read, and the structural reader had been run once on (G4) at order $`a^{2}`$, where C-7 reads order $`a^{4}`$.
+
+| # | The Plan's Words | What Could Not Be Done | The Amended Reading |
+| --- | --- | --- | --- |
+| 1 | § 4, B5: "every tilt has a nonnegative curvature at fixed charge" | U-chart, the chart (E1), has no tilt coordinate, so the clause had nothing to read there and the word could not be given | for U-chart the tilt clause is read from the Hessian of U-five at the same clock point, under the same kinetic term; the clause on the global least-energy state is read on the chart, as written |
+| 2 | § 14, route (Hc) | no step gave the tilt curvature that B5 asks for on E-mf with free axes, and none listed the family of held minor orders on which § 4 reads B2 | two steps added to (Hc): the curvature of the fixed-charge potential along a tilt of the director, to leading order in $`J`$, from the static weight (computed state), checked against potential differences from the fixed-charge solver at charges above its resolution; and the held minor orders of B2 (computed states) |
+| 3 | § 4, the curvature bound: "with the remainder bounded by the finite-rate reading at the smallest rate above the resolution bound" | one reading at the smallest rate bounds nothing at larger rates | the sentence holds below that smallest rate; from it up to the rate of $`J = 10^{-3}`$ the minor curvature is read directly, on a ladder of at least 12 rates |
+
+**What it can change.** Without points 1 and 2, B5 under the projected term would read NOT SHOWN on U-chart and on E-mf with free axes, for want of a step; with them it is read by the rule of § 4, whichever word that gives. Point 3 carries B1 and the law word of E-mf with free axes. The expected words of § 14 stand as written.
+
+### 17. Amendment 2 (2026-12-17, with the user's go, after the words of the second read)
+
+⚠️ This amendment was made after the words and the numbers of the second read had been read. It follows the rule of § 11: "a try or a change after a word has been read needs the user's go and is recorded as a dated amendment, with both reads kept."
+
+**The reads before it.** Read 1 ended in a code fault before any word: the solver of the mean field asked for a step of $`10^{-15}`$ relative, below the round-off of a sum over 80³ nodes. By § 11's rule a guard was written and the whole run was repeated, with no word read. Read 2 ended with its words. Every word of member U and of E-mech read as § 14 expected, and so did every word of § 5. E-mf with free axes read no word on B1 to B5 and on the law, under both kinetic terms and at both values of $`\lambda`$, its count read NOT DECIDED, and B3 on E-mf with pinned axes read no word.
+
+**Why they were withheld.** The second half of C-8: "every scored number changes from 56³ to 80³ by at most a tenth of its printed digit". The plan does not say how many digits are printed; the scripts had taken eight significant ones before the first read. Of 124 numbers, 122 met that bar and two missed it, with relative changes of $`4.4 \times 10^{-9}`$ (the difference of the two branches at $`J = 10^{-4}`$, $`\lambda = 0.25`$, projected term) and $`3.4 \times 10^{-9}`$ (the leading coefficient of the tilt curvature at $`\lambda = 0.30`$, raw term). The first was the difference of two potentials far larger than itself, the second a finite difference with the step $`10^{-3}`$: round-off in both. Computed outside the record without either operation, they changed between the grids by less than $`10^{-13}`$ relative.
+
+| What Changes | What Does Not |
+| --- | --- |
+| the tilt coefficient: the inertia about a tilted axis is a quadratic form in the axis, so its second derivative in the angle is twice the difference of its averages about the two axes, with no finite difference | the bar of C-8 and the eight digits, every other bar, word rule, member, reading, seed and size |
+| the charge part of the two branches: the change of the potential from the static state written in the changes of the field and of the rate, with no subtraction of large numbers | the definition of both quantities |
+| the comparison of the reads in the driver, which had run before the last read was saved | every other evaluation |
+
+The whole run repeats from the start as read 3, and the three reads are kept. Read 3 is the record whatever it reads. The numbers behind the withheld words of read 2 pointed to the expected words of § 14, so the change was not made blind, and the findings say so beside every word that depends on it.
+
+**Correction to this section (2026-12-17, after read 3, from the audit of the record).** Read 2 missed the bar of C-8 on three numbers of 124, not two. The guard written after read 1 had also raised the bar of every number at $`\lambda = 0.30`$ to the step it had accepted, $`1.6 \times 10^{-15}`$, which hid the third: the difference of the two branches at $`J = 10^{-4}`$, $`\lambda = 0.30`$, projected term, which changed by $`3.3 \times 10^{-16}`$ against a bar of $`10^{-16}`$. It came from the same subtraction as the first. That raised bar was a defect of the guard, since § 11 allows no change of a bar. Read 3 meets the bar as § 10 words it on all 124 numbers, the worst at 0.25 of it, so no word of the record rests on the raised one.
+
 ## What a plan has to settle
 
 1. **The coupling.** Which coupling of neighbors counts as the simplest, written explicitly, with the reason; what a second choice would change is stated, so that a result does not rest on an unnamed choice. (Settled in § 2: the nearest-neighbor pair form (G4), this plan's construction whose mean field is the review's attraction, with five second choices and what each would change.)
@@ -479,3 +511,36 @@ Run on symbols, single entities, the chart's potential, a toy outside the class 
 ## What the result could show, under the series' test of value
 
 Whether a level of entities fixes numbers that the field level takes as inputs, or predicts a difference from it. If the derivation only rebuilds the field with more freedom, the record says so and the series stops, as the post stated before any work. The walls named in the series head (Lorentz covariance first) are not part of this task.
+
+## TASK REVIEW (2026-12-17; approved the same day)
+
+**Task Duration:** 05:30 (from the go to the review; one go, three reads)
+**Usage Cap Triggered:** NO
+
+**Results.** The third read is the record ([findings](m5_71_3_findings.md)). Every check was met but C-16, each with its failing input failing. Every word given came out as § 14 expected before the run.
+
+| Read | Status |
+| --- | --- |
+| Member U, the uniform tensor: B1 to B4 MET and THE LAW on its pinned sector, under both kinetic terms; with the long axis free, B5 LACKS under the raw term and MET under the projected one | ✅ certified by checked steps and computed states |
+| Member E, rigid entities with the nearest-neighbor pair coupling: the law is not given. As mechanics the split is FIXED AT EVERY CHARGE, in the mean field at $`k_B T / U = 0.12`$ it is ZERO AT EVERY CHARGE; with free long axes B5 reads as on member U | ✅ the same |
+| The terms of the M5 action: the gradient term REPRODUCES with the coefficient $`K a^{2}`$, the raw kinetic term REPRODUCES on E-mech under the identification of the coherent texture with the field; R-curv, R-kin and R-pot DIFFERS | ✅ the same |
+| The test of value: nothing REMOVED on any member; 12 of 16 outcomes DOES NOT GIVE THE LAW, 4 NOT DECIDED | ✅ the same |
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| C-16 was not met and cannot be met as worded: over one slow time the averaged equations amplify a small change along the relative phases. It guards one printed item (Dd), on which no word rests | wrong diagnostic for the regime |
+| The words of E-mf with free axes rest on amendment 2, made after the words of read 2 were read | artifact read as result (round-off in three of 124 numbers) |
+| V of (E1) on E-mf is printed with no word, since its step was added after the routes were written; four outcomes read NOT DECIDED for that reason | - |
+| Before the freeze, a start that had stopped above the clock's energy was read as the global least state; the writing of the scripts and their audit had both missed it, and a reading of the test output found it | unvalidated instrument |
+
+**Deviations from plan.** The two amendments (§§ 16 and 17) and the [findings](m5_71_3_findings.md) § 12, each with its direction.
+
+**Action needed.** The results go to the author in one post with those of [M5.71.4](m5_71_4_task_details.md), which takes up what this task found missing: an entity whose split can grow. The post names the change of the run order ([M5.75](m5_75_task_details.md) after the series) and the scaling point on the page of M5.75.
+
+**Scope**: rigid entities with this one nearest-neighbor coupling, and the uniform tensor, at leading orders and under the two kinetic terms named; it does not license a statement on other entities or couplings, on the author's medium, or any number in M5's units.
+
+**Findings.** Rigid entities coupled to their neighbors reproduce how the field varies in space and not its clock: the split is part of the entity's shape, so it cannot grow with the charge. Under the projected kinetic term the long axis holds itself; under the raw term it needs a pin.
+
+**Research docs created / updated.** [`m5_71_3_findings.md`](m5_71_3_findings.md); [`m5_71_3_summary.json`](../data/m5_71_3_summary.json); the scripts [`m5_71_3_uniform.py`](../scripts/m5_71_3_uniform.py), [`m5_71_3_entities.py`](../scripts/m5_71_3_entities.py), [`m5_71_3_meanfield.py`](../scripts/m5_71_3_meanfield.py), [`m5_71_3_readers.py`](../scripts/m5_71_3_readers.py), [`m5_71_3_controls.py`](../scripts/m5_71_3_controls.py), [`m5_71_3_run.py`](../scripts/m5_71_3_run.py), [`m5_71_3_report.py`](../scripts/m5_71_3_report.py); the plots [`m5_71_3_conditions.png`](../plots/m5_71_3_conditions.png), [`m5_71_3_meanfield.png`](../plots/m5_71_3_meanfield.png).
