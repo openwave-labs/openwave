@@ -232,7 +232,7 @@ The whole run repeats from the start as read 2, and both reads are kept. Read 2 
 | A free body and a body locked to its neighbors only: no split at any charge, under the reading that the circulation adjusts | ✅ the same; under the other reading the free body has the locked member's energy |
 | The long axis: held by the full lock at stiffnesses 1 and 100 times the springs', not at 0.01; the threshold in closed form within 0.04 % of the computed one with the stretch held | ✅ the same |
 | The count: nothing REMOVED; REBUILDS WITH MORE FREEDOM on the members that give the law | ✅ as expected before the run |
-| The waves: along the axis of the turn no wave of the medium takes the clock's frequency at any of 192 points; across it one does at 81, opened by the direct coupling of neighboring shapes | ✅ measured; not known before the run |
+| The waves: along the axis of the turn no wave that the turning split can feed has the clock's frequency at any of 192 points; off that axis one does at 81, opened by the direct coupling of neighboring shapes | ✅ measured; not known before the run |
 
 **Issues / blockers.**
 
