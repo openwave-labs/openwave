@@ -2,7 +2,7 @@
 
 > Opened 2026-12-17 as the fourth task of the series [M5.71](m5_71_task_details.md) (the medium under the field), on the user's decision at the review of [M5.71.3](m5_71_3_task_details.md). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). It follows from what M5.71.3 found: a rigid entity cannot give the field's clock law, because its split is part of its shape and cannot grow with the charge.
 
-**Status: planned on 2026-12-17, audited, rewritten, rechecked and revised (§ 9); not run.** A derivation at the desk: symbolic algebra and short scripts, minutes of compute. The results go to the author in one post with those of M5.71.3; on the user's decision this plan is not posted before the run.
+**Status: planned on 2026-12-17, audited, rewritten, rechecked and revised (§ 9); the user's go given the same day; amended once before the freeze of the script (§ 10) and once after the words of the first read (§ 11).; run on 2026-12-17 in two reads, the second the record: [findings](m5_71_4_findings.md), [summary](../data/m5_71_4_summary.json).** A derivation at the desk: symbolic algebra and short scripts, minutes of compute. The results go to the author in one post with those of M5.71.3; on the user's decision this plan is not posted before the run.
 
 ## The question
 
@@ -187,3 +187,68 @@ Asked in the post with the results: (1) whether a mechanism that fixes no number
 ### 9. Audit
 
 The first version was audited by a second reader before any run: 2 blockers, 4 major and 4 minor findings, each folded. The blockers: the field was read from the stretch in the body's own frame, which no turn in space moves, now (N4); and the full lock was expected to hold the long axis at every stiffness, where it holds it above a threshold only, now part 5. The major ones of the first reading: the three-dimensional energies were not written (§ 1); the lock was not tied to the review's, and a lock between neighbors was not told apart from it (§ 1, part 2); a failing input that passed (K-3); B2 undecided on a body with an inner angle (§ 2). Part 6 was added in the rewriting, from the author's condition that a clock must not leak. The recheck of the rewritten plan found 5 major and 3 minor points, each folded: part 6 had asked only whether a wave exists near the clock's frequency and had cut a continuum at the lattice's edge, now its three steps on the lattice's own waves; the charge held on the neighbor-locked member was not fixed; the threshold of part 5 was confirmed against the wrong computed number; and the second value of K-6 could not fail. The last revision was not read again before the scripts were written.
+
+### 10. Amendment 1 (2026-12-17, with the user's go, before the freeze of the script)
+
+The script was written and tested on constants of its own, from end to end and with words. Nothing had been read at the plan's constants. Three checks carry no constants (K-1, K-4 and K-5: identities on general symbols, synthetic records and toys), so those tests had run them as they are, and the steps of each part that carry no constants as well. An audit of the script, which also read this plan's last revision, found parts 1 to 5 and 7 to hold and part 6 to need the corrections below. They are made here before any result of the run exists.
+
+| # | The Plan's Words | What Was Wrong | The Amended Reading |
+| --- | --- | --- | --- |
+| 1 | part 3, "its gap $`\sqrt{2 \kappa / m}`$"; part 6, "$`\mu_c = \kappa / a^{3}`$" | the lock of § 1 is $`\kappa \chi^{2}`$ at small angle and (N1) gives $`m \dot\chi^{2}`$ | the gap is $`\sqrt{\kappa / m}`$, and $`\mu_c = \kappa / 2 a^{3}`$ |
+| 2 | 6b, a word "per law and direction", expected HOLDS TOGETHER across $`e_L`$ | across $`e_L`$ the turning split is a mix of three waves, with weights 3/8, 1/2 and 1/8, two of which are not clocks; the sign of part 4 does not apply to them | the word is read along $`e_L`$ only, where the split is one wave with the bend $`A / m \omega_0`$: FLAT at $`A = 0`$, else by the sign of the quartic. Across $`e_L`$ the three bends are printed, with no word |
+| 3 | 6b, "its sign together with the sign of part 4" | part 4's quartic is the free body's; a body held in a medium has another, since the medium also resists its change of size | the sign is named as the body's own nonlinearity; the quartic of a round body held in the medium at the stiffness ratio $`\mu_e / \mu_m`$ is printed beside for both laws, with the ratio at which its sign turns |
+| 4 | 6c, "the lattice's own" wave number, scanned along a wave number $`k`$ | read on the axes only; along a diagonal of a cubic lattice the wave vector grows longer | $`q_j = (2 / a) \sin(k_j a / 2)`$ in every direction; five directions (along $`e_L`$, across it on an axis, the two kinds of face diagonal, the body diagonal) and a grid of the whole zone. NO CHANNEL needs no crossing in any of them |
+| 5 | 6c, "which waves the turning split can feed at all is read from their symmetry" | the symmetry about $`k`$ alone keeps a wave the split cannot feed, the body's turn about $`k`$ | a wave counts only where it overlaps the turning split, the overlap printed; the others are listed beside |
+| 6 | part 6, "the same for the second harmonic $`2 \omega_0`$"; K-6, "$`2 \kappa - m (\ell^{2} + 1) \Omega_c^{2}`$ ... 0.200 in place of 0.072" | a split that turns in a circle drives nothing at $`2 \omega_0`$ at second order; the number 0.072 came from another construction of the body | the selection rule is given as a step in place of the scan; K-6's second value is computed from the body of § 1, and the bar of its first value is 2 % |
+
+**What it can change.** Parts 1 to 5 and 7: nothing. Part 6: 6b is read along $`e_L`$ only and may read FLAT, HOLDS TOGETHER or SPREADS; 6c may find a channel on a diagonal where the axes have none.
+
+### 11. Amendment 2 (2026-12-17, with the user's go, after the words of the first read)
+
+⚠️ Made after the words and the numbers of the first read had been read, under the rule of M5.71.3 § 11 that this plan takes over: a change after a word has been read needs the user's go and a dated amendment, with both reads kept.
+
+**The first read.** It ended with its words. Seven checks were met. K-2 was not: its known answer held (the free body kept $`L`$, $`C`$ and the energy within $`4 \times 10^{-12}`$), but its failing input, the same body with the displacement lock on, was to show $`C`$ drifting while $`J`$ holds, and $`J`$ drifted by $`4.8 \times 10^{-3}`$. K-2 guards parts 2 and 3, so 63 words of the free, locked and irrotational members read no word, and 8 outcomes of the count read NOT DECIDED. Every other word read as expected.
+
+**Why.** The failing input's starting state, a choice of the script, throws the body so hard that it turns inside out: $`\det F`$ falls below zero, outside the domain of § 1. There the average of the springs over a finite set of directions no longer keeps the symmetry that conserves $`J`$. From a start one fifth as strong, read outside the record, the body stays inside its domain, $`J`$ holds within $`10^{-14}`$ and $`C`$ drifts, as the check intends.
+
+| What Changes | What Does Not |
+| --- | --- |
+| the starting state of K-2's failing input: one that stays inside $`\det F \gt 0`$ over the 50 turns, with that condition tested and the check not met if it is left | K-2's known answer, its bars, every other check, part, word rule, reading and constant |
+
+The whole run repeats from the start as read 2, and both reads are kept. Read 2 is the record whatever it reads. The numbers behind the withheld words of read 1 pointed to the expected words, so the change was not made blind, and the findings say so beside the words that depend on it.
+
+**Correction to this section (2026-12-17, after read 2, from the writing of the findings).** Read 1 gave NOT DECIDED to 12 outcomes of the count, not 8: the 8 of the locked and irrotational members, and the 4 of the free and neighbor-locked ones. And no result file of the two reads is equal byte for byte, since each stores the number of its read; leaving that number out, 7 of the values that both reads hold differ, all in the record of K-2.
+
+## TASK REVIEW (2026-12-17; approved the same day)
+
+**Task Duration:** 03:20 (from the go to the review; one go, two reads)
+**Usage Cap Triggered:** NO
+
+**Results.** The second read is the record ([findings](m5_71_4_findings.md)). All eight checks were met, each with its failing input failing. Of 1451 words, 103 had an expected word and each read as expected.
+
+| Read | Status |
+| --- | --- |
+| A body locked to the medium's displacement, and an irrotational body: THE LAW, B1 to B4 MET on the first, the kinetic term of the field derived and not assumed | ✅ certified by checked steps and computed states; rests on amendment 2 |
+| A free body and a body locked to its neighbors only: no split at any charge, under the reading that the circulation adjusts | ✅ the same; under the other reading the free body has the locked member's energy |
+| The long axis: held by the full lock at stiffnesses 1 and 100 times the springs', not at 0.01; the threshold in closed form within 0.04 % of the computed one with the stretch held | ✅ the same |
+| The count: nothing REMOVED; REBUILDS WITH MORE FREEDOM on the members that give the law | ✅ as expected before the run |
+| The waves: along the axis of the turn no wave of the medium takes the clock's frequency at any of 192 points; across it one does at 81, opened by the direct coupling of neighboring shapes | ✅ measured; not known before the run |
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The words of parts 2, 3 and 3a rest on amendment 2, made after the words of the first read | unvalidated instrument (a check's failing input left the body's domain) |
+| The plan's first version of part 6 asked a question that did not decide leakage, and was corrected before the freeze (amendment 1) | wrong diagnostic for the regime |
+| A printed count of the incompressible case is 72 in the record and 74 on a recount, by round-off at the end of the scan | resolution mistaken for accuracy |
+
+**Deviations from plan.** The two amendments (§§ 10 and 11) and the [findings](m5_71_4_findings.md) § 9, each with its direction. The last revision of the findings was not read again by the second reader.
+
+**Action needed.** The results go to the author in one post with those of [M5.71.3](m5_71_3_task_details.md). By the series' rule, stated before any work, a level that rebuilds the field with more freedom stops the series; the post says so and asks whether the mechanism is worth a further step, and which candidate comes next.
+
+**Scope**: one stretchable body under the locks named, and the small waves of one model medium on a cubic lattice; it does not license a statement on a clock's stability, on the author's medium, on elastic media or superfluids in general, or any number in M5's units.
+
+**Findings.** An elastic medium of bodies that can stretch carries the field's clock law when each body's turn is held by the medium, and the field's kinetic term then follows from the body's inertia. It removes no input of the field. Whether one medium can carry light, the field's gradient term and a clock that keeps its charge is open: the coupling that lets a clock hold together is the one that opens waves at its frequency.
+
+**Research docs created / updated.** [`m5_71_4_findings.md`](m5_71_4_findings.md); [`m5_71_4_summary.json`](../data/m5_71_4_summary.json); the scripts [`m5_71_4_stretch.py`](../scripts/m5_71_4_stretch.py), [`m5_71_4_report.py`](../scripts/m5_71_4_report.py); the plot [`m5_71_4_clock_and_waves.png`](../plots/m5_71_4_clock_and_waves.png).
+
