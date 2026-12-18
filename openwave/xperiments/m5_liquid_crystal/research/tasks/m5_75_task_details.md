@@ -2,7 +2,7 @@
 
 > Opened 2026-12-16 at the review of [M5.74](m5_74_task_details.md), whose descents reached no endpoint and whose fall in energy was, at 13 of its 17 stops, a property of the grid's angular sampling ([findings](m5_74_findings.md) § 8b). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; not run.** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. The plan was posted and answered on 2026-12-16 (UTC), every default standing, and the author's answers of 2026-12-18 (UTC) change nothing in it; nothing runs before the user's go.
+**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; run under the user's go of 2026-12-18 (UTC).** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. The plan was posted and answered on 2026-12-16 (UTC), every default standing, and the author's answers of 2026-12-18 (UTC) change nothing in it; nothing ran before the user's go.
 
 ## The task
 
