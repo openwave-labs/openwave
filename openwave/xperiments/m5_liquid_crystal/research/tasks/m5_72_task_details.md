@@ -2,7 +2,7 @@
 
 > Opened 2026-12-13 as one stub for six tests that the author offered in two notices on discussion #186 ([discussioncomment-20347924](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20347924), 2026-12-12 19:11 UTC, with capstone 6.2; [discussioncomment-20369468](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20369468), 2026-12-13 17:32 UTC, with the review and capstone 6.3). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub, behind the series [M5.71](m5_71_task_details.md).** The author's answer of 2026-12-13 put these tests after the question of the medium: "the six tests of my notices can come after." No plan was written when this document was opened, none of the six was sized, and nothing here is promised. When the task is taken up, each test is planned and sized against one go on its own, and a test that does not fit is filed among the rows open to contributors.
+**Status: a stub; behind the series [M5.71](m5_71_task_details.md) from 2026-12-13 until that series closed on 2026-12-18 ([released](#released-on-2026-12-18)).** The author's answer of 2026-12-13 put these tests after the question of the medium: "the six tests of my notices can come after." No plan was written when this document was opened, none of the six was sized, and nothing here is promised. When the task is taken up, each test is planned and sized against one go on its own, and a test that does not fit is filed among the rows open to contributors.
 
 ## The six tests, in the author's words
 
@@ -56,3 +56,7 @@ The author agreed on 2026-12-16 ([discussioncomment-20462443](https://github.com
 1. **The action of each test.** The notices follow capstone 6.2 and 6.3, whose working action is not the action of the runs on OpenWave; each test names the action it runs on, and what a result on it does and does not say about the author's.
 2. **Overlap with the record.** Tests 2 and 5 touch the gap-closing barrier of [M5.64](m5_64_task_details.md) and the protected barrier of [M5.66](m5_66_task_details.md); test 4 touches the crossing of [M5.65](m5_65_task_details.md). The plan states what the record already holds for each.
 3. **The size.** Each test in the machine-free units of its instrument, against one go.
+
+## Released on 2026-12-18
+
+The series [M5.71](m5_71_task_details.md) closed on the author's answer of 2026-12-18 ([discussioncomment-20504117](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20504117); [thread record](m5_32_convo.md)), so the question of the medium no longer stood before these tests, and the roadmap row moved from BACKLOG to NEXT on the user's decision; the reply does not name the tests. None of the nine was planned or sized when this section was written, and test 8 waited for the author to propose it on a state with a core. Which tests come first, and where they stand against [M5.66](m5_66_task_details.md) and [M5.65](m5_65_task_details.md), was put on the list of questions for the next post from OpenWave.
