@@ -2,7 +2,7 @@
 
 > Opened 2026-12-16 at the review of [M5.74](m5_74_task_details.md), whose descents reached no endpoint and whose fall in energy was, at 13 of its 17 stops, a property of the grid's angular sampling ([findings](m5_74_findings.md) § 8b). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; not run.** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. Nothing runs before the plan's post on the thread with the author's answer, and the user's go.
+**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; not run.** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. The plan was posted and answered on 2026-12-16 (UTC), every default standing; nothing runs before the user's go.
 
 ## The task
 
@@ -18,6 +18,26 @@ Repeat the kicked relaxation of M5.74 on the stored ½ line of M5.70 with the en
 | the damped steps: the Levenberg parameter of the last kept steps between 0.01 and 1; at the stops 453 to 2106 values below $`-10^{-5}`$ (the line: 88 on 24 angles); every stop with the perturbation but one held 0.29 to 0.99 of its change at the two top periodic numbers (the other, 0.63 at the two top antiperiodic numbers) | § 4 |
 | path II: L-BFGS-B lowered the energy on 24 angles by about $`1.3 \times 10^{-3}`$ of the line's in 65 and 64 evaluations (23 and 25 iterations), then stopped on scipy's test that an iteration lowered the objective, the summed energy over its start, by nothing; 30 damped steps followed | § 4 |
 | the carries and the pre-test met on every resolution; every control met | §§ 6, 7 |
+
+## The author's answers of 2026-12-16 (UTC)
+
+The plan went out on 2026-12-16 ([discussioncomment-20461095](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20461095)) and the author answered the same day, before any run ([discussioncomment-20462443](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20462443); [thread record](m5_32_convo.md); evidence, not resolution). The defaults of § 11 stand: questions 1, 2 and 4 as asked; the choices of questions 3 and 5, stated in the post, "are fine as written". No word, bar, start, route or control changes.
+
+**A third dated statement, recorded before the run.** "with the commutator quartic alone, angular structure that commutes with the radial change costs nothing, so a fall into the finest numbers the rung carries is expected." It is set beside the two statements of § 7, per record kick, and carries no word of its own:
+
+| The Outcome Of § 5 | Against The Expectation Of 2026-12-16 |
+| --- | --- |
+| MOVES TO THE GRID'S LIMIT | agrees, on the descents up to their caps |
+| A MINIMUM ON THE LADDER | differs |
+| NOT DECIDED | no statement |
+
+**The functional here is not the commutator quartic alone.** Key H-2 carries the pin and the eigenvalue-gradient term of reading A2, which is quadratic in the gradients of the eigenvalues. What costs nothing is angular structure that commutes with the radial change and leaves the eigenvalues where they are. The expectation is read on that functional, and the findings say so.
+
+**The scaling argument in the same answer.** The author writes that "the quartic plus the eigenvalue potential gives no size, by Derrick scaling", as the reason why a positive quadratic gradient term is necessary. Under a uniform scaling by $`R`$ the two energies are $`a R^{-1} + b R^{3}`$ in three dimensions and $`a R^{-2} + b R^{2}`$ per unit length of a line; with $`a, b \gt 0`$ each has one minimum, at $`R^{4} = a / 3b`$ and $`R^{4} = a / b`$. So this scaling gives a size and does not show the term to be necessary. The capstone 6.6 says the same (its paragraph 26: the quartic and the potential "already balance at a finite core in three dimensions", and in a line's cross-section "wherever the charged axis supplies the second gradient"); what its tables exclude is the quartic alone. The argument that bears on this task is the other one, the directions the commutator does not price, which no uniform scaling sees.
+
+**The next task the author names,** if the run confirms the expectation: the same kick with ½ tr(∂Q)² added. It is not opened here. Its plan would have to settle two things first: the line and its two vectors are stationary for the functional without the term, so both are solved again with it; and the plain term prices every winding of unequal eigenvalues outside the core, so a line's energy grows with the logarithm of the wall's radius (the capstone 6.6 asks for no quadratic stiffness of the charge axis outside the core, where a point charge's energy would grow linearly with the radius). It also meets the second item of [M5.76](m5_76_task_details.md), a quadratic term on the minor block only.
+
+**Gate.** The plan's post and the author's answer are done; what is left is the user's go.
 
 ## TASK PLANNING (2026-12-16)
 

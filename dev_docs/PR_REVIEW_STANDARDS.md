@@ -408,6 +408,7 @@ The @-mention is the mechanism, not a courtesy. GitHub notifies on `@handle` and
 | M4 | Say in the same sentence **what is being asked**. A bare mention reads as a summons; "tagging @handle on the two rows below, the rest is mine" is actionable |
 | M5 | If the briefing carries **no handle**, that is a gap in the briefing. Route by the contact that does exist, say so in the thread, and open a follow-up to fill the Identity table |
 | M6 | Mention the author, not the whole org or a team alias. One named person owns the column |
+| M7 | **No mention when the same landing is presented to the author where the author works.** When a pull request lands together with a post on the thread on which the author reads and answers the column's results (for M5, the discussion named in its thread record), that post is the notice: it reaches the author once, with the links. The pull request then opens with one plain line saying where the landing is presented, with no `@handle`. The mention stays for a pull request that changes the column with no such post (a `MODELS.md` cell, the briefing, a correction). Added 2026-12-17: over one month the author of M5 had been mentioned on 34 merged pull requests, each beside a post with the same content, and had answered on the thread every time and on a pull request never |
 
 What that note routes is decided per finding, not per PR:
 
