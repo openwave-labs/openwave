@@ -35,7 +35,9 @@
 > field dynamics validating in-platform
 > ([`research/m8_roadmap.md`](research/m8_roadmap.md) M8.7).
 
-![Möbius manifold topological universe blueprint, by Blake Shatto (asset from the author's mode-identity-theory repo, MIT license)](research/images/blueprint.png)
+![Möbius manifold topological universe blueprint, by Blake Shatto (asset from the author's mode-identity-theory repo, MIT license)](research/images/blueprint.jpg)
+
+<!-- Image note (2026-12-19): the author's original PNG (5.86 MB) was re-encoded as a JPEG at quality 85, with the same 2752 x 1536 pixels (0.74 MB), to bring it under the repository's 1 MB cap on committed files (dev_docs/utils/check_file_size.py). The picture itself was not edited, cropped or resized. The original PNG stays in this repository's history. -->
 
 ## Identity
 
