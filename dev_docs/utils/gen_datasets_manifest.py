@@ -2,7 +2,9 @@
 """Regenerate the _DATASETS.md manifest for a research data/ folder.
 
 Policy (2026-07-20, supersedes the "delete raw data > 1 MB" rule): heavy binary
-arrays under any data/ folder are LOCAL-ONLY (gitignored), never deleted. The
+arrays under any data/ folder are LOCAL-ONLY (gitignored), never deleted. A record of
+another type (a JSON, a log) is indexed too when it is over the 1 MB size cap and
+gitignored by name. The
 tracked evidence stays in git: summary .json / .csv / .txt, plots, scripts. This
 manifest is the index of what lives locally and how to rebuild it.
 
@@ -22,11 +24,23 @@ from __future__ import annotations
 
 import argparse
 import re
+import subprocess
 import sys
 from pathlib import Path
 
 # Binary array formats that are local-only under the policy.
 BLOB_SUFFIXES = {".npz", ".npy", ".h5", ".hdf5", ".pkl", ".pt", ".mat"}
+
+# A record of any other type is local-only when it is over the size cap of check_file_size.py
+# and gitignored by name: it is listed with the arrays.
+SIZE_CAP = 1_000_000
+
+
+def ignored_by_name(f: Path) -> bool:
+    """True when a gitignore pattern matches the file, whether or not it is still tracked."""
+    r = subprocess.run(["git", "check-ignore", "-q", "--no-index", f.name], cwd=f.parent, capture_output=True)
+    return r.returncode == 0
+
 
 # Prefix = the task id at the head of the filename: m5_21_6, m5_8_2cb, t12.
 # Leading underscores are scratch markers and are stripped first.
@@ -100,7 +114,9 @@ def build(data_dir: Path, shown_path: str) -> str:
 
     groups: dict[str, list[Path]] = {}
     for f in sorted(data_dir.iterdir()):
-        if f.is_file() and f.suffix.lower() in BLOB_SUFFIXES:
+        if not f.is_file():
+            continue
+        if f.suffix.lower() in BLOB_SUFFIXES or (f.stat().st_size > SIZE_CAP and ignored_by_name(f)):
             groups.setdefault(prefix_of(f.stem), []).append(f)
 
     total_files = sum(len(v) for v in groups.values())
@@ -117,6 +133,8 @@ def build(data_dir: Path, shown_path: str) -> str:
     lines.append(
         "Heavy binary arrays in this folder are **local-only**: gitignored, never deleted "
         "(policy 2026-07-20, which supersedes the earlier \"delete raw data > 1 MB\" rule). "
+        "A record of another type that is over the 1 MB cap on committed files and gitignored "
+        "by name is local-only in the same way and is listed here with the arrays. "
         "They stay on the working machine so later tasks can consume them directly, and they "
         "stay OUT of the repo so clones stay light. What IS tracked in git and readable on "
         "GitHub: the summary `.json` / `.csv` / `.txt` in this same folder, the plots, and the "

@@ -232,6 +232,13 @@ imgui.ini
 # M5.32: local-only reproduction copies of record JSONs and run logs (the comparison lives in m5_32_r0_baseline.json)
 openwave/xperiments/m5_liquid_crystal/research/data/m5_32_r0_b/
 openwave/xperiments/m5_liquid_crystal/research/data/m5_32_*_log*.txt
+# Records larger than the 1 MB cap on committed files (dev_docs/utils/check_file_size.py): LOCAL-ONLY like the arrays.
+# Each has tracked summaries written from it by the script named, whose `check` mode compares the two:
+#   M5.32 R31, R18-1: scripts/m5_32_local_records.py -> data/m5_32_r31_s1_summary.json, m5_32_r31_s1_rows.json, m5_32_r18_1_summary.json
+#   M6 sandbox v3: archive/sandbox_v3/m6_v3_results_summary.py -> archive/plots/m6_v3_chaoiton_results_summary.json
+openwave/xperiments/m5_liquid_crystal/research/data/m5_32_r31_s1.json
+openwave/xperiments/m5_liquid_crystal/research/data/m5_32_r18_1.json
+openwave/xperiments/m6_ouroboros/research/archive/plots/m6_v3_chaoiton_results.json
 **/data/*.npy
 **/data/*.npz.bak
 **/data/*.h5
