@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 as a stub, on two answers of the author on discussion #186: the task was named on 2026-12-16 ([discussioncomment-20462443](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20462443)) and its terms were given on 2026-12-18 ([discussioncomment-20504117](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20504117)). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). The run it follows: [M5.75](m5_75_task_details.md).
 
-**Status: a stub, conditional on the result of M5.75.** The author named the task for one outcome of M5.75: "If M5.75 confirms this, the natural next task is the same kick with the plain term ½ tr(∂Q)² added, the term that M5.71.3 finds REPRODUCES." No plan was written when this document was opened; nothing runs before the result of M5.75, a plan, its audit and the user's go. The author's statements below are evidence, not resolution; the grades S and H are the author's own (derived or computed, a hypothesis).
+**Status: a stub; since 2026-12-19 it holds two parts, the continuation of M5.75's descents and the kick with the plain gradient term (the section of that date).** The author named the task for one outcome of M5.75: "If M5.75 confirms this, the natural next task is the same kick with the plain term ½ tr(∂Q)² added, the term that M5.71.3 finds REPRODUCES." No plan was written when this document was opened; nothing runs before the result of M5.75, a plan, its audit and the user's go. The author's statements below are evidence, not resolution; the grades S and H are the author's own (derived or computed, a hypothesis).
 
 ## The terms the author gave (2026-12-18 UTC)
 
@@ -43,6 +43,17 @@ whose right side is half the author's slope. By it the term moves a line's core 
 4. **The wall.** With the term, a line's energy grows with the logarithm of the wall's radius; the words rest on falls counted from each run's own start, as in M5.75, and the plan states what the wall's radius does to the fitted slope and to $`B`$.
 5. **The overlap.** The second item of [M5.76](m5_76_task_details.md) is a quadratic term on the minor block only; the plan states what each task reads that the other does not.
 6. **The size.** Three rungs of the coefficient on the ladder of resolutions of M5.75, against one go.
+
+## The continuation of M5.75's descents, joined to this task (2026-12-19)
+
+[M5.75](m5_75_task_details.md) closed with no endpoint ([findings](m5_75_findings.md)): from both kicks and on all four resolutions the energy fell by 0.498 to 0.510 of the line's energy in 300 steps and was still changing, the change stayed at the kick's own numbers (3/2 and 0), and the ladder's rule, which had no outcome for that, read NOT DECIDED. On the user's decision the continuation is part of this task and opens no task of its own.
+
+| Part | What It Is | What Its Plan Settles |
+| --- | --- | --- |
+| first: the functional of M5.75, no term added | the descents continued from the stored stops of M5.75 (the fields at the stops are kept with their sha256 in its summary) to an endpoint, or to a cap stated with what it can no longer show | the route (the record route crept at a small radius; the second route's pair-to-time run fell by 0.531 in 100 trust-region steps after its gradient phase, with its sampling check at 0.66 of its bar); a ladder rule with an outcome for a fall that stays at the kick's own numbers; the budget of one go |
+| second: the plain gradient term | the ladder of three coefficients that the author gave, on the line solved again with the term | as written below |
+
+**The author's condition.** The author named this task "If M5.75 confirms this", the expectation of a fall into the finest numbers every rung carries. M5.75's words give no statement on that expectation, and at its stops the two top numbers of each rung held at most 4.8e-08 of the change. Whether the second part stands as named, in what order the two parts run, and what the first part's endpoint would have to show, is asked of the author with the results of M5.75.
 
 ## Gate
 
