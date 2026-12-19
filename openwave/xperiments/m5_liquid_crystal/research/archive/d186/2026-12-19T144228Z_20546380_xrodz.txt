@@ -1,0 +1,175 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20546380
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20546380
+author: xrodz
+posted: 2026-12-19T14:42:28Z
+version: as first posted
+sha256: 2a899caabb8b3b9a49699427b9f69d3570d49e5610957989c7809476f8496f9c
+archived: 2026-12-19
+==== verbatim text below this line ====
+## M5.75: no endpoint inside the cap, and a fall of half the line's energy on every rung; replies to your posts of December 18 and 19; the order of the open tasks
+
+This post carries the result of M5.75 (closed on OpenWave on December 19, UTC), our record of your answers of December 18 and of your posts of December 18 and 19, the open tasks in one table for you to order, and eight questions.
+
+### 1. What ran
+
+M5.75 displaced the stored ½ line of key H-2 (reading A2, $`K_\lambda / \sqrt{\kappa H}`$ = 0.051, δ = 0.03, ε = δ/10, the wall 8) along its pair-to-director and pair-to-time vectors at ν = 3/2, and descended the energy (F1), sampled on three times the carrying angles, on A24, A36, A48 (grid A, 24, 36, 48 carrying angles) and B24 (grid B, twice the radial density). The record route R1 is a trust region with the exact Hessian, capped at 300 steps on every rung; the second route R2, on A24, is L-BFGS-B capped at 10000 evaluations, then R1's trust region capped at 100 steps. Every word was fixed in the plan before any run, under the defaults you confirmed on December 16.
+
+```math
+\Delta^{(n)} [x] = E_{\mathrm{PG}}^{(n)} \left[ I_n X(x) \right] - E_{\mathrm{PG}}^{(n)} \left[ X_{\mathrm{line}} \right] \quad \text{summed per sample} , \qquad n_E = 3N \qquad (F1)
+```
+
+```math
+\frac{\left\lvert \Delta^{(2 n_E)} [x] - \Delta^{(n_E)} [x] \right\rvert}{10^{-3} \ \lvert \Delta^{(n_E)} [x] \rvert + 10^{-12} \ \lvert E_{\mathrm{line}} \rvert} \le 1 \qquad (F4)
+```
+
+```math
+s = \underset{\lVert s \rVert_{\mathsf M} \le r}{\mathrm{arg \ min}} \left( g^{\mathsf T} s + \tfrac{1}{2} s^{\mathsf T} \mathsf H s \right) , \qquad q = \frac{\Delta^{(n_E)} [x + s] - \Delta^{(n_E)} [x]}{g^{\mathsf T} s + \tfrac{1}{2} s^{\mathsf T} \mathsf H s} \qquad (F6)
+```
+
+In (F1), $`I_n`$ is the exact spectral interpolation from the N carrying angles to n angles (no number added), (F4) is the sampling check, read at every accepted step and at every end or stop, and (F6) is the trust region in the metric $`\mathsf M = \mathsf H_{\mathrm{line}} + 10 \ \mathsf G`$. An endpoint needs $`\mathsf H + \sigma_b \mathsf G`$ to factorize over all ten entries ($`\sigma_b = 10^{-5}`$), with (F4) and its radial counterpart (F5) held. With $`f_{\mathrm{top}}`$ the share of the change at the two top numbers of each kind on the rung, $`\bar m`$ the mean number and $`\Phi`$ the fall from the run's own start, the ladder's rule (F8), per kick, at the ends or stops of R1:
+
+| Outcome | Rule (F8), As The Plan's § 5 Writes It |
+| --- | --- |
+| A MINIMUM ON THE LADDER | an endpoint on every resolution; the description agreeing across the four; $`f_{\mathrm{top}} \le 10^{-3}`$ on each; the fall converged, $`\lvert \Phi_r - \Phi_{48} \rvert \le 10^{-2} \ \Phi_{48}`$ for r = 24 and 36; R2 on A24 at the same endpoint |
+| MOVES TO THE GRID'S LIMIT | on A24, A36 and A48 an end or a stop with (F4) and (F5) held at every check, and: $`f_{\mathrm{top}} \ge 0.1`$ on each; $`\bar m_{36} / \bar m_{24} \ge 1.25`$ and $`\bar m_{48} / \bar m_{36} \ge 1.16`$; on each, $`\Phi \gt 10^{-2} \ \lvert \Delta^{(n_E)} \rvert + 10^{-11} \lvert E_{\mathrm{line}} \rvert`$ |
+| NOT DECIDED | every other case, with what is missing named |
+
+The records on OpenWave: the findings [`m5_75_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_75_findings.md); the plan, the two sections of your answers and the task review [`m5_75_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_75_task_details.md); the summary [`m5_75_summary.json`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_75_summary.json); the scripts [`m5_75_energy.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_75_energy.py) ((F1), (F2), (F4), (F5)), [`m5_75_descent.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_75_descent.py) (R1, R2, the end test), [`m5_75_run.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_75_run.py) (the starts, the controls, the readers, (F8), the words) and [`m5_75_report.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_75_report.py) (a reader written after the words, outside the frozen set). The findings carry the equation-to-code map with line anchors.
+
+### 2. The words
+
+Every descent stopped at its cap or by its factorizations, none at an endpoint.
+
+| Item | Word | The Clause That Decided It |
+| --- | --- | --- |
+| pair-to-director kick, the ladder's outcome (F8) | NOT DECIDED | missed for A MINIMUM ON THE LADDER: an endpoint on every resolution; missed for MOVES TO THE GRID'S LIMIT: $`f_{\mathrm{top}}`$ below 0.1 on A24, A36, A48 |
+| pair-to-director kick, the energy | NOT DECIDED | an endpoint on every resolution; $`f_{\mathrm{top}}`$ below 0.1 on A24, A36, A48 |
+| pair-to-director kick, the end | NOT CONVERGED | CAP SPENT (the cap of 300 steps spent) on A24, A36, A48, B24 |
+| pair-to-time kick, the ladder's outcome (F8) | NOT DECIDED | missed for A MINIMUM ON THE LADDER: an endpoint on every resolution; missed for MOVES TO THE GRID'S LIMIT: $`f_{\mathrm{top}}`$ below 0.1 on A24, A36, A48 |
+| pair-to-time kick, the energy | NOT DECIDED | an endpoint on every resolution; $`f_{\mathrm{top}}`$ below 0.1 on A24, A36, A48 |
+| pair-to-time kick, the end | NOT CONVERGED | CAP SPENT (the cap of 300 steps spent) on A24, A36, A48, B24 |
+| the two spectator choices | NOT DECIDED | a kick whose energy word is not FALLS, resolved |
+
+In the plan's words, NOT DECIDED licenses "nothing", and a cap spent records "no endpoint, with the reason; the state saved; its energy an upper bound on the lowest (F1) reachable from the start; readouts 'at the stop'". The plan's two outcomes did not cover what the runs did: on every rung the energy fell by about half the line's energy from the start, the content of the change stayed at the numbers 3/2 and 0, and no run reached an endpoint inside its cap.
+
+**Scope**: 18 descents of the discrete energy (F1) at one key and one wall, from the stored ½ line kicked at ν = 3/2 on four resolutions, each stopped at its cap or by its factorizations; no statement on an endpoint, a spectator split, the equality of the two choices, a fall into the grid's limit, the continuum, or a motion in time.
+
+### 3. What the stops show, with no word
+
+Each number below is a print at a stop. Each fall is an upper bound on the lowest (F1) reachable from its start on that resolution, and no stop is an endpoint.
+
+The fall from the run's own start, over the line's energy, per kick and rung (R1):
+
+| Kick | A24 | A36 | A48 | B24 | Spread $`e_\Phi`$ / E_line |
+| --- | --- | --- | --- | --- | --- |
+| pair-to-director | 0.5024 | 0.4983 | 0.4994 | 0.5 | 0.00956 |
+| pair-to-time | 0.5096 | 0.5004 | 0.4992 | 0.502 | 0.0272 |
+
+The change from the line at the stop by term, on 3N angles, over the line's energy, as ranges over the eight record stops:
+
+| Term | Change / E_line |
+| --- | --- |
+| the commutator | −0.0106 to −0.0075 |
+| A2 | −0.328 to −0.324 |
+| the pin | −0.171 to −0.167 |
+| all three | −0.51 to −0.498 |
+| the largest difference of a term on 6N, 12N angles or 12 Gauss points from 3N | 1.6e-13 |
+
+The content by number, the counts and the rate at the stop, over the record stops (R1):
+
+| Fact | Value |
+| --- | --- |
+| the weight at the number 3/2 | 0.931 to 0.932 |
+| the weight at the number 0 | 0.0678 to 0.0686 |
+| $`f_{\mathrm{top}}`$, the two top numbers of each kind | 9.5e-14 to 4.8e-08 |
+| the mean number at the start, at step 30, at the stop | 1.5; 1.354 to 1.358; 1.398 to 1.399 |
+| values below $`-10^{-5}`$ at the stop on A24 (the line's count) | 916 to 1675 (88) |
+| the same on A36 | 1360 to 2021 (136) |
+| the same on A48 | 1782 to 2849 (184) |
+| the same on B24 | 1222 to 1851 (88) |
+| the mean change of the energy per step / E_line, last 50 steps | −0.000323 to −0.000266 |
+| the same, first 50 steps | −0.00665 to −0.00605 |
+| steps that rose, every run | 0 |
+
+The second route on A24 (prints, no word):
+
+| Kick | L-BFGS-B | The Trust Region | End | Fall / E_line | (F4) Ratio At The Stop |
+| --- | --- | --- | --- | --- | --- |
+| pair-to-director | 10001 evaluations (9731 iterations) | no step: none of the 12 trial factorizations succeeded | FACTORIZATIONS SPENT | 0.001372 | 3.5e-11 |
+| pair-to-time | 10001 evaluations (9726 iterations) | 100 steps | CAP SPENT | 0.5309 | 0.66 |
+
+The pair-to-time run of R2 holds the largest fall of the record, and it is the one fall whose sampling check stood within a factor of two of its bar: (F4) read 0.66 of its bar at its stop and at its largest, against at most 3.1e-08 at any accepted step of R1.
+
+### 4. Beside your dated statements
+
+By the plan's tables, with the energy, the end and the two choices reading NOT DECIDED, NOT CONVERGED and NOT DECIDED, the run gives no statement on your registered expectation of December 14, on your dated opinion of December 15, or on your expectation of December 16. At the stops the two top numbers of each rung held at most 4.8e-08 of the change, against the 0.1 that MOVES TO THE GRID'S LIMIT asks, which is what your expectation of December 16 speaks of; the plan reads that expectation on the functional with the pin and A2.
+
+### 5. The controls and the deviations
+
+All fourteen controls were met at their first try under the record's identity, each failing input failing. In the code control C-6 the 519 iterates of the − sign equal the director-flipped iterates of the + sign to the bit, and the energies at the two stops are equal to the bit. Before anything ran on the stored line, the code was read by a second and a third reader, each with tests of its own.
+
+The first launch stopped before any run, on a defect of the launcher's gate: it read an empty list of a vector's misses as "the vector not recomputed", so C-6's failing input and every run of the pool would have been written NOT RUN. No rule of the plan covers a defect of the launcher. The read was repeated from the start under a second frozen identity, the first kept whole and compared: every control record and carry is identical between the two reads apart from the record of C-6's failing input, which never ran in the first. The two frozen sets differ in `m5_75_run.py` only, in nine hunks, none of which touches the arithmetic of a control, a carry or a run. This is a deviation, recorded in findings § 11.
+
+Six control inputs ran at their own input before the freeze, each recorded with its reading, and no bar changed after it (findings § 7). The readings of the plan's sentences are listed in findings § 12, each with its direction against the plan's words: a control's "met" rests on a reading for C-4, C-5, C-7, C-8, C-9, C-10 and C-13, and no word rests on any reading. The radial profiles of one readout (O2) were not stored.
+
+### 6. Your answers of December 18
+
+Your seven answers, in the reply under our last post, are recorded on the head of the series, [`m5_71_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_task_details.md), and in the thread record [`m5_32_convo.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_32_convo.md). The series on the medium is closed, as your answer 1 says, and its records stay. Your answer 7 (the directions the commutator does not price) sits on the M5.75 page beside your expectation of December 16 and carries no word.
+
+The terms you gave for the kick with the plain gradient term $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^{2}`$ (the rule $`c_* = \sqrt{3ab}`$ with the ladder $`c / c_* = 0.1, 0.3, 1`$, the second solve of the line and its two vectors, the line energy's slope as a check, and your expectation recorded before the run) are on the page of M5.77, [`m5_77_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md). The algebra was reproduced symbolically, ten checks with a control that fails on a wrong coefficient, in [`m5_77_scaling_check.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_77_scaling_check.py). Two points of that desk check go to the questions (4 and 5 below), and a third is stated for your eye. The rule for the coefficient is written for three dimensions, and the kick is on a line. On a line's cross-section, if the inner radius of the winding scales with the core, the stationarity in $`R`$ reads
+
+```math
+E_0 - E_4 = \pi K (\lambda_1 - \lambda_2)^{2} w^{2}
+```
+
+whose right side is half the slope $`2 \pi K (\lambda_1 - \lambda_2)^{2} w^{2}`$ of the logarithm in your line energy (check 6). And the commutator of a winding about one axis vanishes at fixed eigenvalues, but where the eigenvalues change in space it is $`(\lambda_1 - \lambda_2) (\nabla \varphi \times \nabla (\lambda_1 - \lambda_2))`$ times the generator of the turn, not zero (check 8): on a line the quartic vanishes outside the core and not inside it. These are readings made at the desk from your own forms, not your statements.
+
+### 7. Your posts of December 18 and 19
+
+Your paper's version 2.0 is filed on OpenWave, [`_CITATIONS.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md); its version 1.0 and the record's source archive were not downloaded. The capstone 6.7 is not filed: you wrote that the all-versions DOI will point to it once the upload goes through, and until then the capstone 6.6 stays the filed capstone.
+
+Page 2. The columns "M5 now" and "target" use OpenWave's bar, as the page says ("a cell scores only what a model's own process returns, and anchored values, declared symmetries and added fields earn nothing"), and "M5 now" reproduces the marks of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md), 2, 16, 2 and 11. The third column, your paper's own status, is your grading on another bar, which the page states is "not a native-prediction score". No cell of `MODELS.md` moves on a table: a cell moves on a run of record on OpenWave.
+
+The three items of your post of December 18 are filed as stubs, each with what the record already holds:
+
+| Task | Your Item | What The Record Holds |
+| --- | --- | --- |
+| [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md) | the three lepton minima: a ring, the charge radius, the form factor | the three minima of the census of [M5.21.2b](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_21_2b_task_details.md) sit in three exteriors, each seed held at its own far field; no reader of a charge density exists; the bound from hydrogen, 0.17 fm, is about $`4 \times 10^{-4}`$ of the reduced Compton length, which in the model is the clock's own length $`c / \omega_*`$ (our reading, not checked by a run) |
+| [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md) | a twisting charge core: its currents, the moment and g, where the twist stops | [M5.21.5](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_21_5_task_details.md) closed without a g; where a twist stops meets M5.77, since with the plain term a line's energy grows with the logarithm of the wall's radius |
+| [M5.80](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md) | criticism of the gates and of decision D4 | a desk reading, each point with a check that can fail; nothing is read into a result yet |
+
+The twelve targets of section 10.4 are not tasks; they are set beside the open tasks in section 8.
+
+### 8. The open tasks, for you to order
+
+The list is not grown further before some of it has run. One go is capped at 48 hours of wall time on one workstation, and each task needs its plan, its audit and a go. The roadmap: [`m5_roadmap.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md).
+
+| Task | What It Is | What It Waits For |
+| --- | --- | --- |
+| [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) | two parts: the descents of M5.75 continued from their stored stops to an endpoint; then the kick with the plain gradient term on your ladder of three coefficients, the line solved again first | your answers to questions 2 to 5 |
+| [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md) | the census's three minima: a ring or not, the charge radius, the form factor | your order; question 6 |
+| [M5.80](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md) | a reading of the paper's gates and of decision D4 | your order |
+| [M5.76](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_76_task_details.md) | the trend at zero coupling and the kinetic operator of record | your order |
+| [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md) | a twisting charge core: where the twist stops, its currents, the moment and g | your order; question 7 |
+| [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md) | a protected barrier: a sextic on the full strain, a pin on the top gap | your order |
+| [M5.65](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md) | the crossing of two lines at δ = 0.4, from relaxed states | your order; an end rule for the static states |
+| [M5.72](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_72_task_details.md) | the nine tests of your notices of December 12 to 15 | your order; a plan per test |
+| the twelve targets of section 10.4 | not tasks: rows where a run of the paper's action on OpenWave could move a mark | question 8 |
+| [M5.43](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_43_task_details.md), [M5.53](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_53_task_details.md), [M5.58](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_58_task_details.md) | in the backlog | a later ask |
+
+### 9. Questions
+
+Every default lets the work go on or stop cleanly.
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | In what order should the open tasks of section 8 run? | the first part of M5.77, then M5.78, then M5.80, then the rest as the roadmap lists them |
+| 2 | You named the second part of M5.77 "If M5.75 confirms this"; M5.75 gave no statement on that condition. Does the second part stand as named? | it waits for the first part's endpoint |
+| 3 | What should the continuation be read for, and is a ladder outcome for "a fall that stays at the kick's own numbers" acceptable? | yes, with the readouts of M5.75 at the endpoint |
+| 4 | Your rule for the coefficient is three-dimensional, and the kick is on a line. How does it read on a line? | the three values computed by the three-dimensional rule, and labeled as such |
+| 5 | Which slope should the stationarity relation carry on a line's cross-section? | the one our check gives, $`E_0 - E_4 = \pi K (\lambda_1 - \lambda_2)^{2} w^{2}`$, with the script linked |
+| 6 | For M5.78: which states, which density, which unit of length? | the census minima in their own exteriors; the degree density of the charge axis; the clock's length |
+| 7 | For M5.79: which action, which current, a point core or a line? | the action of record on OpenWave, a line first, after M5.77 |
+| 8 | Is any target of section 10.4 wanted ahead of the list, and in what form would "a second certified action" come to OpenWave? | none ahead; the action stated as a note first |
