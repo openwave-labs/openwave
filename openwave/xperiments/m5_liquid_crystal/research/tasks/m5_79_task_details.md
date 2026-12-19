@@ -1,0 +1,34 @@
+# M5.79: a twisting charge core: where the twist stops, its currents, the magnetic moment and g
+
+> Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the second of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
+
+**Status: a stub.** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. Its place in the run order is the author's to name.
+
+## The ask
+
+"A twisting charge core on your grid: the magnetic moment and g from its currents. A degree-one axis twisting rigidly out to infinity has divergent energy, so where does the twist stop?"
+
+## What the record holds
+
+| Item | What Exists | What It Does Not Give |
+| --- | --- | --- |
+| a moment and g on a clock state | [M5.21.5](m5_21_5_task_details.md): the bridge $`g = \mu E / 2 \pi S`$ derived and checked, and no closure: the moment was a residue of a cancellation, g between $`8.5 \times 10^{-4}`$ and 1.45 across preparations | a moment that holds across preparations and boxes |
+| a response to a field | [M5.21.9](m5_21_9_task_details.md): the linear Larmor read closed as not measurable in that configuration | a g from a precession |
+| the cost of a winding that does not stop | the plan notes of [M5.77](m5_77_task_details.md): with the plain gradient term a line's energy grows with the logarithm of the wall's radius; a point charge's would grow linearly with the radius | where a twist ends when the field is free to end it |
+| a lock on the twist | [M5.71.3](m5_71_3_task_details.md) and the author's answer of 2026-12-18 on it: a twist lock about the long axis with the projected kinetic term, the tilt stiffness present only while the field twists; open there: the lock also prices static minor-plane textures | a state built with it |
+| the spin doublet's response | item 7 of [M5.72](m5_72_task_details.md), a stub | a plan |
+| a moment from the field, on screen | [M5.23.5](m5_23_5_task_details.md), a render task in the backlog | a number of record |
+
+## What a plan has to settle first
+
+| Question | Why It Decides The Task |
+| --- | --- |
+| which action | the action of record on OpenWave, or the candidate action of the author's paper (its section 10), which was not filed when this stub was opened |
+| which current | the post says there is one photon, the electroweak one; the plan writes the current that sources it on the field of record, and a known-answer control (a seeded rigid twist of known rate on a known core, whose moment is a closed form) |
+| which object | a point core in three dimensions or a line's cross-section; the plain term behaves differently on the two (M5.77) |
+| what "stops" means | a minimization over the twist's profile at a fixed rate or a fixed angular momentum, with the radius where the twist rate has fallen by a stated factor as the reading; the divergence the author names is the check at the start (the energy of the rigid twist against the box radius) |
+| the order with M5.77 | on a line, M5.77 answers part of the question (the line solved again with the plain term); this task follows it or takes the point core first |
+
+## Not in this task
+
+The charge radius and the form factor ([M5.78](m5_78_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)).

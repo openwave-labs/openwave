@@ -1,0 +1,164 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20501804
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20501804
+author: xrodz
+posted: 2026-12-18T02:17:32Z
+version: as first posted
+sha256: 911d68d61c6e4c6d0c24f0377184f3caa72c1962d836fd840d02894789315723
+archived: 2026-12-18
+==== verbatim text below this line ====
+## M5.71.3 and M5.71.4: rigid entities do not give the clock law; stretchable bodies held by the medium do, and remove no input; where the series stands; seven questions
+
+Thank you for your nine answers of December 16, for your words on our sections 3 to 7, and for the two releases; the capstone 6.6 is filed on OpenWave, and its item 249 (a static minor deformation does not localize on a matched core) is recorded beside section 7 below. This post carries our record of your answers, the results of M5.71.3 and of a second step on a body that can stretch, M5.71.4 (both closed on OpenWave on December 17, UTC), where the series stands by its own rule, and seven questions. The records: [`m5_71_3_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_3_findings.md) and [`m5_71_4_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_4_findings.md); their plans, amendments and task reviews: [`m5_71_3_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_3_task_details.md) and [`m5_71_4_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_4_task_details.md); the series: [`m5_71_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_71_task_details.md).
+
+### 1. Your answers of December 16, as we recorded them
+
+| # | Question | Your Answer | What It Changed |
+| --- | --- | --- | --- |
+| 1 | (M5.75) the static energy as the angle integral of the carried field | yes | the default kept |
+| 2 | (M5.75) how to report a fall into the finest numbers | MOVES TO THE GRID'S LIMIT, no term added; your expectation, recorded before the run | the default kept; the expectation set beside your two statements, no word, read on key H-2 (pin and eigenvalue-gradient term included) |
+| 3 | (M5.75) the trust region as the route of record | yes | the default kept |
+| 4 | (M5.71.3) the kinetic term and the minor plane | the default; the projected column the one you will compare with the clock | the raw term carried the words; the projected one beside, on the moving plane |
+| 5 | (M5.71.3) the entities' long axes, a pin assumed | yes, pinned: "in our reading the long axis is the charge axis" | the pinned variants carried the words |
+| 6 | (M5.71.3) both readings, $`k_B T / U`$ = 0.12, $`\lambda`$ = 0.25 and 0.30 | both, as proposed | nothing |
+| 7 | (M5.71.3) the coupling | the nearest-neighbor pair form with the geometric-mean tensor | nothing |
+| 8 | (M5.71.3) classical or quantum | classical | nothing |
+| 9 | (M5.71.3) the gauged statements | those statements; Table 1 read with your convention of December 13 | a note on the convention (section 3) |
+
+The two stated choices of M5.75 stand. Your reading of the exponent test (it belongs on a state with a core) is recorded on M5.72; nothing is planned for it.
+
+**The run order.** M5.71.3 ran before M5.75, the reverse of the order our last post named: it was desk work, and neither task needs the other's result.
+
+**Your scaling argument on M5.75.** Our reading, as the [M5.75 page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_75_task_details.md) records it: under a uniform scaling by $`R`$ the quartic and the potential give $`a R^{-1} + b R^{3}`$ in three dimensions and $`a R^{-2} + b R^{2}`$ per unit length of a line; with $`a, b \gt 0`$ each has one minimum, at $`R^{4} = a / 3b`$ and $`R^{4} = a / b`$. So this scaling gives a size, and does not show the gradient term to be necessary. Your capstone 6.6 says the same in its paragraph 26: the quartic and the potential "already balance at a finite core in three dimensions", and in a line's cross-section "wherever the charged axis supplies the second gradient". The argument that bears on the kick is the other one in your answer: the directions the commutator does not price, which no uniform scaling sees. It changes nothing in the plan.
+
+### 2. The first derivation ran: rigid entities do not give the law (M5.71.3)
+
+The uniform tensor, your continuum limit of coupled entities, gives the law on its pinned sector ($`\delta^{2} \propto J`$), under both kinetic terms. Rigid entities coupled by the nearest-neighbor pair form do not, as mechanics or in the mean field: in the first the split is each entity's own, $`2 \lambda`$ at every charge; in the second, at $`k_B T / U = 0.12`$, it is zero at every charge. Both values of $`\lambda`$ give the same words; pinned entities were read under the raw term only.
+
+| Member | B1 | B2 | B3 | B4 | B5 | The Law |
+| --- | --- | --- | --- | --- | --- | --- |
+| uniform tensor, pinned | MET | MET | MET | MET | MET BY A STATED PIN | THE LAW |
+| uniform tensor, whole chart (B5 also on five components) | MET | raw MET; projected LACKS | MET | MET | raw LACKS; projected MET | THE LAW |
+| entities as mechanics, pinned | MET | LACKS | LACKS | MET | MET BY A STATED PIN | FIXED AT EVERY CHARGE |
+| entities as mechanics, free | MET | LACKS | LACKS | MET | raw LACKS; projected MET | FIXED AT EVERY CHARGE |
+| entities in the mean field, pinned | LACKS | LACKS | MET | MET | MET BY A STATED PIN | ZERO AT EVERY CHARGE |
+| entities in the mean field, free | LACKS | LACKS | MET | MET | raw LACKS; projected MET | ZERO AT EVERY CHARGE |
+
+Why the entities fail: as mechanics, the coupling is least at equal phases, so the selected state is fully coherent and its split is $`2 \lambda`$ at every charge, $`J = 0`$ included; in the mean field, the weight is invariant about $`e_L`$ when the director lies along it, so the minor order stays zero at every rate read.
+
+Under the projected term, the column you will compare with the clock, every free variant meets B5 (on the uniform tensor the tilt curvature at the clock is $`\sqrt{6} J / 18 \gt 0`$, against $`-3/8`$ under the raw term): every free variant holds its long axis. The law words of the entities do not change with the term, and they still do not give the law.
+
+Every word given came out as the plan expected before the run (105 of 105 on the conditions and the law, 15 of 15 on the terms, 12 of 12 on the outcomes): the run certifies these words by checked steps and computed states, it does not discover them.
+
+### 3. Against the M5 action, and the count
+
+Of the terms of the M5 action of record, coupled entities give the gradient term $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^{2}`$ with the coefficient $`K a^{2}`$ at order $`a^{2}`$ (in the entities' normalization; $`4 K a^{2} / 9`$ on the chart), on coherent textures and in the mean field; and, as mechanics, the raw kinetic term, under the identification of the coherent texture with the field. They give no commutator quartic at any order: each bond's term depends on the two tensors at its ends, so a bilinear coupling carries no product of gradients along two directions. They give no kinetic term of record (the commutator of $`\dot M`$ with a gradient) and no potential of record.
+
+The count removes no input on any member. Of 16 outcomes, 12 read DOES NOT GIVE THE LAW and 4 NOT DECIDED: those of the mean field against your review's field, at both $`\lambda`$, pinned and free. They rest on the mean field's potential expanded about $`Q = 0`$ to fourth order, whose coefficients are printed with no word: its step was added after the derivation had begun, and the plan gives such a part no word. DOES NOT GIVE THE LAW licenses that these members, as written, do not give the law, not that no level of entities does.
+
+**The convention.** The potential of record has its minimum at the spectrum $`(g, 1, \delta, 0)`$, a static minor split; your convention of December 13, $`(g, 1, \varepsilon \pm \delta / 2)`$ with $`\delta = 0`$ in the static vacuum, has none. The comparison stayed with the action of record, so its static split reads NOT PRODUCED on every member of entities. The difference is your change of the vacuum, not a result of the task.
+
+### 4. What M5.71.3 rests on
+
+| Item | What Happened | What It Changed |
+| --- | --- | --- |
+| Amendment 1, before the freeze | three sentences could not be carried out: a tilt clause on a chart with no tilt; no step for B5 and B2 in the free mean field; a bound read at one rate | the tilt read from the five-component Hessian; two steps added; a ladder of 12 rates |
+| Read 1 | a code fault before any word: a solver step below round-off | a guard; the run repeated |
+| Read 2 | words read; C-8's grid half (56³ against 80³) missed by round-off | the free mean field's words and the pinned one's B3 withheld |
+| Amendment 2, after the words of read 2 | two computations rewritten with no finite difference and no subtraction of large numbers | read 3 gives those words; not blind: read 2's numbers pointed to them |
+| Read 3, the record | every check met but C-16: the averaged against the full equations, slopes $`-0.42`$ to $`-0.55`$ in $`\varepsilon`$ against $`1 \pm 0.15`$ | none: C-16 guards only the averaged coupling of tilted long axes, which carries no word |
+
+Our corrections. Read 2 missed C-8's bar on three numbers of 124, not two as amendment 2 first stated: the guard written after read 1 had raised every bar at $`\lambda = 0.30`$ to $`1.6 \times 10^{-15}`$, which hid the third, a defect, since the plan allows no change of a bar. Read 3 meets the bar as worded on all 124, the worst at 0.25 of it. Before the freeze, a start stopped above the clock's energy was read as the global least; the scripts' writing and their audit both missed it, and a reading of the test output found it. Four identities ran their numerical side at 60 or 20 points where the plan says 200.
+
+### 5. A second step, on a body that can stretch (M5.71.4)
+
+A rigid entity's split is part of its shape and cannot grow with the charge (M5.71.3). So we opened a short derivation beyond the series' first bound (M5.71.1 to M5.71.3), on one body that can stretch, read with your labeled paths (G1) in mind and with your papers (review 3.0, clock paper 4.0). Your labeled paths, "the comoving coordinates of continuum mechanics", are "the effective theory of fluids, solids and supersolids" (Sec. 13.2, S for the structure): we read them, for one entity, as a body with a uniform deformation $`F = B U`$ (turn $`B`$, stretch $`U`$, kinetic energy $`\tfrac{m}{2} \mathrm{tr} (\dot F^{T} \dot F)`$). Your unbroken "internal minor rotation", "an internal twin of the clock (H: a candidate for a conserved internal charge)" (Sec. 13.2), we read as the body's second charge, its circulation $`C`$ beside its angular momentum $`L`$. Your "auxiliary microrotation locked to ½∇×ξ" (Sec. 13.3, S, C) we read as a lock of the body's turn to the medium's displacement. These identifications are ours, not your papers'. In the cross-section $`F = R(\alpha) \ \mathrm{diag}(p, q) \ R(- \beta)`$, with the split $`\delta = p - q`$ and $`s = p + q`$, the two charges and the turning energy are (N3) of the findings:
+
+```math
+L = \frac{\partial T}{\partial \dot\alpha} , \qquad C = \frac{\partial T}{\partial \dot\beta} , \qquad T_{\mathrm{turn}} = \frac{(L + C)^{2}}{4 m \ \delta^{2}} + \frac{(L - C)^{2}}{4 m \ s^{2}}
+```
+
+A pattern turning through a body at rest has $`L = C`$ and only the first term, an inertia quadratic in the split; a body turning whole has $`L = - C`$ and only the second.
+
+| Body | The Law | Why |
+| --- | --- | --- |
+| free | ZERO AT EVERY CHARGE | turning whole has an inertia that does not vanish with the split, so the least state at fixed $`L`$ has none |
+| locked to its neighbors only | ZERO AT EVERY CHARGE | that lock costs nothing on bodies alike, so it reads as the free body |
+| locked to the medium's displacement, $`\kappa / k = 10^{-2}, 1, 10^{2}`$ | THE LAW, B1 to B4 MET | the body does not turn and the pattern turns through it, with the inertia $`m \delta^{2}`$ |
+| irrotational, $`C = 0`$ | THE LAW, B2 LACKS | its inertia $`m (p^{2} - q^{2})^{2} / (2 (p^{2} + q^{2}))`$ is $`m \delta^{2}`$ at leading order only |
+
+As in M5.71.3, the words of this section and of section 6 were known before the run, from the definitions and the plan's probes (a deformed drop or a vibrating ring carrying angular momentum this way is textbook mechanics): the run certifies them, it does not discover them. Only the channels of section 7 were not known. On the locked body the exponent reads 0.500000000017, the rate tends to $`\Omega_c = \sqrt{k / m} / 4`$, and both spring laws give the same words. The field's raw kinetic term, $`\tfrac{m}{2} \mathrm{tr} \ \dot Q^{2}`$ with $`Q = (F F^{T})^{1/2}`$, follows from the body's inertia when its turn is held ($`B = 1`$): a step checked in symbols, not an assumption. Every word on the locked body holds for the medium taken at rest.
+
+"Free: no clock" rests on a reading: the angular momentum held and the circulation free to adjust, as in a body whose inside rubs against itself. Under the other reading, $`C`$ held at $`L`$, (N3) gives the free body the locked body's energy at $`J = 2 L`$, the energy from which that body reads the law; no word was read under it.
+
+### 6. What the lock costs
+
+With a material long axis ($`\ell = 2`$, in three dimensions) only the full lock holds the axis, and only above a threshold. In the limit of small charge, with the stretch held, and with $`\Omega_c = 0.1443 \sqrt{k / m}`$ the clock's rate of this body (not the cross-section's $`\sqrt{k / m} / 4`$ of section 5),
+
+```math
+\kappa_c = \tfrac{1}{2} \ m \left( \ell^{2} + 1 \right) \Omega_c^{2} = 0.05208 \ k \qquad (\ell = 2)
+```
+
+| Lock | B5 | Smallest Tilt Curvature At The Clock (Hooke's Law) | The Global Least |
+| --- | --- | --- | --- |
+| none | LACKS | $`-3.0 \times 10^{-5}`$ | a turn about an axis at 90° to the long axis, at 0.4 of the clock's energy |
+| twist about the long axis only, $`\kappa / k = 10^{-2}, 1, 10^{2}`$ | LACKS | $`-0.108`$ at each | the word rests on the saddle |
+| full, $`\kappa / k = 10^{-2}`$ | LACKS | $`-0.0888`$ | a state tilted by 0.10° to 10.4° |
+| full, $`\kappa / k = 1`$ and $`10^{2}`$ | MET | 1.89 and 199.9 | the clock |
+
+Computed with the stretch held: 0.05210 k at $`J = 10^{-6}`$; relaxed, as B5 reads it: 0.0533 k to 0.0544 k. B5 was read at the three stiffnesses only.
+
+The price: a texture of the long axis that the displacement does not follow costs the full lock $`2 \kappa (1 - \cos \theta)`$ per body, with no gradient in it, the hedgehog among such textures; the lock to the neighbors prices gradients only. Beside it, your Table 4 cell: "clock branch protected: tilts gapped, rotor barred" by a "Cosserat optical gap (C)".
+
+### 7. Does the clock keep its charge
+
+Your condition: "The price is leakage (S). Massless modes that carry the charge let a broad cloud take it at vanishing cost. A mode gap above ω, or a quantized sector, is needed" (clock paper, § 4.2), and a free twist must "close its open torsional channel at the clock rate" (review, p. 78, C). What was read: the small waves of one model medium on a cubic lattice (the displacement $`\xi`$, each body's deformation, the lock $`\mu_c`$, and a direct coupling $`A`$ of neighboring shapes, our construction, the one that gives the field its gradient term), at 192 points of one grid. A uniform clock at small charge is the uniform stretch wave, at $`\omega_0 = \sqrt{2 (\mu_e + \mu_m) / m}`$.
+
+Along the axis of the turn the split is one wave, with the bend $`A / m \omega_0`$: FLAT without the direct coupling, HOLDS TOGETHER with it, by the sign of the body's own quartic ($`-3 k / 1024`$ under Hooke's law, $`-3 k / 128`$ under the second). That word is a sign condition at small charge, not a lump's stability in three dimensions; and the sign is the free body's: held in the medium, it turns positive under the second law above $`\mu_e / \mu_m = 3.2`$, inside the grid (printed, no word). Along that axis, at none of the 192 points does a wave that the turning split can feed have the clock's frequency: waves of that frequency exist there, since the spectrum depends on the length of the wave vector only, but the split does not overlap them. Off that axis 81 points have a wave it can feed (39 across it on a lattice axis, all 81 on the body diagonal), at $`k_* a`$ from 0.51 to 5.25, near the lattice scale, opened by that same coupling. The grid: $`\mu_c`$ = 0, 0.3, 1, 3; $`\mu_m`$ = 0.25, 1, 4; $`A`$ = 0, 0.05, 0.2, 1; $`m`$ = 0.08, 0.25, 1, 4, in units $`\mu_e = \rho = a = 1`$.
+
+| Direct Coupling A | 0 | 0.05 | 0.2 | 1 |
+| --- | --- | --- | --- | --- |
+| Points With A Channel, Of 48 | 0 | 8 | 30 | 43 |
+
+The wave found first: a stretch wave at 36 points, the body's turn at 29, the longitudinal wave of the displacement at 8, a transverse one (your light) at 4; at 4 points the shares of the body's turn and a stretch wave are equal to round-off. The body that fills its cell ($`m = 0.08`$) has them at 13 of 48 points. This part was not known before the run.
+
+The trade-off: the coupling that gives the field its gradient term, and that the sign condition above needs for a lump to hold together, is the one that opens the channels. This says nothing on a clock actually built, on times, or on your medium; a lump reaches a channel only through its content at $`k_*`$. In your Table 7's terms: the pattern's turn is free (ii), the body's is pinned, (iv) at $`\kappa / k = 10^{-2}`$ and (iii) at 1 and $`10^{2}`$, by its gap $`\sqrt{\kappa / m}`$ against the clock's rate; your p. 78 excludes (iv), a gap below the clock, by stable electrons. Your item 249 reads beside this: a static minor deformation does not localize on a matched core; nothing in this task bears on it, since no core was built.
+
+### 8. What M5.71.4 rests on
+
+Its plan was audited, rewritten and rechecked, its words fixed before the run; it was not posted to you first. Read 2 is the record: every check met, all 103 words with an expected word as expected.
+
+| Item | What Happened | What It Changed |
+| --- | --- | --- |
+| Amendment 1, before the freeze | an audit of the script corrected our plan's wave part in six points, among them the gap $`\sqrt{\kappa / m}`$ (not $`\sqrt{2 \kappa / m}`$), the word along the axis only (across it the split feeds three waves, two not clocks), five directions and the whole zone, and the known answer of the check that guards the lock's tilt | no expected word of the other parts |
+| Read 1 | check K-2's failing input turned the locked body inside out ($`\det F \lt 0`$), outside its domain | 63 words withheld, 12 outcomes NOT DECIDED |
+| Amendment 2, after the words of read 1 | that start changed, one fifth as strong, and $`\det F \gt 0`$ is now tested on the check's known answer too; the record did not separate leaving the domain from the finite set of spring directions as the cause | read 2 gives them; not blind |
+
+Readings: the cross-section's global least from 3 converged starts where B5 asks 20 (looser); the neighbor lock's step a definition (looser); 72 channels in the incompressible medium in the record, 74 on a recount (no word rests on it). Amendment 2 first counted 8 withheld outcomes, not 12; corrected, dated. The last revision of the findings was not read again by the second reader.
+
+### 9. Where the series stands
+
+Our test of value, stated on December 13 before any work: a level below the field earns its place if it fixes inputs of the field or predicts a difference; "If it only rebuilds the field with more freedom, we would say so and stop." M5.71.4 reads exactly that: the bodies that give the law remove no input and predict no difference, REBUILDS WITH MORE FREEDOM.
+
+So the series stops unless you see a further step worth taking. What remains is a mechanism, not a number: where the kinetic term comes from (the body's inertia under the lock); what bars the rotor and at what price (the full lock, above a threshold, at a cost per body on every texture the displacement does not follow); whether light, the gradient term and a clock that keeps its charge fit in one medium (open: the coupling that gives the second opens channels for the third). Candidates we can see, none opened: a coupling of three or more entities, the first that could carry the commutator quartic; your labeled paths with the long axis free of the lock; your gauged sector, so far only the comparison.
+
+### 10. M5.75, and what is next
+
+M5.75 has not started. The order you gave on December 16 stands: M5.75 first, and the same kick with $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^{2}`$ added only if it confirms your expectation. We plan to run it after your answer to this post, beside the next task of the series if there is one, alone otherwise. In its plan's terms it is 18 runs, about $`2.8 \times 10^{9}`$ sampled node-evaluations at its caps, inside one go capped at 48 hours of wall time.
+
+Two things would help that run and what follows it. You wrote that M5.71.3 "finds REPRODUCES" for the gradient term; it now has, with the coefficient $`K a^{2}`$, and M5.71.4 adds that the same coupling opens the channels of section 7. And the kick with the term has no plan: it needs a coefficient, the line and its two vectors solved again (both are stationary only without the term), and a reading of a line's energy that then grows with the logarithm of the wall's radius, since the plain term prices every winding of unequal eigenvalues outside the core. With your numbers we could plan it while M5.75 runs (questions 5 and 6). M5.76 still needs its plan. Nothing else is promised.
+
+### 11. Questions
+
+Every default lets the work go on or stop cleanly.
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | (series) Is a mechanism that removes no input worth a further step of the series, or does the series stop as its rule says? | it stops, and the records stay |
+| 2 | (series) If it goes on, which candidate comes next: a coupling of three or more entities, your labeled paths with the long axis free of the lock, your gauged sector, or another? | none opened until you name one |
+| 3 | (series) May the lock hold the long axis too, given that it then prices, per body, every texture of the long axis that a displacement cannot follow? | no reading taken |
+| 4 | (series) Are the displacement that carries your light and the body that carries the clock meant as one medium? And is the direct coupling of neighboring shapes, which gives the gradient term, meant to be weak against the lock? | no reading taken |
+| 5 | (the kick with the gradient term) Which coefficient should $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^{2}`$ carry, relative to the key's coupling and pin? | not planned without your number |
+| 6 | (the kick with the gradient term) Should the line and its two vectors be solved again with the term first, and is a line energy that grows with the logarithm of the wall's radius acceptable there? | solved again; the growth printed, with no word |
+| 7 | (M5.75) Do you agree that the quartic and the potential balance at a size under uniform scaling, so that the reason for the gradient term is the directions the commutator does not price? | our reading stands on the M5.75 page, and no word depends on it |

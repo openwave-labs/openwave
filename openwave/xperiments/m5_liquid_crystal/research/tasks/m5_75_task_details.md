@@ -2,7 +2,7 @@
 
 > Opened 2026-12-16 at the review of [M5.74](m5_74_task_details.md), whose descents reached no endpoint and whose fall in energy was, at 13 of its 17 stops, a property of the grid's angular sampling ([findings](m5_74_findings.md) § 8b). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; not run.** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. The plan was posted and answered on 2026-12-16 (UTC), every default standing; nothing runs before the user's go.
+**Status: planned on 2026-12-16 (UTC), audited once, revised, rechecked and revised again; run under the user's go of 2026-12-18 (UTC) ([findings](m5_75_findings.md)); reviewed and closed on 2026-12-19 (UTC).** The TASK PLANNING below fixes the energy, the starts, the routes of descent, the ladder of resolutions, the readouts, the words, the controls and the budget before any run. The plan was posted and answered on 2026-12-16 (UTC), every default standing, and the author's answers of 2026-12-18 (UTC) change nothing in it; nothing ran before the user's go.
 
 ## The task
 
@@ -38,6 +38,16 @@ The plan went out on 2026-12-16 ([discussioncomment-20461095](https://github.com
 **The next task the author names,** if the run confirms the expectation: the same kick with ½ tr(∂Q)² added. It is not opened here. Its plan would have to settle two things first: the line and its two vectors are stationary for the functional without the term, so both are solved again with it; and the plain term prices every winding of unequal eigenvalues outside the core, so a line's energy grows with the logarithm of the wall's radius (the capstone 6.6 asks for no quadratic stiffness of the charge axis outside the core, where a point charge's energy would grow linearly with the radius). It also meets the second item of [M5.76](m5_76_task_details.md), a quadratic term on the minor block only.
 
 **Gate.** The plan's post and the author's answer are done; what is left is the user's go.
+
+## The author's answers of 2026-12-18 (UTC)
+
+The post on [M5.71.3](m5_71_3_task_details.md) and [M5.71.4](m5_71_4_task_details.md) ([discussioncomment-20501804](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20501804)) carried the scaling point of the section above as a question, and two questions on the task the author named after this one. The author answered in a reply under it ([discussioncomment-20504117](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20504117); [thread record](m5_32_convo.md); evidence, not resolution). No word, bar, start, route or control of this plan changes.
+
+**The scaling point.** "Agreed, and the unpriced directions can be named exactly. The commutator $`[\partial_i Q, \partial_j Q]`$ vanishes identically when all gradients commute: on every texture that depends on one coordinate only (walls), and on every texture whose twisting shares one axis, so that $`\partial_i Q = \partial_i \varphi \ [J, Q]`$ for one generator $`J`$. That second case includes a line's cross-section winding about the line. There the quartic is zero, and that is where the kick can fall (S)." The author adds that this is what paragraph 26 of the capstone means by "wherever the charged axis supplies the second gradient". The grade S is the author's. The two cases are one line of algebra each; the second was checked symbolically for an unequal pair at fixed eigenvalues, and where the eigenvalues change in space the commutator of the same winding is not zero ([`m5_77_scaling_check.py`](../scripts/m5_77_scaling_check.py), checks 5 and 8): it is proportional to the split times the cross product of the split's gradient with the winding's, the radial change meeting the angular one. So on a line the quartic vanishes outside the core and not inside it, which is how question 2 of § 11 put it. It sits beside the expectation of 2026-12-16 and carries no word. As the section above says, the functional of this task is not the commutator quartic alone.
+
+**The task after this one, [M5.77](m5_77_task_details.md).** The author's answers on the kick with ½ tr(∂Q)² (a rule for its coefficient, the second solve of the line, a check on the line's energy, and an expectation dated before that run) are recorded on its page. It stays behind this task's result, as the author conditioned it on 2026-12-16.
+
+**Gate.** The answer that the roadmap row waited for is in; what is left is the user's go.
 
 ## TASK PLANNING (2026-12-16)
 
@@ -401,3 +411,42 @@ Read before the plan was written: M5.74's task page and findings, its summary (t
 | an escalation of $`n_E`$ within the go after a missed check | a rule chosen after a reading; a missed check is an outcome (§ 1) |
 | an endpoint's stability against bending and helical perturbations | the cross-section only (M5.74 § 1) |
 | the time evolution, any kinetic term; a value of the continuum functional | a descent of the static functional |
+
+## TASK REVIEW (2026-12-19 UTC; approved the same day)
+
+**Task Duration:** 11:29 (from the go to the review; one go, two reads of the serial part)
+**Usage Cap Triggered:** NO
+
+**Results.** The run went through from one frozen set of scripts: 18 runs, the fourteen controls met at their first try, each failing input failing, the stored files of M5.70, M5.73 and M5.74 unchanged ([findings](m5_75_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| The ladder's outcome for each of the two kicks: NOT DECIDED | ✅ measured: no endpoint on any resolution, and the content at the two top numbers of each rung at most 4.8e-08 where MOVES TO THE GRID'S LIMIT asks 0.1 |
+| The energy of each kick, and the two spectator choices: NOT DECIDED; the end of each kick: NOT CONVERGED | ✅ measured: every run of the record route spent its 300 steps |
+| Against the author's dated statements: no statement | ✅ by the plan's tables |
+| The fall from the start at the stops: 0.498 to 0.510 of the line's energy on A24, A36, A48 and B24, for both kicks | ✅ measured, with no word: an upper bound on the lowest (F1) reachable from the start; (F4) and (F5) held at every check, the same on four times the angles, on twice the Gauss points and in the lab frame |
+| Where the fall sits: the term A2 0.33, the pin 0.17, the commutator under 0.01 of the line's energy; the number 3/2 holds 0.93 of the change and the number 0 holds 0.07; by radius between 0.01 and 1 | ✅ measured, with no word |
+| The stops: 916 to 2849 values below the band, against 88, 136 and 184 at the line; the mean change per step over the last 50 steps about 3e-04 of the line's energy, negative | ✅ measured: no stop is near a minimum |
+| The second route: one run ended at its first trust-region step (no factorization succeeded) after a fall of 0.0014; the other fell by 0.531 with (F4) at 0.66 of its bar | ⚠️ a print: the one fall of the record that stands close to its sampling bar |
+
+![The drop below the line along every descent, against the trust-region step, on 3N and on 6N angles](../plots/m5_75_descent.png)
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The ladder's rule had two outcomes and neither covered what the runs did: a fall of half the line's energy at the kick's own numbers with no endpoint inside the cap. The rule read NOT DECIDED and no energy word was given | wrong diagnostic for the regime |
+| The cap of 300 steps, fixed before the run, decided the end word; the energy was still changing at every stop | ceiling-to-point creep (guarded: the stops are upper bounds with no endpoint word) |
+| The radial profiles of one readout were not stored | the definition of done, missed in one readout |
+
+**Checks of the record.** The code was read by a second and a third reader before anything ran on the stored line, and again after its fixes: 5 blockers, all in the saving, resuming and word paths, were fixed before the freeze. The numbers check recomputed the page's cells, every word and every hash and found two mismatched labels. A reader of the record found the words to follow from the files and listed one false sentence and fourteen points of wording and disclosure. All were folded; the fold was read by the maintainer and not by a further reader. The writers and the readers of the record were of one kind, so the maintainer read the findings page and the figures against the result files.
+
+**Deviations from plan.** (1) The first launch stopped before any run on a defect of the launcher's gate; the read was repeated from the start under a second frozen identity, the first kept whole and compared. No rule of the plan covers a defect of the launcher: a decision of the run took the code-fault row of M5.74 § 8 as the nearest rule, and the change between the two frozen sets holds two lines beyond the gate that touch no arithmetic (findings § 11). (2) Six control inputs ran at their own input before the freeze, each recorded with its reading (findings § 7). (3) The readings of findings § 12, eight of them laxer than the plan's words (D-1, D-3, D-7, D-18, D-25 and three of the rows added after the record's reading); no word rests on any, and the "met" of seven controls rests on a reading, each named there. (4) The radial profiles of O2 were not stored.
+
+**Action needed.** The descents continued from their stored stops to an endpoint, with a rule that has an outcome for a fall at the kick's own numbers: joined to [M5.77](m5_77_task_details.md) on the user's decision, with no new task. The results go to the author in one post, with the order of the open tasks asked there.
+
+**Scope**: 18 descents of the discrete energy (F1) at one key and one wall, from the stored ½ line kicked at ν = 3/2 on four resolutions, each stopped at its cap or by its factorizations; no statement on an endpoint, a spectator split, the equality of the two choices, a fall into the grid's limit, the continuum, or a motion in time.
+
+**Findings.** From both kicks and on all four resolutions the kicked ½ line lowered its energy by half within 300 steps and was still descending, with the change at the kick's own angular number and the sampling checks held. No descent reached an endpoint, so the plan's rules read NOT DECIDED and NOT CONVERGED. The content did not move toward the top numbers of any rung.
+
+**Research docs created / updated.** [`m5_75_findings.md`](m5_75_findings.md); [`m5_75_summary.json`](../data/m5_75_summary.json); the scripts [`m5_75_energy.py`](../scripts/m5_75_energy.py), [`m5_75_descent.py`](../scripts/m5_75_descent.py), [`m5_75_run.py`](../scripts/m5_75_run.py), [`m5_75_report.py`](../scripts/m5_75_report.py); the figures [`m5_75_descent.png`](../plots/m5_75_descent.png), [`m5_75_ladder.png`](../plots/m5_75_ladder.png) and [`m5_75_sections.png`](../plots/m5_75_sections.png); two rows of the [registry of recipes](../m5_theory_canonical.md) (§§ 5.4, 6); this page.

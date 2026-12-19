@@ -1,0 +1,44 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20526159
+author: JarekDuda
+posted: 2026-12-18T20:07:49Z
+version: as first posted
+sha256: 9d57d01bc6e6119373f50c8c0d6015db05b1bf51f01973c50d094370ac6fca40
+archived: 2026-12-18
+==== verbatim text below this line ====
+**New main paper: From a grandparent SO(4) to neutron stars (v1.0)**, doi:10.5281/zenodo.25397022 (PDF, LaTeX source, scripts)
+
+The capstone (v6.7) now collects 293 items. To make the search for the final Lagrangian easier to follow, the work continues in a different form: one paper that follows a single field along the chain, level by level. Sol (ChatGPT) runs the rounds, and Claude replays them (SO4-L1 to L15, all checksums pass) and writes them up. Two external reviews are folded in.
+
+**The chain.** M = E g⁻¹ Eᵀ is a real symmetric 4×4 tensor, with E a mixed, tetrad-like field. Its internal SO(4) is the Higgs sector's custodial SU(2)_L × SU(2)_R. It breaks in three steps:
+- the Higgs 4-vector n gives W, Z and ρ = 1;
+- the top eigenline u aligns with n and gives the pions;
+- the lower block holds the charge axis e₁ and the minor-plane twist.
+
+Charge is the degree of the body charge axis (F = ½(Ω[ẽ₁] + Ω[N]), exact). There is one photon, the electroweak one, so α is derived, not an anchor.
+
+**What stands (S exact, C computed):**
+- a regular, finite-energy charge core, with the sign of charge from the orientation of E (S/C);
+- spin ½ from the SU(2) lift of the frame: twist weights ½, 1, 2 and Chern numbers 1, 2, 4 (S);
+- the clock: the doublet phase at mc²/ħ (de Broglie) and the frame at 2mc²/ħ (Zitterbewegung), from the electron-number ladder;
+- the nucleon's rotation, measured twice: (Δ−N)/3 = 97.7 MeV from the spectrum, against 92.6 MeV from the isoscalar moment and radius;
+- paired nucleons cancel in nuclear moments;
+- Pauli exclusion as doublet interference, |⟨χ_n|χ_m⟩|² = (1 + n·m)/2 (S).
+
+**Constraints, stated as such:**
+- g_A ≈ 0.91 and σ_N ≈ 22 MeV: an axial and scalar sector is missing.
+- Hydrogen against muonic hydrogen bounds an electron's static charge spread to ≲ 0.17 fm. There its classical Coulomb energy is ≥ 2.5 MeV, so the 511 keV is not classical Coulomb energy.
+- The card's periodic field overbinds by about 290 MeV per baryon at n₀ (VMN rc10). The missing quantum sector must raise E/A and lower the pressure and curvature together. A uniform-cell neutron-star proxy (M_max = 2.63 M⊙, R₁.₄ ≈ 11.5 km) holds only if it does.
+
+**Where it goes.** Section 10 writes one candidate final action, ten anchors (G_N, G_F, m_H, m_W, m_Z, m_π, f_π, M_N, Δ−N, m_e) and nine gates: ππ scattering, the nucleon, nuclear one-pion exchange, neutron stars, the electron, m_π(v), no new light states, baryon number, and the electron's weak couplings. Milestone v2.0: one coefficient set passing G1–G7.
+
+**Where OpenWave could help most:**
+1. Your three lepton minima: do they have a ring, and what are their charge ⟨r²⟩ and form factor? The hydrogen bound (static ⟨r²⟩ ≲ 0.03 fm²) is the sharpest at-rest test I know.
+2. A twisting charge core on your grid: the magnetic moment and g from its currents. A degree-one axis twisting rigidly out to infinity has divergent energy, so where does the twist stop?
+3. Criticism of the gates, and of decision D4: the even pion-mass pin (m_π ∝ v) against the odd, GMOR one.
+
+Jarek
+
+<img width="1746" height="688" alt="obraz" src="https://github.com/user-attachments/assets/77c6964f-3521-49e4-8a88-6f5aefcb8c1d" />

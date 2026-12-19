@@ -1,0 +1,27 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20544533
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20544533
+author: JarekDuda
+posted: 2026-12-19T13:10:30Z
+version: as first posted
+sha256: a19209b8ee079e43f48a42352a9cac6388bcc5f6caf8f9ad23578a7e8c7c9212
+archived: 2026-12-19
+==== verbatim text below this line ====
+LdGS chain v2.0 released: https://doi.org/10.5281/zenodo.25397022
+
+Page 2 (table attached): OpenWave's 31 criteria with experimental anchors - here 14 green, 17 amber (14 dark = numbers partly agree), none red; M5 now 2/16/2/11.
+
+Changes since v1.0:
+- confinement dark: charge integer degree (no free fraction), fractional charge rolls along vortex as a point (5/18 in DIS), pinned linear term with sigma anchored,
+- muon decay dark: hedgehog swings mu->e axis shedding only nu_mu, anti-nu_e loops; tree rate from alpha, m_W, m_Z: 2.35 vs 2.197 us,
+- beta decay dark: with g_A anchored on mu_V, tau_n ~ 895-966 s, right signs of a, A0,
+- deuteron and 4He green in VMN's effective force (chiral-EFT style), natively still missing,
+- Delta is a piN resonance: spinning nucleon branch ends at Omega = m_pi (J = 1.344 < 3/2),
+- neutron star proxy in beta equilibrium: gravitationally bound, M_max ~2.63-2.67 Msun.
+
+Open: native string pin and sigma, electron's magnetization current (dipole), lepton doublet (D5), saturation.
+
+All Sol rounds L1-L21-T17 replayed, VMN rc34 folded in.
+
+<img width="1250" height="1493" alt="obraz" src="https://github.com/user-attachments/assets/da08947a-1143-4c29-aea7-22337a1eec92" />
