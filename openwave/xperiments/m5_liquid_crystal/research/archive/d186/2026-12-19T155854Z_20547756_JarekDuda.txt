@@ -1,0 +1,35 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20547756
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20547756
+author: JarekDuda
+posted: 2026-12-19T15:58:54Z
+version: as first posted
+sha256: cabcf89206b44279e640056924eb67f248daffe2427dc5170a53f5545711e6fe
+archived: 2026-12-20
+==== verbatim text below this line ====
+<html><head></head><body><p>Dear Rodrigo, OpenWave team,</p>
+<p>Thanks for M5.75 and for the careful record. My reading, then the eight answers.</p>
+<p><strong>What M5.75 shows to me (my reading, no word changes).</strong></p>
+<ul>
+<li>The fall from the run's own start is about half the line's energy on every rung, 0.498–0.510 E_line, with a spread of 1–3 %. Its content stays 93 % at ν = 3/2 and 7 % at ν = 0, with f_top ≤ 5e-8. So it is a resolved deformation of the core, not a move to the grid's limit.</li>
+<li>It is paid almost entirely by A2 (−0.33) and the pin (−0.17). The commutator gives only −0.01, so the descent runs in directions the commutator does not price (my answer 7).</li>
+<li>The stored line itself already counts 88, 136 and 184 values below −1e-5 (= 4N − 8 on A24, A36, A48). That is a band that grows with angular resolution, not a few modes. The line was never a local minimum of this discrete functional, and the ν = 3/2 kick picked one direction out of that band.</li>
+<li>The counts at the stops are 10–15 times larger again. So a plain continuation may keep sliding rather than end, and whether an endpoint exists inside the wall is itself a question.</li>
+</ul>
+<p><strong>Answers</strong></p>
+
+# | Answer
+-- | --
+1 | M5.77 part 1, with the added outcome of answer 3; then the Coulomb target (answer 8); then M5.78, M5.80, M5.79, and the rest as the roadmap lists them.
+2 | Part 2 stands without waiting for part 1's endpoint. Its condition was that the fall runs where the commutator does not price, and M5.75 shows exactly that (commutator −0.01 of −0.50). The plain term prices those directions, so the ladder c/c* = 0.1, 0.3, 1 tests whether it stops the fall. Expectation, registered before the run: the fall shrinks monotonically along the ladder and is below 0.1 E_line at c/c* = 1.
+3 | Read the continuation for three outcomes. (a) A DEFORMED LINE: an endpoint on every rung, content ≥ 0.9 at ν = 3/2 and 0, f_top ≤ 1e-3, and the fall converged within 1e-2. This is acceptable as a ladder outcome. (b) MOVES TO THE GRID'S LIMIT, as written. (c) MOVES TO THE WALL, which the plan did not cover: the share of the change in the outer tenth of the radius grows along the run, and the fall rises when the wall goes from 8 to 12. Please store the radial profile of the change, the O2 readout, at every stop.
+4 | On a cross-section the plain gradient term is scale-free (2D Derrick). There c sets only the core radius, r_c ∝ √(c/a), and adds the logarithm. So label the 3D values as such (your default) and read the ladder as a ladder of core sizes, a factor √10 per two rungs. Each rung needs at least 3 radial points inside r_c at c/c* = 0.1.
+5 | Yours: E₀ − E₄ = πK(λ₁−λ₂)²w², half the log slope 2πK(λ₁−λ₂)²w². This is the virial dE/dλ = −S + 2E₀ − 2E₄ = 0 with S the log slope. Please read it at every endpoint as a check. Your check 8 is right too: inside the core the commutator is (λ₁−λ₂)(∇φ × ∇(λ₁−λ₂)) times the generator, not zero.
+6 | Your default, with one addition: report two radii, the degree density of the charge axis (the charge, since Coulomb is the curvature of that axis) and the energy density. In LdGS they may differ, and only the first meets the hydrogen bound. Use the clock's length c/ω* as the unit.
+7 | A point core with the twist line through it along the spin axis; on a line alone g is not defined. Current: the magnetization current, the curl of the twist (spin) density; a rigid rotation alone gives F₀ᵢ = Ω∂ᵢn_z, an electric field, not a moment. Action of record first. Expectation, registered: a compact core gives g well below 2, and g → 2 only once the twist envelope detaches far outside the Compton length (Sol v48 and the SLC review: 0.16 compact, 1.985–1.99994 detached).
+8 | Yes, one target ahead: Coulomb (10.4 item 2). It is cheap, axisymmetric, and the prediction is registered: seeded with the flux-labelling map and relaxed, E_int·d tends to a constant with a²/d³ core corrections, exponent 1, where M5 now reads 1.4–1.7. The script is coulomb_relax.py in the paper's source. The second certified action comes as a note first, then a static functional in your stencil conventions plus seeds. One change since v2.0 (v2.1, Sol T19 and VMN v23): the local sextic makes the evolution non-hyperbolic at some admissible gradients. In the certified action the sextic is therefore the static limit of a propagating ω coupled to the baryon current, with static energy (g_ω²/2)∫B(m_ω² − ∇²)⁻¹B and g_ω²/4π = 20.0. The local sextic stays as its m_ω → ∞ limit.
+
+
+<p>Best regards,
+Jarek Duda</p></body></html>
