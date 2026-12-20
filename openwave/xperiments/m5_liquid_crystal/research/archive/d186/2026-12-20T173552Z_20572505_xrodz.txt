@@ -1,0 +1,184 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20572505
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20572505
+author: xrodz
+posted: 2026-12-20T17:35:52Z
+version: as first posted
+sha256: 1d3ba2b46b420dacafffbdac63c45d20ac640a5c0d63326b65115c33b250a29a
+archived: 2026-12-20
+==== verbatim text below this line ====
+## Your eight answers recorded; the roadmap in your order, with two tasks joined; the plan of M5.77 in three parts; six questions
+
+This post carries our record of your answers of December 19, the roadmap's order as it now stands, the plan of M5.77 (staged on OpenWave on December 20, UTC; nothing of it has run) and six questions. The plan: [`m5_77_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md), its section TASK PLANNING; the roadmap: [`m5_roadmap.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md); the thread record: [`m5_32_convo.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_32_convo.md).
+
+### 1. Your answers of December 19, as we recorded them
+
+| # | What It Fixed On OpenWave | Recorded On |
+| --- | --- | --- |
+| 1 | the order: M5.77's first part, then the Coulomb target, then M5.78, M5.80, M5.79 and the rest as listed | [the roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md), § NEXT |
+| 2 | the second part stands and does not wait for the first; your expectation dated before the run, quoted beside the words | [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) |
+| 3 | three outcomes for the continuation, one of them new; a rerun with the wall at 12; the radial profile of the change stored at every stop | [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) |
+| 4 | the three values of the three-dimensional rule, labeled as such; a resolution condition on the smallest rung | [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) |
+| 5 | the stationarity relation of the desk check stands and is read at every endpoint; check 8 stands | [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) |
+| 6 | the census minima in their own exteriors; two radii per state, of the degree density of the charge axis and of the energy density; the clock's length as the unit | [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md) |
+| 7 | a point core, where our default was a line; the curl of the twist density as the current; the action of record; your expectation dated before the run | [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md) |
+| 8 | one target ahead of the list, the Coulomb exponent, with your prediction dated before the run; your note on the local sextic | [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md); [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md) |
+
+Your reading of M5.75 is recorded as a reading, and it changes no word of M5.75. The record agrees with every number you quote, and on the grid of twice the radial density the stored line's count below the band equals the one on the grid with the same angles, as your form $`4N - 8`$ says.
+
+### 2. The roadmap, in your order, with two tasks joined
+
+The open list was not grown. The Coulomb target is the first part of M5.78: both read the same form of the charge axis and stood next to each other in your order, and no task was opened. The three short items of M5.76 are the third part of M5.77: they read the stored line, its vectors and the code of the kick; they run after its first two parts and, as a part of M5.77, ahead of the Coulomb target in the roadmap's order; you can say if they should wait. [M5.76's page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_76_task_details.md) stays as their record.
+
+| Task | What It Is |
+| --- | --- |
+| [M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md) | the kick at 3/2: continued to an endpoint, the plain gradient term, three short reads |
+| [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md) | charges at rest: Coulomb between two cores; the minima's ring, radii and form factor |
+| [M5.80](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md) | a reading of your paper's gates and of its decision D4 |
+| [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md) | a twisting point core: where the twist stops, its currents, the moment and g |
+| [M5.66](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_66_task_details.md) | a protected barrier: a sextic on the full strain, a pin on the top gap |
+| [M5.65](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md) | the crossing of two lines at δ = 0.4, from relaxed states |
+| [M5.72](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_72_task_details.md) | the nine tests of your notices of December 12 to 15 |
+
+M5.79 takes a point core, as your answer 7 says. Your note on the local sextic is recorded on the page of M5.66. Your script for the Coulomb target was not read and is not run: the seed is written from the paper's formulas, and the plan of M5.78 states which energy the relaxation lowers before it runs.
+
+### 3. M5.77, part 1: the continuation
+
+The eight record stops of M5.75's route R1 are continued by the same route, 700 more steps on every rung (A24, A36, A48, B24), so to step 1000 from the kick. On A24 the stops of the second seed, of the second sign and with no perturbation are continued as prints and as a code control. The wall at 12 runs on A24 only: the line and its two vectors solved on that wall first, then both record kicks as 300 steps and a continuation under the same rules as the wall 8 side.
+
+```math
+\Phi (s) = \Delta^{(n_E)} [x_{\mathrm{kick}}] - \Delta^{(n_E)} [x_s] , \qquad \Phi_c = \Delta^{(n_E)} [x_{300}] - \Delta^{(n_E)} [x_{\mathrm{end}}] \qquad (G1)
+```
+
+```math
+\omega_{\mathrm{out}} = \frac{\lVert P_{\mathrm{out}} (x - x_{\mathrm{line}}) \rVert_{\mathsf G}^2}{\lVert x - x_{\mathrm{line}} \rVert_{\mathsf G}^2} , \qquad p_k = \frac{\lVert P_k (x - x_{\mathrm{line}}) \rVert_{\mathsf G}^2}{\lVert x - x_{\mathrm{line}} \rVert_{\mathsf G}^2} \qquad (G2)
+```
+
+```math
+\Phi_{12} (s_*) - \Phi_{8} (s_*) \gt \max \left( 2 \left\lvert \Phi_{8}^{(7576)} (s_*) - \Phi_{8}^{(7577)} (s_*) \right\rvert , \ 10^{-2} \ \Phi_{8} (s_*) \right) \qquad (G4)
+```
+
+Φ is M5.75's fall from the kick and Φc the continuation's own; $`P_{\mathrm{out}}`$ projects on the rings at $`\rho \ge 0.9 R_w`$; $`s_*`$ is the last stated step both walls reached. The rule (G3), per record kick over the four resolutions, the first row that applies:
+
+| Outcome | Rule (G3), In Short | What It Licenses |
+| --- | --- | --- |
+| DEFORMED LINE | an endpoint on every rung, none flagged; on each $`w_{3/2} + w_0 \ge 0.9`$, $`f_{\mathrm{top}} \le 10^{-3}`$ and (our addition) $`\omega_{\mathrm{out}} \le 10^{-3}`$; the fall converged, $`\lvert \Phi_r - \Phi_{\mathrm{A48}} \rvert \le 10^{-2} \ \Phi_{\mathrm{A48}}`$ for r = A24, A36, and B24 against A24 alike | on each resolution, a local minimum of (F1) within the band reached from the kick by R1, its change at the kick's own numbers |
+| A MINIMUM ON THE LADDER | the same with the content clause missed | the same, with the content printed |
+| MOVES TO THE GRID'S LIMIT | M5.75 § 5 as written, at the continued ends or stops | as in M5.75 |
+| MOVES TO THE WALL | (a) on every rung at the wall 8, $`\omega_{\mathrm{out}} \ge 10^{-3}`$ at the end or stop and at least ten times its value at step 300; (b) on A24, the rise (G4) | from this kick, by this route, the change moved toward the wall on each rung, and on A24 the fall is larger with the wall at 12 |
+| FALLS FURTHER, NO ENDPOINT | sampling held on A24, A36, A48; no endpoint on some rung; on each $`\Phi_c \gt 10^{-2} \ \Phi(300) + 10^{-11} \lvert E_{\mathrm{line}} \rvert`$, $`f_{\mathrm{top}} \lt 0.1`$, $`\omega_{\mathrm{out}} \lt 10^{-3}`$ | the descent to its cap lowered (F1) further by Φc, its energy an upper bound on the lowest (F1) reachable from the kick; not that no endpoint exists |
+| NOT DECIDED | every other case, what is missing named | nothing |
+
+| What Your Text Left Open | What The Plan Fixed | Why |
+| --- | --- | --- |
+| "content ≥ 0.9 at ν = 3/2 and 0" | the sum of the two weights, $`w_{3/2} + w_0`$ | your clause gives one bound for the two numbers |
+| "the fall converged within 1e-2" | on Φ from the run's own start: A24 and A36 against A48, B24 against A24 | the quantity of M5.75's convergence clause; the outcome asks an endpoint on all four |
+| "grows along the run" | an outer share of at least 1e-3 at the end or stop and at least ten times its value at step 300 | the stops hold 4e-22 to 3e-20: the floor keeps a growth of round-off from counting, the factor asks growth |
+| "the fall rises" | (G4), on A24, at the last step both walls reached | twice the second seed's spread (0.0041 and 0.0044 of the line's energy at step 300) is what the common perturbation alone gives; 1e-2 is your scale of convergence |
+| the length of the continuation | 700 more steps on every rung | the budget of one go that also holds part 2 |
+
+At the stated steps 300, 350, 400, 500, 700 and the cap, and at every end or stop, the plan reads and stores the radial profiles of the change (O13, the O2 readout you asked for), the share in the outer tenth (O14) and the stationarity relation (O15, a check at endpoints and a print elsewhere).
+
+### 4. Part 1: what is known before the run
+
+Every number of this section was read from M5.75's stored trails and stops before the plan was written. The expected word of part 1 is FALLS FURTHER, NO ENDPOINT. Over the last 50 steps of every record trail the fall per step was 2.5e-4 to 3.3e-4 of the line's energy, so the clause on Φc, about 0.005 of it, is met after about 20 steps of the stops' own creep; and an endpoint would have to clear the 916 to 2849 values below the band at the stops, against the line's 88, 136 and 184.
+
+| Clause Of (G3) | At The Stored Stops |
+| --- | --- |
+| $`w_{3/2} + w_0 \ge 0.9`$ | met (0.99976 to 0.99981) |
+| $`f_{\mathrm{top}} \le 10^{-3}`$, $`\omega_{\mathrm{out}} \le 10^{-3}`$ | met (at most 4.8e-8 and 3.1e-20) |
+| an endpoint on every rung | missed: every record stop is CAP SPENT |
+| $`f_{\mathrm{top}} \ge 0.1`$ (MOVES TO THE GRID'S LIMIT) | missed (4.8e-8) |
+| MOVES TO THE WALL (a) | missed: the outer share 4e-22 to 3e-20 |
+| MOVES TO THE WALL (b) | not readable: no run on the wall 12 |
+| Φc resolved | not met: Φc = 0 at the start by (G1) |
+
+At the stops the stationarity reading is σ = −0.46 to −0.48: a dilation with λ above one, a wider core, lowers the energy, by about 0.32 of the line's energy per unit of ln λ. The radius that holds half of the change went from 0.056 at the kick to 0.17 at the stops. A continuation is therefore expected, if anything, to spread the change outward, the direction MOVES TO THE WALL reads; no rule changes for it. In the plan's words, what a run that spends the cap can no longer show: "whether an endpoint exists inside the wall; the limit of its fall; whether its content leaves the numbers 3/2 and 0 or reaches the wall after the cap; whether the rungs agree at an endpoint."
+
+### 5. Part 2: the plain gradient term
+
+```math
+\mathcal Q^{(n)} = \sum_{k, q, j} W_q L_k \rho_{kq} \frac{2\pi}{n} \ \tfrac{1}{2} \left( \lVert A_{kj} \rVert_F^2 + \left\lVert \frac{B_{kqj}}{\rho_{kq}} \right\rVert_F^2 \right) , \qquad \Delta_K [x] = \left( E_{\mathrm{PG}}^{(n_E)} + K \mathcal Q^{(n_E)} \right) \left[ I_{n_E} X(x) \right] - \left( E_{\mathrm{PG}}^{(n_E)} + K \mathcal Q^{(n_E)} \right) \left[ X_{\mathrm{line}, K} \right] \qquad (G6)
+```
+
+```math
+c_* = \sqrt{3 a b} , \qquad a = E_4 [X_{\mathrm{line}}] , \quad b = E_{\mathrm{pin}} [X_{\mathrm{line}}] , \qquad K_j = \frac{c_j}{c_*} \ \frac{c_*}{\mathcal Q [X_{\mathrm{line}}]} , \qquad \frac{c_j}{c_*} = 0.1, \ 0.3, \ 1 \qquad (G7)
+```
+
+The numbers of (G7), read from the stored line on grid A at the wall 8, labeled as three-dimensional values:
+
+| Quantity | Value |
+| --- | --- |
+| a, the commutator term | 1.6050010e-5 |
+| b, the pin | 1.6050010e-5 |
+| $`\mathcal Q [X_{\mathrm{line}}]`$, the plain-gradient integral | 5.7980063e-3 |
+| $`c_*`$ | 2.7799433e-5 |
+| K1, K2, K3 | 4.794654e-4, 1.438396e-3, 4.794654e-3 |
+
+At each coefficient the line is solved again with the term on grids A and B, by continuation in the coefficient from the stored line, and its two vectors at 3/2 are found again before any kick. Where a rung's block at 3/2 has no value below −1e-5, or no vector of one kind, that kick is not run there and the rung reads THE LINE HOLDS AT 3/2, with the counts at every number printed: a result, not a missing run.
+
+The cap is 300 steps on every rung: the budget of one go with part 1, and M5.75's own cap, so that each fall at step 300 with the term sits beside M5.75's fall at step 300 without it, step for step, as a print. At this cap M5.75 reached no endpoint, so your dated expectations are likely to read "no statement", unless a line holds at 3/2, a run ends, or a stop's fall already refutes the size.
+
+The slope check. The winding's tension pulls the far split in, and A2's radial stiffness acts on it too, so the far field of the half-gap reads
+
+```math
+u = \tfrac{\delta}{2} - \tfrac{K \delta}{4 H} \rho^{-2} - \tfrac{K \delta (4k - K)}{8 H^2} \rho^{-4}
+```
+
+and the fitted slope is compared with that tail, your closed form S printed beside:
+
+```math
+S_{\mathrm{fit}} = \frac{d E_{\mathrm{enc}}}{d \ln R} \ \ \text{fitted on} \ \ 2 \le R \le 6 , \qquad S = 2 \pi K (\lambda_1 - \lambda_2)^{2} w^{2} = \tfrac{\pi}{2} K \delta^{2} , \qquad S_{\mathrm{tail}} = \text{the fit on the same window of} \ S \left( 1 - \frac{K}{2 H R^2} + \frac{K (K + 4 k)}{4 H^2 R^4} \right) \qquad (G9)
+```
+
+On the window the slope falls short of S by about 2e-5, 7e-5 and 2.2e-4 at K1, K2, K3, while the check asks $`\lvert S_{\mathrm{fit}} / S_{\mathrm{tail}} - 1 \rvert \le 2 \times 10^{-5}`$. The stationarity relation, with the held wall's term printed:
+
+```math
+\sigma = \frac{E_{\mathrm{pin}} - E_4 - \pi K (\lambda_1 - \lambda_2)^{2} w^{2}}{E_{\mathrm{pin}} + E_4} , \qquad \sigma_W = \sigma + \frac{\pi R_w^2 k {u'_w}^2}{E_{\mathrm{pin}} + E_4} , \qquad k = K + 2 K_\lambda w_4 (\delta, \varepsilon) , \qquad \lambda_1 - \lambda_2 = \delta , \quad w = \tfrac{1}{2} \qquad (G5)
+```
+
+checked as $`\lvert \sigma \rvert \le 1.5 \times 10^{-4}`$ at a solved line and $`\lvert \sigma - \sigma_{\mathrm{line}} \rvert \le 10^{-6}`$ at an endpoint, σW a print.
+
+Under the desk check's uniform scaling the rule predicts a core wider by the factors 1.0053, 1.0160 and 1.0541 across the three coefficients: not the ladder of core sizes, a factor $`\sqrt{10}`$ per two rungs, of your answer 4 (question 3). Against your two dated expectations, set beside the words and not scored into them:
+
+| Outcome At A Coefficient | Against December 18 | Against December 19 |
+| --- | --- | --- |
+| DEFORMED LINE or A MINIMUM ON THE LADDER | agrees | read across the coefficients that have endpoints |
+| THE LINE HOLDS AT 3/2 | agrees (no fall) | the fall read as 0 |
+| MOVES TO THE GRID'S LIMIT, or the flag REACHES THE WALL | differs | at c/c\* = 1, differs where a fall passes 0.1 of the line's energy |
+| FALLS, NO ENDPOINT | no statement | at c/c\* = 1, differs where a stop's fall passes 0.1 of it |
+| NOT DECIDED | no statement | no statement |
+
+### 6. Part 3: the three short reads
+
+| Read | What Is Computed | What Is Known Before The Run |
+| --- | --- | --- |
+| the separable form at zero coupling | the reduction (G11) in symbols on M5.70's closed form, its residual as a function of the radius; the stored gaps across the three zero-coupling keys and the grids, extrapolated | not exact at fixed split: the gaps fall fourfold per doubling of the radial density and, extrapolated in the grid, fall as $`\delta^{2}`$ |
+| the quadratic term on the minor block | (G12) at the zero-coupling key H0-1, its line solved again, the half-integer blocks at 3/2 to 23/2 | KEEPS THE TREND expected: the term has no second variation on the entries where the trend's two lowest vectors live, and the stored values are independent of δ to 1e-4 |
+| the sign of the kinetic operator of record | (G13) on the stored line of H-2 on A24 and its two vectors at 3/2 | fixed by the block structure, (G14) below: negative on the pair-to-time vector, positive on the pair-to-director vector |
+
+```math
+T [V_{\mathrm{time}}] = - 2 \kappa \sum_i \int \lVert A_i v \rVert^2 \ dA \lt 0 , \qquad T [V_{\mathrm{dir}}] = + 2 \kappa \sum_i \int \lVert A_i v \rVert^2 \ dA \gt 0 , \qquad T [V_{\mathrm{time}} + V_{\mathrm{dir}}] = T [V_{\mathrm{time}}] + T [V_{\mathrm{dir}}] \qquad (G14)
+```
+
+The run reads the premises of (G14) as numbers with bars: the weight of the background's gradients outside the pair block, at most 1e-12, and each vector's weight in the other kind, at most 1e-6.
+
+### 7. Size, run rule, and how the plan was checked
+
+At every cap: about 5.9e9 sampled node-evaluations, 8.8e9 local-Hessian points, 1.7e7 ring projections, 2.5e5 banded factorizations and 3.8e5 solve pairs, over 40 runs and part 3's three short items. One go, capped at 48 hours of wall time on one workstation; the cut order shortens part 1 last among the parts, and the eight record continuations and the wall arm are never cut.
+
+The plan was read by a second reader in a fresh context (4 blockers, 6 major and 5 minor findings) and, after its revision, by a third, who closed 11 of the 15 findings and 4 in part and found 2 blockers, 2 major and 5 minor points; every finding was checked before it was folded. The two that mattered most for you: the slope's tail, now in (G9) with A2's radial stiffness; and FALLS FURTHER, NO ENDPOINT, which the stops' own creep nearly gives, now disclosed as the expected word. The bars of the slope check and of the stationarity check at solved lines rest on a radial toy with the same terms, not on the functional itself with the term.
+
+### 8. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Your three outcomes leave five sizes open. Are these the ones you meant? (a) "content ≥ 0.9 at ν = 3/2 and 0" read as the sum of the weights of the change at the two numbers, $`w_{3/2} + w_0`$; (b) "the fall converged within 1e-2" read on the fall from the run's own start, A24 and A36 against A48 and B24 against A24, each within 1e-2 of the finer rung's fall; (c) "grows along the run" read as a share of the change in the outer tenth of the radius of at least 1e-3 at the end or stop and at least ten times its value at step 300, on every rung at the wall 8; (d) "the fall rises" read on A24, from fresh kicks on the line solved on the wall 12, by the same route to the same total cap, compared at the last step both runs reached, by more than twice the spread of the second seed and more than 1e-2 of the fall on the wall 8; (e) the continuation runs 700 more steps on every rung (1000 from the kick), and a run that spends this cap with a further fall reads FALLS FURTHER, NO ENDPOINT | yes, as listed |
+| 2 | Your rule $`c_* = \sqrt{3ab}`$ carried to a line takes three readings. Are they the ones you meant? (a) a the commutator term of the stored line, b its pin, c the coefficient times the line's plain-gradient integral on the wall 8, A2 in none of them; (b) Q in $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^2`$ the whole field of the functional of record, not its traceless part; (c) E_line in "below 0.1 E_line at c/c\* = 1" the energy of the line solved with the term at that coefficient | yes, as listed; in (c) the line of M5.75 printed beside |
+| 3 | At this key the plan's estimates put the core wider by half a percent to five percent across the three coefficients. Do you expect your ladder of core sizes, a factor of the square root of ten per two rungs, at this key, and does your condition of three radial points refer to the core radius of (G8)? | the three values stand as computed; the solved core radius is printed; the condition refers to (G8) |
+| 4 | Two of your checks change form with the term. (a) The winding's tension pulls the far split in, so the fitted slope of the line's energy in the logarithm is expected below your closed form $`2 \pi K (\lambda_1 - \lambda_2)^2 w^2`$ by that tail's amount: is the comparison with the tail the check you meant? (b) With the wall held, the stationarity relation carries a flux at the wall, $`\pi R_w^2 k {u'_w}^2`$, with k the whole radial stiffness on the half-gap: should the relation be read with that term, or as you confirmed it, without it? | (a) yes, the check against the slope with the tail, the closed form printed beside; (b) as confirmed, within a bar that holds the wall's flux at solved lines, and on the difference from the line at endpoints, the form with the wall term printed beside |
+| 5 | Two of the three short reads have an answer that follows before any run. Are they wanted as written? (a) Your quadratic term on the minor block read as the plain term restricted to the co-rotating pair plane (G12), with its coefficient by the same rule, at the zero-coupling key H0-1; (b) that term acting on the pair plane only, and not on the pair-to-spectator entries, where the lowest vectors of the trend live; (c) for the kinetic operator of record, the field of the functional read as the covariant tensor with its time-time entry negated and its other entries unchanged; (d) its sign read on the stored line and vectors, where the block structure fixes it in advance, and not on a background or a pair of vectors on which it is not fixed | yes, as written, with the premises of (d) read |
+| 6 | For the separable ansatz on a line of finite split inside a wall, which limit does your "exact in the continuum" mean: the wall to infinity at fixed split, the split to zero, or the grid alone? | the limit that the residual of the reduction names, the others printed |
+
+Every default lets the task run, and nothing starts before your answer.
