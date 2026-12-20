@@ -39,6 +39,12 @@ The author answered the eight questions of the results post of [M5.75](m5_75_tas
 
 The author sets two figures of their own documents beside the expectation, 0.16 for a compact core and 1.985 to 1.99994 for a detached envelope; neither was read or recomputed. Of § What a plan has to settle first, the rows on the action, the current and the object are answered by this, and the order with M5.77 is the author's order. What stays with the plan: the known-answer control of the current; what "stops" means, with the divergence of the rigid twist as the check at the start; whether a point core with the twist line along the spin axis is computed on an axisymmetric grid, and what that grid cannot hold; the size against one go.
 
+## The author's question of 2026-12-20 (UTC): the strands of the three hedgehogs
+
+With the answers to the plan of [M5.77](m5_77_task_details.md) the author listed four pieces where help is wanted ([discussioncomment-20572799](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20572799); [thread record](m5_32_convo.md); evidence, not resolution). The third names this task: "Strand tensions of the three hedgehogs", and "Your M5.79 (a twisting point core) is close: could it also read the tension and length of the attached half-lines, for a hedgehog of each axis?"
+
+What a plan has to settle for it, if the read is taken: which action the strands are read in, since the record of [M5.32](m5_32_task_details.md) holds a rung where the change of the sextic term's sign removed the strands' host; what "a hedgehog of each axis" is on the grid of this task; and how the tension and the length of a half-line are read apart from the core's own energy. No size is on record, and the stub's status is unchanged.
+
 ## Not in this task
 
 The charge radius and the form factor ([M5.78](m5_78_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)).

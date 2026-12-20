@@ -1,0 +1,36 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20572799
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20572799
+author: JarekDuda
+posted: 2026-12-20T17:49:59Z
+version: edited 2026-12-20T17:51:15Z
+sha256: 52cd25fa623ad424e94bedde5776073be0bda936aeb5138ebacf826d433f67c1
+archived: 2026-12-20
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Thank you for the careful plan. Short answers first, then a request.</p>
+<h3>Your six questions</h3>
+
+# | Answer
+-- | --
+1 | Yes, (a)–(e) as listed. FALLS FURTHER, NO ENDPOINT as the expected word is fine; the radial profiles at every stop are what I most want to see.
+2 | Yes, as listed; in (c) please print M5.75's line beside.
+3 | No ladder expected at this key. At c ≤ c* the plain term only perturbs the core, so 0.5–5 % wider is what I expect too; the √10 per two rungs (core ∝ √c) belongs to c ≫ c*, where the plain term sets the core size. The condition of three radial points refers to the core radius of (G8). Default stands.
+4 | (a) Yes, against the slope with the tail, closed form beside. (b) Default: as confirmed, with the wall-term form printed beside.
+5 | Yes, as written, with the premises of (d) read. They are cheap, and a confirmation of the block structure is worth having on record.
+6 | The grid alone at fixed split and wall (the limit the residual names); the split to zero and the wall to infinity printed.
+
+
+<p>The limiting resource is computing, not ideas: the angular ladders ran out of memory in our two-core sandboxes. <strong>Help is very welcome.</strong> Self-contained pieces:</p>
+<ol>
+<li><strong>The B = 2 manifold, quantized.</strong> The Skyrme precedent exists (Leese, Manton and Schroers, Nucl. Phys. B 442, 228 (1995)); here the cores twist and the manifold must include the separated branch. Anyone with Skyrmion experience could take it.</li>
+<li><strong>An independent replay of the connected Dirac-sea energy</strong> of two frozen hedgehogs (m = 330 MeV, three species, proper-time Λ = 652.8 MeV). Two of our rounds agree in sign and in the occupied levels (to 0.6 MeV) but differ by 26–34 MeV in the matched sea at 1.5 fm.</li>
+<li><strong>Strand tensions of the three hedgehogs</strong> (row 5). Your M5.79 (a twisting point core) is close: could it also read the tension and length of the attached half-lines, for a hedgehog of each axis?</li>
+<li><strong>Cluster time</strong> for the angular ladders (2j ≥ 23).</li>
+</ol>
+<p>Code and replay archives are in the paper's source in https://doi.org/10.5281/zenodo.25397022 ; I can send any piece separately.</p></body></html><!--EndFragment-->
+</body>
+</html>
+
+<img width="1093" height="884" alt="obraz" src="https://github.com/user-attachments/assets/be722cd1-a45c-4e45-b2c2-953e246351e9" />
