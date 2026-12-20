@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the second of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub.** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. Its place in the run order is the author's to name.
+**Status: a stub; the author named the action, the current and the object on 2026-12-19 (the section of that date).** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. Its place in the run order is the author's to name.
 
 ## The ask
 
@@ -28,6 +28,16 @@
 | which object | a point core in three dimensions or a line's cross-section; the plain term behaves differently on the two (M5.77) |
 | what "stops" means | a minimization over the twist's profile at a fixed rate or a fixed angular momentum, with the radius where the twist rate has fallen by a stated factor as the reading; the divergence the author names is the check at the start (the energy of the rigid twist against the box radius) |
 | the order with M5.77 | on a line, M5.77 answers part of the question (the line solved again with the plain term); this task follows it or takes the point core first |
+
+## The author's answer of 2026-12-19 (UTC)
+
+The author answered the eight questions of the results post of [M5.75](m5_75_task_details.md) ([discussioncomment-20547756](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20547756); [thread record](m5_32_convo.md); evidence, not resolution), and placed this task after [M5.78](m5_78_task_details.md) and [M5.80](m5_80_task_details.md).
+
+| Question | The Author's Words | What It Fixes |
+| --- | --- | --- |
+| the action, the current, the object | "A point core with the twist line through it along the spin axis; on a line alone g is not defined. Current: the magnetization current, the curl of the twist (spin) density; a rigid rotation alone gives F₀ᵢ = Ω∂ᵢn_z, an electric field, not a moment. Action of record first. Expectation, registered: a compact core gives g well below 2, and g → 2 only once the twist envelope detaches far outside the Compton length" | the object is a point core, where the default offered was a line; the current is the curl of the twist density; the action is the one of record on OpenWave; one expectation dated before the run |
+
+The author sets two figures of their own documents beside the expectation, 0.16 for a compact core and 1.985 to 1.99994 for a detached envelope; neither was read or recomputed. Of § What a plan has to settle first, the rows on the action, the current and the object are answered by this, and the order with M5.77 is the author's order. What stays with the plan: the known-answer control of the current; what "stops" means, with the divergence of the rigid twist as the check at the start; whether a point core with the twist line along the spin axis is computed on an axisymmetric grid, and what that grid cannot hold; the size against one go.
 
 ## Not in this task
 

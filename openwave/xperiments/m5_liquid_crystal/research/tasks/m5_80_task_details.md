@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the third of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub.** No plan was written when this document was opened; nothing is read into a result before the paper is filed, a plan is written and the user gives the go. Its place in the run order is the author's to name.
+**Status: a stub.** No plan was written when this document was opened; nothing is read into a result before the paper is filed, a plan is written and the user gives the go. Its place in the run order is the author's to name; the author named it on 2026-12-19 (the section of that date).
 
 ## The ask
 
@@ -30,6 +30,10 @@ A desk reading with no run on a grid. Per gate and for D4: what the paper states
 | the standard of a criticism | each point quotes the paper, states a check that can fail, and gives its result; a point with no check is marked as an opinion |
 | the reader | the reading is made twice in separate contexts and the two are compared, as for every result of record |
 | what goes to the author | the points with their checks, in the post that reports the task; the author rules on each |
+
+## The paper filed, and the author's order (2026-12-19 UTC)
+
+The paper's second release (version 2.0, 92 pages) was filed on 2026-12-19 with its rows in [`_CITATIONS.md`](../../theory/_CITATIONS.md); its source and scripts were not. In the answers of that day ([discussioncomment-20547756](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20547756); [thread record](m5_32_convo.md); evidence, not resolution) the author placed this task after [M5.78](m5_78_task_details.md) and named one change made after that release: "the local sextic makes the evolution non-hyperbolic at some admissible gradients. In the certified action the sextic is therefore the static limit of a propagating ω coupled to the baryon current, with static energy (g_ω²/2)∫B(m_ω² − ∇²)⁻¹B and g_ω²/4π = 20.0. The local sextic stays as its m_ω → ∞ limit." The reading states which release it reads, and takes the candidate action with that change only from a text the author has published.
 
 ## Not in this task
 
