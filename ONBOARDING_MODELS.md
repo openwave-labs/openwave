@@ -27,6 +27,8 @@ That table is the platform's resource contract, and it is worth stating plainly 
 
 **What this means in practice.** Early on, the maintainer side funded most of the runs, because a comparison table with nothing in it convinces nobody and the database had to become non-zero first. That phase is over. Maintainer resources are now prioritized for running the platform: onboarding new models, reviewing pull requests, keeping the standards and the cross-model work in order, and honoring commitments already made. When resources are free, a maintainer can still help an author get scripts running, but that is help, not a guarantee, and it cannot be planned around. Bringing your own compute is what gives an author consistency.
 
+**One task per column is the maintainers' own.** The first task on a new column, the blind certification gate of [§ 3.2](#32-the-maintainer-sequence) step 5, is part of onboarding, and the maintainers run it on maintainer resources. It is the only one for a column admitted from now on: every task after it runs on the author's compute, or on a contributor's.
+
 **Why the resources are not pooled.** Sending tokens or compute to a maintainer to spend on someone else's behalf adds administration and puts a maintainer between a contributor and their own runs. The direct path is the useful one: spend the budget on your own runs, then open a pull request with the script and the note behind the result ([`CONTRIBUTING.md`](CONTRIBUTING.md) has the flow). Larger runs here are not blocked on permission, they are blocked on compute, so a contributor who brings tokens or machine time is bringing exactly the scarce resource.
 
 **The one exception: resource contributors.** Someone who wants to fund the science without running it is not writing scripts, so "spend it on your own runs" does not apply to them. That contribution is still not pooled into a general fund: it is earmarked to a named run, that run publishes its script and result like any other cell, and the contributor is credited against it. Lanes, current cost centers, and how credit works: [README § Resource Contributors](README.md#resource-contributors).
@@ -348,7 +350,7 @@ For maintainers, and so authors know what to expect. This is the M8 order, which
 | 7 | Add the column to [`MODELS.md`](MODELS.md) with its cells at their earned status, most of them 🚧 |
 | 8 | Register the author wherever the roster is kept: a row in [`README.md` § Model Authors](README.md#model-authors), and the advisors and project-architecture tables in [`CLAUDE.md`](CLAUDE.md) |
 
-**Certification first** is the pattern: the first task on a new column is not a new result, it is an independent check that one existing headline number holds up. It costs little, it establishes the working relationship, and it is the strongest possible start for a column's credibility.
+**Certification first** is the pattern: the first task on a new column is not a new result, it is an independent check that one existing headline number holds up. It costs little, it establishes the working relationship, and it is the strongest possible start for a column's credibility. For a column admitted from now on, it is also the one task a maintainer runs ([§ Bring your own compute](#bring-your-own-compute-byoc)): from the second task on, the author runs the column.
 
 ### 3.3 The model briefing
 
