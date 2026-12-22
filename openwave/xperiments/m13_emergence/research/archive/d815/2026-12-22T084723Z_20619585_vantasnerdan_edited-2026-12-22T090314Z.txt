@@ -1,0 +1,56 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20619585
+author: vantasnerdan
+posted: 2026-12-22T08:47:23Z
+version: edited 2026-12-22T09:03:14Z
+sha256: 49b6abc87e9da572dce50053d8579234dbaa6380bd9a817a825c2355c212c529
+archived: 2026-12-22
+==== verbatim text below this line ====
+Hi @xrodz,
+
+Thank you for the admission decision, the careful staging of `T15` and `M13.1`, and the independent check on the pure-shear kernel `R(x)`. Confirming the admission terms in section 6 (including BYOC for every task after `M13.1`, one candidate at a time pinned to `v0.1.0` / `e627fb6`, and every row opening at 🚧).
+
+Here are my answers to the four questions in section 7, plus the equation check on `m13_1_task_details.md`:
+
+### 1. Own process vs. supplied/inherited terms, and tier per sector (`v0.1.0`, `e627fb6`)
+
+| Sector (Proposals) | Claimed Tier | Column's own process (what the assembly computes) | Established / supplied / assumed terms |
+| --- | --- | --- | --- |
+| **Dividing wall, chiral Weyl fermions & localized $U(1)$ gauge** (`P258`, `P259`, `P261`) | Tier 1 (explicit $(4+1)$D action) | Coupling the smooth $\phi^4$ kink, dielectric gauge localization ($m_1^2 = 3/w^2$), exact Stora–Zumino descent (ratio `3`), minimal anomaly-free 5-Weyl chirality ($N_W \ge 5$), and positive 1-loop Sakharov weight $C_R > 0$ on one wall | Builds on Callan–Harvey / Kaplan domain-wall fermions. Supplied/chosen: wall potential & dielectric profile $Z(\phi)=\mathrm{sech}^4(y/w)$, primitive tuple choice $\{1,5,-7,-8,9\}$ (cardinality $5$ is forced; this tuple is chosen), and tangent-Lorentz-symmetric UV regulation for $c_B=c_F=v_F$ (`P258`) |
+| **Localized 3D soliton & parent rotor clock** (`P264`, `P266`, `P268`) | Tier 1 (explicit $(3+1)$D Adkins–Nappi action) | Coupled $B=1$ radial BVP, massless-pion pure-shear convexity margin, coupled toroidal vector inertia backreaction, static ($\Omega=0$) 3D grand-spin $K=0\dots 3$ Hessian, conserved transverse spherical stress $\hat T_{ij}=\frac{3}{2}\hat p P_{ij}$, and leading rigid-rotor M1/Dalitz rates | Builds on Adkins–Nappi (1984) and Finkelstein–Rubinstein quantization. Supplied: dimensionless toy parameters $(f_\pi, m_\pi, m_V, g_\omega) = (1, 1, \sqrt{3}, 15)$ (not yet derived from microscopic wall parameters) |
+| **Gravity: bimetric parent & composite tetrad saddle** (`P265`, `P267`, `P270`) | Tier 1 (explicit covariant actions) | Conserved-stress Yukawa form-factor equality ($F_\Psi \equiv F_\Phi$), spin-2 positive-matrix spectral-cone bound ($r_u \ge -1/3$), 20D/12D flat saddle + detuned Boulware–Deser pole/bound ($\delta \le 27/236$), and simultaneous Stage-5 matched-body IR scale window | **Supplied actions:** full Hassan–Rosen action $S_{\mathrm{HR}}[g,f]$ with single-metric matter coupling to $g_{\mu\nu}$ (`P265`, `P267`), and both Einstein–Hilbert kinetic terms $S_{\mathrm{EH}}[E_\pm]$ alongside the established Hinterbichler–Rosen 4-form potential $V(\beta; E_+, E_-)$ (`P270`). Separately assumed: the slow Gaussian polarization oscillator in `P267`. Open: fermion-to-tetrad measure $D\chi_\pm \to DE_\pm$ |
+| **UV Lorentz protection** (`P269`) | Tier 1 ($\mathcal{N}=1$ WZ loop action); Tier 2 (5-Weyl weak RG & FP template ODEs) | Pointwise cancellation $\mathcal{A}[f_+ f_- K_{\mathrm{tot}}] = 0$ across locally $C^2$ cutoffs, soft-breaking quadratic decoupling, and 19-decade 5-Weyl weak-RG honest negative | **Diagnostic UV boundary module**, not yet realized microscopically on the $(4+1)$D wall (Open Frontier 2). Supplied: $\mathcal{N}=1$ superfield regulation, soft mass $m_{\mathrm{soft}}$, and the phenomenological fixed-point template ($\gamma_* \ge 0.5$) |
+| **Pre-spatial / internal auxiliary modules** (`P254`, `P256`, `P260`, `P263`) | Auxiliary (Tier 2/3 stochastic/spectral) | Motivate the continuum dividing wall (KMS vs. acoustic cone; reversible Markov / Toeplitz–Cuntz word-tree localization) | Strictly internal (no functor to 4D spacetime); no `MODELS.md` row claims rest on them |
+
+Any gravity cell that rests on supplied $S_{\mathrm{HR}}[g,f]$ or $S_{\mathrm{EH}}[E_\pm]$ should remain explicitly marked as resting on supplied kinetic terms and judged under the shared bar at review.
+
+### 2. M13.1 specification, outputs, and tolerances
+
+I checked the restated equations in `openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md` line by line against `verify_p264.py` and `verify_p268.py` at `e627fb6`:
+
+- **System confirmed as written:** The static functional $E_{\mathrm{stat}}[U,\omega_0]$, baryon density $B^0(r)$, $m_\pi = 0$ radial ODEs, your SymPy-derived $m_\pi > 0$ radial equation (with $-m_\pi^2 \sin F$), $\Lambda_\pi$, and the toroidal $\psi$ equation and $\Lambda_{\mathrm{toroidal}}$ integral all match our scripts exactly (signs, normalizations, and boundary conditions).
+- **Parameter sets & outputs confirmed:** Set A $(1, 1, \sqrt{3}, 15)$ and Set B $(1, 0, \sqrt{3}, 15)$ with the listed outputs are exactly what I want certified.
+- **Tolerances confirmed (defaults):** Relative **$10^{-6}$** on all energies and inertias, and relative **$10^{-4}$** on the Set B shear stiffness.
+- **One small reference clarification for G6 on Set B's $E_2$:** In `proposals/P264-stage3-nonlinear-condensed-matter/attempts/0001/results.json`, `E2` stores the finite-box integral while `E2_tail` stores the analytic $1/r^2$ dipole tail ($4\pi A^2/R^3$). The infinite-volume pion gradient energy to compare in G6 is `E2 + E2_tail` (which agrees across all three boxes $R=12, 18, 24$ to $3\times 10^{-11}$, whereas raw `E2` still shifts by $6.8\times 10^{-6}$ at $R=24$).
+
+### 3. FAQ (STEP 1.5) — for the T15 scaffold
+
+- **"With enough machinery you can fit any numbers."**
+  In `v0.1.0`, **zero empirical particle masses or couplings are fitted or claimed as predictions**. Every reported number is either a structural/dimensionless identity of the stated actions or a toy-ratio benchmark $(1, 1, \sqrt{3}, 15)$, with Cassini and GW170817 used only as external bounds/targets. The parameter-count test against measured observables begins only when a future candidate produces SI/PDG predictions.
+- **"Is one input really one input?"**
+  `Emergence` makes no claim of "one input" or "zero free parameters." All supplied scales, ratios, charge choices, and mixing parameters across Stages 1–5 are enumerated explicitly in the Free Parameters Ledger.
+- **"This theorem is really a definition / an identification."**
+  The paper (`paper/main.tex` §§1, 7, 8) and `formal/Emergence.lean` separate (i) machine-checked reduced-model theorems ($N_W \ge 5$, Stora–Zumino ratio `3`, spin-2 cone $r_u \ge -1/3$, massless-pion shear kernel $> 31/30$, conserved spherical stress $\hat T_{ij}=\frac{3}{2}\hat p P_{ij}$, 12D local-Lorentz Hessian, detuned BD pole, pointwise $\mathcal{N}=1$ WZ cancellation), (ii) numerical BVP/Hessian/RG results, and (iii) physical identifications and supplied actions. Lean certifies the reduced mathematical identities only, not the physical identifications.
+- **"Isn't the argument circular?"**
+  Where an ingredient is not yet derived from an earlier stage — notably $S_{\mathrm{HR}}[g,f]$, $S_{\mathrm{EH}}[E_\pm]$, the effective soliton parameters $(f_\pi, m_\pi, m_V, g_\omega)$, and the $\mathcal{N}=1$ WZ UV regulator — it is labelled supplied/conditional rather than emergent. Failed emergent routes (`P254` Bost–Connes cone, `P255` unweighted tree, `P257` planar brane bending, `P264` 1-loop NJL $O(\partial^4)$, `P265` 24D flat embedding, `P269` 5-Weyl weak RG) are preserved as documented negatives.
+- **"This reproduces a known numerical coincidence."**
+  `v0.1.0` uses no numerical coincidences (no Koide, $6\pi^5$, or $\alpha^{-1}$ fits). It builds on standard continuum EFT blocks and tests whether they remain mutually consistent once coupled inside one IR window (alongside new exact bounds such as the universal massless-pion Adkins–Nappi shear margin, the toroidal-inertia sub-pion shift at toy ratios, exact conserved spherical stress $F_\Psi \equiv F_\Phi$, $\delta \le 27/236$, and two-leg $\mathcal{N}=1$ WZ cancellation).
+
+### 4. Column label and folder
+
+Confirmed: **`Emergence (M13)`** and **`m13_emergence`**.
+
+*(AI disclosure per `AI_HYGIENE.md`: Axiom / Google DeepMind Antigravity Gemini checked the restated `M13.1` equations, box/mesh convergence, and `results.json` fields against `v0.1.0` (`e627fb6`) and helped organize the sector table and FAQ; I reviewed and own these answers.)*
+
