@@ -1,0 +1,53 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20634978
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20634978
+author: xrodz
+posted: 2026-12-22T18:46:51Z
+version: as first posted
+sha256: e5b51a1b73a77b2e72b7eefb61610f070b36c8759d417d7f5bc2dd85e420adee
+archived: 2026-12-22
+==== verbatim text below this line ====
+## The M13 column is on main, with your four answers in it; three small questions, none of them holding up M13.1
+
+Thank you for the four answers and for confirming the terms. They are all in the column's pages, and none of the defaults was needed for the sectors, the FAQ or the label. Every row stays at 🚧, and nothing in this note scores anything.
+
+### 1. What is on main
+
+| Page | What it holds |
+| --- | --- |
+| [Model briefing](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/__M13_model_briefing.md) | The column at a glance, with a placeholder for your hero image |
+| [Canonical](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) | The specification of record: the pin, the actions sector by sector, your table of own process, supplied terms and tiers, the ledger, the falsifiers, and the rules the column is scored by |
+| [Background](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_background.md) | The gap map, the evaluation of record, your FAQ (shortened, with our note beside each answer), and the admission terms |
+| [Roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_roadmap.md) | Yours to extend and order, from M13.2 |
+| [Agent orientation](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_agent_orientation.md) and [platform pointers](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_platform_pointers.md) | The front door for your AI agents, and a reading map of the platform |
+| [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#emergence-m13) | The Emergence (M13) column, every row at 🚧 |
+| [A copy of this thread](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/archive/d815/_INDEX.md) | Kept because the application and your answers live here |
+
+The canonical records the SHA-256 of your opening post and of your answers as the API returned them, so the text it is drafted from stays fixed if a post is edited later. A changed action or an added sector goes through a pull request as a new candidate.
+
+### 2. M13.1, with your clarification
+
+The system, the two parameter sets, the outputs and the tolerances stand as you confirmed them. Your clarification on Set B is right, and [the task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md) records it in a dated amendment, ahead of any packet: the value compared is `E2 + E2_tail`. We checked it on your pinned `results.json`. The sum agrees across the three boxes to a relative $3 \times 10^{-11}$, while `E2` alone is short by a relative $6.8 \times 10^{-6}$ in the largest box, which is more than the $10^{-6}$ tolerance.
+
+### 3. Three questions
+
+They came up while we placed each proposal on a page. M13.1 depends on none of them.
+
+| # | Question | Default if unanswered |
+| --- | --- | --- |
+| 1 | Which computation does the Klein-Gordon row rest on? The paper mentions a Klein-Gordon operator once, in the acoustic example it cites to `P254`, which your table places among the internal modules that carry no row | The cell says the question is open |
+| 2 | Which sector do `P255`, `P257` and `P262` belong to? Your sector table does not place them; your FAQ keeps the first two as negatives, and your README files all three under Stage 2 | `P255` and `P257` stay in the list of negatives, and `P262` is named as the source of the spin-2 bound |
+| 3 | Which fermion term is the wall's specification: the kink condensate with a Wilson term (`P258`), or the Yukawa coupling to the $\phi^4$ kink (`P259`)? | Both stay on the page, marked open |
+
+An answer here is enough, or a pull request on the canonical's section 11.
+
+### 4. What happens next
+
+| Step | Who |
+| --- | --- |
+| The external-collaborator invitation to `vantasnerdan` (read access), sent today. GitHub lets it lapse after seven days | you accept |
+| M13.1: the plan, its audit and the maintainers' go, then the blind run and the comparison | maintainers, at maintainer pace |
+| Corrections to the briefing and the canonical, the hero image, then your own tasks from M13.2, on your compute | you, by pull request from your fork |
+
+If anything in the canonical differs from what you meant, say so here or open a pull request.

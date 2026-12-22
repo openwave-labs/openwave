@@ -1,6 +1,6 @@
 # T15: Onboard M13 (Emergence)
 
-> Platform task **T15**. Status: 🔶 **IN PROGRESS**, started 2026-12-22 on the repo owner's go (staged 2026-12-21) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815) · The column's roadmap: [`m13_roadmap.md`](../../openwave/xperiments/m13_emergence/research/m13_roadmap.md) · The column's first task: [M13.1](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md).
+> Platform task **T15**. Status: ✅ **CLOSED 2026-12-22** (staged 2026-12-21, started and closed 2026-12-22, on the repo owner's approval) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815) · The column's roadmap: [`m13_roadmap.md`](../../openwave/xperiments/m13_emergence/research/m13_roadmap.md) · The column's first task: [M13.1](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md).
 
 ## PLANNING
 
@@ -81,8 +81,9 @@
 | 3. The fields the application did not give | The FAQ, from the author's answers, in [`m13_background.md`](../../openwave/xperiments/m13_emergence/research/m13_background.md) § 5 | ✅ |
 | 4. The `MODELS.md` column | "Emergence (M13)", every row at 🚧; `check_models_md.py` clean | ✅ |
 | 5. The roster | `README.md` § Model Authors, and both tables of `CLAUDE.md` | ✅ |
-| 6. The copy of #815 | [`archive/d815/`](../../openwave/xperiments/m13_emergence/research/archive/d815/_INDEX.md): five posts, one file per version, with a README | ✅ |
-| 7. The invitation, 8. The hand-over note | Both follow the merge of the scaffold pull request | 🚧 |
+| 6. The copy of #815 | [`archive/d815/`](../../openwave/xperiments/m13_emergence/research/archive/d815/_INDEX.md): six posts (five at the scaffold, then the hand-over note), one file per version, with a README | ✅ |
+| 7. The invitation | Sent to `vantasnerdan` at the `read` role on 2026-12-22, after the scaffold landed by [#818](https://github.com/openwave-labs/openwave/pull/818) | ✅ sent |
+| 8. The hand-over note | [discussioncomment-20634978](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20634978), body equal to the audited draft | ✅ |
 
 **Checks.** An independent adversarial audit read the scaffold against the thread, the paper and the derivation files, and recomputed the quoted identities with its own scripts. It found no wrong equation, hash, date or link. Its corrections were folded in: a unit convention the sources do not state, a falsifier quoted too broadly, the Maxwell term called supplied where the author's table does not say so, a pointer that understated the stability row's test, and mail-token shapes the archive tool missed. The corrected pages passed every checker; the audit was not repeated on them.
 

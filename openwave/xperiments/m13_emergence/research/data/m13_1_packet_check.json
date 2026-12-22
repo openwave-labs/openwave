@@ -1,0 +1,43 @@
+{
+  "files": {
+    "TASK.md": {
+      "sha256": "cc2b228947f6013003d8bacee5c61d6908d198aaa20ac66d243e1391fa9089f9",
+      "bytes": 7721
+    },
+    "TASK_AUDIT.md": {
+      "sha256": "ccded5d04b61973d0afad2c607574b300b4a52b88f98fa06a5782d054d0a6c38",
+      "bytes": 9164
+    },
+    "OPENING_PROMPT.md": {
+      "sha256": "95661eee4f73de9e810aa1ad829cb4f9ddf38c51fd01a24e9f5fbbd3f1dc22cd",
+      "bytes": 140
+    },
+    "OPENING_PROMPT_AUDIT.md": {
+      "sha256": "d4ea55e1c9d883f3e5077eafefcaeb71aa56108982ea49202c5a15e6bf620f2e",
+      "bytes": 146
+    }
+  },
+  "violations": {
+    "TASK.md": [],
+    "TASK_AUDIT.md": [],
+    "OPENING_PROMPT.md": [],
+    "OPENING_PROMPT_AUDIT.md": []
+  },
+  "mutations": {
+    "a model name": "caught",
+    "a framework name": "caught",
+    "a physical reading": "caught",
+    "an identity by name": "caught",
+    "a decimal value": "caught",
+    "a decimal with no leading digit": "caught",
+    "an undeclared integer": "caught",
+    "a bare hash": "caught",
+    "the value of N": "caught",
+    "a tolerance as a power": "caught",
+    "a tolerance in brackets": "caught",
+    "a tolerance in e notation": "caught",
+    "a relation between terms": "caught",
+    "a word about a reference": "caught"
+  },
+  "verdict": "clean"
+}
