@@ -1,0 +1,70 @@
+{
+ "task": "M13.1",
+ "written": "2026-12-22T20:50:23+00:00",
+ "base": "cd7a965031b26fb5b48d8ef099638b0111798c18",
+ "package": "https://github.com/vantasnerdan/emergence/commit/e627fb68cca78b54fb0bf9f22cd6f3396c600804",
+ "machine": "workstation",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0"
+ },
+ "jobs": {
+  "1_solver_room": {
+   "command": "clean_room_launch.sh <solver room> OPENING_PROMPT.md <transcript> claude-opus-5-6",
+   "exit": 0,
+   "wall_s": 284,
+   "log": "launch1.log"
+  },
+  "2_audit_room": {
+   "command": "clean_room_launch.sh <audit room> OPENING_PROMPT_AUDIT.md <transcript> claude-opus-5-6",
+   "exit": 0,
+   "wall_s": 377,
+   "log": "launch2.log"
+  },
+  "3_second_solver_room": {
+   "command": "clean_room_launch.sh <second solver room> OPENING_PROMPT.md <transcript> claude-opus-5-6",
+   "exit": 0,
+   "wall_s": 359,
+   "log": "launch3.log"
+  },
+  "4_solver_rerun": {
+   "command": "py solve.py (solver room, maintainers' rerun in its sandbox)",
+   "exit": 0,
+   "wall_s": 2,
+   "log": "rerun1.log"
+  },
+  "5_audit_rerun": {
+   "command": "py solve.py (audit room, maintainers' rerun in its sandbox)",
+   "exit": 0,
+   "wall_s": 3,
+   "log": "rerun2.log"
+  },
+  "6_second_solver_rerun": {
+   "command": "py solve.py (second solver room, maintainers' rerun in its sandbox)",
+   "exit": 0,
+   "wall_s": null,
+   "log": "rerun3.log"
+  },
+  "7_compare_rooms": {
+   "command": "python3 m13_1_compare_rooms.py",
+   "exit": 0,
+   "wall_s": null,
+   "log": null
+  },
+  "8_g6_compare": {
+   "command": "python3 m13_1_g6_compare.py --author-dir <author files>",
+   "exit": 0,
+   "wall_s": null,
+   "log": null
+  }
+ },
+ "comparator": {
+  "rooms' results.json and profiles.json, returned against rerun": "byte-identical in all three rooms"
+ },
+ "verdict": "G1 to G5 hold; G6: agree on all seven outputs",
+ "base_g6": "08c53d1f2705892947bb82c79709dbf862ca061d",
+ "notes": "wall_s null: not recorded. Logs are kept outside the repository. Jobs 1 to 7 ran on base, job 8 on base_g6."
+}
