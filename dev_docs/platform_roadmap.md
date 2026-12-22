@@ -12,7 +12,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🔶 [T15](tasks/t15_task_details.md) | Onboard M13 (Emergence): scaffold, column, roster, invitation | STARTED 2026-12-22, on the author's four answers to the admission reply. One scaffold pull request: the `m13_emergence` file set around the staged [roadmap](../openwave/xperiments/m13_emergence/research/m13_roadmap.md), the `MODELS.md` column with every row at 🚧, the roster rows, the M13.1 amendment. Then the collaborator invitation and the hand-over note. | the scaffold pull request merged + the invitation + the hand-over note + repo owner's approval |
 
 ## BACKLOG
 
@@ -62,6 +61,7 @@
 | ✅ [T11](tasks/t11_task_details.md) | One written bar: every validated cell re-read | Closed 2026-11-19 (run 2026-11-18, 00:31 go-to-review; landed by [#741](https://github.com/openwave-labs/openwave/pull/741) after the M5 author read the rows). The bar is written in `MODELS.md`; twelve validated cells re-read. M5 keeps two validated cells and M6 none; ten cells moved, each naming what would move it back. No script found wrong. Docs-only | 2026-11-19 |
 | ✅ [T12](tasks/t12_task_details.md) | A verbatim archive of an external discussion thread | Closed 2026-11-25, the day it was filed. `archive_discussion.py` copies a GitHub discussion into plain-text files, one per version of each post, never rewritten, with an index and a self-test that includes an input it must refuse. First archive: discussion #186 of the M5 thread, 168 posts in 190 files. The tool runs at every landing that follows a post | 2026-11-25 |
 | ✅ [T13](tasks/t13_task_details.md) | Onboard M12 (TorPhy, Torus Physics): scaffold, column, roster, invitation | Closed 2026-12-14. The `m12_torphy` scaffold, the `MODELS.md` column with every row at 🚧 and the roster landed by [#802](https://github.com/openwave-labs/openwave/pull/802), with the author's four answers folded in (tier 1); the invitation was sent and the hand-over note posted on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790). | 2026-12-14 |
+| ✅ [T15](tasks/t15_task_details.md) | Onboard M13 (Emergence): scaffold, column, roster, invitation | Closed 2026-12-22. The `m13_emergence` scaffold, the `MODELS.md` column with every row at 🚧, the roster rows, the author's four answers and the M13.1 amendment landed by [#818](https://github.com/openwave-labs/openwave/pull/818); the invitation was sent and the hand-over note posted. | 2026-12-22 |
 
 ## CHANGE-LOG
 
