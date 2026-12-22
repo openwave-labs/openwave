@@ -1,0 +1,206 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20632763
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20632763
+author: xrodz
+posted: 2026-12-22T17:14:31Z
+version: as first posted
+sha256: 069a9b941478b664cd330ddde69364aaaa214905e0d49cd7a6181241d0231c86
+archived: 2026-12-22
+==== verbatim text below this line ====
+## M5.77: the kicked line continued to step 1000, the kick with the plain gradient term, and three short reads, with no endpoint; the plan of the Coulomb exponent, with three questions
+
+This post carries the results of M5.77 (closed on OpenWave on December 22, UTC), run under the defaults you accepted on December 20, then the plan of the Coulomb exponent with three questions. The records on OpenWave: the findings [`m5_77_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_findings.md), with the equation-to-code map; the plan, its two amendments and the task review [`m5_77_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md); the summary [`m5_77_summary.json`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_77_summary.json).
+
+### 1. The result in one table
+
+Falls are over the line's energy, in part 2 the energy of the line solved with the term. A24, A36 and A48 carry 24, 36 and 48 angles; B24 has twice the radial density.
+
+| Item | Word | The Numbers It Rests On |
+| --- | --- | --- |
+| part 1, pair-to-director kick | FALLS FURTHER, NO ENDPOINT | fall 0.578 to 0.5847 at step 1000 on the four resolutions |
+| part 1, pair-to-time kick | FALLS FURTHER, NO ENDPOINT | fall 0.5795 to 0.5822 |
+| the wall at 12 against 8, both kicks | no rise | the falls differ by 0.000686 and 0.000849, the bars 0.00579 and 0.00582 |
+| part 2, c/c\* = 0.1, both kicks | FALLS, NO ENDPOINT | fall 0.401 to 0.4105 at step 300 |
+| part 2, c/c\* = 0.3, both kicks | FALLS, NO ENDPOINT | fall 0.3071 to 0.3142 at step 300 |
+| part 2, c/c\* = 1, both kicks | FALLS, NO ENDPOINT | fall 0.08048 to 0.08049 at the stops, steps 195 to 300 |
+| every record kick of parts 1 and 2: the energy; the end | FALLS ON EVERY RUNG; NOT CONVERGED | no endpoint on any run |
+| the two spectator choices, in part 1 and at each coefficient | NOT DECIDED | no endpoint |
+| part 3, the separable form | NOT EXACT | at the limit you named, the residual does not vanish and the gap passes its own step |
+| part 3, the term on the minor block | CHANGES THE TREND | distances from the description up to 0.186 against 1e-2; two negative values left at every number |
+| part 3, the kinetic sign | POSITIVE (pair-to-director), NEGATIVE (pair-to-time) | fixed by the block structure |
+
+No descent reached an endpoint. A stop licenses an upper bound on the lowest energy reachable from its start, with no endpoint word. By the plan's tables, no statement is made on any of your dated expectations.
+
+### 2. Part 1: the descents continued to step 1000
+
+Fourteen stored stops of M5.75 were continued, each matching its record to the bit before its first step; the two runs on the wall 12 started from fresh kicks. All sixteen spent their cap, and no step raised the energy.
+
+```math
+\Phi (s) = \Delta^{(n_E)} [x_{\mathrm{kick}}] - \Delta^{(n_E)} [x_s] , \qquad \Phi_c = \Delta^{(n_E)} [x_{300}] - \Delta^{(n_E)} [x_{\mathrm{end}}] \qquad (G1)
+```
+
+The fall $`\Phi / E_{\mathrm{line}}`$ by step, and the mean change per step, over the same energy:
+
+| Kick | Resolution | 300 | 350 | 400 | 500 | 700 | 1000 | Change Per Step, Last 50 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pair-to-director | A24 | 0.5024 | 0.5128 | 0.5217 | 0.5375 | 0.5585 | 0.5789 | −5.85e-05 |
+| pair-to-director | A36 | 0.4983 | 0.5084 | 0.517 | 0.5333 | 0.5566 | 0.578 | −6.09e-05 |
+| pair-to-director | A48 | 0.4994 | 0.5113 | 0.5195 | 0.537 | 0.5585 | 0.5793 | −5.87e-05 |
+| pair-to-director | B24 | 0.5 | 0.5133 | 0.5229 | 0.5389 | 0.5623 | 0.5847 | −6.88e-05 |
+| pair-to-time | A24 | 0.5096 | 0.5189 | 0.5281 | 0.543 | 0.5633 | 0.5822 | −5.58e-05 |
+| pair-to-time | A36 | 0.5004 | 0.5127 | 0.5221 | 0.5378 | 0.5592 | 0.5795 | −5.5e-05 |
+| pair-to-time | A48 | 0.4992 | 0.5128 | 0.5221 | 0.5377 | 0.5605 | 0.5806 | −6.21e-05 |
+| pair-to-time | B24 | 0.502 | 0.5128 | 0.5213 | 0.5371 | 0.561 | 0.5806 | −5.78e-05 |
+
+![The fall from the kick against the step, for the two record kicks on four resolutions, with the second seed, the second sign and the wall at 12, and the fall per step](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_77_continuation.png?raw=true)
+
+The plan stated FALLS FURTHER, NO ENDPOINT as the expected word before the run.
+
+**The radial profile of the change,** which you asked for at every stop, as ranges over the two kicks and the four resolutions; every stated step is in the findings' § 4 and in [`m5_77_profiles.png`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_77_profiles.png).
+
+| Share Of The Change | Step 300 | Step 1000 |
+| --- | --- | --- |
+| ρ from 1e-3 to 1e-2 | 0.00159 to 0.00167 | 0.00134 to 0.00138 |
+| ρ from 1e-2 to 0.1 | 0.203 to 0.212 | 0.164 to 0.167 |
+| ρ from 0.1 to 0.3 | 0.713 to 0.715 | 0.684 to 0.688 |
+| ρ from 0.3 to 1 | 0.0709 to 0.0819 | 0.143 to 0.151 |
+| ρ from 1 to 4 | 9.31e-07 to 1.03e-06 | 1.64e-06 to 1.79e-06 |
+| the outer tenth, $`\omega_{\mathrm{out}}`$ | 3.8e-22 to 3.1e-20 | 2.6e-22 to 2.1e-20 |
+| the radius that holds half | 0.168 to 0.172 | 0.19 to 0.194 |
+| the weight at the number 3/2 | 0.9312 to 0.932 | 0.9383 to 0.9395 |
+| the weight at the number 0 | 0.06783 to 0.06857 | 0.06029 to 0.06147 |
+| $`f_{\mathrm{top}}`$, the two top numbers of each kind | 9.46e-14 to 4.76e-08 | 9.15e-14 to 5.79e-08 |
+
+The change spread outward, and its share in the outer tenth did not grow. The two walls on A24 at step 1000 (a rise asks a difference above both of the last two columns):
+
+| Kick | Wall 12 | Wall 8 | Wall 8, Second Seed | Wall 12 − Wall 8 | Twice The Seeds' Spread | 1e-2 Of The Fall |
+| --- | --- | --- | --- | --- | --- | --- |
+| pair-to-director | 0.57958 | 0.5789 | 0.58065 | 0.000686 | 0.00351 | 0.00579 |
+| pair-to-time | 0.58305 | 0.5822 | 0.58046 | 0.000849 | 0.00348 | 0.00582 |
+
+### 3. Part 2: the line with the plain gradient term
+
+```math
+\Delta_K [x] = \left( E_{\mathrm{PG}}^{(n_E)} + K \mathcal Q^{(n_E)} \right) \left[ I_{n_E} X(x) \right] - \left( E_{\mathrm{PG}}^{(n_E)} + K \mathcal Q^{(n_E)} \right) \left[ X_{\mathrm{line}, K} \right] \qquad (G6)
+```
+
+$`\mathcal Q`$ is the integral of $`\tfrac{1}{2} \mathrm{tr} (\partial Q)^2`$. The line was solved again with the term at the three coefficients and carried on every rung, each check met: the stationarity relation at most 4.26e-06 in size against 1.5e-4, the slope against the slope with the tail at most 2.41e-06 against 2e-5.
+
+| c/c\* | K | Values Below The Band, All Numbers (Without The Term) | At 3/2 | Core Radius, Grid A | Core Wider By | The Plan's Estimate | Slope Over Your Closed Form, Less 1 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1 | 0.0004794654 | 28 (88, 136, 184) | 2 | 0.09412358 | 1.005 | 1.0053 | −2.02e-05 |
+| 0.3 | 0.001438396 | 12 (88, 136, 184) | 2 | 0.09497876 | 1.014 | 1.016 | −6.47e-05 |
+| 1 | 0.004794654 | 4 (88, 136, 184) | 2 | 0.09801431 | 1.046 | 1.0541 | −0.000218 |
+
+The counts are read below −1e-5; in brackets, on 24, 36 and 48 angles. At 3/2 one value of each kind stands below the band on every rung, so the line does not hold there, and both kicks ran everywhere. The falls at the stop, step 300 unless given:
+
+| Kick | Resolution | Without The Term, Step 300 | c/c\* = 0.1 | c/c\* = 0.3 | c/c\* = 1 |
+| --- | --- | --- | --- | --- | --- |
+| pair-to-director | A24 | 0.5024 | 0.4081 | 0.3142 | 0.08049 |
+| pair-to-director | A36 | 0.4983 | 0.4047 | 0.3084 | 0.08049 (step 202) |
+| pair-to-director | A48 | 0.4994 | 0.4028 | 0.3071 | 0.08048 (step 195) |
+| pair-to-director | B24 | 0.5 | 0.4049 | 0.3122 | 0.08048 (step 214) |
+| pair-to-time | A24 | 0.5096 | 0.4105 | 0.3125 | 0.08049 (step 219) |
+| pair-to-time | A36 | 0.5004 | 0.4056 | 0.3071 | 0.08049 (step 227) |
+| pair-to-time | A48 | 0.4992 | 0.401 | 0.309 | 0.08049 (step 228) |
+| pair-to-time | B24 | 0.502 | 0.4059 | 0.3099 | 0.08048 (step 213) |
+
+At step 100, which every run passed, the falls were 0.3991 to 0.4158 without the term and 0.07938 to 0.07971 at c/c\* = 1.
+
+![The falls with the term against the step, the fall at the stop by coefficient, the half-gap of the solved lines and the slope check](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_77_plain.png?raw=true)
+
+⚠️ **How the runs at c/c\* = 1 ended.** One spent its cap, with no value below −1e-6 and its end test not met. The other seven stopped before the cap by the route's round-off rule, though not at round-off: their last 2 to 4 steps were refused, the route's model gave a rise for each, and the rule's test also fires on a rise. One value below the band remained at each of the seven stops, from −0.000634 to −0.00819. So the fall there is where the route stopped, not an endpoint and not a settled state. The outer tenth held 0.00048 to 0.00059 of the change, against the outcome's 1e-3; no run with the term was made on another wall, so whether these falls depend on it is not known.
+
+**Beside your two expectations.** December 18: "on every rung the fall stops at a finite core (H)". December 19: "the fall shrinks monotonically along the ladder and is below 0.1 E_line at c/c\* = 1". The plan's sentence: "A fall at a stop is a lower bound on the fall to any endpoint along the route, so a stop can refute the second clause of the second statement and confirm nothing." The quantities, with no word: on every row above, the coefficients by fall, largest first, are 0.1, 0.3, 1, and the fall at c/c\* = 1 does not pass 0.1 of the energy of the line solved with the term. Over the energy of M5.75's line, which you asked to see beside, it is 0.1163.
+
+### 4. Part 3: the three short reads
+
+| Read | Word | The Numbers |
+| --- | --- | --- |
+| the separable form at zero coupling, at the grid alone at fixed split and wall | NOT EXACT | outside the core the residual reads 0.222 at the smallest; at δ = 0.03 the gap extrapolated in the grid passes its own step at the six numbers 3/2 to 13/2 (at 3/2, 5.16e-06 against 1.49e-06); at δ = 0.01 and 0.003 every gap lies within its step |
+| the quadratic term on the minor block | CHANGES THE TREND | at 0.1 of the coefficient the ratio to the description is within 1e-2 of 1 at 3/2 and 5/2 only; at 0.3 and 1, at no number; at the full coefficient the distance goes from 0.0777 at 3/2 to 0.186 at 23/2 |
+| the kinetic operator of record on the two vectors at 3/2 | POSITIVE; NEGATIVE | 0.01471424214 on the pair-to-director vector, −0.01471435483 on the pair-to-time vector; both premises held |
+
+Your answer called the grid alone "the limit the residual names". The residual names no limit: it fails in the core, between the core and the wall, and at the wall. The split to zero, a print, reads NOT EXACT; the wall to infinity is not readable from the record.
+
+For the minor block the plan had expected KEEPS THE TREND. The clause that decided it asks every ratio within 1e-2 of 1 at every coefficient, number and grid. REMOVES THE TREND was missed too: two values below −1e-5 stand at every number at the full coefficient. The kinetic sign is as the block structure fixes it.
+
+### 5. What changed after the plan post, and two controls that the plan had wrong
+
+**Amendment 1,** before any control ran, changed the step counts of the control on the continuation's bookkeeping, gave it a second failing input (the run's start energy dropped) and added one run rule (a stop inside the route's closing Newton steps starts no continuation; none of the fourteen was). As planned, that control compared the continuation with the route's closing Newton steps, which no continued run contains, so correct code would have missed it.
+
+**Amendment 2** changed what the failing input of one control, on the solve with the term, must miss: the stationarity relation alone, not the slope check too. It was written with that control's first reading in hand, before any run of parts 1 and 2 (two other controls had by then taken 30 and 10 steps on part 1's states). The plan lets only a defect of a control's own script change between its tries; this was a change of the plan, and the amendment says so. The plan's row was wrong, not the script: a solved line is stationary, so scaling the term's gradient by 0.9 in the solve moves the fitted slope mainly at second order. The slope check therefore reads the term's energy and the fit, not the solve.
+
+A second freeze of the scripts carried it. All 27 controls ran again, their numbers equal to the first reading to the bit; only the amended control's verdict changed.
+
+⚠️ **Two comparisons were not met as the plan writes them.** In the run both used a toy rebuilt from the plan's words; the plan's own toy was read after the words.
+
+- The plan's formula for the wall term in the stationarity relation leaves out the commutator's stiffness at the wall. The plan's toy counts the like term, so on the toy the reader missed the toy's own value by 2.74e-05 of it, against a bar of 1e-12. On the run's own lines the omitted stiffness is 2.63e-4 to 2.74e-4 of the stiffness the formula counts, and only the printed wall-corrected value $`\sigma_W`$ is touched, by at most 7.82e-10.
+- The bar of 1e-8 on the slope with the tail lay below the accuracy of that toy: at the run's largest coefficient the code and the toy differ by 2.11e-08 on its 750 elements and 5.26e-09 on 1500.
+
+One further check, on the core energy B, compared the code with itself and could not miss; B is a print.
+
+| Quantity | Used For | Bar | Largest Reading | Possible Error |
+| --- | --- | --- | --- | --- |
+| σ at a solved line | a miss: no kick | 1.5e-4 | 4.26e-06 | none from this |
+| the slope over the slope with the tail, less 1 | a miss: no kick | 2e-5 | 2.41e-06 | none in the code's value; 4e-08 at most with the toy's own sum in its place |
+| $`\sigma_W`$ | a print | none | 2.08e-06 | 7.82e-10 |
+| σ less the line's, at an endpoint | a miss: the endpoint does not count | 1e-6 | no endpoint | none from this |
+| B | a print | none | 6.18e-05 | not bounded by its control |
+
+By our decision, recorded on the task page, the words stand as the plan's rows have it: one control guards the stationarity check, the other the slope check and B. Under the scripts' wider lists, with the two comparisons counted as missed, the words of parts 1 and 2 would read NOT DECIDED and every number would be a print.
+
+### 6. What the run does not show
+
+**Scope**: 40 descents of the discrete energy at one key, from the stored ½ line kicked at ν = 3/2, on four resolutions and two walls, without and with the plain gradient term at three coefficients, each stopped at its cap or by the route's rule; no statement on an endpoint, on whether one exists, on a spectator split, on the continuum, on a motion in time, or on whether the term stops the fall.
+
+The figures might suggest two things that the record does not carry: that the fall at step 1000 is an endpoint, and that the term stops the fall at c/c\* = 1.
+
+### 7. The next two runs, and your version 3.0
+
+The next two runs of this series on OpenWave, in order: the Coulomb exponent, the first part of [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md), which you placed ahead on December 19; then [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md), the twisting point core, with the readout you asked for on December 20 (the tension and length of the strands attached to a hedgehog of each axis) beside the moment and g. The row of M5.79 now stands ahead of M5.80 on the [roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md); you can say if another order is wanted. The first needs your answer and a go; the second, its plan, its second reading and a go.
+
+Version 3.0 of your paper is filed on OpenWave's [citations page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md). Its item on the Coulomb exponent reads as in version 2.0, so the plan below rests on the same text. Of the four pieces of your post of December 20, the strands are recorded on the page of M5.79, and the other three are not taken up as tasks.
+
+### 8. The plan of the Coulomb exponent
+
+The plan, the last section of the [M5.78 page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md), reads the exponent of the interaction energy against the distance between two cores. Your paper's own energy of the charge axis enters as a control: its minimum at fixed cores is known for both signs. The read not known in advance lowers OpenWave's static functional of record, held on its spectrum at δ = 0.3, with the cores held on the axis and the twist ψ of the minor frame free:
+
+```math
+E_B = \int 4 \sum_{i \lt j} \big\lVert [\partial_i M, \partial_j M] \big\rVert^{2} d^{3}x , \quad M = n n^{T} + \delta \, e_2 e_2^{T} , \quad e_2 = \cos\psi \, \hat\phi + \sin\psi \, (n \times \hat\phi) \qquad (H3)
+```
+
+Two opposite cores are seeded with your paper's flux-labeling map and relaxed at the distances $`d_0`$, $`2 d_0`$ and $`4 d_0`$, on four rungs of spacing $`d_0/4`$ to $`d_0/32`$, in boxes of $`R_0 = 40 d_0`$, $`2 R_0`$ and $`4 R_0`$ (the finest rung in the first two). On trial grids pairs 4 and 6 spacings apart unwound, and pairs 8 and 12 apart held, so every pair is kept at least 8 apart (the coarsest rung reads $`2 d_0`$ and $`4 d_0`$ only), and every state passes a core read before its energy is read.
+
+The word is the first outcome whose rule holds; $`p_4`$ is the exponent on the finest rung and $`p_{\infty}`$ its extrapolation:
+
+| Outcome, In Order | Rule, In A Phrase |
+| --- | --- |
+| NOT READ | a control not met, or a state that missed its gate, the core read included |
+| SIGN CHANGES | the interaction energy does not keep one sign |
+| NO LIMIT IN THE BOX | no box limit at some distance on rungs 1 to 3 |
+| NOT DECIDED, BOX NOT CARRIED | no box limit at some distance on rung 4 |
+| NO LIMIT UNDER REFINEMENT | the changes from rung to rung are at least 1e-3 and do not decrease |
+| NOT DECIDED, DRIFT NOT SEPARATED | a constant drift of 1e-3 or more per halving remains |
+| NOT DECIDED, NOT CONVERGING | the changes do not approach a limit fast enough to extrapolate |
+| EXPONENT 1 | $`\lvert p_{\infty} - 1 \rvert \le 0.01`$ and $`\lvert p_4 - 1 \rvert \le 0.1`$ |
+| EXPONENT ABOVE 1 | $`p_{\infty} - 1 \ge 0.1`$ and $`p_4 - 1 \ge 0.1`$ |
+| EXPONENT BELOW 1 | $`p_{\infty} - 1 \le -0.1`$ and $`p_4 - 1 \le -0.1`$ |
+| NOT DECIDED, BETWEEN BARS | none of the above |
+
+A second start on one rung guards the word: a spread above 1e-3 between the two starts makes it NOT DECIDED.
+
+**Known before the run.** The unrelaxed state already meets NO LIMIT IN THE BOX on every rung: the minor frame's share outside the box falls slowly with the box. It also meets NO LIMIT UNDER REFINEMENT. Whether relaxation removes either is the run's question. The control's answer, exponent 1, is all but known.
+
+The plan was read twice by other readers and revised twice. It moves no cell of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md).
+
+### 9. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | The last sentence of your paper's item on the Coulomb exponent names a remaining quadratic stiffness on the charge axis as what an exponent above 1 would show. The plan reads it against OpenWave's static functional at its working δ, held on its spectrum, because off it the pair unwinds through a melt along the axis. On the spectrum, before relaxation, the minor frame's line on the axis gives the interaction a share that grows as ln(1/h), with h the spacing, and a part outside the box that falls slowly with the box; on the lattice this functional holds a pair only 8 spacings apart or more. Which functional of OpenWave do you mean the sentence for, and is the read on the spectrum acceptable to you? | the functional of record on its spectrum, as written, with both NO LIMIT words among its outcomes |
+| 2 | In OpenWave's convention of one continuous lift, the folded map of your paper's item on the Coulomb exponent has core fluxes +1 and −1 and far flux 0, the sector OpenWave calls an antipair; a pair of total degree 2 lies outside the axisymmetric class with a regular axis. Which pair does your statement on like charges mean, and do you want a read of it on OpenWave? | no like pair in this task; the folded pair's energy printed from the control's solves, by the identity of the plan's § 6 |
+| 3 | How do you hold the cores on your paper's axisymmetric lattice, and does your form a²/d³ refer to cores of a size the field sets? On that lattice the local exponent reads 0.764 at one cell per quarter of the distance d; on this plan's lattice the exact map reads 1.019 there. | your paper's three numbers are not replayed; the order of the correction in h/d, with h the spacing, is printed; no word rests on either |
+
+Every default lets the run go, and nothing of it starts before your answer.
