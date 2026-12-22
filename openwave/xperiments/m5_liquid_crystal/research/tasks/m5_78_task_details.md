@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the first of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub; since 2026-12-20 it holds two parts, the Coulomb target that the author placed ahead on 2026-12-19 and the reading of the three minima (the section of that date).** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. Its place in the run order is the author's to name.
+**Status: the first part, the Coulomb exponent, is STAGED since 2026-12-21: its plan (the last section) was read twice and revised twice, and waits for its post on the thread, the author's answer and the user's go; the second part, the reading of the three minima, has no plan.** The page holds the two parts since 2026-12-20. Nothing runs before the plan's audit, its post on the thread, the author's answer and the user's go.
 
 ## The ask
 
@@ -59,3 +59,277 @@ The author answered the eight questions of the results post of [M5.75](m5_75_tas
 ## Not in this task
 
 The magnetic moment and the question of where a twist stops ([M5.79](m5_79_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)); any new minimization in the reading of the three minima, which reads states that exist or are regenerated from tracked scripts (the first part of 2026-12-20 relaxes two cores and is not bound by this sentence).
+
+## The first part runs next after M5.77 (2026-12-21)
+
+By the author's order of 2026-12-19 the Coulomb target, the first part of this task, is the run that follows [M5.77](m5_77_task_details.md): the exponent of the interaction against distance, registered by the author as 1, where the M5 column reads 1.4 to 1.7. [M5.79](m5_79_task_details.md) follows it. The author's own script for this target sits in the source of the paper's record; it was not downloaded and is not run. The second part of this task keeps its place after the first. Nothing runs before a plan, its audit and the user's go.
+
+## TASK PLANNING (2026-12-21): the first part, the Coulomb exponent
+
+This section governs the run of the first part; the second part gets no plan here. Its source on the target is the paper's version 2.0, section 10.4, item 2 ([citations](../../theory/_CITATIONS.md)), read from its text extraction and taken as the author's statements, evidence, not resolution. The author's script was not downloaded, is not fetched and is not run: everything below is written from the paper's formulas. Equations (H1) to (H9), controls C-31 to C-42, readouts O19 to O24 and probes Q25 to Q38 are this plan's. No rule, bar or cap below is set toward the author's registered expectation; § 8 lists what is known before the run. In prose and tables the distances are written d0, 2d0, 4d0 and the boxes R0, 2R0, 4R0, with $`d_0`$ the smallest distance and $`R_0 = 40 d_0`$.
+
+**Revisions.** The plan was revised twice before its post; each change was checked by derivation, by the record's code or on toys off the planned grids (Q32 to Q38).
+
+**Scope.** The only read of this task whose answer is not known before the run is arm B: OpenWave's static functional of record, relaxed from the flux-labeling seed in a constrained class: the field axisymmetric, the charge axis in the meridional plane with the twist ψ of the minor frame as its only freedom out of that plane, the field held on its spectrum, the cores on the axis. This functional holds a pair only through the lattice: its energy sees the tensor alone and the two held axis values are one tensor, so on toys off the planned grids a pair fewer than 8 spacings apart unwound (§ 2, Q36). The run therefore reads three distances on three rungs and two distances on the coarsest, each state with a read of whether both its cores are still there.
+
+| Item | In This Task | Not In This Task |
+| --- | --- | --- |
+| energies | arm B, the static commutator of record at δ = 0.3 held on its spectrum (H3); arm A, the curvature energy of the charge axis alone (H1), as a control with a known answer | the paper's candidate action (its equation 9), whose static functional the author announced as a note; the 4×4 field; the eigenvalue penalty off the spectrum |
+| states | two cores of unit degree and opposite flux on the axis, in both arms; single cores as references | the folded pair (§ 6); a pair of total degree 2; cores off the axis; a dynamics |
+| ladder | d0, 2d0, 4d0 on rungs 2 to 4, 2d0 and 4d0 on rung 1, every pair at least 8 spacings apart; boxes R0, 2R0 (arm A), R0, 2R0, 4R0 (arm B, rungs 1 to 3), R0, 2R0 (arm B, rung 4) | pairs closer than 8 spacings; cores of finite size; a continuum statement beyond the ladder's extrapolation |
+| record | the numbers of [M5.21.4](m5_21_4_task_details.md) and of the scorecard row that § 7 names | any cell of [`MODELS.md`](../../../../../MODELS.md): no move is made or promised |
+
+**Definition of done.** The word of § 5 given for arm B, or the control of § 9 that was not met named with its consequence; C-34's reading of arm A; the readouts O19 to O24 printed for every state; the summary JSON, the findings page and the figures written; the doc checker clean on every touched page; the files of record that are imported unchanged (C-41).
+
+**Gating.** This plan's independent audit with its findings folded (two reads, folded); the plan's post on the thread and the author's answer; then the user's go. Every question of § 12 carries a default that lets the task run; an answer that comes after the run is recorded as a dated note and changes no word.
+
+**Run budget.** The run rule: one go of at most 48 hours of wall time, plans aimed at 30, counted with every state at its evaluation cap. Sized in § 11: about 1.0e11 node-evaluations of arm B as planned and 2.6e11 at the caps (2.5 times every state's planned evaluations), the largest state 7.6e9 and 1.9e10; 8.4e9 node-products of arm A's linear solves; one process for the controls, then a pool of at most 12 single-threaded processes. A projection made at plan time from rates measured on toys of the planned sizes, at their slow end with an allowance for a full pool, puts the case at the caps under the aim; the cut order of § 11 applies if the projection at the go does not.
+
+**Blindspot pass.**
+
+| Family | Risk Here | Answer |
+| --- | --- | --- |
+| unvalidated instrument | the two lattice energies and their gradients; the seeds; the box terms; the solvers; the exponent reader and the rule | C-31 to C-42, each with a known answer and a failing input, before any two-core state of arm B is relaxed; C-34 reads arm A's solved pairs through the run's reader and rule |
+| artifact read as result | a pair that unwound read as an interaction; a box term read as a law; a stalled optimizer read as an energy; a self-energy share that differs between discretizations | the core read (C-42) in the gate of every arm B state; (H7) and the boxes (O19); the gate of C-37; each interaction energy formed inside one discretization only |
+| unfalsifiable check | arm A's answer is fixed before the run; a uniqueness check on a convex problem | arm A is a control (C-34), not a result; C-36 is labeled a solver check; the information of the task rests on arm B alone |
+| resolution mistaken for accuracy | an exponent read on one spacing; a lattice core read as the a²/d³ form | every word asks four rungs and their convergence (§ 5); the order of the correction in h/d is a print (O20) |
+| ceiling-to-point creep | an extrapolated exponent read as measured | the extrapolation (H9) is licensed only under its convergence clauses and is named an extrapolation; NO LIMIT and NOT DECIDED are words of their own |
+| wrong diagnostic for the regime | a power law fitted where the interaction carries a logarithm in the spacing or a slow tail in the box (arm B's seed, § 8) | the box and the drift of the constant are read before any exponent (§ 5) |
+
+**Consumers.**
+
+| Consumer | What It Reads | Instrument Check It Needs |
+| --- | --- | --- |
+| the author's registered prediction | arm B's word; C-34's reading of arm A in the paper's own energy is printed beside it and bears no evidence, its answer being known | C-31 to C-38, C-42 |
+| the author's sentence on a remaining stiffness | EXPONENT ABOVE 1 or its absence in arm B | C-38, C-39 |
+| the scorecard's electric-force row | § 7, with no cell moved | all of § 9 |
+| the results post on the thread | the word, O19 to O24, the figures | all of § 9 |
+
+**Research body.** The scripts `m5_78_energy.py` (the two lattice energies and their gradients, the seeds, the box terms), `m5_78_run.py` (the controls, the solves, the gate, the readers, the rule, the launcher) and `m5_78_report.py` (the summary, the figures) in [`../scripts/`](../scripts/); the summary `m5_78_summary.json` in [`../data/`](../data/); the findings `m5_78_findings.md` beside this page; the figures `m5_78_exponent.png` (the interaction energy times d against d, per rung and box) and `m5_78_fields.png` (the relaxed fields against the seeds) in [`../plots/`](../plots/). The relaxed fields stay local under `research/checkpoints/m5_78/run/`, with a manifest. The plan's own toys stay local under `research/checkpoints/m5_78/plan_time/`.
+
+### 1. The energy that is lowered
+
+The paper's item reads the electric field as the curvature of the charge axis, $`F = n^{*}\omega`$ with ω the area form of the unit sphere, says that "the axis has no stiffness of its own, so its static energy is" the square of that curvature, and registers its prediction for OpenWave on that energy: "seeded with the flux-labelling map and relaxed", the product of the interaction energy and the distance tends to a constant, "and a remaining quadratic stiffness on the charge axis would show as an exponent above 1". The text decides arm A as the object of the prediction. It does not say which functional of OpenWave the last sentence is read against; the plan reads it against the static functional of record, arm B, with question 1 of § 12. The candidate action of the paper's equation 9 is not run: its display is not legible in the text extraction in its fractions, and its static functional for this grid is the author's announced note.
+
+```math
+E_A[n] = \int \lvert n^{*}\omega \rvert^{2} \, d^{3}x , \qquad \lvert n \rvert = 1 \qquad (H1)
+```
+
+With the cores on the axis the field is taken equivariant, $`n = (\sin\Theta \cos\phi, \sin\Theta \sin\phi, \cos\Theta)`$ with $`\Theta(\rho, z)`$, and with $`u = \cos\Theta`$ (Q25 (b), in symbols):
+
+```math
+E_A = 2\pi \int\!\!\int \frac{\lvert \nabla u \rvert^{2}}{\rho} \, d\rho \, dz = 2\pi \int\!\!\int \frac{\sin^{2}\Theta \, \lvert \nabla \Theta \rvert^{2}}{\rho} \, d\rho \, dz \qquad (H2)
+```
+
+Arm B is the static commutator of the instrument of record ([M5.21.2b](m5_21_2b_task_details.md), the functional of M5.21.4) on the 3×3 field held on its spectrum $`(1, \delta, 0)`$, where the eigenvalue penalty of record vanishes, with the frame of the census seed (the minor axis on the azimuth) as its start and the twist ψ of the minor frame about n relaxed:
+
+```math
+E_B = \int 4 \sum_{i \lt j} \big\lVert [\partial_i M, \partial_j M] \big\rVert^{2} d^{3}x , \quad M = n n^{T} + \delta \, e_2 e_2^{T} , \quad e_2 = \cos\psi \, \hat\phi + \sin\psi \, (n \times \hat\phi) \qquad (H3)
+```
+
+On a projector the commutator is the curvature (Q25 (a)): for $`P = n n^{T}`$, $`\lVert [\partial_i P, \partial_j P] \rVert^{2} = 2 \lvert \partial_i n \times \partial_j n \rvert^{2}`$, so arm B at δ = 0 is eight times arm A and its Coulomb coefficient is 64π where arm A's is 8π:
+
+```math
+E_B \big\rvert_{\delta = 0} = 8 \, E_A , \qquad E_{\mathrm{int}}^{A} = \frac{8 \pi q_1 q_2}{d} \ \text{for point charges} \qquad (H4)
+```
+
+| Piece | Taken From The Paper | Added Here |
+| --- | --- | --- |
+| arm A | the energy, its quadratic form in u, the fixed cores, the seed, the lattice ladder in cells per quarter of d | the lattice (H5), the box term, its use as a control |
+| arm B | nothing: the paper names a quadratic stiffness as the alternative | the functional of record held on its spectrum, the twist free, the same lattice, seed and rule, a third box |
+| why on the spectrum | | off it, descent annihilates an antipair through a melt along the axis ([M5.17](m5_17_task_details.md) on its earlier potential with core disks pinned, M5.21.4 at every distance): "relaxed" there does not hold two cores |
+
+### 2. The unknowns, the grid, how the cores are held
+
+The unknown is u (arm A) or the pair (Θ, ψ) (arm B) on a vertex lattice of the half-plane: spacing h uniform for $`\rho \le 6 d_0`$ and $`\lvert z \rvert \le 6 d_0`$, then each spacing 1.04 times the last; the last node sits on the box, at $`\rho = R`$ and $`\lvert z \rvert = R`$, the last cell taking between half and one and a half of the grown spacing. Arm A's energy is summed over the lattice's edges, with $`\ell_e`$ the edge's length, $`\ell_e^{\perp}`$ the length of its dual edge (half the neighboring spacings summed, a single half at the box and on the axis) and $`\rho_e`$ its radius (its midpoint for a radial edge); edges on the axis are not summed:
+
+```math
+E_{A,h}[u] = 2\pi \sum_{e} \frac{\ell_e^{\perp}}{\ell_e \, \rho_e} (\Delta_e u)^{2} \qquad (H5)
+```
+
+Arm B is discretized as the record's symmetrized stencil carried to the half-plane: the energy of the all-forward branch and the energy of the all-backward branch, each with the channels $`\partial_\rho M`$, $`[J, M]/\rho`$ and $`\partial_z M`$ on one-sided node differences, averaged (the record's `branches()` in [`m5_21_2b_a_instrument.py`](../scripts/m5_21_2b_a_instrument.py), where the forward branch leaves the difference zero on its last row and the backward branch on its first, as here); trapezoid weights $`2\pi \rho_i \ell_i \ell_j`$ in place of the record's uniform $`h^{3}`$, the axis nodes at weight zero; double precision throughout.
+
+**Held, never relaxed.** The axis nodes: u = ±1 (Θ = 0 or π) on each segment and u = 0 (Θ = π/2) at the node of each core, which fixes each core's place and its degree, the flux of $`n^{*}\omega`$ through a surface around a core being 2π times the jump of u across it; ψ = 0 on the axis, the cores' nodes included. The outer nodes: the seed's values, the Maxwell field of the state's own charges, with ψ = 0. Every other node relaxes. In arm A the held values fix each core, u being the field. In arm B they do not: its energy sees only M, and M is the same at Θ = 0 and Θ = π with ψ = 0, so the field between two cores can turn back to the outer value at the cost of the two core nodes alone, about $`16\pi\delta^{2}/h`$; the pair is held only by the barrier its separation sets on the lattice. On toys off the planned grids (h = 1/6 and 1/10, Q36) pairs 4 and 6 spacings apart unwound and pairs 8 and 12 apart held to the gate, as on the second read's toys at 4 and 8. Every pair of the run is therefore at least 8 spacings apart: on rung 1 only 2d0 and 4d0 are solved. Every arm B state passes the core read of C-42 before any of its energies is read. The twist is free everywhere off the axis and the box. **The regularization at the cores** is the lattice: the core is one node, its self-energy grows as 1/h and cancels in (H7), and the only core size is h.
+
+**Relaxed.** Arm A: the quadratic form solved by conjugate gradients from the seed, to a relative residual of 1e-12; by linearity the pair is the sum of its two singles and a constant (§ 8). Arm B: limited-memory quasi-Newton descent (20 pairs) from the seed. The gate (C-37), on every arm B state: the gradient's norm over the free nodes at most 1e-6 of its value at the start, 200 further evaluations changing the energy by less than 1e-9 of it, and the core read of C-42 giving each core its charge; a state that misses the gate within 2.5 times its planned evaluations (§ 11) is not read.
+
+### 3. The seed and its control
+
+With $`\cos\theta_k = (z - z_k)/r_k`$ and $`z_{1,2} = \mp d/2`$, the opposite-charge flux-labeling map is
+
+```math
+u = 1 - \cos\theta_1 + \cos\theta_2 \qquad (H6)
+```
+
+It solves the Stokes equation of (H2) exactly and its curvature form equals the field of two unit point charges of opposite sign to round-off (Q25 (c)). The control C-32 asks that agreement, pointwise, at a distance and on points not read at plan time; its failing input is the record's angle-additive map of M5.21.4, $`\alpha = \theta_2 - \theta_1 + \pi`$, whose curvature form departs from the two-charge field by a median of 0.90 of it (Q30).
+
+### 4. The interaction energy
+
+```math
+E_{\mathrm{int}}(d; R) = E_{\mathrm{pair}} - E_1 - E_2 + c_{\mathrm{arm}} T_{\mathrm{out}} , \qquad T_{\mathrm{out}} = 2 \int_{\mathrm{outside\ the\ box}} E_1 \cdot E_2 \, d^{3}x , \quad c_A = 1 , \ c_B = 8 \qquad (H7)
+```
+
+Every term is formed on one lattice, one box and one discretization: the pair, core 1 alone and core 2 alone, each with its own Maxwell data on the outer nodes; the reflection of the box makes the two singles' energies equal, checked by C-40 and then used. $`T_{\mathrm{out}}`$, here with unit charges of opposite sign, is the closed-form energy that the box removes from the cross term of the two point fields, by quadrature (C-35): 0.56 at R0 against 8π/d (Q29); without it the reference leaves a term that does not depend on d and raises a local exponent above 1 (§ 7). In arm A, whose field is Maxwell's, (H7) is complete. In arm B it covers the curvature share only. The share that the minor frame adds outside the box has no closed form: at the seed it falls slowly with the box (Q33, Q34), so arm B is solved in three boxes on rungs 1 to 3 and in R0 and 2R0 on rung 4, and the box enters the rule (§ 5). The distances: the paper's triple, the pairs 8 to 128 spacings apart inside the uniform region (§ 2), the boxes 10, 20 and 40 times the largest distance. The box residual between two boxes is the interaction energy at the larger less that at the smaller, over its magnitude at the larger; it is printed for every state (O19).
+
+### 5. The exponent and the outcomes
+
+Rungs are numbered 1 to 4, with spacing $`h_r = d_0/4, d_0/8, d_0/16, d_0/32`$: one, two, four and eight cells per quarter of d0. On rung r the exponent $`p_r`$ is minus the least-squares slope of the logarithm of the interaction energy's magnitude against ln d over the rung's distances (two on rung 1, printed only), and $`K_r`$ is 4d0 times the interaction energy at 4d0, every energy taken at its box limit. **The box limit (arm B).** On rungs 1 to 3, at each distance, the box ratio κ_b is the change from 2R0 to 4R0 over the change from R0 to 2R0 (zero when the latter vanishes). The limit is the Aitken value over the three boxes when the magnitude of κ_b is at most 0.6; otherwise the 4R0 value when that magnitude is below 1 and the 2R0 to 4R0 residual times it over one less it, the remainder of a geometric tail, is at most 2e-4; otherwise there is none. On rung 4 (R0 and 2R0) the limit is the Aitken value with rung 3's κ_b at the same distance, when that ratio is at most 0.6 in magnitude and within 0.1 of rung 2's; otherwise the 2R0 value when its remainder under rung 3's ratio is at most 2e-4; otherwise there is none. C-34 (arm A) reads the 2R0 value. **The ladder.** From the three changes of K, a geometric approach plus a constant drift b, and the extrapolation in h at each distance by Aitken's rule over rungs 2 to 4, the paper's own extrapolation:
+
+```math
+\Delta_n = \frac{K_{n+1} - K_n}{\lvert K_4 \rvert} = a \varrho^{n} + b , \quad \varrho = \frac{\Delta_3 - \Delta_2}{\Delta_2 - \Delta_1} , \quad b = \Delta_3 - (\Delta_3 - \Delta_2) \frac{\varrho}{\varrho - 1} \ \ (b = \Delta_3 \ \text{if} \ \Delta_2 = \Delta_1) \qquad (H8)
+```
+
+```math
+E_{\infty}(d) = E_4 + (E_4 - E_3) \frac{\kappa_d}{1 - \kappa_d} , \quad \kappa_d = \frac{E_4 - E_3}{E_3 - E_2} , \qquad p_{\infty} = -\frac{d \ln \lvert E_{\infty} \rvert}{d \ln d} \ \text{(least squares, three distances)} \qquad (H9)
+```
+
+The rule, per arm, takes the first outcome whose clauses all hold:
+
+| Outcome | Clauses |
+| --- | --- |
+| NOT READ | a control guarding it not met, or a state it needs missed the gate, its core read included |
+| SIGN CHANGES | the interaction energy does not have one sign over all distances, rungs and boxes; where the sign changes is printed |
+| NO LIMIT IN THE BOX | arm B: no box limit at some distance on rungs 1 to 3 |
+| NOT DECIDED, BOX NOT CARRIED | arm B: no box limit at some distance on rung 4 |
+| NO LIMIT UNDER REFINEMENT | the changes do not decrease: $`\lvert \Delta_2 \rvert`$ and $`\lvert \Delta_3 \rvert`$ at least 1e-3, each at least 0.9 of the one before |
+| NOT DECIDED, DRIFT NOT SEPARATED | $`\lvert \varrho \rvert \lt 1`$ and $`\lvert b \rvert \ge 10^{-3}`$ |
+| NOT DECIDED, NOT CONVERGING | $`\lvert \varrho \rvert \ge 1`$, or at some distance $`\lvert \kappa_d \rvert \gt 0.75`$ unless both of its last two changes are below 2e-4 of $`E_4`$ |
+| EXPONENT 1 | $`\lvert p_{\infty} - 1 \rvert \le 0.01`$ and $`\lvert p_4 - 1 \rvert \le 0.1`$ |
+| EXPONENT ABOVE 1 | $`p_{\infty} - 1 \ge 0.1`$ and $`p_4 - 1 \ge 0.1`$ |
+| EXPONENT BELOW 1 | $`p_{\infty} - 1 \le -0.1`$ and $`p_4 - 1 \le -0.1`$ |
+| NOT DECIDED, BETWEEN BARS | none of the above |
+
+**The bars.** 0.01 on the extrapolation is the paper's own Aitken reading, 1.01; 0.1 on the finest rung holds the paper's own ladder (0.934 at four cells per quarter) and is missed by 1.4 to 1.7; 0.1 for an exponent away from 1 keeps the classes apart; 0.9 for changes that do not decrease separates a logarithmic drift (ratio 1) from a slow approach (0.76 for a correction in $`(h/d)^{0.4}`$); 0.75 on $`\kappa_d`$ admits an approach at first order or an oscillating one; 1e-3 on the drift is ten times C-34's box bar; 2e-4 on a box remainder is a fifth of the drift bar; 0.6 on the box ratio separates a 1/R box term (0.5) from the slower tail of arm B's seed and was set after that tail's 0.66 was read (Q34). A ladder that converges but not geometrically can read NOT DECIDED and cannot read NO LIMIT (Q37). A drift of the constant below 1e-3 per halving is below what four rungs separate, and a word of EXPONENT 1 says so. **What the extrapolation may claim:** an exponent at the ladder's limit for the lattice core, named an extrapolation; not a value for cores of finite size, not the coefficient of a²/d³, not the paper's three numbers, which depend on its own lattice. The order of the leading correction in h/d at fixed d is a print (O20).
+
+### 6. The like charges
+
+The paper states that for like charges the Maxwell energy "is the infimum, attained by a Lipschitz map with a seam rather than by a smooth one", the folded map whose flux coordinate runs over [0, 2] and whose axis sits at the antipode on the surface where it reaches 1. Two facts close this sign for the present task. First, its answer is known: with $`v = f(\Theta)`$, $`f' = -\lvert \sin\Theta \rvert`$, the energy (H2) is the same convex form in v, the folded map is $`v = \cos\theta_1 + \cos\theta_2 - 1`$, the unique minimizer, and on the lattice in v the folded pair's interaction energy is exactly minus the opposite pair's, so it adds nothing to C-34 (Q32). Second, in OpenWave's convention of one continuous lift, which reads a core's charge as the flux of $`n^{*}\omega`$ and calls a pair like when the far flux is 2 (M5.21.4), the folded pair's cores carry fluxes +1 and −1 and its far flux is 0 (Q32): it is an antipair there, like only for a headless axis whose lift is flipped across the seam. A like pair in OpenWave's convention has total degree 2, which this class (one azimuthal winding, a regular axis) cannot hold. This plan therefore holds no like pair: the folded pair is not run, and question 2 of § 12 asks which pair the paper's statement means.
+
+### 7. The record it is set against
+
+| Number Of Record | What The Run Can Bear On | What It Cannot |
+| --- | --- | --- |
+| M5.21.4's local exponent 1.4 to 1.7 and its ratios 2.05 to 1.22 (n48), antipair, seed level | what the same functional gives, relaxed from the flux-labeling seed in a constrained class: axisymmetric, on its spectrum, the cores held on the axis, with a closed-form box term for the curvature share and three boxes for the rest | the record's own values: they were read on the angle-additive seed with core blends, unrelaxed, in three dimensions, on boxes 48 and 72 with no box term; the run reproduces none of them |
+| the like sector's string, slope 7.0 and 6.2 | nothing: no like pair in OpenWave's convention is run | the string |
+| the row's mark, its sentence "the 1/d exponent is not confirmed (local 1.4-1.7)" and its door | nothing directly: the run is not the door's relaxed states extrapolated in the box at fixed spacing, and arm A bears on no number of record | α, which stays an anchor; the 1/r⁴ tail of a relaxed single (printed in O21, not read); any move of the mark |
+
+Two plan-time readings bear on the record and are analogues, not reproductions: at the record's ratios of distance to box (h = 1.5, half-boxes 24 and 36, d = 10.5 to 30), the reference without the box term gives the exact two-charge map local exponents of 1.29 to 2.40 at the half-box 36 and 1.54 to 5.84 at 24, in arm A (Q26); and in arm A the record's angle-additive map carries an energy above the flux-labeling map's of about one Coulomb term, 23.4 to 24.7 over d against 8π = 25.1 (Q27), so that its own interaction in that energy is near zero.
+
+### 8. Known before the run
+
+| Item | Known | What Follows |
+| --- | --- | --- |
+| arm A in the continuum | the flux-labeling map is the unique minimizer at fixed cores and attains −8π/d: exponent 1 (§ 3, H4) | arm A is a control (C-34) |
+| arm A on this lattice | a linear solve: the pair is the sum of its two singles plus a constant, which the form annihilates, so the interaction energy is twice the cross form of the two singles; Q28 solved the single core of d0 on every planned rung and box, so that energy at d0 follows from plan-time solves (it was not formed); the seed with (H7) at 2R0 reads EXPONENT 1 under the rule of § 5 (Q38) | C-34's answer is all but known; it checks the run's reader and rule on real lattice output |
+| the folded pair | § 6: its energy is minus the opposite pair's on the lattice in v, and its fluxes are +1 and −1 | not run |
+| arm B's seed, refinement | the part of the interaction that δ adds changes by about 2.09 per halving of h at 4d0 in a box of 10 d0 (Q27); on the planned grids at 2R0 with 8 T_out, $`K_r / (-64\pi)`$ = 0.858, 0.915, 0.974, 1.033, changes of 0.055 to 0.057 of K per halving, ratios near 1 (Q33) | the seed meets NO LIMIT UNDER REFINEMENT: the minor frame's line on the axis, cut at the spacing, gives the interaction a share in ln(1/h) |
+| arm B's seed, the box | with 8 T_out, the box residual from R0 to 2R0 at 4d0 rises from 4e-4 to 8.8e-3 along the rungs; the box ratio is 1.5 to 5.9 on rung 1, 0.85 to 1.09 on rung 2, 0.72 to 0.83 on rung 3; the change from 640 d0 to 1280 d0 is still 1.0e-3 to 1.3e-3 (Q33, Q34) | the seed meets NO LIMIT IN THE BOX on every rung under § 5; whether relaxation removes it, or the drift in h, is the run's question |
+| an unwound pair | both cores read flux 0 and the energy is about $`16\pi\delta^{2}/h`$, the two core nodes (27.4 and 45.4 at h = 1/6 and 1/10 against 27.1 and 45.2, Q36); read as an interaction energy it would be a strong attraction | it is not read: the gate refuses it, and a word that needs it reads NOT READ with the state named |
+| arm B, a single core | relaxation lowered a single core's energy by 0.17 of the seed's on the second rung (Q28) | the seed is far from arm B's minimum |
+| off the spectrum | descent annihilates an antipair (M5.17, M5.21.4) | arm B is held on the spectrum (question 1) |
+
+### 9. Controls
+
+A control not met after three tries means no word from what it guards; between tries only a defect of the control's own script may change. "Already Read" names a plan-time reading of the same kind of input; where the run's input differs, the control is a test, and where it is the input that was read, the control is a reproduction of the number named and no word rests on it alone.
+
+| # | Control | Known Answer, Bar | The Input That Fails It | Guards | Already Read |
+| --- | --- | --- | --- | --- | --- |
+| C-31 | the energies and gradients | arm A's matrix symmetric and equal to (H5) on random fields within 1e-12; arm B's gradient against central differences on toy fields (generator seed 7801) within 1e-6 of the largest entry | the adjoint of $`[J, M]/\rho`$ with its sign flipped: missed (derived) | every word | other toys (Q28: 2.6e-10) |
+| C-32 | the seed's field | (H6) at d = 3 d0 against the two-charge field, analytic derivatives, within 1e-12 relative on points (seed 7804) at least d/4 from both cores | the angle-additive map: median 0.90 off | the seed | d0 by differences, 2.3e-6 (Q30); a test |
+| C-33 | a single core, arm A | at z = −1.5 d0, from u = 1 inside, Maxwell data held: $`\lvert u - \cos\theta \rvert \le 5 \times 10^{-3}`$ at r > 8h on every rung | the axis nodes left free: missed (derived) | how the cores are held | 1.83e-3 at z = −d0/2 on every rung (Q28); the bar was set after it |
+| C-34 | the closed-form case | arm A's opposite pairs solved on the distances and rungs of § 2 and two boxes, read at 2R0 by (H7) and the rule with its box step left out: EXPONENT 1 and $`K_{\infty}`$ within 1e-3 of −8π; box residual at most 1e-4 (a bar set after the seed's 3e-5, Q29) | (H7) without $`T_{\mathrm{out}}`$: NOT DECIDED, BETWEEN BARS, and residual 0.011 to 0.047 (derived) | (H7), the reader, the rule | the seed's ladder, EXPONENT 1 with the box term and BETWEEN BARS without (Q38); the solved pairs were not formed |
+| C-35 | the box term | $`T_{\mathrm{out}}`$ by the outside quadrature against 8π/d minus an inside quadrature, within 1e-9 | the box's lids left out: missed (derived) | (H7) | the outside values (Q29); a reproduction |
+| C-36 | the solver (not physics: the problem is convex) | arm A's pair at 2d0 on the first rung from the seed, from the angle-additive map mapped to the same held values and from a random inside (seed 7802): energies within 1e-10 relative | conjugate gradients stopped at 10 iterations (derived) | the solve | none |
+| C-37 | the gate | on the first rung, an arm B single stopped at 50 evaluations is refused; the full descent passes | a gate on the energy change over 10 evaluations alone accepts the stopped one (derived) | every arm B energy | none |
+| C-38 | the reader and the rule | the sets below read their planted words | the first read's NO LIMIT clause (one ratio above 0.75) gives the converging set with $`x^{0.4}`$ NO LIMIT (derived) | every word | all sets (Q37); a reproduction |
+| C-39 | arm B's pair chain at δ = 0 | on rungs 2 and 3, at R0 and 2R0, pairs and singles relaxed at δ = 0, gated with their core reads: each interaction energy with 8 T_out within twice the seed's own difference from 8 times C-34's at the same rung, distance and box, plus 1e-3 of it (a bar set after Q33) | the box term with $`c_B = 1`$: about 4 percent off at 4d0 (derived) | arm B's pair chain, (H7) for arm B | the seeds' difference: 0.011 at d0 on rung 2, 0.0015 on rung 3 (Q33) |
+| C-40 | the reflection | on the first rung, the two singles' energies equal within 1e-12 relative (arm A), 1e-8 (arm B, ten times the gate's energy tolerance) | the lattice shifted by h/2 in z: missed (derived) | the use of one single | none |
+| C-42 | the core read | for each core, the oriented flux on the node paths of the half-squares of half-width 2h and 3h about its node, the lift of n carried along the path by continuity, (u at the start less u at the end) over 2: the seed reads +1 and −1 on both paths; the unwound end state of a pair 6 spacings apart, relaxed on an off-plan toy in the go, reads 0 | the read with u = cos Θ at each node, the lift not carried: ±1 on the unwound state (Q36) | every arm B word | Q36 on off-plan toys; the run's inputs are new |
+| C-41 | the files of record untouched | a listing of the imported scripts of record and of their folders, identical before the first import and after the last process | one byte changed in a copied listing (derived) | every word | none |
+
+C-38's sets, on the run's rungs, distances and boxes, with x = h/d: $`E = -\big[ d^{-p} (1 + c\,x^{q}) + B \ln(d/h)/d \big] \big(1 + A\,(R_0/R)^{t}\big)`$. EXPONENT 1: p = 1, B = A = 0, (c, q) = (±1, 1), (±1, 2), (3.8, 1), (−3.8, 1), and c = 0.5 (−1)^r on rung r with q = 1; (c, q) = (1, 1) with A = 5e-3, t = 1, and with A = 5e-3 × 0.05 × 2^r. ABOVE 1: p = 1.5, (c, q) = (±1, 1). BELOW 1: p = 0.85, (c, q) = (±1, 1). BETWEEN BARS: p = 1.05, (1, 1). NO LIMIT UNDER REFINEMENT: p = 1, c = 0, B = 0.005 and 0.05. DRIFT NOT SEPARATED: (1, 1), B = 0.005. NOT CONVERGING: (1, 0.3). NO LIMIT IN THE BOX: (1, 1), A = 0.02, t = 0.25. BOX NOT CARRIED: (1, 1), A = 5e-3, t = 2 on rungs 1 and 2 and 1 on rungs 3 and 4. SIGN CHANGES: (1, 1) with its 4d0 value on rung 3 at 2R0 negated. NOT READ: (1, 1) with one state's gate refused. Converging ladders that must not read NO LIMIT: p = 1 with the correction $`x^{0.4}`$, $`x \ln(1/x)`$, $`3 x \ln(1/x)`$, $`-2x + 20x^{2}`$ or $`x - 6x^{2}`$ in place of $`c\,x^{q}`$. All read their words at plan time (Q37).
+
+Arm B's second start: on rung 2 every pair is relaxed again from the seed with ψ drawn uniformly within ±0.3 (seed 7803); the spread is the largest over those pairs of the difference of the two interaction energies over the first's magnitude, and a spread above 1e-3 makes arm B's word NOT DECIDED, the spread named.
+
+### 10. Readouts
+
+| # | Readout |
+| --- | --- |
+| O19 | the interaction energy per arm, rung, distance and box, with $`T_{\mathrm{out}}`$, the box residuals and arm B's box ratio |
+| O20 | $`p_r`$, the two local exponents, $`\kappa_d`$, $`p_{\infty}`$, the fit (H8); the order of the correction in h/d at each d |
+| O21 | $`K_r`$ against −8π (arm A) and −64π (arm B), and against the single core's own far coefficient, its energy density times $`r^{4}/8`$ in two far windows, one near the equator and one near the axis, printed separately because at δ = 0.3 the minor frame's share depends on the angle |
+| O22 | each state's fall from its seed, the largest change of u, and in arm B the range of ψ |
+| O23 | arm B: the part of the interaction energy the relaxation removed from the seed's, per rung and box |
+| O24 | the folded pair's energy from arm A's solves by the identity of § 6, as a print |
+
+### 11. Sizes, parallel shape, run rules and the cut order
+
+**Units.** A node-evaluation is one energy and gradient at one node; a node-product, one product of the matrix with a vector at one node. Nodes per state at R0, 2R0 and 4R0: 10296, 15753 and 22791 on rung 1; 24531, 33670 and 43660; 61776, 75855 and 90525; 166753 and 189420 (R0, 2R0) on rung 4. Planned evaluations to the gate for an arm B single core at R0: 3628 measured on rung 2 (Q28); on rung 3 the descent reached 1.13e-3 of its start at 1741 evaluations, where rung 2's reached 1.05e-3 at 1000; on rung 2 the stretch from 1e-3 to 1e-6 took 2.6 times as long as the stretch before it. The plan takes 1800, 3628, 7300 and 1.46e4 on rungs 1 to 4, twice that for a pair and 1.37 and 1.88 times that at 2R0 and 4R0 (the conjugate-gradient counts' factor, Q28). Every state's evaluation cap is 2.5 times its planned count.
+
+| Part | States | Planned | At The Caps |
+| --- | --- | --- | --- |
+| arm B, rung 1 | 2 pairs and 2 singles, three boxes | 8.1e8 | 2.0e9 |
+| arm B, rungs 2 and 3 | 3 pairs and 3 singles each, three boxes | 2.7e10 | 6.8e10 |
+| arm B, rung 4 | 3 pairs and 3 singles, two boxes | 5.6e10 | 1.4e11 |
+| C-39 | pairs and singles at δ = 0 on rungs 2 and 3, R0 and 2R0 | 1.3e10 | 3.3e10 |
+| the second start | 3 pairs on rung 2, three boxes | 3.3e9 | 8.3e9 |
+| the other controls | § 9 | under 2e9 | under 5e9 |
+| **all** | in node-evaluations | **1.0e11** | **2.6e11** |
+| the largest state | a rung-4 pair at 2R0 | 7.6e9 | 1.9e10 |
+| arm A, C-34 | 3 pairs and 3 singles on the rungs of § 2, two boxes | 8.4e9 node-products | the same, solved to its residual |
+
+**Parallel shape.** One single-threaded process runs C-41's first listing, a timing unit (the evaluations of each arm on the four rungs, timed, alone and with a second process beside it) and the controls other than C-34 and C-39. Then a pool of at most 12 single-threaded processes, one state each, longest first: arm B's fourth rung (pairs at 4R0, 2R0, R0, then singles), its third, second and first; the second start; C-39; C-34's solves; C-42's off-plan unwound state first of all. Then one process for the readers, the rule, the summary, the figures and C-41's second listing. Parallelism is across states only. A graphics processor in single precision is not used: the interaction energy is 1 to 4 percent of a pair's energy on the finest rung and is read to 1e-3, so the energies need about 2e-5 relative and the gate 1e-6, out of reach of single precision over sums of 1e5 nodes.
+
+**The cut order,** once, before the controls, if the projection at the caps from the timing unit's rate with a second process beside it, raised by half for a full pool, passes 30 hours: (1) the second start; (2) C-39 to rung 2; (3) the evaluation cap of every state to twice its planned count, a state that misses the gate under it being NOT READ. Never cut: arm B's four rungs and their boxes, the controls other than those named, C-34. When the list is spent, the go starts if the projection at the caps is under 48 hours, and otherwise does not start and the plan returns for an amendment. No cut acts during the run.
+
+| Run Rule | Standard |
+| --- | --- |
+| checkpoints | every relaxed state written on arrival, with its gate's numbers; a restart reads them and runs only what is missing |
+| a code fault | the faulting state stops; a fix that changes no number of a finished state is allowed once and logged; otherwise the go stops |
+| the wall cap | at 48 hours the pool stops; states not finished are not read and every word that needs them reads NOT READ |
+| a check missed | the run of what it guards stops; nothing is rerun at another spacing, box or bar in the go |
+
+### 12. Questions open to the author
+
+Three questions whose answer changes the run. Two further points are the plan's choices: the folded pair is not run (§ 6), and the cores are single lattice nodes (§ 2), because neither functional sets a core size.
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | The paper's last sentence on the target names a remaining quadratic stiffness as what an exponent above 1 would show. The plan reads it against OpenWave's static functional at its working δ, held on its spectrum, because off it the pair unwinds through a melt along the axis. On the spectrum, at the seed, the minor frame's line on the axis gives the interaction a share that grows as ln(1/h) and a part outside the box that falls slowly with the box. On the lattice this functional holds a pair only 8 spacings apart or more. Which functional of OpenWave is the sentence meant for, and is the read on the spectrum acceptable? | arm B as written, with both NO LIMIT words among its outcomes |
+| 2 | In OpenWave's convention of one continuous lift, the folded map of the paper's item has core fluxes +1 and −1 and far flux 0, the sector OpenWave calls an antipair; a pair of total degree 2 lies outside the axisymmetric class with a regular axis. Which pair does the paper's statement on like charges mean, and is a read of it wanted on OpenWave? | no like pair in this task; the folded pair's energy printed from arm A by the identity of § 6 (O24) |
+| 3 | How are the cores held on the paper's axisymmetric lattice, and does the form a²/d³ refer to cores of a size the field sets? On that lattice the local exponent reads 0.764 at one cell per quarter of d; on this plan's lattice the exact map reads 1.019 there. | the paper's three numbers are not replayed; the order of the correction in h/d is printed (O20); no word rests on either |
+
+### 13. Plan-time probes
+
+Toys, constructed fields, unrelaxed seeds, single cores and synthetic ladders only; no two-core state was relaxed on a planned grid (Q36's pairs are on off-plan toys) and no exponent was read from a relaxed state. Local, not tracked; no script of record was imported.
+
+| # | Read | Consequence |
+| --- | --- | --- |
+| Q25 | (H4)'s identity on 2000 random draws; (H2) in symbols; the opposite map's Stokes residual (zero) and its field against two point charges (1.1e-15) | § 1, § 3 |
+| Q26 | the seed's interaction energy without the box term, on the ladder and at the record's ratios of distance to box | § 4, § 7 |
+| Q27 | arm B's seed in a box of 10 d0: δ = 0 against arm A, the part δ adds, against h; the angle-additive map's excess in arm A | §§ 1, 7, 8 |
+| Q28 | the gradients against differences; a single core in arm A by conjugate gradients on every rung and box; an arm B single core by descent on the second and third rungs; arm B's cost per evaluation on the planned grids | §§ 2, 11, C-33, C-37 |
+| Q29 | $`T_{\mathrm{out}}`$ by quadrature; the seeds' interaction energies with it on the planned grids, both boxes | §§ 4, 8, C-34 |
+| Q30 | the seeds' curvature forms against the two-charge fields, and the failing maps | C-32 |
+| Q31 | the largest jump of Θ between neighbors in the folded seed (no longer used) | none |
+| Q32 | the folded map in v, in symbols; its oriented-lift fluxes; the identity between the folded and the opposite pair in v, by linearity | § 6 |
+| Q33 | arm B's seed on the planned grids at R0 and 2R0 with 8 T_out, at δ = 0.3 and 0: the box residuals | §§ 4, 8, C-39 |
+| Q34 | arm B's seed at 4R0, the box ratios and extrapolations; and at 640 d0 against 1280 d0 | §§ 4, 5, 8 |
+| Q35 | the first revision's rule on its sets and on the arm A seed's ladder (superseded by Q37, Q38) | none |
+| Q36 | arm B pairs at 4, 6, 8 and 12 spacings relaxed to the gate on off-plan toys (h = 1/6 and 1/10, R = 10, growth 1.12): the core read, carried and not carried, and the end energies | §§ 2, 8, C-42 |
+| Q37 | the rule of § 5 coded from its text on C-38's sets and on six converging ladders that must not read NO LIMIT | § 5, C-38 |
+| Q38 | the arm A seed's ladder at 2R0 through the rule, with and without the box term; the sizes of § 11 | C-34, § 11 |
+
+### 14. Not blind
+
+Read before this plan was written: this page; the paper's sections 6.4, 10.1 to 10.4 and appendix A.16 in the text extraction; M5.21.4's page and method note; M5.17's two-charge section; the record's instrument code for its stencil; the electric-force row of `MODELS.md`; the registry of record; the thread's rows of 2026-12-18 to 2026-12-20 and the author's post of 2026-12-19 as archived; the plan of [M5.77](m5_77_task_details.md) for its form; the plan's two revisions. Known: § 8 and the probes' numbers. Not known: any relaxed arm B energy, any relaxed exponent, whether arm B's logarithm in the spacing or its tail in the box survives relaxation.
+
+### 15. Not computed
+
+| Item | Why |
+| --- | --- |
+| the paper's candidate action | its static functional for this grid is the author's announced note |
+| the folded pair; a pair of total degree 2; cores off the axis | § 6, question 2 |
+| cores of finite size, the a²/d³ coefficient | no field of either arm sets a core size (question 3) |
+| arm B off its spectrum with the penalty of record | the annihilation channel of § 1 |
+| a rerun at another spacing, box or bar after a reading | a rule chosen after a reading |

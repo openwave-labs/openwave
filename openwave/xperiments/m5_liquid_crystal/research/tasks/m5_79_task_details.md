@@ -45,6 +45,17 @@ With the answers to the plan of [M5.77](m5_77_task_details.md) the author listed
 
 What a plan has to settle for it, if the read is taken: which action the strands are read in, since the record of [M5.32](m5_32_task_details.md) holds a rung where the change of the sextic term's sign removed the strands' host; what "a hedgehog of each axis" is on the grid of this task; and how the tension and the length of a half-line are read apart from the core's own energy. No size is on record, and the stub's status is unchanged.
 
+## The place of this task after M5.77, and its two readouts (2026-12-21)
+
+On the user's decision this task stands second among the runs that follow [M5.77](m5_77_task_details.md), after the Coulomb target of [M5.78](m5_78_task_details.md) and ahead of [M5.80](m5_80_task_details.md); the order is the author's to change, and the results post of M5.77 puts it to the author. It carries two readouts: the strands, which the author asked of this task on 2026-12-20 (the section of that date above), and g, which the author's answer of 2026-12-19 set against a registered expectation (evidence, not resolution).
+
+| Readout | What Is Read | Read Against |
+| --- | --- | --- |
+| the strands | the tension and the length of the strands attached to a hedgehog of each of the three axes | the relation of the author's paper (version 3.0): $`\sqrt{T_\mathrm{mid}} = \sqrt{T_1} + \sqrt{T_3}`$, set there beside the ratio $`\sqrt{m_\tau} / (\sqrt{m_\mu} + \sqrt{m_e}) = 3.8`$ of the charged leptons |
+| g | the moment and g from the currents of the point core, as this task already asks | the author's registered expectation: a compact core gives g well below 2 |
+
+Version 3.0 of the author's paper, filed on 2026-12-21 ([citations](../../theory/_CITATIONS.md)), holds both: the fifth row of its table of what remains reads the leptons as three hedgehog axes with attached strands (the table's other four rows concern the nucleon and nuclear matter and are not asked of this task), and a passage states the relation, from a single quadratic stiffness under which the tensions go as the squares of the eigenvalue differences, with the remark that equal strands of one stiffness cannot be the whole of the three masses. These are the author's statements, not checked. A plan settles the three points of the section above before anything runs, and the stub's status is unchanged.
+
 ## Not in this task
 
 The charge radius and the form factor ([M5.78](m5_78_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)).

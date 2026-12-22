@@ -1,0 +1,31 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20604385
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20604385
+author: JarekDuda
+posted: 2026-12-21T19:58:46Z
+version: as first posted
+sha256: a43235ee93f863e9c26b70ae648b379c57ec356e62c8a3a41899fefbb6072782
+archived: 2026-12-21
+==== verbatim text below this line ====
+LdGS chain v3.0 released: from a grandparent SO(4) to neutron stars
+https://doi.org/10.5281/zenodo.25397022 (all versions) or alternatively https://www.researchgate.net/publication/419545213_From_a_grandparent_SO4_to_neutron_stars
+
+One field from a grandparent SO(4) through electroweak, pions, nucleons and nuclei to neutron stars. Every claim is graded S/C/H/O, and the computed results are replayed independently (Sol, VMN).
+
+Page 2, the 31 criteria on OpenWave's bar: M5 now 2/16/2/11 (✓/!/×/–), target 6/16/2/7. With anchors and companion results: 14/17/0/0.
+
+Page 3, what remains: one gate, matching the fermion level to the card, then four computations. Each open decision (D2–D8) has a test fixed in advance that can exclude it. For example:
+
+Nucleon mass: on the finite matching it is 1178 MeV, about 240 MeV heavy. Collective, spectral, transfer and gravitational repairs are excluded or not stationary.
+What is left for the mass: the meson Casimir energy (excluded if it gives under 150 MeV), and a negative-Hamiltonian cross term derived from the rotation–boost curvature. A lock built from the time line alone has no source.
+
+Page 4, beyond the 31: foundations, gravity, symmetries, conserved numbers and precision, compared with experiment, saying where the numbers agree but the reading differs. Examples:
+
+Bell: same statistics, read as a future boundary rather than nonlocality.
+Gravity: the time-axis tilt is exactly Schwarzschild, with γ = β = 1.
+X17: read as a nuclear mode, not a fifth force.
+
+Mostly calculations and decisions remain: the Casimir energy, the derived cross term, physical sources, the pair, saturation. A few rows need new derivations: gravitational waves, many-body Fermi statistics, the origin of P and CP violation.
+
+Comments and independent checks welcome.
