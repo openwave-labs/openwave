@@ -14,7 +14,7 @@ What it does not certify: the physics of the sector, its parameter values (a toy
 
 ### The system (the author's specification, restated)
 
-Units $f_\pi = 1$, $\hbar = 1$, speed 1. A hedgehog $U(\mathbf{x}) = \exp\left(i F(r)\, \hat{\mathbf{r}} \cdot \boldsymbol{\tau}\right)$ with $F(0) = \pi$ and $F(\infty) = 0$, coupled to the time component $\omega_0(r)$ of a massive vector. The static energy functional, as the paper writes it (equation `eq:an-energy`, and the author's comment of 2026-12-21 in the thread):
+Units $f_\pi = 1$, $\hbar = 1$, speed 1. A hedgehog $U(\mathbf{x}) = \exp\left(i F(r) \hat{\mathbf{r}} \cdot \boldsymbol{\tau}\right)$ with $F(0) = \pi$ and $F(\infty) = 0$, coupled to the time component $\omega_0(r)$ of a massive vector. The static energy functional, as the paper writes it (equation `eq:an-energy`, and the author's comment of 2026-12-21 in the thread):
 
 ```math
 E_{\mathrm{stat}}[U,\omega_0] = \int d^3x \left[ \frac{f_\pi^2}{4} \mathrm{Tr}\left(\partial_i U^\dagger \partial_i U\right) + \frac{f_\pi^2 m_\pi^2}{2} \mathrm{Tr}(1 - U) - \frac{1}{2} (\nabla\omega_0)^2 - \frac{1}{2} m_V^2 \omega_0^2 + g_\omega\, \omega_0 B^0 \right]
@@ -26,7 +26,7 @@ with the baryon density of the hedgehog
 B^0(r) = -\frac{F'(r) \sin^2 F(r)}{2\pi^2 r^2}, \qquad \int B^0 \, d^3x = 1 ,
 ```
 
-and $\omega_0$ fixed by its constraint $(-\nabla^2 + m_V^2)\, \omega_0 = g_\omega B^0$. For $m_\pi = 0$, `P264` (attempt `0001`, derivation section 2, item 4) writes the radial equations, with $c = g_\omega / (2\pi^2)$:
+and $\omega_0$ fixed by its constraint $(-\nabla^2 + m_V^2) \omega_0 = g_\omega B^0$. For $m_\pi = 0$, `P264` (attempt `0001`, derivation section 2, item 4) writes the radial equations, with $c = g_\omega / (2\pi^2)$:
 
 ```math
 F'' + \frac{2}{r} F' - \frac{\sin 2F}{r^2} - c \, \frac{\omega_0' \sin^2 F}{r^2} = 0, \qquad
@@ -129,6 +129,19 @@ Stated at PLAN, before launch: the size of the run (wall time, the rooms' model,
 | The onboarding task | [T15](../../../../../dev_docs/tasks/t15_task_details.md) |
 | The clean-room standard | [`CLEAN_ROOM_STANDARDS.md`](../../../../../dev_docs/CLEAN_ROOM_STANDARDS.md) |
 | The previous certification gates of the same shape | [M10.1](../../../m10_oph/research/tasks/m10_1_task_details.md), [M12.1](../../../m12_torphy/research/tasks/m12_1_task_details.md) |
+
+### Amendment 1 (2026-12-22, before any packet was built): the author's answers
+
+Appended, not rewritten: the plan above stands as staged, and this section records what the author answered on 2026-12-22 ([discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585)). Nothing had been built or run for this task when the answer arrived. G1 to G6 are unchanged.
+
+| Point | What the author answered | What it changes here |
+| --- | --- | --- |
+| The system | Confirmed as written: the functional, $B^0$, the massless radial equations, the $m_\pi > 0$ equation derived here, $\Lambda_\pi$, the $\psi$ equation and $\Lambda_{\mathrm{toroidal}}$, with their signs, normalizations and boundary conditions, against the author's scripts at `e627fb6` | The first open point is closed. The $m_\pi > 0$ equation is now confirmed by the author as well as by the staging audit |
+| Sets and outputs | Both parameter sets and every listed output are the ones to certify | Closed, as written |
+| Tolerances | The defaults: relative $10^{-6}$ on the energies and the inertias, relative $10^{-4}$ on the shear stiffness | The second open point is closed on the default |
+| The reference for $E_2$ in Set B | The field `E2` of the `P264` results is the integral inside the box, and `E2_tail` the analytic $1/r^2$ tail outside it. The infinite-volume value to compare is `E2 + E2_tail` | The outputs table names no field for $E_2$; G6 reads `E2 + E2_tail`. Checked by the maintainers on the pinned file: the sum agrees across the author's three boxes to a relative $3 \times 10^{-11}$, while `E2` alone is short by a relative $6.8 \times 10^{-6}$ in the largest box, more than the tolerance |
+
+The third open point stands on its default: the packet asks for the infinite-volume values of Set B by a stated tail correction or extrapolation, and the box values are reported beside them. The rotor figures quoted on the thread follow from the inertia of Set A, so the packet check scans for them as well as for the reference values.
 
 ## DEVIATIONS LOG
 
