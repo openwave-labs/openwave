@@ -1,6 +1,6 @@
 # M13.1: THE CERTIFICATION GATE, blind recompute of the static B = 1 hedgehog of the Adkins-Nappi sector
 
-> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.1 (maintainer-run, the column's one maintainer-run task). Status: 🚧 **PLAN WRITTEN 2026-12-22** (staged 2026-12-21), not run. Task source: the first Help Wanted item of the application, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815), first of the two options it offers. Specification of record: the author's repository [`vantasnerdan/emergence`](https://github.com/vantasnerdan/emergence) at tag `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the paper of record ([Zenodo 25399376](https://zenodo.org/records/25399376)).
+> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.1 (maintainer-run, the column's one maintainer-run task). Status: 🔶 **ROOMS RUN 2026-12-22, G1 to G5 hold** ([commitment](../findings/m13_1_commitment.md)); the comparison with the author's values, G6, follows its merge. Task source: the first Help Wanted item of the application, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815), first of the two options it offers. Specification of record: the author's repository [`vantasnerdan/emergence`](https://github.com/vantasnerdan/emergence) at tag `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the paper of record ([Zenodo 25399376](https://zenodo.org/records/25399376)).
 
 ## TASK PLANNING (2026-12-21, registered at staging; the checks are frozen at PLAN, before the run)
 
@@ -231,8 +231,14 @@ The comparison script is written after the commitment and carries mutations on b
 
 ## DEVIATIONS LOG
 
-Not run.
+| # | Date | Deviation |
+| --- | --- | --- |
+| 1 | 2026-12-22 | A third room ran. The solver room's manifest counts `N = 1` as recalled, and the events table above asks for a new room in that case. The second solver room ran from the same packet; the first stays the room of record, a choice logged before the second opened ([commitment](../findings/m13_1_commitment.md) § 3) |
+| 2 | 2026-12-22 | That room ran beside the audit room, not in sequence. Neither depends on the other |
+| 3 | 2026-12-22 | The rooms' `profiles.json` files are over the repository's 1 MB cap, so they are published compressed, with the hash of the uncompressed bytes |
+
+The smaller deviations and disclosures of the rooms are in the [commitment](../findings/m13_1_commitment.md) § 4.
 
 ## FINDINGS
 
-Not run.
+**The rooms (2026-12-22).** G1 to G5, the recompute and the equations check all hold, judged by the script merged before the rooms opened. Two implementations by different routes agree within a relative $10^{-12}$ on the energies and inertias and $6.1 \times 10^{-9}$ on the stiffness, and both reject their control with the declared signature. The numbers, the hashes and the disclosures are in the [commitment](../findings/m13_1_commitment.md). No value of the author has been compared.

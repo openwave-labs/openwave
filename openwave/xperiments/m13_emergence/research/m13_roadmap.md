@@ -6,6 +6,7 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🔶 [M13.1](tasks/m13_1_task_details.md) | Certification gate: the static B = 1 hedgehog of the Adkins-Nappi sector | RUNNING since 2026-12-22, on the plan merged the same day. Blind recompute of the hedgehog's energy and moment of inertia at the author's benchmark, and of the energy and shear stiffness of the massless-pion case, from the written equations, by an implementer who has seen neither the author's code nor the values. Certifies the equations against the author's implementation, and moves no cell. | (running) |
 
 ## BACKLOG
 
@@ -13,7 +14,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🚧 [M13.1](tasks/m13_1_task_details.md) | Certification gate: the static B = 1 hedgehog of the Adkins-Nappi sector | PLAN WRITTEN 2026-12-22. Blind recompute of the hedgehog's energy and moment of inertia at the author's benchmark, and of the energy and shear stiffness of the massless-pion case, from the written equations, by an implementer who has seen neither the author's code nor the values. Certifies the equations against the author's implementation, and moves no cell. | the plan's audit and merge + maintainer go |
 
 ## STATUS AT A GLANCE (2026-12-22)
 
