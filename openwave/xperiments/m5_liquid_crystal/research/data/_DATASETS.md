@@ -4,7 +4,7 @@
 
 Heavy binary arrays in this folder are **local-only**: gitignored, never deleted (policy 2026-07-20, which supersedes the earlier "delete raw data > 1 MB" rule). A record of another type that is over the 1 MB cap on committed files and gitignored by name is local-only in the same way and is listed here with the arrays. They stay on the working machine so later tasks can consume them directly, and they stay OUT of the repo so clones stay light. What IS tracked in git and readable on GitHub: the summary `.json` / `.csv` / `.txt` in this same folder, the plots, and the scripts that rebuild everything here.
 
-**Inventory**: 1381 local-only files, 23702.85 MB, in 23 task groups.
+**Inventory**: 1379 local-only files, 23692.97 MB, in 22 task groups.
 
 | Task group | Files | Size | Producing script(s) | Record (regen commands + context) |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,6 @@ Heavy binary arrays in this folder are **local-only**: gitignored, never deleted
 | `m5_22_1` | 12 | 22.35 MB | [`m5_22_1_a_kick.py`](../scripts/m5_22_1_a_kick.py) · [`m5_22_1_b_deuteron.py`](../scripts/m5_22_1_b_deuteron.py) · [`m5_22_1_c_panels.py`](../scripts/m5_22_1_c_panels.py) (+1 more) | [`m5_22_1_task_details.md`](../tasks/m5_22_1_task_details.md) |
 | `m5_22_2` | 20 | 25.96 MB | [`m5_22_2_a_dive.py`](../scripts/m5_22_2_a_dive.py) · [`m5_22_2_b_decay.py`](../scripts/m5_22_2_b_decay.py) · [`m5_22_2_c_panels.py`](../scripts/m5_22_2_c_panels.py) (+1 more) | [`m5_22_2_task_details.md`](../tasks/m5_22_2_task_details.md) |
 | `m5_22_4` | 9 | 7.62 MB | [`m5_22_4_a_fullf.py`](../scripts/m5_22_4_a_fullf.py) · [`m5_22_4_b_omega.py`](../scripts/m5_22_4_b_omega.py) · [`m5_22_4_c_panels.py`](../scripts/m5_22_4_c_panels.py) (+1 more) | [`m5_22_4_task_details.md`](../tasks/m5_22_4_task_details.md) |
-| `m5_32` | 2 | 9.87 MB | [`m5_32_lagrangian.py`](../scripts/m5_32_lagrangian.py) · [`m5_32_local_records.py`](../scripts/m5_32_local_records.py) · [`m5_32_note_audit.py`](../scripts/m5_32_note_audit.py) (+200 more) | [`m5_32_task_details.md`](../tasks/m5_32_task_details.md) |
 | `m5_39` | 45 | 1350.05 MB | [`m5_39_cardc.py`](../scripts/m5_39_cardc.py) · [`m5_39_forecast_pilot.py`](../scripts/m5_39_forecast_pilot.py) · [`m5_39_plots.py`](../scripts/m5_39_plots.py) (+8 more) | [`m5_39_task_details.md`](../tasks/m5_39_task_details.md) |
 | `m5_40` | 4 | 62.88 MB | [`m5_40_payload.py`](../scripts/m5_40_payload.py) · [`m5_40_plots.py`](../scripts/m5_40_plots.py) · [`m5_40_readouts.py`](../scripts/m5_40_readouts.py) (+1 more) | [`m5_40_task_details.md`](../tasks/m5_40_task_details.md) |
 | `m5_41` | 60 | 2438.55 MB | [`m5_41_calibration.py`](../scripts/m5_41_calibration.py) · [`m5_41_plots.py`](../scripts/m5_41_plots.py) · [`m5_41_pool.py`](../scripts/m5_41_pool.py) (+3 more) | [`m5_41_task_details.md`](../tasks/m5_41_task_details.md) |
