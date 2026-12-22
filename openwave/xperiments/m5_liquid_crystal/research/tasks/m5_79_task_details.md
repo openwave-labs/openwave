@@ -39,6 +39,23 @@ The author answered the eight questions of the results post of [M5.75](m5_75_tas
 
 The author sets two figures of their own documents beside the expectation, 0.16 for a compact core and 1.985 to 1.99994 for a detached envelope; neither was read or recomputed. Of § What a plan has to settle first, the rows on the action, the current and the object are answered by this, and the order with M5.77 is the author's order. What stays with the plan: the known-answer control of the current; what "stops" means, with the divergence of the rigid twist as the check at the start; whether a point core with the twist line along the spin axis is computed on an axisymmetric grid, and what that grid cannot hold; the size against one go.
 
+## The author's question of 2026-12-20 (UTC): the strands of the three hedgehogs
+
+With the answers to the plan of [M5.77](m5_77_task_details.md) the author listed four pieces where help is wanted ([discussioncomment-20572799](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20572799); [thread record](m5_32_convo.md); evidence, not resolution). The third names this task: "Strand tensions of the three hedgehogs", and "Your M5.79 (a twisting point core) is close: could it also read the tension and length of the attached half-lines, for a hedgehog of each axis?"
+
+What a plan has to settle for it, if the read is taken: which action the strands are read in, since the record of [M5.32](m5_32_task_details.md) holds a rung where the change of the sextic term's sign removed the strands' host; what "a hedgehog of each axis" is on the grid of this task; and how the tension and the length of a half-line are read apart from the core's own energy. No size is on record, and the stub's status is unchanged.
+
+## The place of this task after M5.77, and its two readouts (2026-12-21)
+
+On the user's decision this task stands second among the runs that follow [M5.77](m5_77_task_details.md), after the Coulomb target of [M5.78](m5_78_task_details.md) and ahead of [M5.80](m5_80_task_details.md); the order is the author's to change, and the results post of M5.77 puts it to the author. It carries two readouts: the strands, which the author asked of this task on 2026-12-20 (the section of that date above), and g, which the author's answer of 2026-12-19 set against a registered expectation (evidence, not resolution).
+
+| Readout | What Is Read | Read Against |
+| --- | --- | --- |
+| the strands | the tension and the length of the strands attached to a hedgehog of each of the three axes | the relation of the author's paper (version 3.0): $`\sqrt{T_\mathrm{mid}} = \sqrt{T_1} + \sqrt{T_3}`$, set there beside the ratio $`\sqrt{m_\tau} / (\sqrt{m_\mu} + \sqrt{m_e}) = 3.8`$ of the charged leptons |
+| g | the moment and g from the currents of the point core, as this task already asks | the author's registered expectation: a compact core gives g well below 2 |
+
+Version 3.0 of the author's paper, filed on 2026-12-21 ([citations](../../theory/_CITATIONS.md)), holds both: the fifth row of its table of what remains reads the leptons as three hedgehog axes with attached strands (the table's other four rows concern the nucleon and nuclear matter and are not asked of this task), and a passage states the relation, from a single quadratic stiffness under which the tensions go as the squares of the eigenvalue differences, with the remark that equal strands of one stiffness cannot be the whole of the three masses. These are the author's statements, not checked. A plan settles the three points of the section above before anything runs, and the stub's status is unchanged.
+
 ## Not in this task
 
 The charge radius and the form factor ([M5.78](m5_78_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)).
