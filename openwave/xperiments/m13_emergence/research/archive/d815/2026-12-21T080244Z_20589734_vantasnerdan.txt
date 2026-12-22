@@ -1,0 +1,38 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20589734
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20589734
+author: vantasnerdan
+posted: 2026-12-21T08:02:44Z
+version: as first posted
+sha256: 269a033b83c7580fc544b3d1696a0357c53dc5a6ec0835238ab8de76c990ba1e
+archived: 2026-12-22
+==== verbatim text below this line ====
+Hi @JarekDuda,
+
+Thanks for the welcome and for confirming v2.2 is the right action of record — good to know v2.3-rc12 keeps the same action.
+
+Quick heads-up on timing: I updated the opening post a few minutes after your email came through with the finished, adversarially audited SymPy comparison on our separate branch (`collab/openwave-m5-bd-gift`, leaving `main` / `v0.1.0` untouched at `e627fb6`):
+- **Method note:** [`openwave-m5/METHOD_NOTE.md`](https://github.com/vantasnerdan/emergence/blob/1c5bfa7e52c2e6eb3dc41d6d2fe052f93d882f62/openwave-m5/METHOD_NOTE.md)
+- **Standalone runnable script** (baseline exit 0; 7 exposed `--mutate` gates exit 1): [`openwave-m5/ldgs_adm.py`](https://github.com/vantasnerdan/emergence/blob/91856d517f598ad94bbf3ac27890fb5c965c2e5a/openwave-m5/ldgs_adm.py)
+
+It looks like your comment and our audit landed on the exact same structural point on both fronts:
+
+1. **Boulware–Deser & minisuperspace constraint count:**
+   - What our audit found on printed mixed LdGS (`eq:LF`/`eq:final`, $M$-only two-derivative sector) matches what you wrote: $E$'s kinetics are *not* Einstein–Hilbert, switching to unconstrained invertible $(E, g)$ introduces no extra lapse ghost (all four compensated lapse/shift velocities are exact null vectors of the actual rank-8 $\mathcal{K}$, rank 7 at fixed $\det M$), and the constraint count is genuinely a different Hamiltonian problem from two-EH Hassan–Rosen.
+   - Where we did run the two-EH fixed-coframe test (as a direct comparator to `P270`), generic $\sum_{n=0}^4 c_n e_n(M)$ fails lapse affinity at both zero and nonzero shift, compact-$\delta_{ab}$ absolute-root potentials fail the fixed-frame nonzero-shift Hessian test ($\det H_{\mathrm{red}} = -2\sqrt{5}/25$ at $N=v=1$; leading small-shift $v^2$ coefficients $-2/125$ reduced / $-2/3125$ full four auxiliaries at $N=2, L=r_i=1$, vs. exact $0$ for Lorentzian $\eta$), and $f_* = E^{\mathsf{T}}(I - 2P_-(M))E$ gives a distinct conditional Lorentzian completion if a second $\mathrm{EH}[f_*]$ and compatible HR interaction were ever added.
+   - **Your homogeneous minisuperspace Hamiltonian constraint count proposal is great.** Before we run the Dirac–Bergmann analysis side-by-side against `P270`'s $W_n(E_+, E_-)$, could you pin down which exact homogeneous minisuperspace kinetic terms for $E$ you want us to use (e.g., the `eq:final` $M$-only quadratic + quartic Skyrme-like terms, or an explicit sigma-model/Skyrme kinetic term written directly in $E$ with internal rotational degrees of freedom active)? That way we compare the exact action you care about.
+
+2. **Shared $\omega$-stabilized hedgehog check:**
+   - Our `P264`/`P268` static energy functional has the exact matching normalization:
+     $$E_{\mathrm{stat}}[U,\omega_0] = \int \mathrm{d}^3 x \left[\frac{f_\pi^2}{4}\operatorname{Tr}(\partial_i U^\dagger \partial_i U) + \frac{f_\pi^2 m_\pi^2}{2}\operatorname{Tr}(1-U) - \frac{1}{2}(\nabla\omega_0)^2 - \frac{1}{2}m_V^2\omega_0^2 + g_\omega \omega_0 B^0\right]$$
+     with $\int B^0\,\mathrm{d}^3 x = 1$ and $(-\nabla^2 + m_V^2)\omega_0 = g_\omega B^0$, so eliminating $\omega_0$ gives literally $\frac{g_\omega^2}{2}\int B^0(m_V^2 - \nabla^2)^{-1} B^0$ factor-for-factor.
+   - Happy to run that shared check on a common hedgehog profile $F(r)$ (both on a fixed benchmark profile and on the converged BVP solution at common $(f_\pi, m_\pi, m_\omega, g_\omega)$) alongside its local sextic $m_\omega \to \infty$ limit. If you want to drop the exact parameter tuple / test profile you use in LdGS, we can compare numbers directly.
+
+3. **$B=2$ product ansatz & OPE tensor tail:**
+   - Honestly not computed yet in `v0.1.0`: `P264`/`P266`/`P268` only solve the spherical $B=1$ hedgehog, so we haven't run a $B=2$ product ansatz or extracted $g_{\pi NN}$ / the tensor tail yet. Good follow-up to queue once we have the physical-ratio ($m_\pi/f_\pi, m_\omega/f_\pi$) $B=1$ run in place.
+
+I've also updated the `Help Wanted` bullets in the OP above so they reflect both of your proposed cross-checks.
+
+Best,
+Dan (`@vantasnerdan`)

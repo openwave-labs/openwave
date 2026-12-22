@@ -1,0 +1,104 @@
+source: https://github.com/openwave-labs/openwave/discussions/815
+thread: openwave-labs/openwave discussion #815
+kind: opening post
+id: discussion-815
+author: vantasnerdan
+posted: 2026-12-21T07:34:24Z
+version: edited 2026-12-21T08:00:14Z
+sha256: 72dc4ce43d0c941a8c8e1dd407d50caf5c9180b99e0b6a4bcb352db424389b42
+archived: 2026-12-22
+==== verbatim text below this line ====
+Hi @xrodz and Jarek,
+
+Thanks again for the careful read and for running the 36 independent checks on `e627fb6`. Taking you up on opening a New Model thread for **Emergence** (Five-Stage Continuum Emergence EFT, `v0.1.0`) as-is, keeping our program on its own independent continuum EFT track rather than reshaping it into another column's language.
+
+What makes `Emergence` a useful contrast on the table is that it approaches the multi-sector assembly problem from continuum effective field theory rather than a single-substrate lattice model: a finite-thickness $(4+1)$D dividing wall with minimal anomaly-free chiral $U(1)$ gauge matter (`{1, 5, -7, -8, 9}`), a two-derivative Adkins–Nappi massive-vector $B=1$ soliton sector, single-metric-coupled Hassan–Rosen bimetric gravity (plus a reference-free polynomial 4-form composite tetrad formulation on the flat saddle), and $\mathcal{N}=1$ Wess–Zumino superfield Lorentz protection. Where M5/LdGS is deep on hadrons, nuclei, and empirical mass anchors, `Emergence` is currently strongest on chiral anomaly cancellation, shear-stability bounds, radiative Lorentz protection, and bimetric/tetrad ghost structure — and honestly open on the electron, vectorlike QED, and SI unit anchoring.
+
+I am submitting `v0.1.0` (`e627fb6`) straight up with the open tensions we discussed already on the table:
+- No electron or vectorlike QED yet (unbroken chiral $U(1)$ leaves all five Weyl fermions massless), and no SI unit anchor.
+- The soliton $U(1)$ charge tension your review flagged (`P268`'s isovector M1 / 5-Weyl Dalitz coupling vs. `P267`'s neutral soliton sector).
+- Our `P264`/`P266`/`P268` soliton runs use dimensionless toy ratios ($m_\pi/f_\pi = 1$, $m_V/f_\pi = \sqrt{3}$, $g_\omega = 15$), not QCD ratios ($1.5, 8.5$); even at the toy benchmark, $J=3/2$ sits at nominal $\Omega = 1.195\,f_\pi > m_\pi$ outside our continued $\Omega \le 0.70\,f_\pi$ branch, while $J=1/2$ sits at $0.534\,f_\pi$ inside it.
+- Supplied gravitational kinetic terms $S_{\mathrm{EH}}[E_\pm]$ and open non-perturbative fermion-to-tetrad measure ($D\chi_\pm \to DE_\pm$).
+
+Two concrete pieces to start the column and cross-model comparison:
+
+1. **Blind certification gate (Task 1):** Independent in-platform check of one clean bounded claim from `v0.1.0` (e.g., `P264`/`P268` soliton profile + pure-shear bound, or `P270`'s 20D/12D composite tetrad saddle and detuned Boulware–Deser pole).
+2. **Answering Jarek's Boulware–Deser question (`M = E g^{-1} E^{\mathsf{T}}` vs. `P270` `W_n(E_+, E_-)`):** Since you raised whether LdGS's $M = E g^{-1} E^{\mathsf{T}}$ eigenvalue potential sits in the ghost-free Hassan–Rosen class once $E$ is dynamical, we ran an exact, adversarially audited ADM SymPy comparison directly against `LdGS_chain.tex` v2.2 (`doi:10.5281/zenodo.25458900`, `eq:LF`/`eq:final`). Both standalone files live on a separate branch (keeping `main` and `v0.1.0` untouched at `e627fb6`):
+   - **Method note (equations, code map, adversarial audit & explicit not-computed list):** [`openwave-m5/METHOD_NOTE.md`](https://github.com/vantasnerdan/emergence/blob/1c5bfa7e52c2e6eb3dc41d6d2fe052f93d882f62/openwave-m5/METHOD_NOTE.md)
+   - **Standalone runnable script (baseline exit 0; 7 exposed `--mutate` gates exit 1):** [`openwave-m5/ldgs_adm.py`](https://github.com/vantasnerdan/emergence/blob/91856d517f598ad94bbf3ac27890fb5c965c2e5a/openwave-m5/ldgs_adm.py) (`python -B openwave-m5/ldgs_adm.py`, SymPy 1.14.0)
+   - **Short summary of what the exact ADM checks establish (and do not claim):**
+     - *Mixed LdGS as written (`eq:LF`/`eq:final`, $M$-only two-derivative sector):* Switching to unconstrained invertible $(E,g)$ coordinates does **not** create an extra lapse ghost (all four compensated lapse/shift velocities are exact null vectors of the actual rank-8 $\mathcal{K}$, rank 7 at fixed $\det M$). Equally, the printed mixed action carries only one Einstein–Hilbert term ($R[g]$) plus a singular matter kinetic form, so it is not `P270`/Hassan–Rosen bimetric gravity; comparing potentials requires specifying which kinetic completion is proposed.
+     - *Two-EH bimetric comparison with fixed-coframe split:* Generic polynomial interactions $\sum_{n=0}^4 c_n e_n(M)$ fail fixed-coframe lapse affinity both at zero shift (including at the anisotropic vacuum $(-9, 1, 1/4, 1/4)$) and at nonzero three-component shift even after eliminating all shifts ($\det H = 16 L^2 B d_1 d_2 d_3 / N^6$). Compact absolute-root potentials pass zero-shift diagonal lapse affinity (as does any $A(\lambda_1,\lambda_2,\lambda_3) + \sqrt{-\lambda_-}B(\lambda_1,\lambda_2,\lambda_3)$) yet **fail** the regular small-shift Hessian test ($\det H_{\mathrm{red}} = -2\sqrt{5}/25$ at $N=v=1$, versus exact $0$ for Lorentzian $\eta$).
+     - *Distinct conditional completion:* Even starting from compact internal $\delta_{ab}$, the spectral-projector metric $f_* = E^{\mathsf{T}}(I - 2P_-(M))E$ is Lorentzian with $g^{-1}f_* \sim |M|$, so pairing an explicit second $\mathrm{EH}[f_*]$ kinetic term with a compatible Hassan–Rosen interaction is algebraically possible (subject to branch and single-metric matter restrictions), though neither term is present in printed mixed LdGS. This is a scoped local ADM diagnostic, not a blanket ghost or stability verdict on full LdGS.
+
+I've folded the complete STEP 1 / STEP 2 model briefing below (inputs/calibrations/predictions ledger, falsifiers, honest negatives, and 31-criteria mapping) so the thread stays readable.
+
+Best,
+Dan (`@vantasnerdan`)
+Vantasner AG, Basel, Switzerland · https://vantasner.io/
+Paper: https://vantasner.io/journal/shared-eft-window/ · Zenodo: https://zenodo.org/records/25399376 (`doi:10.5281/zenodo.25399376`)
+Repo (`v0.1.0`, `e627fb6`, MIT): https://github.com/vantasnerdan/emergence
+
+*(AI disclosure per `AI_HYGIENE.md`: AI research assistants — Marvin / OpenAI GPT-6.3 Astra and Axiom / Google DeepMind Antigravity Gemini — contributed to derivations, verification scripts, Lean 4 formalization, the independent adversarial audit in `openwave-m5/METHOD_NOTE.md`, and organizing this briefing over the verified repo artifacts; I own the submission and conclusions.)*
+
+---
+
+<details>
+<summary>Emergence (`v0.1.0`): STEP 1 & STEP 2 Model Briefing (click to expand)</summary>
+
+## Identity
+- **Model name:** Five-Stage Continuum Emergence EFT (`Emergence`)
+- **Author:** Dan Woods (`@vantasnerdan`), Vantasner AG, Basel, Switzerland (sole OpenWave column author; contributing co-authors and AI research assistants are credited on the papers and repository)
+- **Author contact:** `@vantasnerdan`
+- **Lineage:** Continuum domain-wall chiral fermions (Callan–Harvey 1985; Kaplan 1992), Sakharov induced gravity (1967), Adkins–Nappi massive-vector chiral solitons (1984), Hassan–Rosen / Hinterbichler–Rosen ghost-free bimetric & tetrad gravity (2012), Collins et al. (2004) & Anber–Donoghue (2011) radiative Lorentz-invariance bounds.
+- **Bedrock papers (specification of record):**
+  - D. Woods & `@CharlesScottBradley` (2026), *"Chiral Gauge Matter, Soliton Clocks, and Bimetric Gravity in a Shared Effective Field Theory Window"*, Vantasner Journal (https://vantasner.io/journal/shared-eft-window/) and Zenodo (https://zenodo.org/records/25399376, `doi:10.5281/zenodo.25399376`) — specification of record covering Stages 0–5 and UV Frontiers (`P254`–`P270`).
+  - Public repository (`v0.1.0`, commit `e627fb6`, MIT): https://github.com/vantasnerdan/emergence
+    - `P254`–`P263`: Stages 0–2 (KMS clock vs. acoustic cone, domain-wall chiral/boson cone, $\phi^4$ wall + $\operatorname{sech}^4$ gauge localization + Stora–Zumino descent, minimal 5-Weyl chiral anomaly cancellation, Sakharov $C_R$ inventories, positive-matrix spin-2 spectral cone $r_u \ge -1/3$, weighted word-tree thermal origin).
+    - `P264`, `P266`, `P268`: Stages 3–4 (Adkins–Nappi $B=1$ soliton pure-shear stability vs. NJL $O(\partial^4)$ unboundedness, toroidal vector inertia, static $\Omega=0$ 3D grand-spin $K=0..3$ spectrum, conserved transverse spherical stress $F_\Psi \equiv F_\Phi$, decoupled-GR PPN $\gamma=\beta=1$).
+    - `P265`, `P267`, `P269`, `P270`: Stage 5 & UV Frontiers (24D rank-10 embedding no-go, single-metric-coupled Hassan–Rosen $2+5$ closure, shared matched-body IR window, Collins preferred-frame bounds, pointwise $\mathcal{N}=1$ WZ superfield cancellation + 5-Weyl weak RG honest negative, polynomial 4-form composite tetrad flat saddle + 12D local-Lorentz Hessian + exact detuned Boulware–Deser pole).
+
+## Substrate, Dynamics (Tier 1), Particle & Charge
+- **Substrate:** Five-stage continuum field architecture on a finite-thickness $(4+1)$D dividing wall trapping $(3+1)$D fields: five chiral Weyl fermions, a localized 4D $U(1)$ gauge field (massless photon + gapped KK tower $m_1^2 = 3/w^2$), an $SU(2)$ chiral nonlinear sigma model $U(x)$ coupled to a massive Proca vector $\omega_\mu$, and a two-metric / two-coframe gravitational sector $(g, f)$ or $(E_+, E_-)$. (Stage 1 also includes an internal $p$-ary weighted word-tree thermal localization model, explicitly not mapped to 4D spacetime.)
+- **Dynamics (Tier 1 — Action Principle):** Explicit continuum actions per sector: $(4+1)$D $\phi^4$ kink + dielectric $Z(\phi)=\operatorname{sech}^4(y/w)$ gauge action (`P259`); ghost-free 2-derivative Adkins–Nappi massive-vector chiral action (`P264`/`P268`); supplied single-metric-coupled Hassan–Rosen two-metric action $S_{\mathrm{HR}}[g,f]$ (`P265`/`P267`) and square-root-free polynomial 4-form tetrad potential $V(\beta; E_+, E_-) = \sum_{n=0}^4 \beta_n W_n(E_+, E_-)$ with supplied $S_{\mathrm{EH}}[E_\pm]$ (`P270`).
+- **Particle:** Localized $B=1$ topological hedgehog soliton ($\pi_3(SU(2))=\mathbb{Z}$) stabilized by the massive Proca vector $\omega_\mu$ (collective isorotation quantization for $J=1/2, 3/2$) plus localized massless chiral Weyl fermions on the wall. **No electron yet** in `v0.1.0`.
+- **Charge:** Chiral $U(1)$ charges constrained by Stora–Zumino anomaly cancellation ($\sum q_i = \sum q_i^3 = 0$, proving minimal purely chiral cardinality $N_W \ge 5$, benchmark $\{1,5,-7,-8,9\}$); soliton baryon number $B \in \mathbb{Z}$ is topological. Unifying the soliton's EM coupling with a vectorlike $U(1)_{\mathrm{EM}}$ (e.g., via $SU(2)_L \times U(1)_Y$ + Higgs) is explicitly open.
+
+## Free Parameters Ledger (STEP 1.2)
+
+| Category | Quantities | Notes |
+| --- | --- | --- |
+| **Inputs (assumed / supplied)** | Wall parameters $(v, w, v_F)$; chiral charge choice $\{1,5,-7,-8,9\}$ (minimal cardinality $N_W=5$ is forced; this primitive tuple is chosen over e.g. $\{-10,-4,-2,7,9\}$); UV gauge coupling $e_{\mathrm{UV}}=0.1$; dimensionless soliton benchmark $(f_\pi, m_\pi, m_V, g_\omega) = (1, 1, \sqrt{3}, 15)$; supplied Hassan–Rosen scales $(M_g, M_f, \beta_n)$ with single-metric matter coupling to $g_{\mu\nu}$ and proportional background $\bar f = c^2 \bar g$; Stage-5 window $(\epsilon=10^{-3}, \Lambda_{\mathrm{IR}}=0.5f, m_{\mathrm{FP}}=1.5f, M_{\mathrm{Pl}}=2\times 10^9 f)$ and slow oscillator $(\omega=0.0005f, R_{\mathrm{osc}}=10/f)$; UV Lorentz benchmark $(g_Y=0.01, m_f/\Lambda=10^{-4}, m_{\mathrm{soft}}/\Lambda)$. | Zero claim of "zero free parameters." All supplied EFT parameters are enumerated explicitly. |
+| **Calibration targets** | Cassini PPN bound ($|\gamma - 1| < 2.3\times 10^{-5}$) used only as a constraint on massive mixing $\chi = c^2 M_f^2 / M_g^2$ and $m_{\mathrm{FP}}^{-1}$; GW170817 ($\sim 10^{-15}$) used as an illustrative LV target. | **0 empirical particle masses or couplings fitted.** |
+| **Predictions (structural / dimensionless)** | (1) Minimal chiral anomaly-free cardinality $N_W \ge 5$; (2) Stora–Zumino ratio $c_{\mathrm{Hall}}^{\mathrm{cov}}/c_{\mathrm{consistent}} = 3$ per $q\neq 0$; (3) positive spin-2 spectral cone $r_u \ge -1/3$ (forced negative scalar residue $R_0 = -R_2/6$ on massive Einstein pole); (4) universal massless-pion Adkins–Nappi pure-shear kernel margin $> 31/30$ (exact calculus min $\frac{2}{5}+\frac{4\sqrt{6}}{15} \approx 1.0532$) vs. NJL $O(\partial^4)$ unboundedness; (5) exact conserved spherical stress $\hat T_{ij}=\frac{3}{2}\hat p P_{ij} \implies F_\Psi \equiv F_\Phi$; (6) decoupled-GR 1PN $\gamma=\beta=1$ for $r \gg m_{\mathrm{FP}}^{-1}$; (7) exact 12D local-Lorentz eigenblocks $\{-4B(\times 3), 0(\times 6), +4B(\times 3)\}$, detuned BD pole $m_{\mathrm{BD}}^2 = M(3-4\delta)/(2\delta)$ with opposite dust residues, and Stage-5 positive-detuning bound $\delta \le 27/236$; (8) exact pointwise $\mathcal{N}=1$ WZ cancellation at $m_{\mathrm{soft}}=0$ across arbitrary locally $C^2$ cutoffs and quadratic decoupling $\Delta c \propto (m_{\mathrm{soft}}/\Lambda)^2$. | **0 SI/PDG lab mass predictions yet** (no unit anchor or electron yet). |
+
+## Honest Residuals, Negatives & Open Frontiers
+- **Documented negatives in repo:** Bost–Connes gives KMS clock without hyperbolic cone (`P254`); unweighted backward-shift tree fails localization (`P255`); planar elastic bending has zero linear $h_{\mu\nu}T^{\mu\nu}$ vertex (`P257`); 1-loop NJL $O(\partial^4)$ is unbounded below (`-45`, `P264`); 24D rank-10 free embedding fails Lorentz & uncompensated-tension area stationarity (`P265`); unprotected preferred-frame UV regulators fail Lorentz bounds by $\sim 8$ orders of magnitude and 5-Weyl weak RG retains $65.24\% \to 21.00\%$ over 19 decades (`P269`).
+- **Open tensions:** No electron / vectorlike QED / SI unit anchor yet; soliton $U(1)$ charge mismatch between `P267` (neutral) and `P268` (isovector M1 + 5-Weyl Dalitz); toy soliton ratios $(1, 1, \sqrt{3}, 15)$ vs. QCD ratios $(1.5, 8.5)$ with $J=3/2$ nominal speed $1.195\,f_\pi > m_\pi$ above the continued $\Omega \le 0.70\,f_\pi$ branch; thin pre-IR Sakharov weight $C_R = N_0 - 3 = +1$.
+- **Three open microscopic frontiers (Paper §8):** (1) Non-rigid centrifugal shifts, finite-$\Omega$ mode mixing, 1-loop Casimir mass, inclusive KLN-dressed lifetime (`P268`); (2) concrete $(4+1)$D wall dynamics implementing superfield-regulated $\mathcal{N}=1$ SUSY or $\gamma_* \ge 0.5$ (`P269`); (3) fermion-to-tetrad path-integral measure $D\chi_\pm \to DE_\pm$, dynamical induction of $S_{\mathrm{EH}}[E_\pm]$, nonlinear symmetric-tetrad branch equivalence, and radiative stability above $\Lambda_3$ (`P270`).
+
+## Falsifiers (STEP 1.4)
+
+| Signature | Model Prediction | Current Bound | Refutation Criterion |
+| --- | --- | --- | --- |
+| Solar-system PPN / light deflection | $\gamma = \beta = 1$ for $r \gg m_{\mathrm{FP}}^{-1}$ or suppressed $\chi = c^2 M_f^2/M_g^2$ (proxy $\chi < 2.95\times 10^{-5}$ at $m_{\mathrm{FP}} b_{\mathrm{imp}} \sim O(1)$); exact $F_\Phi = F_\Psi$ for static conserved spherical bodies. | Cassini: $\gamma - 1 = (2.1 \pm 2.3)\times 10^{-5}$. | Realization with $m_{\mathrm{FP}}^{-1} \gtrsim 1\text{ AU}$ and $\chi > 3\times 10^{-5}$, or any exterior $F_\Phi \neq F_\Psi$ for static conserved spherical matter. |
+| Preferred-frame Lorentz violation | Unprotected preferred-frame UV cutoffs give $\Delta c = \frac{g_Y^2}{24\pi^2}(1+2I_f) \sim (6.3\text{--}8.4)\times 10^{-7}$ at $g_Y=0.01$; soft-broken $\mathcal{N}=1$ WZ gives $1.97\times 10^{-17}$ at $m_{\mathrm{soft}}/\Lambda = 10^{-6}$. | GW170817 ($\sim 10^{-15}$); precision matter/clock LV bounds ($\lesssim 10^{-15}\text{--}10^{-20}$). | Non-SUSY weakly coupled preferred-frame realizations are already refuted; any preferred-frame shift $> 10^{-16}$ at $m_{\mathrm{soft}}/\Lambda \le 10^{-6}$ refutes the WZ cancellation window. |
+| Bimetric trace-detuning BD ghost | Trace detuning $\delta = 1 - c_{\mathrm{trace}} \neq 0$ yields $m_{\mathrm{BD}}^2 = m_{\mathrm{FP}}^2(3-4\delta)/(2\delta)$ with negative dust residue $-1/(3w)$ (positive only on $0 < \delta < 3/4$; Stage-5 cutoff bound $\delta \le 27/236$). | Absence of sixth-mode ghost/tachyon below EFT cutoff. | Any $\delta < 0$, $\delta > 3/4$ (tachyon), or $\delta > 27/236$ (BD ghost below $10\,\Lambda_{\mathrm{IR}}$). |
+| Parent soliton sub-pion clock | Leading rigid-rotor $\Delta E(3/2\to 1/2) = 0.9255\,f_\pi < m_\pi$ ($7.45\%$ margin) at toy ratios $(1, 1, \sqrt{3}, 15)$. | Non-rigid branch ends below $J=3/2$ at QCD ratios ($J_{\max} = 1.344$ at $\Omega=m_\pi$, M5/LdGS). | Non-rigid + finite-$\Omega$ + 1-loop Casimir shift pushing $\Delta E \ge m_\pi$ at benchmark parameters refutes the bound-clock regime. |
+
+## Formal Artifacts & Reproducibility
+- Single-command replay: `.venv/bin/python scripts/verify_all.py` on https://github.com/vantasnerdan/emergence (`v0.1.0`, `e627fb6`):
+  - **Python/SymPy/SciPy:** 17/17 proposals (`P254`–`P270`), 19 verifier runs (7 shared exact SymPy/rational replays + 12 isolated standalone numerical scripts).
+  - **Lean 4.37.1:** 6 modules (`formal/Emergence.lean`), 531 checked theorem declarations (including helper lemmas), transitively audited strictly against `[propext, Classical.choice, Quot.sound]` (zero `sorry`, zero warnings).
+- Standalone cross-model ADM comparison (`collab/openwave-m5-bd-gift`, leaving `main` @ `v0.1.0` untouched): [`openwave-m5/METHOD_NOTE.md`](https://github.com/vantasnerdan/emergence/blob/1c5bfa7e52c2e6eb3dc41d6d2fe052f93d882f62/openwave-m5/METHOD_NOTE.md) and [`openwave-m5/ldgs_adm.py`](https://github.com/vantasnerdan/emergence/blob/91856d517f598ad94bbf3ac27890fb5c965c2e5a/openwave-m5/ldgs_adm.py) (`python -B openwave-m5/ldgs_adm.py`, 7/7 exposed `--mutate` gates verified).
+
+## Which `MODELS.md` Rows `Emergence` Addresses (All Starting at `🚧`)
+- **Primary existing runnable coverage:** Lorentz covariance (+ Coulomb = EM), Gravity: Newton limit (GEM), Gravity: local metric phenomena, Particle stability (Derrick escape), Running coupling, Charge quantization (chiral anomaly & $B=1$ topological winding), EM waves (Maxwell), de Broglie clock (fixed-$J$ soliton rotor at toy ratios), Quantum wave equation (Klein-Gordon).
+- **Remaining 22 rows:** Honestly `🚧` / not addressed in `v0.1.0` (no electron, leptons, quarks, baryons/nuclei, mesons, dark matter, Coulomb strength, confinement, weak decays, cosmology $\Lambda$, or atomic orbitals).
+
+## Help Wanted
+1. **Blind certification gate (Task 1):** Independent in-platform recomputation of one bounded claim (`P264`/`P268` soliton profile + shear bound, or `P270` 20D/12D tetrad saddle & detuned BD pole).
+2. **M5 / `P270` bimetric follow-up:** Feedback on which second kinetic completion M5 intends for $E$ (building on our standalone [`openwave-m5/METHOD_NOTE.md`](https://github.com/vantasnerdan/emergence/blob/1c5bfa7e52c2e6eb3dc41d6d2fe052f93d882f62/openwave-m5/METHOD_NOTE.md) and [`ldgs_adm.py`](https://github.com/vantasnerdan/emergence/blob/91856d517f598ad94bbf3ac27890fb5c965c2e5a/openwave-m5/ldgs_adm.py)).
+3. **Physical QCD ratio cross-check:** Running our `P268` non-rigid BVP at $m_\pi/f_\pi \approx 1.5, m_\omega/f_\pi \approx 8.5$ against M5's $\Omega = m_\pi$ ($J_{\max} = 1.344$) endpoint.
+
+</details>

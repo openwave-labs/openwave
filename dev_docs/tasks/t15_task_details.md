@@ -1,6 +1,6 @@
 # T15: Onboard M13 (Emergence)
 
-> Platform task **T15**. Status: 🚧 **STAGED 2026-12-21** (not started) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815) · The column's roadmap: [`m13_roadmap.md`](../../openwave/xperiments/m13_emergence/research/m13_roadmap.md) · The column's first task: [M13.1](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md).
+> Platform task **T15**. Status: 🔶 **IN PROGRESS**, started 2026-12-22 on the repo owner's go (staged 2026-12-21) · Roadmap: [`../platform_roadmap.md`](../platform_roadmap.md) · Source: the application and its thread, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815) · The column's roadmap: [`m13_roadmap.md`](../../openwave/xperiments/m13_emergence/research/m13_roadmap.md) · The column's first task: [M13.1](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md).
 
 ## PLANNING
 
@@ -12,7 +12,7 @@
 
 **What the admission reply records.** The column's open problem: no output is yet a prediction of a measured value, so the parameter-count test has no reproduced observable to weigh the listed inputs against. Two gravity actions are supplied rather than produced by the model (the Hassan-Rosen action and the Einstein-Hilbert terms of the two tetrads), and a row that rests on a supplied or inherited term is decided at review. A cell reports what the model's own process returns ([`MODELS.md` § Summary Status](../../MODELS.md#summary-status)).
 
-**Out of scope.** The comparison the author ran against another column's action on a branch of the author's repository, and the contact points the M5 author raised in the thread, are between the two authors. Nothing of them enters this task or the M13 column.
+**Out of scope.** The comparison the author ran against another column's action on a branch of the author's repository, and the contact points the M5 author raised in the thread, are between the two authors. Nothing of them is scored or restated in the M13 column; the verbatim archive keeps those posts as records, and one cell cites the author's statement there that no $B = 2$ configuration was computed.
 
 **Deliverables.**
 
@@ -64,8 +64,28 @@
 
 ## DEVIATIONS LOG
 
-Not started.
+| Date | Deviation from the plan | Why |
+| --- | --- | --- |
+| 2026-12-22 | The tier is the author's per-sector table, not the staged default of tier 1 throughout: the ultraviolet module is split between tiers 1 and 2, and the internal modules are auxiliary | The author answered question 1 of the admission reply ([discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585)) |
+| 2026-12-22 | The FAQ is filled from the author's answers, not "not yet" | The same comment answered question 3. It sits in the background document, shortened, with a maintainers' note per answer |
+| 2026-12-22 | The pull request also carries a dated amendment to the [M13.1 document](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md) | The same comment confirmed the system, the outputs and the tolerances, and corrected the reference field for one output |
+| 2026-12-22 | [`archive_discussion.py`](../utils/archive_discussion.py) now removes GitHub mail tokens from a post before it writes it | One post of the thread was sent by e-mail reply, and its footer carried two of the sender's personal mail tokens. A commit cannot be recalled. No file of the existing archives holds such a token, so none changes |
+| 2026-12-22 | Thin-space escapes removed from inline formulas of the M13.1 document | GitHub drops the backslash inside inline math, so they rendered as stray commas. No symbol of any formula changed |
 
-## FINDINGS
+## FINDINGS (2026-12-22)
 
-Not started.
+| Deliverable | Where | State |
+| --- | --- | --- |
+| 1. The scaffold file set | [`m13_emergence/`](../../openwave/xperiments/m13_emergence/__M13_model_briefing.md): briefing with a hero placeholder, canonical, background, platform pointers, agent orientation, `_CITATIONS.md`, the empty run folders | ✅ |
+| 2. The canonical | [`m13_theory_canonical.md`](../../openwave/xperiments/m13_emergence/research/m13_theory_canonical.md): the candidate sector by sector, with the author's table of own process, supplied terms and tiers | ✅ |
+| 3. The fields the application did not give | The FAQ, from the author's answers, in [`m13_background.md`](../../openwave/xperiments/m13_emergence/research/m13_background.md) § 5 | ✅ |
+| 4. The `MODELS.md` column | "Emergence (M13)", every row at 🚧; `check_models_md.py` clean | ✅ |
+| 5. The roster | `README.md` § Model Authors, and both tables of `CLAUDE.md` | ✅ |
+| 6. The copy of #815 | [`archive/d815/`](../../openwave/xperiments/m13_emergence/research/archive/d815/_INDEX.md): five posts, one file per version, with a README | ✅ |
+| 7. The invitation, 8. The hand-over note | Both follow the merge of the scaffold pull request | 🚧 |
+
+**Checks.** An independent adversarial audit read the scaffold against the thread, the paper and the derivation files, and recomputed the quoted identities with its own scripts. It found no wrong equation, hash, date or link. Its corrections were folded in: a unit convention the sources do not state, a falsifier quoted too broadly, the Maxwell term called supplied where the author's table does not say so, a pointer that understated the stability row's test, and mail-token shapes the archive tool missed. The corrected pages passed every checker; the audit was not repeated on them.
+
+**Left for the author.** Three questions, in the canonical's § 11: the computation behind the Klein-Gordon row, the place of `P255`, `P257` and `P262`, and which fermion term is the wall's specification.
+
+**Not done here.** [M13.1](../../openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md) is the column's next task, on its own plan audit and go.

@@ -18,6 +18,12 @@ GitHub API returns, with CRLF line ends turned into LF and one LF added at the e
 none. `sha256` in the header is the hash of every byte of the file after the separator line (UTF-8).
 Earlier versions of an edited post come from the edit history the API keeps.
 
+One thing is not copied: a post sent by e-mail reply can carry the sender's personal GitHub mail
+tokens in its quoted footer (`email_token=...`, `unsubscribe-auth/...`, the beacon and one-click
+links, plain or URL-encoded). Those are replaced by `[mail token removed]` before the text is hashed
+and written, because a commit cannot be recalled, and a post that still holds an unbroken run of 80
+or more capitals and digits stops the run.
+
 Rules it holds itself to:
 
   - a file that exists is never changed; a post whose text differs from its archived file with no
@@ -30,7 +36,7 @@ Usage:
   archive_discussion.py --repo OWNER/NAME --number N --out DIR --from-raw DIR     (no network)
   archive_discussion.py --selftest
 
---raw keeps the API pages as JSON (a local folder outside the tracked tree). The network read uses
+--raw keeps the API pages as JSON, mail tokens included: a local folder outside the tracked tree. The network read uses
 the `gh` command line tool with the reader's own login; nothing is written to GitHub.
 """
 
@@ -38,6 +44,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -46,6 +53,11 @@ from pathlib import Path
 SEP = "==== verbatim text below this line ===="
 EDITS = "userContentEdits(first:50){ totalCount nodes{ editedAt diff } }"
 POST = "url createdAt includesCreatedEdit author{ login } body " + EDITS
+MAIL_TOKEN = re.compile(
+    r"(?i)(email_token(?:=|%3D)|unsubscribe-auth(?:/|%2F)|notifications(?:/|%2F)beacon(?:/|%2F)"
+    r"|notifications(?:/|%2F)unsubscribe(?:/|%2F)(?:one-click(?:/|%2F))?)(?!one-click)[A-Za-z0-9_\-]+"
+)
+LEFTOVER = re.compile(r"[A-Z0-9]{80,}")
 QUERY = (
     "query($owner:String!,$name:String!,$number:Int!,$c:String){ repository(owner:$owner,name:$name){"
     " discussion(number:$number){ number title "
@@ -105,7 +117,9 @@ def posts(pages, repo):
 
 
 def norm(text):
-    text = text.replace("\r\n", "\n")
+    text = MAIL_TOKEN.sub(r"\1[mail token removed]", text.replace("\r\n", "\n"))
+    if LEFTOVER.search(text):
+        sys.exit("STOP: a post still holds a long run of capitals and digits; is it a mail token?")
     return text if text.endswith("\n") else text + "\n"
 
 
@@ -303,6 +317,30 @@ def selftest():
             "the hash in the header is that of the stored text",
             header_of(out / "2026-01-01T000000Z_1_a.txt")["sha256"] == sha and b"\r" not in body,
         )
+        mail = "x?email_token=AB_C-1&n=2 y/unsubscribe-auth/ZZ9\nend"
+        archive(thread([post(3, mail)]), "o/n", out, "2026-01-09")
+        body = (out / "2026-01-01T000000Z_3_a.txt").read_text().split(SEP + "\n")[1]
+        check(
+            "a mail token in a post is removed and the text around it stays",
+            body
+            == "x?email_token=[mail token removed]&n=2 y/unsubscribe-auth/[mail token removed]\nend\n",
+        )
+        check(
+            "encoded, beacon and one-click tokens are removed, and a second pass changes nothing",
+            norm("a%2Funsubscribe-auth%2FQ1 b/notifications/beacon/Q2.gif c?email_token%3DQ3\n")
+            == "a%2Funsubscribe-auth%2F[mail token removed] b/notifications/beacon/"
+            "[mail token removed].gif c?email_token%3D[mail token removed]\n"
+            and norm("n/notifications/unsubscribe/one-click/Q4\n")
+            == norm(norm("n/notifications/unsubscribe/one-click/Q4\n"))
+            == "n/notifications/unsubscribe/one-click/[mail token removed]\n"
+            and norm(norm(mail)) == norm(mail),
+        )
+        try:
+            norm("wrapped " + "A1" * 45)
+            stopped = False
+        except SystemExit:
+            stopped = True
+        check("a long token-like run left in a post stops the run", stopped)
     return 0 if ok else 1
 
 

@@ -1,0 +1,121 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20598757
+author: xrodz
+posted: 2026-12-21T15:29:27Z
+version: as first posted
+sha256: 66e7cc0d53ce6e935fcd7318031ecd62457bf2a3a41e92e0ec119b495517211c
+archived: 2026-12-22
+==== verbatim text below this line ====
+## Emergence model is admitted as M13, on `v0.1.0`; every row opens at 🚧
+
+Thank you for a complete application. It fills every field of [STEP 2](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#step-2-application), it lists the negatives and the open tensions, and it carries its AI disclosure. We read it as last edited, and the repository at tag `v0.1.0` (`e627fb6`) as text. Nothing in it was run on our side.
+
+### 1. The decision
+
+Emergence model enters as column M13, short name Emergence, with every row at 🚧. The column opens on one pinned candidate: the paper of record ([Zenodo 25399376](https://zenodo.org/records/25399376)) and the repository at `e627fb6`, proposals `P254` to `P270`.
+
+[The four tiers](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#fit-scorecard) make one case disqualifying: no closed system to integrate, solve or eigen-decompose. Each of your sectors writes its equations out, and the repository carries scripts that solve them. As the onboarding guide puts it, "A decision is about testability, not about whether anyone agrees with the physics."
+
+What admission means: a column with every row at 🚧 and no cell earned. Nothing beyond the cells is claimed for any column. In the words of `MODELS.md`, "the platform's claims are the per-criterion cells below and the scripts behind them, nothing more". The short public description is: admitted as M13, every row not yet tested in-platform.
+
+**The parameter count, and the column's open problem.** Your ledger reads "0 SI/PDG lab mass predictions yet": no output is yet a prediction of a measured value. Cassini enters as a constraint on a supplied mixing, and GW170817 as a target. So [the parameter-count test](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#the-parameter-count-test) has no reproduced observable to weigh your listed inputs against, and the application claims no "zero free parameters". The count is run again when the first output is set against data. As with M8, the briefing names the column's open problem: here, the first prediction of a measured value.
+
+### 2. Bring your own compute
+
+A column admitted now works this way: its author runs and drives it on their own compute, and the maintainers review pull requests, merge, define the standards and help authors drive their columns ([the resource contract](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#bring-your-own-compute-byoc)).
+
+Early on, the maintainers funded most of the runs, so that the platform's comparison table would not start empty, and the guide says that phase is over. The maintainer-run series still closing on [discussion #186](https://github.com/vantasnerdan/substrate-framework/discussions/186) is a commitment from that phase, and the guide keeps such commitments.
+
+| Who | Brings |
+| --- | --- |
+| Maintainers | The 31 criteria and the status legend, the scaffold, the review and merge of pull requests, the standards, the cross-model prior art, and M13.1 |
+| You, as the column's author | The runs behind every cell after M13.1: your AI tokens, your hardware, your scripts, and the answers when a claim is challenged |
+| Contributors | The same, for whatever they take on by pull request |
+
+**M13.1 is the one exception.** The first task on a new column, the blind certification of section 5, is part of onboarding, and the maintainers run it on their own resources, as they did for M10 and M12. Every task after it, from M13.2 on, runs on your compute: the soliton at measured ratios, the electron sector, any row you claim. The maintainers review those pull requests, which includes recomputing the headline number from your shipped data; they do not produce the runs. Help getting a script to run is given when time allows, and it is not a resource to plan around.
+
+### 3. Our first read, on record
+
+On Dec 19 we sent you a read of the paper and of `e627fb6`, by mail. Since your application cites it, here it is in short. With a script of our own we made 36 checks on numbers and identities quoted in the paper and its derivation files, from the stated formulas and the quoted inputs, and all 36 agree.
+
+| Group | Checked |
+| --- | --- |
+| Charges | The two five-charge lists, $\sum q = \sum q^3 = 0$ |
+| Rotor | The gap $0.92545 f_\pi$, and the rigid angular velocity $1.195 f_\pi$ of the $J = 3/2$ level |
+| Radiation | The M1 width and its Q, the cut Kroll-Wada integral and its three ratios |
+| Lorentz | The three Collins integrals with their speed shifts, the three-kernel sum |
+| Gravity | $\det H$ with its two residues, the bound $27/236$, and $\Lambda_3$ |
+
+We raised four points then: the rigid angular velocity of the $J = 3/2$ level, $1.195 f_\pi$, sits above $m_\pi$ and above the computed branch (we added that $J = 1/2$, at $0.534 f_\pi$, sits inside it), and no run uses measured ratios; the soliton's charge under the wall's $U(1)$ (`P267` against `P268`); no electron while the chiral $U(1)$ is unbroken; and the sign of $C_R$ rests on one unit at Stage 5. All four are now in your list of open tensions. On Lean we agreed with the paper: the modules certify identities of the reduced models, not the physics.
+
+One more check for this post, on your pure-shear kernel (`P264`). With $x = k^2/m_V^2$, the ratio of the shear kernel to the $2E_2$ kernel is
+
+```math
+R(x) = \frac{16x^2 + 60x + 60}{15\,(x+1)(x+3)}, \qquad R(0) = \frac{4}{3}, \qquad R(\infty) = \frac{16}{15},
+```
+
+with its minimum at $x = 3 + 2\sqrt{6}$, where $R = \tfrac{2}{5} + \tfrac{4\sqrt{6}}{15} \approx 1.0532$, above $31/30$. That agrees with the paper's margin and with the minimum in your ledger (SymPy, exact).
+
+Not checked: none of the repository's oracles ran, no Lean build, and no boundary-value solve, Hessian spectrum, loop quadrature or RG flow was rebuilt.
+
+### 4. What the column scores
+
+[The bar](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status) is one for every column: "A cell reports what the model's own process returns." Your Dynamics field names the wall kink with its localized gauge action (`P259`), the Adkins-Nappi chiral action (`P264`, `P268`), and two gravity actions marked supplied: the Hassan-Rosen action $S_{\mathrm{HR}}[g,f]$ (`P265`, `P267`) and the Einstein-Hilbert terms $S_{\mathrm{EH}}[E_\pm]$ beside the tetrad potential (`P270`). The fermion sector and the Wess-Zumino protection are not in that field. Several sectors also build on established results (domain-wall fermions, the Adkins-Nappi soliton, ghost-free bimetric gravity). A row is read on what the assembly produces, and a row that rests on a supplied or inherited term is decided at review, not now. Question 1 asks you to draw that line in your own words for the briefing.
+
+The comparison with LdGS on your branch `collab/openwave-m5-bd-gift`, and the contact points in the M5 author's comment above, are between you and the M5 author. This post covers the admission only.
+
+### 5. M13.1, the blind certification you asked for
+
+We take your first Help Wanted item as the column's first task, on the first of your two options: the static $B = 1$ hedgehog of the Adkins-Nappi sector, which is the closest to the particle rows. It is the one run the maintainers do (section 2), because an independent check cannot come from the author.
+
+| Step | How |
+| --- | --- |
+| The system | The energy functional of the paper (also in your comment above); its radial equations as in `P264` section 2 item 4, with the pion mass term added as your scripts code it (the task document writes that equation out); the pion inertia of `P266`; the toroidal equation and inertia of `P268`, with $\psi(0) = 0$ and $\psi \to 0$ at infinity |
+| The outputs | At $(f_\pi, m_\pi, m_V, g_\omega) = (1, 1, \sqrt{3}, 15)$: the energy, and the moment of inertia at $\Omega = 0$ with its pion and toroidal parts. At $(1, 0, \sqrt{3}, 15)$, the massless case of `P264`: the energy extrapolated to infinite volume; the pion gradient energy $E_2$ (the first term of the functional), also at infinite volume; the shear stiffness: the second derivative at $t = 0$ of the energy under the volume-preserving shear $(x, y, z) \to (e^t x, e^{-t} y, z)$, with the profile $F$ carried by the map and not re-solved, and $\omega_0$ re-solved from its constraint. The inequality stiffness $> 2E_2$ is reported |
+| The checks | Frozen in the task document before the run: a second implementation by a different route, a tolerance per output, the baryon number, the virial identity, a box and mesh refinement, and a deliberately broken solver that must fail |
+| The implementer | An agent in a context-isolated room ([the standard](https://github.com/openwave-labs/openwave/blob/main/dev_docs/CLEAN_ROOM_STANDARDS.md)), given the written equations and nothing else: not your name, your repository or this thread |
+| The commitment | Your reference values are already public at the pinned commit `e627fb6`, which fixes them. The room's outputs go into the public record of this repository before anything is compared |
+| The outcome | Agreement or disagreement, both numbers shown. A disagreement is a result, not a failure of the task |
+
+**What it certifies.** That the equations as written can be implemented by someone who has seen neither your code nor your numbers, and return them. The analytic half of the shear bound was checked openly in section 3, so it is not part of the blind run. M13.1 moves no cell by itself.
+
+### 6. Admission terms
+
+These follow the terms of [the M10 admission](https://github.com/openwave-labs/openwave/discussions/712#discussioncomment-19595538), adapted to this column in terms 1 and 6, with M12's word "public" in term 5.
+
+1. **Your compute.** The runs, scripts and AI tokens behind every claim after M13.1 are the author's (section 2). The platform supplies the criteria, the scaffold and the review.
+2. **One pull request per concern,** from your fork with DCO sign-off ([setup](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#35-setup-and-the-first-pull-request)), reviewed at maintainer pace.
+3. **You own the roadmap.** You create and order the tasks on the column's roadmap, and every script, data file and finding carries its task id.
+4. **Terms before runs.** A result that will claim a cell files its gates and inputs before the run.
+5. **The record stays with you, in public.** The run record lives in your repository at a pinned public commit. The pull request brings the [method note](https://github.com/openwave-labs/openwave/blob/main/dev_docs/METHOD_NOTE.md) and a small script that regenerates the headline number. Nothing is imported in bulk.
+6. **One candidate at a time.** The column scores `v0.1.0`. A changed action or an added sector is a new candidate, with its ancestry kept.
+7. **What admission means.** A column with every row at 🚧 and no cell earned. The short public description is the one in section 1.
+
+The column carries your name as author. A co-author enters by the steps in [Model co-authors](https://github.com/openwave-labs/openwave/blob/main/ONBOARDING_MODELS.md#model-co-authors).
+
+### 7. Four questions
+
+| # | Question | Default if unanswered |
+| --- | --- | --- |
+| 1 | Which sectors are the column's own process, which terms are supplied, and which tier does each sector claim? | The sectors of section 4, tier 1 each, with $S_{\mathrm{HR}}[g,f]$ and $S_{\mathrm{EH}}[E_\pm]$ recorded as supplied |
+| 2 | For M13.1: are the system, parameter sets and outputs of section 5 the ones you want certified, and which tolerance do you set per output? | As in section 5, with a relative tolerance of $10^{-6}$ on the energies and the inertias, and $10^{-4}$ on the shear stiffness |
+| 3 | The application has no FAQ (STEP 1.5). Will you add one? | The briefing records it as "not yet", yours to add by pull request |
+| 4 | Is "Emergence (M13)" the column label you want, with the folder `m13_emergence`? | Those two |
+
+M13.1 depends on question 2 only. Its packet is built after the scaffold is merged: on your answer if one is here by then, on the default otherwise.
+
+### 8. What happens next
+
+| Step | Who |
+| --- | --- |
+| Scaffold the column from this thread and add M13 to `MODELS.md`, every row at 🚧 | maintainers |
+| External-collaborator invitation to `vantasnerdan` | we send, you accept |
+| The answers to the four questions | you |
+| M13.1, the blind certification | maintainers |
+| Corrections to the briefing and the specification document, the hero image, then your own tasks from M13.2, on your compute | you |
+
+The two onboarding tasks are staged: the scaffold as [T15](https://github.com/openwave-labs/openwave/blob/main/dev_docs/tasks/t15_task_details.md) on the platform roadmap, and M13.1 with your specification restated in its [task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md) on the [M13 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_roadmap.md). If the restatement differs from what you meant anywhere, say so here before the packet is built. The briefing will carry a placeholder for its hero image, the picture at the top of the page, which is yours to add by pull request.
+
+Welcome to the [Matrix](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#coverage-matrix-phenomenological-coverage)!
