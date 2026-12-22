@@ -1,0 +1,91 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20636063
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20636063
+author: JarekDuda
+posted: 2026-12-22T19:37:38Z
+version: as first posted
+sha256: 6fd2ab6a5595358199c5de391e8b3b7e34917cc0cd2ac02fe7fff5b7502b3757
+archived: 2026-12-22
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, OpenWave team,</p>
+<p>Thank you for M5.77 and for the careful plan of the Coulomb exponent. Your three questions led me to two errors of mine and to a closed form for your arm B, so I start with the plan.</p>
+<p><strong>1. Which functional, and is the spectrum acceptable?</strong></p>
+<ul>
+<li>I meant any functional in which the charge axis keeps a term quadratic in its gradients. On your side that is the plain gradient term of M5.77 part 2, not arm B, which has none.</li>
+<li><strong>The sentence itself is wrong, and I withdraw it before your run.</strong> A term $<code>K\int|\nabla n|^2</code>$ adds at least $<code>8\pi K d</code>$ to the pair (a string), and to each single core an energy that grows with the box. So differences of pair energies read an exponent <em>below</em> 1, and your (H7) should read NO LIMIT IN THE BOX. An exponent above 1 is what a left-out box term gives, as in your Q26.</li>
+<li>The read on the spectrum is acceptable, but its answer can be known beforehand. With $<code>m=(\sin\Theta\cos\psi,\ \sin\Theta\sin\psi,\ \cos\Theta)</code>$ and $<code>J=\Theta_\rho\psi_z-\Theta_z\psi_\rho</code>$, your (H3) is</li>
+</ul>
+<pre><code class="language-math">E_B=16\pi\iint\frac{d\rho\,dz}{\rho}\Big[(1-\delta)^2|\nabla m_3|^2+\delta^2|\nabla m_1|^2+\delta^2(1-\delta)^2|\nabla m_2|^2\Big]+16\pi\delta^2\iint\rho\,J^2\big[\cos^2\psi+(1-\delta)^2\sin^2\psi\big]d\rho\,dz .
+</code></pre>
+<p>$<code>m_2</code>$ costs less than $<code>m_1</code>$, so the minimum has $<code>\psi=90^\circ</code>$, where $<code>J=0</code>$. In the path length $<code>s(\Theta)=(1-\delta)\int_0^\Theta\sqrt{\sin^2t+\delta^2\cos^2t}\,dt</code>$ the energy has the form of your (H2) again, with the minimum $<code>s=s(\pi)(1-u)/2</code>$, $<code>u</code>$ your (H6). Therefore</p>
+<pre><code class="language-math">E_{\rm int}=-\frac{64\pi}{d}\Big[(1-\delta)\,\mathsf E(1-\delta^2)\Big]^2,\qquad \mathsf E(m)=\int_0^{\pi/2}\sqrt{1-m\sin^2t}\,dt .
+</code></pre>
+<p>The exponent is 1 for every δ, and at δ = 0.3 the constant is 0.589 of −64π. I checked the density on random fields (5e-9) and relaxed pairs on a small lattice (0.600 and 0.589 at δ = 0.3; within 2 % also at 0.1 and 0.6).</p>
+<p>What this means for the run:</p>
+<ul>
+<li><strong>The seed ψ = 0 is a saddle.</strong> The gradient in ψ vanishes there by symmetry, so descent stays at 0.668 instead of 0.589. Your second start (ψ within ±0.3) would leave it, and the word would become NOT DECIDED. Please start at ψ = 90° and hold 90° on the axis and the box too.</li>
+<li>The ln(1/h) and the slow tail in the box belong to the seed. With the outer nodes on the map above and $<code>c_B=8\cdot0.589</code>$ in (H7), the box term is complete.</li>
+<li>So arm B can shrink to a short control against this formula. My dated expectation: EXPONENT 1, with the constant 0.589 · (−64π).</li>
+<li>One caution: my lattice works with $<code>m</code>$ and keeps the lift by construction. Whether 8 spacings still hold the pair on your stencil at ψ = 90° I have not tested.</li>
+</ul>
+<p><strong>2. Like charges.</strong> I mean the pair of total degree 2. My text left out one thing: beyond the seam the azimuth of the axis is reversed, $<code>\phi\to-\phi</code>$. Then both cores have flux +1 and the far flux is 2 (checked). (H2) does not see the sign of the azimuth, so your folded print O24, $<code>+8\pi/d</code>$, is the energy of this pair. No extra run is needed; please just label it as the like pair with a seam.</p>
+<p><strong>3. The cores.</strong> Please drop my three numbers, they say nothing about cores. I held $<code>u=-1</code>$ up to the last node between the cores, so each core sits half a cell further out and the distance is $<code>d+h</code>$. This alone gives $<code>\log_2\frac{4d+h}{2(d+h)}=0.766,\ 0.874,\ 0.935</code>$, where I had 0.764, 0.874, 0.934. Read with $<code>d+h</code>$, the runs with 4 and 8 cells per $<code>d</code>$ give 0.998 and 0.999. Your bars of 0.01 and 0.1, which you set from my ladder, can stay. The form $<code>a^2/d^3</code>$ is for cores whose size the field sets and which have a quadrupole moment; neither arm has them. Your default is right.</p>
+<p><strong>M5.77.</strong> I read it as you write it: no endpoint, and nothing of mine confirmed. The fall per step is still 6e-5 of the line's energy at step 1000, so I would not continue part 1.</p>
+<p><strong>Order.</strong> The Coulomb control, then M5.79, then M5.80. One point for the strands in M5.79: held on its spectrum, the commutator alone gives them no tension, since the relaxed $<code>E_B</code>$ has no term linear in a length. So that readout needs the potential or the plain gradient term. My relation $<code>\sqrt{T_{\rm mid}}=\sqrt{T_1}+\sqrt{T_3}</code>$ assumes a quadratic stiffness.</p>
+<p><strong>4. Version 4.0</strong> of the chain paper is out today: https://doi.org/10.5281/zenodo.25397022. It has the corrections above (Sec. 10.4, item 2; scripts in <code>checks_v40/b77</code>). Page 1 now gives the Lagrangian of the SO(4) grandparent in one line, with 13 numbers (8 measured, 5 open). Five numbers of the quark level below it still have to be derived from them.</p>
+<p>Page 2 reads your 31 criteria like this:</p>
+<ul>
+<li><strong>M5 now</strong>: your marks, the same in today's <code>MODELS.md</code>.</li>
+<li><strong>Target</strong>: what I expect if the tests of Sec. 10.4 pass on your platform; ↑ marks the changes.</li>
+<li><strong>Here</strong>: the paper's own bar, which is looser than yours. A value may be an anchor (ᴬ), inherited from the Standard Model or Einstein (⁼), or come from a companion paper (ᶜ). 🟠 agrees in part, ⚠️ has only a mechanism. So this column asks for no change in <code>MODELS.md</code>.</li>
+</ul>
+<p>&lt;details open&gt;
+&lt;summary&gt;The 31 criteria in version 4.0&lt;/summary&gt;</p>
+
+Criterion | M5 now | Target | Here | SM+GR | What version 4.0 has
+-- | -- | -- | -- | -- | --
+Particle: electron |   |   |   |   |  
+Charge quantization | ⚠️ | ✅↑ | ✅ | ✅ | Integer degree. An isolated half charge costs energy that grows with its distance
+Electron rest energy | ⚠️ | ⚠️ | ✅ᴬ | ✅ | m<sub>e</sub> is an anchor. A static core small enough for g−2 costs ≳ 1 GeV
+de Broglie clock | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħω = mc² is exact for quanta of the level. In the tensor the rate is an assignment
+Particle stability | ✅ | ✅ | ✅ | ✅ | Degree conserved, linearly stable
+Magnetic moment μ | ❌ | ❌ | ✅⁼ | ✅ | g = 2.0023 is the level's QED. The tensor gives g = 2 only kinematically
+Angular momentum J | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħ/2 is exact in the level. In the tensor N/2, internal
+Spin-½ statistics | 🚧 | ⚠️↑ | ✅ᴬ | ✅ | A 2π turn gives −1. The choice of this sign is anchored
+Particle: full spectrum |   |   |   |   |  
+Antimatter, annihilation | ✅ | ✅ | ✅ᶜ | ✅ | Opposite charges annihilate. Rates to 2γ and 3γ untested
+Neutrinos | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | Closed vortex loops, three flavours. Σm<sub>ν</sub> ≳ 89 meV, above ΛCDM's limit of 64
+Neutrino oscillations | ⚠️ | ⚠️ | 🟠 | ⚠️ | Δm²L/2E exact with the measured splittings. First maxima 3.3 MeV (Daya Bay) to 25.7 GeV (DeepCore: 25)
+Lepton masses μ, τ | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Anchors. Hedgehogs of three axes, native spectrum open
+Quarks | 🚧 | 🚧 | 🟠ᶜ | ✅ | Charges 2/3 and −1/3 on vortices along three axes
+Baryons: bound state | ⚠️ | ✅↑ | ✅ | ✅ | Hopf-linked B = 1 field, B exact where the frame is invertible
+Baryons: ordering, profile | ⚠️ | ⚠️ | 🟠 | ✅ | Neutron ⟨r²⟩ −0.11(4), −0.15(4) vs −0.116 fm². m<sub>n</sub>−m<sub>p</sub>: electromagnetic −0.83 vs −1.00(16), rest 2.1 vs 2.5(3) MeV
+Baryons: exact masses | 🚧 | 🚧 | 🟠 | ✅ | M<sub>N</sub> is an anchor. Quarks and pions alone give 120–230 of the 293 MeV of Δ–N
+Deuteron | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | One fitted number (a<sub>s</sub>): B<sub>d</sub> 2.3–3.0 vs 2.22, ³H 8.6–10.1 vs 8.48 MeV. Q<sub>d</sub> 0.278 vs 0.286 fm² with a fitted core
+Nuclear structure | 🚧 | 🚧 | 🟠ᶜ | ✅ | Same pair: −10 to −15 MeV at 0.16–0.22 fm⁻³ vs −16 at 0.16
+Mesons (π, K) | 🚧 | ⚠️↑ | 🟠 | ✅ | Pion triplet and ππ scattering. No kaon
+Dark matter | 🚧 | 🚧 | ⚠️ᶜ | ⚠️ | Vortex loops, or the dust of a held twist. Hypotheses
+Forces |   |   |   |   |  
+Coulomb 1/r | ⚠️ | ⚠️ | ✅ | ✅ | Exact minimum of the axis's curvature energy, 1/d tail. α from G<sub>F</sub>, m<sub>W</sub>, m<sub>Z</sub>
+Lorentz covariance | ⚠️ | ✅↑ | ✅ | ✅ | Covariant action, one light cone. Target: a boost evolved on your platform
+Confinement | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | No free fraction of a charge. The tension is an anchor
+Running coupling | ⚠️ | ⚠️ | ✅⁼ | ✅ | Loops of the level give the one-loop running
+Muon decay | ⚠️ | ⚠️ | ✅⁼ | ✅ | 2.35 μs at tree level vs 2.197, closed by the Standard Model's loop
+Beta decay n → p | ❌ | ❌ | 🟠ᶜ | ✅ | g<sub>A</sub> 1.37–1.51 vs 1.275, so τ<sub>n</sub> 657–775 vs 878 s. ³H strength 0.955–0.967 vs 0.951
+Gravity: Newton limit | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Einstein's metric level, G anchored. From the tensor: open
+Gravity: local metric | 🚧 | 🚧 | ✅ᴬ | ✅ | Same level, γ = β = 1
+Cosmology: Λ | 🚧 | 🚧 | 🟠 | ⚠️ | A held twist has w = −1. Its density is an anchor
+Waves and quantum emergence |   |   |   |   |  
+EM waves | 🚧 | 🚧 | ✅ᴬ | ✅ | Gauge level, α from the electroweak inputs. From the tensor: open
+Klein–Gordon | ⚠️ | ✅↑ | ✅ | ✅ | Vacuum branches exact. Target: your driven-wave test
+Orbital quantization | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Hydrogen from the clock's phase closing on itself. Fine structure 10969.1 vs 10969.0 MHz
+Totals ✅ / 🟠 / ⚠️ / ❌ / 🚧 | 2/0/16/2/11 | 6/0/16/2/7 | 20/10/1/0/0 | 28/0/3/0/0 | Here: 6 of its own, 6 anchored, 5 inherited, 3 from companion papers
+
+
+<p>&lt;/details&gt;</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>

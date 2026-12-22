@@ -56,6 +56,10 @@ On the user's decision this task stands second among the runs that follow [M5.77
 
 Version 3.0 of the author's paper, filed on 2026-12-21 ([citations](../../theory/_CITATIONS.md)), holds both: the fifth row of its table of what remains reads the leptons as three hedgehog axes with attached strands (the table's other four rows concern the nucleon and nuclear matter and are not asked of this task), and a passage states the relation, from a single quadratic stiffness under which the tensions go as the squares of the eigenvalue differences, with the remark that equal strands of one stiffness cannot be the whole of the three masses. These are the author's statements, not checked. A plan settles the three points of the section above before anything runs, and the stub's status is unchanged.
 
+## The author's statement of 2026-12-22 (UTC) on what gives the strands a tension
+
+In the answer to the questions of the Coulomb plan ([thread record](m5_32_convo.md); [M5.78](m5_78_task_details.md)) the author states that the static commutator alone, held on its spectrum, gives the strands of the minor frame no tension: its relaxed energy has no term linear in a length. The strands' readout of this task therefore needs the potential or the plain gradient term, and the author's square-root relation of the tensions assumes a quadratic stiffness. The author's statement, not checked; a plan of this task takes it up with the three points above.
+
 ## Not in this task
 
 The charge radius and the form factor ([M5.78](m5_78_task_details.md)); the gates of the author's paper ([M5.80](m5_80_task_details.md)).
