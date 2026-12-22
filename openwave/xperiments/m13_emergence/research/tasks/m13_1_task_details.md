@@ -1,6 +1,6 @@
 # M13.1: THE CERTIFICATION GATE, blind recompute of the static B = 1 hedgehog of the Adkins-Nappi sector
 
-> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.1 (maintainer-run, the column's one maintainer-run task). Status: 🔶 **ROOMS RUN 2026-12-22, G1 to G5 hold** ([commitment](../findings/m13_1_commitment.md)); the comparison with the author's values, G6, follows its merge. Task source: the first Help Wanted item of the application, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815), first of the two options it offers. Specification of record: the author's repository [`vantasnerdan/emergence`](https://github.com/vantasnerdan/emergence) at tag `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the paper of record ([Zenodo 25399376](https://zenodo.org/records/25399376)).
+> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.1 (maintainer-run, the column's one maintainer-run task). Status: ✅ **CLOSED 2026-12-22**: the author's seven values are reproduced ([method note](../findings/m13_1_method_note.md), [commitment](../findings/m13_1_commitment.md), [review](#task-review-2026-12-22)). Task source: the first Help Wanted item of the application, [discussion #815](https://github.com/openwave-labs/openwave/discussions/815), first of the two options it offers. Specification of record: the author's repository [`vantasnerdan/emergence`](https://github.com/vantasnerdan/emergence) at tag `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the paper of record ([Zenodo 25399376](https://zenodo.org/records/25399376)).
 
 ## TASK PLANNING (2026-12-21, registered at staging; the checks are frozen at PLAN, before the run)
 
@@ -236,9 +236,52 @@ The comparison script is written after the commitment and carries mutations on b
 | 1 | 2026-12-22 | A third room ran. The solver room's manifest counts `N = 1` as recalled, and the events table above asks for a new room in that case. The second solver room ran from the same packet; the first stays the room of record, a choice logged before the second opened ([commitment](../findings/m13_1_commitment.md) § 3) |
 | 2 | 2026-12-22 | That room ran beside the audit room, not in sequence. Neither depends on the other |
 | 3 | 2026-12-22 | The rooms' `profiles.json` files are over the repository's 1 MB cap, so they are published compressed, with the hash of the uncompressed bytes |
+| 4 | 2026-12-22 | No second audit room ran, although the audit room also expected `N = 1`. Decided after its manifest was read: the value follows from the boundary conditions printed in the packet, so a new room would know it too ([commitment](../findings/m13_1_commitment.md) § 3) |
 
 The smaller deviations and disclosures of the rooms are in the [commitment](../findings/m13_1_commitment.md) § 4.
 
 ## FINDINGS
 
-**The rooms (2026-12-22).** G1 to G5, the recompute and the equations check all hold, judged by the script merged before the rooms opened. Two implementations by different routes agree within a relative $10^{-12}$ on the energies and inertias and $6.1 \times 10^{-9}$ on the stiffness, and both reject their control with the declared signature. The numbers, the hashes and the disclosures are in the [commitment](../findings/m13_1_commitment.md). No value of the author has been compared.
+**The rooms (2026-12-22).** G1 to G5, the recompute and the equations check all hold, judged by the script merged before the rooms opened. Two implementations by different routes agree within a relative $10^{-12}$ on the energies and inertias and $6.1 \times 10^{-9}$ on the stiffness, and both reject their control with the declared signature. The numbers, the hashes and the disclosures are in the [commitment](../findings/m13_1_commitment.md).
+
+**The comparison (2026-12-22).** Run after the commitment merged ([#820](https://github.com/openwave-labs/openwave/pull/820)), by [`m13_1_g6_compare.py`](../scripts/m13_1_g6_compare.py) with 42 mutations, all caught. The solver room agrees with the author on all seven outputs: within a relative $3.1 \times 10^{-8}$ on the energies and inertias (tolerance $10^{-6}$) and $7.0 \times 10^{-8}$ on the stiffness (tolerance $10^{-4}$). The table is in the [method note](../findings/m13_1_method_note.md) § 3.
+
+## TASK REVIEW (2026-12-22)
+
+Task Duration: 00:35 (from 2026-12-22 15:24 to 15:59 EST)
+Usage Cap Triggered: NO
+
+Approved by the maintainer with the merge of the change that carries this review.
+
+| Result | Outcome |
+| --- | --- |
+| ✅ G1 to G5 | Hold, by a script merged before the rooms opened; committed in [#820](https://github.com/openwave-labs/openwave/pull/820) before the comparison |
+| ✅ G6 | Agree on all seven outputs, at 30 or more times inside the tolerance |
+| ✅ The control | Rejected in every room, with the declared signature |
+| ✅ Record | Method note, comparison script and output, receipt, the returns of three rooms |
+
+| Issue | Handling |
+| --- | --- |
+| ⚠️ The solver room counted `N = 1` as recalled | A second solver room ran, as the plan asks, and agrees. The audit room also expected `N = 1` and was not rerun. The plan's rule makes no exception for a value that follows from the boundary conditions printed in the packet |
+| ⚠️ All rooms recognized the model by name | Disclosed. None recognized the parameter sets or recalled another value |
+| ✅ Two adversarial audits, of the commitment page and of the method note | No verdict changed; every finding folded in or answered |
+
+Deviations from plan: the log above.
+
+Action needed: the results post on [discussion #815](https://github.com/openwave-labs/openwave/discussions/815) and the teardown of the rooms, both after the merge. Later rows are the author's.
+
+**Scope**: the static soliton at two parameter sets; it certifies the written radial equations and observables against the author's stored numbers, and not the sector's physics, the reduction to the two inertia integrals, the quantized rotor or any cell.
+
+**Findings.** Clean rooms given neither the author's code nor the values reproduced the author's energies and inertias to within $3.1 \times 10^{-8}$ and the shear stiffness to within $7.7 \times 10^{-8}$ (the room of record, $7.0 \times 10^{-8}$). The remaining differences come from the lower limit of the author's integrals, $r = 10^{-3}$, a reading made after the comparison ([method note](../findings/m13_1_method_note.md) § 3). No `MODELS.md` cell moves.
+
+**Research docs created/updated.**
+
+| Doc | Role |
+| --- | --- |
+| [`m13_1_task_details.md`](m13_1_task_details.md) | This record: the plan, the amendments, the findings, this review |
+| [`m13_1_commitment.md`](../findings/m13_1_commitment.md) | The rooms' returns and G1 to G5, before the comparison |
+| [`m13_1_method_note.md`](../findings/m13_1_method_note.md) | The equations, the code map, G1 to G6, what was not computed, the audit record |
+| [`m13_1_g6_compare.py`](../scripts/m13_1_g6_compare.py), [`m13_1_g6_compare.json`](../data/m13_1_g6_compare.json) | G6 and its output |
+| [`m13_1_core_reading.py`](../scripts/m13_1_core_reading.py), [`m13_1_core_reading.json`](../data/m13_1_core_reading.json) | Where the remaining differences come from |
+| [`m13_1_receipt.json`](../data/m13_1_receipt.json) | What ran |
+| [`m13_roadmap.md`](../m13_roadmap.md) | The row in DONE |

@@ -1,0 +1,214 @@
+{
+  "author_commit": "e627fb68cca78b54fb0bf9f22cd6f3396c600804",
+  "author_files": {
+    "P268": {
+      "path": "proposals/P268-resolved-core-quantum-spectrum/attempts/0001/results.json",
+      "sha256": "96e9b2422772b33b8950fbdac9544b710bf5a4bf98860e6250b4a8b5c2d5ce5d"
+    },
+    "P264": {
+      "path": "proposals/P264-stage3-nonlinear-condensed-matter/attempts/0001/results.json",
+      "sha256": "b42bb358215fb8c3d256ef33a1f20ff5e2580ab676118a67b048c74872c7703e"
+    }
+  },
+  "outputs": {
+    "A E": {
+      "author": "26.75167515220882",
+      "author_fields": "P268 E_tot",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "26.75167528616485",
+        "relative_difference": "5.007e-9",
+        "agree": true
+      },
+      "audit": {
+        "value": "26.75167528616494",
+        "relative_difference": "5.007e-9",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "26.751675286165074",
+        "relative_difference": "5.007e-9",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "A I_a": {
+      "author": "0.9191949114963142",
+      "author_fields": "P268 Lambda_pi",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "0.91919491152023",
+        "relative_difference": "2.602e-11",
+        "agree": true
+      },
+      "audit": {
+        "value": "0.9191949115193282",
+        "relative_difference": "2.504e-11",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "0.919194911520255",
+        "relative_difference": "2.605e-11",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "A I_b": {
+      "author": "0.701638106498451",
+      "author_fields": "P268 Lambda_toroidal",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "0.70163812821061",
+        "relative_difference": "3.094e-8",
+        "agree": true
+      },
+      "audit": {
+        "value": "0.7016381282102220",
+        "relative_difference": "3.094e-8",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "0.701638128210606",
+        "relative_difference": "3.094e-8",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "A I_a + I_b": {
+      "author": "1.6208330179947652",
+      "author_fields": "P268 Lambda_full",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "1.62083303973084",
+        "relative_difference": "1.341e-8",
+        "agree": true
+      },
+      "audit": {
+        "value": "1.6208330397295502",
+        "relative_difference": "1.341e-8",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "1.620833039730861",
+        "relative_difference": "1.341e-8",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "B E": {
+      "author": "25.48946489238169",
+      "author_fields": "P264 E_tot_corr",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "25.48946500371455",
+        "relative_difference": "4.368e-9",
+        "agree": true
+      },
+      "audit": {
+        "value": "25.48946500371081",
+        "relative_difference": "4.368e-9",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "25.489465003710770",
+        "relative_difference": "4.368e-9",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "B T1": {
+      "author": "15.83327566968917057345",
+      "author_fields": "P264 E2 + E2_tail",
+      "tolerance": "1e-6",
+      "solver": {
+        "value": "15.83327575399927",
+        "relative_difference": "5.325e-9",
+        "agree": true
+      },
+      "audit": {
+        "value": "15.83327575399226",
+        "relative_difference": "5.324e-9",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "15.833275754000162",
+        "relative_difference": "5.325e-9",
+        "agree": true
+      },
+      "verdict": "agree"
+    },
+    "B K": {
+      "author": "35.16288159602712",
+      "author_fields": "P264 shear_curv_fourier",
+      "tolerance": "1e-4",
+      "solver": {
+        "value": "35.16288407048762",
+        "relative_difference": "7.037e-8",
+        "agree": true
+      },
+      "audit": {
+        "value": "35.16288428345449",
+        "relative_difference": "7.643e-8",
+        "agree": true
+      },
+      "solver_2": {
+        "value": "35.162884284184457",
+        "relative_difference": "7.645e-8",
+        "agree": true
+      },
+      "verdict": "agree"
+    }
+  },
+  "K_above_twice_T1": {
+    "solver": true,
+    "audit": true,
+    "solver_2": true
+  },
+  "transcription_checked_against_the_files": true,
+  "mutations_caught": {
+    "A E: author value x 1.000002": true,
+    "A E: solver value x 1.000002": true,
+    "A E: author value x 0.999998": true,
+    "A E: solver value x 0.999998": true,
+    "A I_a: author value x 1.000002": true,
+    "A I_a: solver value x 1.000002": true,
+    "A I_a: author value x 0.999998": true,
+    "A I_a: solver value x 0.999998": true,
+    "A I_b: author value x 1.000002": true,
+    "A I_b: solver value x 1.000002": true,
+    "A I_b: author value x 0.999998": true,
+    "A I_b: solver value x 0.999998": true,
+    "A I_a + I_b: author value x 1.000002": true,
+    "A I_a + I_b: solver value x 1.000002": true,
+    "A I_a + I_b: author value x 0.999998": true,
+    "A I_a + I_b: solver value x 0.999998": true,
+    "B E: author value x 1.000002": true,
+    "B E: solver value x 1.000002": true,
+    "B E: author value x 0.999998": true,
+    "B E: solver value x 0.999998": true,
+    "B T1: author value x 1.000002": true,
+    "B T1: solver value x 1.000002": true,
+    "B T1: author value x 0.999998": true,
+    "B T1: solver value x 0.999998": true,
+    "B K: author value x 1.0002": true,
+    "B K: solver value x 1.0002": true,
+    "B K: author value x 0.9998": true,
+    "B K: solver value x 0.9998": true,
+    "B T1: E2 without its tail": true,
+    "solver/results.json with one byte changed": true,
+    "audit/results.json with one byte changed": true,
+    "solver_2/results.json with one byte changed": true,
+    "P268: one byte of the file changed": true,
+    "P268 E_tot: transcription off in the last digit": true,
+    "P268 Lambda_pi: transcription off in the last digit": true,
+    "P268 Lambda_toroidal: transcription off in the last digit": true,
+    "P268 Lambda_full: transcription off in the last digit": true,
+    "P264: one byte of the file changed": true,
+    "P264 E_tot_corr: transcription off in the last digit": true,
+    "P264 E2: transcription off in the last digit": true,
+    "P264 E2_tail: transcription off in the last digit": true,
+    "P264 shear_curv_fourier: transcription off in the last digit": true
+  },
+  "mutations_all_caught": true,
+  "G6": "agree"
+}
