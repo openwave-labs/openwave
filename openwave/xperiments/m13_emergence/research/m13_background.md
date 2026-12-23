@@ -34,6 +34,8 @@ record is [`m13_theory_canonical.md`](m13_theory_canonical.md).
 | The clock beyond the rigid rotor | The rigid $J = 3/2$ level turns faster than the computed non-rigid branch reaches | Finite-rotation, non-rigid and one-loop corrections (the first open frontier) |
 | The ultraviolet protection | A diagnostic, not realized on the wall | Wall dynamics that implement it (the second open frontier) |
 
+> **`v0.2.1` update (2026-12-23, preserving the `v0.1.0` scaffold gap map above as historical record):** On the active `v0.2.1` candidate pin ([`m13_theory_canonical.md`](m13_theory_canonical.md)), `P282`–`P283` deliver the first zero-fit predictions against measured data ($m_{a_1}/m_\rho = 1.680$, minimally gauged $\mu_p/\mu_n = -1.443$, $g_A = 0.821$, $\langle r_n^2\rangle = -0.248\ \mathrm{fm}^2$, plus the documented minimal-YM KSRF-II miss $1.50$ vs $0.99$), `P272`/`P276` add a vectorlike wall electron (calibrated input $m_e = 0.511\ \mathrm{MeV}$), `P271` resolves the 2D/3D non-rigid sub-pion rotating branch, and `P273` Attempt `0002` places 4D $\mathcal{N}=1$ superspace protection on the wall; supplied gravity kinetic terms, the minimal-YM KSRF-II miss, 1-loop soliton Casimir shifts, and dynamical flavor selection remain open.
+
 ## 3. Evidence weight (the grading the column starts with)
 
 | Layer | Weight | Why |
