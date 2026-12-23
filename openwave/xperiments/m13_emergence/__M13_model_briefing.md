@@ -72,7 +72,7 @@ below is an in-platform result except `M13.1` and `M13.2`.
 | --- | --- |
 | Certification gate (`M13.1`) | ✅ Closed 2026-12-22 on `v0.1.0` ([note](research/findings/m13_1_method_note.md)); moves no cell |
 | Soliton free evolution (`M13.2`) | ✅ Closed 2026-12-23 on `v0.1.0` toy Set A ([note](research/findings/m13_2_method_note.md), [review](research/findings/m13_2_maintainer_review.md)); Row 4 at ✅ with `v0.1.0` caveats |
-| Pair annihilation, Lorentz boost, non-rigid clock (`M13.3`–`M13.5`) | 🚧 Staged author-side 3D GPU runs (`collab/openwave-m13-3..5`), queued on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
+| Pair annihilation, Lorentz boost, non-rigid clock (`M13.3`–`M13.5`) | 🚧 Prior author-side 3D GPU pilots (`collab/openwave-m13-3..5`), queued for prospective task pre-registration on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
 | Single-metric waves, zero-fit baryons & nuclei (`M13.6`–`M13.7`) | 🚧 Author-side verified in `v0.2.0` (`P280`–`P281`, `P276`–`P277`, `P279`), queued for in-platform submission |
 | 31-row compatibility & analytical/overconstrained suite (`M13.8`) | 🚧 Author-side verified in `v0.2.0` (`P275`–`P279`, `P281` B2), queued as a clearly labeled compatibility/analytical bundle |
 
@@ -82,8 +82,8 @@ below is an in-platform result except `M13.1` and `M13.2`.
 | --- | --- |
 | M13.1 (closed 2026-12-22) | Certification gate on `v0.1.0` static soliton |
 | M13.2 (closed 2026-12-23) | Free evolution of `v0.1.0` toy Set A soliton (Row 4 $\to$ ✅) |
-| M13.3–M13.7 (queued, Track 1) | Pre-registered dynamical 3D/4D PDE & zero-fit BVP tasks on `v0.2.0` (Rows 1, 3, 4/clock, 8, 13–17, 29–30) |
-| M13.8 (queued, Track 2) | Bundled analytical, overconstrained flavor, and compatibility verification suite covering the remaining 21 rows of the 31-row matrix |
+| M13.3–M13.7 (queued, Track 1) | Pre-registered dynamical 3D/4D PDE & zero-fit BVP tasks on `v0.2.0` (11 rows: Rows 1, 3, 8, 13–17, 21, 29–30; plus Row 4 `v0.2.0` recheck if requested) |
+| M13.8 (queued, Track 2) | Bundled analytical, overconstrained flavor, and compatibility verification suite covering the remaining 19 rows (Rows 2, 5–7, 9–12, 18–20, 22–28, 31) |
 
 ## Help Wanted
 
