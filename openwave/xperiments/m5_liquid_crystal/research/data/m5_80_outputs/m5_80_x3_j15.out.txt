@@ -1,0 +1,9 @@
+inputs: m2 = 2c(v^2-w)(g^2-l^2)(F^-2+f_n^-2) (p. 10); F=92.2 MeV (p. 9); v=246 GeV (p. 10)
+A) w and f_n fixed:            power = v**2/(v**2 - w)
+B) w = k v^2 (one scale in V_N): power = 1
+C) w = 0 and f_n = v (N = n n^T with kinetic term of Eq. (2)): power = v**2/(F**2 + v**2) ; 1 - power = 1.405e-7
+route 2, w/v^2=0: w fixed 1.0000 (closed form 1.0000); w tracking v^2 1.0000
+route 2, w/v^2=0.01: w fixed 1.0101 (closed form 1.0101); w tracking v^2 1.0000
+route 2, w/v^2=0.1: w fixed 1.1111 (closed form 1.1111); w tracking v^2 1.0000
+route 2, w/v^2=0.5: w fixed 2.0000 (closed form 2.0000); w tracking v^2 1.0000
+failing input: 'power 1 at w/v^2 = 0.1, w fixed' -> FLAGGED

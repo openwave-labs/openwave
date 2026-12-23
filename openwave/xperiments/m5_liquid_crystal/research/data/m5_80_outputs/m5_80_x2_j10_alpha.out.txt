@@ -1,0 +1,10 @@
+Delta alpha(M_Z) = 0.059034890000000007 ; 1/alpha(M_Z) from it: 128.94609403954573 (V-59: 128.946)
+2024 tree 132.100(0.110); running, resummed 140.388(0.119); running, first order 139.899
+   off 137.036 by 2.45 % and 2.09 %, 28 errors; Delta r needed: 0.0374 (alpha_G = alpha(1+Dr)), 0.0360 (alpha_G = alpha/(1-Dr))
+   W mass that the running alone would need: 79.966 GeV
+2026 tree 132.047(0.066); running, resummed 140.331(0.072); running, first order 139.842
+   off 137.036 by 2.40 % and 2.05 %, 46 errors; Delta r needed: 0.0378 (alpha_G = alpha(1+Dr)), 0.0364 (alpha_G = alpha/(1-Dr))
+   W mass that the running alone would need: 79.966 GeV
+p. 144, Delta r = 0.036: 1/alpha(0) = {'2024': 136.86, '2026': 136.8} or {'2024': 137.03, '2026': 136.98}
+p. 234, tree G_F = 1.124e-5 with alpha as input: ratio to the measured 0.9636663492169096
+failing input, running left out: 132.1 FLAGGED

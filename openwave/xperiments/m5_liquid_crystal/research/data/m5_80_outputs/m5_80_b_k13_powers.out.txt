@@ -1,0 +1,12 @@
+inputs: F_pi=92.2, v=246 GeV (p.10); held fixed: c, g, F_pi, Lambda_QCD unless said
+  bare even pin, -c (u.n)^2                  d ln m_pi/d ln v = 1.0000   printed 1   massless common tilt 3.9e-16
+  B1, -c u.n                                 d ln m_pi/d ln v = 0.5000   printed 0.5   massless common tilt 1.8e-23
+  B2, even with its quartic, both x v^2      d ln m_pi/d ln v = 1.0000   printed 1   massless common tilt 5.8e-17
+  B3, quadratic spurion (p.77)               d ln m_pi/d ln v = 1.0000   printed 1   massless common tilt 5.4e-17
+  B4, quark mass m0 = y v in the level       d ln m_pi/d ln v = 0.5000   printed 0.5   massless common tilt 1.8e-23
+  B5, share s=0.06 even                      d ln m_pi/d ln v = 0.5300   printed not printed   massless common tilt 4.6e-28
+  c from m_pi^2=c v(F^-2+v^-2): (8.70 MeV)^3, printed (8.7 MeV)^3 (p.8)
+  sentence of p.9 (PRESENT): 'a pin on the field alone would give m_pi ~ v'; p.3 and p.134 count B1, odd, among the pins on the field alone; B1's power is 1/2 (above; p.77) -> the sentence holds for the even pins only
+  sentence of p.9 on the coefficient: the even power 1 needs c independent of v (p.35 says so)
+  factor two for the deuteron: not computed; conditions as printed: 'its coefficient does not depend on v (an assumption, not forced)' (p.35); 'only at fixed Lambda_QCD' (p.237)
+FAILING INPUT, F_pi moving with v: B1 slope -0.5000 against 0.5 -> flagged

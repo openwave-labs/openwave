@@ -1,0 +1,11 @@
+U+U^+ = [[2*sigma, 0], [0, 2*sigma]]
+tr M (U+U^+)^1 = 2*sigma*(m_d + m_u) ; coefficient of (m_u-m_d): 0
+tr M (U+U^+)^2 = 4*sigma**2*(m_d + m_u) ; coefficient of (m_u-m_d): 0
+tr M (U+U^+)^3 = 8*sigma**3*(m_d + m_u) ; coefficient of (m_u-m_d): 0
+tr t3 (U+U^+) = 0 ; tr M(U-U^+) = -2*I*a3*(m_d - m_u) (odd under parity: excluded as a mass term, but it is where m_u-m_d sits)
+tr M U^+ dU dU^+ dU-type terms: derivative terms can carry t3 with the field; the statement holds for terms without derivatives ('a pin')
+FAILING INPUT U in SU(3): (U+U^+)_11 - (U+U^+)_22 = 1.278, flagged True
+level mass operator (B4): m V + diag(m_u, m_d): isovector part (m_u-m_d)/2 t3 is present by insertion; mu/md = 0.462(20) is an input (p. 119)
+printed ranges, WITHDRAWN pp. 121, 122 left out: pp. 3, 5, 134 '1.8-5.4'; Fig. 2 (p. 5) ratio 1.16-2.00 = 2.92 to 5.04 MeV; p. 119 2.9-4.0 cranked, 5.0 projected; data 2.52(29) (V-65)
+Fig. 2 against p. 119: consistent. Against 1.8-5.4: the range on the same page is wider at both ends; lower end 1.8/2.52 = 0.71, upper 5.4/2.52 = 2.14; no page read lists the cards that give 1.8 and 5.4
+distance of 1.16 from 1 in units of the data's error: 1.4; of 2.00: 8.7; 1.8: -2.5; 5.4: 9.9

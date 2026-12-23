@@ -1,0 +1,89 @@
+## G1a card's l1, l2, eS = 4.73 [4\.73|4\.727|0\.0112|0\.01119] named on pages [35, 97, 121, 194, 205, 256]
+   beside a term: none
+## G1a 0.0107, 0.0109, M_Z 889 [889|0\.0107|0\.01086|0\.0109] named on pages [35, 41, 44, 48, 69, 247, 250, 256, 270]
+   beside a term: none
+## G1b.1 3.54 [3\.54,|= 3\.54] named on pages [35, 192, 256]
+   beside a term: none
+## G1b eS = 8.7 [eS = 8\.7|8\.7 ± 0\.6|547 MeV] named on pages [2, 8, 34, 35, 36, 41, 63, 88, 125, 153, 182, 217, 234]
+   beside a term: {34: ['excluded']}
+## G1b.3 D waves one loop [D.waves?|D-wave] named on pages [2, 34, 35, 36, 44, 57, 78, 89, 137, 211, 230, 233, 235]
+   beside a term: none
+## M_Z bound 4.2 GeV [4\.2 GeV|3\.7 GeV|4\.18 GeV] named on pages [36, 41, 43, 44, 47, 69, 98, 125, 147, 160, 161, 198, 217, 252, 253, 255, 258]
+   beside a term: {41: ['not binding'], 43: ['corrected'], 258: ['not binding', 'withdrawn']}
+## G1c a02, chi [0\.2466|0\.0440|quartic pin] named on pages [10, 34, 35, 36, 44, 45, 88, 99, 219, 228]
+   beside a term: {10: ['excluded']}
+## G2a gA 0.91-0.92 [gA = 0\.91|0\.912] named on pages [21, 23, 32, 35, 38, 40, 41, 89, 95, 96, 102, 151, 185, 187, 235, 256, 261]
+   beside a term: {96: ['corrected'], 187: ['correction']}
+## G2a T72 1.10/0.94 [1\.10/0\.94|T72] named on pages [2, 3, 4, 35, 112, 113, 116, 117, 118, 146, 149, 150, 259, 260]
+   beside a term: {4: ['excluded'], 112: ['correction'], 260: ['excluded']}
+## G2a sigma 22, 46 [σN = 22|46\.1|46 MeV] named on pages [21, 23, 32, 35, 51, 67, 68, 76, 95, 96, 104, 153, 172, 178, 185, 194, 195, 205, 212, 214, 216, 254]
+   beside a term: {96: ['corrected']}
+## G2a level L19 [L19-T5|326.335] named on pages [45, 53, 56]
+   beside a term: none
+## moments at rest A.51 [3\.9.4\.8|0\.58.0\.68] named on pages [3, 5, 140, 257, 260]
+   beside a term: {3: ['correction'], 5: ['counted twice'], 257: ['counted most of it twice', 'wrong']}
+## A.43 quark dressing [A\.43|pion loop|dress\w+] named on pages [2, 3, 5, 26, 54, 64, 67, 69, 72, 74, 84, 88, 99, 118, 119, 121, 122, 123, 125, 126, 127, 128, 129, 130, 133, 139, 140, 141, 155, 208, 219, 225, 231, 232, 241, 242, 243, 257, 258, 259, 261, 266, 267]
+   beside a term: {5: ['counted twice'], 26: ['corrected'], 67: ['excluded'], 99: ['correction'], 127: ['dropped'], 133: ['dropped'], 139: ['corrected'], 140: ['counted them twice', 'withdrawn'], 141: ['wrong'], 219: ['dropped'], 257: ['corrected', 'counted most of it twice', 'withdrawn'], 258: ['corrected', 'correction'], 259: ['corrected', 'excluded', 'withdrawn'], 266: ['correction'], 267: ['corrected', 'counted twice']}
+## G2b C5 moment [3\.33 µN|3\.328|T36d] named on pages [74, 205]
+   beside a term: none
+## G3a A, k* [0\.205|0\.2028|1\.387|118 MeV|doubled σ] named on pages [4, 30, 39, 41, 42, 65, 95, 96, 97, 223]
+   beside a term: none
+## G3b counterflow [counterflow] named on pages [30, 33, 35, 89, 257]
+   beside a term: {257: ['correction']}
+## G4a P90 star [3\.14 M|12\.06|P90] named on pages [31, 32, 35, 57, 59, 67, 99, 116, 214, 222, 224, 228, 229, 230, 231, 232, 233, 234, 235, 236, 238, 239, 243, 266]
+   beside a term: {31: ['must be recomputed', 'superseded'], 32: ['superseded'], 35: ['corrected', 'superseded'], 99: ['must be recomputed', 'stale'], 222: ['corrected'], 243: ['corrected'], 266: ['correction']}
+## G4a L14 star [2\.63|SO4-L14] named on pages [11, 19, 20, 25, 30, 31, 32, 34, 35, 38, 41, 96, 99, 187, 220, 235, 257]
+   beside a term: {11: ['excluded'], 31: ['must be recomputed', 'superseded'], 32: ['superseded'], 35: ['superseded'], 99: ['must be recomputed', 'stale'], 257: ['excluded']}
+## G4b V0 cohesion [305 MeV|\b289\b|362 with] named on pages [4, 14, 22, 31, 32, 35, 39, 40, 41, 47, 98, 135, 216, 237, 256, 275, 279]
+   beside a term: {32: ['superseded'], 41: ['not binding'], 256: ['corrected'], 275: ['correction']}
+## G4b V1 crystals [−357|−287] named on pages [35, 68, 69, 123]
+   beside a term: {68: ['correction'], 123: ['wrong']}
+## G5a clock [assignment A|clock core] named on pages [2, 26, 28, 30, 35, 49, 97, 98, 257]
+   beside a term: {30: ['correction', 'withdrawn'], 98: ['wrong'], 257: ['withdrew']}
+## G5b 0.15 fm [0\.15 fm|4\.4 MeV] named on pages [9, 19, 25, 31, 34, 35, 41, 44, 66, 67, 68, 72, 87, 100, 113, 119, 160, 216, 239, 261, 262]
+   beside a term: {9: ['superseding'], 19: ['superseded'], 44: ['excluded']}
+## G5c 0.17 fm, form factor [0\.17 fm|form factor] named on pages [9, 19, 25, 27, 33, 41, 66, 72, 97, 98, 123, 124, 126, 130, 136, 138, 139, 141, 200, 216, 220, 225, 228, 229, 237, 257, 259, 269, 274, 280]
+   beside a term: {9: ['superseding'], 19: ['excluded', 'superseded'], 229: ['correction'], 237: ['excluded'], 259: ['superseded']}
+## G6 scaling [mπ ∝|doubles? the sensitivity|sensitivity of] named on pages [8, 9, 10, 24, 32, 33, 34, 35, 66, 77, 99, 148, 158, 224, 235, 237, 256, 257]
+   beside a term: {8: ['superseded'], 9: ['excluded'], 10: ['excluded'], 24: ['excluded'], 32: ['excluded'], 34: ['excluded'], 256: ['correction']}
+## G7 light states [G7|light states|light particles] named on pages [9, 34, 35, 49, 62, 63, 224, 248]
+   beside a term: {34: ['no longer'], 248: ['correction']}
+## G8 B exact, det E [E is invertible|stays invertible|det E = 0] named on pages [2, 4, 10, 19, 20, 35, 132]
+   beside a term: none
+## G9 couplings [G9|κZ|axial Z] named on pages [1, 8, 33, 34, 35, 49, 67, 148, 151, 155, 236, 237, 247]
+   beside a term: {34: ['correction'], 67: ['must be recomputed']}
+## alpha check [α\(0\)|∆r = 0\.036] named on pages [34, 144]
+   beside a term: none
+## B1 B2 pins [\(B1\)|\(B2\)|even pin] named on pages [3, 10, 24, 32, 35, 37, 38, 46, 66, 67, 73, 96, 97, 99, 111, 119, 120, 121, 122, 134, 219, 221, 260]
+   beside a term: {10: ['excluded'], 24: ['excluded'], 32: ['excluded'], 73: ['dropped', 'excluded', 'withdrawn', 'wrong'], 97: ['corrected'], 111: ['excluded'], 119: ['excluded'], 134: ['dropped'], 260: ['corrected', 'excluded']}
+## B3 gap weight [gap.(?:product )?weight|B3] named on pages [3, 5, 18, 22, 23, 34, 60, 71, 73, 74, 76, 77, 79, 95, 97, 111, 150, 152, 155, 194, 196, 203, 205, 208, 209, 257, 260, 261]
+   beside a term: {76: ['correction', 'dropped'], 111: ['excluded']}
+## B4, mass in the level [\(B4\)|quark mass in the level] named on pages [3, 5, 8, 9, 10, 32, 34, 49, 73, 119, 120, 121, 122, 134, 135, 138, 258]
+   beside a term: {9: ['excluded'], 10: ['excluded'], 32: ['excluded'], 34: ['excluded'], 134: ['dropped']}
+## E1 range 1.8-5.4 [1\.8.5\.4] named on pages [3, 5, 126, 134]
+   beside a term: {134: ['dropped']}
+## E3 share 6 % [even share|admixture a] named on pages [5, 134]
+   beside a term: {134: ['dropped']}
+## E4 Ke4 [Ke4] named on pages [119, 277]
+   beside a term: none
+## E5 sigma 49-64 [49.64|69.73] named on pages [3, 5, 119]
+   beside a term: none
+## E6 wall [two vacua|133 MeV] named on pages [134]
+   beside a term: none
+## E7 phase [88\.[56]|44\.3] named on pages [47, 66, 76, 77, 79, 163, 184, 185, 194, 196, 217, 253]
+   beside a term: {47: ['wrong']}
+## E8 GT [17\.79|4\.8 %] named on pages [10, 22, 190, 256]
+   beside a term: {10: ['excluded'], 190: ['correction']}
+## E9 GMOR [linear in mq] named on pages [76]
+   beside a term: {76: ['dropped']}
+## E10 onset [onset at|isospin onset|untested] named on pages [2, 3, 23, 41, 59, 64, 65, 66, 72, 73, 76, 77, 83, 85, 87, 96, 107, 111, 149, 150, 218, 237, 260]
+   beside a term: {76: ['dropped'], 83: ['correction'], 111: ['excluded'], 149: ['excluded'], 150: ['excluded'], 260: ['corrected', 'excluded']}
+## E11 four counts [four counts] named on pages [66, 264]
+   beside a term: none
+## E12 T-odd [T-odd] named on pages [10, 237, 256]
+   beside a term: {237: ['excluded']}
+## relative-sign lift p. 19 [relative-sign lift] named on pages [19, 23]
+   beside a term: none
+## sextic K, g_omega [15\.87|1578|K = 958] named on pages [31, 35, 99, 116, 210, 222, 228, 231, 243, 266]
+   beside a term: {31: ['must be recomputed'], 35: ['corrected'], 99: ['must be recomputed', 'stale'], 116: ['no longer'], 243: ['corrected']}
+FAILING INPUT: the dressing of A.43 found withdrawn on [5, 140, 257, 259, 267]

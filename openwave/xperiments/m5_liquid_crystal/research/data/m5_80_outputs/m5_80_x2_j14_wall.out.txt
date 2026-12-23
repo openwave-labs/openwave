@@ -1,0 +1,9 @@
+even pin: tension 2.3469e+06 MeV^3, cube root 132.9 MeV
+B2, chi 0.2466: tension 2.5312e+06 MeV^3, cube root 136.3 MeV
+odd pin, closed turn 0 to 2 pi: tension 9.3876e+06 MeV^3, cube root 211.0 MeV
+printed 2 F^2 m = 2346911.9072 cube root 132.89202813324752 ; (133)^3 p. 134
+over the limit (0.93 MeV)^3 of V-70: 2.9e+06
+over the limit (0.044 MeV)^3 of V-70: 2.8e+10
+headless chain with a half turn: both ends the same line True, loop class -1, relaxed tension 1.9999 F^2 m (Bogomolny value 2)
+failing input, a headless chain without the half turn: both ends the same line True, loop class 1, relaxed tension 0.0000 F^2 m: FLAGGED, no wall
+transverse fluctuations of the half-turn wall, lowest two eigenvalues / m^2: [-0.      1.0126] (none negative)

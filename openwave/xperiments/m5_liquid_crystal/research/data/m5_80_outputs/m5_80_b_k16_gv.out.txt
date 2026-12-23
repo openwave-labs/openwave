@@ -1,0 +1,9 @@
+inputs V-62: on-shell 0.22342(9), effective 0.23154(6), MS-bar 0.23122(6); g_V=T3-2Q sin^2 (V-63)
+  g_V^e, on-shell                                recomputed [-0.05334, -0.05298]  printed -0.04 +- 0.005  -> OUTSIDE
+  g_V^e, effective, leptons                      recomputed [-0.03704, -0.0368]  printed -0.04 +- 0.005  -> meets
+  g_V^e, MS-bar at M_Z                           recomputed [-0.03768, -0.03744]  printed -0.04 +- 0.005  -> meets
+  measured (V-63) -0.03817(47): meets -0.04; g_A^e measured (V-64) -0.50111(35): the gate's -1/2 is 3.2 of its errors away
+  printed current g'Y.J_top + kappa_Z Z~.J_top: J_top is a degree density of e1, one conserved vector current; no term with gamma5 -> axial coupling 0 for any kappa_Z; the release says so ('vector-like', p.35)
+  Table 6 anchors kappa_Z on the electron's vector Z coupling: once closed, G9.2 would test its own anchor
+FAILING INPUT, sin^2=1/4:
+  g_V^e                                          recomputed [0, 0]  printed -0.04 +- 0.005  -> OUTSIDE

@@ -1,0 +1,8 @@
+tr M(U+U+) = 2*u0*(m_d + m_u)  isovector derivative: 0
+isovector part of any power f(T): f'(T)*(dT/dmu-dT/dmd) = 0
+c u.n (2),(10) : change under u<->d = 0
+(11) m_pi^2(x+chi x^2) : change under u<->d = 0
+m Gamma.u (p. 1, (11)) : operator covariant under u<->d: True
+m0 Gamma.n (p. 1) : operator covariant under u<->d: True
+term of p. 141, Sigma tau3: covariant: False  (at Sigma = v it is [[n0, 0], [0, -n0]] )
+failing input: the tau3 term must be flagged -> FLAGGED

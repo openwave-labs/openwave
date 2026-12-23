@@ -1,0 +1,24 @@
+INPUTS: L14 split 578.6/10.8/232.7/43.5, ns=0.243, e0=58 (p.31), star 2.629 Msun, 11.26 km (p.237);
+        P90 split 718.2/7.0/330.7/94.2, ns=0.209, S=32.02, minimum 953.5 at 0.202, xp 0.035, 0.060, p(0.079)=-35 (p.233); gamma 2/3 or 1 (Fig.127, p.31); hbar c=197.32 (pp.31, 230, 256)
+calibration: G Msun/c^2 comes out as 1.4791 km
+check on p.31: R at 2.0 Msun 12.27 km (printed 12.3)
+gamma=0.67: minimum at 0.201; offset -227.1; symmetric E/A at ns 923.0; xp 0.035 0.060; p(0.079)=-35.0
+  P90, electrons                           e0= -227.1  surface 0.201 fm^-3, E/A 953.5  Mmax 3.144  R1.4 12.091
+  P90, symmetric, same offset              e0= -227.1  surface 0.209 fm^-3, E/A 923.0  Mmax 3.166  R1.4 12.078
+gamma=1.00: minimum at 0.198; offset -226.7; symmetric E/A at ns 923.4; xp 0.035 0.094; p(0.079)=-34.9
+  P90, electrons                           e0= -226.7  surface 0.198 fm^-3, E/A 953.5  Mmax 3.180  R1.4 12.169
+  P90, symmetric, same offset              e0= -226.7  surface 0.209 fm^-3, E/A 923.4  Mmax 3.165  R1.4 12.076
+symmetric P90 with other offsets (sum of the split 1150.1):
+  E/A = 938.9-16 = 922.9                   e0= -227.2  surface 0.209 fm^-3, E/A 922.9  Mmax 3.167  R1.4 12.079
+  E/A = 938.9 (isolated mass)              e0= -211.2  surface 0.209 fm^-3, E/A 938.9  Mmax 3.124  R1.4 12.000
+  static mass kept, offset 0               e0=    0.0  surface 0.209 fm^-3, E/A 1150.1  Mmax 2.660  R1.4 11.073
+  offset 58 as on L14                      e0=   58.0  surface 0.209 fm^-3, E/A 1208.1  Mmax 2.556  R1.4 10.851
+  neutral minimum's 953.5 for symmetric    e0= -196.6  surface 0.209 fm^-3, E/A 953.5  Mmax 3.087  R1.4 11.928
+  symmetric, offset solved for 3.1411      e0= -217.5  surface 0.209 fm^-3, E/A 932.6  Mmax 3.141  R1.4 12.031
+neutral matter on L14, S0=24.4 and 32, for p.31:
+  L14, electrons, S0=24.4                  e0=   58.0  surface 0.232 fm^-3, E/A 947.3  Mmax 2.631  R1.4 11.328
+  L14, electrons, S0=32.0                  e0=   58.0  surface 0.230 fm^-3, E/A 954.0  Mmax 2.628  R1.4 11.341
+last digits (each input moved to both ends, extremes):
+  electrons 3.140 to 3.148 ; symmetric 3.162 to 3.170
+  (2.629 itself is good to 0.0005/2.629, that is +-0.0006 on 3.14)
+FAILING INPUT rest mass left out (E/A about 30 MeV at ns): Mmax 29.59 FLAGGED

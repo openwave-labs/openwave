@@ -1,0 +1,17 @@
+inputs: 0.012 +- 0.006 (p. 66); alpha V-58; bounds 0.15 (pp. 9, 19, 35), 0.17 (p. 19); floors 4.4, 3.94, 3.86 MeV (pp. 9, 19); 7e-4 at 10 GeV (p. 19)
+68% two-sided: r^2 < 0.0180 fm^2, r < 0.1342 fm
+90% one-sided: r^2 < 0.0197 fm^2, r < 0.1403 fm
+95% one-sided: r^2 < 0.0219 fm^2, r < 0.1479 fm
+95% two-sided: r^2 < 0.0238 fm^2, r < 0.1541 fm
+99.7% two-sided: r^2 < 0.0298 fm^2, r < 0.1726 fm
+least energy, derivation: minimise (1/2) int rho phi at fixed int rho = 1, int r^2 rho = <r^2>, rho >= 0. Stationarity on the support: phi = a - b r^2, so rho = -lap phi/4pi = const: a uniform ball, <r^2> = 3R^2/5; the functional is convex (Coulomb kernel positive), so this is the minimum. U = (3/5) alpha hbar c / R.
+rms 0.1500: U_min = 4.462 MeV, printed 4.4
+rms 0.1700: U_min = 3.937 MeV, printed 3.94
+rms 0.1732: U_min = 3.864 MeV, printed 3.86
+interval at 0.15 +- 0.005: 4.32 to 4.62
+check of qa K1(qa) at qa=2 by direct transform of dQ/dr: 0.279732 against 0.279732
+F(10 GeV) at a=0.17: 6.952e-04 (0.165: 8.83e-04, 0.175: 5.47e-04), printed 7e-4; at a=0.15: 1.809e-03
+published radius V-49 0.00028 fm: |F-1| at 10 GeV <= 3.4e-05; F of the core differs from 1 by 0.9993
+published radius V-48 0.00011 fm: |F-1| at 10 GeV <= 5.2e-06; F of the core differs from 1 by 0.9993
+other pairs of radii: V-50/V-51: 0.0124(0.0065) fm^2; V-50/V-52: -0.0132(0.0167) fm^2
+FAILING INPUT ball radius taken for rms: U = 5.760, flagged True

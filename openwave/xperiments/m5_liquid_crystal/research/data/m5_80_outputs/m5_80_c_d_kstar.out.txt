@@ -1,0 +1,7 @@
+K-8: the printed upper end k* = 1.9 at sigma_N = 59 MeV (p. 30), on the inputs of each reader and with every quoted input moved across its last digit.
+Inputs: A = 0.205 at sigma_N = 22.20 (pp. 30, 95), or 118 MeV = M_N g'/g (p. 30); M_N = 938.9, m_pi = 138.04 MeV (p. 9); hbar c = 197.3269804 MeV fm (as both readers).
+  B: A0 moved, sigma_N held at 59                            [1.833, 1.841] printed 1.9 +- 0.05: OUTSIDE
+  B's inputs, sigma_N = 59 moved as well                     [1.824, 1.851] printed 1.9 +- 0.05: meets
+  A: 118 MeV held, sigma_N held                              [1.845, 1.845] printed 1.9 +- 0.05: OUTSIDE
+  A's inputs, all moved                                      [1.827, 1.863] printed 1.9 +- 0.05: meets
+  FAILING INPUT, sigma_N = 44                                [1.604, 1.630] printed 1.9 +- 0.05: OUTSIDE

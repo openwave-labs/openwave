@@ -1,0 +1,9 @@
+inputs, 2024 edition: V-57, V-55, V-56, V-58; running V-60
+  tree 1/alpha = 132.100, over the errors 131.972 to 132.229; Delta r = 0.0374
+  running Delta alpha = 0.05903 +- 0.00011; alpha(M_Z)^-1 = 128.946 (V-59 128.946)
+  1/alpha(0) from the tree value and the running: 140.39, interval [140.23, 140.54]
+  V-58 137.036 -> OUTSIDE; off by 2.45 percent, 22 times the half-width
+  what is missing: Delta r = 0.0374 is not Delta alpha = 0.0590; the rest, -0.0217, is the custodial (top) term and the remainder (V-61: about -3 percent and about +1 percent), so alpha(0) needs m_t and m_H as inputs as well
+  same gap seen in m_W: alpha with the running alone gives m_W = 79.97 GeV against 80.369
+  p.234 of the release: tree G_F = 1.124e-05 (printed 1.124e-5) and 'the 7 percent is the known loop correction': the full correction is known there
+FAILING INPUT, running left out: 1/alpha = 132.10 against 137.036 -> flagged

@@ -1,0 +1,13 @@
+inputs: e1~ = u^-1 e1, u a unit quaternion, p.18; 'a relative-sign lift distinguishes the two charge signs while keeping the headless top line', p.19
+  orthogonality u.e1: 1.8e-16
+  degree for (u, e1)    +1.000000
+  degree for (-u, e1)   -1.000000
+  degree for (u, -e1)   -1.000000
+  degree for (-u, -e1)  +1.000000
+  the degree is a function of the pair (u,e1) up to a common sign: a relative sign is enough, u itself may stay headless
+  the even pin sees uu^T only: change under u -> -u 0.0e+00; n^T uu^T n is unchanged
+consequence for p.134: with the pair identified up to a common sign, (-n, e1) is the same state as (n, -e1), and that is joined to (n, e1) by turning e1, along which the coupling is 'exactly flat' (p.10): one connected vacuum, not two
+  a turn of u by pi still is a closed loop in RP^3 and costs 2F^2 m per area, a planar soliton that can end on lines; it does not separate two vacua
+standing: sec. 6.4 (sections 2-6 'hold', p.8); search over 'relative-sign', 'sign of charge', 'charge sign', 'oriented lift': no page withdraws the sentence
+  the other passages: p.18 'electron and positron need an oriented lift of the frame'; p.20 'an oriented boundary datum of E (its spacetime partner), invisible to M'; p.9 (iv) 'an oriented (spin) lift of the frame'; p.23 'A relative-sign lift alone does not produce a spinorial representation'; p.134 'with an oriented u, which the sign of charge and the odd pin need'
+FAILING INPUT, the claim that a flip of u alone leaves the charge: difference 2.000 -> flagged

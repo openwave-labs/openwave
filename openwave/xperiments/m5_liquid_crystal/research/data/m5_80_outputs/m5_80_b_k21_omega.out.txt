@@ -1,0 +1,10 @@
+inputs: g_omega=12.36, 15.87 (pp.31, 35); m_omega=782.65 (pp.243, 256); E6=232.7, 330.7 (p.31)
+  K at 12.36 (superseded card), 958              recomputed [957.358, 958.932]  printed 958 +- 0.5  -> meets
+  K at 15.87 (P90), 1578.9                       recomputed [1578.59, 1580.62]  printed 1578.9 +- 0.05  -> meets
+  n_s = E6/K, 0.243                              recomputed [0.242723, 0.243081]  printed 0.243 +- 0.0005  -> meets
+  n_s = E6/K, 0.209                              recomputed [0.209411, 0.209488]  printed 0.209 +- 0.0005  -> meets
+  g^2/4pi, 20.0                                  recomputed [20.0295, 20.0548]  printed 20 +- 0.05  -> meets
+  static energy with the propagator over the local form, Gaussian B of rms R: R=0.4 fm: 0.448, R=0.6 fm: 0.617, R=0.8 fm: 0.727, R=2.0 fm: 0.936, R=5.0 fm: 0.989; uniform matter: 1
+  so K is the right constant for uniform matter; for one nucleon the local form is too large, as p.35 says it is a low-momentum limit
+FAILING INPUT, m_omega halved:
+  K at 15.87                                     recomputed [6314.27, 6322.56]  printed 1578.9 +- 0.05  -> OUTSIDE

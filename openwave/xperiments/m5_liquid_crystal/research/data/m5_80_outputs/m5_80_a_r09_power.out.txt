@@ -1,0 +1,12 @@
+inputs: F = 92.2, m = 138.04 (p. 9), v = 246 GeV (p. 33); pins c u.n (eq. (2), p. 9) and c (u.n)^2 (p. 10)
+B1, c u.n, c and F fixed: power 0.5000
+bare even / B2, c (u.n)^2, c and F fixed: power 1.0000
+even form, coefficient falling as 1/v (source linear in v): power 0.5000
+c of the odd pin from m: c = 8.7^3 MeV^3 (p. 8 prints 8.7)
+FAILING INPUT F proportional to v: power -0.5000, flagged True
+-- F-10. m_pi^2 = a m_q + b m_q^2, share linear = a/(a + b m_q). Ke4: more than 94 percent (p. 119; V-66)
+quadratic spurion only (B2 as on p. 77): linear share 0.0 -> excluded; power of m_pi in v 1; linear source: share 1.0 -> passes; power 1/2
+mixed, linear share 0.94: d ln m_pi/d ln v = 0.530
+mixed, linear share 0.5: d ln m_pi/d ln v = 0.750
+chiral logarithm (V-67) at lbar3 = 3.53, 3.07, 3.41 (V-69): departure x lbar3/2 = 0.025, 0.022, 0.024: a few percent at most, so it does not turn the test
+FAILING INPUT quadratic spurion with 95 percent linear part must pass: True

@@ -1,0 +1,10 @@
+inputs: (1/32 e_S^2) tr[D M, D M]^2 (p. 33); l2 = -l1 = 1/4 e_S^2 (p. 41); e_S = 8.7 (p. 34); spectrum (g, 1, eps +- delta/2), g > 1 > eps (p. 10)
+derivation: M = u u^T, u.u = 1, a = d_mu u, b = d_nu u, a.u = b.u = 0. d_mu M = a u^T + u a^T. [d_mu M, d_nu M] = a b^T - b a^T. tr of its square = 2[(a.b)^2 - a^2 b^2].
+tr[dM,dM]^2 / bracket: 1.9999999999999913 2.000000000000012  tr[U^-1 dU,..]^2 / bracket: 7.999999999999968 8.000000000000044
+bracket = (q_mu.q_nu)^2 - q_mu^2 q_nu^2. Printed term: 2/32 = 1/16; Skyrme's: 8/32 = 1/4 (in units 1/e_S^2). With <dU_mu dU_nu^+> = 2 q_mu.q_nu, (l2/4)<..>^2 = l2 (q_mu.q_nu)^2, so l2 = 1/16 e_S^2 against 1/4 e_S^2: factor 4.000000000000001
+gap of eigenvalues that restores 1/4: gap^4 = 4, gap = 1.4142135623730951 ; test: 8.000000000000005 (needs 8)
+with a physical spectrum the factor is gap^4/4: g = 17, eps ~ 0 (p. 34 bound): 2.09e+04
+e_S that the printed form would need for l2 = 0.00331 (K-4): 4.35, against 8.69
+eq. (11), p. 35, at the vacuum z = 1, S = 0: (F^2/2)(b4/4) x 2 bracket = F^2 b4/4 bracket, so l2 = F^2 b4/4; p. 36 gives b4 only as 'e_S = 8.7'
+FAILING INPUT, parallel gradients (no Skyrme term): commutator 0.0 -> no ratio, flagged True
+FAILING INPUT, eigenvalue sqrt 2 passed as 1: ratio 4.000000000000001 flagged True

@@ -1,0 +1,8 @@
+inputs: V-55, V-56, V-57 (2024 and 2026), V-60 Delta alpha parts, V-61 relation, V-58 alpha(0); release: p. 34 'alpha(0) follows from G_F, m_W, m_Z and the running (a check, rc37)'; p. 144 Delta r = 0.036; p. 234 G_F tree = 1.124e-5
+2024: tree 1/alpha = 132.100 +- 0.108; with the running (Delta alpha = 0.05903) 1/alpha(0) = 140.388 +- 0.116; measured 137.036: off by +2.45 %, 29 sigma
+      the Delta r that closes the relation: 0.0374 (p. 144: 0.036); running 0.0590 + remainder -0.0217 (V-61: rho term about -0.03, rest about 0.01)
+2026: tree 1/alpha = 132.047 +- 0.063; with the running (Delta alpha = 0.05903) 1/alpha(0) = 140.331 +- 0.069; measured 137.036: off by +2.40 %, 48 sigma
+      the Delta r that closes the relation: 0.0378 (p. 144: 0.036); running 0.0590 + remainder -0.0212 (V-61: rho term about -0.03, rest about 0.01)
+G_F at tree level from alpha(0), m_W, m_Z: 1.1244e-05 (printed 1.124e-5)
+tau_mu ratio (1.036)^2 = 1.074; 2.35/2.197 = 1.070
+FAILING INPUT the running left out: 1/alpha = 132.1 flagged True

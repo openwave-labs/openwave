@@ -1,0 +1,10 @@
+inputs: pin (1/2)F^2 m^2 (x+chi x^2), x=1-(Re V)^2 (pp.35, 99); m_pi=138.04, F=92.2 (p.9); chi=0.2466 (p.36)
+  a00 = m**2*(3 - 5*chi)/(8*pi*F**2)   a02 = -chi*m**2/(4*pi*F**2)
+  a02 at 0.2466, gate -0.0440                    recomputed [-0.0440476, -0.0439279]  printed -0.044 +- 5e-05  -> meets
+  a02 at 1/4, p.99 -0.0446                       recomputed [-0.0446458, -0.0445426]  printed -0.0446 +- 5e-05  -> meets
+  chi that gives -0.0444 exactly: 0.2489 (F=92.2, m=138.04); -0.0440: 0.2467
+  p.5, Fig.2: computed/measured 0.96-0.97 of -0.0444 = -0.0426 to -0.0431; the gate's -0.0440 would be 0.991
+  distance of -0.0440 from V-2 (-0.0444 +- 0.0010): 0.4 sigma
+  origin of chi: p.36 'card (L15)'; p.10 'the fitted quartic'; p.119 'the fit to a02 0.247'; p.88 a02 listed among 'anchors'; p.238 a02 'a prediction only if chi was not fixed on it' -> two origins that differ
+FAILING INPUT chi=0:
+  a02                                            recomputed [0, 0]  printed -0.044 +- 5e-05  -> OUTSIDE

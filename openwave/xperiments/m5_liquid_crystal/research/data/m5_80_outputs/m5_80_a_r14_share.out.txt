@@ -1,0 +1,14 @@
+inputs: a02 = -8 chi m^2/(32 pi F^2) (p. 99); chi 0.262 (p. 73), 0.266 (p. 119), 0.2618 (p. 100); -0.0444(10) (V-2); F = 92.2, m = 138.04 (cards), 139.57 (p. 9); source series (12.1): -0.0402, -0.0446, -0.0444 and (12.2): -0.0454, -0.0445, -0.0445, pp. 20, 21 of the source
+m=138.04 chi=0.262: a02=-0.04673, off by +2.33 errors; central even share 5.0 percent, one error on a02 is 2.1 points of share
+m=138.04 chi=0.2618: a02=-0.04670, off by +2.30 errors; central even share 4.9 percent, one error on a02 is 2.1 points of share
+m=138.04 chi=0.266: a02=-0.04745, off by +3.05 errors; central even share 6.4 percent, one error on a02 is 2.1 points of share
+m=138.04 chi=0.25: a02=-0.04459, off by +0.19 errors; central even share 0.4 percent, one error on a02 is 2.2 points of share
+m=139.57 chi=0.262: a02=-0.04778, off by +3.38 errors; central even share 7.1 percent, one error on a02 is 2.1 points of share
+m=139.57 chi=0.2618: a02=-0.04774, off by +3.34 errors; central even share 7.0 percent, one error on a02 is 2.1 points of share
+m=139.57 chi=0.266: a02=-0.04851, off by +4.11 errors; central even share 8.5 percent, one error on a02 is 2.1 points of share
+m=139.57 chi=0.25: a02=-0.04559, off by +1.19 errors; central even share 2.6 percent, one error on a02 is 2.2 points of share
+loop shift as a fraction of the length: series (12.1), expansion of the subtraction coefficients, first to last: 10.4 percent; series (12.2), the threshold expansion whose first term is Weinberg's formula, that is p. 99's formula at chi = 1/4: -2.0 percent
+Weinberg's term with p. 9's F and 139.57: -0.0456; the source's -0.0454
+if the same threshold correction (factor 0.980) is applied to the tree length at chi=0.262: -0.04581, +1.41 errors, central share 3.1 percent (an assumption: the correction was computed for chi = 1/4)
+if the same threshold correction (factor 0.980) is applied to the tree length at chi=0.266: -0.04651, +2.11 errors, central share 4.5 percent (an assumption: the correction was computed for chi = 1/4)
+FAILING INPUT chi = 0.25: within one error: True -> not flagged as asking for an even part

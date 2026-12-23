@@ -1,0 +1,21 @@
+inputs: V = H^-1 U and its current, p. 34; tr(V^-1 dV)^3/24 pi^2 at A = 0, p. 34; Higgs zero, pp. 4, 132
+ungauged degree of u, path A: -1.0 for every t; E = left translation of the frame by u, det E constant
+A  t=   0: relative degree -1.0000  min|n|/v on an axis 1.000
+A  t=0.25: relative degree -1.0000  min|n|/v on an axis 0.500
+A  t= 0.4: relative degree -1.0000  min|n|/v on an axis 0.200
+A  t= 0.6: relative degree -0.0000  min|n|/v on an axis 0.200
+A  t=0.75: relative degree +0.0000  min|n|/v on an axis 0.500
+A  t=   1: relative degree +0.0000  min|n|/v on an axis 1.000
+B' l=   0: relative degree +1.0000  min|n|/v on an axis 1.000  (E = 1)
+B' l= 0.5: relative degree +1.0000  min|n|/v on an axis 0.500  (E = 1)
+B' l= 0.8: relative degree +1.0000  min|n|/v on an axis 0.200  (E = 1)
+B' l= 1.2: relative degree +0.0000  min|n|/v on an axis 0.200  (E = 1)
+B' l= 1.5: relative degree +0.0000  min|n|/v on an axis 0.500  (E = 1)
+B' l=   2: relative degree -0.0000  min|n|/v on an axis 1.000  (E = 1)
+B as printed l=   0: relative degree +1.0000; n at infinity / v = 1
+B as printed l= 0.5: relative degree +1.0000; n at infinity / v = 1.5
+B as printed l= 1.5: relative degree +0.0000; n at infinity / v = 2.5
+B as printed l=   2: relative degree -0.0000; n at infinity / v = 3
+path A, det E range: 1.9999999999999984 2.0000000000000013
+negative eigenvalues of M = E g^-1 E^T, 20000 random invertible E: {1}
+failing input, a path through det E = 0: FLAGGED

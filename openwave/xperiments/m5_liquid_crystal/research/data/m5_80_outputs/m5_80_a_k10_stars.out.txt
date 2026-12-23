@@ -1,0 +1,43 @@
+inputs L14 (superseded, p. 31): E2/E4/E6/V = 578.6/10.8/232.7/43.5 MeV, n_s = 0.243 fm^-3, e0 = 58 MeV; P90 (p. 233): 718.2/7.0/330.7/94.2, n_s = 0.209, S = 32.02 MeV
+e(n) = E2 x + E4/x + E6/x^3 + V x^3 + e0, x = (n_s/n)^(1/3) (p. 31); eps = n e (rest mass included), P = n^2 de/dn; S0 = 24.4 or 32, gamma = 2/3 or 1 (p. 31)
+sums: L14 865.6, P90 1150.1; Derrick residual E2+... : L14 -0.20, P90 -1.70 MeV
+L14 symmetric, eps = n e: E/B at P=0 923.6 MeV at n = 0.243; Mmax 2.628 Msun at n_c/n_s = 3.22; R1.4 = 11.24, R2.0 = 12.25 km
+  c_s^2 at 2 and 5 n_s: 0.64, 0.86 (printed 0.37, 0.63)
+  printed p. 31: 2.63 at 4.8 n0-units, 11.2, 12.3; p. 237: 2.629, 11.26; with crust 0.3-0.5: 11.5 to 11.7 (printed 11.5-11.7)
+L14 at n_s=0.2425: E/B at P=0 923.6 MeV at n = 0.243; Mmax 2.631 Msun at n_c/n_s = 3.21; R1.4 = 11.25, R2.0 = 12.26 km
+L14 at n_s=0.2435: E/B at P=0 923.6 MeV at n = 0.244; Mmax 2.626 Msun at n_c/n_s = 3.22; R1.4 = 11.23, R2.0 = 12.24 km
+L14 beta, S0=24.4, gamma=0.67: E/B at P=0 947.3 MeV at n = 0.232; Mmax 2.630 Msun at n_c/n_s = 3.11; R1.4 = 11.31, R2.0 = 12.32 km
+  proton fraction at n_s, 2 n_s: 0.015, 0.028 (printed 1.4-3 %, 3-9 %)
+L14 beta, S0=24.4, gamma=1.00: E/B at P=0 946.9 MeV at n = 0.228; Mmax 2.673 Msun at n_c/n_s = 3.01; R1.4 = 11.41, R2.0 = 12.45 km
+  proton fraction at n_s, 2 n_s: 0.015, 0.049 (printed 1.4-3 %, 3-9 %)
+L14 beta, S0=32, gamma=0.67: E/B at P=0 954.0 MeV at n = 0.230; Mmax 2.627 Msun at n_c/n_s = 3.09; R1.4 = 11.32, R2.0 = 12.33 km
+  proton fraction at n_s, 2 n_s: 0.031, 0.054 (printed 1.4-3 %, 3-9 %)
+L14 beta, S0=32, gamma=1.00: E/B at P=0 953.4 MeV at n = 0.224; Mmax 2.673 Msun at n_c/n_s = 2.98; R1.4 = 11.44, R2.0 = 12.48 km
+  proton fraction at n_s, 2 n_s: 0.031, 0.086 (printed 1.4-3 %, 3-9 %)
+  printed: Mmax 2.63-2.67, R1.4 11.3-11.4, minimum E/A 947-954
+P90 symmetric, saturation anchor, E/A = 923 at n_s, n_s=0.2095: E/B at P=0 923.0 MeV at n = 0.210; Mmax 3.162 Msun at n_c/n_s = 2.74; R1.4 = 12.05, R2.0 = 13.33 km
+P90 symmetric, saturation anchor, E/A = 923 at n_s, n_s=0.2085: E/B at P=0 923.0 MeV at n = 0.209; Mmax 3.170 Msun at n_c/n_s = 2.73; R1.4 = 12.07, R2.0 = 13.35 km
+P90 symmetric, isolated static mass, n_s=0.2095: E/B at P=0 1150.1 MeV at n = 0.210; Mmax 2.656 Msun at n_c/n_s = 3.00; R1.4 = 11.04, R2.0 = 12.08 km
+P90 symmetric, isolated static mass, n_s=0.2085: E/B at P=0 1150.1 MeV at n = 0.209; Mmax 2.662 Msun at n_c/n_s = 3.00; R1.4 = 11.06, R2.0 = 12.10 km
+P90 symmetric, same offset as L14 +58, n_s=0.2095: E/B at P=0 1208.1 MeV at n = 0.210; Mmax 2.553 Msun at n_c/n_s = 3.06; R1.4 = 10.82, R2.0 = 11.79 km
+P90 symmetric, same offset as L14 +58, n_s=0.2085: E/B at P=0 1208.1 MeV at n = 0.209; Mmax 2.559 Msun at n_c/n_s = 3.06; R1.4 = 10.84, R2.0 = 11.81 km
+P90 beta, saturation anchor, gamma=0.67: E/B at P=0 953.5 MeV at n = 0.201; Mmax 3.144 Msun at n_c/n_s = 2.66; R1.4 = 12.07, R2.0 = 13.35 km
+  x_p at n_s, 2n_s: 0.035 0.060 (printed 0.035, 0.060); minimum E/A 953.5 at 0.201 (printed 953.5 at 0.202)
+P90 beta, saturation anchor, gamma=1.00: E/B at P=0 953.1 MeV at n = 0.198; Mmax 3.181 Msun at n_c/n_s = 2.61; R1.4 = 12.15, R2.0 = 13.44 km
+  x_p at n_s, 2n_s: 0.035 0.094 (printed 0.035, 0.060); minimum E/A 953.1 at 0.198 (printed 953.5 at 0.202)
+  printed p. 233: 3.14, 12.06; p. 230: 3.1411, 12.061, c_s^2 0.534-0.859
+n_s from E6/K: L14 0.2429 (0.243), P90 0.2094 (0.209)
+cohesion: 865.67-560.42 = 305.25 (305); 305-16 = 289 (289); 289+73.25 = 362.25 (362); (Delta-N)/4 = 73.25 (73.25); M_N-865.6 = 73.3 (73.3)
+V1 crystals: -329 with K 2.52, -287 with 2.89 (p. 68), -357 with 2.57 (p. 69) GeV: range -287 to -357, K 2.52 to 2.89 against the gate's 2.5-3.0
+FAILING INPUT rest mass left out: c_s^2 at 2, 5 n_s = 2.14, 1.32 -> flagged True
+FAILING INPUT rotor counted twice: 435.5, flagged True
+where the printed sound speeds 0.37, 0.63 (pp. 31, 223) come from:
+  offset e0 = 58 + 0: E/A at n_s = 924 MeV, c_s^2(2), c_s^2(5) = 0.64, 0.86, Mmax = 2.63, R1.4 = 11.24
+  offset e0 = 58 + 865.6: E/A at n_s = 1789 MeV, c_s^2(2), c_s^2(5) = 0.38, 0.65, Mmax = 1.50, R1.4 = 7.88
+  offset e0 = 58 + 938.9: E/A at n_s = 1863 MeV, c_s^2(2), c_s^2(5) = 0.37, 0.63, Mmax = 1.45, R1.4 = 7.57
+P90 beta: c_s^2 at 1, 2, 3, 4, 5 n_s: [np.float64(0.552), np.float64(0.796), np.float64(0.879), np.float64(0.917), np.float64(0.938)] at the center of the heaviest star 0.858 (printed range 0.534-0.859, p. 230)
+P90 symmetric with E/A = 922.9 at n_s: Mmax 3.166, R1.4 12.06
+P90 symmetric with E/A = 923.6 at n_s: Mmax 3.164, R1.4 12.05
+P90 symmetric with E/A = 930 at n_s: Mmax 3.147, R1.4 12.02
+P90 symmetric with E/A = 934 at n_s: Mmax 3.137, R1.4 12.00
+P90 symmetric with E/A = 938.9 at n_s: Mmax 3.124, R1.4 11.98

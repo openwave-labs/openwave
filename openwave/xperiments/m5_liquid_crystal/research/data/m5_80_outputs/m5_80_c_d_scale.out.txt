@@ -1,0 +1,6 @@
+Which matching scales return both printed D-wave numbers of the old card, 3.54 and 1.05 (pp. 35, 256), and what each scale gives.
+Inputs: e_S = 4.727, M_Z = 889, M_H = 5000 MeV (p. 256); F = 92.2, running 139.57 and cards 138.04 MeV (p. 9); gamma 1/3, 2/3 (V-11); formula V-12.
+p. 9 as printed: running 139.57, lengths 138.04 : 3.54 for scales (770, 787) ; 1.05 for (772, 797) ; both for (772, 787)
+one mass 138.04 : 3.54 for scales (761, 778) ; 1.05 for (764, 789) ; both for (764, 778)
+one mass 139.57 : 3.54 for scales (672, 686) ; 1.05 for (699, 720) ; both for None
+FAILING INPUT, the scale 547 MeV of the later card: [(3.137, 3.151), (0.886, 0.89)] flagged True

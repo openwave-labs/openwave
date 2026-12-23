@@ -1,0 +1,8 @@
+inputs: V-62 (angles), V-63 g_V = T3 - 2 Q sin^2, V-63 -0.03817(47), V-64 -0.50111(35); printed -0.04, -1/2 (p. 35)
+on-shell 0.22342(9): g_V = -0.05316 +- 0.00018; meets 'about -0.04' (-0.045 to -0.035): False
+effective 0.23154(6): g_V = -0.03692 +- 0.00012; meets 'about -0.04' (-0.045 to -0.035): True
+MS-bar 0.23122(6): g_V = -0.03756 +- 0.00012; meets 'about -0.04' (-0.045 to -0.035): True
+on-shell from masses 2024 (V-55, V-56): sin^2 = 0.22321
+current of eq. (10): g' Y (J_top + B/2) + kZ Z~ J_top. J_top is a degree current, a vector; it has no axial part: g_A = 0, against -1/2. The gate says so itself (p. 35)
+vector part from the hypercharge alone, -e tan(thW) Z J_top (p. 34), charge -1, in the convention g_V = T3 - 2Q s^2: +0.4631; kZ must supply -0.5000: one free number for one measured number
+FAILING INPUT sin^2 = 1/4: g_V = 0.0 flagged True

@@ -1,0 +1,6 @@
+ratio of <Delta+ 1/2|D_33|p 1/2> to <p 1/2|D_33|p 1/2> = sqrt(2) = sqrt 2
+the isovector part of mu_p is mu_V/2 with mu_V = mu_p - mu_n, so mu(p Delta+) = sqrt2 * mu_V/2 = mu_V/sqrt2: the printed relation (pp. 74, 205)
+input: mu_V = 4.706 on C5 (p. 214 list; p. 74: C5 'anchored to M_N and mu_V'); measured 4.706 = 2.79285+1.91304 = 4.70589010463 (V-19, V-20)
+mu_V/sqrt2 in [3.3273,3.3280]; printed 3.328 (p. 205), 3.33 (p. 74)
+MEETS
+FAILING INPUT factor 1: True

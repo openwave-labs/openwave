@@ -1,0 +1,11 @@
+INPUTS: 0.012(6) fm^2 (p.66); 0.15 fm at 95 %, 4.4 MeV (pp.9, 19); alpha V-58; hbar c = 197.323 MeV fm from K=1578.9, g=15.867, m=782.65 (pp.31, 230, 256)
+one-sided 95 %: r <= 0.1479 fm ; over the last digit 0.1433 to 0.1523
+two-sided 95 %: r <= 0.1541 fm ; over the last digit 0.1493 to 0.1589
+least energy * rms / (alpha hbar c) = 0.46478 (numerical, True); uniform ball (3/5)^(3/2) = 0.46476
+density q/r^2 of the minimum between 0.2 and 1.15 rms: spread 0.0 %, charge beyond 1.35 rms: 0.0000 (ball ends at 1.291)
+floor at rms 0.150 fm: 4.46 MeV
+floor at rms 0.170 fm: 3.94 MeV
+floor at rms 0.148 fm: 4.52 MeV
+floor at rms 0.154 fm: 4.35 MeV
+without a value of alpha the floor is only 0.4648 alpha hbar c / r: a second measured input enters
+FAILING INPUT ball radius for rms: 5.76 MeV against 4.4: FLAGGED

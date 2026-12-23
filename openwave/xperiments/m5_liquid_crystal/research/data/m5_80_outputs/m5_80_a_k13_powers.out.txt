@@ -1,0 +1,10 @@
+inputs: m^2 = c v (F^-2 + v^-2) (p. 10); even form m^2 = 2 c (v^2-w)(g^2-lam^2)(F^-2+f_n^-2) (p. 10); 'its coefficient does not depend on v' (p. 35)
+odd pin, derived masses^2: [c*(F**2 + v**2)/(F**2*v), 0]
+even pin (c (u.n)^2), derived masses^2: [2*c*(F**2 + v**2)/F**2, 0]
+d ln m/d ln v, odd, F fixed: (-F**2 + v**2)/(2*(F**2 + v**2)) -> 1/2 ; at F/v=92.2/246000: 0.49999985952741755
+even, F fixed: v**2/(F**2 + v**2) -> 1
+even with the spectator eigenvalue w of N kept fixed (eq. (1), p. 9): limit v**2/(v**2 - w) (1 only for w = 0)
+ratio of log-sensitivities of m_pi, even over odd: 2
+quark mass, v read as m_q at fixed Yukawa coupling: m_pi^2 ~ m_q^1 for c u.n and for a mass in the level; ~ m_q^2 for (u.n)^2, for B2 (same v^2, p. 99) and B3 ('quadratic', p. 77). A source linear in m_q in front of the even form restores power 1 (c ~ 1/v): E9
+grandparent quartic (n^T M^2 n)^2 scales as v^4 against v^2 of the mass term: p. 99's constraint on B2
+FAILING INPUT F proportional to v, odd pin: power -1/2 -> flagged (1/2 not obtained)

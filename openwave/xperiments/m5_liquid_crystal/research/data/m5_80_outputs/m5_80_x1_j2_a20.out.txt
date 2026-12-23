@@ -1,0 +1,8 @@
+INPUTS: chi=0.2466, a20=-0.0440, datum -0.0444(10) (p.36, V-2); mpi=138.04, Fpi=92.2 (p.9); fit 0.247 (p.119)
+a20 = -chi*m**2/(4*pi*F**2)   a00 = -m**2*(5*chi - 3)/(8*pi*F**2)
+chi=0.2466: a20=-0.04399, interval -0.04405 to -0.04393; printed -0.0440
+  chi that returns a20=-0.0440: 0.2467
+  chi that returns a20=-0.0444: 0.2489
+  chi that returns a20=-0.0434: 0.2433
+  chi that returns a20=-0.0454: 0.2545
+FAILING INPUT chi=0: -0.0 FLAGGED

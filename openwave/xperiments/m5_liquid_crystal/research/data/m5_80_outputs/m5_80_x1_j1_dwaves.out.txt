@@ -1,0 +1,16 @@
+INPUTS: Mpi=139.57, Fpi=92.2 MeV (p.9); l1bar=-0.4(6), l2bar=4.3(1), gamma=1/3,2/3 (p.41; V-9, V-11); MZ=4.18 GeV (p.44);
+        MZ=889, MH=5000 MeV give +0.01086 to l1 (p.256); loop constants 49/40, 27/20 from V-13; V-12 used as a cross-check
+contact a2^0 = (l1 + 2*l2)/(15*pi*f**4)    contact a2^2 = (2*l1 + l2)/(30*pi*f**4)    (a and b, that is l3, l4 and the tree, have dropped out)
+weights of l1bar, l2bar in units 1/(1440 pi^3 F^4): isospin 0: 1 4  isospin 2: 1 1
+data's constants: 10^3 a2^0, a2^2 = 1.197 0.156  l1bar +-0.6: a2^2 = 0.085 to 0.226
+commutator alone: mu*=547.4 MeV, eS=8.69, returns l1bar=-0.4000 l2bar=4.3000
+   at the ends l1bar=-1.0 l2bar=4.2: mu*=479 eS=8.27 returns -1.0000 4.2000
+   at the ends l1bar=-1.0 l2bar=4.4: mu*=512 eS=8.11 returns -1.0000 4.4000
+   at the ends l1bar=0.2 l2bar=4.2: mu*=585 eS=9.42 returns 0.2000 4.2000
+   at the ends l1bar=0.2 l2bar=4.4: mu*=626 eS=9.20 returns 0.2000 4.4000
+weight of the second mode from p.256: 0.305 (1/3 within rounding)
+MZ=4180: shift of l1 0.00060, l1bar=0.168 = 0.95 sigma, lengths 1.263 0.223
+MZ=889: shift of l1 0.01087, l1bar=9.899 = 17.16 sigma, lengths 2.408 1.367
+MZ=1000000000: shift of l1 0.00011, l1bar=-0.293 = 0.18 sigma, lengths 1.209 0.168
+the 1 sigma condition alone, two modes: MZ >= 4.04 GeV
+FAILING INPUT gamma exchanged: mu*=250.1 MeV, not 547: FLAGGED

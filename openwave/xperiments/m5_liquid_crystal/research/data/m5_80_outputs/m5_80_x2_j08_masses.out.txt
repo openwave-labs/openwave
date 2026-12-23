@@ -1,0 +1,18 @@
+m_pi = 138.04 MeV (p. 9)
+  extra scalar    scalar at 2m, 768(50)                                                  p. 8        in use: True  below m_pi: False
+  extra scalar    scalar at 2m, 660 to 900 on the cards                                  p. 125      in use: True  below m_pi: False
+  extra scalar    light isosinglet at 2m, 758(56)                                        p. 4        in use: True  below m_pi: False
+  extra scalar    softest radial mode, 801 to 804                                        p. 144      in use: True  below m_pi: False
+  extra scalar    amplitude M_Z of the card, 889                                         p. 41       in use: True  below m_pi: False
+  extra scalar    lower trace, near 5 GeV, at least 2.2 GeV                              p. 55       in use: True  below m_pi: False
+  doublet         core doublet of the split modes, 4913                                  p. 250      in use: True  below m_pi: False
+  doublet         the two minor-split fields (minor doublet of pp. 11, 16), M_H = 5 GeV  p. 250, 62  in use: True  below m_pi: False
+  doublet         lower tensor modes on V1, about 5 GeV                                  p. 3, 80    in use: True  below m_pi: False
+  charged vector  isovector pole of the card's own pi-pi constants, 824.5 - 105.4i (a resonance, not a field) p. 65, 73   in use: True  below m_pi: False
+  charged vector  body W of the two-photon branch, upper bound 70.025                    p. 19       in use: False  below m_pi: True
+  charged vector  body W of the two-photon branch, upper bound 163.3                     p. 19       in use: False  below m_pi: False
+class extra scalar: 6 printed mass(es) on the action in use
+class doublet: 3 printed mass(es) on the action in use
+class charged vector: 1 printed mass(es) on the action in use
+states below m_pi on the action in use: []
+failing input, planted state at 100 MeV: FLAGGED

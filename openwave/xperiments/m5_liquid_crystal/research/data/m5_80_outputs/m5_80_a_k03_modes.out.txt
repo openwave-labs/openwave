@@ -1,0 +1,16 @@
+inputs: F_pi = 92.2 MeV (p. 9, 36); eS = 4.73 (p. 35), 4.727 (p. 256); MZ = 889 MeV (pp. 41, 256); MH = 5000 MeV (p. 256); l2r(Mrho) = 1.8e-3 (p. 41)
+coefficient of X^2 after eliminating both amplitudes: F**2/M_Z**2 + F**2/(3*M_H**2)
+weights of F^2/M^2 in l1: Z mode 1 , lower isotropic mode 1/3
+l2 at eS=4.73 vs 0.0112 (p. 35): recomputed [0.011151,0.011198] printed 0.0112 +- 5e-05: MEETS
+l2 at eS=4.727 vs 0.01119 (p. 256): recomputed [0.011186,0.011191] printed 0.01119 +- 5e-06: MEETS
+one mode 889 vs 0.0107 (p. 41): recomputed [0.010732,0.010780] printed 0.0107 +- 5e-05: MEETS
+two modes 889, 5000 vs 0.01086 (p. 256): recomputed [0.010846,0.010893] printed 0.01086 +- 5e-06: MEETS
+two modes vs 0.0109 (p. 35): recomputed [0.010846,0.010893] printed 0.0109 +- 5e-05: MEETS
+l1 left vs -0.0003 (p. 35): recomputed [-0.000352,-0.000257] printed -0.0003 +- 5e-05: MEETS
+ratio l2(card)/l2r(Mrho) p. 41 low 6.39
+ratio l2(card)/l2r(Mrho) p. 41 6.21
+ratio l2(card)/l2r(Mrho) p. 41 high 6.04
+ratio l2(card)/l2r(Mrho) p. 62 5.98
+ratio at 547 MeV, l2 = 0.00326 (p. 217): 3.43 (the factor six belongs to the matching scale Mrho)
+FAILING INPUT mode mass 950 vs 0.0107: recomputed [0.009399,0.009439] printed 0.0107 +- 5e-05: DOES NOT MEET
+failing input flagged: True

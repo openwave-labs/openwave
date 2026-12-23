@@ -1,0 +1,13 @@
+inputs: m_pi=138.04 (p.9); A and k* pp.30, 95; hbar c from Table 1.1 (sheet_check.md); M_N=938.9 (p.9), sigma_N=22.20 (p.95)
+  p.30 A=0.205, k*=1.38                          recomputed [1.37545, 1.37977]  printed 1.38 +- 0.005  -> meets
+  p.95 A=0.2028, k*=1.387                        recomputed [1.38671, 1.38724]  printed 1.387 +- 0.0005  -> meets
+  g'/g implied by A = 0.205: 0.12584 to 0.12645; it is printed nowhere
+  same for the pair of p.95 if it belongs to the card with sigma_N=28.4: 0.13157 to 0.13173; if to 22.20: 0.12504
+  sigma_N that removes the zero, 118 MeV         recomputed [118.147, 118.727]  printed 118 +- 0.5  -> meets
+  A at sigma_N=44                                recomputed [0.158063, 0.159063]  printed 0.16 +- 0.005  -> meets
+  k* there                                       recomputed [1.60848, 1.61452]  printed 1.6 +- 0.05  -> meets
+  A at sigma_N=59                                recomputed [0.12611, 0.12711]  printed 0.13 +- 0.005  -> meets
+  k* there                                       recomputed [1.83319, 1.8415]  printed 1.9 +- 0.05  -> OUTSIDE
+  a doubled sigma_N (44.4) leaves A = 0.1577 > 0: the zero stays
+FAILING INPUT, m_pi=100:
+  p.30                                           recomputed [0.996398, 0.99956]  printed 1.38 +- 0.005  -> OUTSIDE

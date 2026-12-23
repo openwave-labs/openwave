@@ -1,0 +1,22 @@
+MORE THAN ONE ENTRY: e_S {'T6 p.34 (V1)': 'l1+l2=0', 'T6 p.34 (V0)': 'Delta-N', 'Fig10 p.33': 'M_N Delta-N', 'p.36': 'l1+l2=0', 'p.88': 'stands itself as an anchor', 'p.8': 'pi pi scattering'}
+MORE THAN ONE ENTRY: c6, g_omega, b6 {'T6 p.34': 'M_N', 'Fig10 p.33': 'M_N Delta-N', 'p.36': 'E_cl Delta-N; or mu_V, M_cl = 1150', 'p.8': 'M_N'}
+MORE THAN ONE ENTRY: chi (quartic pin) {'p.36': 'card (L15), a02 as test', 'p.88': 'a02 = -0.0440 as anchor', 'p.99': "'the fitted chi'", 'p.119': "'the fit to a02'", 'p.10': "'the fitted quartic'"}
+MORE THAN ONE ENTRY: m (level) {'p.36': 'g_A (one ordering), open', 'p.8': 'fitted to the data of p. 5'}
+MORE THAN ONE ENTRY: core size a {'T6 p.34': 'm_e; static size < 0.15 fm (H vs muH)', 'Fig10 p.33': 'm_e'}
+MORE THAN ONE ENTRY: kappa_Z {'T6 p.34': "the electron's vector Z coupling", 'T6 note p.34': 'not yet fixed', 'Fig10 p.33': 'fixed in the lower block', 'p.8': 'no data fix yet'}
+STATEMENT G1b.2 : e_S = 8.7 at l1+l2=0 is the anchor of e_S (Table 6, p. 36, p. 88)
+STATEMENT G1b.3 : the D waves are functions of lbar1, lbar2 alone; e_S is set on them (Table 6, p. 36), M_Z on lbar1 within 1 sigma (p. 36)
+STATEMENT G1c.1 : a02 stands under 'anchors' on p. 88, chi is 'the fit to a02' on p. 119; p. 36 has it as a test: LEDGERS DISAGREE
+STATEMENT G2a.1 : g_A fixes m in p. 36 (one ordering); not on the cards of the gate
+STATEMENT G2a.4 : mu_V fixes A, b6 in p. 36 (alternative) and C5 (p. 74); Fig. 10 has mu as a test: LEDGERS DISAGREE
+STATEMENT G2a.6 : g_A fixes m (p. 36), mu_V is then the test
+STATEMENT G2b.1 : mu_V/sqrt2 with mu_V the anchor of C5 (p. 74) and of p. 36's alternative row
+STATEMENT G5a.2 : m_e is the anchor of the core and of the clock (Table 6)
+STATEMENT G5b.1 : the static size against H and muH stands in the anchor column of the core (Table 6)
+STATEMENT G5b.2 : follows from that size by the uniform ball (p. 19)
+STATEMENT G9.2 : kZ is fixed by the electron's vector coupling (Table 6)
+STATEMENT G2a.2 : none (Fig. 10: test)
+STATEMENT G4b.* : none
+one measured number, two coefficients: m_e for the core size and its potential and for the clock (Table 6)
+coefficients of eq. (10), p. 33: kappa, lambda_H, v, c, K's stiffnesses, e_S, c6, V6, g', kZ; of eq. (11), p. 35, not in eq. (10): chi, M_Z, beta, A, M_H, m, N, Z_k
+FAILING INPUT planted second anchor for z: flagged True

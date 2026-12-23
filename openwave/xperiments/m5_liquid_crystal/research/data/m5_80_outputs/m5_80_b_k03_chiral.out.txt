@@ -1,0 +1,16 @@
+inputs: F=92.2 (p.36); e_S=4.73 (p.35), 4.727 (p.256); M_Z=889, M_H=5000 (p.256); l1bar=-0.4(6), l2bar=4.3(1) (p.41, V-9); gamma 1/3, 2/3 (V-11); M_pi+-=139.57 (p.9); 770 MeV (p.41)
+  l2 = 1/(4 e_S^2), e_S=4.73, gate 0.0112        recomputed [0.0111506, 0.0111979]  printed 0.0112 +- 5e-05  -> meets
+  same, e_S=4.727, p.256 0.01119                 recomputed [0.0111861, 0.0111908]  printed 0.01119 +- 5e-06  -> meets
+  shift, one mode F^2/M_Z^2, p.41 0.0107         recomputed [0.0107324, 0.01078]  printed 0.0107 +- 5e-05  -> meets
+  shift, two modes (weights 1 and 1/3), p.256 0.01086 recomputed [0.0108456, 0.0108935]  printed 0.01086 +- 5e-06  -> meets
+  same, gate 0.0109                              recomputed [0.0108456, 0.0108935]  printed 0.0109 +- 5e-05  -> meets
+  l1 left: -l2 + shift, gate -0.0003             recomputed [-0.0004, -0.0002]  printed -0.0003 +- 5e-05  -> meets
+  mu=547.4: l1r=-0.00331 l2r=0.00331 ratio l2/l1=-1.000
+  mu=770.0: l1r=-0.00403 l2r=0.00187 ratio l2/l1=-0.464
+  ratio at 770 MeV over the errors of V-9: -0.61 to -0.36
+  'six times the measured l2' at 770 MeV         recomputed [5.36618, 6.7949]  printed 6 +- 0.5  -> meets
+  tr[,]^2/32 in units of ((q1.q2)^2 - q1^2 q2^2): on U^-1 dU 0.250000 (=1/4), on M=uu^T 0.062500 (=1/16); ratio 4.000
+  so with top eigenvalue 1 and lower 0, (1/32 e_S^2) tr[dM,dM]^2 of equations (10), (6), p.1 gives l2 = 1/(16 e_S^2): at e_S=8.7 0.00083 against 0.00330
+  e_S that equation (10) would need for the anchored l2: 4.35; for a gap (g-lambda) the factor is (g-lambda)^4/16: needs g-lambda = 1.4142
+FAILING INPUT, 889 -> 950 MeV:
+  gate 0.0109                                    recomputed [0.0095123, 0.00955286]  printed 0.0109 +- 5e-05  -> OUTSIDE

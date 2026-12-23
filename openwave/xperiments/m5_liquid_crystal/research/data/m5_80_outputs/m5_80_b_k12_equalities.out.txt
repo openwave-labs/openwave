@@ -1,0 +1,11 @@
+j = 1/2                inputs: 'from the lifted frame' (p.35); p_theta = N/2, assignment A (pp. 2, 30); N=1 'given a biaxial carrier' (p.2)
+                       anchors among them: ['choice of sign FR- (experiment, p.36)']
+                       missing: no measured number; the half-unit N is assumed
+hbar omega = m_e c^2   inputs: 'from the clock core' (p.35); 'its rate by assignment A (conditional)' (p.2); m_e an anchor (p.34)
+                       anchors among them: ['m_e']
+                       missing: kappa_theta, delta(r) that would set the rate are 'to be shown' (Table 6)
+g = 2                  inputs: 'from the clock core' (p.35); 'Q_tw = 2J gives g = 2 kinematically' (p.2); 'its dipole field needs a magnetization current'
+                       anchors among them: NONE (listed as such)
+                       missing: the current is not printed
+present state (pp.2, 5): the three are properties of quanta of the level, 'by construction', 'inherited'
+FAILING INPUT, equality with no anchor among its inputs: listed as such
