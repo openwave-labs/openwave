@@ -13,6 +13,7 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | STAGED 2026-12-23 (pre-registration). Unconstrained 3D free time evolution of the pinned v0.1.0 B = 1 soliton at toy Set A under radial and shear perturbations, with a g_omega = 0 Derrick-collapse control, targeting row 4 (Particle stability). | Review of the execution pull request |
 
 ## STATUS AT A GLANCE (2026-12-22)
 
@@ -49,3 +50,5 @@
 **SCAFFOLD BUILT, THE AUTHOR'S FOUR ANSWERS FOLDED IN (2026-12-22).** The author answered the admission reply's four questions on the thread ([discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585)) and confirmed the admission terms: a table of each sector's own process, supplied terms and tier; the system, outputs and default tolerances of M13.1, with one correction to a reference field, recorded there in a dated amendment; the five answers of the FAQ; and the label "Emergence (M13)" with the folder `m13_emergence`. The scaffold of [T15](../../../../dev_docs/tasks/t15_task_details.md) brings the column's pages and its `MODELS.md` column, every row at 🚧. The points left for the author are in the [canonical](m13_theory_canonical.md) § 11.
 
 **M13.1 CLOSED: THE CERTIFICATION GATE HOLDS (2026-12-22).** Three clean rooms solved the static soliton from the written equations, by two routes, and their returns and verdicts were merged ([#820](https://github.com/openwave-labs/openwave/pull/820)) before any value of the author was transcribed. The author's seven values at `v0.1.0` are then reproduced within the declared tolerances ([method note](findings/m13_1_method_note.md)). It certifies the written equations against the author's numbers, at two parameter sets, and moves no cell. The backlog is the author's from here.
+
+**M13.2 PRE-REGISTERED: 3D FREE-EVOLUTION PERSISTENCE (2026-12-23).** Originally filed at `f9f8c50` ahead of execution, then amended (with the v1 R1 pilot disclosed in the deviations log) to revise gates G1 to G6, pin discretization/sponge parameters, and add core/global Gauss and `P268` magnetic-force checks for [M13.2](tasks/m13_2_task_details.md). Targets `MODELS.md` row 4 (Particle stability) on the pinned `v0.1.0` Adkins-Nappi action at disclosed toy Set A, executed on author compute and independently audited in a follow-up PR.
