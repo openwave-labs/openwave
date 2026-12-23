@@ -12,9 +12,8 @@ by default in the theory folder. The page texts and the figure are made from the
 with pdftotext and pdftoppm (poppler), unless M5_80_PAGES_DIR names a folder that holds them. Without these files
 the scripts that read them are listed as NOT RUN, and their stored outputs are the record.
 
-Five outputs that print passages of the paper at length are kept with the working files, in the folder named by
-M5_80_LOCAL_OUTPUTS; where that folder does not hold the file, the line reads NOT STORED, which is not a failure.
-K-23 reads two transcripts that are kept with the working files too, M5_80_K23_V40 and M5_80_K23_V41.
+K-23 reads two transcripts, stored beside the outputs in research/data as m5_80_k23_gates_v40.txt and
+m5_80_k23_gates_v41.txt; M5_80_K23_V40 and M5_80_K23_V41 name other files.
 """
 import argparse
 import difflib
@@ -32,13 +31,9 @@ OUTPUTS = ROOT / MODEL / "research/data/m5_80_outputs"
 PAPER = f"{MODEL}/theory/duda_2026-12-22_ldgs_chain_grandparent_to_neutron_stars_v4_0"
 TXT = os.environ.get("M5_80_PAPER_TXT", f"{PAPER}/article.txt")
 PDF = os.environ.get("M5_80_PAPER_PDF", f"{PAPER}/LdGS_chain_grandparent_to_neutron_stars_v4.0_under20MB-3.pdf")
-WORK = f"{MODEL}/research/checkpoints/m5_80"
-# outputs that print passages of the release at length with its credits are kept with the working files
-KEPT_LOCAL = {"a_k09_search", "a_r07_gprime", "b_k09_counterflow", "b_k22_sweep", "x1_j5_search"}
-LOCAL_OUTPUTS = ROOT / os.environ.get("M5_80_LOCAL_OUTPUTS", f"{WORK}/package/held_back_outputs")
 K23 = "k23_gate_sentences"
-K23_FILES = [ROOT / os.environ.get("M5_80_K23_V40", f"{WORK}/k23/v40/gates_v40.txt"),
-             ROOT / os.environ.get("M5_80_K23_V41", f"{WORK}/k23/v41/gates_v41.txt")]
+K23_FILES = [ROOT / os.environ.get("M5_80_K23_V40", f"{MODEL}/research/data/m5_80_k23_gates_v40.txt"),
+             ROOT / os.environ.get("M5_80_K23_V41", f"{MODEL}/research/data/m5_80_k23_gates_v41.txt")]
 THREADS = ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS")
 NAMES = """
     a_k01_ledger a_k02_counts a_k03_modes a_k04_dwaves a_k05_a20 a_k06_nucleon a_k07_ndelta a_k08_kstar
@@ -84,7 +79,7 @@ def main():
         return 0
 
     env = dict(os.environ, M5_80_PAPER_TXT=str(ROOT / TXT), **{t: "1" for t in THREADS})
-    count = dict.fromkeys(("SAME", "DIFFERS", "WRITTEN", "NOT STORED", "FAILED", "NOT RUN"), 0)
+    count = dict.fromkeys(("SAME", "DIFFERS", "WRITTEN", "FAILED", "NOT RUN"), 0)
     with tempfile.TemporaryDirectory() as tmp:
         have_pages = True
         if "M5_80_PAGES_DIR" in os.environ:
@@ -112,11 +107,9 @@ def main():
                 continue
             args = [str(p) for p in K23_FILES] if short == K23 else []
             r = subprocess.run([sys.executable, "-I", "-B", str(SCRIPTS / f"{name}.py"), *args], cwd=ROOT, env=env, capture_output=True)
-            stored = (LOCAL_OUTPUTS if short in KEPT_LOCAL else OUTPUTS) / f"{name}.out.txt"
+            stored = OUTPUTS / f"{name}.out.txt"
             if r.returncode:
                 word = note = "FAILED"
-            elif short in KEPT_LOCAL and not (LOCAL_OUTPUTS.is_dir() if a.write else stored.is_file()):
-                word, note = "NOT STORED", "NOT STORED (output kept with the working files)"
             elif a.write:
                 stored.write_bytes(r.stdout)
                 word = note = "WRITTEN"

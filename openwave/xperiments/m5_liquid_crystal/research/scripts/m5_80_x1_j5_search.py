@@ -1,7 +1,7 @@
 # M5.80, J-5
 # refutation attempt 1
 # run from the repository root: python3 -I -B openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_x1_j5_search.py
-# reads the text of the paper (version 4.0), which is not in the repository: without it this script cannot run; its output prints passages of the paper at length and is kept with the working files, and the findings page carries the result
+# reads the text of the paper (version 4.0), which is not in the repository: without it this script cannot run and the stored output is the record
 """J-5. Search for the limit, its density, condition, object. Arg: text of the release."""
 import sys,re,os
 P=[re.sub(r'\s+',' ',p) for p in open(os.environ.get("M5_80_PAPER_TXT","openwave/xperiments/m5_liquid_crystal/theory/duda_2026-12-22_ldgs_chain_grandparent_to_neutron_stars_v4_0/article.txt"),encoding='utf8').read().replace('\u2013','-').replace('\u2014','-').split('\f')][:283]

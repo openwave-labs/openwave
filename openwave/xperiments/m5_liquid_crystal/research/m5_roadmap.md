@@ -86,6 +86,8 @@
 
 **THE THREAD ARCHIVE (2026-11-25, user decision).** Every post of discussion #186, as posted and after each edit, is copied into [`archive/d186/`](archive/d186/_INDEX.md) by [`archive_discussion.py`](../../../../dev_docs/utils/archive_discussion.py) (platform task [T12](../../../../dev_docs/tasks/t12_task_details.md)). The tool runs at every landing that follows a post from OpenWave or a reading of a new post, and its new files ride that pull request. The thread record [`tasks/m5_32_convo.md`](tasks/m5_32_convo.md) stays the reading of each post; the archive holds the words.
 
+**WHO DID THE WORK, IN THE WORDS OF THE TASK PAGES (2026-12-23, user decision).** OpenWave is an AI-accelerated platform under [`AI_HYGIENE.md`](../../../../AI_HYGIENE.md), and its pages name work done by an AI agent as that. In the task pages and findings written from 2026-12-13 to 2026-12-23, "a second reader", "a third reader" and "two readers" name independent AI agents, each working in its own context; those pages are not rewritten. [`m5_80_findings.md`](tasks/m5_80_findings.md) states it in its first section.
+
 ---
 
 ## DONE (new workflow)

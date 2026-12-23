@@ -1,7 +1,7 @@
 # M5.80, K-22
 # reader B
 # run from the repository root: python3 -I -B openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_b_k22_sweep.py
-# reads the text of the paper (version 4.0), which is not in the repository: without it this script cannot run; its output prints passages of the paper at length and is kept with the working files, and the findings page carries the result
+# reads the text of the paper (version 4.0), which is not in the repository: without it this script cannot run and the stored output is the record
 """K-22: withdrawal sweep. usage: k22 article.txt ; for each passage: the terms, near its key names (window 140 characters), every page."""
 import re,sys,os
 P=[re.sub(r'\s+',' ',p).replace('\u2013','-').replace('\u2014','-') for p in open(os.environ.get("M5_80_PAPER_TXT","openwave/xperiments/m5_liquid_crystal/theory/duda_2026-12-22_ldgs_chain_grandparent_to_neutron_stars_v4_0/article.txt")).read().split('\f')[:283]]
