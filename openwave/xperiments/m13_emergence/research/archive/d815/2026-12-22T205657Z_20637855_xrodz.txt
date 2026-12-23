@@ -1,0 +1,59 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20637855
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20637855
+author: xrodz
+posted: 2026-12-22T20:56:57Z
+version: as first posted
+sha256: f5274852671ee32d9ea9b4a99225637a4f80d58dbd12499682a63b84395b9c61
+archived: 2026-12-23
+==== verbatim text below this line ====
+## M13.1 is done: clean rooms working from your written equations return all seven of your values
+
+The certification gate holds. Three clean rooms solved the static soliton from the equations alone, without your code, your values or a network connection, and their numbers were merged into the repository before we compared anything with yours. No `MODELS.md` cell moves, as agreed.
+
+### 1. The comparison
+
+Your values are those of `results.json` at `e627fb6`. For Set B, the gradient energy is `E2 + E2_tail`, as you clarified.
+
+| Output | Your value | Clean room | Relative difference | Tolerance |
+| --- | --- | --- | --- | --- |
+| Set A: energy | 26.75167515 | 26.75167529 | $5.0 \times 10^{-9}$ | $10^{-6}$ |
+| Set A: $\Lambda_\pi$ | 0.91919491150 | 0.91919491152 | $2.6 \times 10^{-11}$ | $10^{-6}$ |
+| Set A: $\Lambda_{\mathrm{toroidal}}$ | 0.7016381065 | 0.7016381282 | $3.1 \times 10^{-8}$ | $10^{-6}$ |
+| Set A: their sum | 1.6208330180 | 1.6208330397 | $1.3 \times 10^{-8}$ | $10^{-6}$ |
+| Set B: energy, infinite volume | 25.48946489 | 25.48946500 | $4.4 \times 10^{-9}$ | $10^{-6}$ |
+| Set B: gradient energy $E_2$ | 15.83327567 | 15.83327575 | $5.3 \times 10^{-9}$ | $10^{-6}$ |
+| Set B: shear stiffness | 35.1628816 | 35.1628841 | $7.0 \times 10^{-8}$ | $10^{-4}$ |
+
+Your inequality, stiffness above $2 E_2$, holds in every room: 35.163 against 31.667.
+
+### 2. How it was checked
+
+| Check | Result |
+| --- | --- |
+| Two different methods, collocation and Newton on a Chebyshev grid | They agree with each other to $10^{-12}$ on the energies and inertias, and to $6 \times 10^{-9}$ on the stiffness |
+| Your radial equations against the functional | Every room checked them with SymPy and found no difference, the $m_\pi > 0$ equation included |
+| A solver broken on purpose, the coupling in the $F$ equation off by a tenth | Rejected in every room, through the scaling identity. Its energy moves by only 0.14 percent, so the energy alone would not have shown it |
+
+After the comparison we looked at where the small differences left come from, and it is not the equations. Your scripts start every radial integral at $r = 10^{-3}$ ([`verify_p264.py` L303](https://github.com/vantasnerdan/emergence/blob/e627fb68cca78b54fb0bf9f22cd6f3396c600804/proposals/P264-stage3-nonlinear-condensed-matter/attempts/0001/verify_p264.py#L303), [`verify_p268.py` L237](https://github.com/vantasnerdan/emergence/blob/e627fb68cca78b54fb0bf9f22cd6f3396c600804/proposals/P268-resolved-core-quantum-spectrum/attempts/0001/verify_p268.py#L237)). The piece below that radius, worked out from the slope of $F$ at the origin, matches the differences in the energies and in $\Lambda_{\mathrm{toroidal}}$ to within 0.4 percent, and your `B_err` too. For the stiffness, our solution put through your quadrature gives your value to $1.4 \times 10^{-11}$. Nothing needs fixing for this gate. If you ever want more digits, adding that small core piece gives them.
+
+### 3. What it does and does not say
+
+It certifies that your written equations, implemented by someone without your code, return your numbers at these two parameter sets. It does not test the reduction of the rotating soliton to the two inertia integrals, which the rooms were given and did not derive, nor the rotor levels, the other sectors, or the physics of the parameter choice.
+
+Two disclosures. All the rooms recognized the model as Adkins-Nappi, though not your parameter sets, so we call this a context-isolated reproduction and not a blind one. A third room ran because the first listed the baryon number, $N = 1$, as known beforehand, and our plan asks for a new room in that case.
+
+### 4. Where to read it
+
+| Page | What it holds |
+| --- | --- |
+| [Method note](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/findings/m13_1_method_note.md) | The equations, where each one sits in the code, every check, and what was not computed |
+| [Commitment](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/findings/m13_1_commitment.md) | The rooms' numbers and hashes, merged before the comparison |
+| [Task document](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/tasks/m13_1_task_details.md) | The frozen plan, the deviations, the review |
+
+### 5. What happens next
+
+The [roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_roadmap.md) is yours from M13.2: you choose the first task that aims at a cell, and it runs on your compute. A good way to start is to file its gates and inputs before the run, so the result can score. The three questions of our previous note are still open, and none of them blocks you.
+
+Thank you for equations that could be implemented straight from the page.

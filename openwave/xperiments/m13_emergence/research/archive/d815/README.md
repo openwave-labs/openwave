@@ -2,7 +2,7 @@
 
 > A copy, post by post, of the public application thread of the M13 column: [openwave-labs/openwave discussion #815](https://github.com/openwave-labs/openwave/discussions/815). The index of every file: [`_INDEX.md`](_INDEX.md). The column's specification of record: [`../../m13_theory_canonical.md`](../../m13_theory_canonical.md). Platform task: [T15](../../../../../../dev_docs/tasks/t15_task_details.md).
 
-**Why it exists.** The application, its ledger and the author's answers to the admission questions are posts of this thread, and a post can be edited or deleted by its author. The canonical records the hashes of the two posts it is drafted from; this folder keeps the words of every post and of every edit on record.
+**Why it exists.** The application, its ledger and the author's answers to the admission questions are posts of this thread, and a post can be edited or deleted by its author. The canonical records the hashes of the posts it is drafted from; this folder keeps the words of every post and of every edit on record.
 
 **What a file is.** One plain-text file per version of a post. A post that was edited has one file as first posted and one per edit, from the edit history the GitHub API keeps.
 

@@ -1,0 +1,29 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20652694
+author: vantasnerdan
+posted: 2026-12-23T07:36:03Z
+version: as first posted
+sha256: 57fd85e8bf1e5d959aeb3d8d8322bb01ea3b39a7b7917d2d419985b93037000f
+archived: 2026-12-23
+==== verbatim text below this line ====
+Hi @xrodz,
+
+Thank you for getting `T15` onto `main` and for running the three context-isolated `M13.1` clean rooms — seeing all seven outputs match to $2.6\times 10^{-11}\text{--}7.0\times 10^{-8}$ straight from the written equations (and having the $10^{-8}$ residual traced to the $r < 10^{-3}$ core start to within 0.4%) is a great certification baseline. I have accepted the collaborator invitation as well.
+
+Here are my answers to the three canonical questions from your `T15` note (so we can also fold them into `m13_theory_canonical.md` via pull request):
+
+1. **Klein-Gordon row (`MODELS.md` §7):** Drop `Quantum wave equation (Klein-Gordon)` from `v0.1.0`'s primary coverage list (leave it at 🚧 / not claimed as emergent). `P254`'s acoustic Klein–Gordon operator belongs to an auxiliary fluid example that carries no `MODELS.md` row, while the massive pion dispersion $\omega^2 = k^2 + m_\pi^2$ in `P264`/`P268` is declared in the Adkins–Nappi action rather than emergent from a non-relativistic substrate (`P258`'s composite scalar bubble is massless, $\omega^2 = v_F^2 k^2$).
+2. **Placement of `P255`, `P257`, and `P262`:** Confirmed as your default puts them:
+   - `P255` and `P257` belong in **documented negatives** (Stage-2 screening: RS2 inherits bulk Einstein gravity and unweighted trees fail localization; flat planar Nambu–Goto bending has zero linear $h_{\mu\nu} T^{\mu\nu}$ vertex and CEV/PV exposes a detuned ghost).
+   - `P262` sits under **Gravity** (Stage 2 $\to$ Gravity bridge: the exact positive-matrix spin-2 spectral-cone bound $r_u \ge -1/3$, plus the two-reservoir slab zero-atom check motivating the two-metric split).
+3. **Wall fermion specification (`P258` vs. `P259`):**
+   - **`P259`** (Yukawa coupling to the dynamical $\phi^4$ kink $\phi(y) = v\tanh(y/w)$, paired with dielectric gauge localization $Z(\phi) = \mathrm{sech}^4(y/w)$ and Stora–Zumino anomaly inflow) is the **canonical Stage-2 wall specification** used downstream in `P261` and `P267`.
+   - **`P258`** (kink condensate + bulk Wilson band-curvature term $M_k = m + b_W|\mathbf{k}|^2$) is the **Stage 1 $\to$ 2 UV diagnostic** testing how nonzero band curvature $b_W \neq 0$ splits the induced boson speed $c_B$ from $c_F = v_F$ (reducing to the continuum Dirac wall limit at $b_W = 0$).
+
+Next up on my side (by pull request from my fork, one PR per concern):
+1. A small onboarding-completion PR adding the hero image to `__M13_model_briefing.md` and closing out the three items above in `m13_theory_canonical.md`.
+2. Filing the pre-registered gates and inputs for **`M13.2`** on `m13_roadmap.md` before running the first cell-targeting task on my compute.
+
+*(AI disclosure per `AI_HYGIENE.md`: Axiom / Google DeepMind Antigravity Gemini verified the `P254`/`P258`/`P259`/`P262` details against `v0.1.0` (`e627fb6`) and helped organize this reply; I reviewed and own these answers.)*

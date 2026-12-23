@@ -8,9 +8,8 @@
 > window. No output is yet a prediction of a measured value, and there is no
 > electron yet. It was admitted with every criterion not yet tested in-platform
 > (discussion #815, 2026-12-21).
->
-> **Hero image: placeholder.** Every model briefing opens with one. The author
-> chooses the image and the link it opens, and adds it here by pull request.
+
+[![Conceptual illustration by the author, AI-generated, not a simulation output: a dividing wall, a hedgehog soliton with a toroidal ring, and two coupled metric grids](research/images/m13_hero.jpg)](https://vantasner.io/journal/shared-eft-window/)
 
 ## Identity
 
@@ -23,7 +22,7 @@
 | Lineage | As the application states it: domain-wall chiral fermions (Callan-Harvey 1985, Kaplan 1992), Sakharov induced gravity (1967), Adkins-Nappi massive-vector chiral solitons (1984), Hassan-Rosen and Hinterbichler-Rosen ghost-free bimetric and tetrad gravity (2012), and the radiative Lorentz-invariance bounds of Collins et al. (2004) and Anber-Donoghue (2011) |
 | Primary sources | The paper of record, [Zenodo 25399376](https://zenodo.org/records/25399376), and the author's repository [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.1.0` (`e627fb6`), proposals `P254` to `P270`; registry in [`theory/_CITATIONS.md`](theory/_CITATIONS.md) |
 | In-repo | Headless only. No launcher. The first task is the certification gate [`research/tasks/m13_1_task_details.md`](research/tasks/m13_1_task_details.md) |
-| Application | [discussion #815](https://github.com/openwave-labs/openwave/discussions/815); admission reply [discussioncomment-20598757](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757); the author's answers [discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585); verbatim copy in [`research/archive/d815/`](research/archive/d815/_INDEX.md) |
+| Application | [discussion #815](https://github.com/openwave-labs/openwave/discussions/815); admission reply [discussioncomment-20598757](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757); the author's answers [discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585) and [discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694); verbatim copy in [`research/archive/d815/`](research/archive/d815/_INDEX.md) |
 
 ## Model Profile (what it brings, short form)
 
