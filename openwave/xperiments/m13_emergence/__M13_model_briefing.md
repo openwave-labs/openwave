@@ -1,7 +1,7 @@
 # M13 Emergence (Five-Stage Continuum Emergence EFT): Model Briefing
 
 > **What M13 brings.** A continuum five-stage effective field theory program uniting a
-> $(4+1)$D warped stereoma interface, emergent Wilson-line chiral solitons stabilized
+> $`(4+1)`$D warped stereoma interface, emergent Wilson-line chiral solitons stabilized
 > by induced Skyrme $E_4$ and 5D $U(2)$ Chern-Simons $\omega_\mu$ coupling, wall-realized
 > 5D $\mathcal{N}=1$ BPS UV Lorentz protection, and two-face induced Hassan-Rosen
 > tetrad gravity. Admitted on `v0.1.0` (discussion #815, 2026-12-21; Row 4 validated
@@ -28,15 +28,15 @@
 
 | Attribute | M13 (`v0.2.1`) |
 | --- | --- |
-| Substrate | Continuum fields on ONE bulk-NEC-exact UV-capped 6D Einstein $\mathrm{AdS}_6$ soliton 5D antipodal diameter probe ($r_{\mathrm{UV}}/r_0 = 10$, $a(s) = \cosh^{2/5}(5s/2)$, zero supplied dielectric $Z$, `P282`) hosting bulk $U(2)\times U(1)_Y$ gauge fields, chiral + vectorlike wall fermions, emergent 4D $SU(2)$ Wilson-line solitons ($\pi + E_4 + \omega$), and two-face induced tetrads $(E_+, E_-)$ |
+| Substrate | Continuum fields on ONE bulk-NEC-exact UV-capped 6D Einstein $`\mathrm{AdS}_6`$ soliton 5D antipodal diameter probe ($`r_{\mathrm{UV}}/r_0 = 10`$, $a(s) = \cosh^{2/5}(5s/2)$, zero supplied dielectric $Z$, `P282`) hosting bulk $`U(2)\times U(1)_Y`$ gauge fields, chiral + vectorlike wall fermions, emergent 4D $`SU(2)`$ Wilson-line solitons ($`\pi + E_4 + \omega`$), and two-face induced tetrads $`(E_+, E_-)`$ |
 | Vacuum / dynamics | Tier 1 actions per sector ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 4); compatibility workspaces (`P276`–`P279`) explicitly separated from dynamical PDE/BVP derivations |
 | Particle | $B = 1..4$ topological chiral solitons (baryons & light nuclei) stabilized by induced $E_4$ + 5D CS $\omega_\mu$; vectorlike 4D wall electron (calibrated input $m_e = 0.511\ \mathrm{MeV}$) + minimal anomaly-free 5-Weyl chiral set |
 | Charge | Anomaly-free wall charges (including anomaly-forced fractional quark hypercharges `P279`) + topological baryon number $B \in \mathbb{Z}$ via $Q = B/2 + I_3$ |
 | Derrick escape | Induced 5D YM Skyrme $E_4$ + 5D CS $\omega_\mu$ baryon repulsion (physical scale, `P282`); `v0.1.0` toy Set A persistence validated in-platform ([M13.2](research/findings/m13_2_maintainer_review.md)) |
-| Clock | 2D axisymmetric non-rigid sub-pion rotating soliton branch ($\Omega_h = 0.93505 < m_\pi = 1$, `P271`), dynamically evolved in 3D on `v0.1.0` Set A (`collab/openwave-m13-5`, author-side; queued as `M13.6`) |
-| EM | Massless Neumann 4D photon on the `P282` UV-capped 6D $\mathrm{AdS}_6$ probe ($r_{\mathrm{UV}}/r_0 = 10$, $a(s) = \cosh^{2/5}(5s/2)$, zero supplied dielectric $Z$; bulk slab gives $0.9\%$ of $1/e^2$, supplied positive face matching term $\Delta(1/e_4^2) = 10.8107$ gives $99.1\%$) |
-| Quantum | 720° WZW spin-$\frac{1}{2}$ sign $(-1)^{N_c B}$ (`P277`), collective quantization + exact toroidal $\omega$ inertia (`P268`, `P281`), radial Hydrogen orbitals (`P276`) |
-| Gravity | Two-face induced Hassan-Rosen / two-tetrad EFT (`P274` Attempt `0002`, $\chi = 6.80\times 10^{-6}$ at $\Lambda_-/\Lambda_+ = 1/420$), numerical geodesic deflection/Shapiro & shared $c_{\mathrm{dS}}=1$ zero-bare-$\Lambda$ self-acceleration (`P275`); non-perturbative fermion-to-tetrad measure remains open |
+| Clock | 2D axisymmetric non-rigid sub-pion rotating soliton branch ($`\Omega_h = 0.93505 < m_\pi = 1`$, `P271`), dynamically evolved in 3D on `v0.1.0` Set A (`collab/openwave-m13-5`, author-side; queued as `M13.6`) |
+| EM | Massless Neumann 4D photon on the `P282` UV-capped 6D $`\mathrm{AdS}_6`$ probe ($`r_{\mathrm{UV}}/r_0 = 10`$, $a(s) = \cosh^{2/5}(5s/2)$, zero supplied dielectric $Z$; bulk slab gives $`0.9\%`$ of $1/e^2$, supplied positive face matching term $\Delta(1/e_4^2) = 10.8107$ gives $`99.1\%`$) |
+| Quantum | 720° WZW spin-$`\frac{1}{2}`$ sign $(-1)^{N_c B}$ (`P277`), collective quantization + exact toroidal $\omega$ inertia (`P268`, `P281`), radial Hydrogen orbitals (`P276`) |
+| Gravity | Two-face induced Hassan-Rosen / two-tetrad EFT (`P274` Attempt `0002`, $\chi = 6.80\times 10^{-6}$ at $\Lambda_-/\Lambda_+ = 1/420$), numerical geodesic deflection/Shapiro & shared $c_{\mathrm{dS}}=1$ zero-bare-$`\Lambda`$ self-acceleration (`P275`); non-perturbative fermion-to-tetrad measure remains open |
 | Free parameters | Listed sector by sector in [`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 6 (zero fitted baryon parameters beyond $N_c = 3$ and PDG $f_\pi, m_\pi, m_\rho$; 1 real modulus $T$ in `P281` B2 holdout) |
 | Lab anchor | Anchored to PDG $(f_\pi = 92.4, m_\pi = 139.57, m_\rho = 775.26)\ \mathrm{MeV}$ (`P272`, `P280`–`P283`) |
 | Formal artifacts | `18` Lean 4.37.1 modules (`686` checked theorem declarations, zero `sorry`), `30/30` reproducible Python/SymPy/SciPy oracles, plus archived RTX 3070 CuPy GPU scripts/receipts (`v0.2.1`, author-side) |
@@ -46,7 +46,7 @@
 
 | Attribute | M13 (`v0.2.1`) |
 | --- | --- |
-| Defining progress since `v0.1.0` | Eliminated both opposite supplied dielectrics AND bulk NEC violation on ONE UV-capped 6D $\mathrm{AdS}_6$ probe (`P280`, `P282`), resolved all four `v0.1.0` Help Wanted items (`P271`–`P273`, `P276`), and produced genuine zero-fit/overconstrained predictions (`P280`–`P283`: $m_{a_1}/m_\rho = 1.680$, zero-fit minimally gauged $\mu_p/\mu_n = -1.443$ [`1.15%` vs PDG `-1.460`], PCAC–Noether $g_A = 0.821$, aligned `Q=(5,0,0,+)` $T^2/\mathbb{Z}_2$ overlap `diag = 0.999, 0.988, 0.989`) |
+| Defining progress since `v0.1.0` | Eliminated both opposite supplied dielectrics AND bulk NEC violation on ONE UV-capped 6D $`\mathrm{AdS}_6`$ probe (`P280`, `P282`), resolved all four `v0.1.0` Help Wanted items (`P271`–`P273`, `P276`), and produced genuine zero-fit/overconstrained predictions (`P280`–`P283`: $`m_{a_1}/m_\rho = 1.680`$, zero-fit minimally gauged $\mu_p/\mu_n = -1.443$ [`1.15%` vs PDG `-1.460`], PCAC–Noether $g_A = 0.821$, aligned `Q=(5,0,0,+)` $T^2/\mathbb{Z}_2$ overlap `diag = 0.999, 0.988, 0.989`) |
 | How a cell moves | A row's observable computed on the column's own process in-platform, with supplied pieces and compatibility scope named ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 8) |
 | Remaining open frontiers | Anisotropic junction stress if `P282`'s passive UV cutoff is promoted to a gravitating 6D cap; minimal-YM KSRF-II miss ($1.50$ vs $0.99$) requiring higher-derivative/loop corrections; full 5D YM tower instanton stability; non-perturbative fermion-to-tetrad measure; dynamical flavor selection & nonzero $J_{\mathrm{CP}}$; 1-loop 3D soliton Casimir determinant |
 
@@ -96,10 +96,10 @@ frontiers for independent contributors:
 
 | Contribution | What it would settle |
 | --- | --- |
-| 1-loop 3D soliton Casimir determinant & dressed clock lifetime | Whether quantum loop shifts match the $-30\%$ to $-40\%$ soliton mass renormalization window |
+| 1-loop 3D soliton Casimir determinant & dressed clock lifetime | Whether quantum loop shifts match the $`-30\%`$ to $`-40\%`$ soliton mass renormalization window |
 | Full 5D YM tower + CS instanton evolution | Whether `P282`'s baryon core remains stabilized beyond the $\pi + E_4 + \omega$ truncation |
 | Non-perturbative fermion-to-tetrad path-integral measure | Whether $S_{\mathrm{EH}}[E_\pm]$ emerges dynamically without supplied kinetic terms (`P270`/`P274`) |
-| Dynamical flux/Higgs-mode selection & nonzero $J_{\mathrm{CP}}$ on $T^2/\mathbb{Z}_2$ | Whether a potential selects the flux triple and multi-Higgs dynamics yields $J_{\mathrm{CP}} \ne 0$ beyond `P283`'s single-Higgs $J_{\mathrm{CP}} = 0$ theorem (`P281` B2, `P283`) |
+| Dynamical flux/Higgs-mode selection & nonzero $J_{\mathrm{CP}}$ on $`T^2/\mathbb{Z}_2`$ | Whether a potential selects the flux triple and multi-Higgs dynamics yields $`J_{\mathrm{CP}} \ne 0`$ beyond `P283`'s single-Higgs $J_{\mathrm{CP}} = 0$ theorem (`P281` B2, `P283`) |
 
 Flow: [`ONBOARDING_MODELS.md`](../../../ONBOARDING_MODELS.md) STEP 3, then
 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md): fork, branch, pull request, DCO

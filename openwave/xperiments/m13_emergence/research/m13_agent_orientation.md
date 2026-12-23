@@ -43,7 +43,7 @@ plus the platform contract, in one place.
 | One concern, one pull request | each roadmap task lands as its own pull request; nothing else rides along, and nothing is imported in bulk |
 | Draft until quiescent | while commits are still landing, the pull request is a draft; review runs on a settled head |
 | Task ids resolve | a new task gets its roadmap row and `tasks/m13_<id>_task_details.md` BEFORE its scripts take the id |
-| One candidate at a time | the column scores `v0.1.0`. A changed action or an added sector is a new candidate: say so, move the pin by pull request, and keep the ancestry visible |
+| One candidate at a time | the column scores `v0.2.1` since 2026-12-23; M13.1, M13.2 and the `MODELS.md` cells so far were written on `v0.1.0`, whose page is kept in [`m13_theory_canonical_v0_1_0.md`](m13_theory_canonical_v0_1_0.md). A new pin moves no icon by itself. A changed action or an added sector is a new candidate: say so, move the pin by pull request, and keep the ancestry visible |
 | Supplied is inherited | a property fixed by what the model declares before any run is recorded in the cell's text and earns no icon of its own. Name what is still supplied when proposing a cell |
 | Code in public | a result pull request needs its code public at a pinned commit (admission term 5) |
 | Calibration is labeled | a value used to tune any choice is a calibration target, and agreement with it is not a prediction. Held-out failures are reported, not retired into inputs silently |

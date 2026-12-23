@@ -96,5 +96,5 @@ confirmed by the author on 2026-12-22:
 | 3 | **The author owns the roadmap.** The author creates and orders the tasks on [`m13_roadmap.md`](m13_roadmap.md), and every script, data file and finding carries its task id |
 | 4 | **Terms before runs.** A result that will claim a cell files its gates and inputs before the run |
 | 5 | **The record stays with the author, in public.** The run record lives in the author's repository at a pinned public commit. The pull request brings the [method note](../../../../dev_docs/METHOD_NOTE.md) and a small script that regenerates the headline number. Nothing is imported in bulk |
-| 6 | **One candidate at a time.** The column scores `v0.1.0`. A changed action or an added sector is a new candidate, with its ancestry kept |
+| 6 | **One candidate at a time.** The column scores `v0.1.0` (at admission; `v0.2.1` since 2026-12-23). A changed action or an added sector is a new candidate, with its ancestry kept |
 | 7 | **What admission means.** A column with every row at 🚧 and no cell earned |
