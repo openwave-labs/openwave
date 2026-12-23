@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the third of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a stub.** No plan was written when this document was opened; nothing is read into a result before the paper is filed, a plan is written and the user gives the go. Its place in the run order is the author's to name; the author named it on 2026-12-19 (the section of that date).
+**Status: planned, not started.** A plan was written on 2026-12-23 ([the section of that date](#task-planning-2026-12-23-the-reading-of-the-gates-and-of-decision-d4-on-version-40)) and was read four times by a second reader, with every finding folded in; nothing is read into a result before the author has answered the plan's post and the user gives the go. The author named the task's place in the run order on 2026-12-19 and named it next on 2026-12-23.
 
 ## The ask
 
@@ -38,3 +38,233 @@ The paper's second release (version 2.0, 92 pages) was filed on 2026-12-19 with 
 ## Not in this task
 
 Any run of the paper's action on a grid; the charge radius ([M5.78](m5_78_task_details.md)); the twisting core ([M5.79](m5_79_task_details.md)).
+
+## TASK PLANNING (2026-12-23): the reading of the gates and of decision D4, on version 4.0
+
+This section plans a desk reading and does none of it. It fixes the release, the list of what is read, the form of a point, the words, the checks, the two readers and the comparison. The paper is a statement of the author: evidence, not resolution. Points are P-1 on and checks K-1 on; pages are those of the PDF of version 4.0.
+
+**In short.** Version 4.0 still prints the nine gates and the ten anchors of the ask, in its section 10.2. Its guide to the reader (p. 8) calls sections 7 to 12 "the record of how we got there" and the present state pages 1 to 5 and sections A.48 to A.53; pages 3 and 5 carry other lists. Decision D4, open in versions 2.0 and 3.0, is decided there: a quark mass in the level, an odd pin. The reading takes the nine gates as printed, sets each beside the present state, and reads the evidence given for D4.
+
+**Scope.** In: the inventory of § 2 (the action, the anchors, the nine gates in 17 parts and 44 numbered statements, D4 with its candidates and evidence), read by quotations, derivations, short scripts on quoted inputs and comparison with cited values. Not in: anything else in the 283 pages; other releases, except for what moved (§ 2); a run on a grid or of the paper's action; any script of the author's, opened, fetched or run; the physics beyond a check; the model as a whole; any cell of [`MODELS.md`](../../../../../MODELS.md).
+
+**Definition of done.** Every numbered statement of § 2 has its word from each reader and a joint word, every part its summary; each of the 12 evidence rows of D4 has its answers; every point has the fields of § 3; the scripts run clean with their failing inputs; the comparison of § 6 is written; the joint points have been through one independent attempt to refute them. **Gating:** this plan's independent audit with its findings folded in; the plan's post on the thread and the author's answer; the user's go. **Run budget:** none, desk work in one go, at most three single-threaded processes at once.
+
+**Size.** One value sheet of about 20 entries; two readings, each of 44 statements, 12 evidence rows and 22 checks; one comparison; one refutation pass over the joint points. A reader files at most three points per gate and six on D4, the ones with the strongest checks; a point on the action or a ledger counts under the gate that uses it, and what is left out is listed by title. The caps allow 33 points per reader, so at most 66 before the comparison; 12 to 20 joint points are expected.
+
+### 1. The release and how it is read
+
+Version 4.0 (22 December 2026, 283 pp; [citations](../../theory/_CITATIONS.md)), and no other for a word. The text extraction serves to search; **every quotation that holds a formula, a root, a fraction, an index or a table row is taken from the PDF page as an image.** The extraction displaces square roots, and D4 is a statement about one: it prints the odd pin's scaling as "mπ ∝ v", the same as the even pin's. Pages 1, 3, 5, 10, 33 to 36, 73, 76 and 134, and parts of pages 8, 9, 30, 41, 66, 74, 77, 88, 99, 111, 119, 121, 122, 140, 205, 223, 237 and 256 to 258, with pages 31 and 95, were viewed as images for this plan: equations (10) and (11), Table 6, all nine gates and the passages on D4 are legible there. A statement that stays illegible is listed as not read, never guessed. The release's source archive is not on file and is not fetched.
+
+**Standing.** Page 8 sorts the release: pages 1 to 5 and sections A.48 to A.53 "are the present state (v4.0)"; sections 2 to 6 "give the structure of the chain and hold"; sections 7 to 12 and the earlier appendices "are the record of how we got there; most of their nucleon numbers" belong to earlier cards "and are superseded". Below these are PRESENT, STRUCTURE and RECORD. A fourth standing, WITHDRAWN, overrides them: the release withdraws, drops, corrects or supersedes that very number, card or calculation, at a page that is named with it. (Page 8's general sentence on "most of" the record's nucleon numbers leaves a passage at RECORD, since it does not say which.) **The rule.** A withdrawn number is never used against the present state, and no check charges a present-state page with leaving it out. The only point such a passage can carry is that the release still prints it at one place and withdraws it at another, where that is so. A search of the whole release for its words of withdrawal was made for this plan; of the passages cited below it marks five: (w1) the quark's dressing in A.43, a pion loop on each quark, with the table of p. 121 and its discussion on p. 122, "counted them twice and is withdrawn" (p. 140; also pp. 5, 127, 133, 257), cited in E1, E5 and G2a; the rest of A.43 is not withdrawn there, and p. 3 cites it for Δ−N; (w2) the bound $`M_Z`$ ≳ 4.2 GeV of p. 36, "withdrawn as not binding" (p. 258; also pp. 41, 125); (w3) the star card SO4-L14 of p. 31, "superseded card" (pp. 31, 35), "must be recomputed" (p. 99), behind G4a.3 to G4a.5 and in K-10 and K-21; (w4) the size 0.17 fm as a bound, "superseded below by 0.15 fm" (p. 19; also p. 9), used in G5c.2; (w5) one sentence of p. 95, "a doubled σ removes it", said of the zero $`k^*`$ of G3a, overtaken by p. 30 (removed "only for" σN ≳ 118 MeV or a smaller $`g_{\pi NN}`$) and p. 223 ("removed only above 118 MeV"), while the pair 0.2028 and 1.387 on that page stands. Section 1 of the release, which holds page 8, is not sorted there and is read as PRESENT.
+
+**The author's posts of 2026-12-23** ([thread record](m5_32_convo.md)), statements of the author after the release: a version 4.1 is in preparation; "since version 4.0 the leptons of the paper are quanta of a first-order level; spin ½ and g = 2 come with it and are inherited. The twisting core is the older picture." This bears on G5a, whose text derives the three equalities "from the lifted frame" and "from the clock core". The gate is read as printed, with that statement beside it. No word of this reading speaks for a release that is not on file.
+
+### 2. The inventory
+
+**The candidate action**, equation (10), p. 33, "The candidate final action", in the release's notation:
+
+```math
+\mathcal{L}_{\mathrm{final}} = \sqrt{-g} \, \Big[ \tfrac{R}{2\kappa} - \tfrac12 (D_\mu n)^{T} D^\mu n - \lambda_H (n^{T} n - v^2)^2 + c \, u \cdot n - \mathcal{K}^{\mu}{}_{\mu}(M, \chi) + \tfrac{1}{32 e_S^2} \mathrm{tr} \, [D_\mu M, D_\nu M]^2 + c_6 B_\mu B^\mu - V_6(\mathrm{spec} \, M) - \tfrac14 W^a_{\mu\nu} W^{a\mu\nu} - \tfrac14 Y_{\mu\nu} Y^{\mu\nu} + g' Y_\mu (J^\mu_{\mathrm{top}} + \tfrac12 B^\mu) + \kappa_Z \tilde Z_\mu J^\mu_{\mathrm{top}} \Big]
+```
+
+**Equation (11)**, p. 35, the hadronic part as narrowed, which carries χ, $`M_Z`$ and β, absent from equation (10):
+
+```math
+\frac{\mathcal{L}_{\mathrm{had}}}{\sqrt{-g}} = \frac{F_\pi^2}{2} \Big[ - \tfrac12 \langle \mathrm{tr} \, Y_\mu Y^\mu \rangle - \tfrac{Z_k(z) - 1}{2} (\partial z)^2 - A h G^\mu{}_\mu + \tfrac{b_4}{4} \langle \mathrm{tr} [Y_\mu, Y_\nu]^2 \rangle + b_6 (2 \pi^2)^2 \mathcal{B}_\mu \mathcal{B}^\mu - m_\pi^2 (z - s)^2 (x + \chi x^2) - \tfrac{M_Z^2 h}{2 (1 + \beta h)} - \tfrac12 M_H^2 \, \mathrm{tr} S^2 \Big] + \sum_{k=1}^{N} \bar\psi_k (i \gamma^\mu \nabla_\mu - m \Gamma \cdot u) \psi_k
+```
+
+Its note says that the section "predates the one-weight repair" and that every card since uses the weight V1. **The alignment term.** Equation (10) keeps $`c \, u \cdot n`$, the form of the branch B1. What p. 134 drops is "a pin on the field alone", B1 and B2 with it. What the release says of the term that stays: "the alignment is the odd one" (p. 33); the first line of page 1 is "the grandparent, Eq. (10) after the decisions of page 5", $`m_0`$ stands for c in the level below, and the two lines "describe the same pions at two levels and are not to be added" (p. 8); "(B4) is how (B1) arises" (p. 119). No page read says in one sentence how the term and the dropping of B1 go together. **The sextic term.** The change named on 2026-12-19 is in the release as a note under equation (11), p. 35: the local term makes the evolution "non-hyperbolic at some admissible gradients (S); for dynamics the sextic is to be read as the low-momentum limit of a propagating ω", with $`g_\omega = 15.87`$ on one card. Equation (10) prints the local form. Page 1 writes the ω in the level below, not in the first line. **Two levels.** Page 1 counts 13 numbers in the first line (8 measured, 5 open: g, ε, δ, V″, κθ) and five more in the level it computes with, "To derive: m, gω, mω, αstr, κZ".
+
+**The anchors**, Table 6, p. 34: "Ten measured numbers".
+
+| Coefficient | Anchor | Status In The Release |
+| --- | --- | --- |
+| κ | $`G_N`$ | the field's metric level |
+| $`v, \lambda_H, g_w, g'_w`$ | $`G_F, m_H, m_W, m_Z`$ | standard; "α(0) follows ... (a check)" |
+| c | $`m_\pi`$ | the row prints the even pin, "excluded since (D4)" |
+| $`f_\pi^2`$ | $`f_\pi`$ | S |
+| $`e_S`$ | $`l_1 + l_2 = 0`$ at 547 MeV on the card V1, Δ−N on V0 | 8.7 ± 0.6, C |
+| $`c_6`$, that is $`g_\omega`$ | $`M_N`$ | 15.9 on the old card, 5.7 to 11.1 with the quark level |
+| core size a, its potential; κθ, δ(r) | $`m_e`$, for the second pair "(to be shown)"; size ≲ 0.15 fm | C for the core; O for the second pair |
+| g′, κZ | g′ from $`G_F, m_W, m_Z`$; κZ "from the electron's vector Z coupling" | S for one photon; O for the axial and W couplings |
+| g, ε | bounded only | H |
+| e/2 of the Goldstone-Wilczek current; the spin lift χ | "none (fixed by Q)"; none, "if a lift" | S; H |
+
+By the table's own note not yet fixed: the curvatures of V₆, the amplitude stiffnesses, a and its potential, (g, ε), κZ. Two other counts stand in the release: page 3 adds $`m_\omega`$ and $`g_{\pi NN}`$ "in the pair" and a proposed dark-energy density; page 8 counts "twelve measured anchors, one fitted quark mass and the singlet length, fourteen".
+
+**The other ledgers**, on which K-1 is defined together with Table 6:
+
+| Place | What It Fixes, And By What | Standing |
+| --- | --- | --- |
+| Fig. 10, p. 33 | $`v, \lambda_H, g_w, g'_w`$ at the electroweak level; $`f_\pi, m_\pi`$ at the chiral level, which "tests" $`l_1, l_2`$, ππ; $`e_S, c_6`$ by $`M_N`$ and Δ−N at the baryon level, which "tests" $`g_A`$, σN, μ, r; κZ in the lower block; $`m_e`$ in the core | RECORD |
+| table of p. 36, "fixed by" | χ = 0.2466 by "card (L15)", tested on $`a_0^2`$; $`e_S = 8.7`$ by $`l_1 + l_2 = 0`$ at 547 MeV; $`M_Z`$ ≳ 4.2 GeV by $`\bar l_1`$ within 1σ (WITHDRAWN, p. 258); $`M_Z / \sqrt\beta`$ = 30.6 MeV by $`M_N`$, Δ−N; A, b₆ by the classical energy and Δ−N, or by $`\mu_V`$; m "open" | RECORD |
+| table of p. 88 | "$`e_S = 8.7`$, $`a_0^2 = -0.0440`$ (anchors; ...)" | RECORD |
+| p. 119 | χ of the level 0.266, "the odd pin's 0.25, the fit to $`a_0^2`$ 0.247" | RECORD |
+
+**The nine gates**, section 10.2, pp. 34 and 35: "The predictions, each a gate the candidate must pass". Grades are the release's: S exact, C computed, H hypothesis, O open. A gate that states several things is read in parts, and every number or statement in a part has its own index: G1a.2 is the second of G1a. The text of all nine gates is in section 10.2, so its standing is RECORD; the last column names where the same quantity stands in the present state, or in the structure.
+
+| Part | Numbers And Statements | Condition As Printed, And The Release's Own Verdict | Grade | Same Quantity Elsewhere |
+| --- | --- | --- | --- | --- |
+| G1a chiral, tree | (1) "measured l₂/l₁ ≈ −0.45 against −1 for the Skyrme term alone"; (2) $`l_2 = -l_1 = 0.0112`$ at $`e_S = 4.73`$; (3) "six times the measured l₂"; (4) "the amplitude modes add +0.0109 to l₁"; (5) "leaving l₁ ≈ −0.0003" | the measured ratio; "tree matching fails G1 (constraint)"; p. 41: "Gate G1 then constrains instead of failing" | (1) O; (2) to (5) C | p. 41, RECORD: one mode, $`F_\pi^2/M_Z^2`$, 0.0107; p. 256, RECORD: two modes, 0.01086 |
+| G1b D waves | (1) $`10^3 a_2^0 = 3.54`$ against 1.75; (2) $`e_S = 8.7`$ "where the data satisfy l₁ + l₂ = 0"; (3) the one-loop D waves "agree with the data's own one-loop values within 1σ" | (1) "miss"; (3) agreement, like with like (p. 44) | C | pp. 2, 8 |
+| G1c quartic pin | (1) $`a_0^2 = -0.0440`$ | "against −0.0444(10)" | C | p. 5, Fig. 2 |
+| G2a nucleon | (1) $`g_A`$ 0.91 to 0.92; (2) σN 22 (V0) to 46 MeV (V1); (3) $`g_A`$ 1.10/0.94 "on the finite matching"; (4) $`\mu_p, \mu_n`$ and (5) radii, named without a number in the gate; (6) "one mass gives gA and µV together, conditionally" | "short (a constraint on the tested truncation)" | none printed | moments: pp. 3, 5, 140 (A.51: $`\mu_p - \mu_n`$ 3.9 to 4.8, $`\mu_p + \mu_n`$ 0.58 to 0.68); radii: p. 5 (Fig. 2, as ratios); those of p. 121 are WITHDRAWN (p. 140); $`g_A`$ and σN: pp. 3, 5 |
+| G2b N−Δ | (1) "N−Δ M1", named without a number in the gate; on p. 74 "the collective NΔ moment is $`\mu_V / \sqrt 2 = 3.33 \, \mu_N`$ on C5, a large-$`N_c`$ relation rather than an independent test"; 3.328 on p. 205 | none | none printed | pp. 74, 205, RECORD; none found in the present state |
+| G3a pion exchange | (1) $`A = 2 (g'_{\pi NN}/g_{\pi NN} - \sigma_N/M_N)`$, 0.205 on p. 30; (2) its zero $`k^* = 1.38 \, \mathrm{fm}^{-1}`$, p. 30 | "matching", no target value | C | p. 95, RECORD: 0.2028 with 1.387, which stands; its "a doubled σ removes it" does not (pp. 30, 223) |
+| G3b counterflow | (1) a limit from the companion nuclear model, $`g_{\pi NN}`$ ≲ 35 to 39 | the limit | C | $`g_{\pi NN}`$ on p. 5 |
+| G4a stars | current card: (1) 3.14 M⊙, (2) 12.06 km; superseded card, WITHDRAWN (pp. 31, 35): (3) 2.63 M⊙, (4) 11.5 to 11.7 km with crust, and (5) "in β equilibrium" the mass and radii "nearly unchanged (C for the proxy, Sec. 9; not yet recomputed on P90)" | 2.08 M⊙, 2.35 ± 0.17 M⊙, the NICER radii and tides; "too stiff"; "conditional sensitivity studies only" | C | pp. 3, 4, 5 |
+| G4b cohesion | card V0: (1) 305 MeV per baryon, (2) over-bound by 289, (3) 362 with the rotor energy; card V1: (4) −287 to −357 MeV, K = 2.5 to 3.0 GeV | "against 16"; "waits behind saturation (constraint)" | none printed | pp. 3, 5 |
+| G5a electron | (1) j = ½; (2) $`\hbar\omega = m_e c^2`$; (3) g = 2 | the three equalities | O | pp. 2, 4, 5 |
+| G5b size, hydrogen | (1) static spread ≲ 0.15 fm; (2) the energy floor of 4.4 MeV that rests on it (p. 19) | the bound | none printed | p. 9 |
+| G5c size, Bhabha | (1) the size against Bhabha scattering; (2) the form factor 7 × 10⁻⁴ at 10 GeV for 0.17 fm (p. 19), a size superseded as a bound | none; "excluded by Bhabha scattering" on p. 19 | (1) O; (2) S and C | none found |
+| G6 variation | "$`m_\pi \propto v`$, twice the Standard Model's sensitivity of deuteron binding to v (S for the scaling), if D4 keeps the even pin and its coefficient does not depend on v (an assumption, not forced); with the odd pin, which is in use, the Standard Model's $`\sqrt v`$": (1) the power for the even pin; (2) for the odd pin; (3) the factor two for the deuteron, "only at fixed $`\Lambda_{\mathrm{QCD}}`$" (p. 237) | none | S for the scaling | pp. 9, 10 (STRUCTURE for p. 10) |
+| G7 spectrum | (1) "no new light states: charged vectors, extra scalars, doublet levels below $`m_\pi`$" | the statement | none; "(every round)" | p. 9 |
+| G8a baryon number | (1) "conserved wherever E is invertible" | the statement | S | p. 4 |
+| G8b proton decay | (1) "only through det E = 0 events, whose cost the full E dynamics must give" | none | O | p. 4 |
+| G9 weak couplings | (1) $`g_A^e = -\tfrac12`$; (2) $`g_V^e \approx -0.04`$; (3) the W coupling to νe | the measured values | O | p. 4 |
+
+**What moved since the ask.** Version 1.0 is not on file. The nine titles are the same in versions 2.0, 3.0 and 4.0. From 2.0 to 3.0: G2 took the V1 and finite-matching numbers, G4 the current card's 3.14 M⊙, G5 the bound 0.15 for 0.17 fm. From 3.0 to 4.0 one clause: G6 says that the odd pin "is in use". Table 6 gave $`e_S`$ to Δ−N in 2.0. **What stands beside the nine.** Page 3 has its own line "Gates": the gluing of the baryon current across the lower ring, a conserved current through a melt, π⁰ → γγ. Page 5 weighs choices by data. These are not read as gates; a number on pages 1 to 5 or in A.48 to A.53 that gives the same quantity as a gate is. A proposed "gate G0" (p. 237) does not stand in section 10.2 and is not read.
+
+**Decision D4, the candidates.** The release weighs five branches, defined on p. 73, beside the bare even pin of section 2.1. The power of v is printed on p. 10 for the bare pin and on p. 77 for B1 to B4.
+
+| Candidate | Definition In The Release | Pion Mass Against v | State In The Release |
+| --- | --- | --- | --- |
+| bare even pin | $`c \, \mathrm{tr}(M^2 n n^{T})`$, or $`(u \cdot n)^2`$; no quartic of its own: "an even pin must add that x² term" (p. 10) | $`\propto v`$ | "excluded" (pp. 10, 111) |
+| B1 | "the odd pin on an oriented lift V = H⁻¹U, M headless"; the form $`c \, u \cdot n`$ | $`\propto \sqrt v`$, "a linear spurion" | "dropped" as "a pin on the field alone" (p. 134) |
+| B2 | "the even pin c M₀₀ with the quartic the ππ threshold asks for added" | $`\propto v`$, "a quadratic one" | "dropped" (p. 134) |
+| B3 | the gap-product weight $`W_{\mathrm{gap}} = \prod_i (z - b_i)^2`$, "headless with a stiffness vanishing at twofold degeneracy" | $`\propto v`$ | "out" (p. 3) |
+| B4 | an "aligned scalar spurion in the spinor layer's mass operator": the quark mass in the level | $`\propto \sqrt v`$ | in use; "(B4) is how (B1) arises" (p. 119) |
+| B5 | "a mixed or parent-sourced breaking" | not printed | even share "below 6 %" (p. 3) |
+
+State: "Decided since (Sec. A.48): the odd pin, as a quark mass in the level; mπ ∝ v is excluded" (p. 10); page 3 names what would reopen it, "a pin on the field that tells u from d (open: WZW; the author's word)". (Ranges quoted in this section are written with a hyphen or "to".) Version 2.0 kept both pins; version 3.0 weighed the branches at 45/20/5/18/12 percent. **The evidence:**
+
+| Row | Evidence As Printed | Where, And Standing |
+| --- | --- | --- |
+| E1 | strong $`m_n - m_p`$: "exactly zero" for "a pin on the field alone"; with a quark mass in the level 1.8 to 5.4 MeV; 2.52(29) measured. Other printed values: 2.9 to 4.0 cranked and 5.0 projected (p. 119); 1.16 to 2.00 times the data in Fig. 2 (p. 5) | pp. 5, 134 PRESENT; 119 RECORD. The values of pp. 121 and 122 are WITHDRAWN (p. 140) and are not evidence |
+| E2 | the ππ quartic: χ = 0.2466, "the odd pin's own ¼"; χ = 0 gives $`a_0^2 = 0`$ | p. 10 STRUCTURE; p. 99 RECORD |
+| E3 | an even admixture, which $`a_0^2`$ "bounds to 6 %" | pp. 3, 5, 134 PRESENT |
+| E4 | Ke4 data "put more than 94 % of $`m_\pi^2`$ into the term linear in the quark mass" | p. 119 RECORD |
+| E5 | σN: 49 to 64 against 44 to 59 MeV (p. 5); by branch on p. 119, where B2 is "weakened, not excluded" | p. 5 PRESENT; 119 RECORD. The σN values of pp. 121 and 122, and the sentence there that σN cannot judge the pin "before the dressing is settled", are WITHDRAWN with the quark's dressing in A.43 (p. 140) |
+| E6 | "with an oriented u, which the sign of charge and the odd pin need, the even pin has two vacua", with a wall of $`2 F_\pi^2 m_\pi = (133 \, \mathrm{MeV})^3`$ against (0.93 MeV)³ | p. 134 PRESENT |
+| E7 | the tested gap weight: $`g_A`$ 0.153 and a phase of 88.6° against 50.5 ± 5.4°, where B1, B2, B4 and B5 give 44.3°; "other gap-weight actions are untested" (p. 76) | p. 3 PRESENT; p. 76 RECORD |
+| E8 | Goldberger-Treiman discrepancy: 4.8 (even) against 2.7 percent (odd) in a proxy, 17.79 against 17.27 on the card, "a genuine choice" | p. 10 STRUCTURE |
+| E9 | "Even pins need a source linear in $`m_q`$ to keep leading GMOR" | p. 76 RECORD |
+| E10 | the isospin onset, in two passages: "bare even pin excluded; B1, B2 pass the onset; B3's tested weight fails; B4, B5 untested" (p. 111); "every branch has its isospin onset at $`\mu_I = m_\pi`$" (p. 77) | pp. 77, 111 RECORD |
+| E11 | the odd pin "favoured on four counts: ππ, a single vacuum", the σ-term, and the finite-isospin pressure, the last "consistency, not a prediction" | p. 66 RECORD |
+| E12 | "the odd pin is T-odd; a combined transformation with n → −n can preserve it (S for the transformation)" | p. 10 STRUCTURE |
+
+### 3. The standard of a point
+
+Every point carries, in this order: (1) the quotation, verbatim, with page, section and the release's grade letter; (2) the claim, one sentence that the check can show false; (3) the check, its K number, script or derivation, and its inputs with their places; (4) "fails if", the condition, written before the check is run; (5) the result, a number or the last line of the derivation, with the failing input and its reading; (6) the class: CHECKED BY SCRIPT, CHECKED BY DERIVATION, CHECKED AGAINST A CITED VALUE, NOT CHECKABLE FROM THE TEXT (what is missing is named), or OPINION. A point on a RECORD passage says so in its first line, with the present-state number beside it where there is one; a WITHDRAWN passage follows the rule of § 1. An OPINION carries no word and stands apart.
+
+**The word.** One per numbered statement, by the grade attached to that statement: the first that applies, in this order. The outcome of every test is printed beside it, so an earlier word hides no later one. Where a statement is OUTSIDE A DESK READING and an input of it is also not printed, the earlier word governs and the point still names the missing item.
+
+| # | Word | When |
+| --- | --- | --- |
+| 1 | OPEN IN THE RELEASE | the release grades the statement O |
+| 2 | OUTSIDE A DESK READING | the number is the output of a field solution or of a computation that this reading does not make; the reading then checks only what a desk can (the same quantity quoted in two places, the arithmetic that follows from the number, the comparison with a cited value) and says so in the point. No fault of the paper |
+| 3 | NOT CHECKABLE FROM THE TEXT | a gap in the paper: no number or statement to test, or an input that is not printed; the missing item is named |
+| 4 | NOT REPRODUCED | the interval of the recomputed number, each quoted input moved across its last digit, does not meet the interval of the quoted number; or the derivation fails |
+| 5 | CONSUMES ITS ANCHOR | K-1: the quantity tested is an anchor in one of the ledgers of § 2, or a relation the release states fixes it from anchors that carry the same measured quantity; the ledger is named, and ledgers that disagree are all named |
+| 6 | REPRODUCED | none of the above |
+
+**The summary of a part** is a count, how many statements got each word, never one word for all; those OUTSIDE A DESK READING are counted apart from those NOT CHECKABLE FROM THE TEXT, and what a desk check of them gave is listed beside the count. Statements on an earlier card and on the current one are counted apart, as are V0 and V1 and those that are WITHDRAWN. **The data column** stands beside the word and does not change it: filled per numbered statement: the release's own word for that statement, with its place, where it says that the number passes, misses, is short, fails or is a constraint (a "fails" in a gate's text may be said of one of its statements only); a word the release gives to a whole gate is quoted once in the summary, not repeated at each number; otherwise MET or NOT MET by the printed condition; VALUE NOT SOURCED where the outside value could not be read at a source; NO CONDITION only where the release prints neither a condition nor a verdict. No word judges the model.
+
+**Implied before the reading.** These words follow from the inventory alone; they are no findings. § 7 lists what the plan-time scripts add.
+
+| Statement | Word | Basis |
+| --- | --- | --- |
+| G1a.1; G5a.1 to 3; G5c.1; G8b.1; G9.1 to 3 | OPEN IN THE RELEASE | the letter O at the statement, pp. 34, 35 |
+| G2a.1 to 6, G4b.1, G4b.4 | OUTSIDE A DESK READING | outputs of field solutions, not made here; G2a.4 and 5 have their numbers on pp. 3, 5 and 140, not in the gate |
+| G3a.1, G3b.1 | OUTSIDE A DESK READING, with the missing item named | outputs of a kernel and of the companion model. Missing for A: no value of $`g'_{\pi NN}`$ was found in print, and the 118 MeV of p. 30 is $`M_N g'_{\pi NN}/g_{\pi NN}`$ itself, so A has no independent check. Missing for G3b.1: input and derivation, unless K-9 finds them |
+| G2b.1 | CONSUMES ITS ANCHOR, if reproduced | the release's own sentence on p. 74, a relation to $`\mu_V`$ "rather than an independent test" |
+| the 6 percent of E3 | NOT CHECKABLE FROM THE TEXT, unless found elsewhere | pp. 3, 5 and 134 print neither the χ from which the share is counted nor its confidence |
+| G5b.1 | CONSUMES ITS ANCHOR, if reproduced | "static size ≲ 0.15 fm" in the anchor column of Table 6, p. 34 |
+| G1b.2 | CONSUMES ITS ANCHOR, if reproduced | $`l_1 + l_2 = 0`$ is the anchor of $`e_S`$, Table 6 and p. 36 |
+| G1c.1 | CONSUMES ITS ANCHOR, if reproduced | $`a_0^2`$ among the anchors on p. 88; "the fit to $`a_0^2`$" on p. 119; "card (L15)" on p. 36 disagrees and is named; p. 238 calls $`a_0^2`$ "a prediction only if χ was not fixed on it" |
+
+Not implied by the inventory: G1a.2 to 5, G1b.1 and 3, G3a.2, G4a, G4b.2 and 3, G5b.2, G5c.2, G6, G7, G8a, and whether the four "if reproduced" are. Of D4, the exclusions that a row itself prints are implied (E1: the pins on the field alone; E7: the tested form of B3; E10: the bare even pin), as is the 6 percent above; the other answers of § 5 are not, and § 7 says what the plan's scripts already showed for E2, E3 and E6.
+
+### 4. The checks
+
+Each script prints its inputs with their pages and runs one failing input, which must be flagged. The formula of a check is derived or taken from a cited source, never from the release alone. The table says what is computed and what counts as a failure, not what is expected.
+
+| Check | On | What Is Computed | Counts As A Failure | Failing Input |
+| --- | --- | --- | --- | --- |
+| K-1 | all | the matrix of coefficients, anchors and numbered statements, over Table 6, Fig. 10, p. 36, p. 88, p. 119 and equations (10), (11) | a coefficient with two different anchors; a statement that is its own input | a toy ledger with one planted fit |
+| K-2 | anchors | the counts of pp. 3, 8 and 34, enumerated | a count that its own list does not give | one anchor removed |
+| K-3 | G1a | $`l_2 = 1/(4 e_S^2)`$; the shift of $`l_1`$ as printed in three places: 0.0107 from one mode by $`F_\pi^2/M_Z^2`$ at 889 MeV (p. 41), 0.01086 from two modes, 889 and 5000 MeV (p. 256), 0.0109 in the gate, the weight of each mode derived from equation (11); the ratios | a printed number outside the interval; if a weight cannot be derived from what is printed, that item is named as missing | 889 replaced by 950 MeV |
+| K-4 | G1b | the scale where $`l_1 + l_2 = 0`$, $`e_S`$ there, and the one-loop D-wave formula on the constants of p. 44 | the same | γ₁ and γ₂ exchanged; the sign of $`l_1`$ changed |
+| K-5 | G1c, E2 | $`a_0^2`$ as a function of χ, derived; every place that states the origin of χ, listed | the value outside the interval; two origins that differ | χ = 0 |
+| K-6 | G2a | $`g_A`$, moments, radii and σN over all places of § 2 that are not WITHDRAWN: definition, card, number | one quantity, one card, two numbers | the half and the whole of $`\mu_p + \mu_n`$ exchanged |
+| K-7 | G2b | the N−Δ moment of pp. 74 and 205 from the relation printed there and the $`\mu_V`$ of the same card; the inputs of the moment, each with its place | the printed number outside the interval; an input without a place | a factor 1 for $`1/\sqrt 2`$ |
+| K-8 | G3a | $`k^*`$ from A and $`m_\pi`$ for the two printed pairs, pp. 30 and 95; the inputs of A, each with its place and what it is computed from | a pair that does not close; an input without a place | $`m_\pi`$ = 100 MeV |
+| K-9 | G3b | a search of the release for the origin, the unit and the object of the limit, its terms listed | one of the three without a place | the same search for a phrase known to be there must find it |
+| K-10 | G4a, G4b | star structure from the printed energy splits of both cards (pp. 31, 233); the arithmetic of 305, 289, 362, 73.25. A result on the superseded card carries no point against the present state | a printed number outside the interval | the rest mass left out of ε; the rotor energy counted twice |
+| K-11 | G5b, G5c | the size from 0.012 ± 0.006 fm² (p. 66) at a stated confidence; the least energy of a density of that size; the form factor of p. 19 at 10 GeV against a published limit | outside the interval; no confidence at which the bound is the printed one | the ball's radius for its rms |
+| K-12 | G5a | the inputs of each of the three equalities, as the release derives it, and the anchors among them | an equality whose inputs are not printed | an equality with no anchor among its inputs, to be listed as such |
+| K-13 | G6 | the powers of v for each candidate of § 2, derived, with what is held fixed. The factor two for the deuteron is not computed; its two printed conditions are quoted | a printed power not obtained under a printed condition | $`F_\pi`$ moving with v |
+| K-14 | G7 | every mass of an extra state in the passages of § 2 and pages 1 to 5, against $`m_\pi`$ | a mass below $`m_\pi`$; a named class with no mass printed | a planted state at 100 MeV |
+| K-15 | G8a | whether an invertible E gives a continuous lift and a conserved degree, by derivation or counterexample | a counterexample with E invertible | a path through det E = 0 |
+| K-16 | G9 | $`g_V^e`$ for each definition of the weak angle; the axial coupling that the printed current gives | the printed value reached by no definition | sin²θ = ¼ |
+| K-17 | anchors | α from $`G_F, m_W, m_Z`$ at tree level and with the running, against α(0) | α(0) outside the stated error of the running | the running left out |
+| K-18 | E1 | $`\mathrm{tr} \, \mathcal{M}(U + U^{\dagger})`$ and its powers for two flavors with unequal masses; the strong mass difference each candidate allows; all printed ranges side by side, with their cards, WITHDRAWN ones left out | a term in $`m_u - m_d`$ where the release has none; a range that omits a printed value of its own card that stands | U in SU(3) |
+| K-19 | E2, E3 | for each χ the release prints (0.2466, 0.247, ¼, 0.262, 0.266; pp. 10, 36, 73, 119): $`a_0^2`$, and the largest even share s, with χ(1 − s), that −0.0444(10) allows at 68, 95 and 99.7 percent, two-sided; χ of the sign-invariant pin of p. 66; a search for the χ and the confidence that belong to the printed 6 percent | reported χ by χ: the printed share not obtained at any of the three; the χ or the confidence of the printed share without a place. A match with one χ at one confidence does not establish which the release used | a share of 0.2, to be rejected at 99.7 percent for every χ |
+| K-20 | E4, E6, E9 | the power of $`m_\pi^2`$ in the quark mass for each candidate, v entering as $`m_q`$ at a fixed Yukawa coupling; the wall energy, derived, with its premise | a printed number or power not obtained | the wall of the odd pin |
+| K-21 | action | the static limit of the propagating ω, $`(g_\omega^2/2) \int B (m_\omega^2 - \nabla^2)^{-1} B`$, and the local constant K of p. 31 for both printed $`g_\omega`$. A result on the superseded card (K = 958) carries no point against the present state | outside the interval | $`m_\omega`$ halved |
+| K-22 | all | the standing sweep: for every passage of § 2 on which a word or an answer rests, and every other quotation used in a point, a search of the release for a withdrawal of that number, card or calculation. Terms: withdrawn, dropped, superseded, corrected, counted twice, must be recomputed, no longer, not binding, excluded, wrong, stale, and the passage's section and card names; the terms and every hit recorded with its page, also when there is none | a passage or quotation without its record; a withdrawn number used as if it stood | the quark's dressing in A.43, which the search must find withdrawn |
+
+**Values from outside the paper.** One sheet is made before the readings, by neither reader: threshold ππ constants and the D-wave lengths, the ππ phase at 550 MeV, $`g_A`$, the nucleon moments and radii, σN, pulsar masses and radii, the tidal limits, a published limit on the electron's size from Bhabha scattering, the hydrogen radii, $`m_W, m_Z, G_F`$, α and the electron's Z couplings, the lattice $`m_n - m_p`$, the Ke4 share, the lattice dependence of $`m_\pi^2`$ on the quark mass, the wall limit, the one-loop D-wave formula. Each entry is read at its source during the task, by DOI or in a standard compilation with its edition, and carries the words quoted and the place. No value comes from memory. Where a source cannot be opened the entry says so, and a comparison that needs it is VALUE NOT SOURCED in the data column; the recomputation from quoted inputs, and with it the word, is unaffected. Each reader opens at least three entries again and records a mismatch.
+
+### 5. Decision D4, how it is read
+
+The question of the ask was even against odd: the bare even pin, $`m_\pi \propto v`$, against $`c \, u \cdot n`$, for which p. 10 prints $`m_\pi^2 = c v (F_\pi^{-2} + v^{-2})`$. The release answers with six candidates, so every evidence row is answered against the table of § 2, four answers each: (a) for each of the six candidates EXCLUDES, LEAVES or SAYS NOTHING, by the row's own argument, with its premise; (b) the word of the row's number, by § 3; (c) the standing, and whether another row, a gate or an anchor already contains the same quantity; (d) what a script decides and what stays the literature's.
+
+**What can separate them.** The vacuum value is not varied in a laboratory, so what is compared with data is the dependence on the quark mass: lattice results on $`m_\pi^2`$ against $`m_q`$, which p. 73 names as a test, and the Ke4 share of E4. A script decides the powers, χ, the even share, the wall energy and the two-flavor trace; the lattice slope, the Ke4 share, the measured phase and the wall limit stay the literature's. **What the reading adds where the release has decided:** the table of rows against candidates, and from it which rows, taken alone, leave only the candidate in use, and which candidates no row on file excludes. The reading does not decide D4 again.
+
+### 6. The two readers and the comparison
+
+Two readings in separate contexts, neither knowing the other's files. **They share** the inventory of § 2, the words, the definitions of the checks, the value sheet and the release; **they are independent** in their derivations, their scripts, their choice of points and the answers to § 5. Agreement therefore says nothing on an error of the inventory or of a check's definition.
+
+Each works from one packet, a copy of §§ 1 to 6 without the paragraph "In short", without the table "Implied before the reading" and what follows it in § 3, and with no § 7: these say what the plan already saw, and it does not give the number of points expected. It adds the file paths and the meaning of the card names. A reader opens the packet, the value sheet, version 4.0 (text and PDF) and the method standards of the repository, and an outside source only to check the sheet. Barred: the task page, every other file of the plan's making, the other releases, other documents of the author's, and the thread. A document the release cites for a gate's number is named as missing unless it is on file. Each writes its own scripts and runs only those.
+
+Each files its words, points and scripts, frozen with a hash before the other is seen. The comparison goes statement by statement, evidence row by evidence row and point by point, with one of three entries. AGREE. DIFFER: settled by the check, both scripts run on both sets of inputs, then a derivation, never by a vote. FOUND BY ONE: kept only if its check is run again by the other side. What is still unsettled is UNSETTLED, with both results and no word.
+
+**Rules.**
+
+| Case | Rule |
+| --- | --- |
+| refutation | one independent attempt on each joint point; a refuted point is withdrawn and listed as withdrawn, with the refutation |
+| a reader who cannot finish | files what is done and lists the statements and rows not read; what one reader alone read gets no joint word, and the findings say so |
+| a changed point; a failed check | a point changed after the comparison is logged with both texts; a check that fails is reported, not dropped, also when it fails against the reading |
+| a point that touches an item of § 7 or of the table of implied words | tagged "seen at plan time" in the findings |
+| the plan | no threshold, word or statement is changed after the first reading starts; a defect is disclosed with the words it touched |
+
+### 7. Seen at plan time, not results
+
+Impressions; none is a point, and a check named here is not blind. The readers do not get this section. The sweep of § 1 was made after an earlier version of this plan had used the withdrawn numbers of pp. 121 and 122 as evidence. (a) Section 10, which prints the gates, is on page 8's list of the record, most of whose nucleon numbers "are superseded"; G2a and G4a carry card numbers that differ from pages 3 and 5. (b) $`e_S`$ is anchored on $`l_1 + l_2 = 0`$, a quantity of G1's own sector. χ has "card (L15)" in the column "fixed by" on p. 36, "the fit to a20" is 0.247 on p. 119, and p. 88 lists $`e_S = 8.7`$ and $`a_0^2 = -0.0440`$ as anchors. (c) κZ takes the electron's vector Z coupling as its anchor, and G9 lists that coupling. G5a names $`\hbar\omega = m_e c^2`$, and $`m_e`$ is an anchor. (d) G6 opens with the prediction of the pin that the release excludes. Page 9 says that a pin on the field alone "would give mπ ∝ v"; pages 5 and 134 use the same phrase for the odd and the even pin. (e) As page 5 prints E1, it drops the odd and the even pin on the field alone together. (f) Page 5 gives 1.8 to 5.4 MeV for the strong $`m_n - m_p`$; the range 1.16 to 2.00 of Fig. 2 on that page is 2.9 to 5.0 MeV. The two may cover different sets of cards. (g) No derivation of "35 to 39" in G3b, and no value of $`g'_{\pi NN}`$, was found by a search of the release. (h) The four rows E2, E3, G1c and p. 88 rest on one measured number, $`a_0^2`$. (i) E10 and the text of p. 134 give different reasons for dropping even pins; p. 111 lets B2 pass. (j) The strong $`m_n - m_p`$ of p. 121, 0.3 to 2.5 MeV, partly below the range of p. 5, is WITHDRAWN (p. 140) and says nothing on that range. (k) Page 35 says of β equilibrium "not yet recomputed on P90"; p. 233 gives that card's star with electrons, 3.14 M⊙ and 12.06 km.
+
+Small scripts tried whether checks are possible, on quoted inputs and, for $`m_W, m_Z, G_F`$, sin²θ, $`m_\omega`$ and unit constants, on trial values from memory that count for nothing: $`l_2`$ 0.01117 at 4.73; the scale 547.4 MeV and $`e_S`$ 8.69; $`a_0^2`$ −0.04399 at χ = 0.2466; A = 0.2045 with k* = 1.38 fm⁻¹; 289 and 362.25 MeV; K = 1578 to 1580 MeV fm³ for $`g_\omega`$ = 15.87; the floor 4.46 MeV at 0.15 fm; the size bound 0.148 fm one-sided and 0.154 two-sided at 95 percent; the form factor 7.0e-4; the wall (132.9 MeV)³; $`g_V^e`$ −0.038 with the effective angle and −0.055 with the mass ratio; 1/α = 132.3 at tree level, before the running; an even share of 0.06, counted from χ = ¼, at 2.5 of the quoted errors of $`a_0^2`$. The first version of K-3 used one amplitude mode, $`F_\pi^2/M_Z^2`$ = 0.010756 at 889 MeV, which misses the printed 0.0109; p. 256 prints 0.01086 from two modes, and p. 41 prints 0.0107 for one, which the interval of the inputs (0.01073 to 0.01078) just meets. The second mode at equal weight would add 0.00034 and give 0.01110; the difference to 0.01086 asks for a weight near 0.31 (one third gives 0.01087), not derived here. The first version of K-19 failed by construction. The largest even shares at 68, 95 and 99.7 percent are 1.3, 3.5 and 5.8 percent from χ = 0.2466 (5.9 at three errors), 1.5, 3.7 and 6.0 from 0.247, 2.7, 4.8 and 7.1 from ¼, 7.1, 9.2 and 11.3 from 0.262, and 8.5, 10.6 and 12.7 from 0.266, the value p. 119 gives for the level; a share of 0.2 lies 6.4 errors or more away for each of them. That 6 percent is met near 99.7 percent from 0.2466 and 0.247 does not establish that the release used either. Also printed by the scripts: $`l_1`$ and $`l_2`$ of −0.0040 and 0.0019 at 770 MeV; "six times" as 6.2; A = 0.158 and 0.126 for σN = 44 and 59 MeV; $`k^*`$ = 1.387 for A = 0.2028; $`a_0^0`$ = 0.158; $`c^{1/3}`$ = 8.70 MeV; the logarithmic slope 0.500 of the odd pin's mass in v; the ball's floor 3.86 and 3.94 MeV at 0.03 fm² and 0.17 fm; E₆/K = 0.243 and 0.209 fm⁻³; the virial sums of the two splits, 0.2 and 1.7 MeV, and their totals, 865.6 and 1150.1; (Δ−N)/12 = 24.4 MeV; the rotor energy 73.3 MeV; the tree value 1.124e-5 GeV⁻² of $`G_F`$ from α; even shares of 0.027, 0.05 and 0.1 at 1.0, 2.0 and 4.3 of the quoted errors. By these, REPRODUCED or, where § 3 says so, CONSUMES ITS ANCHOR is the likely word of G1a.2, 3 and 5, G1b.2, G1c.1, G3a.2, G4b.2 and 3, G5b.1 and 2, G5c.2 and G6.2. The energy splits of both star cards are printed, so K-10 has its inputs; it was not run.
+
+### 8. Blindspot pass, consumers, files
+
+| Family | Risk Here | Answer |
+| --- | --- | --- |
+| unvalidated instrument | the extraction; a formula recalled by a reader | formulas from page images; each formula derived or cited; a failing input per script |
+| artifact read as result | a lost root, or a record number read as an error of the present state | § 1; the first line of a point on the record |
+| unfalsifiable check | a word that follows from a grade, a gap in the print or the limits of a desk (OUTSIDE A DESK READING); a claim no number can miss | those words are named beforehand (§ 3) and in § 7; "fails if" is written before the check |
+| resolution mistaken for accuracy | a number that reproduces taken as a gate that is right | REPRODUCED speaks of the arithmetic from quoted inputs; the data column is separate |
+| ceiling-to-point creep | a bound (size, mass limit, even share) read as a value; a point on one card read as one on the model | bounds stay bounds, with their confidence; the claim names the card |
+| wrong diagnostic for the regime | a tree-level relation against data that include loops; a proxy star against real ones | the order and the scheme are part of the claim |
+
+Two readers can share one blind spot: agreement is no check, and only the check carries a point. **Consumers:** the author, who rules on each point; a later plan that takes a gate or a coefficient of the action, which needs the words and K-1 of that part. **Files:** `m5_80_findings.md` beside this page, `m5_80_*.py` under `research/scripts/`, `m5_80_summary.json` under `research/data/`; none exists yet. **To the author:** the joint points with their checks and the unsettled ones, opinions apart, in one post.
+
+### 9. Questions to the author; not blind, not computed
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Which text should be criticized? Version 4.0 prints nine gates, G1 to G9, in section 10.2, which its page 8 counts to the record; page 3 has a line "Gates" of its own (the gluing of the baryon current, a conserved current through a melt, π⁰ → γγ); a version 4.1 is in preparation; and G5 derives the electron's spin and g from the frame and the clock core, while the post of 2026-12-23 calls the twisting core the older picture. | G1 to G9 as printed in version 4.0, each beside the present-state numbers; page 3's line is not read as gates; G5 is read as printed with the post beside it; nothing is said on version 4.1 |
+| 2 | Which set of anchors belongs to the gates: the ten of Table 6 (p. 34), or the fourteen inputs counted on page 8? | the ten of Table 6 with the replacement its note states; the other lists are printed beside it |
+| 3 | Version 4.0 gives D4 as decided for a quark mass in the level, and its page 3 names "the author's word" among what is open. What is the state of D4 for the author? | decided, as printed; the reading sets each piece of evidence against the bare even pin and the five branches B1 to B5 |
+
+**Not blind.** Read for this plan: this page; the author's posts of 2026-12-18 to 2026-12-23; in version 4.0 pages 1, 3 to 5 and 8 to 10, page 2 in part, sections 10.1 to 10.3 and 10.12, A.42 and A.48 in part, the passages named in § 2, and passages found by searching for the gates, the anchors and D4; the gates and the D4 passages of versions 2.0 and 3.0. The rest of version 4.0 was not read, so a statement elsewhere may answer something listed in § 7. The plan was changed on the same day after an independent read of its first version. **Not computed.** Any star; the D-wave formula; the weight of the second amplitude mode; any comparison with a value from outside the paper, none of which was looked up.

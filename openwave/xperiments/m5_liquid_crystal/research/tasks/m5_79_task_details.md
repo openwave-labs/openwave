@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the second of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: a plan section of 2026-12-23 exists and stages no run: it holds derivations, checked in symbols and on toys, of what the action of record decides, and three questions to the author (the last section of this page); nothing has run.** The author named the action, the current and the object on 2026-12-19 (the section of that date). A run is planned only on the author's answer, with its own audit and the user's go. Its place in the run order is the author's to name.
+**Status: CLOSED on 2026-12-23 (UTC) as a desk reading, with no run and no statement on g, at the author's request (the last two sections of this page).** The desk section of 2026-12-23 holds derivations, checked in symbols and on toys, of what the action of record decides; the author answered its three questions the same day. The author named the action, the current and the object on 2026-12-19 (the section of that date). A run is planned only on the author's answer, with its own audit and the user's go. Its place in the run order is the author's to name.
 
 ## The ask
 
@@ -248,3 +248,42 @@ Toys are single cores at δ = 0.3 or 0.4 in cylinders of off-plan size. Except i
 **Not blind.** Read before this section was written: this page; M5.21.5 and its note; the results of [M5.21.9](m5_21_9_task_details.md); the registry; the plan, the amendments and part of the findings of M5.78; the passages of M5.77 and [M5.71.3](m5_71_3_task_details.md) on the plain gradient term and on the projected kinetic term; the strand rows of M5.32; the author's posts named above; the paper's passages on the moment, the clock and the strands; the author's documents of 2026-12-15 on the electron's spin and on the clock, where they state the reduced twisting model. The paper's displayed formulas, among them the candidate action and the square-root relation of the tensions, are broken in the extraction; the sentences quoted above are legible except the one fraction named in § 2. No formula of this section is taken from the paper.
 
 **Not computed.** A value of g; a relaxed state at δ = 0.3 or on a grid sized for a result; a limit on the charge of a steady state; the least energy at a charge of ħ/2; any motion in which the minor split varies; the time row; fields that are not axisymmetric; the author's figures 0.16 and 1.985 to 1.99994, whose functional and current were not established here.
+
+## The author's answer to the three questions (2026-12-23 UTC)
+
+The desk section went to the author in one post ([discussioncomment-20647515](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20647515)) and was answered the same day ([discussioncomment-20647943](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20647943); [thread record](m5_32_convo.md); evidence, not resolution). The author agrees with (Y1) to (Y9), asks for no run, and asks that this task be closed as a desk reading, without a statement on g and with the marks of the scorecard unchanged.
+
+| # | The Author's Answer | Checked At The Desk |
+| --- | --- | --- |
+| 1 | The motion meant is a twist about the local long axis with the minor pair wound by half a turn around the spin axis, $`\psi = \tfrac{1}{2}\phi - \omega t`$, which leaves the axisymmetric class: "that is what changes (Y3). I should have said so on December 19". With $`n = \hat r`$ a twist at the rate ω with winding m is a rigid rotation of the whole field at the rate ω/m, an exact symmetry for every δ, and its total angular momentum is $`N + L = 2 m T / \omega`$; g is taken against this total | the rigid rotation at 200 points within 6e-16, away from the axis, on which the field has line defects for δ above 0; the identity $`N + L = 2mT/\omega`$ within 1e-13, zero at m = 0; the two equal halves hold for $`n = \hat r`$ and not on the profile of (H11), where they read 5.67 and 8.13 at δ = 0.3 |
+| 2 | On the action of record nothing ends the twist, and (Y6) stands for the wound twist, which holds less: 4.2e-4, 4.0e-5 and 9.5e-6 of ħ at rim speed 1 in a ball, at δ = 0.3, 0.1 and 0.05. In the author's paper the vacuum has no minor split, a twist below the gap of the split wave ends over a length of its own, and the author has no potential to give for it | 4.15e-4, 3.95e-5 and 9.52e-6 for $`n = \hat r`$ in the ball, by a quadrature of its own; a cylinder in place of the ball changes them by 13 to 55 percent. The inertia of the wound twist grows in proportion to the radius, so (Y6) holds for it, against the static energy of the wound field. The statements on the paper's vacuum were not checked |
+| 3 | The paper's two figures do not use the curl current: they use the charge spread as the twist's own charge, with the total angular momentum and the rate imposed, so no coefficient is free; 0.163 belongs to a twist attached to the core with an rms radius of 3,740 fm, and 1.985 to 1.99994 to detached shells. "The word 'compact' was wrong", and the expectation of 2026-12-19 is withdrawn. Nothing known to the author fixes κ on the action of record; the surface current of a cut twist counts, and a cut made by the box is no physics | not recomputed: the figures belong to a functional of the author's that is not on file |
+
+The author adds that since version 4.0 of the paper the leptons are quanta of a first-order level, that the twisting core is the older picture, and that "in its simplest form, the commutator on its spectrum, it cannot be the electron: my count above and yours say the same"; a version 4.1 corrects the paper's row on the twisting core and quotes (Y6) and (Y8). The author's script attached to the post was not downloaded, and no code of the author's was run. The strands: the author agrees with § 4.
+
+## TASK REVIEW (2026-12-23 UTC; approved the same day)
+
+**Task Duration:** none logged: desk work at the planning stage, with no go
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| Read | Status |
+| --- | --- |
+| For an axisymmetric field turned about the spin axis the internal and the orbital angular momentum cancel, (Y3) | ✅ derived, checked in symbols and at 200 points; the author agrees |
+| At a fixed internal charge spreading the turning lowers the energy, on a lattice as in the continuum, (Y4) to (Y6), for charges of the order of 0.005 ħ | ✅ derived and checked; the author agrees and finds the same for the wound twist they meant, with less charge still |
+| With the current that is the curl of the twist density, the moment of any twist that ends inside the volume is the coefficient times its charge, (Y8) | ✅ derived and checked in symbols; the author agrees and withdraws the expectation of 2026-12-19 |
+| A value of g, the place where a twist ends, the strands | not read: the action of record, held on its spectrum, fixes none of them |
+
+**Issues / blockers.** The section was first written as the plan of a run of 48 states; a second reader showed that each word of that run was fixed beforehand by an identity (unfalsifiable check), and the run was withdrawn before anything ran.
+
+**Deviations from plan.** None of a run. The section changed its kind once, as its last part states.
+
+**Action needed.** None on this task. The next task in the author's order is [M5.80](m5_80_task_details.md).
+
+**Scope**: derivations on the commutator of record, static and kinetic, held on its spectrum, for an axisymmetric core of degree one; no relaxed state, no value of g, no statement on the author's own clock, on a vacuum with no minor split or on the candidate action of the paper.
+
+**Findings.** On OpenWave's action of record held on its spectrum, a twisting core has no radius at which its twist ends and no g of its own: at a fixed charge spreading the turning lowers the energy, and with the current the author named the moment is one coefficient times the charge for every profile. The author agreed, withdrew the expectation set on this task and asked for no run.
+
+**Research docs created / updated.** This page; the [thread record](m5_32_convo.md); the [roadmap](../m5_roadmap.md).
+
