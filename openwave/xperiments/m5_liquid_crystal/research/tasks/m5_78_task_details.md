@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the first of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: the first part, the Coulomb exponent, is STAGED since 2026-12-21: its plan was read twice and revised twice and was posted on the thread on 2026-12-22 (UTC); the author answered its three questions the same day (the section after the plan), and Amendment 1, the last section of this page, written after those answers and before any run, changes the plan where they bear on it; nothing of it runs before the user's go; the second part, the reading of the three minima, has no plan.** The page holds the two parts since 2026-12-20. Nothing runs before the plan's audit, its post on the thread, the author's answer and the user's go.
+**Status: the first part, the Coulomb exponent, CLOSED on 2026-12-23 (UTC) with the word NOT DECIDED, NOT CONVERGING ([findings](m5_78_findings.md); the review is the last section of this page). It ran on the plan staged on 2026-12-21: its plan was read twice and revised twice and was posted on the thread on 2026-12-22 (UTC); the author answered its three questions the same day (the section after the plan), and Amendment 1, the last section of this page, written after those answers and before any run, changed the plan where they bear on it; Amendment 2, written after the code was read and before any control ran, corrected one control; the second part, the reading of the three minima, has no plan.** The page holds the two parts since 2026-12-20. Nothing runs before the plan's audit, its post on the thread, the author's answer and the user's go.
 
 ## The ask
 
@@ -465,3 +465,78 @@ The consumer row on a remaining stiffness goes, and with it § 1's reading of th
 **What rung 4's start costs.** The unrelaxed (H11) ladder already reads EXPONENT 1 and CONSTANT MET, with 1.0001 on rung 4 (A7), so on that rung the word does not show that the descent moved. The guards that stand: the gate is relative to the start's gradient, and that gradient is nearly the same for the two starts (117.5 from (H11) against 110.5 from arccos u on a rung-2 single, a ratio of 1.06 on every rung), so the gate catches a descent that stops early to within 6 percent of the same bar, and cannot tell one stationary state from another; rungs 1 to 3 start from arccos u, which catches a ladder that arrives elsewhere there and says nothing of rung 4 alone; the second start compares the two kinds of start on every pair of rung 2, and on no finer rung; O26 shows how far each rung-4 state moved, and has no bar. Everything not named here stands: arm A and C-34, the lattice, the stencil, the gate, the core read, the rungs and distances, the other clauses and bars of the rule, § 11's pool order, the run rules, C-41. The definition of done takes in C-43, C-44, O25 and O26.
 
 **What was read before this amendment.** The author's post; the plan's own probes; Q39 to Q55 (symbols, unrelaxed fields and single cores on planned grids, pairs on off-plan toys only, planted ladders). No control or run of this task had run, no two-core state was relaxed on a planned grid, and no exponent or constant was read from a relaxed pair; the interaction energies of relaxed toy pairs were formed for their box residual and for C-39's margin.
+
+## Amendment 2 (2026-12-23 UTC), written after the code was read and before any control or run: C-37's failing input, when a control is met, the extrapolation at a converged distance
+
+**What prompted it.** The run's code was read by a second and a third reader before anything of the task ran. Three clauses, of § 9 and § 5, could not be carried out as written or left a choice open. The plan and Amendment 1 are not edited: each change names the clause, what it read and what it reads. No control had run at its own input and no two-core state had been relaxed on a planned grid. The readings below are of single cores that are not any control's input (Q56, local and not tracked).
+
+### B1. C-37's failing input
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| § 9, C-37, the input that fails it | a gate on the energy change over 10 evaluations alone accepts the stopped one (derived) | on the full descent, the first evaluation at which the energy's change over the last 10 evaluations is below 1e-9 of the energy: a gate on that change alone accepts the state there, and the gate of C-37 refuses it, its gradient being above 1e-6 of the start's. The evaluation, the gradient's ratio there and the energy there less the gated energy are printed |
+| § 9, C-37, the known answer | the single stopped at 50 evaluations is refused; the full descent passes | the same, and the control asks what makes the two true: the stopped state's gradient is above 1e-6 of the start's, and the gradient of the field that is read, computed again from that field, is at most 1e-6 of the start's |
+
+The plan's row was derived and the derivation was wrong: at 50 evaluations the energy still changes by 5.6e-4 to 7.6e-4 of itself over 10 evaluations, so the weak gate refuses the stopped state as the gate does, and the row showed nothing. What the row was written for is a descent on a plateau of the energy taken for its end. As first coded, the control was also met with the gradient's bar at 1e-4, 1e-2 or left out: the second row closes that. Read before this amendment, on three single cores from arccos u, with evaluations counted from 1:
+
+| Single Core | The Weak Gate Accepts At | Gradient Over The Start's There | Energy There Less The Gated, Relative | The Gate Opens At |
+| --- | --- | --- | --- | --- |
+| rung 2, d0, R0 | 1571 | 3.3e-4 | 3.2e-8 | 2541 |
+| rung 3, d0, R0 | 3177 | 3.4e-4 | 1.1e-7 | 6345 |
+| an off-plan toy (h = 0.22, R = 25, δ = 0.4) | 510 | 4.1e-5 | 2.1e-9 | 740 |
+
+C-37's own input, on rung 1, was not read. If the weak gate accepts nowhere before the gate opens there, the failing input does not fail and C-37 is not met. The third column also says what the gate's gradient clause is worth to the words: the energy at the weak gate's point lies within 1.1e-7 of the gated one, where the words need about 2e-5 (§ 11), so that clause guards what counts as a relaxed state and not a digit the words read. C-37 does not test the gate's other clause, the energy over 200 further evaluations: it is met with that clause left out, and the clause is tested only on a planted trace in the code's own self-test.
+
+### B2. When a control is met
+
+§ 9 gives each control a known answer with its bar and an input that fails it, and does not say whether the failing input enters "met". It reads: a control is met in a try when its known answer holds within its bar and the same control is not met on its failing input, both run in that try; a failing input marked "derived" is run all the same. Where the row says how the failing input fails (a word, a size), that is printed beside what was read; a failure of another kind is reported and does not unmeet the control. The three tries of § 9 are counted for every control, those formed in the pool included (C-34, C-39 and the unwound state of C-42), except C-41, which has one: a second listing could pass after a file was restored. Between tries only the control's own function may change (§ 9). The scripts are then frozen again, and the results already finished stand when the two frozen copies are identical outside that one function, a comparison the driver makes and records; such a fix is counted by the tries and is not the one fix of § 11's code-fault rule.
+
+### B3. The extrapolation at a converged distance
+
+(H9) as written divides by one less $`\kappa_d`$ also where the last two changes at a distance are too small for their quotient to be read, and it has no value at $`\kappa_d = 1`$. The rule that read C-38's sets at plan time (Q37, Q53) took $`E_{\infty} = E_4`$ at every distance whose last two changes are both below 2e-4 of $`E_4`$: the exception § 5 writes into the NOT CONVERGING clause and A4 writes for the constant. It reads: that exception holds for $`E_{\infty}`$ at every distance, in $`p_{\infty}`$ as in $`K_{\infty}`$. This is not the stricter of the two readings: on 20,000 planted ladders with noise the two differ on 38, which read EXPONENT 1 with the exception and NOT DECIDED, BETWEEN BARS without it. Therefore $`p_{\infty}`$ and the word are also formed by (H9) with no exception and printed beside the rule's, and where the two words differ, or (H9) as written has no value, the findings give both and say so first.
+
+### B4. What stands, and what the code settles with no clause changed
+
+No bar, grid, start, draw, cap, coefficient or word changes, and no known answer other than C-37's second row. The frozen code settles, inside the plan's words: the gate's energy clause is read on the lowest energy of its window, so a trial step of the routine that raises the energy does not count against a state; C-32's comparison runs on the map the starts use; C-41 guards arm A's word as it guards arm B's; O22's fall is recorded for arm A; the difference of arm B's two singles is printed (A5); the sentence of § 5 that a drift below 1e-3 per halving is not separated is printed with a word of EXPONENT 1; the second start's spreads are printed whatever the ladder's word; a result or a saved descent written under one frozen identity of the scripts is refused under another, apart from B2's fix of a control and § 11's one fix. One fact of the plan as it stands, stated because it bears on the second start: its gate is relative to its own start's gradient, which the draw raises (137.6 on a rung-2 single, against 110.5 for the main start there, arccos u), so in absolute terms that gate is 25 percent looser than the main start's.
+
+**What was read before this amendment.** The two reads of the code, with their own toys and planted ladders; the three descents of B1; a read of this amendment's text, which found the 25 percent, C-41's single try and the fix of a control between tries. Nothing else of the task had run.
+
+## TASK REVIEW (2026-12-23 UTC; approved the same day), the first part
+
+**Task Duration:** 02:46 (from the go to the review; one go, one freeze of the scripts)
+**Usage Cap Triggered:** NO
+
+**Results.** The run went through from one frozen set of scripts: 153 states (108 gated descents of arm B, 44 solves of arm A, the unwound state of C-42), no code fault, nothing cut, the 15 controls met at their first try with each failing input failing, the files of record unchanged ([findings](m5_78_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| Arm B, the static commutator of record held on its spectrum at δ = 0.3: NOT DECIDED, NOT CONVERGING | ✅ measured: both parts of the clause held. The ratio of (H8) read 1.0236, at least 1; at 1d0 κ_d read 0.8800, above 0.75, with its last two changes 1.08e-2 and 9.54e-3 of the finest energy. No statement on the exponent is made |
+| Arm B's constant (O25) | ✅ by the rule: not given, since the word is not EXPONENT 1 |
+| Arm B's readouts on rungs 1 to 4: the exponent 1.0152, 1.0144, 1.0109, 1.0056; the constant over −64π c(δ) 1.0186, 1.0090, 1.0030, 1.0009; the box residuals at most 2.09e-4 against 5e-4 | ✅ measured, with no word. The extrapolations of (H9) read 0.9542 and 0.9997 of the constant, and their licensing clauses were not met |
+| The second start, every pair of rung 2 in both boxes | ✅ measured: the same interaction energy within 1.3e-8, against a bar of 1e-3 |
+| Arm A (C-34), the curvature energy with its known answer: EXPONENT 1, the constant 1.000096 of −8π | ✅ measured: a control, which bears no evidence on arm B |
+| Against the author's dated expectation (EXPONENT 1 with the constant 0.589 of −64π): no statement | ✅ by the plan's tables, since the word is NOT DECIDED; the readouts are printed beside it as numbers |
+
+![The interaction energy times the distance, against the distance, for both arms, per rung and box, with the constants of the continuum](../plots/m5_78_exponent.png)
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The rule of § 5 licenses a word only for a ladder that approaches geometrically. Arm B's changes shrank faster from rung to rung (the ratios of the changes of K read 0.61 and 0.36), which the rule reads as NOT CONVERGING; the plan had stated that a ladder converging but not geometrically can read NOT DECIDED | wrong diagnostic for the regime |
+| Rung 4 started from the closed form (Amendment 1), whose unrelaxed reading was already 1.0001 of the constant; no start independent of it was run on that rung | artifact read as result (guarded: stated in A10 and on the page; rungs 1 to 3 started from arccos u, and the second start compared the two kinds of start on rung 2) |
+| The largest box residual, 2.09e-4, lies above the bar first taken, 2e-4, which Amendment 1 raised to 5e-4 after a plan-time reading; at the first bar the word would have been NOT DECIDED, BOX RESIDUAL ABOVE BAR | artifact read as result (guarded: both are words of NOT DECIDED, and the page states it) |
+| The failing input of C-37 was derived in the plan and did not fail as derived | unfalsifiable check (closed by Amendment 2 before the freeze) |
+| The plan sized the run from plan-time probes at about ten times the node-evaluations per unit of work that the run's code needed | none: a planning estimate, on the safe side |
+
+**Checks of the record.** The code was read by two readers before anything ran and read again after its fixes: no blocker; the points found (records of different script versions mixing on a restart, counted tries for the pool's controls, the bars of the controls held outside the functions that a repair may change) were fixed before the freeze. After the run a numbers check recomputed 6,068 fields of the summary, every table row, every word and every hash and found one rounded bound; a reader of the record recomputed both words from the state records, evaluated 19 stored fields with code of their own (energies equal to 5e-16) and read all 108 gates, found no word or statement that did not follow, and listed three points of disclosure and eight of wording, which the page took.
+
+**Deviations from plan.** (1) Amendment 1, written after the author's answers and approved before the go. (2) Amendment 2, written after the code was read and approved before the freeze: C-37's failing input and known answer, what "met" asks of a control, the extrapolation at a converged distance; it changes no bar, start, cap or word. (3) Nineteen readings of sentences the plan left open, each listed on the findings page with its clause (§ 9); none bears on a word.
+
+**Action needed.** The results go to the author in one post, with both amendments. The second part of this task, the three minima, has no plan.
+
+**Scope**: 108 relaxed states of OpenWave's static commutator held on its spectrum at δ = 0.3, axisymmetric, the cores on the axis, on four rungs, three distances and two boxes; a reading of how the lattice instrument approaches its continuum answer, with no statement on the continuum exponent, on the closed form, on cores of finite size, on like charges or on a dynamics.
+
+**Findings.** On OpenWave's static functional of record, two opposite cores relaxed on four grids gave NOT DECIDED, NOT CONVERGING under the plan's rule: the exponent read 1.0152, 1.0144, 1.0109 and 1.0056 from the coarsest grid to the finest and the constant came within 9e-4 of the closed form on the finest, but the approach was not geometric, so the rule licenses no word. The control arm on the curvature energy read EXPONENT 1 with its constant within 1e-4, and all 15 controls were met at their first try.
+
+**Research docs created / updated.** [`m5_78_findings.md`](m5_78_findings.md); [`m5_78_summary.json`](../data/m5_78_summary.json); the scripts [`m5_78_energy.py`](../scripts/m5_78_energy.py), [`m5_78_run.py`](../scripts/m5_78_run.py), [`m5_78_report.py`](../scripts/m5_78_report.py); the figures [`m5_78_exponent.png`](../plots/m5_78_exponent.png), [`m5_78_fields.png`](../plots/m5_78_fields.png); the [roadmap](../m5_roadmap.md); the [registry of recipes](../m5_theory_canonical.md) §§ 5.4 and 6.
