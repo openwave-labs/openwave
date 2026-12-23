@@ -9,7 +9,7 @@
 > electron yet. It was admitted with every criterion not yet tested in-platform
 > (discussion #815, 2026-12-21).
 
-[![M13_hero](research/images/m13_hero.jpg)](https://vantasner.io/journal/shared-eft-window/)
+[![Conceptual illustration by the author, AI-generated, not a simulation output: a dividing wall, a hedgehog soliton with a toroidal ring, and two coupled metric grids](research/images/m13_hero.jpg)](https://vantasner.io/journal/shared-eft-window/)
 
 ## Identity
 

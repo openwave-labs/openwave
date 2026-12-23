@@ -18,7 +18,7 @@
 | The application | The opening post of discussion #815 as last edited on 2026-12-21 at 08:12 UTC |
 | The sector split, the tiers, the FAQ | The author's answers of 2026-12-22 to the admission questions ([discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585)), as last edited that day at 09:03 UTC |
 | Canonical clarifications (§ 11) | The author's follow-up of 2026-12-23 ([discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694)) settling the Klein-Gordon row, the placement of `P255`/`P257`/`P262`, and the `P259` vs. `P258` wall fermion specification |
-| Hashes of the three posts | SHA-256 of each post's `body` field exactly as the GitHub GraphQL API returned it (UTF-8, nothing canonicalized): `7774f9f69f79bdcd6e222e37669c0008e4d186d57fbc0ee671b6b04bf0cc995f` (the opening post, 19,537 bytes), `49b6abc87e9da572dce50053d8579234dbaa6380bd9a817a825c2355c212c529` (20619585, 8,222 bytes), and `57fd85e8bf1e5d959aeb3d8d8322bb01ea3b39a7b7917d2d419985b93037000f` (20652694, 2,900 bytes). A copy of the opening thread is in [`archive/d815/`](archive/d815/_INDEX.md); its file of the opening post adds one final line feed, so that file's header hash is `035d7570b8148635e1cc13e200bb182bbf32c6abb2f3436e4067c1b3cad194b1` |
+| Hashes of the three posts | SHA-256 of each post's `body` field exactly as the GitHub GraphQL API returned it (UTF-8, nothing canonicalized): `7774f9f69f79bdcd6e222e37669c0008e4d186d57fbc0ee671b6b04bf0cc995f` (the opening post, 19,537 bytes), `49b6abc87e9da572dce50053d8579234dbaa6380bd9a817a825c2355c212c529` (20619585, 8,222 bytes), and `57fd85e8bf1e5d959aeb3d8d8322bb01ea3b39a7b7917d2d419985b93037000f` (20652694, 2,900 bytes). A copy of the thread is in [`archive/d815/`](archive/d815/_INDEX.md); its file of the opening post adds one final line feed, so that file's header hash is `035d7570b8148635e1cc13e200bb182bbf32c6abb2f3436e4067c1b3cad194b1` |
 | Refereed status | The paper is published in the author's own journal and on Zenodo. The application names no refereed venue |
 
 **One candidate at a time.** The column scores `v0.1.0`. A changed action or an
@@ -52,7 +52,7 @@ Maxwell term (the profile in the paper, the formula in `P259`, attempt `0001`):
 \phi(y) = v \tanh(y/w), \qquad Z(\phi) = \left( 1 - \phi^2 / v^2 \right)^2 = \mathrm{sech}^4(y/w), \qquad \mathcal{L}_{\mathrm{gauge}} = - \frac{Z(\phi)}{4 e_5^2} F_{MN} F^{MN} .
 ```
 
-Bulk fermions coupled to the kink leave one chiral zero mode per species. **Wall fermion specification (settled 2026-12-23):** `P259` (Yukawa coupling to the dynamical $\phi^4$ kink $\phi(y) = v\tanh(y/w)$, paired with dielectric gauge localization $Z(\phi) = \mathrm{sech}^4(y/w)$ and Stora-Zumino anomaly inflow) is the canonical Stage-2 wall specification used downstream in `P261` and `P267`; `P258` (kink condensate plus bulk Wilson band-curvature term $M_k = m + b_W \lvert \mathbf{k} \rvert^2$) is the Stage 1 $\to$ 2 UV diagnostic testing how nonzero $b_W$ splits $c_B$ from $c_F = v_F$ (reducing to the continuum Dirac wall limit at $b_W = 0$). The gauge
+Bulk fermions coupled to the kink leave one chiral zero mode per species. **Wall fermion specification (settled 2026-12-23):** `P259` (Yukawa coupling to the dynamical $\phi^4$ kink $\phi(y) = v\tanh(y/w)$, paired with dielectric gauge localization $Z(\phi) = \mathrm{sech}^4(y/w)$ and Stora-Zumino anomaly inflow) is the canonical Stage-2 wall specification used downstream in `P261` and `P267`; `P258` (kink condensate plus bulk Wilson band-curvature term $M_k = m + b_W \lvert \mathbf{k} \rvert^2$) is the Stage 1 $\to$ 2 UV diagnostic testing how nonzero $b_W$ splits $c_B$ from $c_F = v_F$ (reducing to the continuum Dirac wall limit at $b_W = 0$). The paper samples that split numerically in a homogeneous bulk background of constant mass $m$, not on the kink, and calls it a numerical sample rather than a universal theorem. The gauge
 field has a massless four-dimensional mode, with the first massive mode at
 $m_1^2 = 3/w^2$. An anomaly-free set of chiral charges satisfies
 
@@ -123,7 +123,8 @@ strictly internal, with no map to four-dimensional spacetime, and states that no
 ## 4. What is the column's own, what is supplied, and the tier of each sector
 
 The author's answer to the admission reply's first question, shortened. The full
-wording is in the [archived post](archive/d815/_INDEX.md).
+wording is in the [archived post](archive/d815/_INDEX.md). The author's follow-up of
+2026-12-23 placed `P262` in the gravity row.
 
 | Sector | Tier the author claims | What the assembly computes | Supplied, chosen or assumed |
 | --- | --- | --- | --- |
@@ -164,7 +165,7 @@ From the application.
 
 The application initially named nine rows as "Primary existing runnable coverage"
 and left the rest not addressed; on 2026-12-23 the author dropped the Klein-Gordon
-row from `v0.1.0` primary coverage, leaving eight author-side rows. Every row opens
+row from `v0.1.0` primary coverage, leaving eight named rows. Every row opens
 at 🚧. The middle and last columns are the maintainers' reading of which sector each
 row would rest on and of what is declared or supplied there, except where a cell says
 otherwise.

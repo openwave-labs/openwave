@@ -28,7 +28,7 @@
 
 > Standing reading rules. Dated events live in [§ CHANGE-LOG](#change-log).
 
-**Spec of record.** [`m13_theory_canonical.md`](m13_theory_canonical.md), drafted from the paper of record, the author's repository at `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the author's two posts whose hashes it records. The column scores one pinned candidate at a time: a changed action or an added sector is a new candidate with its ancestry kept.
+**Spec of record.** [`m13_theory_canonical.md`](m13_theory_canonical.md), drafted from the paper of record, the author's repository at `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the author's posts whose hashes it records. The column scores one pinned candidate at a time: a changed action or an added sector is a new candidate with its ancestry kept.
 
 **Task IDs.** `M13.<n>`, allocated by whoever creates the row, in the same pull request ([`ROADMAP_STANDARDS.md`](../../../../dev_docs/ROADMAP_STANDARDS.md) § 6). Every script, data file and finding carries the id of a registered row.
 
