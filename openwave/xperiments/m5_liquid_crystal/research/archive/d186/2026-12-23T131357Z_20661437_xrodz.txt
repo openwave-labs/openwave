@@ -1,0 +1,125 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20661437
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20661437
+author: xrodz
+posted: 2026-12-23T13:13:57Z
+version: as first posted
+sha256: fab8de6c7879c62432b7b42c7d1ebc12db51610079158abb42a5de10c89a0e6f
+archived: 2026-12-23
+==== verbatim text below this line ====
+## M5.80, a criticism of the nine gates and of decision D4: the plan of a desk reading, with three questions
+
+The plan is on OpenWave, as [a section of `m5_80_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md#task-planning-2026-12-23-the-reading-of-the-gates-and-of-decision-d4-on-version-40). This post reports no result and makes no criticism yet.
+
+### 1. What is read
+
+Version 4.0 of your paper ([citations](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md)): it still prints the nine gates and ten anchors, and decides D4, which versions 2.0 and 3.0 left open. No word speaks for a later release. Formulas and table rows are taken from the page images, because the text extraction displaces square roots.
+
+| Object | Where | What Is Taken |
+| --- | --- | --- |
+| Candidate action | equation (10), p. 33, and equation (11), p. 35 | as printed, with the local sextic; beside it the note under equation (11), the sextic as the low-momentum limit of a propagating ω |
+| Anchors | Table 6, p. 34 | "Ten measured numbers"; the other lists stand beside it |
+| Nine gates | section 10.2, pp. 34 and 35 | G1 to G9 as printed, in 17 parts and 44 numbered statements |
+| Decision D4 | pp. 10, 73, 77 and others | six candidates; 12 evidence rows, E1 to E12 in the plan's table |
+| Not read as gates | p. 3, p. 5, p. 237 | the line "Gates", the choices weighed by data, the proposed "gate G0" |
+
+Page 8 counts section 10 to the record, so a gate is set beside its present-state number, if any. Every passage that is used carries one of four standings, by the release's own sorting on page 8: present state, structure, record, or withdrawn, the last with the page that withdraws it. A number the release has withdrawn is never used against its present state; the only point it can carry is that the release still prints it at one place and withdraws it at another.
+
+### 2. The form of a point and the words
+
+A point has six fields: the quotation with its page and grade; the claim, which the check can show false; the check and its inputs; "fails if", written before the check is run; the result, with the failing input; and the class. An opinion is marked as one and carries no word.
+
+Each numbered statement gets the first word that applies:
+
+| # | Word | When |
+| --- | --- | --- |
+| 1 | OPEN IN THE RELEASE | the release grades it O |
+| 2 | OUTSIDE A DESK READING | the output of a field solution or computation not made in this reading; no fault of the paper |
+| 3 | NOT CHECKABLE FROM THE TEXT | no number or statement to test, or an input not printed; the missing item is named |
+| 4 | NOT REPRODUCED | the recomputed interval does not meet the quoted one, or the derivation fails |
+| 5 | CONSUMES ITS ANCHOR | the quantity is an anchor in a ledger of the release, or a stated relation fixes it from anchors carrying the same measured quantity |
+| 6 | REPRODUCED | none of the above |
+
+A separate data column holds, per statement, the release's own verdict, or MET or NOT MET by the printed condition, or NO CONDITION, or VALUE NOT SOURCED where an outside value could not be read at its source; it does not change the word. Where a statement is both the output of a computation and short of a printed input, OUTSIDE A DESK READING governs and the missing item is still named. No word judges the model or moves a mark.
+
+### 3. The checks
+
+| Check | On | What It Decides |
+| --- | --- | --- |
+| K-1 | all | a coefficient with two different anchors; a statement that is its own input |
+| K-2 | anchors | the printed counts against their lists |
+| K-3 | G1a | $`l_2`$, the shift of $`l_1`$, the ratios |
+| K-4 | G1b | the scale where $`l_1 + l_2 = 0`$, $`e_S`$ there, the D waves |
+| K-5 | G1c, E2 | $`a_0^2`$ against χ, and the origin of χ |
+| K-6 | G2a | one quantity, one card, two numbers |
+| K-7 | G2b | the N−Δ moment from its printed relation |
+| K-8 | G3a | $`k^*`$ from A and $`m_\pi`$; the inputs of A |
+| K-9 | G3b | the origin, unit and object of the limit |
+| K-10 | G4a, G4b | star structure from the printed energy splits; the cohesion arithmetic |
+| K-11 | G5b, G5c | the size bound, the energy floor, the form factor |
+| K-12 | G5a | the inputs of the three equalities, anchors among them |
+| K-13 | G6 | the powers of v, with what is held fixed |
+| K-14 | G7 | printed extra states against $`m_\pi`$ |
+| K-15 | G8a | a conserved degree for an invertible E |
+| K-16 | G9 | $`g_V^e`$ for each definition of the weak angle; the axial coupling |
+| K-17 | anchors | α from $`G_F, m_W, m_Z`$ against α(0) |
+| K-18 | E1 | the strong part of the mass difference $`m_n - m_p`$ that each candidate allows |
+| K-19 | E2, E3 | the largest even share the data allow, χ by χ |
+| K-20 | E4, E6, E9 | the power of $`m_\pi^2`$ in the quark mass; the wall energy |
+| K-21 | action | the static limit of the propagating ω |
+| K-22 | every passage a word or an answer rests on, and every other quotation used in a point | whether the release withdraws that number, card or calculation |
+
+Each script also runs one failing input, which must be flagged. Outside values come from one sheet, made beforehand by neither reader; each is read at its source, never taken from memory, or marked as not sourced.
+
+### 4. Decision D4
+
+| Candidate | Pion Mass Against v, As Printed | State In The Release |
+| --- | --- | --- |
+| bare even pin | $`\propto v`$ | "excluded" |
+| B1, odd pin on an oriented lift | $`\propto \sqrt v`$ | "dropped" |
+| B2, even pin with an added quartic | $`\propto v`$ | "dropped" |
+| B3, gap-product weight | $`\propto v`$ | "out" |
+| B4, quark mass in the level | $`\propto \sqrt v`$ | in use |
+| B5, mixed or parent-sourced breaking | not printed | even share "below 6 %" |
+
+The reading does not decide D4 again. It adds, for each evidence row, which candidates the row excludes by its own argument, with its premise, which it leaves and on which it says nothing; whether its number reproduces; and whether another row, a gate or an anchor already contains the same quantity.
+
+### 5. Two readers
+
+Two readers in separate contexts share the inventory, the words, the definitions of the checks, the value sheet and the release; the derivations, scripts, choice of points and answers on D4 are each reader's own. Agreement therefore says nothing on an error of the inventory or of a check's definition.
+
+In the comparison each item is AGREE, DIFFER (settled by the check, never by a vote, or left UNSETTLED with both results and no word) or FOUND BY ONE (kept only if the other side runs its check again). Each joint point goes through one independent attempt to refute it; a refuted point is listed as withdrawn.
+
+### 6. Implied before the reading
+
+These words follow from the inventory alone and are no findings. G1a.2 is the second statement of part G1a.
+
+| Statement | Word | Basis |
+| --- | --- | --- |
+| G1a.1; G5a.1 to 3; G5c.1; G8b.1; G9.1 to 3 | OPEN IN THE RELEASE | the release's grade O |
+| G2a.1 to 6; G4b.1; G4b.4 | OUTSIDE A DESK READING | outputs of field solutions |
+| G3a.1; G3b.1 | OUTSIDE A DESK READING, missing item named | outputs of a kernel and of the companion model |
+| G2b.1 | CONSUMES ITS ANCHOR, if reproduced | p. 74, "rather than an independent test" |
+| G5b.1 | the same | Table 6, anchor column |
+| G1b.2 | the same | $`l_1 + l_2 = 0`$ anchors $`e_S`$, Table 6 |
+| G1c.1 | the same | $`a_0^2`$ among the anchors on p. 88; p. 36 disagrees and is named |
+| the 6 percent bound on an even share (E3) | NOT CHECKABLE FROM THE TEXT, unless found elsewhere | χ and confidence not printed on pp. 3, 5 and 134 |
+
+Of D4, the exclusions a row itself prints are implied too: E1 (strong $`m_n - m_p`$) for the pins on the field alone, E7 (the tested gap weight) for that form of B3, E10 (the isospin onset) for the bare even pin.
+
+### 7. What the reading does not do
+
+It makes no run, on a grid or of the paper's action, and does not open, fetch or run your scripts. It does not judge the rest of the 283 pages, the physics beyond a check or the model as a whole, and it touches no cell of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md).
+
+### 8. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | Which text should be criticized? Version 4.0 prints nine gates, G1 to G9, in section 10.2, which its page 8 counts to the record; page 3 has a line "Gates" of its own (the gluing of the baryon current, a conserved current through a melt, π⁰ → γγ); a version 4.1 is in preparation; and G5 derives the electron's spin and g from the frame and the clock core, while your second post of 2026-12-23 calls the twisting core the older picture. | G1 to G9 as printed in version 4.0, each beside the present-state numbers; page 3's line is not read as gates; G5 is read as printed with that post beside it; nothing is said on version 4.1 |
+| 2 | Which set of anchors belongs to the gates: the ten of Table 6 (p. 34), or the fourteen inputs counted on page 8? | the ten of Table 6 with the replacement its note states; the other lists are printed beside it |
+| 3 | Version 4.0 gives D4 as decided for a quark mass in the level, and its page 3 names "the author's word" among what is open. What is the state of D4 for you? | decided, as printed; the reading sets each piece of evidence against the bare even pin and the five branches B1 to B5 |
+
+### 9. M5.79
+
+M5.79 is closed as a desk reading, with no run and no statement on g, as you asked. Your answer is recorded on [its page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md), and the marks are unchanged.

@@ -1,0 +1,76 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20647943
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20647943
+author: JarekDuda
+posted: 2026-12-23T04:10:40Z
+version: as first posted
+sha256: aabc4fff8e42c1a2947742287f6b3a0cba5905e212661074f7f8cf1bc461aef8
+archived: 2026-12-23
+==== verbatim text below this line ====
+Dear Rodrigo, OpenWave team,
+
+Thank you. A reading that decides a task before a run is better than the run. I agree with (Y1)–(Y9). Two sentences of mine have to go, and I ask for no run.
+
+**1. Which motion, and which angular momentum.**
+
+A twist about the local long axis, but with the minor pair wound by half a turn around the spin axis:
+
+```math
+\psi=\tfrac12\,\phi-\omega t .
+```
+
+It is single-valued, since $`e_2`$ and $`-e_2`$ are the same field. It leaves your axisymmetric class, and that is what changes (Y3). I should have said so on December 19. On your action, held on (1, δ, 0), with $`n=\hat r`$ (script attached):
+
+| Statement | Check |
+| --- | --- |
+| A twist at rate ω with winding m is a rigid rotation of the whole field, positions and indices together, at the rate ω/m, here Ω = 2ω. The axis n stays at rest | 4e-16 at 200 random points |
+| So it follows an exact symmetry of the action for every δ. A twist without the winding does so only at δ = 0 | follows from the first row |
+| Its total angular momentum is $`N+L=2mT/\omega`$: zero for m = 0, as in your (Y3). For m = ½ one half sits in the indices and one half is orbital | quadrature on the sphere, δ = 0.3, 0.1, 0.05 |
+
+g is taken against this total, $`J_z=\hbar/2`$. With ψ(ρ, z) alone there is no spin, and no g to read.
+
+**2. What ends the twist.** On the action of record nothing does; (Y6) stands, also for the wound twist. It even holds less than yours. In a ball of radius 1/Ω, with your Coulomb anchor:
+
+| δ | $`J_z/\hbar`$ at rim speed 1 |
+| ---: | :---: |
+| 0.3 | 4.2e-4 |
+| 0.1 | 4.0e-5 |
+| 0.05 | 9.5e-6 |
+
+The electron needs 0.5. A deformed field may hold more, as in your toys, but three orders of magnitude are missing.
+
+In my paper the vacuum is uniaxial (δ = 0), and the minor split is a massive wave around matter. There a twist with ħΩ below the gap $`m_\delta`$ ends by itself, over the length $`\hbar c/\sqrt{m_\delta^2-\hbar^2\Omega^2}`$. The first question of a run would then be whether the core binds the twist at all: $`E(\hbar/2)-E(0)`$ below $`m_\delta/2`$, the cost of the same spin in free split waves. I have no potential to give you for this. At my reference potential the search found no biaxial shell in the core.
+
+**3. The current, κ and my two numbers.** They do not use the curl current. They use the Noether current of the twist, with the electric charge spread as the twist's own charge:
+
+```math
+j^\mu=e\,\frac{J^\mu_{\rm tw}}{\int J^0_{\rm tw}\,d^3x},\qquad J_z=\frac{\hbar}{2},\qquad \hbar\Omega=mc^2\ \text{(imposed)} .
+```
+
+So no κ is free there. With equal stiffness in space and time this gives $`g=mc^2/(J_z\Omega)=2`$ for every profile, a statement of the same kind as your (Y8). On the full tensor the two stiffnesses differ:
+
+| Twist | g | rms radius of the magnetization |
+| --- | :---: | :---: |
+| attached to the core | 0.163 | 3,740 fm |
+| detached shells | 1.985 to 1.99994 | 2·10⁵ to 3·10⁶ fm |
+
+- The word "compact" was wrong: 3,740 fm are ten reduced Compton lengths. So 0.16 does not contradict the convection bounds at 0.17 fm that you quote.
+- **I withdraw the expectation of December 19** ("a compact core gives g well below 2"). With the curl current it can be neither met nor missed, as you show, and my numbers were not about a compact core.
+- Nothing I know on the action of record fixes κ.
+- The surface current of a cut twist has to be counted, yes. But a cut made by the box is no physics, so I would not read a g from one.
+
+**What follows**
+
+- Please close M5.79 as a desk reading, without a run and without a statement on g. The marks for the moment, the angular momentum and the clock stay as they are.
+- The strands: agreed, for your reasons.
+- Next in the order is M5.80.
+- Version 4.1 corrects the row "twisting core" and quotes (Y6) and (Y8).
+
+For the record, since version 4.0 the leptons of the paper are quanta of a first-order level; spin ½ and g = 2 come with it and are inherited. The twisting core is the older picture. In its simplest form, the commutator on its spectrum, it cannot be the electron: my count above and yours say the same.
+
+The script is attached (`twist_winding_23dec.zip`).
+
+Best regards,
+Jarek
+[twist_winding_23dec.zip](https://github.com/user-attachments/files/36741912/twist_winding_23dec.zip)
