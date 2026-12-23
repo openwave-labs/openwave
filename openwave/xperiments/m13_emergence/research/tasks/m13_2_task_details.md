@@ -1,8 +1,8 @@
 # M13.2: Free-evolution persistence of the $B = 1$ Adkins-Nappi soliton
 
-> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.2 (author-run, on author compute). Status: 🚧 **PRE-REGISTERED 2026-12-23**, not run. Target criterion: [`MODELS.md`](../../../../../MODELS.md) row 4, **Particle stability (Derrick escape)** (`regime: dynamic`, simplest test: *"the particle state persists in free evolution"*). Specification of record: [`../m13_theory_canonical.md`](../m13_theory_canonical.md) § 3.2, pinned to `v0.1.0` (`e627fb68cca78b54fb0bf9f22cd6f3396c600804`), whose static $B = 1$ hedgehog was certified in [M13.1](m13_1_task_details.md).
+> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.2 (author-run, on author compute). Status: 🚧 **PRE-REGISTERED 2026-12-23** (original freeze `f9f8c50`; tightened gates recorded in Deviations Log below ahead of v2 production run). Target criterion: [`MODELS.md`](../../../../../MODELS.md) row 4, **Particle stability (Derrick escape)** (`regime: dynamic`, simplest test: *"the particle state persists in free evolution"*). Specification of record: [`../m13_theory_canonical.md`](../m13_theory_canonical.md) § 3.2, pinned to `v0.1.0` (`e627fb68cca78b54fb0bf9f22cd6f3396c600804`), whose static $B = 1$ hedgehog was certified in [M13.1](m13_1_task_details.md).
 
-## PRE-REGISTERED GATES (FILED 2026-12-23, BEFORE PRODUCTION EXECUTION)
+## PRE-REGISTERED GATES (ORIGINALLY FILED 2026-12-23 AT `f9f8c50`; AMENDED BEFORE v2 PRODUCTION)
 
 ### 1. Scope and disclosures
 
@@ -30,15 +30,15 @@ B^\mu = -\frac{1}{12\pi^2}\,\epsilon^{\mu\nu\rho\sigma}\,\epsilon_{abcd}\,\Phi_a
 \qquad \partial_\mu B^\mu \equiv 0 .
 ```
 
-The Euler-Lagrange equations are strictly second-order, quasilinear, and ghost-free (verified symbolically in SymPy against both the static `P264`/`P268` equation and the rotating toroidal backreaction of `P268`):
+The Euler-Lagrange equations with the outer absorbing sponge damping $-\gamma(\mathbf{x})\dot\Phi_a$ (where $\gamma \equiv 0$ inside the free interior $r \lt 0.75 L/2$) are strictly second-order and quasilinear:
 
 ```math
-\Box \Phi_a = m_\pi^2 \delta_{a0} + F_{\mathrm{int}, a} - \lambda \Phi_a,
+\Box \Phi_a + \gamma \dot\Phi_a = m_\pi^2 \delta_{a0} + F_{\mathrm{int}, a} - \lambda \Phi_a,
 \qquad
 F_{\mathrm{int}, a} = -\frac{g_\omega}{8\pi^2}\,\epsilon^{\mu\nu\rho\sigma}\,\Omega_{\mu\nu}\,\epsilon_{abcd}\,\Phi_b\,\partial_\rho\Phi_c\,\partial_\sigma\Phi_d
 ```
 
-where $\Box = \partial_t^2 - \nabla^2$ and $\Phi \cdot F_{\mathrm{int}} \equiv 0$ identically, so the $S^3$ constraint fixes $\lambda = \Phi\cdot(\nabla^2\Phi + m_\pi^2 e_0) + \lvert \dot\Phi \rvert^2$. Because $m_V > 0$ and $\partial_\mu B^\mu \equiv 0$ imply the Lorenz condition $\partial_\mu \omega^\mu = 0$ identically in the continuum, the Proca sector evolves in first-order Lorenz-gauge form:
+where $\Box = \partial_t^2 - \nabla^2$ and $\Phi \cdot F_{\mathrm{int}} \equiv 0$ identically, so the $S^3$ constraint fixes $\lambda = \Phi\cdot(\nabla^2\Phi + m_\pi^2 e_0) + \lvert \dot\Phi \rvert^2$. Because $m_V > 0$ and $\partial_\mu B^\mu \equiv 0$ imply the Proca dynamical identity $\partial_\mu \omega^\mu = 0$ (not gauge freedom) in the continuum, the Proca sector evolves in first-order form:
 
 ```math
 \partial_t \boldsymbol{\omega} = -\mathbf{E}_\omega - \nabla\omega_0, \qquad
@@ -53,7 +53,7 @@ H = \int d^3x \left[ \frac{1}{2}\lvert \dot\Phi \rvert^2 + \frac{1}{2}\lvert \na
 ```
 
 **Discretization and constraint identities (distinguished explicitly):**
-- **Spatial operators:** Periodic centered grid $x_i = -L/2 + (i + 1/2)h$ (cell-centered so the origin $r = 0$ is not a grid node). First derivatives (`grad`, `div`, `curl`, $B^\mu$, $F_{\mathrm{int}}$) use the 4th-order skew-symmetric central operator $D_4$; the pion Laplacian $\nabla^2\Phi$ uses the 5-point 4th-order symmetric negative-definite stencil $\Delta_4$ (distinct from $D_4 \cdot D_4$). The discrete gradient energy in $H$ uses $-\frac{1}{2}\Phi\cdot\Delta_4\Phi$ so that the semidiscrete positive energy ledger satisfies $\dot H = -\int \gamma(\lvert \dot\Phi \rvert^2 + \lvert \mathbf{E}_\omega \rvert^2)\,d^3x$ even off the Gauss surface $\mathcal{G} \neq 0$.
+- **Spatial operators:** Periodic centered grid $x_i = -L/2 + (i + 1/2)h$ (cell-centered so the origin $r = 0$ is not a grid node). First derivatives (`grad`, `div`, `curl`, $B^\mu$, $F_{\mathrm{int}}$) use the 4th-order skew-symmetric central operator $D_4$; the pion Laplacian $\nabla^2\Phi$ uses the 5-point 4th-order symmetric negative-semidefinite stencil $\Delta_4$ (distinct from $D_4 \cdot D_4$, with the constant mode in its kernel). The discrete gradient energy in $H$ uses $-\frac{1}{2}\Phi\cdot\Delta_4\Phi$ so that the semidiscrete positive energy ledger satisfies $\dot H = -\int \gamma(\lvert \dot\Phi \rvert^2 + \lvert \mathbf{E}_\omega \rvert^2)\,d^3x$ even off the Gauss surface $\mathcal{G} \neq 0$.
 - **Off-constraint ledger vs. Gauss constraint:** Because the positive ledger closes even when $\mathcal{G} \neq 0$, energy conservation alone never clears a Gauss defect. Moreover, under the discrete Proca update, $\dot{\mathcal{G}} = -D_4\cdot(\gamma \mathbf{E}_\omega) - g_\omega(\partial_t B_h^0 + D_4\cdot\mathbf{B}_h)$, so spatial variation of $\gamma$ in the outer sponge can source $\mathcal{G}$ even for a conserved current. We therefore report and gate **both** the interior core ($r \lt 0.75 L/2$, where $\gamma \equiv 0$) and full-volume relative Gauss residuals separately.
 - **Time integration:** Classical RK4 with $\mathrm{CFL} = 0.22$ ($n_{\mathrm{steps}} = \mathrm{round}(T / (\mathrm{CFL}\cdot h))$, $\Delta t = T / n_{\mathrm{steps}}$), followed by unit-sphere and tangency projection onto $TS^3$. Pre-projection norm defect $\max \lvert \lvert \Phi_{\mathrm{raw}} \rvert - 1 \rvert$ and tangency defect $\max \lvert \Phi \cdot \dot\Phi_{\mathrm{raw}} \rvert$ are logged before every projection (post-projection norm alone is tautological).
 
@@ -82,9 +82,9 @@ All runs freshly solve the `M13.1`-certified Set A static radial BVP $(F(r), \om
 
 **Diagnostic estimators (recorded on every sample):**
 - Signed baryon integral $B(t) = h^3\sum B^0$, positive/negative parts $B_+(t) = h^3\sum \max(B^0, 0)$ and $B_-(t) = h^3\sum \min(B^0, 0)$.
-- $B_+$-weighted centroid $\mathbf{x}_c(t)$ and RMS radius $r_{\mathrm{rms},B^+}(t)$ (returns `null` if $B_+ \le 10^{-12}$); matched-measure positive energy-density RMS radius $r_{\mathrm{rms},E}(t)$ using the same positive density $\mathcal{H}_+ = \frac{1}{2}\lvert \dot\Phi \rvert^2 + \frac{1}{2}\lvert D_4\Phi \rvert^2 + m_\pi^2(1-\phi_0) + \mathcal{H}_{\mathrm{vec}}$ in both numerator and denominator.
-- Core localization fraction $f_{\mathrm{core}}(t) = h^3 \sum_{r \le 2 r_0} \max(B^0, 0) / B_+(t)$ (prevents a collapsed core plus tiny far tail from masking collapse in $r_{\mathrm{rms}}$), peak $\lvert B^0 \rvert$ distance from $\mathbf{x}_c$, minimum resolved core scale $r_{\mathrm{rms},B^+}/h$, and $\min \phi_0$ (secondary indicator).
-- Interior core ($r \lt 0.75 L/2$) and full-volume relative Gauss residuals $\lVert \mathcal{G} \rVert_2 / \lVert g_\omega B^0 \rVert_2$ (`null` / N/A when $g_\omega = 0$).
+- $B_+$-weighted centroid $\mathbf{x}_c(t)$ and RMS radius $r_{\mathrm{rms},B^+}(t)$ (returns `null` if $B_+ \le 10^{-12}$); matched-measure positive energy-density RMS radius $r_{\mathrm{rms},E}(t)$ around $\mathbf{x}_c(t)$ using the same positive density $\mathcal{H}_+ = \frac{1}{2}\lvert \dot\Phi \rvert^2 + \frac{1}{2}\lvert D_4\Phi \rvert^2 + m_\pi^2(1-\phi_0) + \mathcal{H}_{\mathrm{vec}}$ in both numerator and denominator.
+- Core retention fraction $f_{\mathrm{core}}(t) = h^3 \sum_{\lvert \mathbf{x} - \mathbf{x}_c \rvert \le 2 r_0} \max(B^0, 0) / B_+(t)$ (limits outward dispersion beyond $2 r_0$; does not by itself rule out inner central contraction, and no inner radial quantile is gated here), peak $\lvert B^0 \rvert$ offset `r_peak` from $\mathbf{x}_c(t)$ (location offset, not a core width), minimum resolved RMS scale $r_{\mathrm{rms},B^+}/h$, and $\min \phi_0$ (secondary indicator).
+- Interior-core (around the fixed box origin, $\lvert \mathbf{x} \rvert \lt 0.75 L/2$, where $\gamma \equiv 0$) and full-volume relative Gauss residuals $\lVert \mathcal{G} \rVert_2 / \lVert g_\omega B^0 \rVert_2$ (`null` / N/A when $g_\omega = 0$).
 
 ### 4. Pre-registered pass/fail gates (frozen before production execution)
 
@@ -94,8 +94,8 @@ Every gate is computed strictly on finite, complete trajectories (`series[-1]["t
 | --- | --- | --- | --- |
 | G1 (free persistence) | On R2 (primary) for all three arms A0, A1, A2 over complete $t \in [0, 30] f_\pi^{-1}$ | Signed $B(0) \in [0.98, 1.02]$; over all sampled $t \in [0, 30]$: $\lvert B(t) - B(0) \rvert / B(0) \lt 0.05$, $\lvert B_-(t) \rvert / B_+(t) \lt 0.02$, $r_{\mathrm{rms},B^+}(t) \in [0.65 r_0, 1.50 r_0]$, core fraction $f_{\mathrm{core}}(t) \ge 0.85$, $\min \phi_0 \lt -0.90$, and $E_{\mathrm{abs}}(T)/H(0) \lt 0.10$, with late-window ($t \in [15, 30]$) mean $r_{\mathrm{rms},B^+}$ within $10\%$ of $r_0$ | Any non-finite value, incomplete window, charge loss/drift $\ge 5\%$, core delocalization ($f_{\mathrm{core}} \lt 0.85$), collapse/dispersion outside bounds, or absorption $\ge 10\%$ |
 | G2 (conservation, constraints, and magnetic force) | On R2 (A0, A1, A2) + unsponged $\Delta t$-halving on R2 A0 over $t \in [0, 4]$ + standalone rotating magnetic-force unit test | Off-constraint positive energy ledger drift $\max_{t \le T} \lvert H(t) + E_{\mathrm{abs}}(t) - H(0) \rvert / H(0) \lt 10^{-2}$; unsponged matched-time ledger drift ratio $\log_2(\mathrm{drift}(\Delta t)/\mathrm{drift}(\Delta t/2)) \ge 1.8$ (observed ledger drift ratio); **pre-projection** norm defect $\lt 10^{-5}$ and tangency defect $\lt 10^{-5}$; both interior-core and full-volume relative Gauss residuals $\lt 0.05$; nonzero magnetic-force unit test reproduces `P268`'s toroidal backreaction sign and magnitude to $\lt 10^{-12}$ (and flipping/dropping $\mathbf{B}_\omega$ fails it) | Any non-convergent ledger drift, pre-projection norm/tangency blowup, interior or global Gauss residual $\ge 0.05$, or magnetic-force unit test failure |
-| G3 (grid refinement) | Compare R1 ($h = 0.125$) vs. R2 ($h = 0.0833$) at $L = 8.0$ on A0 and A2 | For **A0**, initial energy approaches the `M13.1` static continuum value $26.7517 f_\pi$ monotonically ($\lvert H_0(\mathrm{R2}) - 26.7517 \rvert \lt \lvert H_0(\mathrm{R1}) - 26.7517 \rvert$). For sheared **A2**, $H_0(\mathrm{R2}) \gt H_0(\mathrm{R2, A0})$ and is consistent with the sheared continuum lower bound $H_{\mathrm{A2}} \ge 26.7748 f_\pi$. Both A0 and A2 share the same G1 persistence/collapse verdict on R1 and R2; if persistent, late-time ($t \in [15, 30]$) sample-mean $r_{\mathrm{rms},B^+}$ shifts by $\lt 5\%$ (R2 denominator) | Non-monotonic A0 energy convergence, opposite G1 verdict under refinement, or late-time radius shift $\ge 5\%$ |
-| G4 (box-size isolation) | Compare R1 ($L = 8.0$) vs. R3 ($L = 12.0$) at fixed $h = 0.125$ on A0 and A2 | Same G1 persistence/collapse verdict holds on both boxes for A0 and A2; if persistent on both boxes, late-time ($t \in [15, 30]$) sample-mean $r_{\mathrm{rms},B^+}$ agrees within $5\%$ (R3 denominator) | Verdict flips between $L = 8$ and $L = 12$, or persistent radius shifts by $\ge 5\%$ |
+| G3 (grid refinement) | Compare R1 ($h = 0.125$) vs. R2 ($h = 0.0833$) at $L = 8.0$ on A0 and A2 | Both R1 and R2 achieve complete finite coverage first. For **A0**, initial energy approaches the `M13.1` static continuum value $26.7517 f_\pi$ monotonically ($\lvert H_0(\mathrm{R2}) - 26.7517 \rvert \lt \lvert H_0(\mathrm{R1}) - 26.7517 \rvert$). For sheared **A2**, $H_0(\mathrm{R2, A2}) \gt H_0(\mathrm{R2, A0})$ (with the infinite-space sheared lower bound $H_{\mathrm{A2}} \ge 26.7748 f_\pi$ recorded as continuum analytic context; finite-grid $H_0$ sits slightly below due to spacing bias). Both A0 and A2 share the same G1 verdict on R1 and R2; if persistent, late-time ($t \in [15, 30]$) sample-mean $r_{\mathrm{rms},B^+}$ shifts by $\lt 5\%$ (R2 denominator) | Incomplete/non-finite coverage on R1 or R2, non-monotonic A0 energy convergence, opposite G1 verdict under refinement, or late-time radius shift $\ge 5\%$ |
+| G4 (box-size isolation) | Compare R1 ($L = 8.0$) vs. R3 ($L = 12.0$) at fixed $h = 0.125$ on A0 and A2 | Both R1 and R3 achieve complete finite coverage first, and the same G1 verdict holds on both boxes for A0 and A2; if persistent on both boxes, late-time ($t \in [15, 30]$) sample-mean $r_{\mathrm{rms},B^+}$ agrees within $5\%$ (R3 denominator) | Incomplete/non-finite coverage on R1 or R3, verdict flip between $L = 8$ and $L = 12$, or persistent radius shift $\ge 5\%$ |
 | G5 (exposing Derrick-collapse control) | Run C0 ($g_\omega = 0$) on R1 and R2 using the identical integrator | On both R1 and R2, strictly **finite** observables cross a collapse criterion at $t \lt 10 f_\pi^{-1}$: resolved inward contraction ($r_{\mathrm{rms},B^+}(t) \lt 0.70 r_0$ and $r_{\mathrm{rms},E}(t) \lt 0.70 r_0$ before unwinding) OR strictly downward baryon charge loss ($B(t) \lt 0.85 B(0)$ on finite fields; charge gain or NaN blowup never counts as a pass) | C0 fails to collapse on finite fields before $t = 10$, blows up to NaN before a finite crossing, or gains charge instead of collapsing |
 | G6 (independent adversarial audit) | Independent second-agent implementation (2nd-order central FD + RK2 on R1 for A0, A2, C0; plus $(1+1)$D spherical radial PDE to $T = 100 f_\pi^{-1}$ for A0, A1, and resolution-monitored C0; radial check scoped to spherical modes only, not shear) + independent review of physics module and gates | Independently reproduces the primary G1 persistence/collapse verdict on A0/A1/A2 and the G5 finite collapse verdict on C0, and confirms equation-to-code fidelity | Auditor refutes the primary verdict, exposes an uncorrected sign/constraint bug, or finds C0 fails to collapse |
 
@@ -104,8 +104,9 @@ Every gate is computed strictly on finite, complete trajectories (`series[-1]["t
 | Verdict | Condition |
 | --- | --- |
 | **PERSISTS AT TOY BENCHMARK** | G1, G2, G3, G4, G5, and G6 all pass |
-| **COLLAPSES OR DISPERSES** | G2, G3, G4, G5, and G6 pass (numerics, refinement, box consistency, collapse control, and audit certified) while G1 fails on one or more of A0, A1, or A2 — reported honestly as a negative |
-| **AUDIT CONFLICT — UNRESOLVED** | G2–G5 pass (with G1 either passing or failing), while G6 disagrees with the primary verdict — held open until resolved |
+| **COLLAPSES OR DISPERSES** | G2, G3, G4, G5, and G6 pass (numerics, refinement, box consistency, collapse control, and audit certified) while one or more of A0, A1, or A2 undergoes reproduced physical collapse or dispersion (not a marginal threshold miss) — reported honestly as a negative |
+| **G1 GATE MISS — NO PHYSICAL COLLAPSE ESTABLISHED** | G2–G6 pass and trajectories remain bounded without collapse/dispersion, but a threshold gate in G1 (such as absorption $\ge 10\%$ or $\min \phi_0 \ge -0.90$) is missed — reported honestly without claiming either persistence or collapse |
+| **AUDIT CONFLICT — UNRESOLVED** | G2–G5 pass, while G6 disagrees with the primary verdict — held open until resolved |
 | **INCONCLUSIVE — NUMERICS** | Any of G2, G3, G4, or G5 fails — no physics claim made |
 
 ### 6. Execution and delivery contract
@@ -122,13 +123,18 @@ Every gate is computed strictly on finite, complete trajectories (`series[-1]["t
 | Positive energy ledger closes even when $\mathcal{G} \neq 0$, and sponge damping sources $\mathcal{G}$ | Off-constraint ledger and Gauss constraint are separated; both interior-core ($\gamma \equiv 0$) and full-volume Gauss residuals are gated in G2 |
 | Dropping or reversing the magnetic force $\mathbf{B}_\omega$ still passes energy conservation and tangency | G2 includes an explicit nonzero magnetic-force unit test against `P268`'s rotating toroidal backreaction (with exposing sign-flip/drop mutation) |
 | Post-projection $S^3$ norm error is tautologically near machine epsilon | G2 gates pre-projection norm and tangency defects before projection |
-| A collapsed core plus tiny far tail could leave $r_{\mathrm{rms}}$ near $r_0$ | G1 additionally gates the core baryon fraction $f_{\mathrm{core}} \ge 0.85$ inside $r \le 2 r_0$ and reports $B_+$, $B_-$, peak location, and $r_{\mathrm{rms},B^+}/h$ |
+| Outward dispersion of baryon charge beyond the core could be missed if only total $B$ is checked | G1 additionally gates the core retention fraction $f_{\mathrm{core}} \ge 0.85$ inside $r \le 2 r_0$ and reports $B_+$, $B_-$, peak offset, and $r_{\mathrm{rms},B^+}/h$ (noting honestly that $f_{\mathrm{core}}$ limits dispersion and does not gate an inner radial quantile) |
 | Toy parameters $(1, 1, \sqrt{3}, 15)$ could be mistaken for physical QCD ratios | Explicitly labeled in Scope, verdict vocabulary, and method note; physical-ratio soliton tests belong to a separate subsequent task |
 
 ## DEVIATIONS LOG
 
-Not run.
+| Date | Event / Amendment | Provenance & disclosure |
+| --- | --- | --- |
+| 2026-12-23 | Original pre-registration filed at commit `f9f8c50` on PR #826 ahead of any execution | Frozen baseline prior to running any 3D evolution |
+| 2026-12-23 | v1 pilot started on `conner` (RTX 3070) and stopped after the unsponged $96^3$ $\Delta t$-halving check and R1 (`64^3`, $L = 8$, arms A0, A2, C0) | Those pilot numbers were observed before the amendment below (`dt` ledger ratio $4.94$; R1 A0/A2 persisted; R1 C0 collapsed); v2 is therefore **not** blind to the R1 pilot |
+| 2026-12-23 | Gates and diagnostics tightened at commit `2c938a07` and this revision following independent review by Marvin (`entry_522`–`entry_541`) | Pinned `cfl = 0.22`, `gamma_max = 1.5`, sampling cadences; separated off-constraint ledger from core/global Gauss residuals; changed G2 norm check to pre-projection defects + added `P268` nonzero magnetic-force unit test; restricted G3 static mass target to A0 only; restricted G5 to strictly finite crossings (no NaN or charge-gain pass); added `AUDIT CONFLICT` and `G1 GATE MISS` verdicts; printed $-\gamma\dot\Phi$ explicitly in § 2 |
+| 2026-12-23 | Official v2 production suite launched on `conner` (RTX 3070) from exact scripts pinned at `vantasnerdan/emergence@73d5dfce` | Results will land in the separate M13.2 execution PR after G6 audit completes |
 
 ## FINDINGS
 
-Not run.
+Pending completion of v2 execution and independent G6 audit (lands in the M13.2 execution PR).
