@@ -49,7 +49,7 @@ All primary physics and the shared offline estimator live in [`m13_3_p282_physic
 | Positive $`\Delta_4`$-compatible energy density & common estimator | `local_lap4_grad_density`, `evaluate_common_observables` | [`m13_3_p282_physics.py#L574-L723`](https://github.com/vantasnerdan/emergence/blob/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3/m13_3_p282_physics.py#L574-L723) |
 | Direct `compute_rhs` $`F_B`$ action-variation & mutation test (`#830` § 5.5) | `run_direct_compute_rhs_fb_test` | [`test_compute_rhs_magnetic_force.py`](https://github.com/vantasnerdan/emergence/blob/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3/test_compute_rhs_magnetic_force.py) |
 | Independent G6 3D & $`(1+1)`$D radial audit solvers (`#830` § 5.3) | `audit_m13_3_3d.py`, `audit_m13_3_radial.py` | [`audit/`](https://github.com/vantasnerdan/emergence/tree/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3/audit) |
-| Lightweight in-repo replay & 8 exposing mutations | `main` | [`m13_3_replay.py`](../scripts/m13_3_replay.py) |
+| Lightweight in-repo replay & 9 exposing mutations | `main` | [`m13_3_replay.py`](../scripts/m13_3_replay.py) |
 
 ---
 

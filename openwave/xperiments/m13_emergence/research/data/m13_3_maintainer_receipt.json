@@ -1,0 +1,30 @@
+{
+ "task": "M13.3",
+ "route": "maintainer recompute",
+ "written": "2026-12-23T22:06:20Z",
+ "base": "8bf516d65805978149257770f5223600b0f62d38",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "numba": "0.67.0"
+ },
+ "script_sha256": "2087887d826f7c59e26a979521d7dd1fb2a4b0a65a223ba7d00c8b3bd589e921",
+ "output_sha256": "375e100742333a894880b74e8a6998a960a3cbe35fc758cd25b56fae29f9af80",
+ "commands": [
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case static --out static.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case lop_r1 --out lop_r1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case lop_r2 --out lop_r2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case lop_no_layer --out lop_no_layer.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_r1 --out c0_r1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_r2 --out c0_r2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_radial_1 --out c0_radial_1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_radial_2 --out c0_radial_2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_radial_3 --out c0_radial_3.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_radial_4 --out c0_radial_4.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --case c0_radial_on_3d --out c0_radial_on_3d.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_maintainer_recompute.py --merge static.json lop_r1.json lop_r2.json lop_no_layer.json c0_r1.json c0_r2.json c0_radial_1.json c0_radial_2.json c0_radial_3.json c0_radial_4.json c0_radial_on_3d.json --out m13_3_maintainer_recompute.json"
+ ],
+ "exit_codes": "all 0",
+ "note": "The five 3D cases and the static case ran before the last edits, which touched only the radial part; the c0_radial cases were run after them."
+}
