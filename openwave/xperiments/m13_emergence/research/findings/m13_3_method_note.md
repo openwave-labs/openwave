@@ -2,7 +2,7 @@
 
 > **Task**: [`m13_3_task_details.md`](../tasks/m13_3_task_details.md) · **Date**: 2026-12-23 · **Candidate**: `vantasnerdan/emergence` at `v0.2.1` (`5f409928a37a2bb99b100a798d293ae198895e66`, `P282` zero-fit derived constants $`\kappa_4 = 0.0189270, g_\omega = 8.68840, m_V = 8.390260, m_\pi = 1.510498`$ in $`f_\pi = 1`$ units) · **Pinned run record**: [`vantasnerdan/emergence@53a00299`](https://github.com/vantasnerdan/emergence/tree/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3) (pre-execution solver pinned ahead of launch at `4f3b43dc`; complete raw GPU dataset + G6 3D/radial audit + direct `compute_rhs` $`F_B`$ test archived at `f4802209`; plot titles polished at `53a00299`; `main` / `v0.2.1` untouched).
 
-**Verdict (pre-registered § 5, Priority 3): `PERSISTS ON P282 BENCHMARK`** — all six Row 4 gates **G1–G6 pass** (across 803 recomputed primary raw samples plus independent 3D matching-boundary and $`(1+1)`$D radial audits), and the separately scored zero-$`\omega`$ ablation **`A_C1` passes** (both fine 3D $`128^3`$ and $`(1+1)`$D radial continuum). Maintainers decide `MODELS.md` Row 4 at review.
+**Verdict (pre-registered § 5, Priority 2 — literal reading): `AUDIT CONFLICT — UNRESOLVED`** — triggered solely by a **control-rule mismatch on `radial_C0_T9` in G6(b)**: merged `m13_3_task_details.md` requires BOTH 3D and radial `C0` to trigger the same G5 finite event rule before $`t = 5.0`$, whereas in exact $`(1+1)`$D spherical symmetry $`F(0) = \pi`$ is topologically pinned ($`B \equiv 1.000000`$, no 3D degree) and the outgoing $`c = 1`$ radiation shell keeps full-volume $`r_{\mathrm{rms},E} \ge 0.3071 = 1.347\ r_0 \gt 0.70\ r_0`$ even as the baryon core collapses to $`r_{\mathrm{rms},B^+} = 0.0245 = 0.107\ r_0`$ at $`t = 0.30`$ and $`0.0082\ r_0`$ by $`t = 9`$ with $`95.7\%`$ of mass radiated (`c0_first_collapse_t = null` in `m13_3_g6_radial.json`). **Primary Row 4 gates G1–G5 all PASS**, **3D G6 (`A0, A2, A3, C0`) passes**, **radial G6 (`A0, A1` to $`T = 60`$) passes**, and **standalone zero-$`\omega`$ ablation `A_C1` ($`128^3`$ + radial) passes**. Rather than redefine the radial `C0` criterion retroactively, we record the literal § 5 Priority 2 verdict honestly and leave `MODELS.md` Row 4 to the maintainers at review.
 
 **Scope**: unconstrained $`(3+1)`$D classical damped finite-box free time evolution of one $`B = 1`$ hedgehog soliton of the pinned `v0.2.1` `P282` $`\pi + E_4 + \omega`$ action over $`t \in [0, 18]\ f_\pi^{-1}`$ ($`79.0\ r_0`$) on two grid spacings ($`h = 0.0625, 0.04167`$) and two box sizes ($`L = 4.0, 6.0`$), plus independent 3D matching-boundary and $`(1+1)`$D radial audits ($`T = 60\ f_\pi^{-1}`$) and a dedicated fine $`128^3`$ zero-$`\omega`$ ablation; it licenses persistence of the classical `P282` $`\pi + E_4 + \omega`$ soliton on this benchmark and does not license quantum-loop stability, multi-soliton scattering, full 5D bulk instanton dynamics, or any `MODELS.md` cell status (decided by maintainers at review).
 
@@ -97,9 +97,11 @@ Additional G1/G2 metrics across all persistent R2 arms (`A0`–`A3`): max $`\lve
 
 ---
 
-## 4. Independent Adversarial Audit (Gate G6 — PASS)
+## 4. Independent Adversarial Audit (Gate G6 — 3D & Radial `A0`/`A1` PASS; Literal Radial-`C0` Control-Rule Mismatch)
 
 An independent second agent implemented both G6 solvers from `m13_3_task_details.md` alone (zero solver imports from `m13_3_p282_physics.py`; pinned at [`scripts/m13_3/audit/`](https://github.com/vantasnerdan/emergence/tree/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3/audit)). `A2` was added to the 3D audit at ~19:46 UTC immediately following the `#830` review (`19:38:55 UTC`), ahead of the auditor's `20:02:17 UTC` completion (`#830` § 5.3). Both primary and G6 3D solvers apply the identical in-memory `evaluate_common_observables` function to their raw snapshots (`#830` § 5.2), with G6 additionally computing independent 2nd-order `B_D2` drift and exact-cull tetrahedral degree.
+
+**Literal G6(b) radial-`C0` control mismatch (caught in independent peer audit by Marvin, Fleet `entry_837`/`839`, ahead of maintainer review):** Merged G6(b) asks both 3D and radial `C0` to trigger the same G5 finite event before $`t = 5.0`$. While 3D `G6_R1_C0` passes literally at $`t = 0.30`$ (`degree_zero` + `B_loss_0.85`), in `radial_C0_T9` ($`34`$ samples at $`t \lt 5`$, cutoff $`0.70\ r_0 = 0.15953`$) spherical symmetry pins $`F(0) = \pi`$ so $`\min B = 1.000000`$, there is no 3D degree, and although $`r_{\mathrm{rms},B^+}`$ drops below $`0.70\ r_0`$ at $`t = 0.15`$ ($`0.15916`$) and hits $`0.02449`$ ($`0.107\ r_0`$) at $`t = 0.30`$, the outgoing $`c = 1`$ radiation shell keeps full-volume $`r_{\mathrm{rms},E} \ge 0.30706`$ ($`1.347\ r_0`$, never $`\lt 0.70\ r_0`$). Thus `c0_first_collapse_t` is `null` in `m13_3_g6_radial.json`, failing literal G6(b) and forcing the literal § 5 Priority 2 verdict **`AUDIT CONFLICT — UNRESOLVED`** without retroactively altering the radial rule. This is strictly a radial control-rule mismatch, not evidence that the coupled `P282` soliton fails.
 
 ### 4.1 Independent 3D Matching-Boundary Audit on R1 (`audit_m13_3_3d.py`)
 
@@ -137,7 +139,7 @@ python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py --full-json path/to/m13_3_primary_results.json
 
 # Exposing mutation controls (each MUST exit 1):
-for m in mag_drop mag_flip gauss_blowup c0_pinned hyperbolicity_cross; do
+for m in mag_drop mag_flip gauss_blowup c0_pinned g6_3d_c0_pinned hyperbolicity_cross; do
   python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py --mutate "$m"
 done
 for m in sample_gauss_blowup sample_drop_interior sample_deg_drop; do

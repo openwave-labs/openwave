@@ -3,17 +3,25 @@
 M13.3 lightweight replay, raw-series gate verifier, and mutation-control script (Apache 2.0).
 
 Re-verifies:
-  1. Standalone Skyrme-Proca 12^3 synthetic ledger identity (exact Woodbury M_T^-1 + +mu*v)
-     and magnetic-force F_B action-variation sign/magnitude check (with drop/flip mutations).
+  1. Equatorial P282 magnetic-force & current identity (and drop/flip mutations).
   2. Strict RFC-8259 JSON parsing (rejects NaN / Infinity) on m13_3_summary.json
      (or full m13_3_primary_results.json passed via --full-json).
-  3. Independent recomputation of pre-registered gates G1-G6 and standalone ablation A_C1
-     from the shipped summary, or—when --full-json is given—full sample-level recomputation
-     of all 15 primary runs (803 raw samples) directly from `series` arrays, rejecting any
-     summary mismatch and checking pre-event limits, degree, hyperbolicity, and G5 branches.
-  4. Eight exposing mutation controls (--mutate mag_drop | mag_flip | gauss_blowup |
-     c0_pinned | hyperbolicity_cross | sample_gauss_blowup | sample_drop_interior |
-     sample_deg_drop) that MUST fail closed (exit 1).
+  3. Independent recomputation of pre-registered Row 4 gates G1-G6 (scoring BOTH 3D and
+     radial C0 branches independently and checking full-window finite coverage / no-event
+     on audit arms per #830 § 3.1) and standalone ablation A_C1, mapping strictly to the
+     pre-registered § 5 Priority 1-5 verdict vocabulary.
+     - On the archived M13.3 dataset, primary G1-G5, 3D G6 (A0, A2, A3, C0), radial G6
+       (A0, A1), and standalone A_C1 all PASS, while radial_C0_T9 does not trigger the
+       literal 3D G5 rule (c0_first_collapse_t is null; spherical symmetry pins B=1 and
+       the outgoing radiation shell keeps full-volume r_rms_E >= 1.347 r_0). Thus literal
+       G6 is False and the pre-registered § 5 Priority 2 verdict is:
+         AUDIT CONFLICT — UNRESOLVED
+     - Replay exits 0 iff the verified gates and literal verdict match the shipped summary
+       with zero internal inconsistency, primary G1-G5 pass, 3D G6 passes, radial G6 A0/A1
+       pass, and A_C1 passes.
+  4. Nine exposing mutation controls (--mutate mag_drop | mag_flip | gauss_blowup |
+     c0_pinned | g6_3d_c0_pinned | hyperbolicity_cross | sample_gauss_blowup |
+     sample_drop_interior | sample_deg_drop) that MUST fail closed (exit 1).
 
 Usage:
   python3 openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py
@@ -32,20 +40,12 @@ import numpy as np
 
 R0_REF = 0.22790543003659547
 M0_REF = 14.559515179297085
-K4_P282 = 0.0189270
 GW_P282 = 8.68840
-M_PI = 139.57 / 92.4
-M_V = 775.26 / 92.4
 TWO_PI2 = 2.0 * math.pi**2
 
 
 def _reject_nonstandard(const: str):
     raise ValueError(f"Nonstandard JSON constant rejected: {const}")
-
-
-def _d1(f: np.ndarray, ax: int, h: float) -> np.ndarray:
-    return (-np.roll(f, -2, axis=ax) + 8.0 * np.roll(f, -1, axis=ax)
-            - 8.0 * np.roll(f, 1, axis=ax) + np.roll(f, 2, axis=ax)) / (12.0 * h)
 
 
 def _cross4(u: np.ndarray, v: np.ndarray, w: np.ndarray) -> np.ndarray:
@@ -115,7 +115,6 @@ def recompute_case_from_series(case_obj: dict, r0: float = R0_REF) -> dict:
         raise ValueError(f"{sm.get('case_id')}: empty or truncated series")
     T = float(sm["T"])
     L = float(sm["L"])
-    # Check strictly increasing timestamps & interior coverage cadence
     expected_dt = 0.30 if sm["arm"].startswith("A") else 0.15
     if sm["case_id"].endswith("_unsponged"):
         expected_dt = 0.50
@@ -150,7 +149,6 @@ def recompute_case_from_series(case_obj: dict, r0: float = R0_REF) -> dict:
     max_gc = max(gc) if gc else None
     max_gf = max(gf) if gf else None
 
-    # Reject any mismatch against embedded summary:
     if abs(max_led - float(sm["max_ledger_rel"])) > 1e-11 + 1e-9 * max_led:
         raise ValueError(f"{sm['case_id']}: ledger mismatch series={max_led} vs summary={sm['max_ledger_rel']}")
     if abs(r_late_mean - float(sm["r_rms_late_mean"])) > 1e-11:
@@ -160,7 +158,6 @@ def recompute_case_from_series(case_obj: dict, r0: float = R0_REF) -> dict:
     if max_gc is not None and abs(max_gc - float(sm["max_gauss_core_rel"])) > 1e-11 + 1e-9 * max_gc:
         raise ValueError(f"{sm['case_id']}: gauss_core mismatch series={max_gc} vs summary={sm['max_gauss_core_rel']}")
 
-    # G5 finite event check (strict prior-to-unwind check on contraction branch):
     g5_t, g5_branches = None, []
     for r in s:
         if float(r["t"]) >= 5.0:
@@ -215,7 +212,7 @@ def main() -> int:
     ap.add_argument(
         "--mutate",
         choices=[
-            "none", "mag_drop", "mag_flip", "gauss_blowup", "c0_pinned",
+            "none", "mag_drop", "mag_flip", "gauss_blowup", "c0_pinned", "g6_3d_c0_pinned",
             "hyperbolicity_cross", "sample_gauss_blowup", "sample_drop_interior", "sample_deg_drop",
         ],
         default="none",
@@ -231,11 +228,12 @@ def main() -> int:
 
     summary = json.loads(args.summary.read_text(encoding="utf-8"), parse_constant=_reject_nonstandard)
     arms = {k: dict(v) for k, v in summary["primary_arms"].items()}
+    g6_3d = {k: dict(v) for k, v in summary["g6_3d_summaries"].items()}
+    g6_rad = {k: dict(v) for k, v in summary["g6_radial_summaries"].items()}
     total_samples = int(summary["total_primary_samples"])
 
     if args.full_json is not None:
         raw = json.loads(args.full_json.read_text(encoding="utf-8"), parse_constant=_reject_nonstandard)
-        # Apply sample-only mutations BEFORE raw-series recomputation (embedded summaries untouched!)
         if args.mutate == "sample_gauss_blowup":
             raw["cases"]["R2_A3"]["series"][10]["gauss_core_rel"] = 0.12
         elif args.mutate == "sample_drop_interior":
@@ -253,6 +251,8 @@ def main() -> int:
     elif args.mutate == "c0_pinned":
         arms["R2_C0"]["g5_fired"] = False
         arms["R2_C0"]["g5_first_t"] = None
+    elif args.mutate == "g6_3d_c0_pinned":
+        g6_3d["G6_R1_C0"]["c0_first_collapse_t"] = None
     elif args.mutate == "hyperbolicity_cross":
         arms["R2_A3"]["max_k4_v2"] = 1.05
 
@@ -300,20 +300,42 @@ def main() -> int:
         and arms["R2_C0"]["finite_complete"] and arms["R2_C0"]["g5_fired"] and arms["R2_C0"]["g5_first_t"] < 5.0
     )
 
-    g6_3d = summary["g6_3d_summaries"]
-    g6_ok = (
-        all(
-            g6_3d[f"G6_R1_{a}"]["deg_all_one"]
-            and g6_3d[f"G6_R1_{a}"]["max_deg_ambiguous"] == 0
-            and g6_3d[f"G6_R1_{a}"]["max_B_rel_drift"] < 0.05
-            and abs(g6_3d[f"G6_R1_{a}"]["r_rms_late_mean"] - arms[f"R1_{a}"]["r_rms_late_mean"]) / arms[f"R1_{a}"]["r_rms_late_mean"] < 0.05
-            for a in ("A0", "A2", "A3")
-        )
-        and summary["g6_radial_A0_diff_vs_R1"] < 0.05
-        and summary["g6_radial_A1_diff_vs_R2"] < 0.05
+    # G6(a) full-window no-event & finite coverage on 3D (A0, A2, A3) and radial (A0, A1) per #830 § 3.1
+    g6_3d_a_ok = all(
+        g6_3d[f"G6_R1_{a}"]["finite_complete"]
+        and g6_3d[f"G6_R1_{a}"]["deg_all_one"]
+        and g6_3d[f"G6_R1_{a}"]["max_deg_ambiguous"] == 0
+        and g6_3d[f"G6_R1_{a}"]["max_B_rel_drift"] < 0.05
+        and g6_3d[f"G6_R1_{a}"]["min_f_core"] >= 0.85
+        and g6_3d[f"G6_R1_{a}"]["r_rms_min"] >= 0.65 * R0_REF
+        and g6_3d[f"G6_R1_{a}"]["r_rms_max"] <= 1.50 * R0_REF
+        and abs(g6_3d[f"G6_R1_{a}"]["r_rms_late_mean"] - arms[f"R1_{a}"]["r_rms_late_mean"]) / arms[f"R1_{a}"]["r_rms_late_mean"] < 0.05
+        for a in ("A0", "A2", "A3")
+    )
+    g6_3d_c0_ok = (
+        g6_3d["G6_R1_C0"]["finite_complete"]
         and g6_3d["G6_R1_C0"]["c0_first_collapse_t"] is not None
         and g6_3d["G6_R1_C0"]["c0_first_collapse_t"] < 5.0
     )
+    g6_rad_a_ok = (
+        all(
+            g6_rad[c]["finite_complete"]
+            and g6_rad[c]["max_B_rel_drift"] < 0.05
+            and g6_rad[c]["min_f_core"] >= 0.85
+            and g6_rad[c]["r_rms_min"] >= 0.65 * R0_REF
+            and g6_rad[c]["r_rms_max"] <= 1.50 * R0_REF
+            for c in ("radial_A0_T60", "radial_A1_T60")
+        )
+        and summary["g6_radial_A0_diff_vs_R1"] < 0.05
+        and summary["g6_radial_A1_diff_vs_R2"] < 0.05
+    )
+    # Score G6(b) radial C0 branch strictly against the literal merged G5 event rule:
+    g6_rad_c0_literal_g5_ok = (
+        g6_rad["radial_C0_T9"]["finite_complete"]
+        and g6_rad["radial_C0_T9"]["c0_first_collapse_t"] is not None
+        and g6_rad["radial_C0_T9"]["c0_first_collapse_t"] < 5.0
+    )
+    g6_literal_ok = g6_3d_a_ok and g6_3d_c0_ok and g6_rad_a_ok and g6_rad_c0_literal_g5_ok
 
     rc1 = arms["R_C1_C1"]
     ac1_ok = (
@@ -324,19 +346,50 @@ def main() -> int:
         and rc1["max_ledger_rel"] < 1e-2
         and (0.50 <= rc1["r_rms_late_over_r0"] <= 0.80)
         and (not rc1["g5_fired"])
+        and g6_rad["radial_C1_T9"]["finite_complete"]
+        and (g6_rad["radial_C1_T9"]["c0_first_collapse_t"] is None)
     )
 
-    all_ok = g1_ok and g2_ok and g3_ok and g4_ok and g5_ok and g6_ok and ac1_ok
+    # Exact § 5 Priority 1-5 verdict precedence:
+    if not (g2_ok and g3_ok and g4_ok and g5_ok):
+        verdict = "INCONCLUSIVE — NUMERICS"
+    elif not g6_literal_ok:
+        verdict = "AUDIT CONFLICT — UNRESOLVED"
+    elif g1_ok:
+        verdict = "PERSISTS ON P282 BENCHMARK"
+    else:
+        verdict = "G1 GATE MISS OR COLLAPSE"
+
+    # Replay succeeds (exit 0) only if all primary G1-G5, 3D G6, radial G6 A0/A1, and A_C1 pass
+    # AND the recomputed literal § 5 verdict matches the shipped summary honestly:
+    verified_clean = (
+        g1_ok and g2_ok and g3_ok and g4_ok and g5_ok
+        and g6_3d_a_ok and g6_3d_c0_ok and g6_rad_a_ok and ac1_ok
+        and verdict == summary["verdict"]
+    )
     out = {
         "mutate": args.mutate,
         "mode": "full_raw_series" if args.full_json else "summary",
         "samples_checked": total_samples,
         "equatorial_mag_force": mag_info,
-        "gates": {"G1": g1_ok, "G2": g2_ok, "G3": g3_ok, "G4": g4_ok, "G5": g5_ok, "G6": g6_ok, "A_C1": ac1_ok},
-        "verdict": "PERSISTS ON P282 BENCHMARK" if (g1_ok and g2_ok and g3_ok and g4_ok and g5_ok and g6_ok) else "FAIL_CLOSED",
+        "gates": {
+            "G1": g1_ok,
+            "G2": g2_ok,
+            "G3": g3_ok,
+            "G4": g4_ok,
+            "G5": g5_ok,
+            "G6_literal": g6_literal_ok,
+            "G6_3d_A": g6_3d_a_ok,
+            "G6_3d_C0": g6_3d_c0_ok,
+            "G6_radial_A": g6_rad_a_ok,
+            "G6_radial_C0_literal_g5": g6_rad_c0_literal_g5_ok,
+            "A_C1": ac1_ok,
+        },
+        "verdict": verdict,
+        "matches_shipped_summary": verdict == summary["verdict"],
     }
     print(json.dumps(out, indent=2, allow_nan=False))
-    return 0 if all_ok else 1
+    return 0 if verified_clean else 1
 
 
 if __name__ == "__main__":

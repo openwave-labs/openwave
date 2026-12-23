@@ -51,7 +51,11 @@
     "max_r2_ledger_drift": 1.0709521893873532e-07,
     "g2_dt_halving_log2_ledger": 4.998838679297,
     "a_c1_3d_late_r_over_r0": 0.6056104325162617,
-    "a_c1_3d_g5_fired": false
+    "a_c1_3d_g5_fired": false,
+    "g6_3d_c0_collapse_t": 0.3,
+    "g6_radial_c0_literal_g5_t": null,
+    "g6_radial_c0_baryon_contraction_t": 0.15,
+    "g6_radial_c0_min_r_rms_E_lt_5": 0.3070564
   },
-  "verdict": "PERSISTS ON P282 BENCHMARK (G1-G6 all PASS; standalone A_C1 zero-omega ablation PASS; maintainers decide MODELS.md Row 4 at review)"
+  "verdict": "AUDIT CONFLICT \u2014 UNRESOLVED (Literal \u00a7 5 Priority 2 triggered solely by G6(b) radial_C0_T9 control-rule mismatch: spherical symmetry pins F(0)=pi (B=1.000000, no 3D degree) and the outgoing radiation shell keeps full-volume r_rms_E >= 0.30706 (1.347 r_0 > 0.70 r_0) even as the baryon core collapses to r_rms_B+ = 0.02449 (0.107 r_0) at t=0.30 and 0.0082 r_0 by t=9 with 95.7% energy radiated. Primary G1-G5, 3D G6 (A0, A2, A3, C0), radial G6 (A0, A1 to T=60), and standalone A_C1 (128^3 + radial) all PASS.)"
 }

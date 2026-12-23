@@ -77,7 +77,7 @@
     "drop_mutation_rel_err": 0.9998989581723723,
     "flip_mutation_rel_err": 1.9998989581723723
   },
-  "verdict": "PERSISTS ON P282 BENCHMARK",
+  "verdict": "AUDIT CONFLICT \u2014 UNRESOLVED",
   "a_c1_ablation_verdict": "PASS",
   "gates": {
     "G1": true,
@@ -85,7 +85,10 @@
     "G3": true,
     "G4": true,
     "G5": true,
-    "G6": true,
+    "G6": false,
+    "G6_3d_all": true,
+    "G6_radial_A": true,
+    "G6_radial_C0_literal_g5": false,
     "A_C1": true
   },
   "total_primary_samples": 803,
@@ -1575,5 +1578,19 @@
     "scripts/m13_3/audit/m13_3_g6_radial.json": "19d0856d05593923a7411bbe6afa71c14f534e624a729cabe1294504b2591f0f",
     "scripts/m13_3/results/m13_3_direct_fb_test.json": "a32451aa58d32622c27230bbed540fd1981a4e65093968fbd72559e8ecf1f967",
     "scripts/m13_3/results/m13_3_p282_persistence.png": "be3eff99f587bfa25a1f43ef908f17b972bcc6e99e776ef9445bd07b20d4bc9f"
+  },
+  "verdict_detail": "Literal \u00a7 5 Priority 2 triggered solely by G6(b) radial_C0_T9 control-rule mismatch: spherical symmetry pins F(0)=pi (B=1.000000, no 3D degree) and the outgoing radiation shell keeps full-volume r_rms_E >= 0.30706 (1.347 r_0 > 0.70 r_0) even as the baryon core collapses to r_rms_B+ = 0.02449 (0.107 r_0) at t=0.30 and 0.0082 r_0 by t=9 with 95.7% energy radiated. Primary G1-G5, 3D G6 (A0, A2, A3, C0), radial G6 (A0, A1 to T=60), and standalone A_C1 (128^3 + radial) all PASS.",
+  "g6_radial_c0_deciding_values": {
+    "samples_t_lt_5": 34,
+    "g5_cutoff_0p70_r0": 0.15953380102561682,
+    "t_0p15_r_rms_Bplus": 0.1591623,
+    "t_0p15_r_rms_E": 0.31204,
+    "min_r_rms_E_lt_5": 0.3070564,
+    "min_r_rms_E_lt_5_over_r0": 1.3472974292481537,
+    "t_0p30_r_rms_Bplus": 0.024488,
+    "min_B_lt_5": 0.9999999999999997,
+    "c0_first_collapse_t": null,
+    "c0_baryon_contraction_0p70_t": 0.15,
+    "E_abs_frac_T9": 0.95717
   }
 }
