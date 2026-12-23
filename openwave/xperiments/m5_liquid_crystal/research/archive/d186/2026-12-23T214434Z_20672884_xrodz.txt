@@ -1,0 +1,281 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20672884
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20672884
+author: xrodz
+posted: 2026-12-23T21:44:34Z
+version: as first posted
+sha256: ff4d07c729467ff5407cdfd02c733e9004793eb0ccfceff4765a13958b501ec7
+archived: 2026-12-23
+==== verbatim text below this line ====
+## M5.80, the reading of the nine gates and of decision D4 on version 4.0: the result, with 24 points for your ruling
+
+### 1. What was read, and where the record is
+
+Version 4.0 of your paper was read by the plan as posted: the nine gates of section 10.2, in 17 parts and 44 numbered statements, the ten anchors of Table 6, and decision D4, twelve rows of evidence against six candidates. Your three answers were taken as given, so the three defaults stood. The result was fixed with a hash before any passage of version 4.1 was set beside it; the plan's writer had read that version, the readers had not.
+
+| Record On OpenWave | What It Holds |
+| --- | --- |
+| [the findings](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md) | every word, point, check and correction, with links to the scripts and their outputs |
+| [the formula of each check](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#23-what-each-check-computes) | what each of the checks computes, with its inputs |
+| [where to start](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#33-where-to-start) | the four scripts to open first |
+| [what was not computed](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#154-not-computed) | the items, each with the reason |
+| [the value sheet](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_value_sheet.md) | the 70 entries for values from outside the paper |
+| [the task's review](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md#task-review-2026-12-23-utc-approved-the-same-day) | the short account, with the deviations from the plan |
+
+### 2. The result in counts
+
+| Joint Word | Statements |
+| --- | --- |
+| REPRODUCED | 15 |
+| OUTSIDE A DESK READING | 11 |
+| OPEN IN THE RELEASE | 9 |
+| CONSUMES ITS ANCHOR | 6 |
+| NOT CHECKABLE FROM THE TEXT | 1, G1b.1 |
+| NOT REPRODUCED | 1, G8a.1 |
+| UNSETTLED, no joint word | 1, G7.1 |
+| Sum | 44 |
+
+Before the comparison the two readers had the same word for 41 of the 44 statements and the same answer in 62 of the 72 cells of D4.
+
+Four of the 15 REPRODUCED stand on items that the release itself withdraws: G4a.3 to G4a.5 and G5c.2. 23 of these words were named in the plan's post as implied before the reading and are no findings: the 9 OPEN IN THE RELEASE, 10 of the 11 OUTSIDE A DESK READING and, if reproduced, 4 of the 6 CONSUMES ITS ANCHOR. [The plan had also named the likely word of further statements](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#153-the-tags-seen-at-plan-time).
+
+A word speaks of a statement and its arithmetic from quoted inputs, not of the gate or of the model. [All 44 are listed with their tests](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#51-the-44-statements).
+
+Two words fall on one statement each, and one statement has no word:
+
+| Statement | Word | Why |
+| --- | --- | --- |
+| G1b.1, $`10^3 a_2^0 = 3.54`$ | NOT CHECKABLE FROM THE TEXT | the matching scale is not printed; with the masses of p. 9, 3.54 needs a scale of 770 to 787 MeV |
+| G8a.1, baryon number "conserved wherever E is invertible" | NOT REPRODUCED | read as printed, with the relative current of p. 34, it fails on a path with E invertible (J-9); p. 132 says that it "holds for the ungauged degree", and p. 33 calls B "the baryon current $`B^\mu`$ of the top line", the reading under which the gate holds |
+| G7.1, "no new light states" | none | no printed mass of a vacuum state of the action in use, other than the known leptons, lies below that of the pion; whether a test that speaks of "the number" applies to a statement without one stayed open, and the three names of the gate are not defined |
+
+Gate G5a was read as printed, and your statement that the twisting core is "the older picture" stands beside it; its three statements are OPEN IN THE RELEASE.
+
+One word rests on a choice: G4a.1 (3.14 solar masses) is REPRODUCED by its source on p. 233, which is matter with electrons. Read as printed, with symmetric matter, the number is not obtained, which is what J-6 says.
+
+### 3. Decision D4
+
+The reading does not decide D4 again. For each row it says which candidates the row excludes by its own argument and under the premise named. Of the [72 cells](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#61-rows-against-candidates-answer-a), 16 are EXCLUDES, 37 LEAVES, 18 SAYS NOTHING and 1 UNSETTLED.
+
+| Candidate | Excluded By | Number Of Rows |
+| --- | --- | --- |
+| bare even pin | E1, E2, E3, E4, E6, E9, E10 | 7 |
+| B1, odd pin on an oriented lift | E1 | 1 |
+| B2, even pin with an added quartic | E1, E4, E6, E9 | 4 |
+| B3, gap-product weight | E1, E4, E7, E9; E10 UNSETTLED | 4 |
+| B4, quark mass in the level | none | 0 |
+| B5, mixed or parent-sourced breaking | none | 0 |
+
+| List | Entries |
+| --- | --- |
+| rows that, taken alone, leave only the candidate in use | none; E1, the strong part of $`m_n - m_p`$, comes nearest and leaves B4 and B5 |
+| candidates that no row excludes | B4, and B5 with an even share below the bound |
+
+In E4 and E9 the exclusions of the bare even pin, B2 and B3 hold under a premise that the release does not state: v and the quark mass enter only together, at a fixed Yukawa coupling. The unsettled cell is E10, the isospin onset, against B3. It changes neither list.
+
+### 4. The points
+
+A point is a quotation with its page, a claim that a check can show false, the check, a condition "fails if", and the result. Each went through one independent attempt to refute it (J-14 through two, since its text changed between them). Of the 24 that stand, 13 came through unchanged and 11 with a changed text. In J-2, J-5, J-7, J-24 and J-25 the condition "fails if" was reworded with the claim. The claims below are those of the findings, shortened only by leaving words out; words in square brackets are added to name what a claim refers to. The first row of each group links to its section, where the quotations, conditions and results are. J-15 to J-25 are in one section of the findings, linked at J-15.
+
+| Point | On | Claim | Check, With Its Decisive Number | Text After The Refutation Attempt |
+| --- | --- | --- | --- | --- |
+| J-1 | [G1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#71-gate-g1) | At one loop the two D-wave lengths depend on $`\bar l_1`$ and $`\bar l_2`$ only, and both constants are inputs of the card, so the agreement within 1σ is the condition that set the amplitude mass and not a test. | K-4, K-1: the commutator alone returns -0.400 and 4.300; the card's shift is 0.95σ | stood |
+| J-2 | G1 | The release enters the same χ on p. 36 as set by the card L15, with this length [$`a_0^2`$] as a test that passes, and on pp. 10, 88, 99 and 119 as fitted, or with this length as an anchor; if the card's χ is the fitted one, as p. 99 reads, the agreement is an input. | K-5, K-1: χ = 0.2466 gives -0.04405 to -0.04393; how the card set χ is not checkable from the text | changed |
+| J-3 | [G2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#72-gate-g2) | Section 10.9 takes the coincidence [one mass for $`g_A`$ and $`\mu_V`$] back for the complete kernel, and the gate does not say so. | K-6, K-22: "the coincidence at $`m \approx 330`$ MeV does not persist" (p. 45); "joint solutions fail (L20)" (p. 36) | stood |
+| J-4 | G2 | The number [of the N−Δ moment] carries nothing beyond $`\mu_V = 4.706`$, the anchor of the card C5 and the measured difference, so the entry in the gate has no prediction behind it. | K-7: $`\mu_V / \sqrt 2`$ is 3.3273 to 3.3280, printed 3.328; the release itself says that it is no independent test | stood |
+| J-5 | [G3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#73-gate-g3) | The limit [of the counterflow test] is printed at one place; p. 30 says what the test measures, the stiffness of the relative current "at and above saturation", but no page gives the criterion, the density that belongs to 35 or to 39, or a derivation of the number. | K-9, a search of the 283 pages: the limit stands on p. 35 only; the present coupling lies below it by more than a factor two | changed |
+| J-6 | [G4](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#74-gate-g4) | The pair 3.14 and 12.06 belongs to neutral matter with electrons on P90, so the gate's "symmetric" and its clause "not yet recomputed on P90" do not agree with p. 233. | K-10: with electrons 3.144 and 3.138 solar masses by the two readers, for symmetric matter 3.16 to 3.17 and 3.162 | stood |
+| J-7 | [G5](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#75-gate-g5) | The same measured bound [static size ≲ 0.15 fm] stands in the anchor column for the charge core and as the gate's test, and the energy floor follows from it and the electric charge, for a static density that is nowhere negative. | K-11, K-1: 0.148 fm (one-sided) and 0.154 fm (two-sided) at 95 percent; floor 4.46 MeV. Added paragraph: the bound depends on taking 0.8482(38) fm alone for hydrogen; all electronic against all muonic values give 0.182 fm and 3.7 MeV | changed; the added paragraph stood |
+| J-9 | [G8](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#76-gate-g8) | There is a path with E invertible everywhere on which the winding relative to the Higgs changes by one, so the statement holds for the ungauged degree and fails for the current of p. 34. | K-15: relative degree 1, then 0, with det E = 2 throughout; on a second path 0, then -1, with E = 1 | stood |
+| J-10 | [Anchors](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#77-the-anchors) | The running alone does not lead from the three inputs [$`G_F, m_W, m_Z`$] to the measured α(0); the remaining weak correction is needed. | K-17: 1/α is 140.39(12) with the running, against 137.036, 2.4 percent off | stood |
+| J-11 | [D4, E3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#78-decision-d4) | The release names neither the χ nor the confidence of the number [6 percent], and the length does not single them out: at 138.04 MeV, 6 percent comes out for the fitted χ (0.2466, 0.247) at 99.7 percent, for 1/4 only near 99 percent, and for the level's 0.266 only at the central value; for 1/4 and for the level's χ it is not obtained at 68, 95 or 99.7 percent. | K-19, largest even share at 99.7 percent: 5.8 for 0.2466, 6.0 for 0.247, 7.1 for 1/4, 12.7 for 0.266 | changed |
+| J-12 | D4, E2 | In the same tree-level comparison the χ of the branch in use, 0.262 to 0.266, misses the measured length by 2.3 to 3.05 errors. | K-5, K-19: -0.04673 and -0.04745 against -0.0444(10); a tree comparison leaves out loops, so it does not exclude B4. Added paragraph: by that formula the central length corresponds to an even share of 5.0 percent at 0.262 and 6.4 percent at 0.266, and one error of the length is 2.1 points of share | stood, with the added paragraph |
+| J-13 | D4, E1 | The range of the figure [Fig. 2, strong $`m_n - m_p`$] is 2.92 to 5.04 MeV and excludes the measured center, that of the table [p. 5, 1.8 to 5.4] contains it, and no standing passage found gives a value near 1.8 or 5.4 MeV. | K-18: 1.16 to 2.00 times 2.52 MeV is 2.92 to 5.04; the row's decision needs only that a pin on the field gives zero and is not touched | stood |
+| J-14 | D4, E6 | The tension is right for the bare even pin, and for a headless u the two vacua are one, with no wall between two vacua, so the argument of the row excludes an even pin only where u is oriented (a closed soliton of the same tension remains possible for a headless u). | K-20: 132.9 MeV as a cube root, printed 133. First added paragraph: by p. 19 the sign of charge does not need an oriented u; p. 134 says the opposite. Second: the limit as a cube of 0.93 MeV is not what the source's surface density gives, a factor of about 9600; the conclusion does not depend on it | stood, with both added paragraphs; one result line of the second corrected |
+| J-15 | [G6](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#79-second-step-points-of-one-reader-kept-after-the-other-side-ran-the-check) | For a general N with a second vacuum eigenvalue w that is held fixed and not zero, the formula of p. 10 gives the power $`v^2/(v^2 - w)`$ and not 1; for $`N = n n^T`$, the pin of Table 6, w is 0 and the power is 1. | K-13: powers 1.0000, 1.0101, 1.1111, 2.0000 at $`w/v^2`$ of 0, 0.01, 0.1, 0.5 | changed, the title only |
+| J-16 | G9 | κZ enters the vector coupling linearly with nothing else to fix it, so the gate cannot test it; Table 6 names as its anchor the gate's own number, while the caption of the same table and p. 8 say that κZ is not yet fixed. | K-16, K-1: +0.463 without κZ, against -0.038 measured; κZ must supply -0.5 | stood |
+| J-17 | D4, E5 | The lower part of the range [σN, 49 to 64 MeV], 49 to 55, comes from the static field; the field in use gives 58 to 64, which meets the data's range as printed on 58 to 59 only. | K-6, p. 119: 54, 55, 54, 52, 49 for the static field; 64, 62, 58 with the ordered part | stood |
+| J-18 | D4, E1 | No pin that equations (2), (10), (11) and the level of page 1 print distinguishes u from d, so the strong mass difference is zero in each as printed; the term that splits them is printed outside these, as an inherited family coupling (p. 141, H for the coupling), and p. 44 says that the splitting is "not yet in Eq. (10)". | K-18: on 400 random fields the exchange of u and d changes no term beyond rounding | changed |
+| J-19 | G1 | On a tensor with top eigenvalue 1 and lower ones 0 the printed term [the quartic of equation (10)] gives $`l_2 = 1/16 e_S^2`$, a factor 4 below the relation used to fix $`e_S`$; on other spectra the factor differs. No normalization is printed beside equation (10). Page 254 says that its hadronic part is to be read in the form of equation (11), whose coefficient $`b_4`$ can carry the factor, but the relation of $`b_4`$ to $`e_S`$ is not printed. | K-3: 0.0625 against 0.25, ratio 4.000; the numbers of the gate are not touched | changed |
+| J-20 | G2 | Page 3 prints 1.37 to 1.51 [for $`g_A`$], the range over 95 percent of the models (p. 140, with Fig. 44 on p. 145), and "now" 1.40 to 1.51 without a label; by p. 143 and Fig. 2 the second is most likely the range of the best card. The first enters the band 1.1 to 1.4 that the second table names, the second only touches its upper end. | K-6: the best card's mark in Fig. 2 stands at 1.141, that is 1.455, the middle of 1.40 to 1.51 | changed |
+| J-21 | G3 | $`g'_{\pi NN}`$ has no value anywhere in the release; its ratio to $`g_{\pi NN}`$ appears only as the 118 MeV over $`M_N`$, the σ term at which the zero disappears. | K-8, with a search of the 283 pages: from 118 MeV the ratio is 0.1251 to 0.1262 and A is 0.2030 to 0.2051, which meets 0.205 | stood |
+| J-22 | G4 | Page 3 of version 4.0 prints neither the cohesion nor the curvature of the crystal, only those of another state of matter, and the card called current is not the one the present state uses. | K-10, K-22: the numbers stand on pp. 68, 69 and 123; "P90" does not occur on pp. 1 to 5 | changed |
+| J-23 | G6 | The first half of the sentence of p. 9 ["a pin on the field alone would give $`m_\pi \propto v`$"] is false for the odd pin on the field, B1, which the release counts among the pins on the field alone. | K-13: power 0.5000 for B1, 1.0000 for the even pins; if "the field" of p. 9 is M alone the sentence is right, and p. 9 does not say so | stood |
+| J-24 | D4, E4 and E9 | If v and the quark mass enter the pin only together, as $`m_q = y v`$ at a fixed Yukawa coupling y, then B2 with the quadratic spurion that p. 77 gives it is excluded by the first sentence [p. 119, "more than 94 %"], and B2 with a linear source passes but scales as $`\sqrt v`$ and not as v. The release does not state this premise for B2. | K-20, K-13: quadratic, linear share 0 and power 1; linear, share 1 and power 1/2 | changed |
+| J-25 | D4 | Of the twelve rows, only the two-flavor argument excludes B1; all rows that separate odd from even leave B1 beside B4. As printed the argument covers functions of $`U + U^\dagger`$; the zero also holds for every term on the field without derivatives that is even under parity, and it is not shown for terms with derivatives that are odd in the rate of the isospin turn. | K-18 and the table of rows: each row's own number applied to B1, none but E1 excludes it (E2: 0.2 errors off; E7: 1.1 errors) | changed |
+
+Notes of the audit belong to this table. In J-1, "the condition that set the amplitude mass" rests on a bound that p. 258 withdraws; the point stands without it, since the commutator alone returns the two constants. In J-20 the condition "fails if" tests the earlier claim, a conflict of two numbers; the changed claim, a missing label, has no condition of its own. The audit's note on J-9, page 33, is in the row of G8a.1 in section 2.
+
+You named three checks. K-22: 44 names searched by one reader and 39 passages by the other; both found the dressing of A.43 withdrawn, as the failing input asks, and two passages, on pp. 45 and 132, were found by reading, outside the search terms. K-18: no pin on the field in the printed equations tells u from d, and the ends 1.8 and 5.4 MeV of one range have no place (J-13, J-18, J-25). K-19: at 99.7 percent, 6 percent comes out for χ of 0.2466 and 0.247 only; J-11 gives the other pairings of χ and confidence that return it, and no page prints the χ or the confidence (J-11, J-12).
+
+### 5. Withdrawn, unsettled, and what the reading got wrong
+
+J-8 is [withdrawn](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#81-withdrawn-points). It said that for the action in use the release prints masses of extra scalars only, none of a doublet level and none of a charged vector other than the W. Page 250 prints "the lowest split modes are a core doublet at 4913 MeV", and pp. 11 and 16 name the split of the lower block "the minor doublet". Both readers had missed p. 250; the refutation attempt found it.
+
+Eleven points were changed by the refutation attempts: J-2, J-5, J-7, J-11, J-15, J-18, J-19, J-20, J-22, J-24 and J-25. The findings give the old and the new texts.
+
+[Unsettled](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#83-what-stayed-unsettled) are the word of G7.1 and the cell E10 against B3, with the same clause in the answer on where else the quantity of E10 stands.
+
+The checks of the readers that failed against the reading are [listed in ten rows](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#102-checks-of-the-readers-that-failed-against-the-reading), among them "no mass" of a doublet level, "two origins that differ" for χ, and "there is no wall" for a headless u.
+
+The check of the numbers [found five places to correct](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#161-the-numbers) in the texts as they had been fixed. The fixed texts stand, and the corrections are listed beside them. None changes a word, a cell of D4 or a count.
+
+| Place | As Fixed | What The Check Found |
+| --- | --- | --- |
+| J-4, the refutation attempt | "0.7077 for large N, against 0.7071" | the ratio tends to $`1/\sqrt 2 = 0.7071`$ from below; 0.7077 is a linear extrapolation in 1/N, not the limit |
+| J-21, and the clause left out of it | a ratio of "0.1258 to 0.1265" | the upper end is 0.12645, which rounds to 0.1264 |
+| J-1, result | "lengths 1.263 and 0.223, as printed on p. 44" | page 44 prints 1.26 and 0.223; 1.263 is the computed value |
+| K-1, reader B | "FAILS for five" | the stored output lists seven coefficients whose ledgers name different anchors; the text does not say why two are not counted |
+| K-20, the map from equations to code | the wall, the onset and the pressure for both readers | reader B's script holds the wall only; the onset and the pressure are reader A's |
+
+### 6. Opinions, apart
+
+These are [opinions](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#710-opinions-apart) of the readers. They carry no word and no check.
+
+| Reader | Opinion |
+| --- | --- |
+| A and B | one table of coefficients with one anchor each, per card, would remove most of the double entries |
+| A | the case against a pin on the field alone rests on E1; no other row separates B1 from B4 |
+| B | each gate would be easier to read with the present-state number beside it |
+
+### 7. How it was made, and its limits
+
+Two readers read version 4.0 apart, from the same inventory. A comparison settled the differences by the check, a derivation or the page image, never by a vote, and left one word and one cell unsettled. A point found by one reader was kept only after the other had run its check again. Each joint point then had one refutation attempt (J-14 two); a text changed by it was not put to a second one. A check of the numbers and an audit of the page followed.
+
+The readers, the comparison, the refutation attempts and the audits were separate contexts of AI-assisted work under OpenWave's [`AI_HYGIENE.md`](https://github.com/openwave-labs/openwave/blob/main/AI_HYGIENE.md), and none of them was a person; a word or a point is a draft until a stored script or you confirm it.
+
+| Limit | What It Means |
+| --- | --- |
+| not blind | the plan's writer, who gave no word and refuted no point, had read the gates, the anchors and the D4 passages of version 4.0 with further pages of it, the gates and the D4 passages of versions 2.0 and 3.0, your posts of 2026-12-18 to 2026-12-23 and, before the reading started, version 4.1; the readers did not have version 4.1 or your answers |
+| one incident | reader A's first command loaded a second folder of your documents, closed to the readers, into memory and stopped before it displayed anything; which folder is not recorded, version 4.1 is among those it can have been, and another paper is held the likelier, by inference |
+| points the plan had touched | [tagged on the findings page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#153-the-tags-seen-at-plan-time): 11 of the 24 as seen at plan time, 12 as seen in part, J-24 not tagged |
+| shared by the two readers | the inventory, the words, the definitions of the checks and the value sheet, so their agreement says nothing on an error of these |
+| shared by all but the numbers check | the reading, the comparison, the refutation attempts and the audit of the page shared one way of working and can share a blind spot; the check of the numbers was made another way |
+| the conditions "fails if" | by the readers' own statements those of the checks were written before the scripts ran, and the narrower ones of reader A's points after; the one for the onset and pressure lines (E10, E11) was added after the first part of K-20 had run |
+| definitions of the plan read in two ways | [16 places](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#14-definitions-of-the-plan-that-were-read-in-two-ways), each with the words it touches |
+
+**Scope**: a desk reading of the statements of version 4.0 as printed; it licenses a word on each numbered statement, points with a check each, and a table of evidence against candidates, and it licenses no statement on the model, on the numbers of version 4.1, on any cell of the scorecard `MODELS.md` or on decision D4 itself.
+
+### 8. Version 4.1, apart from the points
+
+Three statements stand at the head of [the section on version 4.1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#12-version-41-beside-the-reading), in these words:
+
+| Statement | Text In The Findings |
+| --- | --- |
+| (a) | "The points are points on version 4.0. Version 4.1 replaces the nucleon and pair numbers of its sections A.48 to A.51 as a class (p. 8), and Table 8 shows that numbers of other gates moved as well, the radius of the stars among them; so a point that rests on a present-state number of version 4.0 may not hold for version 4.1, and the reading does not say which do." |
+| (b) | "Tables 8 and 10 were written for this task, so where a joint answer and Table 10 say the same, that is no independent confirmation." |
+| (c) | "The corrections listed in the author's two posts, seven in all, came after the plan; the readers did not have them." |
+
+The passages were copied word for word from the page images of pp. 5, 8, 9, 34, 35, 36 and 134 after the freeze, and the copy was checked against the images by another reader: 80 table cells and 36 sentences over all the copied passages, all the same. Two typing conventions hold in them: the dash of a range and any other long dash is typed as a plain hyphen, and a minus sign is typed as − in text and as - inside math. Version 4.1 (doi:10.5281/zenodo.25577742) is published under the Creative Commons Attribution 4.0 International license, under which the quotations are made.
+
+The passages are quoted below, as they stand on the findings page. They are your statement of the present state, set beside a reading of version 4.0. Nothing is derived from them: no word was given to a number of version 4.1, and no row of Table 10 was matched to a row of the reading.
+
+The first part holds five passages, from pp. 5, 8, 9 and 35.
+
+Page 5, the sentence that begins "Wrong on the one left:".
+
+> *Wrong on the one left*: $`{}^3P`$ spin-orbit, $`\epsilon_1`$ (half), $`\mu_V`$, $`M_N`$ (+24 %), strong $`m_n - m_p`$ (twice), $`E/A`$ (under half), density and $`K`$ of matter, cooling (fast above 1.0-1.2 $`M_\odot`$).
+
+Page 8, the first paragraph under "How to read this paper".
+
+> **How to read this paper.** Pages 1-5 and Secs. A.48-A.58 are the present state (v4.1): a quark level with its whole sea, held by the winding field, and one combination of choices. Sec. A.54 replaces the nucleon and pair numbers of Secs. A.48-A.51, whose sea is approximate; the choices made there stand; Sec. A.58 corrects its $`g_A`$ and $`M_N`$. Sections 2-6 give the structure of the chain and hold. Sections 7-12 and the earlier appendices are the record of how we got there; most of their nucleon numbers belong to the bosonic cards V0 and V1, which have no quark level ($`g_A \approx 0.92`$, $`\tau_n \approx`$ 1460-1490 s, the even pion pin with $`m_\pi \propto v`$), and are superseded, as is what they say about pages 2 and 3 of their time. In that record $`\mu_S`$ is half of $`\mu_p + \mu_n`$ (0.440); on pages 1-5 and in Secs. A.50-A.54 it is the whole (0.880).
+
+Page 8, in the paragraph "How many numbers, and which must follow", the sentence on what the level below adds.
+
+> *The level below adds two* (v4.0: five): the quark mass, $`m = 455 \pm 6\,\mathrm{MeV}`$, fitted to the data of page 5 (the rules of the calculation move it by 10 to 40 MeV, Sec. A.58), and the $`\omega`$'s mass, 783 MeV.
+
+Page 9, the caption of Table 1.
+
+> Table 1: All numbers of the two levels (v4.1). One to nine are in use, one of them adjusted; the other five are idle. One test of the pions, $`a_0^0`$ and $`a_0^2`$, also takes the measured $`\rho`$. Not counted: what the chain inherits (families, their masses and mixings, neutrinos, $`\alpha_s`$ at high energy, $`\rho_{\mathrm{DE}}`$).
+
+Page 35, the paragraph "The nine gates as they stand in v4.1".
+
+> *The nine gates as they stand in v4.1* (**C** unless marked). The sentences above were written for cards without quarks and are kept as printed; OpenWave has announced a desk reading of them and of decision D4 (its task M5.80, 23 December). Table 8 is the present state. “Met” means within 10 % of the data or within their error; ranges are those of the weighed cards. *Anchors*: for the sentences above the ten of Table 7; for this table the twelve numbers that go in, as counted in Sec. 1: $`F_\pi`$, $`m_\pi`$, $`m_\omega`$, $`g_{\pi NN} = 13.07`$, the kinetic $`M_N`$ and the quark mass, the only one adjusted, from the nucleon to the stars; $`G_F`$, $`m_W`$, $`m_Z`$, $`m_H`$, $`G`$ and $`m_e`$ for the rest.
+
+The second part sets the nine gates in the reading beside Table 8.
+
+The second column is the reading's: the counts of [§ 5.2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#52-the-17-parts), on version 4.0. The other columns are the row of Table 8 (p. 36), cell for cell, under the headings "gate", "now (data)", "goes in" and "state" of the print.
+
+| Gate | The Reading, On Version 4.0 | Now (Data) | Goes In | State |
+| --- | --- | --- | --- | --- |
+| G1 chiral | G1a: 1 OPEN IN THE RELEASE; 4 REPRODUCED<br>G1b: 1 NOT CHECKABLE FROM THE TEXT; 2 CONSUMES ITS ANCHOR<br>G1c: 1 CONSUMES ITS ANCHOR | $`a_0^0 = 0.20`$ (0.220(5)), $`a_0^2 = -0.043`$ (−0.0444(10)) with the scalar at $`2m`$ and the measured $`\rho`$; $`D`$ waves 1.67, 0.25 (1.75(3), 0.17(1)), in $`10^{-3}`$, from the sea's own quartic | $`F_\pi`$, $`m_\pi`$ | met but for the second $`D`$ wave (47 % off); $`e_S`$ is no input any more |
+| G2 nucleon | G2a: 6 OUTSIDE A DESK READING<br>G2b: 1 CONSUMES ITS ANCHOR | $`g_A`$ 1.09-1.12 (1.275), $`\mu_V`$ 3.2-3.4 (4.706), $`\mu_S`$ 0.67-0.71 (0.880), $`\sigma_N`$ 39-41 MeV (44-59), $`\langle r^2 \rangle_p`$ 0.64-0.72 (0.707), $`\langle r^2 \rangle_n`$ −0.135 to −0.142 $`\mathrm{fm}^2`$ (−0.116), $`\Delta`$-$`N`$ 264-293 MeV (293) | and $`m_\omega`$, $`m`$ | $`\Delta`$-$`N`$ and the proton's radius met; $`g_A`$ 13 % and both moments 20-31 % low, the neutron's radius and $`\sigma_N`$ off (constraint). The $`N\Delta`$ moment follows $`\mu_V`$ (large $`N_c`$): no test of its own |
+| G3 nuclear | G3a: 1 OUTSIDE A DESK READING; 1 REPRODUCED<br>G3b: 1 OUTSIDE A DESK READING | $`a_s`$ −17 to −33 (−23.7), $`a_t`$ 5.54 fm on the best card (5.42), $`B_d`$ 1.7-2.9 (2.22), $`{}^3\mathrm{H}`$ 6.8-10.2 MeV (8.48), $`Q_d`$ 0.23-0.27 $`\mathrm{fm}^2`$ (0.286); at 50 MeV $`\epsilon_1`$ 0.5-1.4° (2.1), $`{}^3P`$ spin-orbit part 1.4° (2.7) | and $`g_{\pi NN}`$, kinetic $`M_N`$ | central and tensor force met by the best card; spin-orbit part and $`\epsilon_1`$ half. The matching relation and the counterflow bound above are superseded by the pair itself |
+| G4 neutron stars | G4a: 5 REPRODUCED<br>G4b: 2 OUTSIDE A DESK READING; 2 REPRODUCED | $`E/A`$ −6 to −9 MeV at 0.10-0.14 $`\mathrm{fm}^{-3}`$ (−16 at 0.16), $`K`$ 78-107 MeV (240); $`R_{1.4}`$ 12.6-13.2 km (11.9(1.4)), $`M_{\mathrm{max}}`$ 2.4-2.5 $`M_\odot`$ (≥2.08(7)), $`\Lambda_{1.4}`$ 402-542 (≤580) | as G3 | stars met; saturation not (constraint). Above 1.1 $`M_\odot`$ the stiffest causal core is assumed |
+| G5 electron | G5a: 3 OPEN IN THE RELEASE<br>G5b: 2 CONSUMES ITS ANCHOR<br>G5c: 1 OPEN IN THE RELEASE; 1 REPRODUCED | as a quantum of the level (D5): $`j = \frac{1}{2}`$, $`\hbar\omega = mc^2`$ and $`g = 2.0023`$ with the level's own QED | $`m_e`$, $`\alpha`$ | inherited, so no test. For a core of the tensor with its own clock, the older picture: spin needs a twist wound by half a turn, the rate is assigned, and a static core within the $`g - 2`$ size costs $`\gtrsim`$1 GeV (**O**) |
+| G6 variation | G6: 1 OUTSIDE A DESK READING; 2 REPRODUCED | $`m_\pi \propto \sqrt{v}`$, as in the Standard Model (**S**) | none | no difference left to test; $`m_\pi \propto v`$ went with the even pin (D4) |
+| G7 spectrum | G7: 1 UNSETTLED | lower tilts of $`M`$ from 5 GeV, partners of $`W`$ and $`Z`$ at $`v_R \approx 10^{10.5}\,\mathrm{GeV}`$ | none | met for charged and for strongly coupled states. Light neutral ones that hardly couple are allowed and would be dark matter (Sec. A.52; **H**) |
+| G8 baryon number | G8a: 1 NOT REPRODUCED<br>G8b: 1 OPEN IN THE RELEASE | exact where $`E`$ is invertible, and as quark number in the level (**S**) | none | holds; what a melt ($`\det E = 0`$) costs is open (**O**) |
+| G9 weak couplings | G9: 3 OPEN IN THE RELEASE | as a quantum of the level: $`g_A^e = -\frac{1}{2}`$ (−0.5012(3)); $`g_V^e = -\frac{1}{2} + 2\sin^2\theta_W = -0.054`$ with the angle from $`m_W/m_Z`$, −0.037 with the effective one (−0.0378(4) [258]) | $`m_W`$, $`m_Z`$ | inherited. The frame's own charge couples through a conserved current, vector-like: there the doublet has to come from elsewhere (**O**) |
+
+The caption of Table 8, p. 36:
+
+> Table 8: The nine gates of this section in v4.1: numbers of pages 2-5 and of Secs. A.45, A.54.
+
+The third part sets the reading's counts of the anchors beside the caption of Table 7.
+
+K-2 of the reading, on version 4.0, as each reader filed it. A note on the lists that the readers made is in [§ 16.3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#163-notes-on-frozen-texts).
+
+Reader A, "K-2, the counts":
+
+| Field | Content |
+| --- | --- |
+| computed | eleven printed counts of pp. 1, 3, 8, 34 against their lists; [`m5_80_a_k02_counts.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_a_k02_counts.py) |
+| fails if | a list has another length than its printed count |
+| result | all agree: 10 (p. 34), 8 and 5 (pp. 1, 8), 12, 5 and so seventeen (p. 8), 12 and 14 (p. 8 with p. 3's list). "Eight of them" from the nucleon to the stars (p. 8) is not enumerated; it is met by a list without G, nine with it. Page 3's anchor list has Δ-N and no pion-pion number, p. 8's eight have $`e_S`$ "(pi pi scattering)" |
+| failing input | $`m_e`$ removed: flagged |
+
+Reader B, "K-2. The counts of anchors":
+
+> **Computed.** The lists behind the counts "Ten measured numbers" (p. 34), the anchors of p. 3, and "thirteen", "seventeen", "twelve", "fourteen", "eight" (p. 8), enumerated as sets.
+>
+> **Fails if.** A printed count is not the length of the list the release gives for it.
+>
+> **Result.** All ten printed counts are the lengths of their lists. Two of the lists, "twelve measured anchors" and "eight of them", are not given by the release and were put together here from p. 3 and Table 6. Table 6 counts ten on V1 by replacing Δ-N with $`l_1 + l_2 = 0`$; pages 3 and 8 use both, so the union on V1 is eleven.
+>
+> **Failing input.** One anchor removed: 9 against 10, flagged.
+
+The caption of Table 7, p. 34:
+
+> Table 7: Coefficients of Eq. (10) and their anchors. Ten measured numbers ($`G_N`$, $`G_F`$, $`m_H`$, $`m_W`$, $`m_Z`$, $`m_\pi`$, $`f_\pi`$, $`M_N`$, $`\Delta - N`$, $`m_e`$; on V1 $`\pi\pi`$'s $`l_1 + l_2 = 0`$ replaces $`\Delta - N`$) fix the anchored coefficients. With the whole sea (v4.1-rc5, Sec. A.54) $`M_N`$ and $`\Delta - N`$ are no anchors any more, and $`e_S`$ is a moment of the sea: eight are left, and the quark mass is adjusted; the pair of Sec. A.45 takes the measured $`m_\omega`$ and $`g_{\pi NN} = 13.07`$ as well; $`\alpha(0)`$ follows from $`G_F`$, $`m_W`$, $`m_Z`$ and the running (a check, rc37). Not yet fixed (review, rc38): the $`V_6`$ curvatures, the amplitude stiffnesses $`\kappa_a`$ and $`\kappa_\theta`$, the core size $`a`$ and its bulk potential, the spectrum $`(g, \varepsilon)`$ (only bounded) and $`\kappa_Z`$; the lepton hierarchy is off the ladder. The milestone v2.0 needs this ledger closed. Eq. (10) prints the pion pin in its original (V0) form: every card since v2.2-rc12 uses V1, one weight for the pion's stiffness and mass, with the quartic pin $`\chi x^2`$ of Eq. (11); the local sextic is the low-momentum limit of a propagating $`\omega`$ (note below Eq. (11)).
+
+The fourth part is on decision D4, with Table 10.
+
+The reading's own table of rows against candidates, on version 4.0, is in [§ 6.1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#61-rows-against-candidates-answer-a) of the findings, and its summary by candidate is in section 3 of this post. Table 10, p. 134:
+
+| evidence | number | excludes | leaves |
+| --- | --- | --- | --- |
+| 1 strong part of $`m_n - m_p`$ | 2.52(29) MeV [70]. A pin on the field of two flavours alone gives exactly 0 (**S**); (B4) gives 5.2-5.8, twice too much | even, (B1), (B2), (B3) | (B4); (B5) by its quark-mass part |
+| 2 $`m_\pi^2`$ linear in the quark mass | more than 94 % ($`K_{e4}`$ data with Roy equations [261]) | even, (B2), (B3) | (B1), (B4); an even share below 6 % in (B5) |
+| 3 $`a_0^2 = -0.0444(10)`$ (theory with dispersion relations; measured −0.0432(86)(34) [259]) | tree value $`-0.178\,\chi`$: 0 for the even pin; −0.0446 for $`\chi = \frac{1}{4}`$; −0.047 for the level's $`\chi`$ = 0.262-0.266, −0.043 with its scalar; (B2) sets $`\chi`$ on it | even | the others |
+| 4 onset of pion condensation | at $`\mu_I = m_\pi`$; the bare even pin lowers the energy already there (R116) | even | the others |
+| 5 the gap weight as tested | $`g_A = 0.15`$, $`g_{\pi NN} = 1.7`$; $`\delta_0^0(550\,\mathrm{MeV}) = 88.6^\circ`$ against 50.5(5.4)° (T37b, T38c) | (B3) in this form | the others (44.3°) |
+| 6 walls between $`u = \pm n`$ | $`(133\,\mathrm{MeV})^3`$; allowed $`(0.93\,\mathrm{MeV})^3`$ [327] | even, (B2), if $`u`$ has a sign | odd pins |
+| 7 $`\sigma_N`$ | 44-59 MeV, the level 39-41; a term that the vacuum does not see moves it by 48 MeV per unit (T36a) | none | all |
+| 8 the nucleon, matched again | $`g_A`$ 0.911-0.923 for (B1), (B2), (B4), (B5) (T37b) | none | all |
+| 9 $`m_\pi \propto v`$ or $`\sqrt{v}`$ | no variation of $`v`$ is seen | none | all |
+
+The caption of Table 10:
+
+> Table 10: Decision D4, the pion's mass: what each piece of evidence excludes. Even: the bare even pin; (B1) an odd pin on an oriented lift; (B2) an even pin with a quartic term added by hand; (B3) a weight from the product of the gaps; (B4) a quark mass in the level; (B5) a mixture. Rows 1 and 2 are independent of each other; row 2 takes the source to be the quark mass. Decided for (B4). A term on the field alone that tells $`u`$ from $`d`$ would reopen it.
+
+Page 134, the paragraph "The pion's mass: two flavours decide".
+
+> *The pion's mass: two flavours decide* (D4; **S**). A pin on the field alone, $`\mathrm{tr}\,\mathcal{M}(U + U^\dagger)`$ or any power of it, sees no difference between $`u`$ and $`d`$: $`U + U^\dagger`$ is a multiple of the unit matrix for SU(2), so the strong part of $`m_n - m_p`$ is exactly zero, the old puzzle of two-flavour Skyrmions [328]. Measured, without electromagnetism, it is 2.52(29) MeV [70]. A quark mass in the level gives it (1.8-5.4 MeV on the cards of that day, by the projection used; with the whole sea 5.2-5.8, twice too much, Sec. A.54). (B1) and (B2) are therefore dropped; what is left is (B4), whose even admixture the $`K_{e4}`$ data bound to 6 %: more than 94 % of $`m_\pi^2`$ is linear in the quark mass [261]. Table 10 has all the evidence. A second argument, from a review: with an oriented $`u`$, which the sign of charge and the odd pin need, the even pin has two vacua, $`u = \pm n`$, and a wall between them of tension $`2F_\pi^2 m_\pi = (133\,\mathrm{MeV})^3`$; the microwave background allows $`(0.93\,\mathrm{MeV})^3`$ [327].
+
+That is the end of the quotations.
+
+Your request to use Table 8 for the present state is met in that form, as [Amendment 1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md#amendment-1-2026-12-23-two-tables-of-version-41-with-their-context-quoted-beside-the-reading-after-it) of the plan sets it. The amendment gives the reason: beside the present-state numbers of version 4.0 alone, each gate would stand "beside numbers that the next release replaces". The table is quoted and not recomputed, because most of its numbers are outputs of field solutions, and every word stays with a statement of version 4.0 as printed.
+
+The seven corrections of your two posts are [listed once, in your words](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#121-three-statements), and are not repeated in this post.
+
+The last check, [K-23](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md#13-k-23-the-gate-sentences-of-the-two-releases), compared the nine gate sentences of versions 4.0 and 4.1 token by token: 0 differences in each of the nine, as you stated.
+
+### 9. Questions
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | What is your ruling on each point, J-1 to J-25 without J-8? | each stays a point on version 4.0 as printed, not confirmed by you; where version 4.1 already changed the passage, you say so |
+| 2 | Which objects do the three names of gate 7 mean: charged vectors, extra scalars, doublet levels below the pion mass? The reading names this list as a missing item of G7.1. The word itself stayed open for another reason, the reach of one test of the plan. | G7.1 stays without a word |
+| 3 | Page 111 of version 4.0 says "B3's tested weight fails". Does that speak of the isospin onset, or does it repeat the failure of the tested weight in the ππ phase? | the cell E10 against B3 stays unsettled |
