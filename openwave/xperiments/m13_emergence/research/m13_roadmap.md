@@ -13,7 +13,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🚧 [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | STAGED 2026-12-23 (pre-registration). Unconstrained 3D free time evolution of the pinned v0.1.0 B = 1 soliton at toy Set A under radial and shear perturbations, with a g_omega = 0 Derrick-collapse control, targeting row 4 (Particle stability). | Review of the execution pull request |
 
 ## STATUS AT A GLANCE (2026-12-22)
 
@@ -42,6 +41,7 @@
 | TaskID | Title | Description | Completed |
 | --- | --- | --- | --- |
 | ✅ [M13.1](tasks/m13_1_task_details.md) | Certification gate: the static B = 1 hedgehog of the Adkins-Nappi sector | Closed 2026-12-22. Clean rooms, working from the written equations alone, reproduce the author's seven values: energies and inertias within $3.1 \times 10^{-8}$ (tolerance $10^{-6}$), shear stiffness within $7.7 \times 10^{-8}$ (tolerance $10^{-4}$); no cell moves. Full record: [note](findings/m13_1_method_note.md) + [task](tasks/m13_1_task_details.md) | 2026-12-22 |
+| ✅ [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | ⚠️ Closed 2026-12-23. Primary G1–G5 pass on 3D free evolution at toy Set A (R2 $\max \lvert \Delta B \rvert / B_0 \le 8.3\times 10^{-4}$, box shift $0.0023\%$, C0 collapses at $t \approx 0.5$); G6 qualitative corroboration (logged Verlet/D2 deviations, not literal §5 pass); maintainers decide row 4. Full record: [note](findings/m13_2_method_note.md) + [task](tasks/m13_2_task_details.md) | 2026-12-23 |
 
 ## CHANGE-LOG
 
@@ -52,3 +52,5 @@
 **M13.1 CLOSED: THE CERTIFICATION GATE HOLDS (2026-12-22).** Three clean rooms solved the static soliton from the written equations, by two routes, and their returns and verdicts were merged ([#820](https://github.com/openwave-labs/openwave/pull/820)) before any value of the author was transcribed. The author's seven values at `v0.1.0` are then reproduced within the declared tolerances ([method note](findings/m13_1_method_note.md)). It certifies the written equations against the author's numbers, at two parameter sets, and moves no cell. The backlog is the author's from here.
 
 **M13.2 PRE-REGISTERED: 3D FREE-EVOLUTION PERSISTENCE (2026-12-23).** Originally filed at `f9f8c50` ahead of execution, then amended (with the v1 R1 pilot disclosed in the deviations log) to revise gates G1 to G6, pin discretization/sponge parameters, and add core/global Gauss and `P268` magnetic-force checks for [M13.2](tasks/m13_2_task_details.md). Targets `MODELS.md` row 4 (Particle stability) on the pinned `v0.1.0` Adkins-Nappi action at disclosed toy Set A, executed on author compute and independently audited in a follow-up PR.
+
+**M13.2 EXECUTED & AUDITED: FINITE-WINDOW BOUNDED PERSISTENCE AT TOY SET A (2026-12-23).** Official v2 3D GPU run (`vantasnerdan/emergence@40355bba`) passed all primary gates G1–G5 across R1/R2/R3 and C0, with all 556 primary samples independently recomputed by Marvin; two independent audit solvers (3D geodesic Velocity-Verlet and $(1+1)$D radial to $T = 100$) provide qualitative corroboration with protocol deviations logged honestly (no § 5 verdict label literally fits because D2 reads $B(0) = 0.860$ on R1 before evolution). Submitted for maintainer review on row 4.

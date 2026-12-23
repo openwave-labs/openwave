@@ -1,0 +1,38 @@
+{
+  "task": "M13.2",
+  "written": "2026-12-23T09:50:00Z",
+  "base": "f131eb94f4f1e4360bb984fef07bba58d253085c",
+  "package": "https://github.com/vantasnerdan/emergence/tree/40355bba4561d082b94621f26b3bfab4c06553da/openwave-m13-2",
+  "machine": "workstation",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "cupy": "14.3.0"
+  },
+  "jobs": [
+    {
+      "command": "python -u openwave-m13-2/m13_2_run.py --out m13_2_results_v2.json",
+      "exit_code": 0,
+      "wall_seconds": 2607.0,
+      "log": "vantasnerdan/emergence@40355bba4561d082b94621f26b3bfab4c06553da:openwave-m13-2/m13_2_results_v2.json"
+    },
+    {
+      "command": "python -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py",
+      "exit_code": 0,
+      "wall_seconds": 0.2,
+      "log": "openwave/xperiments/m13_emergence/research/data/m13_2_summary.json"
+    }
+  ],
+  "comparator": {
+    "primary_samples_recomputed": 556,
+    "g3_r1_r2_a0_shift": 0.005270049550072041,
+    "g3_r1_r2_a2_shift": 0.005363385054981334,
+    "g4_r1_r3_a0_shift": 2.3373536816568358e-05,
+    "g4_r1_r3_a2_shift": 2.335262472485213e-05,
+    "max_r2_global_gauss": 0.006183235816633042,
+    "max_r2_ledger_drift": 7.080387326853568e-07
+  },
+  "verdict": "PRIMARY_G1_G5_PASS_WITH_G6_QUALITATIVE_CORROBORATION (finite-window bounded persistence at toy Set A; G6 logged as qualitative corroboration rather than literal pass; no formal \u00a75 PERSISTS AT TOY BENCHMARK badge claimed)"
+}
