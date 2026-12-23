@@ -1,13 +1,13 @@
 # M13 Emergence (Five-Stage Continuum Emergence EFT): Model Briefing
 
-> **What M13 brings.** An assembly of continuum effective field theories, sector by
-> sector: a finite-thickness wall in $(4+1)$ dimensions that traps chiral fermions
-> and a $U(1)$ gauge field, a topological soliton held up by a massive vector field,
-> and a two-metric gravity sector whose actions are supplied. The author's question
-> is whether the sectors stay consistent once they are coupled inside one infrared
-> window. No output is yet a prediction of a measured value, and there is no
-> electron yet. It was admitted with every criterion not yet tested in-platform
-> (discussion #815, 2026-12-21).
+> **What M13 brings.** A continuum five-stage effective field theory program uniting a
+> $(4+1)$D warped stereoma interface, emergent Wilson-line chiral solitons stabilized
+> by induced Skyrme $E_4$ and 5D $U(2)$ Chern-Simons $\omega_\mu$ coupling, wall-realized
+> 5D $\mathcal{N}=1$ BPS UV Lorentz protection, and two-face induced Hassan-Rosen
+> tetrad gravity. Admitted on `v0.1.0` (discussion #815, 2026-12-21; Row 4 validated
+> via [M13.2](research/findings/m13_2_maintainer_review.md) on 2026-12-23); active
+> candidate pin updated to `v0.2.0` (`a3d3139`, `P254`–`P281`) with full `v0.1.0`
+> ancestry preserved.
 
 [![Conceptual illustration by the author, AI-generated, not a simulation output: a dividing wall, a hedgehog soliton with a toroidal ring, and two coupled metric grids](research/images/m13_hero.jpg)](https://vantasner.io/journal/shared-eft-window/)
 
@@ -19,84 +19,85 @@
 | Name | Five-Stage Continuum Emergence EFT, short name Emergence |
 | Author | Dan Woods, Vantasner AG, Basel, Switzerland; sole author of the OpenWave column. The paper of record has a second author, `@CharlesScottBradley`, and credits two AI research assistants (the application and the paper) |
 | Author contact | GitHub [@vantasnerdan](https://github.com/vantasnerdan), for author-gated questions (definitions, intent, which statement is the specification of record); routing convention in [`dev_docs/CROSS_MODEL_TESTING.md`](../../../dev_docs/CROSS_MODEL_TESTING.md) § 6 |
-| Lineage | As the application states it: domain-wall chiral fermions (Callan-Harvey 1985, Kaplan 1992), Sakharov induced gravity (1967), Adkins-Nappi massive-vector chiral solitons (1984), Hassan-Rosen and Hinterbichler-Rosen ghost-free bimetric and tetrad gravity (2012), and the radiative Lorentz-invariance bounds of Collins et al. (2004) and Anber-Donoghue (2011) |
-| Primary sources | The paper of record, [Zenodo 25399376](https://zenodo.org/records/25399376), and the author's repository [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.1.0` (`e627fb6`), proposals `P254` to `P270`; registry in [`theory/_CITATIONS.md`](theory/_CITATIONS.md) |
-| In-repo | Headless only. No launcher. The first task is the certification gate [`research/tasks/m13_1_task_details.md`](research/tasks/m13_1_task_details.md) |
-| Application | [discussion #815](https://github.com/openwave-labs/openwave/discussions/815); admission reply [discussioncomment-20598757](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757); the author's answers [discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585) and [discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694); verbatim copy in [`research/archive/d815/`](research/archive/d815/_INDEX.md) |
+| Lineage | Domain-wall chiral fermions (Callan-Harvey 1985, Kaplan 1992), Sakharov induced gravity (1967), Adkins-Nappi massive-vector chiral solitons (1984), Sakai-Sugimoto 5D Yang-Mills/CS Wilson-line pions (2005), Hassan-Rosen and Hinterbichler-Rosen ghost-free bimetric/tetrad gravity (2012), Collins et al. (2004) UV Lorentz bounds, and magnetized-torus $T^2/\mathbb{Z}_2$ flavor zero modes (Cremades-Ibáñez-Marchesano 2004) |
+| Primary sources | Active candidate pin: [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.2.0` (`a3d3139`), proposals `P254` to `P281`. Ancestry baseline (`v0.1.0`, `e627fb6`, `P254`–`P270`) and published paper of record: [Zenodo 25399376](https://zenodo.org/records/25399376); registry in [`theory/_CITATIONS.md`](theory/_CITATIONS.md) |
+| In-repo | Headless only. Certification gate [`M13.1`](research/tasks/m13_1_task_details.md) and free evolution [`M13.2`](research/tasks/m13_2_task_details.md) are closed; `v0.2.0` tasks `M13.3`–`M13.8` are queued on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
+| Application | [discussion #815](https://github.com/openwave-labs/openwave/discussions/815); admission reply [discussioncomment-20598757](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757); author answers [discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585) and [discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694); verbatim copy in [`research/archive/d815/`](research/archive/d815/_INDEX.md) |
 
-## Model Profile (what it brings, short form)
+## Model Profile (what it brings, short form — `v0.2.0`)
 
-| Attribute | M13 |
+| Attribute | M13 (`v0.2.0`) |
 | --- | --- |
-| Substrate | Continuum fields, one set per sector: a scalar kink wall in $(4+1)$ dimensions with trapped chiral fermions and a localized $U(1)$ field; an $SU(2)$ chiral field $U(x)$ with a massive vector $\omega_\mu$; two metrics $(g, f)$ or two tetrads $(E_+, E_-)$ |
-| Vacuum / dynamics | Tier 1, an action per sector, for the wall, the soliton and gravity (the author's claim). The ultraviolet module is split: tier 1 for its supersymmetric loop action, tier 2 for its running equations. The gravity actions are supplied ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 4) |
-| Particle | A $B = 1$ hedgehog soliton of the chiral field, stabilized by the massive vector; plus massless chiral fermions trapped on the wall. No electron |
-| Charge | Chiral $U(1)$ charges, five of them at the least for an anomaly-free chiral set; the set $\lbrace 1, 5, -7, -8, 9 \rbrace$ is chosen. The soliton's baryon number is topological. The two are not joined: the soliton's electromagnetic charge is an open tension |
-| Derrick escape | The repulsion of the massive vector field, sourced by the baryon density, against the gradient energy (the author's result at a toy parameter set; not run in-platform) |
-| Clock | The rotor levels of the soliton, from rigid collective quantization at toy ratios (the author's result) |
-| EM | A massless $U(1)$ mode of a five-dimensional Maxwell term with a wall-shaped dielectric profile. The profile is supplied |
-| Quantum | Collective quantization of the soliton with half-integer spin, an established construction that the column builds on |
-| Gravity | Two supplied actions: Hassan-Rosen bimetric gravity with matter on one metric, and two tetrads with their Einstein-Hilbert terms and a four-form potential |
-| Free parameters | Listed sector by sector in the author's ledger ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 6). The author claims neither "one input" nor "zero free parameters" |
-| Lab anchor | None yet: no SI unit anchor |
-| Formal artifacts | A Lean 4 library, 17 verification suites and the paper's source in the author's repository, none run in-platform |
-| Next falsifier | The author lists four, with bounds ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 9). The one on the column's own soliton: non-rigid, finite-rotation or loop corrections that push the $J = 3/2 \to 1/2$ rotor gap to the pion mass or above at the benchmark |
+| Substrate | Continuum fields on ONE $(4+1)$D finite-$b$ warped stereoma slab ($a(y)=\cosh(y/w)$, $b=2.0$, zero supplied dielectric $Z$, `P280`) hosting bulk $U(2)\times U(1)_Y$ gauge fields, chiral + vectorlike wall fermions, emergent 4D $SU(2)$ Wilson-line solitons ($\pi + E_4 + \omega$), and two-face induced tetrads $(E_+, E_-)$ |
+| Vacuum / dynamics | Tier 1 actions per sector ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 4); compatibility workspaces (`P276`–`P279`) explicitly separated from dynamical PDE/BVP derivations |
+| Particle | $B = 1..4$ topological chiral solitons (baryons & light nuclei) stabilized by induced $E_4$ + 5D CS $\omega_\mu$; vectorlike 4D wall electron ($0.511\ \mathrm{MeV}$) + minimal anomaly-free 5-Weyl chiral set |
+| Charge | Anomaly-free wall charges (including anomaly-forced fractional quark hypercharges `P279`) + topological baryon number $B \in \mathbb{Z}$ via $Q = B/2 + I_3$ |
+| Derrick escape | Induced 5D YM Skyrme $E_4$ + 5D CS $\omega_\mu$ baryon repulsion (physical scale, `P280`); `v0.1.0` toy Set A persistence validated in-platform ([M13.2](research/findings/m13_2_maintainer_review.md)) |
+| Clock | 2D axisymmetric non-rigid sub-pion rotating soliton branch ($\Omega_h = 0.93505 < m_\pi = 1$, `P271`), dynamically evolved in 3D (`M13.5`, author-side) |
+| EM | Massless Neumann 4D photon on the single warped slab (`P280`, zero supplied dielectric $Z$; requires positive visible-face kinetic matching input $\Delta(1/e_4^2) = 10.8443$ at $b = 2.0$) |
+| Quantum | 720° WZW spin-$\frac{1}{2}$ sign $(-1)^{N_c B}$ (`P277`), collective quantization + exact toroidal $\omega$ inertia (`P268`, `P281`), radial Hydrogen orbitals (`P276`) |
+| Gravity | Two-face induced Hassan-Rosen / two-tetrad EFT (`P274` Attempt `0002`, $\chi = 6.80\times 10^{-6}$ at $\Lambda_-/\Lambda_+ = 1/420$), numerical geodesic deflection/Shapiro & shared $c_{\mathrm{dS}}=1$ zero-bare-$\Lambda$ self-acceleration (`P275`); non-perturbative fermion-to-tetrad measure remains open |
+| Free parameters | Listed sector by sector in [`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 6 (zero fitted baryon parameters beyond $N_c = 3$ and PDG $f_\pi, m_\pi, m_\rho$; 1 real modulus $T$ in `P281` B2 holdout) |
+| Lab anchor | Anchored to PDG $(f_\pi = 92.4, m_\pi = 139.57, m_\rho = 775.26)\ \mathrm{MeV}$ (`P272`, `P280`–`P281`) |
+| Formal artifacts | `16` Lean 4.37.1 modules (`677` checked theorem declarations, zero `sorry`), `28/28` reproducible Python/SymPy/SciPy oracles, plus archived RTX 3070 CuPy GPU scripts/receipts (`v0.2.0`, author-side) |
+| Next falsifier | Universal minimal-YM bound $\mathrm{KSRF\text{-}II} \ge 3/2$ (`P280`), pion-only $g_A^2(\mu_S/\mu_V) = 0.06985$ (`P281`), plus the four `v0.1.0` falsifiers ([`m13_theory_canonical.md`](research/m13_theory_canonical.md) § 9) |
 
 ## Decision-Relevant Attributes
 
-| Attribute | M13 |
+| Attribute | M13 (`v0.2.0`) |
 | --- | --- |
-| The defining open problem | The first prediction of a measured value ([`research/m13_background.md`](research/m13_background.md) § 2) |
-| How a cell moves | A row's observable computed on the column's own process in-platform, with the supplied pieces named ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 8) |
-| Predictions | Structural and dimensionless statements only (the author's ledger). No particle mass and no coupling is predicted or fitted |
-| Supplied, not produced | Both gravity actions, the soliton's four parameters, the wall potential and dielectric profile, the charge set, the supersymmetric regulator (the author's table) |
+| Defining progress since `v0.1.0` | Eliminated both opposite supplied dielectrics (`P280`), resolved all four `v0.1.0` Help Wanted items (`P271`–`P273`, `P276`), and produced genuine zero-fit/overconstrained quantitative predictions (`P280`–`P281`: $m_{a_1}/m_\rho = 1.668$ on 6D $\mathrm{AdS}_6$ probe, $\mu_p/\mu_n = -1.522$ vs $-1.460$, $T^2/\mathbb{Z}_2$ $m_\tau/m_\mu = 19.12$ vs $16.82$) |
+| How a cell moves | A row's observable computed on the column's own process in-platform, with supplied pieces and compatibility scope named ([`research/m13_theory_canonical.md`](research/m13_theory_canonical.md) § 8) |
+| Remaining open frontiers | Bulk NEC of 5D $\cosh$ vs infinite-probe photon norm of 6D $\mathrm{AdS}_6$; full 5D YM tower instanton stability; non-perturbative fermion-to-tetrad measure; dynamical Higgs-mode selection & inverted `(k=0, k=4)` flavor ordering; 1-loop 3D soliton Casimir determinant |
 
 ## Field Configuration of Particles
 
 Standing demand: state the field configuration of each particle, and whether it
 uses topological vortices.
 
-| Particle | Configuration in Emergence | Topological vortex? |
+| Particle | Configuration in Emergence (`v0.2.0`) | Topological vortex? |
 | --- | --- | --- |
-| The $B = 1$ soliton | $U = \exp(i F(r) \hat{\mathbf{r}} \cdot \boldsymbol{\tau})$ with $F(0) = \pi$ and $F(\infty) = 0$, and a vector field $\omega_0(r)$ sourced by the baryon density. It is a parent-model object at toy ratios; the application does not claim it as a proton or a neutron | No vortex: a point-like texture with winding in $\pi_3(SU(2)) = \mathbb{Z}$ |
-| The wall fermions | Five massless chiral zero modes bound to the kink | No: they are bound by the kink's sign change |
-| Electron | None in `v0.1.0`: the unbroken chiral $U(1)$ leaves all five fermions massless | Not claimed |
+| Baryons & light nuclei ($B = 1..4$) | $SU(2)$ Wilson-line solitons $U(x)$ stabilized by induced $E_4$ + 5D CS $\omega_0(x)$: hedgehog ($B=1$), oblate torus ($B=2$), tetrahedron ($B=3$), cube ($B=4$) | No vortex: $\pi_3(SU(2)) = \mathbb{Z}$ skyrmion/instanton texture |
+| Wall chiral fermions & electron | Localized zero modes on the stereoma wall (`5` minimal chiral Weyl + vectorlike 4D electron $m_e = 0.511\ \mathrm{MeV}$) | No: bound by kink/stereoma mass profile |
+| Photon & $\rho/a_1$ mesons | Massless Neumann zero mode ($\gamma$) and Dirichlet KK modes ($\rho, a_1, \dots$) of 5D YM on $a(y) = \cosh(y/w)$ | No: transverse eigenmodes of the warped slab |
 
 ## Implementation Status
 
-Registered column. One `MODELS.md` cell is at ✅, particle stability, and the others are
-at 🚧; the per-row summaries are in
-[`MODELS.md` § Emergence (M13)](../../../MODELS.md#emergence-m13). Nothing below is an
-in-platform result, except the certification gate and the free evolution of M13.2.
+Registered column. One `MODELS.md` cell is currently at ✅ (Row 4, Particle stability,
+validated on `v0.1.0` toy Set A via [M13.2](research/findings/m13_2_maintainer_review.md));
+all other rows remain at 🚧 pending in-platform execution of `M13.3`–`M13.8`. Nothing
+below is an in-platform result except `M13.1` and `M13.2`.
 
 | Sector | Status |
 | --- | --- |
-| Wall, chiral fermions, $U(1)$ | 🚧 Author-side. The charge sums were recomputed by the maintainers |
-| The soliton in free evolution | ✅ [M13.2](research/findings/m13_2_method_note.md), author-run, recomputed by the maintainers ([review](research/findings/m13_2_maintainer_review.md)): it persists at the toy benchmark, and collapses without its vector field |
-| Soliton statics and rotor | 🚧 Author-side. The margin of the pure-shear kernel and the rotor arithmetic were recomputed by the maintainers; the static soliton's boundary-value problem was solved in M13.1 |
-| Gravity | 🚧 Author-side, on supplied actions |
-| Ultraviolet Lorentz protection | 🚧 Author-side. A diagnostic module, not yet realized on the wall (the author's statement) |
-| Certification gate | ✅ [M13.1](research/findings/m13_1_method_note.md): the static soliton at two parameter sets, recomputed in clean rooms, returns the author's seven values within the tolerances. It moves no cell |
+| Certification gate (`M13.1`) | ✅ Closed 2026-12-22 on `v0.1.0` ([note](research/findings/m13_1_method_note.md)); moves no cell |
+| Soliton free evolution (`M13.2`) | ✅ Closed 2026-12-23 on `v0.1.0` toy Set A ([note](research/findings/m13_2_method_note.md), [review](research/findings/m13_2_maintainer_review.md)); Row 4 at ✅ with `v0.1.0` caveats |
+| Pair annihilation, Lorentz boost, non-rigid clock (`M13.3`–`M13.5`) | 🚧 Staged author-side 3D GPU runs (`collab/openwave-m13-3..5`), queued on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
+| Single-metric waves, zero-fit baryons & nuclei (`M13.6`–`M13.7`) | 🚧 Author-side verified in `v0.2.0` (`P280`–`P281`, `P276`–`P277`, `P279`), queued for in-platform submission |
+| 31-row compatibility & analytical/overconstrained suite (`M13.8`) | 🚧 Author-side verified in `v0.2.0` (`P275`–`P279`, `P281` B2), queued as a clearly labeled compatibility/analytical bundle |
 
 ## Roadmap
 
 | Task | What lands |
 | --- | --- |
-| M13.1 (closed 2026-12-22) | Certification gate: a maintainer-run recompute in clean rooms of the soliton's energies, inertias and shear stiffness from the written equations. Certifies the equations against the author's numbers and moves no cell. The one maintainer-run task of the column |
-| M13.2 (closed 2026-12-23) | The soliton in free evolution in three dimensions, run by the author. Particle stability moves to ✅ |
-| Later tasks | Created and ordered by the author on [`research/m13_roadmap.md`](research/m13_roadmap.md), and run on the author's compute |
-| Rendering | Not before a cell exists. Headless first |
+| M13.1 (closed 2026-12-22) | Certification gate on `v0.1.0` static soliton |
+| M13.2 (closed 2026-12-23) | Free evolution of `v0.1.0` toy Set A soliton (Row 4 $\to$ ✅) |
+| M13.3–M13.7 (queued, Track 1) | Pre-registered dynamical 3D/4D PDE & zero-fit BVP tasks on `v0.2.0` (Rows 1, 3, 4/clock, 8, 13–17, 29–30) |
+| M13.8 (queued, Track 2) | Bundled analytical, overconstrained flavor, and compatibility verification suite covering the remaining 21 rows of the 31-row matrix |
 
 ## Help Wanted
 
+All four `v0.1.0` Help Wanted items (measured-ratio soliton, non-rigid rotating
+clock, wall electron, and wall-realized supersymmetric regulator) now have
+author-side solutions in `v0.2.0` (`P271`–`P273`, `P276`, `P280`–`P281`). Open
+frontiers for independent contributors:
+
 | Contribution | What it would settle |
 | --- | --- |
-| The soliton at measured ratios | Whether the author's sub-threshold rotor line survives away from the toy parameter set |
-| Non-rigid and finite-rotation corrections to the rotor | The fourth falsifier, on the column's own soliton |
-| An electron: a vectorlike charged state on the wall | The largest gap in the column's particle rows |
-| Wall dynamics that realize the supersymmetric regulator, or a fixed point with $\gamma_* \ge 0.5$ | Whether the ultraviolet protection belongs to the model or stays a diagnostic |
-
-The author's own list is in the application; its first item was M13.1.
+| 1-loop 3D soliton Casimir determinant & dressed clock lifetime | Whether quantum loop shifts match the $-30\%$ to $-40\%$ soliton mass renormalization window |
+| Full 5D YM tower + CS instanton evolution | Whether `P280`'s baryon core remains stabilized beyond the $\pi + E_4 + \omega$ truncation |
+| Non-perturbative fermion-to-tetrad path-integral measure | Whether $S_{\mathrm{EH}}[E_\pm]$ emerges dynamically without supplied kinetic terms (`P270`/`P274`) |
+| Dynamical Higgs-mode & modulus selection on $T^2/\mathbb{Z}_2$ | Whether a potential selects $(4,5,-9)$ $k=4$ and resolves the inverted `(k=0, k=4)` flavor ordering (`P281` B2) |
 
 Flow: [`ONBOARDING_MODELS.md`](../../../ONBOARDING_MODELS.md) STEP 3, then
 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md): fork, branch, pull request, DCO

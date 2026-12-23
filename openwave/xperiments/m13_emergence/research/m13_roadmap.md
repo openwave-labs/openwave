@@ -9,26 +9,32 @@
 
 ## BACKLOG
 
-> Every row is the author's to create, in the pull request that brings the task, and runs on the author's compute.
+> Queued `v0.2.0` matrix program, split into Track 1 (dynamical 3D/4D PDE & zero-fit BVP tasks, `M13.3`–`M13.7`) and Track 2 (bundled compatibility & analytical/overconstrained verification subset, `M13.8`). Each runs on author compute after task-level pre-registration.
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 M13.3 | Pair annihilation vs. repulsive rebound (3D GPU) | Track 1 (Row 8): unconstrained 8-arm 3D free evolution of $B=+1/-1$ annihilation (rest and head-on) versus $B=+1/+1$ repulsive rebound on the toy Set A action; author compute staged on `collab/openwave-m13-3` with hardened replay and 4 mutation controls | `v0.2.0` pin PR + task pre-registration |
+| 🚧 M13.4 | Boosted Lorentz contraction and wall UV protection | Track 1 (Row 3): 10-arm 3D boosted soliton Lorentz contraction ($0.015\%$–$0.204\%$ on $120^3$) with magnetic pinch controls (`collab/openwave-m13-4`) paired with `P273` Attempt `0002` 5D $\mathcal{N}=1$ BPS wall sequestering ($\Delta c = 1.23\times 10^{-17}$) | `v0.2.0` pin PR + task pre-registration |
+| 🚧 M13.5 | Non-rigid sub-pion rotating soliton clock | Track 1 (Row 4/clock): `P271` 2D axisymmetric branch ($\Omega_h = 0.93505 < m_\pi = 1$) verified in 6-arm 3D free evolution up to $160^3$ ($4.008$ turns, $0.191\%$ frequency match, toroidal reversal control; staged on `collab/openwave-m13-5`) | `v0.2.0` pin PR + task pre-registration |
+| 🚧 M13.6 | Single-metric Maxwell waves, AdS6 probe, and pion Klein-Gordon | Track 1 (Rows 29–30): `P280` 5D warped slab ($b=2.0$, zero supplied dielectric) Neumann photon and Dirichlet $\rho$ wavepackets, NEC-exact 6D $\mathrm{AdS}_6$ flavor probe ($m_{a_1}/m_\rho = 1.668$), universal $\mathrm{KSRF\text{-}II} \ge 3/2$, and `P276` 3D $64^3$ $S^3$ pion Klein-Gordon | `v0.2.0` pin PR + task pre-registration |
+| 🚧 M13.7 | Zero-fit 5D CS baryons, split barrier, deuteron, and nuclei | Track 1 (Rows 1, 13–17): `P280`–`P281` zero-fit 5D CS $B=1$ BVP + toroidal inertia ($\mu_p/\mu_n = -1.522$, $\langle r_n^2\rangle < 0$), 3D GPU $B=1$ split barrier (`P277`), bound $B=2$ deuteron ($+4.28\%$, axial $Q_d = +0.0458\ \mathrm{fm}^2$), and $B=3, 4$ binding curve (`P279`); includes `v0.2.0` Row 4 check if requested | `v0.2.0` pin PR + task pre-registration |
+| 🚧 M13.8 | Bundled 31-row compatibility and overconstrained analytical suite | Track 2 (Rows 2, 5–7, 9–12, 18–28, 31): single reproducible bundle covering `P275` geodesic optics/DM proxy/HR self-acceleration, `P276` wall electron/EM/Hydrogen, `P277` WZW 720°/GMO, `P281` B2 overconstrained $T^2/\mathbb{Z}_2$ $(4,5,-9)$ flavor + `P278` PMNS ODE, and `P279` fractional quarks/flux-tube BVP/$V-A$ weak templates (compatibility scope labeled per row) | `v0.2.0` pin PR + task pre-registration |
 
 ## STATUS AT A GLANCE (2026-12-23)
 
 | Question | Answer |
 | --- | --- |
-| Where is M13? | Admitted 2026-12-21 ([discussion #815](https://github.com/openwave-labs/openwave/discussions/815)). Scaffolded by [T15](../../../../dev_docs/tasks/t15_task_details.md): the [briefing](../__M13_model_briefing.md), the [canonical](m13_theory_canonical.md) and the `MODELS.md` column, opened with every row at 🚧. The certification gate M13.1 closed on 2026-12-22. M13.2 moved one cell on 2026-12-23, particle stability, to ✅ |
-| What is the pinned candidate? | The paper of record (Zenodo 25399376) and the author's repository at `v0.1.0` (`e627fb6`), proposals `P254` to `P270`: a domain wall with chiral gauge matter, an Adkins-Nappi soliton sector and bimetric gravity |
-| What is the open problem? | No output is yet a prediction of a measured value |
-| What is supplied? | Both gravity actions, the soliton's four parameters, the wall potential and profile, the charge set and the supersymmetric regulator, by the author's table ([canonical](m13_theory_canonical.md) § 4) |
-| Who runs what? | Maintainers ran M13.1, the one maintainer-run task of the column. The author runs and brings every later task, on the author's own compute. Maintainers review, at maintainer pace |
+| Where is M13? | Admitted 2026-12-21 ([discussion #815](https://github.com/openwave-labs/openwave/discussions/815)). M13.1 closed 2026-12-22; M13.2 moved Row 4 (particle stability) to ✅ on 2026-12-23 on `v0.1.0`. Active candidate pin updated to `v0.2.0` (`a3d3139`) with `M13.3`–`M13.8` queued |
+| What is the pinned candidate? | [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.2.0` (`a3d3139`), proposals `P254`–`P281` (`16` Lean 4.37.1 modules / `677` theorems, `28/28` Python oracles), preserving `v0.1.0` (`e627fb6`, Zenodo 25399376) ancestry |
+| What changed in `v0.2.0`? | Single-metric warped slab replaces both opposite dielectrics (`P280`); non-rigid clock (`P271`), wall electron (`P272`/`P276`), wall BPS UV protection (`P273`), induced two-face mixing (`P274`), optics/cosmology (`P275`), and zero-fit hadron + overconstrained $T^2/\mathbb{Z}_2$ flavor predictions (`P281`) |
+| What is supplied? | Warped slab metric $a(y)=\cosh(y/w)$ (`b=2.0`, bulk-NEC-violating), face EM kinetic matching input $\Delta(1/e^2)=10.8443$, PDG meson anchors $(f_\pi, m_\pi, m_\rho)$, HR/tetrad structure, BPS superpotential, and discrete $(4,5,-9)$ flux selection ([canonical](m13_theory_canonical.md) § 4) |
+| Who runs what? | Maintainers ran M13.1 (the one maintainer-run task). The author runs `M13.2`–`M13.8` on author compute and submits replayable notes/scripts; maintainers review and update `MODELS.md` at maintainer pace |
 
 ## CONVENTIONS
 
 > Standing reading rules. Dated events live in [§ CHANGE-LOG](#change-log).
 
-**Spec of record.** [`m13_theory_canonical.md`](m13_theory_canonical.md), drafted from the paper of record, the author's repository at `v0.1.0`, commit `e627fb68cca78b54fb0bf9f22cd6f3396c600804`, and the author's posts whose hashes it records. The column scores one pinned candidate at a time: a changed action or an added sector is a new candidate with its ancestry kept.
+**Spec of record.** [`m13_theory_canonical.md`](m13_theory_canonical.md), pinned to [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.2.0` (`a3d31398b511c398764efdfff0bce338fec2ff65`), with `v0.1.0` (`e627fb68cca78b54fb0bf9f22cd6f3396c600804`) and the three archived application posts kept intact as ancestry. The column scores one pinned candidate at a time: a changed action or an added sector is a new candidate with its ancestry kept.
 
 **Task IDs.** `M13.<n>`, allocated by whoever creates the row, in the same pull request ([`ROADMAP_STANDARDS.md`](../../../../dev_docs/ROADMAP_STANDARDS.md) § 6). Every script, data file and finding carries the id of a registered row.
 
@@ -40,8 +46,8 @@
 
 | TaskID | Title | Description | Completed |
 | --- | --- | --- | --- |
-| ✅ [M13.1](tasks/m13_1_task_details.md) | Certification gate: the static B = 1 hedgehog of the Adkins-Nappi sector | Closed 2026-12-22. Clean rooms, working from the written equations alone, reproduce the author's seven values: energies and inertias within $3.1 \times 10^{-8}$ (tolerance $10^{-6}$), shear stiffness within $7.7 \times 10^{-8}$ (tolerance $10^{-4}$); no cell moves. Full record: [note](findings/m13_1_method_note.md) + [task](tasks/m13_1_task_details.md) | 2026-12-22 |
-| ✅ [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | ⚠️ Closed 2026-12-23. Primary G1–G5 pass on 3D free evolution at toy Set A (R2 $\max \lvert \Delta B \rvert / B_0 \le 8.3\times 10^{-4}$, box shift $0.0023\%$, C0 collapses at $t \approx 0.5$); G6 qualitative corroboration (logged Verlet/D2 deviations, not literal §5 pass); row 4 moves to ✅. Full record: [note](findings/m13_2_method_note.md) + [task](tasks/m13_2_task_details.md) + [review](findings/m13_2_maintainer_review.md) | 2026-12-23 |
+| ✅ [M13.1](tasks/m13_1_task_details.md) | Certification gate: the static B = 1 hedgehog of the Adkins-Nappi sector | Closed 2026-12-22 (`v0.1.0`). Clean rooms, working from the written equations alone, reproduce the author's seven values: energies and inertias within $3.1 \times 10^{-8}$ (tolerance $10^{-6}$), shear stiffness within $7.7 \times 10^{-8}$ (tolerance $10^{-4}$); no cell moves. Full record: [note](findings/m13_1_method_note.md) + [task](tasks/m13_1_task_details.md) | 2026-12-22 |
+| ✅ [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | Closed 2026-12-23 (`v0.1.0` toy Set A). Primary G1–G5 pass on 3D free evolution (R2 $\max \lvert \Delta B \rvert / B_0 \le 8.3\times 10^{-4}$, box shift $0.0023\%$, C0 collapses at $t \approx 0.5$); G6 qualitative corroboration (logged deviations); maintainers recomputed gates and ran a second evolution; Row 4 moves to ✅. Record: [note](findings/m13_2_method_note.md) + [task](tasks/m13_2_task_details.md) + [review](findings/m13_2_maintainer_review.md) | 2026-12-23 |
 
 ## CHANGE-LOG
 
@@ -56,3 +62,5 @@
 **M13.2 EXECUTED & AUDITED: FINITE-WINDOW BOUNDED PERSISTENCE AT TOY SET A (2026-12-23).** Official v2 3D GPU run (`vantasnerdan/emergence@40355bba`) passed all primary gates G1–G5 across R1/R2/R3 and C0, with gate metrics from all 556 recorded primary samples independently recomputed by Marvin; two independent audit solvers (3D geodesic Velocity-Verlet and $(1+1)$D radial to $T = 100$) provide qualitative corroboration with protocol deviations logged honestly (no § 5 verdict label literally fits because D2 reads $B(0) = 0.860$ on R1 before evolution). Submitted for maintainer review on row 4.
 
 **ROW 4 MOVES TO ✅, THE COLUMN'S FIRST CELL (2026-12-23).** At the merge of [#827](https://github.com/openwave-labs/openwave/pull/827) the maintainers recomputed the gates from the raw samples and evolved the soliton by a second route, with a kick that has no mirror symmetry. It persists. The cell carries its caveats: a supplied action selected with Derrick stability as a criterion, toy parameters, a classical soliton claimed as neither electron nor nucleon. The [maintainer review](findings/m13_2_maintainer_review.md) has the numbers and the comparison with the other marked cells.
+
+**CANDIDATE PIN ADVANCED TO `v0.2.0` & 31-ROW MATRIX PROGRAM QUEUED (2026-12-23).** Moves the column specification from `v0.1.0` (`e627fb6`, preserved as frozen ancestry for M13.1/M13.2) to `v0.2.0` (`a3d3139`, proposals `P254`–`P281`, `16` Lean 4.37.1 modules / `677` theorems, `28/28` Python oracles). Adopts ONE canonical single-metric finite-$b$ warped stereoma action (`P280` Route A1, zero supplied dielectric $Z$, induced Skyrme $E_4$ + 5D CS $\omega_\mu$), lists wall Yukawa $g_Y$ in § 6, preserves Row 4's existing `v0.1.0` scope without touching `MODELS.md`, and queues Track 1 (`M13.3`–`M13.7` dynamical PDE/BVP/zero-fit tasks) alongside Track 2 (`M13.8` bundled 31-row compatibility and analytical/overconstrained verification suite).
