@@ -12,12 +12,13 @@ Re-verifies:
      and finite G5 crossings directly from `series` samples (rejecting any
      mismatch against embedded summaries; short dt remains summary-only).
   4. Exposing mutation controls (--mutate mag_drop | mag_flip | gauss_blowup |
-     c0_pinned | sample_gauss_blowup | sample_empty) that MUST exit 1.
+     c0_pinned | sample_gauss_blowup | sample_drop_interior | sample_empty)
+     that MUST exit 1.
 
 Usage:
   python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py
   python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --mutate mag_flip
-  python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_gauss_blowup
+  python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_drop_interior
 """
 
 from __future__ import annotations
@@ -135,16 +136,18 @@ def check_g2_arm(s: dict) -> bool:
     )
 
 
-EXPECTED_RUNS: dict[str, tuple[str, float]] = {
-    "R1_A0": ("A0", 30.0),
-    "R1_A2": ("A2", 30.0),
-    "R1_C0": ("C0", 15.0),
-    "R2_A0": ("A0", 30.0),
-    "R2_A1": ("A1", 30.0),
-    "R2_A2": ("A2", 30.0),
-    "R2_C0": ("C0", 15.0),
-    "R3_A0": ("A0", 30.0),
-    "R3_A2": ("A2", 30.0),
+REGISTERED_CFL = 0.22
+# (N, L, arm, T, sample_dt) for each of the 9 pre-registered primary runs
+EXPECTED_RUNS: dict[str, tuple[int, float, str, float, float]] = {
+    "R1_A0": (64, 8.0, "A0", 30.0, 0.5),
+    "R1_A2": (64, 8.0, "A2", 30.0, 0.5),
+    "R1_C0": (64, 8.0, "C0", 15.0, 0.25),
+    "R2_A0": (96, 8.0, "A0", 30.0, 0.5),
+    "R2_A1": (96, 8.0, "A1", 30.0, 0.5),
+    "R2_A2": (96, 8.0, "A2", 30.0, 0.5),
+    "R2_C0": (96, 8.0, "C0", 15.0, 0.25),
+    "R3_A0": (96, 12.0, "A0", 30.0, 0.5),
+    "R3_A2": (96, 12.0, "A2", 30.0, 0.5),
 }
 
 
@@ -195,10 +198,13 @@ def _values_match(a: object, b: object, rtol: float = 1e-12) -> bool:
 def recompute_arm_from_series(
     run_id: str,
     run_obj: dict,
+    expected_N: int,
+    expected_L: float,
     expected_arm: str,
     expected_T: float,
+    expected_sample_dt: float,
 ) -> tuple[dict, list[str]]:
-    """Recompute all summary metrics directly from `series` and verify against embedded summary."""
+    """Recompute all summary metrics directly from `series` and verify exact schedule + embedded summary."""
     errors: list[str] = []
     embedded = run_obj.get("summary")
     series = run_obj.get("series")
@@ -208,6 +214,13 @@ def recompute_arm_from_series(
         return {"complete": False, "nonfinite_at": None}, [f"{run_id}: missing summary dict"]
     if not isinstance(series, list) or len(series) < 2:
         return {"complete": False, "nonfinite_at": None}, [f"{run_id}: empty or truncated series"]
+
+    h = expected_L / expected_N
+    n_steps = int(round(expected_T / (REGISTERED_CFL * h)))
+    dt = expected_T / n_steps
+    sample_every = max(1, int(round(expected_sample_dt / dt)))
+    expected_steps = list(range(0, n_steps, sample_every)) + [n_steps]
+    expected_times = [step * dt for step in expected_steps]
 
     nonfinite_at = None
     prev_t = None
@@ -228,9 +241,24 @@ def recompute_arm_from_series(
     if nonfinite_at is not None:
         return {"complete": False, "nonfinite_at": nonfinite_at}, errors
 
+    schedule_ok = len(series) == len(expected_times)
+    if not schedule_ok:
+        errors.append(
+            f"{run_id}: series length {len(series)} != expected schedule length {len(expected_times)} "
+            f"(N={expected_N}, L={expected_L}, n_steps={n_steps}, sample_every={sample_every})"
+        )
+    else:
+        for idx, (obs, t_exp) in enumerate(zip(series, expected_times)):
+            if not _values_match(float(obs["t"]), t_exp, rtol=1e-11):
+                schedule_ok = False
+                errors.append(
+                    f"{run_id}: schedule mismatch at index {idx} (t={obs['t']!r}, expected={t_exp!r})"
+                )
+                break
+
     t_end = float(series[-1]["t"])
-    complete = abs(t_end - expected_T) <= 1e-9
-    if not complete:
+    complete = schedule_ok and abs(t_end - expected_T) <= 1e-9
+    if abs(t_end - expected_T) > 1e-9:
         errors.append(f"{run_id}: final sample t={t_end} does not match expected T={expected_T}")
 
     s0 = series[0]
@@ -272,6 +300,12 @@ def recompute_arm_from_series(
                 c0_first_collapse_at = t_cur
 
     rec = {
+        "N": expected_N,
+        "L": expected_L,
+        "h": h,
+        "dt": dt,
+        "n_steps": n_steps,
+        "sample_every": sample_every,
         "arm": expected_arm,
         "T": expected_T,
         "complete": complete,
@@ -313,7 +347,16 @@ def main() -> int:
     ap.add_argument("--full-json", type=Path, default=None, help="Optional full m13_2_results_v2.json")
     ap.add_argument(
         "--mutate",
-        choices=("none", "mag_drop", "mag_flip", "gauss_blowup", "c0_pinned", "sample_gauss_blowup", "sample_empty"),
+        choices=(
+            "none",
+            "mag_drop",
+            "mag_flip",
+            "gauss_blowup",
+            "c0_pinned",
+            "sample_gauss_blowup",
+            "sample_drop_interior",
+            "sample_empty",
+        ),
         default="none",
         help="Exposing mutation control (non-'none' must exit 1).",
     )
@@ -323,7 +366,7 @@ def main() -> int:
     mag_ok, mag_info = check_p268_magnetic_force(mag_sign=mag_sign)
 
     sample_errors: list[str] = []
-    if args.mutate in ("sample_gauss_blowup", "sample_empty") and args.full_json is None:
+    if args.mutate in ("sample_gauss_blowup", "sample_drop_interior", "sample_empty") and args.full_json is None:
         print(f"FAIL  --mutate {args.mutate} requires --full-json (fail closed)")
         return 1
 
@@ -333,13 +376,16 @@ def main() -> int:
         if args.mutate == "sample_gauss_blowup":
             # Corrupt a single R2_A2 sample while leaving embedded summaries completely untouched.
             runs["R2_A2"]["series"][-1] = dict(runs["R2_A2"]["series"][-1], gauss_rel_core=0.12)
+        elif args.mutate == "sample_drop_interior":
+            # Delete a single strictly-interior R2_A0 sample (index 4, t=1.98044) keeping summaries untouched.
+            runs["R2_A0"]["series"] = [s for idx, s in enumerate(runs["R2_A0"]["series"]) if idx != 4]
         elif args.mutate == "sample_empty":
             # Empty an arm's series while leaving embedded summaries completely untouched.
             runs["R2_A0"]["series"] = []
 
         summaries: dict[str, dict] = {}
         n_samples = 0
-        for run_id, (exp_arm, exp_T) in EXPECTED_RUNS.items():
+        for run_id, (exp_N, exp_L, exp_arm, exp_T, exp_sdt) in EXPECTED_RUNS.items():
             if run_id not in runs:
                 sample_errors.append(f"missing required run '{run_id}'")
                 summaries[run_id] = {"complete": False, "nonfinite_at": None}
@@ -347,7 +393,7 @@ def main() -> int:
             ser = runs[run_id].get("series")
             if isinstance(ser, list):
                 n_samples += len(ser)
-            rec, errs = recompute_arm_from_series(run_id, runs[run_id], exp_arm, exp_T)
+            rec, errs = recompute_arm_from_series(run_id, runs[run_id], exp_N, exp_L, exp_arm, exp_T, exp_sdt)
             summaries[run_id] = rec
             sample_errors.extend(errs)
         dt_check = doc["dt_check"]

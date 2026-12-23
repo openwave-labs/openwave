@@ -152,5 +152,6 @@ python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --
 # 3. Full raw JSON sample-level recomputation (against pinned m13_2_results_v2.json; sample-only mutations must exit 1)
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_gauss_blowup
+python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_drop_interior
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_empty
 ```
