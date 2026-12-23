@@ -41,6 +41,7 @@ where $T(u, v, w)_a = \epsilon_{abcd} u_b v_c w_d$, $\Phi\cdot F_{\mathrm{int}} 
 ```
 
 **Spatial discretization, ledger, and Gauss constraint:**
+
 - Cell-centered periodic 3D Cartesian grid $x_i = -L/2 + (i + 1/2)h$.
 - $D_4$: 4th-order skew-symmetric central first derivative (used for `grad`, `div`, `curl`, $B^\mu$, $F_{\mathrm{int}}$). $\Delta_4$: 5-point 4th-order symmetric negative-semidefinite Laplacian (distinct from $D_4\cdot D_4$).
 - Off-constraint positive energy ledger uses $-\frac{1}{2}\Phi\cdot\Delta_4\Phi$ for pion gradients so $\dot H = -\int \gamma(\lvert \dot\Phi \rvert^2 + \lvert \mathbf{E}_\omega \rvert^2) d^3x$ holds semidiscretely even off $\mathcal{G} = 0$.
@@ -51,7 +52,7 @@ where $T(u, v, w)_a = \epsilon_{abcd} u_b v_c w_d$, $\Phi\cdot F_{\mathrm{int}} 
 
 ## 2. Equation-to-Code Map
 
-All primary physics lives in one small auditable module (`m13_2_physics.py`, 458 lines) pinned at [`vantasnerdan/emergence@40355bba`](https://github.com/vantasnerdan/emergence/tree/40355bba4561d082b94621f26b3bfab4c06553da/openwave-m13-2):
+All primary physics lives in one small auditable module (`m13_2_physics.py`, 471 lines) pinned at [`vantasnerdan/emergence@40355bba`](https://github.com/vantasnerdan/emergence/tree/40355bba4561d082b94621f26b3bfab4c06553da/openwave-m13-2):
 
 | Term / Observable | Function | Pinned Source Link |
 | --- | --- | --- |
@@ -90,6 +91,8 @@ Executed on an RTX 3070 workstation (`cupy-14.3.0`, float64; total wall time 2,6
 
 ### 3.2 Pre-Registered Gate Tally (G1–G6)
 
+The gates as amended on 2026-12-23, after the R1 pilot and once after the launch: see the [Deviations Log](../tasks/m13_2_task_details.md#deviations-log).
+
 | Gate | Status | Quantitative Evidence |
 | --- | --- | --- |
 | **G1** (free persistence on R2 A0, A1, A2) | ✅ **PASS** | Complete finite $t \in [0, 30]$; $B(0) \in [0.9962, 0.9969]$; $\max \lvert \Delta B \rvert / B_0 \le 8.29\times 10^{-4}$; $\max \lvert B_- \rvert / B_+ \approx 1.15\times 10^{-7}$ ($\le 1.16\times 10^{-7}$); $f_{\mathrm{core}} \ge 0.982$; $E_{\mathrm{abs}}/H_0 \le 0.198\%$; late $\bar r_{\mathrm{rms},B^+} = 0.4052\text{--}0.4053$ ($\lt 0.16\%$ from continuum $0.40582$). |
@@ -108,6 +111,8 @@ Executed on an RTX 3070 workstation (`cupy-14.3.0`, float64; total wall time 2,6
 - Measured QCD parameter ratios ($m_\pi/f_\pi \approx 1.5, m_V/f_\pi \approx 8.5$): all runs use the disclosed `v0.1.0` toy benchmark $(1, 1, \sqrt{3}, 15)$.
 - Dynamical rotating solitons ($\Omega \gt 0$), multi-soliton ($B = 2$) scattering, electromagnetic $U(1)$ coupling, or quantum-loop / Casimir corrections.
 - Inner radial quantile bounds (as noted in `m13_2_task_details.md`, `f_core` bounds outward dispersion beyond $2 r_0$, not inner central contraction).
+- Perturbations without mirror symmetry: A0, A1 and A2 keep the three mirror planes of the grid, so no arm kicks a translation, a rotation or an odd-parity mode (maintainer note, 2026-12-23; the [maintainer review](m13_2_maintainer_review.md) ran one such kick).
+- A1 on R1 or R3: the radial compression ran in three dimensions on R2 only, so G3 and G4 rest on A0 and A2 (maintainer note, 2026-12-23).
 - No `MODELS.md` cell status is asserted here; maintainers decide row 4 at review.
 
 ---
@@ -119,6 +124,7 @@ Two independent audit passes were conducted (both preserved verbatim at `vantasn
 ### 5.1 Independent Solver Pass (Separate Agent, Zero Primary Code Read)
 
 Built from scratch from `m13_2_task_details.md` alone:
+
 1. **3D Cartesian 2nd-order central FD + 2nd-order geodesic Velocity-Verlet** (`cartesian_3d_audit.py` on R1, `cartesian_3d_r2_audit.py` on R2; Dirichlet vacuum-ghost boundaries; older 4-test G1 subset using fixed-origin clipped signed second moment, without $B^+$ centroid or `f_core`):
    - Unsponged $\Delta t$-halving on R1 ($T=4$): exact 2nd-order convergence $p = 2.00$ ($1.112\times 10^{-5} \to 2.774\times 10^{-6}$).
    - **Disclosed coarse-grid R1 ($h=0.125$) misses & raw D2 $B(0)$ bias:** Raw 2nd-order `B(0) = 0.8600` (R1) / `0.9350` (R2) fails literal G1 `[0.98, 1.02]` before stepping due to $O(h^2)$ derivative-readout bias (unrenormalized). On coarse R1, A0/A2 also brushed the 4-test thresholds ($\min \phi_0 = -0.8954 / -0.8936$, A2 $\max \lvert \Delta B \rvert / B_0 = 5.008\%$, $\max \mathcal{G}_{\mathrm{rel}} = 0.0612 / 0.0629$).

@@ -1,0 +1,30 @@
+{
+ "task": "M13.2",
+ "route": "maintainer recompute",
+ "written": "2026-12-23T15:17:13Z",
+ "base": "111d33d4996f9320780b2f1e146c5b3aeaa9d333",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "numba": "0.67.0"
+ },
+ "script_sha256": "a709c0b5b8466bc5792882abf39738f2513d6fc2b0bb67e435a36dad96a8b107",
+ "output_sha256": "c411282cbeb856f4dcb1be03a8c8d31cd0bf1cb730d81bd879c0ea4911a66f58",
+ "commands": [
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case a0_r1 --out a0_r1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case lop_r1 --out lop_r1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case lop_r2 --out lop_r2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case lop_r3 --out lop_r3.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case lop_r1_g10 --out lop_r1_g10.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case lop_r1_g25 --out lop_r1_g25.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case c0_r1 --out c0_r1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case c0_r2 --out c0_r2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case dt_1 --out dt_1.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case dt_2 --out dt_2.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --case dt_4 --out dt_4.json",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py --merge a0_r1.json lop_r1.json lop_r2.json lop_r3.json lop_r1_g10.json lop_r1_g25.json c0_r1.json c0_r2.json dt_1.json dt_2.json dt_4.json --out m13_2_maintainer_recompute.json"
+ ],
+ "exit_codes": "all 0",
+ "note": "The runs were made before the last formatter pass and one docstring edit; case dt_1, rerun after both, returns the same bytes."
+}

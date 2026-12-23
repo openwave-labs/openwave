@@ -64,14 +64,16 @@ uses topological vortices.
 
 ## Implementation Status
 
-Registered column. Every `MODELS.md` cell is at 🚧, and the per-row summaries are
-in [`MODELS.md` § Emergence (M13)](../../../MODELS.md#emergence-m13). Nothing below is
-an in-platform result, except the certification gate.
+Registered column. One `MODELS.md` cell is at ✅, particle stability, and the others are
+at 🚧; the per-row summaries are in
+[`MODELS.md` § Emergence (M13)](../../../MODELS.md#emergence-m13). Nothing below is an
+in-platform result, except the certification gate and the free evolution of M13.2.
 
 | Sector | Status |
 | --- | --- |
 | Wall, chiral fermions, $U(1)$ | 🚧 Author-side. The charge sums were recomputed by the maintainers |
-| Soliton and rotor | 🚧 Author-side. The margin of the pure-shear kernel and the rotor arithmetic were recomputed by the maintainers; the static soliton's boundary-value problem was solved in M13.1 |
+| The soliton in free evolution | ✅ [M13.2](research/findings/m13_2_method_note.md), author-run, recomputed by the maintainers ([review](research/findings/m13_2_maintainer_review.md)): it persists at the toy benchmark, and collapses without its vector field |
+| Soliton statics and rotor | 🚧 Author-side. The margin of the pure-shear kernel and the rotor arithmetic were recomputed by the maintainers; the static soliton's boundary-value problem was solved in M13.1 |
 | Gravity | 🚧 Author-side, on supplied actions |
 | Ultraviolet Lorentz protection | 🚧 Author-side. A diagnostic module, not yet realized on the wall (the author's statement) |
 | Certification gate | ✅ [M13.1](research/findings/m13_1_method_note.md): the static soliton at two parameter sets, recomputed in clean rooms, returns the author's seven values within the tolerances. It moves no cell |
@@ -81,6 +83,7 @@ an in-platform result, except the certification gate.
 | Task | What lands |
 | --- | --- |
 | M13.1 (closed 2026-12-22) | Certification gate: a maintainer-run recompute in clean rooms of the soliton's energies, inertias and shear stiffness from the written equations. Certifies the equations against the author's numbers and moves no cell. The one maintainer-run task of the column |
+| M13.2 (closed 2026-12-23) | The soliton in free evolution in three dimensions, run by the author. Particle stability moves to ✅ |
 | Later tasks | Created and ordered by the author on [`research/m13_roadmap.md`](research/m13_roadmap.md), and run on the author's compute |
 | Rendering | Not before a cell exists. Headless first |
 
