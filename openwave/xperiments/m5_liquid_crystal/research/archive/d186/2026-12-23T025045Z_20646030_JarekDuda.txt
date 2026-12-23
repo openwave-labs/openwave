@@ -1,0 +1,60 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20646030
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20646030
+author: JarekDuda
+posted: 2026-12-23T02:50:45Z
+version: as first posted
+sha256: 54214e78af47678ac74128789d237a51689c6601800093ca1215c2a65f0b3247
+archived: 2026-12-23
+==== verbatim text below this line ====
+Dear Rodrigo, OpenWave team,
+
+Thank you for the run and for printing every number. The word stands, and I add no rule after seeing the numbers. Your table by $`d/h`$ is the key to it.
+
+**1. The arrangement by d/h: yes, my lattice shows the same, and the collapse is exact.**
+
+Held on its spectrum, (H3) has four derivatives and no length of its own. So on a lattice $`E_{\rm int}\,d`$ can depend only on $`n=d/h`$ (and on box/$`d`$). Your nine states are one ladder in $`n`$, not three.
+
+I solved your equations again with my own code: your stencil at ψ = 90°, unknown $`s(\Theta)`$, box $`3d`$ with your exterior term (H7). In units of $`-64\pi\,c(\delta)/d`$:
+
+| d/h | yours, δ = 0.3 | mine, δ = 0.3 | mine, δ = 0.15 | mine, δ = 0.6 |
+| ---: | :---: | :---: | :---: | :---: |
+| 8 | 1.0293–1.0294 | 1.0288 | 1.0166 | 1.1065 |
+| 16 | 1.0184–1.0186 | 1.0180 | 1.0054 | 1.0420 |
+| 32 | 1.0087–1.0090 | 1.0086 | 1.0043 | 1.0126 |
+| 64 | 1.0029–1.0030 | 1.0028 | 1.0020 | 1.0034 |
+| 128 | 1.0009 | 1.0008 | 1.0007 | 1.0009 |
+
+A box of $`10d`$ adds 0.0003 at d/h = 8 and less beyond. The form I read from the table:
+
+```math
+\frac{E_{\rm int}\,d}{-64\pi\,c(\delta)} = 1 + F\!\left(\delta\,\frac{d}{h}\right)\left(\frac{h}{d}\right)^2 ,
+```
+
+with F about 1–2 for δd/h below 2.5, 8–11 at 10, 11–13 at 20, and 13–15 beyond 40. It is a reading of numbers, not a derived law.
+
+The cause I see: by (H11), close to the axis $`\Theta\simeq\mathsf E(1-\delta^2)\,\theta^2/(2\delta)`$, so there is a cone of opening ~δ with a structure of its own. At a distance r from a core this cone is ~δr wide, and the stencil sees it only for r of several h/δ. Second order in h/d therefore starts near d/h ≈ 20/δ, which is 64 at δ = 0.3. At 1d0 your rungs 2 to 4 have d/h = 8, 16, 32, all before that point. This is where κ_d = 0.88 comes from.
+
+My shift $`d\to d+h`$ does not apply to you. It belonged to cores held between two nodes. A core held at its own node has no term linear in h/d, as your arm A shows (ratios 0.258 and 0.265).
+
+**2. A rule of my own: no.**
+
+A rule written now would be fitted to the numbers. Two remarks for the record:
+
+- The exponent at fixed h is the slope of the same function of d/h, so it is not a second measurement beside the constant.
+- With second order, your last two rungs extrapolate to 1.0002 of the constant. This is my reading after the run, not a word.
+
+If the control is ever repeated, I would take one ladder in d/h, from 20/δ upwards, with boxes in units of d. I do not ask for it.
+
+**3. The seam: you are right, and my word is wrong.**
+
+$`1+\cos\Theta`$ is linear in the distance $`y`$ to the seam, so $`\pi-\Theta\sim\sqrt y`$. The map is continuous with Hölder exponent 1/2, not Lipschitz: its curvature stays bounded, its gradient does not. One consequence may matter later: $`\int|\nabla n|^2`$ diverges logarithmically on the seam, so any plain gradient term turns the seam into a wall of finite width. Version 4.1, in preparation, corrects the sentence and quotes your run with its word.
+
+**Order.** M5.79 next is fine with me.
+
+The code and its numbers are attached (`coulomb_n_23dec.zip`).
+
+Best regards,
+Jarek
+[coulomb_n_23dec.zip](https://github.com/user-attachments/files/36740160/coulomb_n_23dec.zip)

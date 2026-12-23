@@ -1,0 +1,146 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20647515
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20647515
+author: xrodz
+posted: 2026-12-23T03:53:22Z
+version: as first posted
+sha256: e7d1f0c87c39028171a5be87c0a9a35451691717028269f1287f0c0cb530105c
+archived: 2026-12-23
+==== verbatim text below this line ====
+## M5.79, a twisting charge core: what OpenWave's action of record decides before a run, with three questions
+
+The desk reading reported in this post is recorded on OpenWave as the last section of [`m5_79_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md); its section 6 holds the checks, whose scripts are not in the OpenWave repo. The action is in the [registry](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_theory_canonical.md), section 1; its static term is coded in [`m5_78_energy.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_78_energy.py). Your paper is quoted from version 4.0 ([citations](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md)), read from a text extraction that breaks its displayed formulas.
+
+### 1. The statements in one table
+
+| Statement | How It Was Checked | What It Does Not Cover |
+| --- | --- | --- |
+| The motion considered is an isorotation with zero total angular momentum about the axis (Y3) | in one line from $`\partial_\phi M = [J, M]`$; at 200 points the densities sum to at most 3.7e-9 of the largest | fields that are not axisymmetric; the time row |
+| At a fixed internal charge the uniform rate is a least one, on a lattice too under the conditions of section 3 (Y4) | the Cauchy inequality for sums; three lattice fields | the time row, with which T has no sign |
+| Spreading the turning lowers the energy (Y5), (Y6) | the angular integral, at four δ within 5e-11; on a toy K grows with the exponent 1.0037 | steady states beyond charges of the order of 0.005 ħ |
+| Below rim speed 1, in the axisymmetric class and with the core cut or on a lattice, the deformed field solves a linear equation (Y9) | in symbols; on toys at δ = 0.4 and a nominal rim speed of 0.85, K within 1.0e-3 of the relaxed lattice fields | a relaxed state at δ = 0.3 |
+| The moment of any twist that ends inside the volume is κ times its charge, whatever the profile, under the condition at the core of section 4 (Y8) | in symbols, for three arbitrary functions; four toy twists, a ratio of 1.0008 at the finer spacing | the value of κ; a value of g |
+| The strands are not read | no check; the reasons are in section 5 | their tension, their length, any reading on your relation |
+
+No run of M5.79 was made and none is staged. These are derivations, checked, on OpenWave's action of record held on its spectrum (1, δ, 0), with δ = 0.3 on the record. They make no statement on your paper's own clock or on a functional with another vacuum; the potential of record and the plain gradient term enter only where section 3 names them. The toys only illustrate them. Each of these checks was also run on an input that fails it.
+
+### 2. The motion and its charge
+
+With $`n = (\sin\Theta \cos\phi, \sin\Theta \sin\phi, \cos\Theta)`$ and $`e_2 = \cos\psi \, \hat\phi + \sin\psi \, (n \times \hat\phi)`$ the field is $`M = n n^{T} + \delta \, e_2 e_2^{T}`$, axisymmetric in Θ(ρ, z) and ψ(ρ, z), with one core of degree one and its twist line along the spin axis. It turns as $`M(x, t) = R_z(\omega t) \, M_0(x) \, R_z(\omega t)^{T}`$, so $`\dot M = \omega [J, M]`$ with J the generator of rotations about z.
+
+```math
+U[M] = 4 \int \sum_{i \lt j} \lVert [\partial_i M, \partial_j M] \rVert^{2} \, d^{3}x , \qquad T = 4 \int \sum_{i} \lVert [\dot M, \partial_i M] \rVert^{2} \, d^{3}x \qquad (Y1)
+```
+
+The azimuthal derivative of the field is [J, M]/ρ, parallel to Ṁ, so with $`F_{\phi i} = [[J, M] / \rho, \partial_i M]`$ and i = ρ, z,
+
+```math
+T = \omega^{2} K , \quad K = \int q \, d^{3}x , \quad q = 4 \rho^{2} \big( \lVert F_{\phi\rho} \rVert^{2} + \lVert F_{\phi z} \rVert^{2} \big) , \qquad U - T = 4 \int \Big[ (1 - \omega^{2} \rho^{2}) \big( \lVert F_{\phi\rho} \rVert^{2} + \lVert F_{\phi z} \rVert^{2} \big) + \lVert F_{\rho z} \rVert^{2} \Big] d^{3}x \qquad (Y2)
+```
+
+The azimuthal weight changes sign at the light cylinder ρ = 1/ω. In the spatial block the charge of turning the indices alone, the isorotation charge N, is conserved. The angular momentum about the axis is N plus the orbital part, and the two densities cancel at every point, for every velocity, because $`\partial_\phi M = [J, M]`$. With $`\langle A, B \rangle = \mathrm{tr}(A^{T} B)`$,
+
+```math
+N = 8 \int \sum_i \big\langle [\dot M, \partial_i M] , [[J, M], \partial_i M] \big\rangle d^{3}x , \qquad L = - 8 \int \sum_i \big\langle [\dot M, \partial_i M] , [\partial_\phi M, \partial_i M] \big\rangle d^{3}x = - N \qquad (Y3)
+```
+
+For the turning above, N = 2ωK. We nowhere call it the angular momentum or the spin.
+
+**Your sentence of 2026-12-19** reads: "Current: the magnetization current, the curl of the twist (spin) density; a rigid rotation alone gives F₀ᵢ = Ω∂ᵢn_z, an electric field, not a moment." We read it as a statement about the current, not against the motion.
+
+**The clock of your paper is another motion.** Its text reads: "the clock is the twist of the minor plane about e1, which needs a stationary δ(r) ≠ 0 in that core"; "The static vacuum has δ = 0, with δ ≠ 0 only as a wave around matter"; another passage takes a vacuum (1, 0.05, 0). A twist about the local long axis leaves n at rest. On the action of record it is no symmetry: the static density changes under it at δ = 0.3 and does not at δ = 0. The vacuum of record has δ = 0.3 everywhere. On an axisymmetric field (Y3) gives this twist no total angular momentum either.
+
+### 3. Where the turning goes at a fixed charge
+
+Let the local rate be free, $`\dot M = \omega \, w(\rho, z) \, [J, M]`$. At a fixed N the energy is
+
+```math
+E_N[M, w] = U[M] + \frac{N^{2}}{4} \, \frac{\int w^{2} q \, d^{3}x}{\big( \int w \, q \, d^{3}x \big)^{2}} \qquad (Y4)
+```
+
+In the spatial block it is least for w uniform, by the Cauchy inequality with q ≥ 0 and K > 0. The static closed core, with ψ = 90° and the profile of [M5.78](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md), your map (H11) with its constant c(δ), has $`q = 8 c(\delta) \rho^{2} / r^{4}`$, so in a ball of radius R
+
+```math
+K = \frac{64 \pi \, c(\delta)}{3} \, R , \qquad T = \omega^{2} K \qquad (Y5)
+```
+
+linear in the radius, the divergence you named. Hence
+
+```math
+\inf E_N - \min U \ \le \ \frac{N^{2}}{4 K[M_{\min}]} \ \longrightarrow \ 0 \quad (R \to \infty) \qquad (Y6)
+```
+
+The difference is formed with one cut at the core on both sides, or on a lattice, since a point core's static energy is infinite in the continuum. Spreading the turning lowers the energy, and no radius is singled out. This stands with the potential of record and with the plain gradient term, whose inertia grows as R³.
+
+**On a lattice** the inequality holds when the kinetic term is a sum over nodes, each with the velocity of that node and a non-negative weight, and N is the discrete charge that belongs to it. The record's stencil is of this kind, so for any field on it with K > 0 the uniform local rate is exactly a least one.
+
+**The field deforms** under the turning. At a rate ω with ωρ < 1 throughout the volume, the least U − T is at ψ = 90° (held there on the axis and the wall), and the path length s(Θ) of (H11) solves
+
+```math
+\partial_\rho \Big( \frac{1 - \omega^{2} \rho^{2}}{\rho} \, \partial_\rho s \Big) + \partial_z \Big( \frac{1 - \omega^{2} \rho^{2}}{\rho} \, \partial_z s \Big) = 0 \qquad (Y9)
+```
+
+in the axisymmetric class, with s fixed on the axis and on the wall, and with the core cut or on a lattice. Under these conditions the deformation is known without a run.
+
+**What this covers and what it does not.** At a fixed charge the rim speed ωR = NR/2K does not fall with the box, since K grows as R. With $`\alpha \hbar c = 64 \pi c(\delta)`$, the Coulomb anchor of the record, the static field turned rigidly holds at rim speed 1, for every δ:
+
+| Region | N/ħ | Value |
+| --- | --- | --- |
+| the ball of radius 1/ω | 2α/3 | 0.0049 |
+| the whole cylinder ρ < 1/ω | πα/4 | 0.0057 |
+
+A deformed field holds more: toys at δ = 0.4 with the wall held, the field solved again under the turning, held 0.0061 to 0.0066 ħ at rim speed 0.99, and at rim speed 1 the value rose with every refinement, 0.0063 to 0.0077 ħ, so no limit was established. On the static field a charge of ħ/2 has a rim speed of about 103 in a ball and 93 in a cylinder of height 2R, in any box. There (Y6) still bounds the energy, but no steady state follows from it: the reading covers steady states only for charges of the order of 0.005 ħ, not the electron's.
+
+A twist about the local long axis moves the field at a rate that vanishes only where the minor pair is degenerate. A local rate can fall to zero before that point, but the twist then winds up in time: on the vacuum of record no steady twist of this kind ends.
+
+### 4. The moment of the current you named
+
+The density of the isorotation charge is a vector, with $`J_k`$ the generator about axis k; the current is its curl, with a coefficient κ:
+
+```math
+s_k = 8 \sum_i \big\langle [\dot M, \partial_i M] , [[J_k, M], \partial_i M] \big\rangle , \quad N = \int s_z \, d^{3}x , \qquad j = \kappa \, \nabla \times s , \qquad \mu = \tfrac{1}{2} \int (x \times j)_z \, d^{3}x \qquad (Y7)
+```
+
+An integration by parts, for any field s, over a ball of radius a (at the core s must grow more slowly than r⁻³; for this core at a finite rate it grows as r⁻²):
+
+```math
+\mu(a) = \kappa N(a) - \frac{\kappa a}{2} \oint_{r = a} \big( s_z - \cos\theta \, s_r \big) \, dS \qquad (Y8)
+```
+
+The last term is minus the moment of the surface current of a twist cut at r = a. It is zero for a twist that ends inside the volume, and canceled for a cut twist whose surface current is counted. In both cases μ = κN, whatever the profile, compact or detached. A smaller ratio arises only from a cut through a twist that runs on: for the static core turning at a uniform rate μ(a)/κN(a) is 1/2 at δ = 0 and 0.5073 at δ = 0.3, at every radius.
+
+**On g.** With the mass m, the charge e and N in the place of the spin, g = 2mμ/(eN) = 2mκ/e for every profile. Consequence: with this current, a reading of the ratio can neither meet nor miss an expectation that a compact core gives g well below 2.
+
+**Your paper holds a second current, whose g depends on the size.** It is convection: the magnetism of a twisting charge comes "from its core, where the regularised charge is not closed and its density turns, j = ρ Ω × r, or from vortex lines, where the twist angle winds". Three passages read: "the rigid-convection bound (g ≤ 2(r/λC)² = 3.9 × 10⁻⁷ at 0.17 fm)"; for a phase with "an rms of at least 483 (λ = 2) or 591 fm (λ = 4)", "positive causal convection of charge within that rms gives g ≤ 2R/λC = 1.73 (1.41 isotropic), so g = 2 needs a magnetization (Dirac-like) current, still to be derived"; and, for a compact charge, "convective g ≤ 5.4 × 10⁻⁷". With such a current a small core has a small g. This may be what the expectation on a compact core rests on; the reading did not establish it, and the two compact values quoted, below 1e-6, are far from your 0.16. One table of your paper has the row "twisting core: no biaxial shell at the reference potential; g = 0.16 with the twist on the core, ≈ 2 with a detached envelope", sourced there to a working document of yours that we have not read.
+
+**What the action does not give.** Nothing in the action of record fixes κ; your paper says of its own coefficient that "nothing so far fixes" it, and that minimal Dirac coupling gives g = 2.
+
+### 5. The strands
+
+The read you asked for is not planned:
+
+| Reason | Basis |
+| --- | --- |
+| held on its spectrum, the commutator gives a strand no tension | your statement of 2026-12-22; M5.78: the relaxed energy has no term linear in a length |
+| with the potential the strand's core leaves the spectrum | the registry: such a hedgehog slides and does not converge at the working parameters |
+| one hedgehog fixes no length | [M5.32](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_32_task_details.md): the strands reached both faces of the box, and the energy's slope against the box was not converged |
+| the plain gradient term gives no constant tension | its energy per length grows with the logarithm of the radius ([M5.77](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_77_task_details.md)) |
+
+A plan would have to settle a second object that ends the strand; the core off the spectrum, with a start that holds; the tension as a slope against the length, with the hedgehog's own energy canceled by a reference; and whether the strand between the largest and the smallest eigenvalue stays one line outside an axisymmetric class.
+
+### 6. What was not computed
+
+A value of g; a relaxed state at δ = 0.3 or on a grid sized for a result; a limit on the charge of a steady state; the least energy at a charge of ħ/2; any motion in which the minor split varies; the time row; fields that are not axisymmetric; your figures 0.16 and 1.985 to 1.99994, whose functional and current were not established.
+
+### 7. Questions
+
+| # | Question | If No Answer Comes |
+| --- | --- | --- |
+| 1 | The motion and the charge. Two facts of the action of record, in the spatial block and with the field held on its spectrum, for an axisymmetric field: its total angular momentum about the axis, internal plus orbital, is zero for every velocity; and at a fixed internal charge its least energy is the rigid turning about the spin axis. Which motion is the twisting core: this turning, a twist of the minor frame about the local long axis (then with which profile of the minor split), or another? And against which angular momentum is g taken? | no run is staged; the section on OpenWave stands as a desk reading |
+| 2 | What ends the twist. On the action of record, held on its spectrum with δ = 0.3 everywhere, spreading the turning lowers the energy at a fixed charge, and the static field turned rigidly holds about 0.005 ħ at rim speed 1; a deformed field holds more, with no limit established. A steady twist about the local long axis can end only where the minor pair is degenerate. Which vacuum, or which term, should a run use? | the same |
+| 3 | The current, its coefficient and the cut. With the magnetization current as κ times the curl of the twist density, an integration by parts gives every twist that ends inside the volume the moment κ times its charge, so g = 2mκ/e for a compact and for a detached profile alike; the paper also holds a convection current, whose g depends on the size. Which current, and which angular momentum, do the figures 0.16 for a compact core and 1.985 to 1.99994 for a detached envelope use? What fixes κ, and is the surface current of a twist cut by the volume to be counted? | the same |
+
+### 8. Where the series stands
+
+No run of M5.79 is staged; whether one follows depends on the answers. Your reading of the Coulomb control is recorded on [that task's page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md).
