@@ -1,0 +1,34 @@
+pages 283
+== origin [counterflow|counter-flow|relative-current|relative flow|relative-flow]: 8 hits on pages [30, 31, 33, 35, 89, 257]
+  p. 30 : riant derivative interaction obeys ∆S = −3SFG ∆η: static symmetry and relative flow are distinct responses. A nonlocal quantum surface response brings th
+  p. 30 : the crust–core transition region, without a fitted transition term. A counterflow (relative-current) stiffness test at and above saturation independent
+  p. 30 : e transition region, without a fitted transition term. A counterflow (relative-current) stiffness test at and above saturation independently rejects the pio
+  p. 31 : 70817 radius becomes a sharp test of the card. Two further links: the relative-flow response above is the nuclear analogue of superfluid entrainment in n
+  p. 33 : ogen, pionic hydrogen, atomic clocks tests NN phases, deuteron, 4 He, counterflow tests 1s 3.235 keV, δvac ≲ 10−21 droplet / density functional varying
+  p. 35 :  the one-pion-exchange matching A = 2(gπN ′ N /gπN N −σN /MN ); VMN’s counterflow gate gπN N ≲ 35–39 (C). G4. Neutron stars: the card’s own equation of
+  p. 89 :  wrecks gπN N , 2 the GT discrepancy, rA and ππ scattering, and VMN’s counterflow test rejects its pion residue in nuclear matter). This is the Skyrme 
+  p. 257 : s the clock’s phase, Sol’s L15 results and corrections, and VMN rc8’s counterflow gate. In rc30, at the author’s request, the note became the programme
+== the limit [35.{0,3}39]: 2 hits on pages [35, 102]
+  p. 35 : tching A = 2(gπN ′ N /gπN N −σN /MN ); VMN’s counterflow gate gπN N ≲ 35–39 (C). G4. Neutron stars: the card’s own equation of state against 2.08
+  p. 102 : 7 0.431 1.2754 µV 5.075 (4.84–5.47) 3.380 1.685 4.706 ∆–N (MeV) 291 (235–392), a cranking proxy from the level’s inertia 293 The basis ladder jma
+== 35 or 39 beside a coupling [g ?πN ?N[^.]{0,30}\b3[5-9]\b]: 1 hits on pages [35]
+  p. 35 : hange matching A = 2(gπN ′ N /gπN N −σN /MN ); VMN’s counterflow gate gπN N ≲ 35–39 (C). G4. Neutron stars: the card’s own equation of state against 2.08
+== names of the test [Landau|entrainment|current stiffness|pion residue]: 31 hits on pages [1, 30, 31, 45, 46, 48, 49, 69, 73, 80, 81, 89, 154, 156, 195, 199, 201, 229, 247, 250, 253, 255, 267, 276, 283]
+  p. 1 : rticles, the nuclei and neutron stars? This main working paper of the Landau–de Gennes–Skyrme (LdGS) programme follows one SO(4) field and its rea
+  p. 1 : ity, weak force, light, Higgs + 2 alignment + 3 de Gennes, Skyrme and Landau ′ G, gw , g , v, λH c (gives mπ ) Fπ , eS open: g, ε, δ, V ′′ , κθ  
+  p. 30 : symmetry energy (target about 33), raises the relative neutron–proton current stiffness by 14–19 %, and for one boost-invariant derivative interaction obeys 
+  p. 30 : ent) stiffness test at and above saturation independently rejects the pion residue of the formal gA anchor of SO4-L14. • Dense matter and neutron stars 
+  p. 31 : he relative-flow response above is the nuclear analogue of superfluid entrainment in neutron-star crusts, and the vortex lattice of a rotating superflu
+  p. 45 : lost the pion tail and the compact Ward identity (Sec. A.200), so the pion residue and PCAC are part of the test. This is L19-T5. First test (SO4-L19-T5
+  p. 46 : the even pin, no card terms) is too heavy (MN ≈ 1280–1300 MeV) with a pion residue of 2.6–4.4; card plus valence (0) overshoots (gA = 1.47–1.57, gπN N ≈
+  p. 48 :  gπN N = 19–23. Every route that has reached µV so far overshoots the pion residue. What this choice asks of the rest of the theory (H): (i) the ∆ lies 
+  p. 49 : eeded for gA ; whether it is needed at all becomes a question for the pion residue and the neutron radius. (V0 card; on V1 the anchored card falls to gA
+  p. 69 : needed before the picture of row 1 can be tested. (d) LSZ: the vacuum pion residue is Z = 0.9565 (Fpole = 92.20 MeV); a nucleon gπN N needs the interact
+  p. 73 : been run only separately: the halo removed outside 2.1–2.5 fm and the pion residue raised to the physical 13.07. The P waves become 8.5, −4.5, −3.9, 2.2
+  p. 80 : ext (T42, R73); spinor layer 30 → 35 % with a new kill (the completed pion residue stays far from 13); pair dynamics’ evidence; the closed list adds a n
+  p. 81 : s are within 3 % and that the open numbers are gA ’s ordering and the pion residue. An anchors line separates inputs from outputs. (b) A global twist ne
+  p. 89 : repancy, rA and ππ scattering, and VMN’s counterflow test rejects its pion residue in nuclear matter). This is the Skyrme family’s known deficit, milder
+== anchor card's coupling [69\.76]: 1 hits on pages [96]
+  p. 96 : −12 2 • Formal anchor (C). C = 29.569, δ = 0.01; gA = 1.2754, gπN N = 69.76, σN = 42.03 MeV, rA = −6.27 fm2 , 4 µp = 2.00, µn = −1.21; chiral gA 
+FAILING INPUT (must be found): 'one weight for the pion' [34, 35, 65, 264]
+absent phrase: []

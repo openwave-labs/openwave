@@ -1,7 +1,7 @@
 # M5.80, F-7
 # reader A
 # run from the repository root: M5_80_PAGES_DIR=<folder> python3 -I -B openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_a_r07_gprime.py
-# reads pages of the paper (version 4.0), which is not in the repository: its output prints passages of the paper at length and is kept with the working files, and the findings page carries the result; <folder> is made by python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_run_all.py --pages <folder>
+# reads pages of the paper (version 4.0), which is not in the repository: without it this script cannot run and the stored output is the record; <folder> is made by python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_run_all.py --pages <folder>
 """F-7. usage: r07_gprime.py txtdir"""
 import sys,re,glob,os
 T={int(os.path.basename(f)[1:4]):re.sub(r'\s+',' ',open(f,encoding='utf-8').read()) for f in sorted(glob.glob(os.environ["M5_80_PAGES_DIR"]+'/p*.txt'))}

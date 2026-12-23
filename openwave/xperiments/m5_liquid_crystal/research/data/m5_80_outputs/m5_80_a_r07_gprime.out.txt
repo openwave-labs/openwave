@@ -1,0 +1,29 @@
+inputs: A = 0.205, k* = 1.38, 118 MeV, 44-59, 0.16-0.13 (p. 30); 0.2028, 22.20 (p. 95); M_N 938.9 (p. 9)
+== g ?π ?N ?N? ?′|g ?πN ?′|′ ?N ?/ ?g|gπN ?′ 3
+  p. 30 kernel obeys ∂λ ln |Vπ | = A − m2π /(k 2 + m2π ) with A = 2(gπN′ N /gπN N − σN /MN ) = 0.205, changing sign at k = 1.38 fm ∗
+  p. 30 –0.13, k ≈ 1.6–1.9 fm−1 ) but ∗ removes it only for σN ≳ MN gπN ′ N /gπN N ≈ 118 MeV or a smaller gπN N (rc20, Qwen), so the 
+  p. 35 ly (L19). G3. Nuclear: the one-pion-exchange matching A = 2(gπN ′ N /gπN N −σN /MN ); VMN’s counterflow gate gπN N ≲ 35–39 (C
+== MN g ?πN 1
+  p. 30 .16–0.13, k ≈ 1.6–1.9 fm−1 ) but ∗ removes it only for σN ≳ MN gπN ′ N /gπN N ≈ 118 MeV or a smaller gπN N (rc20, Qwen), so th
+== (derivative|logarithmic|slope)[^.]{0,60}g ?πN|g ?πN ?N[^.]{0,60}(derivative|per MeV|with mπ|on mπ) 1
+  p. 67 ests a radius about 35 % larger (Qwen, H), so quote the q 2 slope of gπN N . (f) T30c’s 168◦ is in M ’s phase 2θ: 84◦ in the frame a
+== 118 MeV 10
+  p. 4 harges 0, ±1, ±2 and, point-like at 5 GeV, add 1.0 to R and 118 MeV to ΓZ (C) families; Z invisible ✓ ✓= Nν = 2.9963(74) [314].
+  p. 30 9 fm−1 ) but ∗ removes it only for σN ≳ MN gπN ′ N /gπN N ≈ 118 MeV or a smaller gπN N (rc20, Qwen), so the scalar deficit of ′
+  p. 39 1.00(07)(14) MeV within 1.1σ, and the anchored remainder +2.118 MeV sits 1.4σ below the quark-mass part 2.52(17)(24) MeV. Cavea
+  p. 39 1.2933 MeV fixes the strong term −aI3 of the rotor at a = 2.118 MeV (the card’s Coulomb part being −0.825). With no further inp
+  p. 41 ill lacks (L18). Isospin breaking is one coefficient, a = 2.118 MeV. 6. Confinement (H). With Astra’s bound σ ≥ 2π 15 κ, the me
+  p. 42  scalar spurion that L17-T3 found allowed. The anchor a = 2.118 MeV would then be one doublet parameter, after which the ∆ spli
+  p. 65 d bare ρ adds +0.062, +0.070, +0.083 in gA for +124, +135, +118 MeV on them, the frame lift +0.008 for +6.6 MeV: 0.0005–0.0012 
+  p. 96 ∆ (the isospin generator of the rotor; assumption H), a = 2.118 MeV from mn − mp . Predictions: ∆0 − ∆++ = 2(mn − mp ) − 2ULL =
+  p. 97 −5 fm. Un − Up = −0.824856 MeV for any B, L ≥ 0, leaving +2.118 MeV for every other term. Foldy diagnostic: read as GE , the in
+  p. 223  moves outward but survives physical σN (removed only above 118 MeV); the neutron-star proxy’s sound speeds, which must include
+== OPE derivative|one-pion-exchange matching|pion-exchange kernel|kernel matching 4
+  p. 30 ror and 0.14◦ maximal phase residual (reported). The card’s pion-exchange kernel obeys ∂λ ln |Vπ | = A − m2π /(k 2 + m2π ) with A = 2(gπN′ N
+  p. 32 calar strength V0); on V1 σN = 31–46 MeV (R55, R55b) nuclei OPE derivative matching (C); VMN force connected two-nucleon fluctuation d
+  p. 35 s gA and µV together, conditionally (L19). G3. Nuclear: the one-pion-exchange matching A = 2(gπN ′ N /gπN N −σN /MN ); VMN’s counterflow gate gπN 
+  p. 95 1 %; product card gA = 0.9124 (1.0147), σN = 22.20 MeV. VMN kernel matching: A = 0.2028, sign change at k ∗ = 1.387 fm−1 (product card 
+forward from what p. 30 prints: M_N g'/g = 118 MeV gives g'/g = 0.1257 (117.5 to 118.5: 0.1251 to 0.1262)
+A = [0.2030, 0.2051]; meets 0.205: True; meets 0.2028: False
+backward from A = 0.205: M_N g'/g = 118.4 MeV; so 118 is at the same time the crossing value A = 0
+FAILING INPUT, a value known to be printed (g_piNN = 11.30, pp. 41, 96) is found: [41, 96, 256]

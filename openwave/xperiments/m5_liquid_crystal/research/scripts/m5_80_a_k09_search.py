@@ -1,7 +1,7 @@
 # M5.80, K-9, K-14, K-22
 # reader A
 # run from the repository root: M5_80_PAGES_DIR=<folder> python3 -I -B openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_a_k09_search.py
-# reads pages of the paper (version 4.0), which is not in the repository: its output prints passages of the paper at length and is kept with the working files, and the findings page carries the result; <folder> is made by python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_run_all.py --pages <folder>
+# reads pages of the paper (version 4.0), which is not in the repository: without it this script cannot run and the stored output is the record; <folder> is made by python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_run_all.py --pages <folder>
 """K-9, K-14, K-22 searches. usage: k09_search.py txtdir"""
 import sys,re,glob,os
 d=os.environ["M5_80_PAGES_DIR"]; T={int(os.path.basename(f)[1:4]):open(f,encoding='utf-8').read() for f in sorted(glob.glob(d+'/p*.txt'))}

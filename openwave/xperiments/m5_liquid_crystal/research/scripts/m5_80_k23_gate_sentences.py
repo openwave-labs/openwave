@@ -1,7 +1,7 @@
 # M5.80, K-23: the nine gate sentences of versions 4.0 and 4.1, token by token
 # the check added by Amendment 1; made after the freeze of the reading
-# run from the repository root: python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_k23_gate_sentences.py <transcript of version 4.0> <transcript of version 4.1>
-# the two transcripts quote the paper and are kept with the working files, not in the repository; the stored output is the record
+# run from the repository root: python3 openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_k23_gate_sentences.py openwave/xperiments/m5_liquid_crystal/research/data/m5_80_k23_gates_v40.txt openwave/xperiments/m5_liquid_crystal/research/data/m5_80_k23_gates_v41.txt
+# the two transcripts quote the paper and are stored beside the outputs: openwave/xperiments/m5_liquid_crystal/research/data/m5_80_k23_gates_v40.txt (version 4.0) and openwave/xperiments/m5_liquid_crystal/research/data/m5_80_k23_gates_v41.txt (version 4.1)
 """K-23 of M5.80: the nine gate sentences of two releases, token by token.
 
 Usage:
