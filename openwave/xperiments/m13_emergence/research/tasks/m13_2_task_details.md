@@ -1,17 +1,18 @@
 # M13.2: Free-evolution persistence of the $B = 1$ Adkins-Nappi soliton
 
-> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.2 (author-run, on author compute). Status: 🚧 **PRE-REGISTERED 2026-12-23** (original freeze `f9f8c50`; tightened gates recorded in Deviations Log below ahead of v2 production run). Target criterion: [`MODELS.md`](../../../../../MODELS.md) row 4, **Particle stability (Derrick escape)** (`regime: dynamic`, simplest test: *"the particle state persists in free evolution"*). Specification of record: [`../m13_theory_canonical.md`](../m13_theory_canonical.md) § 3.2, pinned to `v0.1.0` (`e627fb68cca78b54fb0bf9f22cd6f3396c600804`), whose static $B = 1$ hedgehog was certified in [M13.1](m13_1_task_details.md).
+> Roadmap row: [`../m13_roadmap.md`](../m13_roadmap.md) M13.2 (author-run, on author compute). Status: 🚧 **PRE-REGISTERED 2026-12-23** (original freeze `f9f8c50`; amended at `2c938a07` and `f131eb94`, see the Deviations Log below). Target criterion: [`MODELS.md`](../../../../../MODELS.md) row 4, **Particle stability (Derrick escape)** (`regime: dynamic`, simplest test: *"the particle state persists in free evolution"*). Specification of record: [`../m13_theory_canonical.md`](../m13_theory_canonical.md) § 3.2, pinned to `v0.1.0` (`e627fb68cca78b54fb0bf9f22cd6f3396c600804`), whose static $B = 1$ hedgehog was certified in [M13.1](m13_1_task_details.md).
 
-## PRE-REGISTERED GATES (ORIGINALLY FILED 2026-12-23 AT `f9f8c50`; AMENDED BEFORE v2 PRODUCTION)
+## PRE-REGISTERED GATES (ORIGINALLY FILED 2026-12-23 AT `f9f8c50`; AMENDED THE SAME DAY, SEE THE DEVIATIONS LOG)
 
 ### 1. Scope and disclosures
 
 This task tests whether the `M13.1`-certified static $B = 1$ hedgehog of the pinned `v0.1.0` Adkins-Nappi sector persists in unconstrained $(3+1)$D free time evolution under finite-amplitude radial and volume-preserving shear perturbations, contrasted against an exposing $g_\omega = 0$ Derrick-collapse control on the identical solver.
 
 **Disclosed supplied pieces (no claim of emergence):**
+
 - The four dimensionless soliton parameters $(f_\pi, m_\pi, m_V, g_\omega) = (1, 1, \sqrt{3}, 15)$ (Set A of [M13.1](m13_1_task_details.md)) are supplied toy parameters, not measured QCD ratios and not derived from the Stage-2 wall.
 - The Adkins-Nappi action is an established continuum EFT adopted in `v0.1.0`.
-- This task moves no `MODELS.md` cell by itself; after execution and independent audit, the maintainers decide at review whether the result earns ⚠️ partial (noting the toy parameters) or ✅ on row 4.
+- This task moves no `MODELS.md` cell by itself; after execution and independent audit, the maintainers decide at review whether row 4 moves, and to which mark, with the toy parameters noted.
 
 **Scope**: unconstrained $(3+1)$D free time evolution of one $B = 1$ hedgehog soliton of the pinned `v0.1.0` Adkins-Nappi action at toy Set A $(1, 1, \sqrt{3}, 15)$ over $t \in [0, 30] f_\pi^{-1}$ on two grid spacings and two box sizes; it licenses a persistence or collapse verdict at that benchmark and does not license physical QCD ratios, electron identity, multi-soliton scattering, quantum-loop stability, or any other `MODELS.md` row.
 
@@ -53,6 +54,7 @@ H = \int d^3x \left[ \frac{1}{2}\lvert \dot\Phi \rvert^2 + \frac{1}{2}\lvert \na
 ```
 
 **Discretization and constraint identities (distinguished explicitly):**
+
 - **Spatial operators:** Periodic centered grid $x_i = -L/2 + (i + 1/2)h$ (cell-centered so the origin $r = 0$ is not a grid node). First derivatives (`grad`, `div`, `curl`, $B^\mu$, $F_{\mathrm{int}}$) use the 4th-order skew-symmetric central operator $D_4$; the pion Laplacian $\nabla^2\Phi$ uses the 5-point 4th-order symmetric negative-semidefinite stencil $\Delta_4$ (distinct from $D_4 \cdot D_4$, with the constant mode in its kernel). The discrete gradient energy in $H$ uses $-\frac{1}{2}\Phi\cdot\Delta_4\Phi$ so that the semidiscrete positive energy ledger satisfies $\dot H = -\int \gamma(\lvert \dot\Phi \rvert^2 + \lvert \mathbf{E}_\omega \rvert^2)\,d^3x$ even off the Gauss surface $\mathcal{G} \neq 0$.
 - **Off-constraint ledger vs. Gauss constraint:** Because the positive ledger closes even when $\mathcal{G} \neq 0$, energy conservation alone never clears a Gauss defect. Moreover, under the discrete Proca update, $\dot{\mathcal{G}} = -D_4\cdot(\gamma \mathbf{E}_\omega) - g_\omega(\partial_t B_h^0 + D_4\cdot\mathbf{B}_h)$, so spatial variation of $\gamma$ in the outer sponge can source $\mathcal{G}$ even for a conserved current. We therefore report and gate **both** the interior core ($r \lt 0.75 L/2$, where $\gamma \equiv 0$) and full-volume relative Gauss residuals separately.
 - **Time integration:** Classical RK4 with $\mathrm{CFL} = 0.22$ ($n_{\mathrm{steps}} = \mathrm{round}(T / (\mathrm{CFL}\cdot h))$, $\Delta t = T / n_{\mathrm{steps}}$), followed by unit-sphere and tangency projection onto $TS^3$. Pre-projection norm defect $\max \lvert \lvert \Phi_{\mathrm{raw}} \rvert - 1 \rvert$ and tangency defect $\max \lvert \Phi \cdot \dot\Phi_{\mathrm{raw}} \rvert$ are logged before every projection (post-projection norm alone is tautological).
@@ -81,12 +83,13 @@ All runs freshly solve the `M13.1`-certified Set A static radial BVP $(F(r), \om
 | R3 (larger box) | $96^3$ | $12.0$ | $0.125$ | $4.5$ | Box-size check at fixed $h = 0.125$ (A0, A2); note sponge onset/width also scale with $L$ |
 
 **Diagnostic estimators (recorded on every sample):**
+
 - Signed baryon integral $B(t) = h^3\sum B^0$, positive/negative parts $B_+(t) = h^3\sum \max(B^0, 0)$ and $B_-(t) = h^3\sum \min(B^0, 0)$.
 - $B_+$-weighted centroid $\mathbf{x}_c(t)$ and RMS radius $r_{\mathrm{rms},B^+}(t)$ (returns `null` if $B_+ \le 10^{-12}$); matched-measure positive energy-density RMS radius $r_{\mathrm{rms},E}(t)$ around $\mathbf{x}_c(t)$ using the same positive density $\mathcal{H}_+ = \frac{1}{2}\lvert \dot\Phi \rvert^2 + \frac{1}{2}\lvert D_4\Phi \rvert^2 + m_\pi^2(1-\phi_0) + \mathcal{H}_{\mathrm{vec}}$ in both numerator and denominator.
 - Core retention fraction $f_{\mathrm{core}}(t) = h^3 \sum_{\lvert \mathbf{x} - \mathbf{x}_c \rvert \le 2 r_0} \max(B^0, 0) / B_+(t)$ (limits outward dispersion beyond $2 r_0$; does not by itself rule out inner central contraction, and no inner radial quantile is gated here), peak $\lvert B^0 \rvert$ offset `r_peak` from $\mathbf{x}_c(t)$ (location offset, not a core width), minimum resolved RMS scale $r_{\mathrm{rms},B^+}/h$, and $\min \phi_0$ (secondary indicator).
 - Interior-core (around the fixed box origin, $\lvert \mathbf{x} \rvert \lt 0.75 L/2$, where $\gamma \equiv 0$) and full-volume relative Gauss residuals $\lVert \mathcal{G} \rVert_2 / \lVert g_\omega B^0 \rVert_2$ (`null` / N/A when $g_\omega = 0$).
 
-### 4. Pre-registered pass/fail gates (frozen before production execution)
+### 4. Pre-registered pass/fail gates (as amended, see the Deviations Log)
 
 Every gate is computed strictly on finite, complete trajectories (`series[-1]["t"] == T` and all sampled observables finite; any non-finite value fails closed).
 
@@ -134,6 +137,8 @@ Every gate is computed strictly on finite, complete trajectories (`series[-1]["t
 | 2026-12-23 | v1 pilot started on `conner` (RTX 3070) and stopped after the unsponged $96^3$ $\Delta t$-halving check and R1 (`64^3`, $L = 8$, arms A0, A2, C0) | Those pilot numbers were observed before the amendment below (`dt` ledger ratio $4.94$; R1 A0/A2 persisted; R1 C0 collapsed); v2 is therefore **not** blind to the R1 pilot |
 | 2026-12-23 | Gates and diagnostics tightened at commit `2c938a07` and this revision following independent review by Marvin (`entry_522`–`entry_541`) | Pinned `cfl = 0.22`, `gamma_max = 1.5`, sampling cadences; separated off-constraint ledger from core/global Gauss residuals; changed G2 norm check to pre-projection defects + added `P268` nonzero magnetic-force unit test; restricted G3 static mass target to A0 only; restricted G5 to strictly finite crossings (no NaN or charge-gain pass); added `AUDIT CONFLICT` and `G1 GATE MISS` verdicts; printed $-\gamma\dot\Phi$ explicitly in § 2 |
 | 2026-12-23 | Official v2 production suite launched on `conner` (RTX 3070) from exact scripts pinned at `vantasnerdan/emergence@73d5dfce` | Results will land in the separate M13.2 execution PR after G6 audit completes |
+| 2026-12-23 | Maintainer note at the merge of #826: the order of events, from the commit times (UTC) | `f9f8c50` 07:42:53; `2c938a07` 08:03:53, after the v1 pilot; the production scripts pinned at `73d5dfce` 08:04:17; `f131eb94` 08:21:03, whose log already records the production launch; the production results pinned at `b6f91fe6` 08:49:28. The production runs sum to 2,604 s of wall time, so they started by 08:06:04 at the latest |
+| 2026-12-23 | Maintainer note at the merge of #826: gate changes since `f9f8c50` that the rows above do not name | At `2c938a07`, after the R1 pilot: G5's contraction threshold went from $0.50$ to $0.70$ of the starting radius, with the energy radius asked to contract as well; G4 asks for the same G1 verdict on both boxes, where it asked for persistence on both; A2's shear acts on the whole field $\Phi$, where the first version said $F$; G6's three-dimensional audit was specified as A0, A2 and C0 on R1; the sentence "No parameter, threshold, or sponge strength is tuned after seeing trajectories" was removed. At `f131eb94`, after the launch: G3 no longer asks A2's starting energy to be consistent with the continuum bound $26.7748$, which the grid value on R2, $26.7277$, does not reach; COLLAPSES OR DISPERSES was narrowed to reproduced physical collapse or dispersion |
 
 ## FINDINGS
 
