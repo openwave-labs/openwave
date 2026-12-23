@@ -1,0 +1,53 @@
+inputs: F_pi 92.2, m_pi 138.04 and 139.57 MeV (p. 9); alpha*hbar*c from 0.424 MeV fm = (3 pi/32) alpha hbar c (p. 19)
+  alpha hbar c = 1.4396 MeV fm
+
+[J-7 second part] V-50 0.84087(39), V-51 0.8482(38), V-52 0.833(10), V-53 0.877(13) and 0.8335(95), V-54 0.8529(43)/0.84060(66)
+  0.8482(38) V-51              centre +0.0124 fm2  95% one-sided 0.1519 fm (linear 0.1518), floor 4.40 MeV
+  0.8529(43) V-54              centre +0.0208 fm2  95% one-sided 0.1819 fm (linear 0.1817), floor 3.68 MeV
+  0.877(13) V-53               centre +0.0621 fm2  95% one-sided 0.3163 fm (linear 0.3156), floor 2.12 MeV
+  0.833(10) V-52               centre -0.0132 fm2  95% one-sided 0.1205 fm (linear 0.1194), floor 5.55 MeV
+  0.8335(95) V-53              centre -0.0123 fm2  95% one-sided 0.1182 fm (linear 0.1172), floor 5.66 MeV
+  equal radii (failing input)  centre +0.0000 fm2  95% one-sided 0.1030 fm (linear 0.1028), floor 6.50 MeV
+  p. 66: 0.012 +- 0.006 -> 0.148 fm
+  floor from r with the ball's radius put for its rms (failing input): 5.76 MeV
+
+[J-12 second part] a02 = -8 chi m^2/(32 pi F^2) (p. 99); V-2 -0.0444(10); share s: chi -> chi(1-s)
+  m=138.04 chi=0.262 a=-0.04673 off 2.33 errors; central share 5.00%; per error 2.14 points; upper 68% two-sided 7.14%; with a common factor 0.98: 3.06%
+  m=138.04 chi=0.266 a=-0.04745 off 3.05 errors; central share 6.42%; per error 2.11 points; upper 68% two-sided 8.53%; with a common factor 0.98: 4.51%
+  m=138.04 chi=0.250 a=-0.04459 off 0.19 errors; central share 0.44%; per error 2.24 points; upper 68% two-sided 2.68%; with a common factor 0.98: -1.60%
+  m=139.57 chi=0.262 a=-0.04778 off 3.38 errors; central share 7.07%; per error 2.09 points; upper 68% two-sided 9.16%; with a common factor 0.98: 5.17%
+  m=139.57 chi=0.266 a=-0.04851 off 4.11 errors; central share 8.46%; per error 2.06 points; upper 68% two-sided 10.53%; with a common factor 0.98: 6.60%
+  m=139.57 chi=0.250 a=-0.04559 off 1.19 errors; central share 2.61%; per error 2.19 points; upper 68% two-sided 4.80%; with a common factor 0.98: 0.62%
+  chi last digit: .262-0.0005 -> 4.81%, .266-0.0005 -> 6.25%
+  chi last digit: .262+0.0005 -> 5.18%, .266+0.0005 -> 6.60%
+
+[J-14] energy per area of the bare even pin: (F^2/2) phi'^2 + (F^2 m^2/2) sin^2 phi
+  bare even, 0 to pi             tension 2.3468e+06 MeV^3, cube root 132.9 MeV
+  with chi x^2 (B2)              tension 2.5311e+06 MeV^3, cube root 136.3 MeV
+  odd pin, 0 to 2 pi (closed)    tension 9.3872e+06 MeV^3, cube root 210.9 MeV
+  printed: 2 F^2 m = 2.3469e+06, cube root 132.89
+  odd pin at phi = pi: V/m^2 = 2.0, not a vacuum (failing input for two vacua)
+  headless: |P(pi)-P(0)| = 1.2e-16 (one point of RP3), oriented |u(pi)-u(0)| = 2; path closed, not shrinkable (lift ends at -u): soliton of the same tension
+
+[J-14, F-15] V-70: 0.93 MeV with 3.85e-9 kg/m2; 0.96 MeV with 4.22e-9
+  (0.93 MeV)^3 = 3.683e-05 kg/m2, ratio to printed 9565; density is the cube of 0.0438 MeV
+  (0.96 MeV)^3 = 4.051e-05 kg/m2, ratio to printed 9598; density is the cube of 0.0452 MeV
+  wall / density limit 2.79e+10; wall / cube limit 2.92e+06
+  factor for 0.93 with its last digit: 9412 to 9720
+  factor for 0.96: 9449 to 9749
+
+[F-12] degree of the body-frame axis conj(u) e1 (p. 18), u = random smooth map, e1 = u r-hat
+  (+1 u, +1 e1): degree +1.0000
+  (+1 u, -1 e1): degree -1.0000
+  (-1 u, +1 e1): degree -1.0000
+  (-1 u, -1 e1): degree +1.0000
+  failing input: 'a flip of u alone leaves the charge' -> change -2, flagged
+
+[J-21] M_N 938.9 (p. 9); A = 2(g'/g - sigma/M)
+  118 MeV: ratio 0.1257 (117.5 to 118.5: 0.1251 to 0.1262)
+  A=0.2050 sigma=22.2 (p. 30 with 22.20 of p. 95): ratio 0.1261 (0.1258 to 0.1264)
+  A=0.2028 sigma=22.2 (p. 95): ratio 0.1250 (0.1250 to 0.1251)
+  A=0.1600 sigma=44.0 (p. 30): ratio 0.1269 (0.1238 to 0.1299)
+  A=0.1300 sigma=59.0 (p. 30): ratio 0.1278 (0.1248 to 0.1309)
+  k* for A=0.2050: 1.378 fm^-1; with 100 MeV (failing input) 0.998
+  k* for A=0.2028: 1.387 fm^-1; with 100 MeV (failing input) 1.005

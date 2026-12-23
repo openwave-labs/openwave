@@ -1,0 +1,80 @@
+Table 6 p.34
+    kappa <- G_N
+    v,lH,gw,g'w <- G_F m_H m_W m_Z
+    c <- m_pi
+    f_pi <- f_pi
+    e_S (V1) <- l1+l2=0
+    e_S (V0) <- Delta-N
+    c6/g_omega <- M_N
+    a, core <- m_e; static size (H vs muH)
+    g' <- G_F m_W m_Z
+    kappa_Z <- electron vector Z coupling
+Fig.10 p.33
+    kappa <- G_N
+    v,lH,gw,g'w <- (electroweak)
+    f_pi <- f_pi
+    c <- m_pi
+    e_S <- M_N Delta-N
+    c6/g_omega <- M_N Delta-N
+    a, core <- m_e
+    kappa_Z <- (lower block)
+table p.36
+    f_pi <- f_pi
+    c <- m_pi
+    chi <- card (L15)
+    e_S <- l1+l2=0
+    M_Z [WITHDRAWN bound] <- l1bar within 1 sigma
+    beta <- M_N Delta-N
+    A,b6 <- E_cl Delta-N
+    A,b6 (alternative) <- mu_V M_cl
+table p.88
+    e_S <- l1+l2=0
+    chi <- a02 (named an anchor)
+p.119
+    chi <- fit to a02
+    g_omega (level) <- M_N
+p.8
+    e_S <- pi-pi scattering
+    g_omega (level) <- M_N
+    alpha_str <- Delta-N
+    m <- data of p.5
+p.74 card C5
+    C5 inertia <- mu_V
+    C5 mass <- M_N
+
+Coefficients whose ledgers do not name the same anchor:
+  v,lH,gw,g'w
+      Table 6 p.34 / v,lH,gw,g'w : G_F m_H m_W m_Z
+      Fig.10 p.33 / v,lH,gw,g'w : (electroweak)
+  e_S
+      Table 6 p.34 / e_S (V1) : l1+l2=0
+      Table 6 p.34 / e_S (V0) : Delta-N
+      Fig.10 p.33 / e_S : M_N Delta-N
+      table p.36 / e_S : l1+l2=0
+      table p.88 / e_S : l1+l2=0
+      p.8 / e_S : pi-pi scattering
+  c6/g_omega
+      Table 6 p.34 / c6/g_omega : M_N
+      Fig.10 p.33 / c6/g_omega : M_N Delta-N
+  a, core
+      Table 6 p.34 / a, core : m_e; static size (H vs muH)
+      Fig.10 p.33 / a, core : m_e
+  kappa_Z
+      Table 6 p.34 / kappa_Z : electron vector Z coupling
+      Fig.10 p.33 / kappa_Z : (lower block)
+  chi
+      table p.36 / chi : card (L15)
+      table p.88 / chi : a02 (named an anchor)
+      p.119 / chi : fit to a02
+  A,b6
+      table p.36 / A,b6 : E_cl Delta-N
+      table p.36 / A,b6 (alternative) : mu_V M_cl
+
+Statements that are their own input: ['G1b.2', 'G1b.3', 'G1c.1', 'G5b.1', 'G2b.1']
+   G1b.2 : e_S at l1+l2=0 <- l1bar,l2bar
+   G1b.3 : one-loop D waves of the card against those of the data's constants <- l1bar,l2bar
+   G1c.1 : a02 <- a02 (pp. 88, 119); card L15 (p. 36)
+   G5b.1 : static spread <~ 0.15 fm, hydrogen against muonic hydrogen <- static size <~ 0.15 fm (H vs. muH), Table 6, row charge core
+   G2b.1 : mu_V/sqrt2 on C5 <- mu_V (pp. 74, 216)
+
+FAILING INPUT, toy ledger with one planted fit: flagged

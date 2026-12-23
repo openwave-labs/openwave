@@ -1,0 +1,12 @@
+inputs: m_b^2 = 2c(v^2-w)(g^2-lambda_b^2)(f_pi^-2+f_n^-2), p.10; N_vac=(v^2-w)nn^T+w 1, eq.(1) p.9; F_pi=92.2 MeV p.9, v=246 GeV p.10
+  d ln m/d ln v at fixed c, g, w, f_n: v**2/(v**2 - w)
+  with f_n = v: (f**2*w + v**4)/(f**2*v**2 - f**2*w + v**4 - v**2*w)
+  w/v^2=0.00: numerical power 1.00000, v^2/(v^2-w)=1.00000, over the odd pin's 1/2: 2.0000
+  w/v^2=0.01: numerical power 1.01010, v^2/(v^2-w)=1.01010, over the odd pin's 1/2: 2.0202
+  w/v^2=0.10: numerical power 1.11111, v^2/(v^2-w)=1.11111, over the odd pin's 1/2: 2.2222
+  w/v^2=0.50: numerical power 2.00000, v^2/(v^2-w)=2.00000, over the odd pin's 1/2: 4.0000
+  w/v^2=0.90: numerical power 10.00001, v^2/(v^2-w)=10.00000, over the odd pin's 1/2: 20.0000
+  w moving as v^2 (w/v^2=0.1): power 1.00000
+  w is a vacuum value of a general N. For N = nn^T, 'minimally' on p.9 and the pin of Table 6 'c tr(M^2 nn^T)', the matrix has rank one: w = 0, power 1
+  pages that set w = 0 in words: none found (searches 'w = 0', 'v^2 - w'); w occurs on pp.9 and 10 only
+FAILING INPUT, the claim 'power 1 for every w' at w/v^2=0.1: 1.1111 -> flagged

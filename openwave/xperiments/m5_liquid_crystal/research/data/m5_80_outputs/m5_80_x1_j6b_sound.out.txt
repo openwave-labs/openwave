@@ -1,0 +1,9 @@
+INPUTS: L14 split 578.6/10.8/232.7/43.5, ns=0.243, e0=58 (p.31), star 2.629 Msun, 11.26 km (p.237);
+        P90 split 718.2/7.0/330.7/94.2, ns=0.209, S=32.02, minimum 953.5 at 0.202, xp 0.035, 0.060, p(0.079)=-35 (p.233); gamma 2/3 or 1 (Fig.127, p.31); hbar c=197.32 (pp.31, 230, 256)
+INPUT to compare: c_s^2 = 0.534 to 0.859 (p.230)
+electrons  gamma 2/3: surface 0.534 center 0.859 (n_c=0.557)
+electrons  gamma 1  : surface 0.543 center 0.855 (n_c=0.545)
+symmetric           : surface 0.548 center 0.877 (n_c=0.571)
+calibration rounding: ns(L14) 0.2425 to 0.2435, e0 57.5 to 58.5, 2.629(5e-4)
+  electrons 3.139 to 3.150 ; symmetric 3.161 to 3.172 ; printed 3.14 is 3.135 to 3.145, p.230 prints 3.1411
+FAILING INPUT rest mass left out: surface 16.86 FLAGGED (above 1)

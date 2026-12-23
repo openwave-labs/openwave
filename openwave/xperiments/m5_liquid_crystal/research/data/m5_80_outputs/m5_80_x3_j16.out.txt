@@ -1,0 +1,6 @@
+inputs: V-62 {'on-shell': 0.22342, 'effective': 0.23154, 'MSbar': 0.23122} ; V-63 g_V = -0.03817 +- 0.00047 ; p. 35 prints -0.04; electron degree -1, pp. 33-34
+on-shell   without kappa_Z g_V=+0.4468; tree g_V=-0.0532; kappa_Z part needed for the measured value -0.4850, for -0.04 -0.4868
+effective  without kappa_Z g_V=+0.4631; tree g_V=-0.0369; kappa_Z part needed for the measured value -0.5012, for -0.04 -0.5031
+MSbar      without kappa_Z g_V=+0.4624; tree g_V=-0.0376; kappa_Z part needed for the measured value -0.5006, for -0.04 -0.5024
+any target t is reached by the part t - 2 s2: the gate cannot fail while kappa_Z is free; axial part 0 (vector current, p. 35)
+failing input: 'follows without kappa_Z' -> FLAGGED

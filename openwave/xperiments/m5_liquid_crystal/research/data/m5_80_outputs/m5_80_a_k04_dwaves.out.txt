@@ -1,0 +1,19 @@
+inputs: lbar1=-0.4(6), lbar2=4.3(1) (p. 41; V-9); gamma 1/3, 2/3 (p. 41; V-11); M_pi+ = 139.57, F = 92.2 (p. 9); MZ, MH as named
+mu* = 547.4 MeV (printed 547); l1 = -0.00331, l2 = 0.00331 (p. 76: -0.00333, +0.00326 at 547.4); eS = 8.69 (printed 8.7)
+over the errors, corners: mu* 479 to 626 (printed 480-630), eS 8.11 to 9.42
+errors on eS in quadrature: 0.57 (printed 0.6)
+eS if matched at 770 MeV: 11.6 (printed 11.6); lr2(770)=0.00187; l2/l1 at 770 = -0.464 (printed about -0.45, p. 35, p. 89)
+ratio over the errors -0.61 to -0.36
+data's constants (p. 44): 10^3 a20 = 1.197, 10^3 a22 = 0.156; printed 1.20, 0.156
+a22 over lbar1's error: 0.085 to 0.226 (printed 0.085-0.226)
+card eS=8.695 MZ=4180 MH=5000 lbar1=0.168 (0.95 sigma) lbar2=4.300: 10^3 a20 = 1.263, 10^3 a22 = 0.223; printed 1.26, 0.223; lbar1 = 0.17 at 0.95 sigma
+card eS=8.695 MZ=None MH=5000 lbar1=-0.293 (0.18 sigma) lbar2=4.300: 10^3 a20 = 1.209, 10^3 a22 = 0.168; printed 1.21, 0.168 as MZ to infinity
+commutator alone lbar1=-0.400 lbar2=4.300 (returns the input constants): 10^3 a20 = 1.197, 10^3 a22 = 0.156; printed none
+old card eS=4.727 MZ=889 MH=5000 at mu=547.4, length with m=139.57: 10^3 a20 = 3.286, 10^3 a22 = 0.928; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+old card eS=4.727 MZ=889 MH=5000 at mu=547.4, length with m=138.04: 10^3 a20 = 3.144, 10^3 a22 = 0.888; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+old card eS=4.727 MZ=889 MH=5000 at mu=770, length with m=139.57: 10^3 a20 = 3.687, 10^3 a22 = 1.088; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+old card eS=4.727 MZ=889 MH=5000 at mu=770, length with m=138.04: 10^3 a20 = 3.528, 10^3 a22 = 1.041; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+old card eS=4.727 MZ=889 MH=5000 at mu=775.26, length with m=139.57: 10^3 a20 = 3.695, 10^3 a22 = 1.092; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+old card eS=4.727 MZ=889 MH=5000 at mu=775.26, length with m=138.04: 10^3 a20 = 3.536, 10^3 a22 = 1.045; printed 3.54, 1.05 (pp. 35, 256; scale not printed there; p. 89 names Mrho for this test; p. 9: cards use 138.04, running 139.57)
+FAILING INPUT gammas exchanged: mu* = 250 -> flagged True
+FAILING INPUT sign of l1 changed: 10^3 a20 = 1.93 -> flagged True

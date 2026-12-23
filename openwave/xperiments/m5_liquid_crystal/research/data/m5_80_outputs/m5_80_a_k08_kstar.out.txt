@@ -1,0 +1,16 @@
+inputs: m = 138.04 MeV (p. 9); pairs (0.205, 1.38) p. 30, (0.2028, 1.387) and product card 1.378 p. 95; sigma_N 22.20, M_N 938.9 (pp. 95, 9); hbar c = 197.327 MeV fm (unit conversion)
+derivation: with lambda = ln m^2, dM/dlambda = sigma_N, so dln(g/M)^2/dlambda = 2(g'/g - sigma_N/M_N) = A, and dln[1/(k^2+m^2)]/dlambda = -m^2/(k^2+m^2)
+A=0.205: k* in [1.3755,1.3797] printed 1.38: CLOSES
+A=0.2028: k* in [1.3868,1.3872] printed 1.387: CLOSES
+A=0.205: k* in [1.3755,1.3797] printed 1.378: CLOSES
+A from the printed 118 MeV = M_N g'/g (p. 30) at 117.5: 0.2030
+A from the printed 118 MeV = M_N g'/g (p. 30) at 118: 0.2041
+A from the printed 118 MeV = M_N g'/g (p. 30) at 118.5: 0.2051
+sigma_N=44: A=0.158, k*=1.617 (printed 0.16-0.13, 1.6-1.9)
+sigma_N=59: A=0.126, k*=1.845 (printed 0.16-0.13, 1.6-1.9)
+present-state sigma_N=49 with the OLD card's 118 MeV (no g'/g is printed for a card of the quark level): A=0.147, k*=1.685
+present-state sigma_N=58 with the OLD card's 118 MeV (no g'/g is printed for a card of the quark level): A=0.128, k*=1.827
+present-state sigma_N=64 with the OLD card's 118 MeV (no g'/g is printed for a card of the quark level): A=0.115, k*=1.940
+inputs of A with a place: sigma_N (p. 95), M_N; g'/g only through 118 MeV (p. 30); g' itself has no printed value found
+A=0.205: k* in [0.9964,0.9995] printed 1.38: DOES NOT CLOSE
+FAILING INPUT m=100: flagged True

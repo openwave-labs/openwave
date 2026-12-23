@@ -1,0 +1,27 @@
+inputs: l1bar=-0.4(6), l2bar=4.3(1) (p.41, V-9); gamma (V-11); M_pi+-=139.57, F=92.2, m_pi=138.04 (p.9); formula V-12; M_Z=4.18 GeV (p.44); M_H=5000 (p.256)
+  scale 547.4 MeV, e_S 8.695
+  scale over the errors 479 to 626 (printed 480-630)
+  error of e_S in quadrature 0.57 (printed 0.6)
+  scale 547                                      recomputed [533.913, 561.287]  printed 547 +- 0.5  -> meets
+  e_S 8.7                                        recomputed [8.60361, 8.78865]  printed 8.7 +- 0.05  -> meets
+  data's constants 10^3 a2^0                     recomputed [1.19665, 1.19665]  printed 1.2 +- 0.005  -> meets
+  data's constants 10^3 a2^2                     recomputed [0.155829, 0.155829]  printed 0.156 +- 0.0005  -> meets
+  card, M_Z=4180 MeV: l1bar=0.168 l2bar=4.300, distance from -0.4 in units of 0.6: 0.95
+  card 10^3 a2^0                                 recomputed [1.26343, 1.26343]  printed 1.26 +- 0.005  -> meets
+  card 10^3 a2^2                                 recomputed [0.222648, 0.222648]  printed 0.223 +- 0.0005  -> meets
+  card, M_Z=1e+12 MeV: l1bar=-0.293 l2bar=4.300, distance from -0.4 in units of 0.6: 0.18
+  card 10^3 a2^0                                 recomputed [1.20922, 1.20922]  printed 1.21 +- 0.005  -> meets
+  card 10^3 a2^2                                 recomputed [0.168434, 0.168434]  printed 0.168 +- 0.0005  -> meets
+  V-0 card: l1=-0.01119+0.01086, l2=0.01119 (p.256); scale not printed beside 3.54 and 1.05
+   mu=547 m_pi=138.04: 10^3 a20=3.156  10^3 a22=0.892
+   mu=770 m_pi=138.04: 10^3 a20=3.540  10^3 a22=1.045
+   mu=770 m_pi=139.57: 10^3 a20=3.686  10^3 a22=1.087
+   mu=1000 m_pi=138.04: 10^3 a20=3.834  10^3 a22=1.163
+  counting: at one loop the two lengths are linear and invertible in (l1bar, l2bar) (determinant of ((1,4),(1,1)) = -3). e_S and the scale are fixed by l1bar and l2bar; M_Z by l1bar within 1 sigma (p.36).
+  with no amplitude shift the card's lengths equal the data's one-loop values identically: free quantities left = 0
+   difference without amplitude modes: [-0.0, -0.0]
+  against V-5, V-6 (1.75 +- 0.03, 0.170 +- 0.013): the data's own one-loop value misses a20 by 18.3 of its errors
+FAILING INPUTS: gamma exchanged:
+  scale 547                                      recomputed [243.934, 256.441]  printed 547 +- 0.5  -> OUTSIDE
+  sign of l1bar changed:
+  scale 547                                      recomputed [610.065, 641.344]  printed 547 +- 0.5  -> OUTSIDE

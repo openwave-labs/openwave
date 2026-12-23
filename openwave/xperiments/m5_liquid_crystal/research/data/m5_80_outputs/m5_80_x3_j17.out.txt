@@ -1,0 +1,12 @@
+static {330: 54, 360: 55, 400: 54, 450: 52, 500: 49} 
+ordered {360: 64, 400: 62, 450: 58} 
+printed range (49, 64) data (44, 59)
+p. 119: lowest ordered 58; below 58: False
+range rebuilt from both rows: (49, 64)
+overlap ordered/data: (58, 59) ; with half a last digit (57.5, 59.5)
+ordered at m = 359/384/409: [64.0, 62.8, 61.3] (above 59 all through the error band of m)
+Fig. 2: 1.12-1.23 times 51.5 = [57.7, 63.3] ; static 49-55 would be [0.95, 1.07]
+V-28 errors above for 58, 62, 64: [-0.3, 0.8, 1.4]
+V-30 errors above for 58, 62, 64: [0.8, 2.4, 3.2]
+planted: lowest ordered 55; below 58: True
+failing input: planted ordered card 55 MeV -> FLAGGED

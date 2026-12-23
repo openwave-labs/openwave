@@ -1,0 +1,24 @@
+inputs: the gate, p. 35: V1 crystal -287 to -357 MeV/B, K = 2.5 to 3.0 GeV, 'page 3'; 'the current P90 card'; pages 1 to 5
+-287 [4, 35, 58, 68, 97, 123, 193, 206, 212, 229, 278] on pp. 1-5: [4]
+-357 [35, 69, 123, 144, 193, 269, 281] on pp. 1-5: []
+2.5 to 3.0 GeV [35, 123, 203, 225, 261] on pp. 1-5: []
+P90 [31, 32, 35, 57, 59, 67, 99, 116, 214, 222, 224, 228, 229, 230, 231, 232, 233, 234, 235, 236, 238, 239, 243, 266] on pp. 1-5: []
+quark mass of the best card m = 400 [3, 8, 45, 47, 125, 127, 133, 135, 136, 138, 258] on pp. 1-5: [3]
+quark level [5, 8, 34, 117, 118, 120, 132, 134, 138, 149, 150, 151, 152, 155, 156, 261] on pp. 1-5: [5]
+  p. 1 i:10.5281/zenodo.25397022 From a grandparent SO(4) field to neutron stars One field along the chain: symmetry breaking, particles, the clock, nuclei and
+  p. 1  Abstract. Can one field give the particles, the nuclei and neutron stars? This main working paper of the Landau–de Gennes–Skyrme (LdGS) programme follo
+  p. 1  waves, the deuteron, 3 H, nuclear density and the radii of neutron stars. Not reached are the axial charge (8–19 % high), the isoscalar magnetic moment
+  p. 1 nd the ∆’s width; matter lacks 3–6 of its 16 MeV, and light neutron stars cool too fast. Leptons and weak forces, read as quanta of the same level, have
+  p. 1 1 ; vortices; clock 2 Higgs; one photon two nucleons matter neutron stars 54 numbers one nucleon 100 40 neutron J0740 phase (degrees) 3 S1 matter 2 E/A 
+  p. 1  of a nucleon; phases of two nucleons, energy of matter and neutron stars from the same pair (best model and its neighbours; symbols and black bars: exp
+  p. 3  bring the density to nucleons in matter; 0.15–0.16; stars: R1.4 = 11.6–12.5 km (Secs. A.45, A.50) neutron matter 5 leptons; three me 0.511 MeV 
+  p. 4 raint); a resonance in e+ e− without nuclei would refute it neutron stars !! !! R1.4 ≈ 11.4 km [47], Λ1.4 = 190+390 −120 [41]; glitches: the crust is no
+  p. 4 in e+ e− without nuclei would refute it neutron stars !! !! R1.4 ≈ 11.4 km [47], Λ1.4 = 190+390 −120 [41]; glitches: the crust is not enough [18
+  p. 4 ches: the crust is not enough [188]. The pair’s own matter: R1.4 = 11.6–12.5 km, Mmax = 2.2–2.5 M⊙ , Λ1.4 = 292–505 (C, Sec. A.45; if it stiffen
+  p. 4 t enough [188]. The pair’s own matter: R1.4 = 11.6–12.5 km, Mmax = 2.2–2.5 M⊙ , Λ1.4 = 292–505 (C, Sec. A.45; if it stiffens above 3ρ0 ); direct
+  p. 5 ements (v4.0) the chain from the grandparent SO(4) field to neutron stars, weighed (%) 2.2 million combinations → four by experiment → one with the SO(4
+  p. 5  choice left: E/A 10–15 vs 16 MeV at 0.16–0.22 vs 0.16 fm ; R1.4 11.6–12.5 vs 11.9(1.4) km; Mmax ≤ 2.2–2.5 vs ≥2.08(7) M⊙ . Wrong on the one lef
+  p. 5 V at 0.16–0.22 vs 0.16 fm ; R1.4 11.6–12.5 vs 11.9(1.4) km; Mmax ≤ 2.2–2.5 vs ≥2.08(7) M⊙ . Wrong on the one left: ϵ1 , P spin–orbit, the ∆’s wi
+  p. 5 ng 1.16–2.00 its slope L 1.26–1.51 mn–mp, electromagn. 0.82 neutron star R1.4 0.97–1.05 Δ masses (Pedroni) 0.94 68 % of the weighed models range of card
+  p. 5 its slope L 1.26–1.51 mn–mp, electromagn. 0.82 neutron star R1.4 0.97–1.05 Δ masses (Pedroni) 0.94 68 % of the weighed models range of cards; op
+FAILING INPUT a string known to be on p. 3 is found there: True

@@ -1,0 +1,17 @@
+inputs: 0.012 +- 0.006 fm^2 (p.66); alpha V-58; hbar c Table 1.1; V-49, V-50, V-51, V-52, V-53, V-54
+  size, 95% one-sided                            recomputed [0.143341, 0.152288]  printed 0.15 +- 0.005  -> meets
+  size, 95% two-sided                            recomputed [0.149264, 0.15887]  printed 0.15 +- 0.005  -> meets
+  floor at 0.15 fm, 4.4 MeV                      recomputed [4.31765, 4.61541]  printed 4.4 +- 0.05  -> meets
+  floor at 0.17 fm, 3.94                         recomputed [3.93668, 3.93668]  printed 3.94 +- 0.005  -> meets
+  floor at <r2>=0.03, 3.86                       recomputed [3.86383, 3.86383]  printed 3.86 +- 0.005  -> meets
+  form factor at 10 GeV, 7e-4                    recomputed [0.000546828, 0.000883411]  printed 0.0007 +- 5e-05  -> meets
+   at a=0.17 exactly 6.95e-04; at 0.15 1.81e-03
+  published limit V-49: r<2.8e-4 fm, so |F-1| < q^2 r^2/6 = 3.4e-05 at 10 GeV; the core of 0.17 fm has 1-F = 0.9993 -> excluded; the bound 0.15 fm of hydrogen lies 536 times above V-49 and 1364 above V-48
+  difference of squared radii, electronic minus muonic (0.84087(39), V-50), and the size at 95% one-sided:
+    V-51 1S-3S, 0.8482(38)       0.0124 +- 0.0065  -> 0.152 fm
+    V-52 Lamb, 0.833(10)         -0.0132 +- 0.0167  -> 0.119 fm
+    V-53 1S-3S 2018, 0.877(13)   0.0621 +- 0.0228  -> 0.316 fm
+    V-53 2S-4P, 0.8335(95)       -0.0123 +- 0.0159  -> 0.117 fm
+    V-54, all electronic 0.8529(43) against all muonic 0.84060(66): 0.0208 +- 0.0074 -> 0.182 fm one-sided, floor 3.68 MeV
+FAILING INPUT, ball radius taken for its rms:
+  floor at 0.15                                  recomputed [5.57406, 5.95847]  printed 4.4 +- 0.05  -> OUTSIDE

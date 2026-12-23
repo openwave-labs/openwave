@@ -1,0 +1,16 @@
+  scalar at 2m, the pair's attraction    extra scalar              768 MeV  p. 3, 8 (2m = 768(50))                PRESENT, in use
+  amplitude, M_S = 2m                    extra scalar              768 MeV  p. 134                                PRESENT, reserve
+  amplitude M_Z of the V0 card           extra scalar              889 MeV  p. 41, 256                            RECORD
+  lower mean                             extra scalar             4180 MeV  p. 159                                RECORD
+  lower minor split, M_H                 extra scalar             5000 MeV  p. 3, 62, 256                         PRESENT ('V1's lower tensor modes about 5 GeV')
+  neutral V1 clock                       doublet / clock           200 MeV  p. 3 (lower bound)                    PRESENT, a frequency and not a listed state
+  omega                                  vector, neutral         782.6 MeV  p. 243                                measured
+  body W of the gauged exterior          charged vector          70.03 MeV  p. 19, 256 (UPPER bound m_e/alpha)    STRUCTURE; a control with two photons, not in the action  <- BELOW m_pi
+  same, other normalization              charged vector          163.3 MeV  p. 19, 256 (UPPER bound)              STRUCTURE; same control
+  minor split as a light exterior        extra scalar            2.044 MeV  p. 223 (m_out)                        RECORD; window closed by pi-pi on p.62  <- BELOW m_pi
+  closed vortex loops (neutrinos)        lepton                  3e-08 MeV  p. 4 (m >~ 30 meV)                    PRESENT, a Standard Model particle  <- BELOW m_pi
+below m_pi: ['body W of the gauged exterior', 'minor split as a light exterior', 'closed vortex loops (neutrinos)']
+classes the gate names: 'charged vectors' -> only the 70.025 and 163.3 MeV upper bounds of a branch not in the action; no mass for the present action beyond W; 'extra scalars' -> masses printed; 'doublet levels' -> NO MASS PRINTED (a search for 'doublet level' finds the gate only)
+p.9 (PRESENT) repeats the statement ('No new light particles'); no list of the spectrum is printed there
+  planted                                extra scalar              100 MeV  p. -                                  toy  <- BELOW m_pi
+FAILING INPUT, planted state at 100 MeV: flagged

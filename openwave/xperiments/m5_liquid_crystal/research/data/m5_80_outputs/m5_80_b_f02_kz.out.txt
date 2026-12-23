@@ -1,0 +1,12 @@
+inputs: 'g'Y = eA - e tan(theta_W) Z', p.34; kappa_Z Z~.J_top, eq.(10) p.33; V-62 effective 0.23154(6), on-shell 0.22342(9); V-63 -0.03817(47), g_V=T3-2Q sin^2; m_Z V-56 91.1880 GeV; v=246 GeV p.10
+derivation: J=Q x (vector current). A-part: eQ. Z-part: -e tan Q. Convention of V-63: the Z couples as -(g/2cos)(g_V) where the photon couples as -eQ,
+  so relative to the photon's sign (g/2cos) g_V = -e tan Q; e = g sin -> g_V = -2 Q sin^2, that is the T3 term is missing
+  effective Q=-1: hypercharge alone g_V=+0.4631; with T3 -0.0369; measured -0.0382; off by 1066 errors of V-63
+  on-shell  Q=-1: hypercharge alone g_V=+0.4468; with T3 -0.0532; measured -0.0382; off by 1032 errors of V-63
+  g_V(kappa_Z) = 2 sin^2 - 2 kappa_Z/(g/cos), linear; g/cos=2m_Z/v=0.7414; slope -2.698
+   target g_V=-0.038 <- kappa_Z=+0.1857 (gives back -0.0380)
+   target g_V=+0.000 <- kappa_Z=+0.1717 (gives back +0.0000)
+   target g_V=+0.300 <- kappa_Z=+0.0605 (gives back +0.3000)
+  every target is reached: with kappa_Z free, G9.2 has no content; axial coupling stays 0 for all kappa_Z
+passages on kappa_Z: p.34 Table 6, anchor column: 'kappa_Z from the electron's vector Z coupling'; p.34 caption: 'Not yet fixed (review, rc38): ... and kappa_Z'; p.33 Fig.10: 'fixes kappa_Z'; p.8 (PRESENT): 'which no data fix yet and which is not needed if leptons are quanta of the level'; p.1 'To derive'
+FAILING INPUT, the claim g_V follows without kappa_Z: |0.463+0.038| -> flagged

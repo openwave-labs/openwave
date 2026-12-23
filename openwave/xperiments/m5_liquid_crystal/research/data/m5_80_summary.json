@@ -1,0 +1,1391 @@
+{
+ "task": "M5.80",
+ "what": "a desk reading of the nine gates and of decision D4 of the author's main paper, version 4.0",
+ "record": "openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_findings.md",
+ "counts": {
+  "statements": 44,
+  "parts": 17,
+  "evidence_rows": 12,
+  "cells": 72,
+  "checks_of_the_readers": 22,
+  "checks": 23,
+  "words": {
+   "OPEN IN THE RELEASE": 9,
+   "OUTSIDE A DESK READING": 11,
+   "NOT CHECKABLE FROM THE TEXT": 1,
+   "NOT REPRODUCED": 1,
+   "CONSUMES ITS ANCHOR": 6,
+   "REPRODUCED": 15,
+   "UNSETTLED, no word": 1
+  },
+  "points_filed": 25,
+  "points_standing": 24,
+  "points_unchanged": 13,
+  "points_changed": 11,
+  "points_withdrawn": 1,
+  "added_paragraphs": 4,
+  "cell_answers": {
+   "EXCLUDES": 16,
+   "LEAVES": 37,
+   "SAYS NOTHING": 18,
+   "UNSETTLED": 1
+  }
+ },
+ "statements": [
+  {
+   "index": "G1a.1",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET at the scale $`M_\\rho`$ (-0.46 at 770 MeV, against -1); at 547 MeV the ratio of the data is -1",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G1a.2",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"fails G1 (constraint)\", p. 35",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G1a.3",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET (a factor of six)",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G1a.4",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET: \"while the data allow 0.0006\" (p. 41)",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G1a.5",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET (measured about -0.0040, p. 89)",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G1b.1",
+   "note": "",
+   "word": "NOT CHECKABLE FROM THE TEXT",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "yes",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"miss\", p. 35; V-5 is 1.75(3)",
+   "settled_in": "S-1"
+  },
+  {
+   "index": "G1b.2",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "NO CONDITION",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G1b.3",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "\"agree ... within 1σ\", p. 35, with the data's own one-loop values; not the measured 1.75 (p. 44)",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G1c.1",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "ledgers differ"
+   },
+   "data_column": "\"passes\", p. 36; 0.4σ from V-2",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2a.1",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "\"short\", p. 35; 0.72 of V-17",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2a.2",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "\"short\", p. 35",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2a.3",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET: 0.86 and 0.74 of V-17",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2a.4",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "ledgers differ"
+   },
+   "data_column": "no number in the gate; present state \"the isoscalar moment low\", p. 140",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2a.5",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION in the gate; present state, p. 5: proton 0.90 to 1.17, neutron 1.05 to 1.36 of the data",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G2a.6",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "\"does not persist\", p. 45",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G2b.1",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "NO CONDITION; \"rather than an independent test\", p. 74",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G3a.1",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G3a.2",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G3b.1",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "MET: 12.6 to 15.7 (p. 8)",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4a.1",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"too stiff\", p. 35",
+   "settled_in": "S-4"
+  },
+  {
+   "index": "G4a.2",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "MET (V-36, V-37, V-46)",
+   "settled_in": "S-4"
+  },
+  {
+   "index": "G4a.3",
+   "note": "WITHDRAWN card",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "MET against 2.08 and 2.35(17)",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4a.4",
+   "note": "WITHDRAWN card",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"passes both\", p. 31",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4a.5",
+   "note": "WITHDRAWN card",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION; the words of p. 35 go to the summary",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G4b.1",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET, \"against 16\"",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4b.2",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"over-bound\", p. 35",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4b.3",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"over-bound\", p. 35",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G4b.4",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no, other page",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "\"wrong phase\", pp. 3, 123; NOT MET",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G5a.1",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "yes"
+   },
+   "data_column": "condition printed (the equality), not shown",
+   "settled_in": "S-4"
+  },
+  {
+   "index": "G5a.2",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "yes",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "condition printed (the equality), not shown; set by assignment A",
+   "settled_in": "S-4"
+  },
+  {
+   "index": "G5a.3",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "ledgers differ"
+   },
+   "data_column": "condition printed (the equality), not shown",
+   "settled_in": "S-4"
+  },
+  {
+   "index": "G5b.1",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no, other page",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "MET by construction; no computed core size is compared with it",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G5b.2",
+   "note": "",
+   "word": "CONSUMES ITS ANCHOR",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "\"Read as a constraint: the electron's 511 keV cannot be its core's classical Coulomb energy\", p. 19",
+   "settled_in": "S-2, S-5"
+  },
+  {
+   "index": "G5c.1",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION in the gate",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G5c.2",
+   "note": "WITHDRAWN as a bound",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "\"excluded by Bhabha scattering\", p. 19; V-49 agrees",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G6.1",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION; the pin is \"excluded\" (pp. 10, 34)",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G6.2",
+   "note": "",
+   "word": "REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G6.3",
+   "note": "",
+   "word": "OUTSIDE A DESK READING",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "no",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION; \"only at fixed $`\\Lambda_{\\mathrm{QCD}}`$\", p. 237",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G7.1",
+   "note": "",
+   "word": "UNSETTLED, no word",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "unsettled",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "the release's word only for the split of the minor block, the minor doublet of pp. 11 and 16, \"G7 holds\" (p. 62); none for the other classes",
+   "settled_in": "S-3, S-5"
+  },
+  {
+   "index": "G8a.1",
+   "note": "",
+   "word": "NOT REPRODUCED",
+   "tests": {
+    "graded_O": "no",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "fails",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET as printed; the release: \"holds for the ungauged degree\" (p. 132)",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G8b.1",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "yes",
+    "missing_input": "yes",
+    "recomputation": "fails",
+    "anchor": "no"
+   },
+   "data_column": "NO CONDITION",
+   "settled_in": "S-4, S-5"
+  },
+  {
+   "index": "G9.1",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "fails",
+    "anchor": "no"
+   },
+   "data_column": "NOT MET by the printed current",
+   "settled_in": "agreed"
+  },
+  {
+   "index": "G9.2",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "no",
+    "recomputation": "meets",
+    "anchor": "yes"
+   },
+   "data_column": "MET (V-63), by construction once $`\\kappa_Z`$ is set",
+   "settled_in": "S-5"
+  },
+  {
+   "index": "G9.3",
+   "note": "",
+   "word": "OPEN IN THE RELEASE",
+   "tests": {
+    "graded_O": "yes",
+    "output_of_a_computation_not_made": "no",
+    "missing_input": "yes",
+    "recomputation": "not made",
+    "anchor": "no"
+   },
+   "data_column": "VALUE NOT SOURCED: the gate says \"measured\" with no number, and the sheet has no entry",
+   "settled_in": "S-5"
+  }
+ ],
+ "parts": [
+  {
+   "part": "G1a",
+   "statements": 5,
+   "words": {
+    "OPEN IN THE RELEASE": 1,
+    "REPRODUCED": 4
+   },
+   "as_printed": "1 OPEN IN THE RELEASE; 4 REPRODUCED",
+   "remark": "all on V0; \"So tree matching fails\" G1 \"(constraint)\" (p. 35); \"Gate G1 then constrains instead of failing\" (p. 41)"
+  },
+  {
+   "part": "G1b",
+   "statements": 3,
+   "words": {
+    "NOT CHECKABLE FROM THE TEXT": 1,
+    "CONSUMES ITS ANCHOR": 2
+   },
+   "as_printed": "1 NOT CHECKABLE FROM THE TEXT; 2 CONSUMES ITS ANCHOR",
+   "remark": "V0: the first; V1: the other two, \"agree ... within 1σ\""
+  },
+  {
+   "part": "G1c",
+   "statements": 1,
+   "words": {
+    "CONSUMES ITS ANCHOR": 1
+   },
+   "as_printed": "1 CONSUMES ITS ANCHOR",
+   "remark": "\"passes\" (p. 36)"
+  },
+  {
+   "part": "G2a",
+   "statements": 6,
+   "words": {
+    "OUTSIDE A DESK READING": 6
+   },
+   "as_printed": "6 OUTSIDE A DESK READING",
+   "remark": "the same numbers stand at the other places; \"short (a constraint on the tested truncation)\" (p. 35)"
+  },
+  {
+   "part": "G2b",
+   "statements": 1,
+   "words": {
+    "CONSUMES ITS ANCHOR": 1
+   },
+   "as_printed": "1 CONSUMES ITS ANCHOR",
+   "remark": "card C5, V1; \"a large-Nc relation rather than an independent test\" (p. 74)"
+  },
+  {
+   "part": "G3a",
+   "statements": 2,
+   "words": {
+    "OUTSIDE A DESK READING": 1,
+    "REPRODUCED": 1
+   },
+   "as_printed": "1 OUTSIDE A DESK READING; 1 REPRODUCED",
+   "remark": "A agrees with the printed 118 MeV; \"matching\", no target value"
+  },
+  {
+   "part": "G3b",
+   "statements": 1,
+   "words": {
+    "OUTSIDE A DESK READING": 1
+   },
+   "as_printed": "1 OUTSIDE A DESK READING",
+   "remark": "one place, no origin"
+  },
+  {
+   "part": "G4a",
+   "statements": 5,
+   "words": {
+    "REPRODUCED": 5
+   },
+   "as_printed": "5 REPRODUCED",
+   "remark": "current card P90: 2 REPRODUCED; WITHDRAWN card: 3 REPRODUCED; \"conditional sensitivity studies only\" (p. 35)"
+  },
+  {
+   "part": "G4b",
+   "statements": 4,
+   "words": {
+    "OUTSIDE A DESK READING": 2,
+    "REPRODUCED": 2
+   },
+   "as_printed": "2 OUTSIDE A DESK READING; 2 REPRODUCED",
+   "remark": "V0: 1 OUTSIDE, 2 REPRODUCED; V1: 1 OUTSIDE; 865.67 - 560.42 = 305.25; the V1 numbers stand on pp. 68, 69, 123; \"waits behind saturation (constraint)\""
+  },
+  {
+   "part": "G5a",
+   "statements": 3,
+   "words": {
+    "OPEN IN THE RELEASE": 3
+   },
+   "as_printed": "3 OPEN IN THE RELEASE",
+   "remark": "read as printed; a later statement of the author calls the twisting core \"the older picture\" (§ 1 of the plan)"
+  },
+  {
+   "part": "G5b",
+   "statements": 2,
+   "words": {
+    "CONSUMES ITS ANCHOR": 2
+   },
+   "as_printed": "2 CONSUMES ITS ANCHOR",
+   "remark": "the bound meets at 95 percent"
+  },
+  {
+   "part": "G5c",
+   "statements": 2,
+   "words": {
+    "OPEN IN THE RELEASE": 1,
+    "REPRODUCED": 1
+   },
+   "as_printed": "1 OPEN IN THE RELEASE; 1 REPRODUCED",
+   "remark": "the second on a size WITHDRAWN as a bound"
+  },
+  {
+   "part": "G6",
+   "statements": 3,
+   "words": {
+    "REPRODUCED": 2,
+    "OUTSIDE A DESK READING": 1
+   },
+   "as_printed": "1 OUTSIDE A DESK READING; 2 REPRODUCED",
+   "remark": "the pion mass alone gives the factor 2"
+  },
+  {
+   "part": "G7",
+   "statements": 1,
+   "words": {
+    "UNSETTLED, no word": 1
+   },
+   "as_printed": "1 UNSETTLED",
+   "remark": "no printed mass of a vacuum state of the action in use lies below that of the pion; the minor doublet is printed at 5 GeV (pp. 62, 250), no charged vector field beyond the W has a mass, and the three names are not defined"
+  },
+  {
+   "part": "G8a",
+   "statements": 1,
+   "words": {
+    "NOT REPRODUCED": 1
+   },
+   "as_printed": "1 NOT REPRODUCED",
+   "remark": "holds for the ungauged degree (p. 132)"
+  },
+  {
+   "part": "G8b",
+   "statements": 1,
+   "words": {
+    "OPEN IN THE RELEASE": 1
+   },
+   "as_printed": "1 OPEN IN THE RELEASE",
+   "remark": "the word \"only\" meets the counterexample of G8a.1"
+  },
+  {
+   "part": "G9",
+   "statements": 3,
+   "words": {
+    "OPEN IN THE RELEASE": 3
+   },
+   "as_printed": "3 OPEN IN THE RELEASE",
+   "remark": "\"must come from elsewhere\" (p. 35)"
+  }
+ ],
+ "d4": {
+  "cells": {
+   "E1": {
+    "bare even": "EXCLUDES",
+    "B1": "EXCLUDES",
+    "B2": "EXCLUDES",
+    "B3": "EXCLUDES",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E2": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "LEAVES",
+    "B3": "SAYS NOTHING",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E3": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "SAYS NOTHING",
+    "B3": "SAYS NOTHING",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E4": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "EXCLUDES",
+    "B3": "EXCLUDES",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E5": {
+    "bare even": "SAYS NOTHING",
+    "B1": "LEAVES",
+    "B2": "LEAVES",
+    "B3": "SAYS NOTHING",
+    "B4": "LEAVES",
+    "B5": "SAYS NOTHING"
+   },
+   "E6": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "EXCLUDES",
+    "B3": "SAYS NOTHING",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E7": {
+    "bare even": "SAYS NOTHING",
+    "B1": "LEAVES",
+    "B2": "LEAVES",
+    "B3": "EXCLUDES",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E8": {
+    "bare even": "LEAVES",
+    "B1": "LEAVES",
+    "B2": "SAYS NOTHING",
+    "B3": "SAYS NOTHING",
+    "B4": "SAYS NOTHING",
+    "B5": "SAYS NOTHING"
+   },
+   "E9": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "EXCLUDES",
+    "B3": "EXCLUDES",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E10": {
+    "bare even": "EXCLUDES",
+    "B1": "LEAVES",
+    "B2": "LEAVES",
+    "B3": "UNSETTLED",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   },
+   "E11": {
+    "bare even": "LEAVES",
+    "B1": "LEAVES",
+    "B2": "LEAVES",
+    "B3": "SAYS NOTHING",
+    "B4": "SAYS NOTHING",
+    "B5": "SAYS NOTHING"
+   },
+   "E12": {
+    "bare even": "SAYS NOTHING",
+    "B1": "LEAVES",
+    "B2": "SAYS NOTHING",
+    "B3": "SAYS NOTHING",
+    "B4": "LEAVES",
+    "B5": "LEAVES"
+   }
+  },
+  "rows_that_alone_leave_only_the_candidate_in_use": [],
+  "candidates_that_no_row_excludes": [
+   "B4",
+   "B5"
+  ],
+  "note": "B5 with an even share below the bound"
+ },
+ "points": [
+  {
+   "number": "J-1",
+   "title": "The one-loop D waves return the constants that set the card",
+   "points_of_the_readers": "A P-1, B P-1",
+   "gate": "G1",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-2",
+   "title": "The isospin-2 length is an anchor in one ledger and a test in another",
+   "points_of_the_readers": "A P-2, B P-2",
+   "gate": "G1",
+   "class": "CHECKED BY SCRIPT; how the card set χ: NOT CHECKABLE FROM THE TEXT (missing: the derivation of 0.2466 on the card L15).",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-3",
+   "title": "\"One mass gives\" both is overtaken in the section that the gate cites",
+   "points_of_the_readers": "A P-3, B P-6",
+   "gate": "G2",
+   "class": "CHECKED BY DERIVATION (comparison of passages).",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-4",
+   "title": "The N-Δ moment is the anchored isovector moment over √2",
+   "points_of_the_readers": "A P-4, B P-4",
+   "gate": "G2",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-5",
+   "title": "The number of the counterflow limit has no origin in the release",
+   "points_of_the_readers": "A P-5, B P-7 without its last clause",
+   "gate": "G3",
+   "class": "NOT CHECKABLE FROM THE TEXT; missing: the derivation in the companion document, reference [89].",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-6",
+   "title": "The P90 star of the gate is the star of neutral matter",
+   "points_of_the_readers": "A P-6, B P-10",
+   "gate": "G4",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-7",
+   "title": "The size that the gate tests is an anchor of the core",
+   "points_of_the_readers": "A P-7, first part of B P-11",
+   "gate": "G5",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-8",
+   "title": "Two of the three classes of states have no printed mass",
+   "points_of_the_readers": "A P-9, B P-13",
+   "gate": "G7",
+   "class": "NOT CHECKABLE FROM THE TEXT; missing: the masses of the doublet levels and of the charged vectors.",
+   "refutation_attempt": "withdrawn",
+   "tag": "not tagged"
+  },
+  {
+   "number": "J-9",
+   "title": "An invertible frame does not conserve the baryon number of equation (10)",
+   "points_of_the_readers": "A P-10, B P-14",
+   "gate": "G8",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-10",
+   "title": "α(0) does not follow from the three electroweak inputs and the running",
+   "points_of_the_readers": "A P-12, B P-15",
+   "gate": "the anchors, counted under G9 by both readers",
+   "class": "CHECKED AGAINST A CITED VALUE and by script.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-11",
+   "title": "The 6 percent has no printed χ and no confidence",
+   "points_of_the_readers": "A P-13, B P-16",
+   "gate": "D4",
+   "class": "CHECKED BY SCRIPT; the origin: NOT CHECKABLE FROM THE TEXT (missing: χ and confidence).",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-12",
+   "title": "The tree-level argument that singles out ¼ puts the pin in use 2.3 to 3.05 errors off",
+   "points_of_the_readers": "A P-14, first part of B P-17",
+   "gate": "D4",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-13",
+   "title": "Page 5 has two ranges for the strong mass difference, and the ends of one have no place",
+   "points_of_the_readers": "A P-16, B P-18",
+   "gate": "D4",
+   "class": "CHECKED BY SCRIPT; the origin of 1.8 and 5.4: NOT CHECKABLE FROM THE TEXT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-14",
+   "title": "The wall has the printed tension, and two vacua with a wall between them need an oriented u",
+   "points_of_the_readers": "common part of A P-18 and B P-21",
+   "gate": "D4",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-15",
+   "title": "With a second eigenvalue held fixed, the even pin's power of v is 1 only if that eigenvalue is zero",
+   "points_of_the_readers": "F-1; A P-8; narrower",
+   "gate": "G6",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-16",
+   "title": "The vector coupling is the number that would fix the coefficient that sets it",
+   "points_of_the_readers": "F-2; A P-11; narrower",
+   "gate": "G9",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-17",
+   "title": "The lower part of the σ-term range comes from the field that page 5 drops",
+   "points_of_the_readers": "F-3; A P-15",
+   "gate": "D4",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-18",
+   "title": "The pins of the action and of the level carry no difference of the quark masses",
+   "points_of_the_readers": "F-4; A P-17",
+   "gate": "D4",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-19",
+   "title": "The quartic as printed gives a quarter of the constant used when the tensor is the projector on u",
+   "points_of_the_readers": "F-5; B P-3",
+   "gate": "G1",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-20",
+   "title": "Page 3 prints a second range for the axial coupling without saying what it belongs to",
+   "points_of_the_readers": "F-6; B P-5; narrower",
+   "gate": "G2",
+   "class": "CHECKED BY SCRIPT.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-21",
+   "title": "The derivative of the pion coupling has no printed value",
+   "points_of_the_readers": "F-7; B P-8; narrower",
+   "gate": "G3",
+   "class": "NOT CHECKABLE FROM THE TEXT; missing: the value of the derivative.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-22",
+   "title": "\"Current card\" and \"page 3\" point to things that are no longer there",
+   "points_of_the_readers": "F-8; B P-9",
+   "gate": "G4",
+   "class": "CHECKED BY SCRIPT (search) and by reading.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "number": "J-23",
+   "title": "Page 9 gives the power of the even pin to every pin on the field",
+   "points_of_the_readers": "F-9; B P-12",
+   "gate": "G6",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time"
+  },
+  {
+   "number": "J-24",
+   "title": "The Ke4 sentence excludes B2 with the spurion of p. 77",
+   "points_of_the_readers": "F-10; B P-19",
+   "gate": "D4",
+   "class": "CHECKED BY DERIVATION; the share: CHECKED AGAINST A CITED VALUE.",
+   "refutation_attempt": "changed",
+   "tag": "not tagged"
+  },
+  {
+   "number": "J-25",
+   "title": "The exclusion of the odd pin on the field rests on one row",
+   "points_of_the_readers": "F-11; B P-20",
+   "gate": "D4",
+   "class": "CHECKED BY DERIVATION and by script.",
+   "refutation_attempt": "changed",
+   "tag": "seen at plan time, in part"
+  }
+ ],
+ "added_paragraphs": [
+  {
+   "row": "F-13",
+   "point": "J-7",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "row": "F-14",
+   "point": "J-12",
+   "refutation_attempt": "stands",
+   "tag": "seen at plan time, in part"
+  },
+  {
+   "row": "F-12",
+   "point": "J-14",
+   "refutation_attempt": "stands",
+   "tag": "not tagged"
+  },
+  {
+   "row": "F-15",
+   "point": "J-14",
+   "refutation_attempt": "stands, one result line corrected",
+   "tag": "seen at plan time, in part"
+  }
+ ],
+ "checks": [
+  {
+   "check": "K-1",
+   "reader_A": "FAILS for six coefficients: e_S, c6, χ, m, core size, κZ; 8 statements on an anchor, G5b.2 among them",
+   "reader_B": "FAILS for five: e_S, c6, χ, A with b6, κZ; 5 statements, and G5a.2, G9.2, G2a.4 under earlier words",
+   "failing_input_A_B": "planted fit flagged; the same",
+   "entry_first_step": "DIFFER, S-9",
+   "changed_later": ""
+  },
+  {
+   "check": "K-2",
+   "reader_A": "all printed counts agree with their lists",
+   "reader_B": "the same; two lists are put together by the reader",
+   "failing_input_A_B": "one anchor removed, flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-3",
+   "reader_A": "all numbers meet; weights 1 and 1/3 derived",
+   "reader_B": "the same; adds the tensor form of equation (10), a factor 4 (P-3)",
+   "failing_input_A_B": "950 MeV flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-4",
+   "reader_A": "all numbers meet; 3.54 and 1.05 at the ρ scale with the masses of p. 9",
+   "reader_B": "all of p. 44 meet; 3.54 and 1.05 need a scale and a mass that are not printed beside them",
+   "failing_input_A_B": "γ exchanged and sign changed, flagged; the same",
+   "entry_first_step": "DIFFER, S-1",
+   "changed_later": ""
+  },
+  {
+   "check": "K-5",
+   "reader_A": "length meets; origins of χ DIFFER: FAILS",
+   "reader_B": "the same",
+   "failing_input_A_B": "χ = 0 flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": "two entries of the quartic with different roles; that there are two origins is not shown (p. 99)"
+  },
+  {
+   "check": "K-6",
+   "reader_A": "axial coupling and moments agree; FAILS for the σ term, 49 to 64 against Fig. 2",
+   "reader_B": "FAILS for the axial coupling, 1.37 against 1.40 on p. 3; σ term: different sets, no contradiction",
+   "failing_input_A_B": "half and whole exchanged, flagged; the same",
+   "entry_first_step": "DIFFER, S-9",
+   "changed_later": "no failure is shown for the axial coupling: a label is missing (p. 143, Fig. 2)"
+  },
+  {
+   "check": "K-7",
+   "reader_A": "3.3273 to 3.3280, meets; the input is an anchor",
+   "reader_B": "the same",
+   "failing_input_A_B": "factor 1 flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-8",
+   "reader_A": "both pairs close; $`g'_{\\pi NN}`$ has no value: FAILS",
+   "reader_B": "the same; and k* = 1.9 at 59 MeV lies outside (1.83 to 1.84)",
+   "failing_input_A_B": "100 MeV flagged; the same",
+   "entry_first_step": "DIFFER on the last number, S-9",
+   "changed_later": ""
+  },
+  {
+   "check": "K-9",
+   "reader_A": "FAILS for the origin; the rejected coupling, 69.76, is on p. 96",
+   "reader_B": "FAILS for the origin; couplings read reach at most 17.25",
+   "failing_input_A_B": "known phrase found; the same, and a planted one not found",
+   "entry_first_step": "DIFFER on the couplings, S-8",
+   "changed_later": "the object of the test and 'at and above saturation' are on p. 30; the criterion and the derivation are not"
+  },
+  {
+   "check": "K-10",
+   "reader_A": "L14 meets; P90 meets with electrons, not symmetric; cohesion meets; the sound speeds 0.37 and 0.63 count the mass twice (superseded card)",
+   "reader_B": "the same without the sound speeds; masses tested as a ratio",
+   "failing_input_A_B": "rest mass left out, rotor twice, flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-11",
+   "reader_A": "0.148 and 0.154 fm; 4.46 MeV; 6.95e-4: meet",
+   "reader_B": "the same; other hydrogen values give 0.12 to 0.32 fm",
+   "failing_input_A_B": "ball radius 5.76 MeV flagged; 5.8 flagged",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-12",
+   "reader_A": "FAILS for g = 2 only; anchors for all three",
+   "reader_B": "FAILS for all three; no anchor for g = 2",
+   "failing_input_A_B": "toy equality listed; the same",
+   "entry_first_step": "DIFFER, S-4",
+   "changed_later": ""
+  },
+  {
+   "check": "K-13",
+   "reader_A": "1/2 and 1; $`v^2/(v^2 - w)`$ for the even pin with w",
+   "reader_B": "0.5000 and 1.0000; the sentence of p. 9 fails for B1",
+   "failing_input_A_B": "moving $`F_\\pi`$ flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-14",
+   "reader_A": "FAILS for two classes without a mass; four states below the pion, none of the action in use",
+   "reader_B": "the same two classes; three states below, none of the action",
+   "failing_input_A_B": "planted state flagged; the same",
+   "entry_first_step": "DIFFER on the list, S-9",
+   "changed_later": "one class without a mass, charged vector fields beyond the W; the minor doublet has 5 GeV (p. 250)"
+  },
+  {
+   "check": "K-15",
+   "reader_A": "FAILS as printed: relative winding 1 to 0 with det E = 2",
+   "reader_B": "FAILS as printed: 0 to -1 with E = 1",
+   "failing_input_A_B": "path through det E = 0 flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-16",
+   "reader_A": "-0.04 met by two angles of three; axial coupling 0: FAILS",
+   "reader_B": "the same",
+   "failing_input_A_B": "1/4 gives 0, flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-17",
+   "reader_A": "140.39(12) against 137.036: FAILS; needed Δr 0.037",
+   "reader_B": "140.39 (140.23 to 140.54): FAILS; 0.0374",
+   "failing_input_A_B": "running left out, flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-18",
+   "reader_A": "no term in the mass difference; two ranges, the ends 1.8 and 5.4 without a place",
+   "reader_B": "the same",
+   "failing_input_A_B": "SU(3) flagged; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-19",
+   "reader_A": "6 percent only for χ of 0.2466 and 0.247 at 99.7; no place: FAILS",
+   "reader_B": "the same table",
+   "failing_input_A_B": "share 0.2 rejected; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-20",
+   "reader_A": "132.9 MeV meets; powers 1 and 2; onset and pressure added",
+   "reader_B": "132.9 MeV meets; the same powers; onset added",
+   "failing_input_A_B": "odd pin has no second vacuum, flagged; closed wall 211 MeV, flagged",
+   "entry_first_step": "AGREE",
+   "changed_later": "for a headless u one vacuum, and a wall of the same tension with that vacuum on both sides"
+  },
+  {
+   "check": "K-21",
+   "reader_A": "958 and 1578.9 meet; one baryon 0.65 to 0.73 of the local energy",
+   "reader_B": "the same; 0.62 at 0.6 fm",
+   "failing_input_A_B": "half mass flagged, 3832 (at 958); flagged, 6318 (at 1578.9)",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  },
+  {
+   "check": "K-22",
+   "reader_A": "44 names searched; p. 45 and p. 132 found by reading, outside the terms",
+   "reader_B": "39 passages searched; the same two",
+   "failing_input_A_B": "A.43 found withdrawn; the same",
+   "entry_first_step": "AGREE",
+   "changed_later": ""
+  }
+ ],
+ "K-23": {
+  "compared": "the nine gate sentences G1 to G9 of versions 4.0 and 4.1, token by token",
+  "tokens_per_gate": [
+   295,
+   106,
+   53,
+   223,
+   61,
+   70,
+   24,
+   34,
+   76
+  ],
+  "differences_per_gate": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "transcript_sha256": "7a7441796e67129aed68d7a5e03e94ab6f8c7afdd93ff17d6546131f371bd0ff",
+  "failing_input": "one grade letter of G1 altered, O typed as S: found, and nothing else"
+ },
+ "freeze": {
+  "time_utc": "2026-12-23T19:56:51Z",
+  "manifest_lines": 693,
+  "sha256": {
+   "manifest": "f693d387bf6e4e78835394797b614075713022c7d68602cd1dfcb843c42e3dff",
+   "joint words": "29687e823d59828e0e5575a7fe68f13331e1901e9169be7dba790382410af7d8",
+   "joint answers on D4": "3dc8ff39aa9fb68530e7d783e93e95b5d512548217903b86a35d114568036194",
+   "joint points": "b6c11971b789a7667977fe94001651d8288e05443026fd5d752bc149eda0d774",
+   "unsettled": "eb794091058749024c7acdea7c5f4c46903ce96fa43a0a30a319adf70f2e04e7",
+   "withdrawn": "fe4ece197de04a2573ba8fe0e2f089b36c35720491fd18fa06eba230eadf3cb0",
+   "packet": "625ad0635dedbf957ef2b33e16c7bf6df8627dd73dd9b73b7dd51d32088952e5",
+   "value sheet": "74ea19588bb4967c3ce948a42ce021b5cc8034857951411a8df2bc57b0673ebf"
+  }
+ }
+}

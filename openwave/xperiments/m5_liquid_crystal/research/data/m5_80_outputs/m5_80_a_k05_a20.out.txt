@@ -1,0 +1,13 @@
+a_0^2 = -chi*m**2/(4*pi*F**2) ; a_0^0 = m**2*(3 - 5*chi)/(8*pi*F**2) (p. 99 prints -8 chi m^2/32 pi F^2 and (12-20 chi) m^2/32 pi F^2)
+inputs: m = 138.04, 139.57, F = 92.2 (p. 9); data -0.0444(10) (p. 10; V-2)
+chi=     0 (pp. 10, 99): a02=-0.00000 (138.04), -0.00000 (139.57); distance from -0.0444(10): +44.40 sigma
+chi=0.2466 (pp. 10, 36, 99): a02=-0.04399 (138.04), -0.04497 (139.57); distance from -0.0444(10): +0.41 sigma
+chi= 0.247 (pp. 73, 119): a02=-0.04406 (138.04), -0.04504 (139.57); distance from -0.0444(10): +0.34 sigma
+chi=  0.25 (pp. 10, 119): a02=-0.04459 (138.04), -0.04559 (139.57); distance from -0.0444(10): -0.19 sigma
+chi=0.2618 (p. 100): a02=-0.04670 (138.04), -0.04774 (139.57); distance from -0.0444(10): -2.30 sigma
+chi= 0.262 (p. 73): a02=-0.04673 (138.04), -0.04778 (139.57); distance from -0.0444(10): -2.33 sigma
+chi= 0.266 (p. 119): a02=-0.04745 (138.04), -0.04851 (139.57); distance from -0.0444(10): -3.05 sigma
+interval at 0.2466: [-0.04405,-0.04393], printed -0.0440 +- 0.00005: MEETS
+chi that gives -0.0444 exactly: 0.2489; chi that gives -0.0440: 0.2464 to 0.2469
+origins of chi as printed: p. 10 'the fitted quartic'; p. 36 'fixed by card (L15)', a02 listed as its test; p. 88 a02 = -0.0440 listed under 'anchors'; p. 99 'the fitted chi'; p. 119 'the fit to a02 0.247'; p. 238 'a prediction only if chi was not fixed on it' -> DIFFERENT ORIGINS
+FAILING INPUT chi=0: -0.0 flagged True

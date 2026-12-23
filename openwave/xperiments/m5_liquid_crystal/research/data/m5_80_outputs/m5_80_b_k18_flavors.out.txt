@@ -1,0 +1,12 @@
+  SU(2): largest |tr tau3/2 (U+U+)^k|, k=1,2: 2.7e-15 -> no term in m_u-m_d
+  derivation: U = c 1 + i s.tau, U+U+ = 2c 1, tr M(U+U+) = 2c(m_u+m_d); any function of it depends on m_u+m_d only
+  what the argument does not cover: terms on the field that are not functions of U+U+ (tr M(U-U+), its square, a term with the baryon current); the release leaves this open ('open: WZW', p.3)
+printed ranges of the strong m_n-m_p, MeV, that stand (A.43's are WITHDRAWN and left out):
+    1.8 to 5.4  pp.3, 5, 134 (PRESENT) 'on the cards, by the projection used'
+    2.9 to 4.0 cranked, 5.0 projected  p.119 (RECORD)
+    1.16 to 2.00 times the data  p.5 Fig.2 (PRESENT) = 2.92 to 5.04 with 2.52
+    2.1 'rest'  p.2 (PRESENT): measured difference less a Coulomb part, 2.118 on pp.39, 96: an anchor, not computed
+    2.52(17)(24) measured on the lattice (V-65); release 2.52(29); in quadrature 0.29
+  low end 1.8: no standing place gives a computed value below 2.9; high end 5.4: none above 5.04+-0.01; Fig.2's low end needs 2.91 >= 1.8: gap 1.11
+  distance of the ends from 2.52(29): 1.8 -> -2.5, 5.4 -> 9.9, 2.9 -> 1.3, 5.0 -> 8.6 errors
+FAILING INPUT, SU(3): 1.77 -> flagged: a term in m_u-m_d

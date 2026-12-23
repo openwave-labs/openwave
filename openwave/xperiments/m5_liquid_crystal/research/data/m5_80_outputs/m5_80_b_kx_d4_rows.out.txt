@@ -1,0 +1,9 @@
+E7 (pp.76, 77; V-15 50.5 +- 5.4): 44.3 is 1.1 errors away, 88.6 is 7.1; at 2 sigma both of V-15's neighbors aside, only 88.6 is out
+E8 card, even (p.256): 1-gA M/(F g) = 17.73 to 17.89 percent, printed 17.79 -> meets
+E8 card, odd (p.256): 1-gA M/(F g) = 17.18 to 17.34 percent, printed 17.27 -> meets
+E5 criterion of p.119: outside 40-63 by more than 25 percent, that is below 30 or above 78.8, with and without the lag
+   B2 rigid 35-37 False, lag 23-25 True -> not excluded
+   B1 rigid 43-48 False, lag 32-36 False -> not excluded
+   B4 rigid 69-73 False, lag 49-55 False -> not excluded
+E10, homogeneous charged field at mu=m (one weight), energy over F^2 m^2/2: odd 2(1-cos t)-sin^2 t = (1-cos t)^2 = [0.0004, 0.0305, 0.2113] >0; bare even sin^2-sin^2 = 0 (marginal: any attraction from the other terms then lowers it); B2 chi sin^4 >0
+FAILING INPUT, gA of the even card with g of the odd one: 17.08 against 17.79 -> flagged

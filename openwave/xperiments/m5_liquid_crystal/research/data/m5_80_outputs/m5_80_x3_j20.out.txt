@@ -1,0 +1,16 @@
+inputs (1.37, 1.51) (1.4, 1.51) (1.1, 1.4) {'localized': (1.31, 1.41), 'at rest': (1.36, 1.45), 'spins exact': (1.37, 1.51)}
+owner of 1.37-1.51: ['spins exact'] ; of 1.40-1.51: []
+low ends meet within half a digit: False
+same row of p. 3, '+8 to +19 %': [1.377, 1.518] ; 1.40-1.51 would be [9.8, 18.4] %
+best card: localized 1.35 (p. 137) +0.135 = 1.485 (rc2's 1.48); -0.088 = 1.397 (1.39, now)
+raise by exact spins read off the table: low end over localized 1.046 , high end over at rest 1.041
+ applied to the best card, from 1.35 to 1.39: [1.41, 1.46] ; applied to rc2's 1.48: [1.54, 1.55]
+tick centers [np.float64(460.5), np.float64(561.8), np.float64(669.2), np.float64(770.5), np.float64(878.0)]
+axis fit residual 0.00016603121149522115
+diamond g_A: ratio 1.141 -> 1.455
+diamond mu_V: ratio 0.913 -> 4.296
+diamond mu_S: ratio 0.694 -> 0.611
+diamond sigma_N: ratio 1.192 -> 61.391
+middle of 1.40-1.51: 1.455 ; of 1.37-1.51: 1.44 ; best card at rest, p. 143: 1.39
+check of the diamond's meaning: mu_p of the diamonds 2.453, lacking 0.339 (V-19); p. 140, best card: 0.24-0.44, middle 0.34
+failing input: 1.36-1.45 must be recognized as a column -> ['at rest'] ; 1.40-1.51 -> FLAGGED, no column

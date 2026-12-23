@@ -1,0 +1,12 @@
+INPUTS: muV=4.706, held on C5 (pp.66, 74, 214, 216); 3.33 (p.74), 3.328 (p.205); V-19, V-20
+N=3: transition/muV = 0.56569   (<p|O|p>-<n|O|n> = 3.333)
+N=5: transition/muV = 0.63888   (<p|O|p>-<n|O|n> = 4.667)
+N=9: transition/muV = 0.68030   (<p|O|p>-<n|O|n> = 7.333)
+N=21: transition/muV = 0.70107   (<p|O|p>-<n|O|n> = 15.333)
+N=51: transition/muV = 0.70597   (<p|O|p>-<n|O|n> = 35.333)
+N=101: transition/muV = 0.70681   (<p|O|p>-<n|O|n> = 68.667)
+extrapolated in 1/N: 0.70766 ; 1/sqrt2 = 0.70711
+3.33 needs muV*c: 3.3273 to 3.3280
+measured difference V-19 minus V-20: 4.7059
+at N=3 the same operator gives 2.662 instead
+FAILING INPUT factor 1: 4.706 against 3.328: FLAGGED

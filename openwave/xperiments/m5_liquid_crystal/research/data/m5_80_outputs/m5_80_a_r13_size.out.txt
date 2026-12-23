@@ -1,0 +1,9 @@
+inputs: 0.012(6), 0.15 fm, 95 percent, floor 4.4 (pp. 66, 9); V-50, 51, 52, 53, 54; V-49; alpha V-58
+V-51 (1S-3S, 2020): difference +0.0124(0.0065) fm^2; r < 0.152 (95% one-sided), 0.158 (two-sided); floor 4.41 MeV
+V-54, no muonic against no electronic: difference +0.0208(0.0074) fm^2; r < 0.182 (95% one-sided), 0.188 (two-sided); floor 3.68 MeV
+V-53 (1S-3S, 2018): difference +0.0623(0.0228) fm^2; r < 0.316 (95% one-sided), 0.328 (two-sided); floor 2.12 MeV
+V-52 (Lamb shift, 2019): difference -0.0131(0.0167) fm^2; r < 0.120 (95% one-sided), 0.141 (two-sided); floor 5.56 MeV
+V-53 (2S-4P, 2017): difference -0.0122(0.0158) fm^2; r < 0.118 (95% one-sided), 0.138 (two-sided); floor 5.67 MeV
+spread one-sided 0.12 to 0.32 fm: 'give 0.15 alike' is false; the entry V-54 holds electronic hydrogen and deuterium data together
+V-49: 2.8e-4 fm is 536 times below 0.15 fm
+FAILING INPUT equal radii: central difference 0.0000 (must be 0) and bound 0.103, not the printed one: flagged True

@@ -1,0 +1,10 @@
+l2*e_S^2: printed term on M=u u^T: 1/16 ; same prefactor on U+dU (Skyrme's own): 1/4 ; p. 41: 1/4 ; ratio 4
+Eq. (11), D_b = diag(1,0,0,0): Haar <tr[Y,Y]^2>/S = 2.0 -> l2 = (F^2/2)(b4/4)*2 = F^2 b4/4, so p. 41 needs b4 = 1/(e_S F)^2, the literal (10) b4 = 1/(4 e_S^2 F^2); no such relation is printed
+literal term, spectrum (1.414,1,0.0,0.0), averaged: l2*e_S^2 = 0.09676
+literal term, spectrum (1.414,1,0.1,0.1), averaged: l2*e_S^2 = 0.07478
+literal term, spectrum (17.000,1,0.0,0.0), averaged: l2*e_S^2 = 4826
+literal term, spectrum (17.000,1,0.1,0.1), averaged: l2*e_S^2 = 4747
+literal term, spectrum (27.000,1,0.0,0.0), averaged: l2*e_S^2 = 3.16e+04
+literal term, spectrum (27.000,1,0.1,0.1), averaged: l2*e_S^2 = 3.129e+04
+top eigenvalue sqrt2, lower 0: l2*e_S^2 = 0.2500000000000001
+failing input: 'the printed term gives 1/4' -> FLAGGED

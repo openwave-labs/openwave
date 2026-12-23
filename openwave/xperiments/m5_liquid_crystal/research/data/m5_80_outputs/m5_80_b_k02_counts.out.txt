@@ -1,0 +1,15 @@
+  ten measured numbers (p.34)                          printed 10  listed 10  agrees
+  anchors of p.3, without the pair's two               printed 10  listed 10  agrees
+  measured numbers of the grandparent (p.8)            printed  8  listed  8  agrees
+  open ones (p.8)                                      printed  5  listed  5  agrees
+  thirteen (pp.1, 8)                                   printed 13  listed 13  agrees
+  the grandparent's own in the level: twelve (p.8)     printed 12  listed 12  agrees
+  seventeen (p.8)                                      printed 17  listed 17  agrees
+  twelve measured anchors (p.8)                        printed 12  listed 12  agrees
+  fourteen (p.8)                                       printed 14  listed 14  agrees
+  eight, nucleon to stars (p.8)                        printed  8  listed  8  agrees
+  note: the twelve and the eight are not listed in the release; the lists here are the reader's, from p.3 and Table 6
+  V1: with l1+l2=0 in place of Delta-N (Table 6) the ten stay ten, but p.3 keeps Delta-N and p.8 has e_S from pi-pi AND alpha_str from Delta-N; ten on V1 then omits one
+  union of the measured numbers named on V1: 11
+FAILING INPUT, one anchor removed:
+  ten                                                  printed 10  listed  9  COUNT NOT GIVEN BY ITS LIST

@@ -1,0 +1,21 @@
+M = E g^-1 E^T (p. 15, eq. (4)), 20000 random invertible E: number of negative eigenvalues always {np.int64(1)} -> the top line is defined and separated wherever E is invertible (Sylvester)
+degree of the top line u, fixed in time: 1.0000
+det E on the profile: min 2.000, max 2.000
+path of the Higgs vector, n_t = (1-t) e0 + t u (E and u untouched, n -> v e0 at infinity):
+  t=0: min|n|/v = 1.000, degree of n +0.000, degree of u +1.000, degree of V = H^-1 U +1.000
+  t=0.25: min|n|/v = 0.500, degree of n -0.000, degree of u +1.000, degree of V = H^-1 U +1.000
+  t=0.45: min|n|/v = 0.100, degree of n -0.000, degree of u +1.000, degree of V = H^-1 U +1.000
+  t=0.49: min|n|/v = 0.020, degree of n -0.000, degree of u +1.000, degree of V = H^-1 U +1.000
+  t=0.51: min|n|/v = 0.020, degree of n +1.000, degree of u +1.000, degree of V = H^-1 U -0.000
+  t=0.55: min|n|/v = 0.100, degree of n +1.000, degree of u +1.000, degree of V = H^-1 U -0.000
+  t=0.75: min|n|/v = 0.500, degree of n +1.000, degree of u +1.000, degree of V = H^-1 U -0.000
+  t=1: min|n|/v = 1.000, degree of n +1.000, degree of u +1.000, degree of V = H^-1 U +0.000
+-> at t = 1/2 the Higgs vanishes at the center; the relative winding jumps by one while det E stays 2: COUNTEREXAMPLE for the current B_3 of p. 34; the ungauged degree is constant
+derivation for the ungauged degree: E(t,x) invertible and continuous -> M has one negative eigenvalue -> continuous u: R x R^3 -> RP^3, constant at infinity -> lifts to S^3 (S^3 simply connected) -> degree is an integer and continuous in t -> constant
+FAILING INPUT, a path through det E = 0:
+  t=0: smallest top amplitude 1.000 (det E proportional to it), degree +1.000
+  t=0.4: smallest top amplitude 0.200 (det E proportional to it), degree +1.000
+  t=0.5: smallest top amplitude 0.000 (det E proportional to it), degree +0.500
+  t=0.6: smallest top amplitude 0.200 (det E proportional to it), degree -0.000
+  t=1: smallest top amplitude 1.000 (det E proportional to it), degree +0.000
+flagged (det E reaches 0 where the degree changes): True

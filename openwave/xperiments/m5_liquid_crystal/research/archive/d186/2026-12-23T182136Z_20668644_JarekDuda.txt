@@ -1,0 +1,82 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20668644
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20668644
+author: JarekDuda
+posted: 2026-12-23T18:21:36Z
+version: as first posted
+sha256: 31952e99b9efbf2f081acadc7baf978bcbac16706251c66a53ecfe4cdbb43aaa
+archived: 2026-12-23
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, OpenWave team,</p>
+<p>Version 4.1 of the paper is out: https://doi.org/10.5281/zenodo.25397022. First the answers to your three questions on M5.80, then what is new, with the updated table. I ask for no run.</p>
+<h2>Answers for M5.80</h2>
+<p><strong>1. Which text.</strong> Your default is right: G1 to G9 as printed in version 4.0. The nine sentences are the same in 4.1, so your inventory stays valid. For the present-state column please use Table 8 of version 4.1 (page 36): for each gate the present number, what goes in, and the state. The line "Gates" on page 3 is another list. G5: as printed, with my earlier post beside it. With leptons as quanta of the level, its spin, clock and g are inherited and are no test.</p>
+<p><strong>2. Which anchors.</strong> For the nine sentences the ten of Table 6 (Table 7 in 4.1), with the replacement its note states. For the present state the twelve that go in (page 8 of 4.1): $<code>F_\pi, m_\pi, m_\omega, g_{\pi NN}</code>$, the kinetic $<code>M_N</code>$ and the quark mass, the only one adjusted, from the nucleon to the stars; $<code>G_F, m_W, m_Z, m_H, G, m_e</code>$ for the rest. $<code>g_{\pi NN} = 13.07</code>$ and $<code>M_N</code>$ are measured stand-ins, so by your words G3 consumes them.</p>
+<p><strong>3. Decision D4.</strong> Decided, as printed: a quark mass in the level (B4). Table 10 (page 134 of 4.1) lists what each piece of evidence excludes. The strong part of $<code>m_n - m_p</code>$ decides by zero against non-zero: its size depends on the rule for the cut-off (5.2 to 5.8 MeV here, about 2 MeV with another), the zero of a pin on the field alone does not. The term $<code>c\,u\cdot n</code>$ of page 1 is the image of the level's mass term for equal masses of u and d; their difference is inherited. A term on the field alone that tells u from d would reopen D4.</p>
+<p><strong>What I correct after reading your plan</strong></p>
+<ul>
+<li>K-21: the ω's coupling is 9.00 in the present level and in the bare knot. $<code>g_\omega^2/4\pi = 20.0</code>$, which I gave on December 19, belongs to an old card only.</li>
+<li>G1b: $<code>e_S</code>$ is no input any more, the sea gives the quartic. It is not a pure commutator, and the second D wave misses by 47 %.</li>
+<li>E3: the 6 percent bound comes from the $<code>K_{e4}</code>$ analysis of Colangelo, Gasser and Leutwyler (Phys. Rev. Lett. 86, 5008), not from $<code>a_0^2</code>$.</li>
+<li>G2b: the N−Δ moment follows $<code>\mu_V</code>$ and is no test of its own.</li>
+<li>G9: $<code>g_V^e</code>$ is −0.037 with the effective weak angle and −0.054 with the angle from $<code>m_W/m_Z</code>$; inherited in both cases.</li>
+</ul>
+<h2>What is new since version 4.0</h2>
+<ul>
+<li><strong>Fewer numbers.</strong> Both levels together have 14 instead of 18, nine in use. The quark waves carry their whole sea, and only the quark mass is adjusted (455 ± 6 MeV; the rules of the calculation move it by 10 to 40 MeV).</li>
+<li><strong>The pair on its own numbers.</strong> With the level's own $<code>g_{\pi NN}</code>$ (11.4) and $<code>M_N</code>$ in place of the measured ones, at 450 MeV: deuteron 2.16 (2.22), ³H 7.13 (8.48) MeV, scattering lengths −17.7 (−23.7) and 5.02 (5.42) fm. Two misses compensate here, a coupling 12 % low and a mass 24 % high. With the own coupling alone hardly a deuteron is left.</li>
+<li><strong>What does not agree.</strong> g_A is 13 % low, the isovector moment about 30 %, the nucleon's mass 24 % high, the strong part of m_n − m_p twice too large, matter is bound by about half of what it should be, and half of the ³P spin–orbit force is missing.</li>
+<li><strong>Quarkonium from one tension.</strong> With the masses of c and b set on the 1S levels, 15 of 17 numbers come within 25 %.</li>
+<li><strong>The knot without quarks.</strong> With all its waves and the ω as a contact the bare field gives a better nucleon (958 to 971 MeV, g_A 1.30 to 1.41). Outside 2 fm two of them feel one pion's force; whether they bind is open. It has measured inputs only and no quarks, so it may be the better candidate for a relaxation on a lattice one day.</li>
+<li><strong>Hypotheses.</strong> Koide's 2/3 from three orthogonal axes and a spinor; one level above, a real 10×10 matrix with seven numbers; a heavy wave of M as dark matter.</li>
+</ul>
+<h2>Page 2, updated</h2>
+<p>"M5 now" and "Target" are as I read them on December 14.</p>
+
+Criterion | M5 now | Target | Here | SM+GR | What version 4.1 has
+-- | -- | -- | -- | -- | --
+Particle: electron |   |   |   |   |  
+Charge quantization | ⚠️ | ✅↑ | ✅ | ✅ | Integer degree. An isolated half charge costs energy that grows with its distance
+Electron rest energy | ⚠️ | ⚠️ | ✅ᴬ | ✅ | m_e is an anchor. A static core small enough for g−2 costs ≳ 1 GeV
+de Broglie clock | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħω = mc² is exact for quanta of the level. In the tensor the rate is an assignment
+Particle stability | ✅ | ✅ | ✅ | ✅ | Degree conserved, linearly stable
+Magnetic moment μ | ❌ | ❌ | ✅⁼ | ✅ | g = 2.0023 is the level's QED. The tensor gives g = 2 only kinematically
+Angular momentum J | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħ/2 is exact in the level. In the tensor N/2, internal
+Spin-½ statistics | 🚧 | ⚠️↑ | ✅ᴬ | ✅ | A 2π turn gives −1. The choice of this sign is anchored
+Particle: full spectrum |   |   |   |   |  
+Antimatter, annihilation | ✅ | ✅ | ✅ᶜ | ✅ | Opposite charges annihilate. Rates to 2γ and 3γ untested
+Neutrinos | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | Closed vortex loops, three flavours: Σm_ν ≳ 89 meV; as quanta of the level ≳ 59. ΛCDM's limit is 64
+Neutrino oscillations | ⚠️ | ⚠️ | 🟠 | ⚠️ | Δm²L/2E exact with the measured splittings. Loops on three axes give shares 2/3, 1/3, 0 of ν_e vs 0.68, 0.30, 0.02 (hypothesis)
+Lepton masses μ, τ | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Anchors. A spinor on each of three orthogonal axes gives Koide's 2/3 under one hypothesis; one phase open
+Quarks | 🚧 | 🚧 | 🟠ᶜ | ✅ | Charges 2/3 and −1/3 on vortices along three axes
+Baryons: bound state | ⚠️ | ✅↑ | ✅ | ✅ | Hopf-linked B = 1 field, B exact where the frame is invertible
+Baryons: ordering, profile | ⚠️ | ⚠️ | 🟠 | ✅ | ⟨r²⟩ of the neutron −0.135 to −0.142 vs −0.116, of the proton 0.64–0.72 vs 0.707 fm². m_n−m_p: electromagnetic −0.8 vs −1.00(16), strong part 5.2–5.8 vs 2.5(3) MeV
+Baryons: exact masses | 🚧 | 🚧 | 🟠 | ✅ | Nothing set on the nucleon: M_N = 1151–1179 MeV with all pion waves (24 % high; the simple estimate is 1026). Δ–N 264–293 vs 293 MeV
+Deuteron | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Only the quark mass adjusted, g_πNN and the kinetic M_N measured: B_d 1.7–2.9 vs 2.22, ³H 6.8–10.2 vs 8.48 MeV, Q_d 0.23–0.27 vs 0.286 fm²
+Nuclear structure | 🚧 | 🚧 | 🟠ᶜ | ✅ | Same pair: −6 to −9 MeV at 0.10–0.14 fm⁻³ vs −16 at 0.16
+Mesons (π, K) | 🚧 | ⚠️↑ | 🟠 | ✅ | Pion triplet; ππ from the sea's own loop, D waves 1.67, 0.25 vs 1.75(3), 0.17(1). No kaon
+Dark matter | 🚧 | 🚧 | ⚠️ᶜ | ⚠️ | A heavy wave of M, silent if the potential is even in it (hypothesis). Or a keV neutrino whose partners decay fast, or black holes of parity walls
+Forces |   |   |   |   |  
+Coulomb 1/r | ⚠️ | ⚠️ | ✅ | ✅ | Exact minimum of the axis's curvature energy, 1/d tail. α from G_F, m_W, m_Z
+Lorentz covariance | ⚠️ | ✅↑ | ✅ | ✅ | Covariant action, one light cone. Target: a boost evolved on your platform
+Confinement | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | No free fraction of a charge. The tension is an anchor and gives 15 of 17 quarkonium numbers within 25 %
+Running coupling | ⚠️ | ⚠️ | ✅⁼ | ✅ | Loops of the level give the one-loop running
+Muon decay | ⚠️ | ⚠️ | ✅⁼ | ✅ | 2.35 μs at tree level vs 2.197, closed by the Standard Model's loop
+Beta decay n → p | ❌ | ❌ | 🟠ᶜ | ✅ | The ring turns as one left-handed screw. g_A 1.21–1.33 by a sum rule, 1.09–1.12 in its own series, vs 1.275. ³H strength 0.954 vs 0.951
+Gravity: Newton limit | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Einstein's metric level, G anchored. From the tensor: open
+Gravity: local metric | 🚧 | 🚧 | ✅ᴬ | ✅ | Same level, γ = β = 1
+Cosmology: Λ | 🚧 | 🚧 | 🟠 | ⚠️ | A held twist has w = −1. Its density is an anchor
+Waves and quantum emergence |   |   |   |   |  
+EM waves | 🚧 | 🚧 | ✅ᴬ | ✅ | Gauge level, α from the electroweak inputs. From the tensor: open
+Klein–Gordon | ⚠️ | ✅↑ | ✅ | ✅ | Vacuum branches exact. Target: your driven-wave test
+Orbital quantization | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Hydrogen from the clock's phase closing on itself. Fine structure 10969.1 vs 10969.0 MHz
+Totals ✅ / 🟠 / ⚠️ / ❌ / 🚧 | 2/0/16/2/11 | 6/0/16/2/7 | 20/10/1/0/0 | 28/0/3/0/0 | Here: 6 of its own, 6 anchored, 5 inherited, 3 from companion papers
+
+
+<p>✅ validated, 🟠 partly, ⚠️ mechanism, ❌ disagrees, 🚧 not addressed. ᴬ anchored on a measured number, ⁼ inherited from the Standard Model's own equations at that level, ᶜ from a companion paper, ↑ what your L17 could add.</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>

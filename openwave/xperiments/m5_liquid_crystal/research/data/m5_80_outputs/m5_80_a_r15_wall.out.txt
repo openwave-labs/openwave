@@ -1,0 +1,6 @@
+inputs: (0.93 MeV)^3, 2F^2 m = (133 MeV)^3 (p. 134); 3.85e-9 and 4.22e-9 kg/m^2, 0.93 and 0.96 MeV (V-70, p. 5 of the source, seen as image); F = 92.2, m = 138.04 (p. 9); SI constants c, hbar, e from scipy
+(0.93 MeV)^3 = 3.683e-05 kg/m^2 against 3.85e-09: factor 9565; cube root of 3.85e-09: 0.0438 MeV
+(0.96 MeV)^3 = 4.051e-05 kg/m^2 against 4.22e-09: factor 9598; cube root of 4.22e-09: 0.0452 MeV
+ratios inside the source: 3.85/4.22 = 0.912, (0.93/0.96)^3 = 0.909: the two scales go as the cube root of the two densities, so one constant factor separates them
+wall of the even pin: (132.9 MeV)^3 = 107.4 kg/m^2; above the density limit by 2.8e+10, above the cube of 0.93 MeV by 2.9e+06
+FAILING INPUT: the cube of 0.0438 MeV must equal the density: True ; 0.93 must not: True

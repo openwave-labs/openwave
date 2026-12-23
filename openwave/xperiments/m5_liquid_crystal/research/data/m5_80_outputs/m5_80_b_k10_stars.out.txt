@@ -1,0 +1,22 @@
+offset e0 for L14: 57.3 MeV (printed 58)
+unit of mass set once, on the 2.629 solar masses of p.237 for the symmetric L14 proxy: G M_sun/c^2 = 1.4775 km (no source open to the reader prints it)
+L14 symmetric: R1.4 = 11.25 km (printed 11.26, p.237; 11.2, p.31), R2.0 = 12.26 (12.3), central density 3.21 n_s
+L14 beta, S0=24.4 gamma=0.67: Mmax 2.629 (2.63-2.67) R1.4 11.31 (11.3-11.4), min E/A 947.2 (947-954)
+L14 beta, S0=24.4 gamma=1.00: Mmax 2.672 (2.63-2.67) R1.4 11.41 (11.3-11.4), min E/A 946.8 (947-954)
+L14 beta, S0=32.0 gamma=0.67: Mmax 2.626 (2.63-2.67) R1.4 11.32 (11.3-11.4), min E/A 953.9 (947-954)
+L14 beta, S0=32.0 gamma=1.00: Mmax 2.671 (2.63-2.67) R1.4 11.44 (11.3-11.4), min E/A 953.3 (947-954)
+P90: n_s = E6/K = 0.20945 (printed 0.209)
+P90 SYMMETRIC, saturation offset            Mmax 3.1608 R1.4 12.050
+P90 SYMMETRIC, isolated static mass anchor  Mmax 3.1186 R1.4 11.971
+P90 SYMMETRIC, raw classical                Mmax 2.6548 R1.4 11.046
+P90 BETA (S0=32.02, gamma=0.67): Mmax 3.1371 R1.4 12.059; min E/A 954.0 at n=0.202 (printed 953.5 at 0.202); xp(ns) 0.036 xp(2ns) 0.061 (0.035, 0.060); P(0.079)=-35 (-35)
+P90 BETA (S0=32.02, gamma=1.00): Mmax 3.1739 R1.4 12.139; min E/A 953.6 at n=0.199 (printed 953.5 at 0.202); xp(ns) 0.036 xp(2ns) 0.095 (0.035, 0.060); P(0.079)=-35 (-35)
+P90 with the offset that the printed minimum 953.5 fixes (gamma=0.67, shift -0.48 MeV): BETA Mmax 3.1384 R1.4 12.062; SYMMETRIC with the same offset Mmax 3.1621 R1.4 12.053
+P90 with the offset that the printed minimum 953.5 fixes (gamma=1.00, shift -0.08 MeV): BETA Mmax 3.1741 R1.4 12.140; SYMMETRIC with the same offset Mmax 3.1610 R1.4 12.051
+printed for P90: 3.14, 12.06 (pp.31, 35, 233), 3.1411, 12.061 (p.230)
+the two maximal masses share one mass unit: ratio P90 beta / L14 symmetric = 1.1938, printed 3.1411/2.629 = 1.1948; with the unit set on 3.1411 instead, L14 gives 2.631 (printed 2.63)
+arithmetic: 305-16=289 (289); 289+73.25=362.25 (362); 938.92-865.67=73.25 (73.25); 865.67-560.42=305.25 (305)
+rotor (3/4)hbar Omega from (3/2)/I=293 MeV: (3/8)/I = 73.25
+V1 range of the gate, -287 to -357 with K 2.5-3.0 GeV: places p.68 (-287, 2.89 at its own zero of pressure; -329, 2.52), p.69 (-357, 2.57), p.123; the gate names 'page 3', which prints none of them
+FAILING INPUT, rest mass left out: Mmax 5.68 against 2.63 -> flagged
+FAILING INPUT, rotor counted twice: 289+2*73.25=435.5 against 362 -> flagged

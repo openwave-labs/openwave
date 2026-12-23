@@ -1,0 +1,17 @@
+("scalar at 2m, the pair's attraction (p. 3, 5, 8)", 768, 'extra scalar') above
+('omega (p. 8)', 783, 'vector, neutral') above
+('light isosinglet at 2m = 758(56) (p. 4)', 758, 'extra scalar') above
+('lower tensor modes on V1 (p. 3)', 5000, 'extra scalar') above
+('minor block M_H (pp. 62, 256)', 5000, 'extra scalar') above
+('amplitude M_Z of the old card (p. 41)', 889, 'extra scalar') above
+('neutral V1 clock >= 200 (p. 3)', 200, 'clock') above
+('body W, canonical monopole <= m_e/alpha (p. 19, a branch the page does not keep)', 70.025, 'charged vector') BELOW
+('body W, L14 normalisation <= (p. 19)', 163.3, 'charged vector') above
+('light minor exterior m_out (p. 223, a branch p. 62 closes)', 2.044, 'charged vector or scalar') BELOW
+("X17, 'a field mode of the flux tube' (p. 4, H)", 17, 'scalar of nuclei, conditional') BELOW
+('two cores twisting, standing mode (p. 142, nuclear, not a vacuum state)', 114, 'nuclear mode') BELOW
+('doublet levels, any', None, 'doublet level') NO MASS PRINTED
+('charged vectors of the final action (eq. (10): W only)', None, 'charged vector') NO MASS PRINTED
+classes of the gate: charged vectors, extra scalars, doublet levels; class without a printed mass for the action in use: ['doublet levels, any', 'charged vectors of the final action (eq. (10): W only)']
+p. 146: the dust of a held twist has a scale M >~ 10 eV (0.2 keV), 'There is no particle'
+FAILING INPUT planted 100 MeV: True

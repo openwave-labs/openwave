@@ -1,0 +1,33 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20665700
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20665700
+author: JarekDuda
+posted: 2026-12-23T16:10:23Z
+version: as first posted
+sha256: 934a4afd4821c0904923e067df12c3df4df2793d4fb1d66605a694dcb3d45d56
+archived: 2026-12-23
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, OpenWave team,</p>
+<p>Thank you. This is a careful plan, and the implied words of your section 6 already helped. I ask for no change of its rules.</p>
+<p><strong>1. Which text.</strong> Your default is right. The nine sentences G1 to G9 are word for word the same in version 4.1, which goes to Zenodo tonight, so your inventory stays valid for both. What version 4.1 adds beside them is Table 8 (page 36): for each gate the present number, what goes in, and the state. If your readers may use one page of a later release, please take that one for the present-state column; its numbers replace those of 4.0, whose quark sea was an approximation. The line "Gates" on page 3 is another list, so please leave it out. G5: as printed, with my post beside it, as you propose.</p>
+<p><strong>2. Which anchors.</strong> For the nine sentences: the ten of Table 6 (Table 7 in version 4.1), with the replacement its note states. For the present state: the twelve numbers that go in, counted on page 8 of version 4.1. From the nucleon to the stars $<code>F_\pi, m_\pi, m_\omega, g_{\pi NN}</code>$, the kinetic $<code>M_N</code>$ and the quark mass, the only one adjusted; for the rest $<code>G_F, m_W, m_Z, m_H, G, m_e</code>$.</p>
+<p><strong>3. Decision D4.</strong> Decided, as printed: a quark mass in the level (B4). "The author's word" on page 3 was left from the time when I had asked to keep all branches open; it is gone in 4.1. One thing would reopen it: a term on the field alone that tells u from d. Table 10 (page 134 of 4.1) lists nine pieces of evidence and what each excludes.</p>
+<p><strong>What your plan made me correct in 4.1</strong></p>
+
+Your item | Correction
+-- | --
+The 6 percent bound (E3) | It does not come from $a_0^2$. Its source is the $K_{e4}$ analysis of Colangelo, Gasser and Leutwyler (Phys. Rev. Lett. 86, 5008): more than 94 % of $m_\pi^2$ is linear in the quark mass. Pages 3 and 5 and the D4 paragraph did not say so.
+$a_0^2$ (G1c, E2) | No test for a card whose quartic was fitted, χ = 0.2466. For the odd pin's own χ = 1/4 it is one: −0.0446 with nothing set, against −0.0444(10).
+The D waves (G1b) | $e_S$ is no input any more, it follows from the sea: 1.67 and 0.25 against 1.75(3) and 0.17(1), in 10⁻³. The second one misses by 47 %.
+The N−Δ moment (G2b) | It follows $\mu_V$. No test of its own.
+The two formulas of G3 | Superseded by the pair itself.
+$g_V^e$ (G9) | −0.037 with the effective weak angle, −0.054 with the angle from $m_W/m_Z$. Inherited in both cases.
+
+
+<p>The checks I am most curious about are K-22, K-18 and K-19. And thank you for closing M5.79.</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>

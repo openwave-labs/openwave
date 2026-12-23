@@ -1,0 +1,7 @@
+INPUTS: measured gA 1.2754, muV 4.706 (p.45); L19: m=326-335, gA 1.276-1.260, muV 4.93-4.86 (p.45);
+        complete kernel, 400 MeV: 1.437 (1.45-1.49 extrapolated), 5.39 (p.46); 400-700 MeV: gA 1.44-1.36, muV 5.39-4.93 (p.99)
+L19 326       gA  +0.0 %  muV  +4.8 %  ratio 3.864 both within 5 %
+L19 335       gA  -1.2 %  muV  +3.3 %  ratio 3.857 both within 5 %
+complete 400  gA +12.7 %  muV +14.5 %  ratio 3.751 not both within 5 %
+complete 700  gA  +6.6 %  muV  +4.8 %  ratio 3.625 not both within 5 %
+FAILING INPUT gA=0.92, muV=3.1: FLAGGED

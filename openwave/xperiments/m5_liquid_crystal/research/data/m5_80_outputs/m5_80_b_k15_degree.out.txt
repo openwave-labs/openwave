@@ -1,0 +1,15 @@
+20000 random invertible E: cases without exactly one negative eigenvalue of E g^-1 E^T: 0 ; smallest gap 7.03e-03 > 0
+path n(x;l) = v[(r^2-1)/(r^2+1)+l, 2x/(1+r^2)], u = e0 constant, E = 1 (det E = 1 everywhere, always)
+  l=2.00  min|n|/v=1.000  det E=1  degree of the top line u: 0   winding of V=H^-1 U: +0.0000
+  l=1.50  min|n|/v=0.500  det E=1  degree of the top line u: 0   winding of V=H^-1 U: +0.0000
+  l=1.05  min|n|/v=0.050  det E=1  degree of the top line u: 0   winding of V=H^-1 U: +0.0000
+  l=0.95  min|n|/v=0.050  det E=1  degree of the top line u: 0   winding of V=H^-1 U: -1.0000
+  l=0.50  min|n|/v=0.500  det E=1  degree of the top line u: 0   winding of V=H^-1 U: -1.0000
+  l=0.00  min|n|/v=1.000  det E=1  degree of the top line u: 0   winding of V=H^-1 U: -1.0000
+  -> the winding of the relative field, the baryon number of the gauged action (p.34), changes by one at the Higgs zero l=1 while E stays invertible
+pages that say the same: p.4 (PRESENT) 'at a Higgs zero the winding is released while E stays invertible (S)', 'B changes only at a Higgs zero'; p.132 'holds for the ungauged degree'
+FAILING INPUT, path through det E = 0 (E = |w| R(w), same w for the top line):
+  l=1.05  min det E = 6.25e-06  degree of u: -0.0000
+  l=1.00  min det E = 0.00e+00  degree of u: undefined
+  l=0.95  min det E = 6.25e-06  degree of u: +1.0000
+  flagged: det E reaches zero

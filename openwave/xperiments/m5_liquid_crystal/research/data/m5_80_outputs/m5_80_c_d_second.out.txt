@@ -1,0 +1,10 @@
+Second step: halves on which finder and other side differ, and the closed soliton.
+Inputs: A = 0.205, 118 MeV (p. 30), sigma_N 22.20 (p. 95), M_N 938.9, m 138.04, F 92.2 (p. 9), chi 0.262, 0.266 (pp. 73, 119), 0.2466 (p. 10), -0.0444(10) (V-2).
+F-7, forward from 118 MeV (method of A): A = 0.2030 to 0.2051; printed 0.2045 to 0.2055
+F-7, backward from A (method of B): ratio 0.12589 to 0.12639; from 118 MeV: 0.12515 to 0.12621; the two intervals overlap
+F-14, chi 0.262: -0.04673, 2.33 errors off, central share 5.0 percent; one error is 2.1 points
+F-14, chi 0.266: -0.04745, 3.05 errors off, central share 6.4 percent; one error is 2.1 points
+half turn of u from n to -n, chi 0.0000: cube root 132.9 MeV. The integrand depends on (u.n)^2 only, so it is the same for an oriented and a headless u
+half turn of u from n to -n, chi 0.2466: cube root 136.3 MeV. The integrand depends on (u.n)^2 only, so it is the same for an oriented and a headless u
+oriented u: the ends n and -n are two states, a wall. Headless u: the ends are one state, the path is a closed loop; a full turn costs twice the tension: ratio 2.000
+FAILING INPUT, half path read as the full wall: cube root 105.5 against 133, flagged

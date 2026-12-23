@@ -1,0 +1,19 @@
+inputs: a02=-chi m^2/(4 pi F^2) (K-5), m_pi=138.04, F=92.2 (p.9); -0.0444(10) V-2 (no confidence printed there; the release's file reads it as one sigma)
+  chi      place            a02       s(68)   s(95)   s(99.7)  share at the central value   z for 6 percent (confidence)
+  0.2466   p.36           -0.04399     1.3     3.5     5.8       -0.9                      3.05  (99.8%)
+       6 percent (5.5 to 6.5) obtained at: [99.7]
+  0.2470   pp.73, 119     -0.04406     1.5     3.7     6.0       -0.8                      2.98  (99.7%)
+       6 percent (5.5 to 6.5) obtained at: [99.7]
+  0.2500   pp.10, 119     -0.04459     2.7     4.8     7.1        0.4                      2.48  (98.7%)
+       6 percent (5.5 to 6.5) obtained at: none of the three
+  0.2620   p.73           -0.04673     7.1     9.2    11.3        5.0                      0.47  (36.1%)
+       6 percent (5.5 to 6.5) obtained at: none of the three
+  0.2660   p.119          -0.04745     8.5    10.6    12.7        6.4                      -0.20  (central value already below)
+       6 percent (5.5 to 6.5) obtained at: none of the three
+  chi at which the share is 6 percent at 68%: 0.2589
+  chi at which the share is 6 percent at 95%: 0.2531
+  chi at which the share is 6 percent at 99.7%: 0.2471
+  sign-invariant pin of p.66, x+chi x^2+x^3/8+5x^4/64: series of 2(1-sqrt(1-x)) = x + x**2/4 + x**3/8 + 5*x**4/64 + O(x**5) -> chi = 1/4
+  a02 also carries loops: V-2's source, eq. (12.1), prints -0.0402, -0.0446, -0.0444 order by order; its first step moves a02 by 11 percent, more than the 6 percent read from a tree formula
+  other place from which 6 follows by arithmetic: p.119, 'more than 94 percent' of the Ke4 data: 100-94 = 6; pages 3, 5, 134 name a02 and not Ke4
+FAILING INPUT, share 0.2 at 99.7%: ['0.247: rejected', '0.247: rejected', '0.250: rejected', '0.262: rejected', '0.266: rejected']

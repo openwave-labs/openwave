@@ -1,0 +1,9 @@
+inputs: chi = 1/4 for the odd pin, a02 -0.0444(10) (p. 10); 44.3 against 50.5(5.4) deg (p. 77); sigma_N B1 43-48 (32-36 lag), criterion 40-63 by more than 25 percent (p. 119); share > 94 percent (p. 119); m, F (p. 9)
+exclusion of B1 by each row's own number: {'E2': False, 'E3': False, 'E4, E9': False, 'E5': False, 'E6': np.False_, 'E7': False, 'E10': np.False_} ; E8 'a genuine choice', E11 favours it, E12 a combined transformation keeps it
+test term (reader's): O = B^mu tr[tau3 (U+U^+) V_mu], V_mu = -i(U^+ d_mu U - d_mu U U^+), coefficient m_u - m_d. Even under parity and charge conjugation; built from the field, with derivatives. Hedgehog turned about isospin axis 3 at rate w:
+  pin without derivatives, tr tau3 (U+U^+): 0.0e+00
+  O itself: 3.6e-07 at w = +1. It vanishes on a hedgehog for a reason of its own: the radial integrand is F' sin^4 F cos F, a total derivative
+  O times the invariant density -tr(d_i U d_i U^+)/2 ... = F'^2 + 2 sin^2 F/r^2 (two more gradients): w = +1, -1, 0: 3.1043, -3.1043, 0.0000, in the script's units
+  odd in w, so opposite for I3 = +1/2 and -1/2: a term on the field alone with derivatives that splits n from p: True
+  no such term is in eq. (10); p. 3 leaves open 'a pin on the field that tells u from d (open: WZW ...)'. No size is claimed
+FAILING INPUT a B1 with chi = 0.35 must be excluded by E2: True

@@ -1,0 +1,22 @@
+K-23: the nine gate sentences, two transcripts, token by token
+inputs:
+  transcript A: 9 lines, sha256 7a7441796e67129aed68d7a5e03e94ab6f8c7afdd93ff17d6546131f371bd0ff
+  transcript B: 9 lines, sha256 7a7441796e67129aed68d7a5e03e94ab6f8c7afdd93ff17d6546131f371bd0ff
+tokens per gate (A, B):
+  G1   295   295
+  G2   106   106
+  G3    53    53
+  G4   223   223
+  G5    61    61
+  G6    70    70
+  G7    24    24
+  G8    34    34
+  G9    76    76
+
+differences between A and B: 0
+per gate: G1 0, G2 0, G3 0, G4 0, G5 0, G6 0, G7 0, G8 0, G9 0
+
+failing input: transcript A against a copy with one grade letter changed
+  altered: G1, the letter O typed as S
+  reported: G1 replace, O against S
+  FLAGGED: the altered letter was found, and nothing else

@@ -1,0 +1,9 @@
+inputs: g = 12.36, K = 958 (p. 31, superseded card); g = 15.87 (p. 35), K = 1578.9 (p. 31); m_omega = 782.66 MeV (p. 228), 782.65 (p. 256)
+derivation: L = -w_mn^2/4 - m^2 w^2/2 + g w_mu B^mu; static: (-lap+m^2) w0 = g B0, E = (g^2/2) int B (m^2-lap)^-1 B; low momentum: E = (g^2/2m^2) int B^2, in MeV fm^3: K = g^2 (hbar c)^3/(2 m^2) for eps = K n^2
+g=12.36: K in [957.3,958.9], printed 958: MEETS
+g=15.87: K in [1578.6,1580.6], printed 1578.9: MEETS
+g=15.867: K in [1578.9,1579.1], printed 1578.9: MEETS
+g from K = 1578.88 (p. 228): 15.8666
+one Gaussian baryon of mean square radius 0.42 fm^2 (p. 118, winding density): propagating over local energy = 0.648
+one Gaussian baryon of mean square radius 0.66 fm^2 (p. 118, the level's own): propagating over local energy = 0.733
+FAILING INPUT m_omega halved: K = 3832, flagged True

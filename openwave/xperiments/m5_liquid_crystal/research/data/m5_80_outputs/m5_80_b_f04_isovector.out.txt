@@ -1,0 +1,11 @@
+inputs: c u.n, eq.(2) p.9, eq.(10) p.33, p.1; m_pi^2(z-s)^2(x+chi x^2), x=1-(Re V)^2 and m Gamma.u, eq.(11) p.35; m Gamma.u + m0 Gamma.n^, p.1; m_u/m_d=0.462(20) p.119
+  c u.n                      largest change under u<->d, or tau3 part: 0.0e+00
+  (u.n)^2                    largest change under u<->d, or tau3 part: 0.0e+00
+  x+chi x^2                  largest change under u<->d, or tau3 part: 1.1e-16
+  tr diag(mu,md)(U+U^+)      largest change under u<->d, or tau3 part: 7.2e-16
+  m0 Gamma.n^ (one mass)     largest change under u<->d, or tau3 part: 0.0e+00
+  m Gamma.u                  largest change under u<->d, or tau3 part: 0.0e+00
+  m Gamma.u: covariant under SU(2)LxSU(2)R, one mass; its field direction u rotates with isospin, no fixed tau3 is picked
+what brings m_u-m_d: p.8 'Not counted here is what the chain inherits: m_u-m_d'; p.10 'Only m_u != m_d remains explicit'; p.44 'mass splitting of a spin x isospin level (Yukawa), not yet in Eq. (10)'; p.119 uses 0.462(20)
+  other terms of eq.(10) that see isospin are the gauge couplings (g' Y), electromagnetic and not a mass term
+FAILING INPUT, mass matrix diag(m_u, m_d) in place of m0: tau3 part 1.076 -> flagged

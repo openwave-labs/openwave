@@ -1,0 +1,16 @@
+j = 1/2 -> anchors among the inputs: [('the sign -1 (FR-) chosen', "p. 36: 'With experiment as the anchor'", 'anchor: neutron interferometry', True)]
+     ('a spin lift of the frame (doublet chi)', 'pp. 18, 25', "H; Table 6 'none if a lift'")
+     ('the loop class of the 2 pi rotation at degree one', 'p. 256 (T1), p. 36', 'S/O')
+     ('the sign -1 (FR-) chosen', "p. 36: 'With experiment as the anchor'", 'anchor: neutron interferometry')
+hbar omega = m_e c^2 -> anchors among the inputs: [('E = N m_e c^2', 'p. 28', 'anchor: m_e', True), ('I_theta = 0.489 MeV^-1, E_clock = 0.256 MeV', 'p. 26', 'from the equality itself', True)]
+     ('p_theta = N/2, omega_chi = dE/dN', 'p. 25', 'S')
+     ('E = N m_e c^2', 'p. 28', 'anchor: m_e')
+     ('assignment A of three', 'p. 26', "H, 'Working assignment'")
+     ('I_theta = 0.489 MeV^-1, E_clock = 0.256 MeV', 'p. 26', 'from the equality itself')
+g = 2 -> anchors among the inputs: [("a Pauli coupling in the doublet's equation", 'p. 41', "'g = 2 fixes its coupling': the measured g", True)]
+     ('a current with <r^2> = (3/4) lambda_C^2', 'p. 41', 'needed size, not derived')
+     ("a Pauli coupling in the doublet's equation", 'p. 41', "'g = 2 fixes its coupling': the measured g")
+TOY -> anchors among the inputs: NONE
+     ('a number', 'p. 0', 'derived')
+numbers: 1/(2 x 0.511 MeV)/2 = 0.489 MeV^-1 (0.489); m_e/2 = 0.2555 MeV (0.256); sqrt(3)/2 x 386.16 fm = 334.4 fm (334.4)
+FAILING INPUT: toy equality listed without an anchor: True

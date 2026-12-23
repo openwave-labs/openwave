@@ -1,0 +1,17 @@
+inputs: F_pi=92.2, m_pi=138.04 (p.9); wall (133 MeV)^3 against (0.93 MeV)^3 (p.134); V-66..V-70
+  bare even pin                      m_pi^2 ~ m_q^2
+  B1 (m_q as the linear spurion)     m_pi^2 ~ m_q^1
+  B2                                 m_pi^2 ~ m_q^2
+  B3 (quadratic spurion, p.77)       m_pi^2 ~ m_q^2
+  B4                                 m_pi^2 ~ m_q^1
+  B5, share s even                   m_pi^2 ~ m_q^1 and 2 mixed
+  literature: V-67 m_pi^2 = 2B m_q[1 - (x/2) ln(L3^2/M^2)], V-68 describes lattice data to about 300 MeV; V-66 more than 94 percent from the condensate, the term linear in m_q
+  curvature at the physical point, l3bar=2.50, F=88.0 (V-68, V-69): -1.9 percent of m_pi^2
+  curvature at the physical point, l3bar=3.53, F=88.0 (V-68, V-69): -2.8 percent of m_pi^2
+  derivation: L = (F^2/2)|du|^2 - (1/2)F^2 m^2 (x+chi x^2), x=sin^2 t; sigma = int F sqrt(2V) dt = F^2 m int sin t sqrt(1+chi sin^2 t) dt; chi=0: 2F^2 m
+  bare even pin, 2F^2 m, cube root 133           recomputed [132.842, 132.942]  printed 133 +- 0.5  -> meets
+  B2 with chi=0.2466: sigma = 1.0785 x 2F^2 m, cube root 136.3 MeV
+  B2 with chi=0.2500: sigma = 1.0796 x 2F^2 m, cube root 136.3 MeV
+  V-70: (0.93 MeV)^3 = 3.68e-05 kg/m^2, printed there 3.85e-9 kg/m^2 = (0.044 MeV)^3; the wall (133 MeV)^3 = 107.7 kg/m^2: above both, by 3e+06 and 3e+10
+  premise: u carries an orientation, u and -u differ. With u headless (the bare pin's own case, p.10) u = n and u = -n are one vacuum and there is no wall; the limit also needs a wall network that formed and stayed
+FAILING INPUT, the odd pin's closed wall (0 to 2 pi), 8F^2 m: cube root 211.0 against 133 -> flagged

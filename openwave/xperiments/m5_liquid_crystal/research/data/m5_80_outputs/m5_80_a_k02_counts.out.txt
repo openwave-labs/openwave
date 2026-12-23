@@ -1,0 +1,14 @@
+p. 34 'Ten measured numbers': printed 10, list gives 10 -> AGREES [G_N G_F m_H m_W m_Z m_pi f_pi M_N Delta-N m_e]
+p. 34 on V1 (l1+l2=0 replaces Delta-N): printed 10, list gives 10 -> AGREES [G_N G_F m_H m_W m_Z m_pi f_pi M_N l1+l2=0 m_e]
+p. 1 'eight measured': printed 8, list gives 8 -> AGREES [G g_w g' v lambda_H c F_pi e_S]
+p. 1 'five open': printed 5, list gives 5 -> AGREES [g eps delta V'' kappa_theta]
+p. 8 'Eight are fixed by experiment': printed 8, list gives 8 -> AGREES [G v lambda_H g_w g' F_pi c e_S]
+p. 8 'Five are open': printed 5, list gives 5 -> AGREES [g eps delta V'' kappa_theta]
+p. 8 'Twelve of them are the grandparent's own' (thirteen less e_S: 'the quartic is not put in, the sea has one'): printed 12, list gives 12 -> AGREES [G v lambda_H g_w g' Lambda m0 g eps delta V'' kappa_theta]
+p. 8 'the other five': printed 5, list gives 5 -> AGREES [m g_omega m_omega alpha_str kappa_Z]
+p. 8 'twelve measured anchors' (p. 3 list without rho_DE): printed 12, list gives 12 -> AGREES [G_F m_W m_Z m_H G m_e f_pi m_pi M_N Delta-N m_omega g_piNN]
+p. 8 'fourteen': printed 14, list gives 14 -> AGREES [G_F m_W m_Z m_H G m_e f_pi m_pi M_N Delta-N m_omega g_piNN m a_s]
+p. 8 'from the nucleon to neutron stars eight of them' (not enumerated there; the reader's list without G): printed 8, list gives 8 -> AGREES [f_pi m_pi M_N Delta-N m_omega g_piNN m a_s]
+differences between the anchor lists: p. 3 names Delta-N ('clock') and no pi-pi number; p. 8 names e_S = 8.7 +- 0.6 '(pi pi scattering)' among the eight fixed by experiment; p. 34 names either
+with G counted as an input of the stars the last list has nine
+FAILING INPUT m_e removed: flagged True
