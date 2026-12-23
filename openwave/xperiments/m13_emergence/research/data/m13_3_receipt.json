@@ -1,0 +1,57 @@
+{
+  "task": "M13.3",
+  "written": "2026-12-23T21:15:00Z",
+  "base": "8bf516d65805978149257770f5223600b0f62d38",
+  "package": "https://github.com/vantasnerdan/emergence/tree/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3",
+  "machine": "workstation (RTX 3070 GPU primary + local CPU G6 3D/radial audit)",
+  "versions": {
+    "python": "3.13 / 3.12 (GPU venv)",
+    "numpy": "2.x",
+    "scipy": "1.x",
+    "cupy": "14.3.0"
+  },
+  "jobs": [
+    {
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u scripts/m13_3/run_m13_3_p282_gpu.py --out-dir out",
+      "exit_code": 0,
+      "wall_seconds": 6009.5,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/results/m13_3_primary_results.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/audit/audit_m13_3_radial.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/audit/m13_3_g6_radial.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/audit/audit_m13_3_3d.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/audit/m13_3_g6_3d.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/test_compute_rhs_magnetic_force.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/results/m13_3_direct_fb_test.json"
+    },
+    {
+      "command": "python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py",
+      "exit_code": 0,
+      "log": "openwave/xperiments/m13_emergence/research/data/m13_3_summary.json"
+    }
+  ],
+  "comparator": {
+    "primary_samples_recomputed": 803,
+    "g3_r1_r2_a0_shift": 0.008556364872274349,
+    "g3_r1_r2_a2_shift": 0.008581811723721609,
+    "g3_r1_r2_a3_shift": 0.008733281418916161,
+    "g4_r1_r3_a0_shift": 0.00010133208101244083,
+    "g4_r1_r3_a3_shift": 0.00015759568463403337,
+    "g6_3d_max_diff_vs_r1": 3.626904989438492e-07,
+    "g6_radial_a1_diff_vs_r2": 0.002307328476472004,
+    "max_r2_eroded_core_gauss": 0.006822369311777107,
+    "max_r2_ledger_drift": 1.0709521893873532e-07,
+    "g2_dt_halving_log2_ledger": 4.998838679297,
+    "a_c1_3d_late_r_over_r0": 0.6056104325162617,
+    "a_c1_3d_g5_fired": false
+  },
+  "verdict": "PERSISTS ON P282 BENCHMARK (G1-G6 all PASS; standalone A_C1 zero-omega ablation PASS; maintainers decide MODELS.md Row 4 at review)"
+}
