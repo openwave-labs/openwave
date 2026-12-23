@@ -4,6 +4,8 @@
 
 "OpenWave" and the OpenWave logo (if applicable) are trademarks owned by the project's founder, used by the OpenWave open-source project ("we" or "us").
 
+U.S. trademark application pending for the word mark OPENWAVE (Serial No. 50017811).
+
 ## Purpose
 
 This policy explains how you may and may not use the OpenWave trademarks. Our goal is to:
@@ -87,4 +89,4 @@ We may update this trademark policy. Check this file periodically for changes.
 
 ---
 
-**Last Updated:** 2026-07-27
+**Last Updated:** 2026-12-23
