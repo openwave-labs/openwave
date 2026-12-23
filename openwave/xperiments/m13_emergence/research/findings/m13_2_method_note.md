@@ -92,12 +92,12 @@ Executed on an RTX 3070 workstation (`cupy-14.3.0`, float64; total wall time 2,6
 
 | Gate | Status | Quantitative Evidence |
 | --- | --- | --- |
-| **G1** (free persistence on R2 A0, A1, A2) | ✅ **PASS** | Complete finite $t \in [0, 30]$; $B(0) \in [0.9962, 0.9969]$; $\max \lvert \Delta B \rvert / B_0 \le 8.29\times 10^{-4}$; $\max \lvert B_- \rvert / B_+ \le 1.15\times 10^{-7}$; $f_{\mathrm{core}} \ge 0.982$; $E_{\mathrm{abs}}/H_0 \le 0.198\%$; late $\bar r_{\mathrm{rms},B^+} = 0.4052\text{--}0.4053$ (within $0.15\%$ of continuum $0.40582$). |
+| **G1** (free persistence on R2 A0, A1, A2) | ✅ **PASS** | Complete finite $t \in [0, 30]$; $B(0) \in [0.9962, 0.9969]$; $\max \lvert \Delta B \rvert / B_0 \le 8.29\times 10^{-4}$; $\max \lvert B_- \rvert / B_+ \approx 1.15\times 10^{-7}$ ($\le 1.16\times 10^{-7}$); $f_{\mathrm{core}} \ge 0.982$; $E_{\mathrm{abs}}/H_0 \le 0.198\%$; late $\bar r_{\mathrm{rms},B^+} = 0.4052\text{--}0.4053$ ($\lt 0.16\%$ from continuum $0.40582$). |
 | **G2** (conservation, constraints, magnetic test) | ✅ **PASS** | Unsponged R2 $\Delta t$-halving ($T=4$) ledger drift $1.422\times 10^{-6} \to 4.621\times 10^{-8}$ (observed ratio $p = 4.94 \ge 1.8$); pre-projection norm $\le 5.82\times 10^{-9}$, tangency $\le 1.48\times 10^{-7}$; interior Gauss $\le 2.47\times 10^{-3}$, global Gauss $\le 6.18\times 10^{-3}$; `P268` equatorial magnetic-force test `err_F = 0.0`, `err_By = 0.0` (drop/flip mutations `0.1037` / `0.2073`). |
 | **G3** (grid refinement R1 $\to$ R2) | ✅ **PASS** | Complete finite coverage on both; A0 initial energy error drops $5\times$ ($0.3106 \to 0.0621$); $H_0(\mathrm{R2, A2}) - H_0(\mathrm{R2, A0}) = +0.03813$ (finite-grid R2 A2 $26.7277$ sits slightly below the infinite-space lower bound $26.7748$ due to spacing bias); late-time radius shifts $0.527\%$ (A0) and $0.536\%$ (A2) ($\lt 5\%$). |
 | **G4** (box isolation R1 $L=8$ vs R3 $L=12$) | ✅ **PASS** | Complete finite coverage and identical G1 pass on both boxes; late-time radius shifts $0.002337\%$ (A0) and $0.002335\%$ (A2) ($\lt 5\%$). |
 | **G5** (exposing Derrick-collapse control C0) | ✅ **PASS** | Strictly finite throughout $T = 15$; finite downward charge-loss crossings ($B \lt 0.85 B_0$) bracketed in $(0.2477, 0.4954]$ on R1 (`B: 0.8832 -> -0.2622`) and $(0.2567, 0.5134]$ on R2 (`B: 0.9620 -> -0.5289`, after inward contraction to $r_{\mathrm{rms},B^+} = 0.715 r_0$ at $t=0.2567$); $>99.1\%$ of energy absorbed in sponge with $\min \phi_0 \to +0.9999$. |
-| **G6** (independent audit) | ⚠️ **QUALITATIVE CORROBORATION (NOT LITERAL PASS)** | Both independent solvers qualitatively corroborate persistence (coupled) and collapse (C0), and Marvin independently recomputed all 556 primary samples; logged protocol deviations (geodesic Velocity-Verlet vs RK2, vacuum ghosts, 4-test subset, raw D2 $B(0) = 0.860 / 0.935$ outside literal `[0.98, 1.02]`) mean G6 is recorded honestly as qualitative corroboration rather than a literal pass (§ 5). |
+| **G6** (independent audit) | ⚠️ **QUALITATIVE CORROBORATION (NOT LITERAL PASS)** | Both independent solvers qualitatively corroborate persistence (coupled) and collapse (C0), and Marvin independently recomputed gate metrics from all 556 recorded primary samples; logged protocol deviations (geodesic Velocity-Verlet vs RK2, vacuum ghosts, 4-test subset, raw D2 $B(0) = 0.860 / 0.935$ outside literal `[0.98, 1.02]`) mean G6 is recorded honestly as qualitative corroboration rather than a literal pass (§ 5). |
 
 ![M13.2 summary panel](../plots/m13_2_panel.png)
 
@@ -131,7 +131,7 @@ Built from scratch from `m13_2_task_details.md` alone:
 
 ### 5.2 Independent Reviewer Verification (Marvin, GPT-6.3 Astra, Fleet Entries `522`–`554`)
 
-- Independently verified all continuum $(3+1)$D signs and coefficients, reconstructed $t = 0$ D2 and D4 energies/charges from `M13.1/solver_2`, and recomputed all **556 primary production samples** in `m13_2_results_v2.json` — confirming G1–G5 support (`G3: 0.526948% / 0.536270%`, `G4: 0.002337% / 0.002335%`, worst R2 global Gauss `0.00618324`).
+- Independently verified all continuum $(3+1)$D signs and coefficients, independently reconstructed $t = 0$ D2 and D4 charges and D4 energies from `M13.1/solver_2`, and recomputed gate metrics from all **556 recorded primary samples** in `m13_2_results_v2.json` — confirming G1–G5 support (`G3: 0.526948% / 0.536270%`, `G4: 0.002337% / 0.002335%`, worst R2 global Gauss `0.00618324`).
 - Caught and forced fixes for: (i) nonstandard bare `NaN`s in the three raw audit JSONs at `b6f91fe6` (resolved by strict RFC-8259 copies at `40355bba` with `allow_nan=False`, preserving `b6f91fe6` in history), (ii) post-loss unwrapped radial slope overclaim on C0 (dropped), (iii) Velocity-Verlet / D2 readout protocol deviations in G6 (kept honestly logged rather than patched post-hoc to force a green badge).
 - **Agreed technical verdict:** Primary sampled G1–G5 supported; G6 logged as qualitative corroboration (not a literal pass). Supports a **finite-window bounded-persistence finding at disclosed toy Set A**; no formal § 5 `PERSISTS AT TOY BENCHMARK` badge is claimed.
 
@@ -148,4 +148,9 @@ python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --mutate mag_flip
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --mutate gauss_blowup
 python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --mutate c0_pinned
+
+# 3. Full raw JSON sample-level recomputation (against pinned m13_2_results_v2.json; sample-only mutations must exit 1)
+python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json
+python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_gauss_blowup
+python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_2_replay.py --full-json m13_2_results_v2.json --mutate sample_empty
 ```
