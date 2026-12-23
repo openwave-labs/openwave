@@ -123,7 +123,7 @@ Explicitly separates **Dynamical PDE / BVP / Zero-Fit** tasks (`M13.3`–`M13.8`
 
 | Matrix rows | `v0.2.1` proposals | Action computed on & task | What is computed vs. supplied / caveats |
 | --- | --- | --- | --- |
-| Row 4 (Particle stability) | `P264`, `P282` | ✅ on `v0.1.0` toy Set A ([M13.2](findings/m13_2_maintainer_review.md)); standalone `P282` recheck queued first as `M13.3` | Free evolution of `P282`'s $\pi + E_4 + \omega$ soliton ($\kappa_4 = 0.018927, g_\omega = 8.6884$) decides Row 4 for `v0.2.1` |
+| Row 4 (Particle stability) | `P264`, `P282` | ✅ on `v0.1.0` toy Set A ([M13.2](findings/m13_2_maintainer_review.md)) and on `v0.2.1` ([M13.3](findings/m13_3_maintainer_review.md)) | Free evolution of `P282`'s $\pi + E_4 + \omega$ soliton ($\kappa_4 = 0.018927, g_\omega = 8.6884$); the caveats are in the cell |
 | Row 8 (Pair annihilation) | `P264` + prior pilot (`collab/openwave-m13-3`) | Prior pilot on `v0.1.0` toy Set A ($\kappa_4 = 0$); queued on `P282` as `M13.4` | Unconstrained 8-arm 3D $B=+1/-1$ annihilation vs $B=+1/+1$ rebound (must run on `P282` to move cell) |
 | Row 21 (Lorentz covariance) | `P269`, `P273` + prior pilot (`collab/openwave-m13-4`) | Boost pilot on `v0.1.0` toy Set A; wall shift (`P273`) on `P272` slab ($d/w = 5.0209$); queued on `P282` as `M13.5` | 3D boosted Lorentz contraction + magnetic pinch controls + 5D $\mathcal{N}=1$ BPS wall sequestering ($\Delta c = 1.23\times 10^{-17}$) |
 | Row 3 (de Broglie clock) | `P271` + prior pilot (`collab/openwave-m13-5`) | Prior pilot on `v0.1.0` toy Set A ($\kappa_4 = 0$); queued as `M13.6` | 2D/3D seeded non-rigid sub-pion rotating branch ($`\Omega_h = 0.93505 < m_\pi = 1`$, $4.008$ turns; rotating benchmark, not self-starting $\omega = mc^2/\hbar$) |
@@ -170,5 +170,5 @@ Unchanged from `v0.1.0` ([its page](m13_theory_canonical_v0_1_0.md) § 9: solar-
 
 All three `v0.1.0` § 11 clarifications were settled on 2026-12-23 ([discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694)). Active `v0.2.1` execution order:
 
-- **Row 4 (`v0.2.1` re-validation first):** Row 4 keeps its `v0.1.0` scoped ✅ from `M13.2`; standalone free evolution of `P282`'s $\pi + E_4 + \omega$ soliton is queued first as `M13.3` ahead of the remaining soliton rows (`M13.4`–`M13.8`) and sector-split compatibility tasks (`M13.9`–`M13.12`) on [`m13_roadmap.md`](m13_roadmap.md).
+- **Row 4 (`v0.2.1` re-validation, closed 2026-12-23):** Row 4 is at ✅ on `v0.1.0` from `M13.2` and on `v0.2.1` from `M13.3`, the standalone free evolution of `P282`'s $\pi + E_4 + \omega$ soliton, run ahead of the remaining soliton rows (`M13.4` to `M13.8`) and sector-split compatibility tasks (`M13.9` to `M13.12`) on [`m13_roadmap.md`](m13_roadmap.md).
 - **Pin stability:** `v0.2.1` (`5f409928`) is held fixed while `M13.3`–`M13.12` execute against it.

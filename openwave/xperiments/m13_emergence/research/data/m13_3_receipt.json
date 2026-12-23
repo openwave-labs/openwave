@@ -1,0 +1,61 @@
+{
+  "task": "M13.3",
+  "written": "2026-12-23T21:15:00Z",
+  "base": "8bf516d65805978149257770f5223600b0f62d38",
+  "package": "https://github.com/vantasnerdan/emergence/tree/53a0029922fea5c7d793ba888463368c03851358/scripts/m13_3",
+  "machine": "workstation (RTX 3070 GPU primary + local CPU G6 3D/radial audit)",
+  "versions": {
+    "python": "3.13 / 3.12 (GPU venv)",
+    "numpy": "2.x",
+    "scipy": "1.x",
+    "cupy": "14.3.0"
+  },
+  "jobs": [
+    {
+      "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -u scripts/m13_3/run_m13_3_p282_gpu.py --out-dir out",
+      "exit_code": 0,
+      "wall_seconds": 6009.5,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/results/m13_3_primary_results.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/audit/audit_m13_3_radial.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/audit/m13_3_g6_radial.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/audit/audit_m13_3_3d.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/audit/m13_3_g6_3d.json"
+    },
+    {
+      "command": "OMP_NUM_THREADS=1 python scripts/m13_3/test_compute_rhs_magnetic_force.py",
+      "exit_code": 0,
+      "log": "vantasnerdan/emergence@53a0029922fea5c7d793ba888463368c03851358:scripts/m13_3/results/m13_3_direct_fb_test.json"
+    },
+    {
+      "command": "python3 -B openwave/xperiments/m13_emergence/research/scripts/m13_3_replay.py",
+      "exit_code": 0,
+      "log": "openwave/xperiments/m13_emergence/research/data/m13_3_summary.json"
+    }
+  ],
+  "comparator": {
+    "primary_samples_recomputed": 803,
+    "g3_r1_r2_a0_shift": 0.008556364872274349,
+    "g3_r1_r2_a2_shift": 0.008581811723721609,
+    "g3_r1_r2_a3_shift": 0.008733281418916161,
+    "g4_r1_r3_a0_shift": 0.00010133208101244083,
+    "g4_r1_r3_a3_shift": 0.00015759568463403337,
+    "g6_3d_max_diff_vs_r1": 3.626904989438492e-07,
+    "g6_radial_a1_diff_vs_r2": 0.002307328476472004,
+    "max_r2_eroded_core_gauss": 0.006822369311777107,
+    "max_r2_ledger_drift": 1.0709521893873532e-07,
+    "g2_dt_halving_log2_ledger": 4.998838679297,
+    "a_c1_3d_late_r_over_r0": 0.6056104325162617,
+    "a_c1_3d_g5_fired": false,
+    "g6_3d_c0_collapse_t": 0.3,
+    "g6_radial_c0_literal_g5_t": null,
+    "g6_radial_c0_baryon_contraction_t": 0.15,
+    "g6_radial_c0_min_r_rms_E_lt_5": 0.3070564
+  },
+  "verdict": "AUDIT CONFLICT \u2014 UNRESOLVED (Literal \u00a7 5 Priority 2 triggered solely by G6(b) radial_C0_T9 control-rule mismatch: spherical symmetry pins F(0)=pi (B=1.000000, no 3D degree) and the outgoing radiation shell keeps full-volume r_rms_E >= 0.30706 (1.347 r_0 > 0.70 r_0) even as the baryon core collapses to r_rms_B+ = 0.02449 (0.107 r_0) at t=0.30 and 0.0082 r_0 by t=9 with 95.7% energy radiated. Primary G1-G5, 3D G6 (A0, A2, A3, C0), radial G6 (A0, A1 to T=60), and standalone A_C1 (128^3 + radial) all PASS.)"
+}
