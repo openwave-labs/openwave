@@ -13,6 +13,7 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 [M13.2](tasks/m13_2_task_details.md) | Free-evolution persistence of the B = 1 Adkins-Nappi soliton | STAGED 2026-12-23 (pre-registration). Unconstrained 3D free time evolution of the pinned v0.1.0 B = 1 soliton at toy Set A under radial and shear perturbations, with a g_omega = 0 Derrick-collapse control, targeting row 4 (Particle stability). | Pre-registration merged; author compute + independent audit |
 
 ## STATUS AT A GLANCE (2026-12-22)
 
@@ -49,3 +50,5 @@
 **SCAFFOLD BUILT, THE AUTHOR'S FOUR ANSWERS FOLDED IN (2026-12-22).** The author answered the admission reply's four questions on the thread ([discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585)) and confirmed the admission terms: a table of each sector's own process, supplied terms and tier; the system, outputs and default tolerances of M13.1, with one correction to a reference field, recorded there in a dated amendment; the five answers of the FAQ; and the label "Emergence (M13)" with the folder `m13_emergence`. The scaffold of [T15](../../../../dev_docs/tasks/t15_task_details.md) brings the column's pages and its `MODELS.md` column, every row at 🚧. The points left for the author are in the [canonical](m13_theory_canonical.md) § 11.
 
 **M13.1 CLOSED: THE CERTIFICATION GATE HOLDS (2026-12-22).** Three clean rooms solved the static soliton from the written equations, by two routes, and their returns and verdicts were merged ([#820](https://github.com/openwave-labs/openwave/pull/820)) before any value of the author was transcribed. The author's seven values at `v0.1.0` are then reproduced within the declared tolerances ([method note](findings/m13_1_method_note.md)). It certifies the written equations against the author's numbers, at two parameter sets, and moves no cell. The backlog is the author's from here.
+
+**M13.2 PRE-REGISTERED: 3D FREE-EVOLUTION PERSISTENCE (2026-12-23).** Filed the pre-registered equations, perturbation arms (unperturbed, 5% radial compression, 5% volume-preserving shear), resolution/box ladder, exposing $g_\omega = 0$ Derrick-collapse control, and pass/fail gates G1–G6 for [M13.2](tasks/m13_2_task_details.md) ahead of any execution. Targets `MODELS.md` row 4 (Particle stability) on the pinned `v0.1.0` Adkins-Nappi action at disclosed toy Set A, to be executed on the author's compute and independently audited in a separate follow-up pull request.
