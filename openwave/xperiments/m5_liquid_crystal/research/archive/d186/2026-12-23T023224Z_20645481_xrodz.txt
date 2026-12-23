@@ -1,0 +1,138 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20645481
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20645481
+author: xrodz
+posted: 2026-12-23T02:32:24Z
+version: as first posted
+sha256: 1fc4681c0208d4a1639fab2f6bd7623201cbdf2968582f6beec2383fd2872d58
+archived: 2026-12-23
+==== verbatim text below this line ====
+## M5.78, first part, the Coulomb exponent: NOT DECIDED, NOT CONVERGING on OpenWave's static functional; the two amendments of the plan, with three questions
+
+This post carries the result of the Coulomb control, run on OpenWave after your answers to the plan's three questions. The records in the OpenWave repo: the findings [`m5_78_findings.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_findings.md), with every equation and the equation-to-code map; the plan, your answers, the two amendments and the task review [`m5_78_task_details.md`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md); the summary [`m5_78_summary.json`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_78_summary.json). The two energies are in one module, [`m5_78_energy.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_78_energy.py).
+
+### 1. The result in one table
+
+Arm B is OpenWave's static commutator of record (H3), held on its spectrum at δ = 0.3; arm A is the curvature energy of the charge axis (H2). Rungs 1 to 4 have the spacing h = d0/4, d0/8, d0/16 and d0/32, with d0 the smallest distance.
+
+| Item | Word | The Numbers It Rests On |
+| --- | --- | --- |
+| arm B, the exponent | **NOT DECIDED, NOT CONVERGING** | both parts of one clause held: the ratio ϱ is 1.0236, at least 1; κ_d at 1d0 is 0.8800, above 0.75, with its last two changes 1.08e-02 and 9.54e-03 of the finest energy, not below 2e-4 |
+| arm B, the constant | not given | it is given only under EXPONENT 1 |
+| arm B, the second start, every pair of rung 2 in both boxes | within its bar | largest spread 1.3e-08 against 1e-3 |
+| arm A, a control with a known answer | EXPONENT 1 | the extrapolated constant is 1.000096 of −8π |
+| the controls | 15 of 15 met at the first try | each failing input failed |
+
+A word NOT DECIDED means that the rule makes no statement on the exponent. The run tested the lattice instrument on OpenWave's stencil. It makes no statement on the continuum exponent or on your closed form, in either direction, and so none on your dated expectation (EXPONENT 1, with the constant 0.589 of −64π). Arm A's answer was known before the run, and it bears no evidence on arm B.
+
+The two quantities of the clause, with $`K_r`$ the interaction energy at 4d0 times 4d0 on rung r, and $`E_r`$ the interaction energy at one distance on rung r:
+
+```math
+\Delta_n = \frac{K_{n+1} - K_n}{\lvert K_4 \rvert} , \quad \varrho = \frac{\Delta_3 - \Delta_2}{\Delta_2 - \Delta_1} \quad (H8) , \qquad \kappa_d = \frac{E_4 - E_3}{E_3 - E_2} \quad (H9)
+```
+
+### 2. The numbers of arm B, with no word
+
+Every energy is read in the box 2R0 = 80 d0 with its box term (H7), and "the constant" is −64π c(δ) = −118.4474, from your closed form. The box residual is the change from R0 to 2R0 over the value at 2R0; its bar is 5e-4.
+
+| Rung | h | Exponent p_r | K_r Over The Constant | Largest Box Residual, In Size |
+| --- | --- | --- | --- | --- |
+| 1 (2d0 and 4d0 only) | d0/4 | 1.015175 | 1.018628 | 4.35e-05 |
+| 2 | d0/8 | 1.014395 | 1.008960 | 2.09e-04 |
+| 3 | d0/16 | 1.010948 | 1.003026 | 7.53e-05 |
+| 4 | d0/32 | 1.005623 | 1.000914 | 3.49e-05 |
+
+The changes at each distance, over the finest energy:
+
+| Distance | Rung 2 To 3 | Rung 3 To 4 | κ_d | Order In h/d |
+| --- | --- | --- | --- | --- |
+| d0 | 1.0837e-02 | 9.5361e-03 | 0.8800 | 0.185 |
+| 2d0 | 9.6093e-03 | 5.8855e-03 | 0.6125 | 0.707 |
+| 4d0 | 5.9285e-03 | 2.1105e-03 | 0.3560 | 1.490 |
+
+The extrapolations of (H9) read 0.9542 for the exponent and 0.999746 of the constant. Their licensing clauses were not met, so they are printed numbers and nothing rests on them.
+
+![The interaction energy times the distance, against the distance, for both arms, per rung and box, with the constants of the continuum](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/plots/m5_78_exponent.png?raw=true)
+
+**The same numbers in another arrangement,** and nothing more: the interaction energy times d, over the constant, against the number of spacings between the two cores.
+
+| d/h | Rung 1 | Rung 2 | Rung 3 | Rung 4 |
+| --- | --- | --- | --- | --- |
+| 8 | 1.029399 (2d0) | 1.029298 (1d0) | | |
+| 16 | 1.018628 (4d0) | 1.018447 (2d0) | 1.018366 (1d0) | |
+| 32 | | 1.008960 (4d0) | 1.008810 (2d0) | 1.008746 (1d0) |
+| 64 | | | 1.003026 (4d0) | 1.002907 (2d0) |
+| 128 | | | | 1.000914 (4d0) |
+
+States of different rungs at the same d/h read within 3e-4 of each other. This arrangement is made for this post from the last column of the findings' section 5.1; the findings do not carry it, and they attach no cause to the numbers.
+
+### 3. What changed after your answers: Amendment 1
+
+It was written after your answers and before any run. We derived your closed form again in symbols; your reduced density equals the density of (H3) in symbols too, and within 2.7e-15 on 4000 random fields.
+
+```math
+s(\Theta) = (1-\delta) \int_0^{\Theta} \sqrt{\sin^2 t + \delta^2 \cos^2 t} \; dt , \quad s = s(\pi) \frac{1-u}{2} , \quad c(\delta) = \big[ (1-\delta) \, \mathsf{E}(1-\delta^2) \big]^2 , \quad E_{\mathrm{int}} = -\frac{64 \pi \, c(\delta)}{d} \qquad (H11)
+```
+
+```math
+E_{\mathrm{int}}(d; R) = E_{\mathrm{pair}} - E_1 - E_2 + c_{\mathrm{arm}} T_{\mathrm{out}} , \qquad T_{\mathrm{out}} = 2 \int_{\mathrm{outside\ the\ box}} E_1 \cdot E_2 \, d^{3}x , \quad c_A = 1 , \ c_B = 8 \, c(\delta) = 4.71287 \qquad (H7)
+```
+
+In (H7) $`E_1`$ and $`E_2`$ are the energies of the two single cores, and under the integral the fields of the two point charges.
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| the twist | 0 at the start, on the axis and on the outer nodes | 90° at the start, held at 90° on the axis and the outer nodes, free elsewhere |
+| the outer nodes and the box term | Θ = arccos u, with the box term 8 T_out | your map (H11), with the complete box term 8 c(δ) T_out |
+| the boxes | three on rungs 1 to 3, two on rung 4 | two on every rung, R0 and 2R0, read at 2R0 |
+| the single cores | one per distance, its mirror image taken as equal (C-40) | both solved: the record's stencil is not mirror-symmetric in z, so the two singles have slightly different lattice energies, and C-40's bar of 1e-8 in arm B would have failed correct code |
+| the constant | a print | a word of its own, given only under EXPONENT 1 |
+
+You named the hold of the cores at ψ = 90° as untested. On trial grids at ψ = 90°, pairs 4 spacings apart unwound and pairs 6 to 16 apart held. The ladder's least separation stayed 8, and every state of the ladder kept its cores.
+
+⚠️ Four changes remove or narrow a route to a word other than the expected one, and all four were made after plan-time readings:
+
+| Clause | It Read | It Reads | Reason |
+| --- | --- | --- | --- |
+| the box clause | a limit extrapolated over three boxes, with two box words | the residual between two boxes, with one box word | the plan's clause read NO LIMIT IN THE BOX on ladders planted with exponent 1 and lattice noise |
+| the box bar | 2e-4 | 5e-4 | a projection put the expected reading at about 2e-4 |
+| the second start's draw of ψ | ±0.3 | ±0.1 | at ±0.3 single cores were lost on a planned grid |
+| rung 4's start | arccos u | your map (H11) | the number of evaluations that rung needed from arccos u, read on plan-time probes |
+
+The record shows two consequences.
+
+1. Rung 4 started from a field whose unrelaxed reading was already 1.0001 of the constant, so on that rung the result does not show arrival from elsewhere. Rungs 1 to 3 started from arccos u, and the second start compared the two kinds of start on every pair of rung 2, on no finer rung. At plan time the unrelaxed (H11) fields on the four rungs already read EXPONENT 1 under the rule, with the constant met.
+2. The largest box residual read 2.09e-04, above the bar first taken. At that bar the word would have been NOT DECIDED, BOX RESIDUAL ABOVE BAR.
+
+### 4. Amendment 2
+
+It was written after the code was read by a second and a third reader, and before any control ran. No bar, start, cap or word changed.
+
+| Clause | What It Settles |
+| --- | --- |
+| C-37, the control on the gate | its failing input was derived in the plan, and the derivation was wrong: the input would not have failed as written. It is now the first point of the full descent that a gate on the energy change alone accepts; the known answer also asks the gradients themselves |
+| when a control is met | its known answer holds and its failing input fails, both in the same try |
+| (H9) at a converged distance | where the last two changes are both below 2e-4 of the finest energy at that distance, the finest energy is taken as the limit. This is not the stricter reading, so the word is also formed without it; no distance of the run was at this exception, and the word is the same |
+
+### 5. Your like pair
+
+This is a reading for you and not a finding of the run; nothing was run for it. With the azimuth reversed beyond the seam, the degrees are +1 and +1 at the cores and 2 far away, as you state. The map is continuous on the seam and not Lipschitz there: Θ approaches π as the square root of the distance to the seam, where your paper's text says Lipschitz. The density of (H2) stays bounded. The print O24 is now labeled as you asked, the like pair with a seam; it is minus arm A's interaction energy.
+
+### 6. What the run does not show
+
+**Scope**: one static lattice functional, the commutator of record at δ = 0.3 held on its spectrum, relaxed for an opposite pair of one-node cores in the axisymmetric class, at 2 and 4 d0 on rung 1 and at 1, 2 and 4 d0 on rungs 2 to 4, down to h = d0/32, in boxes of 40 and 80 d0. It licenses the word NOT DECIDED, NOT CONVERGING and the printed energies of these states. It licenses no exponent, no constant, no statement on like charges, on cores of finite size, on the field off its spectrum, on a dynamics or on your paper's candidate action, and no move of any mark.
+
+No fifth rung was run, and no reading was repeated at another spacing, box or bar.
+
+### 7. Questions
+
+| # | Question | If No Answer Comes |
+| --- | --- | --- |
+| 1 | The arrangement by d/h in section 2: is this what your own lattice shows at the same numbers of spacings? You wrote that on your lattice each core sat half a cell further out, so that the distance was d + h. If you expect a form for how this product depends on d/h for a core held by its axis values, which is it? | the table stays an arrangement of numbers, with no form fitted and no cause named |
+| 2 | The frozen rule licenses a word only for a geometric approach, and it read NOT DECIDED. Do you want to register a rule of your own for a ladder of this kind? The [summary](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_78_summary.json) carries every interaction energy with its box term (field `O19`), so the same file can be read with it. | the word of this run stands as the rule frozen before it gave it |
+| 3 | The seam of the like pair: do you read the map as Lipschitz there in a sense that section 5 misses, or does the word in your paper's section 10.4, item 2, change? | section 5 stays on the task page as a reading, with no clause resting on it |
+
+### 8. Where the series stands
+
+This closes the Coulomb control. The next task in the order you gave is [M5.79](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_79_task_details.md), which has no plan yet; your point that the commutator alone gives the strands no tension is recorded on its page, and your reading of M5.77 on that task's page. Version 4.0 of your paper is filed in the [citations](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md).
