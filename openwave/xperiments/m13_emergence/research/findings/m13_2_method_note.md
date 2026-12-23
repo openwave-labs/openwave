@@ -133,7 +133,7 @@ Built from scratch from `m13_2_task_details.md` alone:
 
 - Independently verified all continuum $(3+1)$D signs and coefficients, independently reconstructed $t = 0$ D2 and D4 charges and D4 energies from `M13.1/solver_2`, and recomputed gate metrics from all **556 recorded primary samples** in `m13_2_results_v2.json` — confirming G1–G5 support (`G3: 0.526948% / 0.536270%`, `G4: 0.002337% / 0.002335%`, worst R2 global Gauss `0.00618324`).
 - Caught and forced fixes for: (i) nonstandard bare `NaN`s in the three raw audit JSONs at `b6f91fe6` (resolved by strict RFC-8259 copies at `40355bba` with `allow_nan=False`, preserving `b6f91fe6` in history), (ii) post-loss unwrapped radial slope overclaim on C0 (dropped), (iii) Velocity-Verlet / D2 readout protocol deviations in G6 (kept honestly logged rather than patched post-hoc to force a green badge).
-- **Agreed technical verdict:** Primary sampled G1–G5 supported; G6 logged as qualitative corroboration (not a literal pass). Supports a **finite-window bounded-persistence finding at disclosed toy Set A**; no formal § 5 `PERSISTS AT TOY BENCHMARK` badge is claimed.
+- **Agreed technical verdict:** None of the five § 5 verdict labels literally fits: primary sampled G1–G5 pass, while the pre-registered G6 second-order central-difference estimator reads $B_{\mathrm{D2}}(0) = 0.860$ on R1 before any time evolution (outside G1's $[0.98, 1.02]$ window), so G6 is logged as qualitative corroboration rather than a literal pass or an unresolved conflict. Supports a **finite-window bounded-persistence finding at disclosed toy Set A**; no formal § 5 `PERSISTS AT TOY BENCHMARK` badge is claimed.
 
 ---
 
