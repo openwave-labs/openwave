@@ -32,12 +32,12 @@ Every file reference is an active link to the file in this repository (under `op
 
 **Column order:** models are sequenced by their validated + partial count (✅ + ⚠️), highest first; ties break toward more ✅ (validated), then fewer ❌ (honest negatives). The order updates as validations land. A ❌ is a result, not an embarrassment: documented negatives (with the scripts that produced them) are part of the platform's value.
 
-| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [TorPhy<br>(M12)](openwave/xperiments/m12_torphy/__M12_model_briefing.md) | [Emergence<br>(M13)](openwave/xperiments/m13_emergence/__M13_model_briefing.md) |
+| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [Emergence<br>(M13)](openwave/xperiments/m13_emergence/__M13_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [TorPhy<br>(M12)](openwave/xperiments/m12_torphy/__M12_model_briefing.md) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ✅ validated in-platform | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 1 | 1 | 0 | 0 | 0 |
+| ✅ validated in-platform | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
+| ⚠️ partial / with caveats | 16 | 10 | 10 | 3 | 0 | 1 | 1 | 0 | 0 |
 | ❌ honest negative | 2 | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 31 | 31 | 31 |
+| 🚧 planned / not tested | 11 | 21 | 18 | 25 | 30 | 30 | 30 | 31 | 31 |
 | **Total criteria** | **31** | **31** | **31** | **31** | **31** | **31** | **31** | **31** | **31** |
 
 ### Summary Status
@@ -52,13 +52,13 @@ Magnetism carries no standalone row by design: the magnetic force of currents is
 
 Each criterion's simplest passing test sits in its own companion table right below ([§ Simplest Test per Criterion](#simplest-test-per-criterion)), keeping this matrix to icons.
 
-| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | [M12](#torphy-m12) | [M13](#emergence-m13) | regime |
+| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M6](#ouroboros-m6) | [M13](#emergence-m13) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | [M12](#torphy-m12) | regime |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **PARTICLE - ELECTRON** | | | | | | | | | | |
 | Charge quantization | ⚠️ | ⚠️ | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | Electron rest energy (mass) | ⚠️ | ⚠️ | ⚠️ | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | de Broglie clock (Zitterbewegung) | ⚠️ | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | dynamic |
+| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | 🚧 | ✅ | 🚧 | ⚠️ | 🚧 | 🚧 | dynamic |
 | Magnetic moment μ (g ≈ 2, magnetostatics) | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Angular momentum J (spin ℏ/2) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Spin-½ statistics (720° double cover) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
@@ -85,7 +85,7 @@ Each criterion's simplest passing test sits in its own companion table right bel
 | Weak force: muon decay | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Weak force: beta decay (n → p) | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | both |
+| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | both |
 | Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | | | | | | | | | | | |
 | **WAVES + QUANTUM EMERGENCE** | | | | | | | | | | |
@@ -335,6 +335,50 @@ Deep dive: [`m6_theory_canonical.md`](openwave/xperiments/m6_ouroboros/research/
 | Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>QM not derived; the classical field carries the e^{iωt} ansatz, quantum behavior is outside current scope<br>(none yet) |
 | Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed<br>(none yet) |
 
+## Emergence (M13)
+
+Deep dive: [`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) (spec of record, what is supplied and at which tier, the scoring rule) · [`m13_background.md`](openwave/xperiments/m13_emergence/research/m13_background.md) (the gap map, the onboarding evaluation of record and the author's FAQ) · [`m13_roadmap.md`](openwave/xperiments/m13_emergence/research/m13_roadmap.md) (tasks and gates) · [model briefing](openwave/xperiments/m13_emergence/__M13_model_briefing.md)
+
+One row is at ✅, particle stability, and the others are at 🚧. The column is scored on one pinned candidate, the paper of record and the author's repository at `v0.1.0` ([`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) § 1). The application named nine rows as covered by the author's own runs, and the author has since dropped one, Klein-Gordon. Of the other eight, particle stability is the one with a run in time (M13.2), "Author-side" marks six below, and the charge row says in its own words what the application offers. Both gravity actions and the soliton's parameters are supplied ([`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) § 4), and no output is yet a prediction of a measured value.
+
+| Criteria | Status + result summary |
+| --- | --- |
+| **PARTICLE - ELECTRON** | |
+| Charge quantization | 🚧 [not yet tested]<br>Two integers, neither returned by a run here. The wall's charges {1, 5, −7, −8, 9} satisfy the anomaly conditions, which force at least five members when no two are opposite; the set is chosen. The soliton's baryon number is an integer by topology, a property of the declared field. Its coupling to the wall's U(1) is an open tension between two proposals.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Electron rest energy (mass) | 🚧 [not yet tested]<br>Not addressed: no electron in `v0.1.0`. The unbroken chiral U(1) leaves all five wall fermions massless, and there is no SI unit anchor.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| de Broglie clock (Zitterbewegung) | 🚧 [not yet tested]<br>Author-side only. The soliton's rotor levels at fixed J give a transition frequency below the pion mass, from rigid collective quantization at toy parameter ratios; the rigid J = 3/2 level turns faster than the computed non-rigid branch reaches. Nothing evolved in time.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Particle stability (Derrick escape) | ✅ [validated in-platform, 2026-12-23]<br>The B = 1 soliton persists in free 3D evolution to t = 30, 74 times its radius: two grids, two boxes, after compression, shear and the maintainers' lopsided kick. Without its vector field it collapses before t = 0.5. The action and its toy parameters are supplied, selected with Derrick stability as a criterion. Classical, not placed on the wall, claimed as neither electron nor nucleon<br>[`m13_2_method_note.md`](openwave/xperiments/m13_emergence/research/findings/m13_2_method_note.md), [`m13_2_maintainer_review.md`](openwave/xperiments/m13_emergence/research/findings/m13_2_maintainer_review.md), [`m13_2_maintainer_recompute.py`](openwave/xperiments/m13_emergence/research/scripts/m13_2_maintainer_recompute.py) |
+| Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested]<br>Not addressed: no electron. The author computes a leading magnetic-dipole transition rate between two rotor levels of the soliton, which is not a static moment.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Angular momentum J (spin ℏ/2) | 🚧 [not yet tested]<br>Not addressed for an electron: there is none. The soliton's J = 1/2 and 3/2 levels come from half-integer collective quantization, an established construction the column builds on.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Spin-½ statistics (720° double cover) | 🚧 [not yet tested]<br>Not addressed. The half-integer quantization of the soliton uses the Finkelstein-Rubinstein construction as an input; no sign under a 2π rotation or an exchange is computed.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| **PARTICLE - FULL SPECTRUM** | |
+| Antimatter + annihilation | 🚧 [not yet tested]<br>Not addressed in `v0.1.0`: no pair of solitons has been run.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Neutrinos (neutral states) | 🚧 [not yet tested]<br>Not addressed: the five wall fermions are massless and all carry a nonzero U(1) charge.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Neutrino oscillations (PMNS) | 🚧 [not yet tested]<br>Not addressed: no neutral or massive lepton state (see Neutrinos).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Lepton mass spectrum (μ, τ) | 🚧 [not yet tested]<br>Not addressed: no lepton masses. All five wall fermions are massless.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Quarks | 🚧 [not yet tested]<br>Not addressed: no quark or color field in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Baryons: bound state (p, n) | 🚧 [not yet tested]<br>Not addressed, by the application. The column has a B = 1 soliton at toy parameter ratios, which the author does not claim as a proton or a neutron.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Baryons: mass ordering + charge profile | 🚧 [not yet tested]<br>Not addressed: no proton or neutron is claimed (see Baryons: bound state).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Baryons: exact masses | 🚧 [not yet tested]<br>Not addressed: no SI unit anchor, and the soliton runs use toy ratios.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Deuteron (binding + quadrupole) | 🚧 [not yet tested]<br>Not addressed: no B = 2 configuration has been computed (the author's statement on the thread).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Nuclear structure (levels, halos) | 🚧 [not yet tested]<br>Not addressed: no nucleon or deuteron state (see Deuteron).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Mesons (π, K) | 🚧 [not yet tested]<br>Not addressed. The pion field and its mass are inputs of the soliton sector, not returned.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Dark matter candidate | 🚧 [not yet tested]<br>Not addressed in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| **FORCES** | |
+| Electric force (Coulomb 1/r, electrostatics) | 🚧 [not yet tested]<br>Not addressed, by the application: no Coulomb strength. A massless U(1) mode exists on the wall, from a declared five-dimensional Maxwell term, and the soliton's coupling to it is open.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Lorentz covariance (+ Coulomb = EM) | 🚧 [not yet tested]<br>Author-side only. The wall fermion and a composite boson share one limiting speed when the regulator keeps the wall's Lorentz symmetry, which is supplied. A supersymmetric loop cancels the speed shift of a preferred-frame cutoff; the author calls that module a diagnostic, not yet realized on the wall. Weak running alone does not remove the shift, which the author reports as a negative.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Strong force: confinement | 🚧 [not yet tested]<br>Not addressed: no color field in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Running coupling | 🚧 [not yet tested]<br>Author-side only. One-loop running of the wall's U(1) coupling with the five charges, a standard perturbative formula, from a supplied starting value.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Weak force: muon decay | 🚧 [not yet tested]<br>Not addressed: no muon and no weak sector in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Weak force: beta decay (n → p) | 🚧 [not yet tested]<br>Not addressed: no nucleon and no weak sector in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Gravity: Newton limit (GEM) | 🚧 [not yet tested]<br>Author-side, on a supplied action: the Hassan-Rosen two-metric action with matter on one metric, and two tetrads with supplied Einstein-Hilbert terms. The 1/r law follows from the supplied action, and the Planck scale is an input. The author counts a positive one-loop weight for an induced Einstein-Hilbert term; inducing it is open.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Gravity: local metric phenomena | 🚧 [not yet tested]<br>Author-side, on the same supplied actions (see Gravity: Newton limit). The post-Newtonian values γ = β = 1 hold where the massive mode has decoupled, and the Cassini bound is used as a constraint on the mixing, not predicted.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested]<br>Not addressed, by the application.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| **WAVES + QUANTUM EMERGENCE** | |
+| EM waves (Maxwell) | 🚧 [not yet tested]<br>Author-side only. The wall carries a massless four-dimensional gauge mode with a gap above it. The five-dimensional Maxwell term is declared and its dielectric profile is supplied, so free propagation reads an installed field.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Not claimed in `v0.1.0`: the author dropped the row on 2026-12-23. The paper's one Klein-Gordon operator sits in an auxiliary fluid example, and the pion's massive dispersion is declared in the soliton's action, not emergent.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+| Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: no electron and no bound charge.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
+
 ## NSM (M9)
 
 Deep dive: [`m9_theory_canonical.md`](openwave/xperiments/m9_emergent_gravity/research/m9_theory_canonical.md) (spec of record) · [`m9_background.md`](openwave/xperiments/m9_emergent_gravity/research/m9_background.md) (the gap map + onboarding evaluation) · [`m9_roadmap.md`](openwave/xperiments/m9_emergent_gravity/research/m9_roadmap.md) (tasks, gates, parked campaign rows) · [`__M9_model_briefing.md`](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) (the one-page front door)
@@ -512,50 +556,6 @@ Every row is at 🚧. The column is scored on one pinned candidate: a pair of co
 | EM waves (Maxwell) | 🚧 [not yet tested]<br>Not yet computed. The lattice Maxwell term of the pinned system is supplied, not derived, so free propagation reads an installed field. The author's first target: transverse propagation in vacuum, with a gap that persists at long wavelength as the falsifier.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Not addressed: the matter equation is first order in time, and no relativistic matter wave equation is claimed. The certification gate recomputes one frequency of the stepping scheme and moves no cell.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: no particle state and no bound charge on the pinned system.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
-
-## Emergence (M13)
-
-Deep dive: [`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) (spec of record, what is supplied and at which tier, the scoring rule) · [`m13_background.md`](openwave/xperiments/m13_emergence/research/m13_background.md) (the gap map, the onboarding evaluation of record and the author's FAQ) · [`m13_roadmap.md`](openwave/xperiments/m13_emergence/research/m13_roadmap.md) (tasks and gates) · [model briefing](openwave/xperiments/m13_emergence/__M13_model_briefing.md)
-
-Every row is at 🚧. The column is scored on one pinned candidate, the paper of record and the author's repository at `v0.1.0` ([`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) § 1). The application named nine rows as covered by the author's own runs, and the author has since dropped one, Klein-Gordon; none has been run in-platform. "Author-side" marks seven of the other eight below; the charge row says in its own words what the application offers. Both gravity actions and the soliton's parameters are supplied ([`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) § 4), and no output is yet a prediction of a measured value.
-
-| Criteria | Status + result summary |
-| --- | --- |
-| **PARTICLE - ELECTRON** | |
-| Charge quantization | 🚧 [not yet tested]<br>Two integers, neither returned by a run here. The wall's charges {1, 5, −7, −8, 9} satisfy the anomaly conditions, which force at least five members when no two are opposite; the set is chosen. The soliton's baryon number is an integer by topology, a property of the declared field. Its coupling to the wall's U(1) is an open tension between two proposals.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Electron rest energy (mass) | 🚧 [not yet tested]<br>Not addressed: no electron in `v0.1.0`. The unbroken chiral U(1) leaves all five wall fermions massless, and there is no SI unit anchor.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| de Broglie clock (Zitterbewegung) | 🚧 [not yet tested]<br>Author-side only. The soliton's rotor levels at fixed J give a transition frequency below the pion mass, from rigid collective quantization at toy parameter ratios; the rigid J = 3/2 level turns faster than the computed non-rigid branch reaches. Nothing evolved in time.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Particle stability (Derrick escape) | 🚧 [not yet tested]<br>Author-side only. The B = 1 soliton is held against collapse by a massive vector field sourced by the baryon density, with static checks (radial modes, grand-spin sectors K = 0 to 3) and a pure-shear margin for massless pions, at a toy parameter set. The maintainers recomputed the shear kernel's margin, not the soliton. No free evolution in time.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested]<br>Not addressed: no electron. The author computes a leading magnetic-dipole transition rate between two rotor levels of the soliton, which is not a static moment.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Angular momentum J (spin ℏ/2) | 🚧 [not yet tested]<br>Not addressed for an electron: there is none. The soliton's J = 1/2 and 3/2 levels come from half-integer collective quantization, an established construction the column builds on.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Spin-½ statistics (720° double cover) | 🚧 [not yet tested]<br>Not addressed. The half-integer quantization of the soliton uses the Finkelstein-Rubinstein construction as an input; no sign under a 2π rotation or an exchange is computed.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| **PARTICLE - FULL SPECTRUM** | |
-| Antimatter + annihilation | 🚧 [not yet tested]<br>Not addressed in `v0.1.0`: no pair of solitons has been run.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Neutrinos (neutral states) | 🚧 [not yet tested]<br>Not addressed: the five wall fermions are massless and all carry a nonzero U(1) charge.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Neutrino oscillations (PMNS) | 🚧 [not yet tested]<br>Not addressed: no neutral or massive lepton state (see Neutrinos).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Lepton mass spectrum (μ, τ) | 🚧 [not yet tested]<br>Not addressed: no lepton masses. All five wall fermions are massless.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Quarks | 🚧 [not yet tested]<br>Not addressed: no quark or color field in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Baryons: bound state (p, n) | 🚧 [not yet tested]<br>Not addressed, by the application. The column has a B = 1 soliton at toy parameter ratios, which the author does not claim as a proton or a neutron.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Baryons: mass ordering + charge profile | 🚧 [not yet tested]<br>Not addressed: no proton or neutron is claimed (see Baryons: bound state).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Baryons: exact masses | 🚧 [not yet tested]<br>Not addressed: no SI unit anchor, and the soliton runs use toy ratios.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Deuteron (binding + quadrupole) | 🚧 [not yet tested]<br>Not addressed: no B = 2 configuration has been computed (the author's statement on the thread).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Nuclear structure (levels, halos) | 🚧 [not yet tested]<br>Not addressed: no nucleon or deuteron state (see Deuteron).<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Mesons (π, K) | 🚧 [not yet tested]<br>Not addressed. The pion field and its mass are inputs of the soliton sector, not returned.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Dark matter candidate | 🚧 [not yet tested]<br>Not addressed in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| **FORCES** | |
-| Electric force (Coulomb 1/r, electrostatics) | 🚧 [not yet tested]<br>Not addressed, by the application: no Coulomb strength. A massless U(1) mode exists on the wall, from a declared five-dimensional Maxwell term, and the soliton's coupling to it is open.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Lorentz covariance (+ Coulomb = EM) | 🚧 [not yet tested]<br>Author-side only. The wall fermion and a composite boson share one limiting speed when the regulator keeps the wall's Lorentz symmetry, which is supplied. A supersymmetric loop cancels the speed shift of a preferred-frame cutoff; the author calls that module a diagnostic, not yet realized on the wall. Weak running alone does not remove the shift, which the author reports as a negative.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Strong force: confinement | 🚧 [not yet tested]<br>Not addressed: no color field in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Running coupling | 🚧 [not yet tested]<br>Author-side only. One-loop running of the wall's U(1) coupling with the five charges, a standard perturbative formula, from a supplied starting value.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Weak force: muon decay | 🚧 [not yet tested]<br>Not addressed: no muon and no weak sector in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Weak force: beta decay (n → p) | 🚧 [not yet tested]<br>Not addressed: no nucleon and no weak sector in `v0.1.0`.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Gravity: Newton limit (GEM) | 🚧 [not yet tested]<br>Author-side, on a supplied action: the Hassan-Rosen two-metric action with matter on one metric, and two tetrads with supplied Einstein-Hilbert terms. The 1/r law follows from the supplied action, and the Planck scale is an input. The author counts a positive one-loop weight for an induced Einstein-Hilbert term; inducing it is open.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Gravity: local metric phenomena | 🚧 [not yet tested]<br>Author-side, on the same supplied actions (see Gravity: Newton limit). The post-Newtonian values γ = β = 1 hold where the massive mode has decoupled, and the Cassini bound is used as a constraint on the mixing, not predicted.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Cosmology: Λ / cosmic acceleration | 🚧 [not yet tested]<br>Not addressed, by the application.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| **WAVES + QUANTUM EMERGENCE** | |
-| EM waves (Maxwell) | 🚧 [not yet tested]<br>Author-side only. The wall carries a massless four-dimensional gauge mode with a gap above it. The five-dimensional Maxwell term is declared and its dielectric profile is supplied, so free propagation reads an installed field.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Quantum wave equation (Klein-Gordon) | 🚧 [not yet tested]<br>Not claimed in `v0.1.0`: the author dropped the row on 2026-12-23. The paper's one Klein-Gordon operator sits in an auxiliary fluid example, and the pion's massive dispersion is declared in the soliton's action, not emergent.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
-| Orbital quantization (atomic structure) | 🚧 [not yet tested]<br>Not addressed: no electron and no bound charge.<br>[`m13_theory_canonical.md`](openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) |
 
 ## Reading the table
 
