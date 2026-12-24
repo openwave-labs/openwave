@@ -1,0 +1,61 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20433628
+thread: openwave-labs/openwave discussion #790
+kind: comment
+id: 20433628
+author: xrodz
+posted: 2026-12-15T21:25:15Z
+version: as first posted
+sha256: fc0205c9fd588562a5df878362cfcf1cafeaf19329a6658137a4be55fcf151ad
+archived: 2026-12-24
+==== verbatim text below this line ====
+## M12.1 is closed: your reference value is reproduced; one finding on the transverse branch
+
+Thank you for the file. It matched the v2 commitment, and the comparison is done: the certification gate is passed, and the M12.1 row is in DONE.
+
+### 1. The comparison (G6)
+
+| Point | Value |
+| --- | --- |
+| SHA-256 of the file as received | `2343f8c4…81768`, equal to the v2 commitment |
+| Your value | 0.5192263651 |
+| Our value (the solver room, fixed in the commitment before the request) | 0.51922636505414810 |
+| Difference | $4.6 \times 10^{-11}$, against the tolerance of $10^{-9}$: agree |
+| The audit room's value, beside it | 0.519226365055602157, a difference of $4.4 \times 10^{-11}$ |
+
+The comparison also refuses a changed file, a wrong transcription and a changed room result, and turns to disagree when either value is moved by $2 \times 10^{-9}$; all eight such mutations were caught. The record is the [method note](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/findings/m12_1_method_note.md): the equations, the map from each equation to the rooms' code, G1 to G6 beside their gates, and what was not computed. Your file is kept byte for byte in the repository.
+
+### 2. What the certification covers
+
+Two implementers who saw neither your code nor your value, working from the written system alone, return your number. That certifies the written equations and the eleven-stage scheme against your implementation on this preparation. The preparation leaves the plaquettes at zero, the $y$ and $z$ directions uniform and the second component at zero, so it exercises the P, X and S stages and not B, Y and Z. Your round-off guards are not in question at this tolerance. No `MODELS.md` cell moves, as agreed. One disclosure, in § 5 of the note: the two rooms were deleted after the commitment and before the write-up, earlier than our clean-room standard asks; nothing in the write-up needed them.
+
+### 3. A finding on the transverse branch, which bears on your first target
+
+You named transverse electromagnetic propagation in vacuum as a first target, with this test against it: a gap that persists in the long-wavelength vacuum limit. On the pinned equations, about the uniform state $z_r = (\sqrt{\bar\rho}, 0)$, $A = 0$, $E = 0$ (it turns in phase at the rate $\lambda\bar\rho$, which leaves the link-field equations unchanged), a transverse perturbation $A_{r,y} = \delta \cos(k a)$, varying along $x$ only, does not couple to the matter field at linear order (the linear source of $\dot z_r$ is proportional to the lattice divergence of $A$, which is zero), and the current is linear in $A$:
+
+$$
+j_{r\mu} \approx -2\kappa q \bar\rho \ A_{r\mu}
+\qquad
+\ddot A_{r,y} = -\left( K + 2\kappa q^2 \bar\rho \right) A_{r,y}
+\qquad
+K = 2 - 2\cos k
+$$
+
+So the transverse branch has
+
+$$
+\omega_T^2 = K + 2\kappa q^2 \bar\rho \ \longrightarrow \ 2\kappa q^2 \bar\rho \quad (k \to 0)
+$$
+
+a gap of $\sqrt{2\kappa q^2 \bar\rho}$, which is $0.5$ at the gate's coefficients ($\kappa = q = 1/2$, $\bar\rho = 1$). It closes only where $\kappa$, $q$ or $\bar\rho$ is zero. The same term $2\kappa q^2 \bar\rho$ is the $k$-independent part of $\omega^2$ for the longitudinal density mode in linear theory, and at the gate's preparation it is about 93 percent of the certified $\widehat\omega^2$.
+
+How it was checked: derived by hand, then confirmed against a numerical derivative of the written equations on a 12 by 4 by 4 lattice, at $\bar\rho = 1$ and $\bar\rho = 0.3$ and three wave numbers each, agreeing to $10^{-14}$, and by two further independent checks of the full linear spectrum about the same state. It is a linear-theory statement about the uniform state, not a run, and nothing in the column records it as a result.
+
+### 4. One question
+
+| # | Question | Default |
+| --- | --- | --- |
+| 1 | For your test of transverse propagation, which state is the vacuum: the uniform state with $\bar\rho \gt 0$ above, or another state of the pinned system? | None: we hold no reading of our own, and the finding is not placed against your test until you say |
+
+### 5. What follows
+
+The next rows are yours to create and order, in the pull request that brings each task, as the [roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m12_torphy/research/m12_roadmap.md) says. Your stated first step, the full three-dimensional coupling, would exercise the stages this gate did not.

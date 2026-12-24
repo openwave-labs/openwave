@@ -304,3 +304,5 @@ Action needed: none for this task. The results go to the author on [discussion #
 | [`m12_1_g6_compare.py`](../scripts/m12_1_g6_compare.py), [`m12_1_g6_compare.json`](../data/m12_1_g6_compare.json) | G6 and its output |
 | [`m12_1_receipt.json`](../data/m12_1_receipt.json) | What ran |
 | [`m12_roadmap.md`](../m12_roadmap.md) | The row in DONE |
+
+**Results post (2026-12-15).** The results of this task were posted on [discussion #790](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20433628) on 2026-12-15.
