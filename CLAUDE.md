@@ -73,7 +73,7 @@ Claims about this repository that cannot be traced to a runnable script or a res
 | `openwave/xperiments/m9_emergent_gravity/` | NSM (McGwier), a gravity-certification column: entanglement bookkeeping on SM + Einstein-Cartan |
 | `openwave/xperiments/m10_oph/` | OPH (Mueller), Observer Patch Holography: a local repair and memory law on a screen of twelve-port carriers (update rules, no action); particle stability partial, every other criterion not yet tested |
 | `openwave/xperiments/m12_torphy/` | TorPhy (Fiedorowicz), Torus Physics: a pair of complex amplitudes per site of a periodic 3D lattice, coupled through a dynamical U(1) field, tier 1 (an action in phase-space form); every criterion not yet tested |
-| `openwave/xperiments/m13_emergence/` | Emergence (Woods): continuum effective field theories assembled sector by sector, a wall with chiral fermions and a U(1) field, an Adkins-Nappi soliton, two-metric gravity on supplied actions, a tier per sector; every criterion not yet tested |
+| `openwave/xperiments/m13_emergence/` | Emergence (Woods): continuum effective field theories assembled sector by sector, a wall with chiral fermions and a U(1) field, a topological soliton stabilized by a Skyrme term and a massive vector field, two-metric gravity on supplied actions, a tier per sector; particle stability validated, every other criterion not yet tested |
 | `openwave/common/`, `i_o/`, `validations/`, `video_export/` | Shared utilities, rendering, physics-invariant tests |
 
 Refer to `README.md` and `SYS_ARCH.md` for the full Modules Structure and Objects Map.

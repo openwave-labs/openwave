@@ -285,3 +285,5 @@ Action needed: the results post on [discussion #815](https://github.com/openwave
 | [`m13_1_core_reading.py`](../scripts/m13_1_core_reading.py), [`m13_1_core_reading.json`](../data/m13_1_core_reading.json) | Where the remaining differences come from |
 | [`m13_1_receipt.json`](../data/m13_1_receipt.json) | What ran |
 | [`m13_roadmap.md`](../m13_roadmap.md) | The row in DONE |
+
+**Results post (2026-12-22).** The results of this task were posted on [discussion #815](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20637855) on 2026-12-22.
