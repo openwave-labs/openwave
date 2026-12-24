@@ -22,7 +22,7 @@
 | Author contact | GitHub [@vantasnerdan](https://github.com/vantasnerdan), for author-gated questions (definitions, intent, which statement is the specification of record); routing convention in [`dev_docs/CROSS_MODEL_TESTING.md`](../../../dev_docs/CROSS_MODEL_TESTING.md) § 6 |
 | Lineage | Domain-wall chiral fermions (Callan-Harvey 1985, Kaplan 1992), Sakharov induced gravity (1967), Adkins-Nappi massive-vector chiral solitons (1984), Sakai-Sugimoto 5D Yang-Mills/CS Wilson-line pions (2005), Hassan-Rosen and Hinterbichler-Rosen ghost-free bimetric/tetrad gravity (2012), Collins et al. (2004) UV Lorentz bounds, and magnetized-torus $T^2/\mathbb{Z}_2$ flavor zero modes (Cremades-Ibáñez-Marchesano 2004) |
 | Primary sources | Active candidate pin: [vantasnerdan/emergence](https://github.com/vantasnerdan/emergence) at `v0.2.1` (`5f40992`), proposals `P254` to `P283`. Ancestry baseline (`v0.1.0`, `e627fb6`, `P254`–`P270`) and published paper of record: [Zenodo 25399376](https://zenodo.org/records/25399376); registry in [`theory/_CITATIONS.md`](theory/_CITATIONS.md) |
-| In-repo | Headless only. Certification gate [`M13.1`](research/tasks/m13_1_task_details.md) and the free evolutions [`M13.2`](research/tasks/m13_2_task_details.md) and [`M13.3`](research/tasks/m13_3_task_details.md) are closed; `v0.2.1` tasks `M13.4` to `M13.12` are queued on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
+| In-repo | Headless only. Certification gate [`M13.1`](research/tasks/m13_1_task_details.md) and the free evolutions [`M13.2`](research/tasks/m13_2_task_details.md) and [`M13.3`](research/tasks/m13_3_task_details.md) are closed, and the pair run [`M13.4`](research/tasks/m13_4_task_details.md) ended inconclusive on its numerics; `v0.2.1` tasks `M13.5` to `M13.12` are queued or pre-registered on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
 | Application | [discussion #815](https://github.com/openwave-labs/openwave/discussions/815); admission reply [discussioncomment-20598757](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20598757); author answers [discussioncomment-20619585](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20619585) and [discussioncomment-20652694](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694); verbatim copy in [`research/archive/d815/`](research/archive/d815/_INDEX.md) |
 
 ## Model Profile (what it brings, short form — `v0.2.1`)
@@ -67,7 +67,8 @@ uses topological vortices.
 Registered column. One `MODELS.md` cell is currently at ✅ (Row 4, Particle stability,
 validated on `v0.1.0` toy Set A via [M13.2](research/findings/m13_2_maintainer_review.md)
 and on `v0.2.1` via [M13.3](research/findings/m13_3_maintainer_review.md));
-all other rows remain at 🚧 pending in-platform execution of `M13.4` to `M13.12`. Nothing
+all other rows remain at 🚧: `M13.4` (Row 8) ran and ended inconclusive on its numerics
+([review](research/findings/m13_4_maintainer_review.md)), and `M13.5` to `M13.12` are pending. Nothing
 below is an in-platform result except `M13.1`, `M13.2` and `M13.3`.
 
 | Sector | Status |
@@ -75,7 +76,7 @@ below is an in-platform result except `M13.1`, `M13.2` and `M13.3`.
 | Certification gate (`M13.1`) | ✅ Closed 2026-12-22 on `v0.1.0` ([note](research/findings/m13_1_method_note.md)); moves no cell |
 | Soliton free evolution (`M13.2`) | ✅ Closed 2026-12-23 on `v0.1.0` toy Set A ([note](research/findings/m13_2_method_note.md), [review](research/findings/m13_2_maintainer_review.md)); Row 4 at ✅ on `v0.1.0` |
 | `P282` soliton free evolution (`M13.3`) | ✅ Closed 2026-12-23 on `v0.2.1` ([note](research/findings/m13_3_method_note.md), [review](research/findings/m13_3_maintainer_review.md)); Row 4 at ✅ on `v0.2.1`, the registered verdict an audit conflict over one control |
-| Pair annihilation, Lorentz boost, non-rigid clock (`M13.4`–`M13.6`) | 🚧 Prior author-side 3D GPU pilots on `v0.1.0` toy Set A (`collab/openwave-m13-3..5`), queued for prospective `P282` execution on [`research/m13_roadmap.md`](research/m13_roadmap.md) |
+| Pair annihilation, Lorentz boost, non-rigid clock (`M13.4`–`M13.6`) | 🚧 Prior author-side 3D GPU pilots on `v0.1.0` toy Set A (`collab/openwave-m13-3..5`), queued for prospective `P282` execution on [`research/m13_roadmap.md`](research/m13_roadmap.md); of these, `M13.4` has run (2026-12-24) and ended inconclusive on its numerics |
 | Single-metric waves, zero-fit gauged baryons & nuclei (`M13.7`–`M13.8`) | 🚧 Author-side verified in `v0.2.1` (`P282`–`P283`, `P276`–`P277`, `P279`), queued for in-platform submission |
 | Sector-split analytical & compatibility tasks (`M13.9`–`M13.12`) | 🚧 Author-side verified in `v0.2.1` (`P274`–`P279`, `P281`, `P283`), split by sector (gravity, EM/electron, flavor, strong/weak) |
 
@@ -86,7 +87,7 @@ below is an in-platform result except `M13.1`, `M13.2` and `M13.3`.
 | M13.1 (closed 2026-12-22) | Certification gate on `v0.1.0` static soliton |
 | M13.2 (closed 2026-12-23) | Free evolution of `v0.1.0` toy Set A soliton (Row 4 $\to$ ✅ on `v0.1.0`) |
 | M13.3 (closed 2026-12-23) | Standalone free evolution of `P282`'s $\pi + E_4 + \omega$ soliton (Row 4 at ✅ on `v0.2.1`) |
-| M13.4–M13.8 (queued, Track 1) | Pre-registered dynamical 3D/4D PDE & zero-fit BVP tasks on `v0.2.1` (11 rows: Rows 1, 3, 8, 13–17, 21, 29–30) |
+| M13.4–M13.8 (Track 1; `M13.4` run, inconclusive; the rest queued) | Pre-registered dynamical 3D/4D PDE & zero-fit BVP tasks on `v0.2.1` (11 rows: Rows 1, 3, 8, 13–17, 21, 29–30) |
 | M13.9–M13.12 (queued, Track 2) | Sector-split analytical & compatibility tasks covering the remaining 19 rows (Gravity, Electron/EM, Flavor, Strong/Weak) |
 
 ## Help Wanted
