@@ -1,0 +1,18 @@
+{
+ "task": "M13.4",
+ "route": "maintainer recompute from the raw records",
+ "written": "2026-12-24T18:56:35Z",
+ "base": "aaa89a3d9a607be81e57164f68b5e0ad0bca2657",
+ "raw_record": "vantasnerdan/emergence@7c7777444d08ebf1fb6efd525173a576cabce24c, folder results/m13_4",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+ },
+ "script_sha256": "8c5482b2a9a3191336efbb38299e4775308f5d98ea9b5c2769d074265abb8959",
+ "output_sha256": "5cf88776299847495e02e0a131f358c8cc62ce1b2f4c6135004cf4d52a68fee5",
+ "commands": [
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_4_maintainer_recompute.py --raw <folder with the four raw JSON files> --out openwave/xperiments/m13_emergence/research/data/m13_4_maintainer_recompute.json --summary openwave/xperiments/m13_emergence/research/data/m13_4_summary.json --symbol-test"
+ ],
+ "exit_codes": "0",
+ "note": "The script checks the SHA-256 of the four raw files against the values of m13_4_receipt.json before it reads them. None of the author's code was run. The symbol test uses a fixed seed."
+}
