@@ -23,7 +23,7 @@ Sections in this order. Bracketed ones are optional; nothing else is a top-level
 | 1 | `# <NAME> ROADMAP` + intro blockquote | one blockquote: what this roadmap covers, links to its own sections |
 | 2 | `## IN PROGRESS` | the single running task; **header row only when nothing is running**, never a `(none)` placeholder and never status prose parked in one (that belongs in the backlog row, the status snapshot, or the change-log) |
 | 3 | [`## NEXT`] | the pipeline: tasks in line to run after what is in progress, **row order = run sequence**, the top row next (added 2026-12-04; a roadmap without it keeps that role in `BACKLOG`) |
-| 4 | [`## COMPUTE HELP WANTED`] | tasks whose runs do not fit the maintainers' compute budget, open to contributors; each task document gives the size, the memory, the inputs and what the rows would show (added 2026-12-04) |
+| 4 | [`## COMPUTE HELP WANTED`] | tasks whose runs do not fit the compute budget stated in the roadmap's conventions, open to the column's author and to contributors with more compute; each task document gives the size, the memory, the inputs and what the rows would show (added 2026-12-04) |
 | 5 | `## BACKLOG` | queued tasks, **row order = run sequence**; in a roadmap with a `NEXT` table, the tasks further out, on hold or parked, in rough order of priority |
 | 6 | [`## STATUS AT A GLANCE`] | dated snapshot, question-and-answer table |
 | 7 | [`## CONVENTIONS`] | ID scheme, local reading rules, anything a newcomer needs before the tables make sense |

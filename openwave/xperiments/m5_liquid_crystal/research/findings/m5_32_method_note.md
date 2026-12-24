@@ -1,6 +1,6 @@
 # M5.32 method note: the autonomous Lagrangian hunt (rungs R0 to R10)
 
-> **Status: the task is PAUSED, not finished.** This note is built to the
+> **Status: the task closed on 2026-12-24; this note covers R0 to R19** (the [closing review](../tasks/m5_32_task_details.md) lists the later rungs). This note is built to the
 > [`METHOD_NOTE.md`](../../../../../dev_docs/METHOD_NOTE.md) standard: the reader must be able to
 > audit every number below by reading, without trusting the run and without reverse-engineering
 > Python. It is written for the model author and for the maintainer re-reading it later, who are the

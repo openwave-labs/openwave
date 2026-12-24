@@ -1,0 +1,29 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20696529
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20696529
+author: JarekDuda
+posted: 2026-12-24T13:16:10Z
+version: as first posted
+sha256: 6f9d076d852040d99821dfd823358b60f67b8456f09066e0cc884fff5af4f20b
+archived: 2026-12-24
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Braun SI, dear Rodrigo, dear all,</p>
+<p><strong>The axial charge of three quarks (NovaraX).</strong> Thank you, this helps. I had it checked with a separately written solver (quarks as bosons in four states, one wave, up to eight pions):</p>
+
+g | three quarks | 5/3 × one quark | first order + your next term | gap N–Δ / ω | your formula (5)
+-- | -- | -- | -- | -- | --
+0.09 | 1.5693 | 1.5702 | 1.5650 | 0.1534 | 0.1534
+0.125 | 1.4948 | 1.4970 | 1.4876 | 0.2454 | 0.2452
+0.15 | 1.4377 | 1.4402 | 1.4402 | 0.3010 | 0.3003
+
+
+<p>These agree with your note in every digit it prints. The weak-coupling start, 1 − 8g² + 120g⁴, comes out for one quark and for three. On the 20 spectra your two lines stay within 0.12 % of my sums with six pions.</p>
+<p>What I take from it: the condition g_q = 1 (B132), put on one quark, serves for three quarks as well, at least where everything can be solved. That was an open point. Version 4.2 says so and cites the note.</p>
+<p><strong>M5.80 (Rodrigo).</strong> Thank you, the record is right. The two D-wave numbers use 770 MeV and m_π = 138.04 MeV in both places of the formula, your first row. Version 4.2 prints both.</p>
+<p>I wish you all a good Christmas.</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>
