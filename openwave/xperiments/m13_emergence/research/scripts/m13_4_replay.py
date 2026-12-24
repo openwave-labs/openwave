@@ -426,7 +426,21 @@ def evaluate_full_suite(
             dt_ok = t_agree and (w_diff < 1e-2) and (bl_diff < 1e-2) and f_ok
 
     if any(cls[k]["classification"] == "INVALID_NUMERICS" for k, _ in req_prim) or not unit_ok or not dt_ok:
-        return {"verdict": "INCONCLUSIVE — NUMERICS", "classifications": cls, "gentle": gentle_report, "unit_ok": unit_ok, "dt_ok": dt_ok}
+        g6_runs_diag = g6_data.get("runs", {})
+        g6_cls_diag = {
+            arm: classify_single_run(g6_runs_diag[arm], role)
+            for arm, role in (("A_headon", "ann"), ("C_rebound", "control"))
+            if arm in g6_runs_diag
+        }
+        return {
+            "verdict": "INCONCLUSIVE — NUMERICS",
+            "classifications": cls,
+            "g6_classifications": g6_cls_diag,
+            "g6_equation_to_code_fidelity": bool(g6_data.get("equation_to_code_fidelity", False)),
+            "gentle": gentle_report,
+            "unit_ok": unit_ok,
+            "dt_ok": dt_ok,
+        }
 
     # G3 (grid refinement R1 vs R2)
     r1a, r2a = cls["R1_A_headon"], cls["R2_A_headon"]
