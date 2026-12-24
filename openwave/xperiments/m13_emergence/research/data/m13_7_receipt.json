@@ -1,0 +1,21 @@
+{
+  "task_id": "M13.7",
+  "branch": "collab/openwave-m13-7-p282",
+  "pre_exec_initial_commit": "c93e5d164258534655a597c524caf74924b4ca4a",
+  "pre_exec_lowmem_commit": "38fecd09b7dc5161478601ec031bb55fad20d678",
+  "raw_results_commit": "6f2ade8c9678a2ba0fbc19111d03194c3b33da88",
+  "hardware": "NVIDIA GeForce RTX 3070 (8 GiB), CuPy float64, OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1",
+  "total_wall_s": 5699.9,
+  "primary_wall_s": 3674.3,
+  "g5_wall_s": 2025.6,
+  "verdict_row29": "PASSES ON P282 BENCHMARK",
+  "verdict_row30": "PASSES ON P282 BENCHMARK",
+  "raw_artifacts_sha256": {
+    "data/m13_7/m13_7_results.json": "c9ad9b8639a626ec2dba56a3d735b62258b24f3259713fcfc407eda77d8a0dc4",
+    "data/m13_7/m13_7_g5_results.json": "8b16f007135f2c312623cce6d7ccbb5bc8337c4fd3d231dd1ee7a75c3787ae4f",
+    "data/m13_7/m13_7_unit_tests.json": "0e1d3187acde0e2a671d0543ea0824bd89430b9dffa0901b3754675632397f30",
+    "data/m13_7/m13_7_replay_out.json": "1eabcc550589105d901f4c3b96cf77e842bd8316574af3fcb4101db9e58811b9",
+    "scripts/m13_7/m13_7_replay.py": "de04a836670f4a085f7130a0e1c47a149612c962ff9206d632d2db7b426e0a18",
+    "figures/m13_7/m13_7_p282_waves.png": "c5336abc354f16ea69776a257a0ff9e2ff550fdf33ea04a20d369f99c5e83c10"
+  }
+}
