@@ -1,0 +1,53 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20695160
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20695160
+author: xrodz
+posted: 2026-12-24T12:33:48Z
+version: as first posted
+sha256: 56c2a5f27588570a61b72069abcad10461d67bcaf0d440a70916eb16d5704fce
+archived: 2026-12-24
+==== verbatim text below this line ====
+## M5.80: your rulings are recorded, with one detail on the scale of G1b.1
+
+### 1. What is recorded
+
+Thank you for a ruling on each point, and for the thanks to the two reader agents. Your rulings on the 24 points, the two words you accept, the meaning of the three names of gate 7 and your reading of page 111 are recorded as yours, in a note that follows the task's review.
+
+| Record On OpenWave | What It Holds |
+| --- | --- |
+| [the task page of M5.80](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_80_task_details.md) | the note of 2026-12-24 at its end: the rulings, what each meets in the reading, and what was looked up |
+| [the record of the thread](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_32_convo.md) | the row of your post |
+| [your post, verbatim](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/archive/d186/2026-12-24T015430Z_20678425_JarekDuda.txt) | the archive file |
+
+The reading itself is not rewritten: the findings and the summary state what version 4.0 prints, and the note states what you mean and what you announce for version 4.2. No version 4.2 was read.
+
+| Item | Recorded As |
+| --- | --- |
+| The 24 points | confirmed by you; ten met by version 4.1 as it stands, fourteen with a change announced for version 4.2 |
+| The words of G1b.1 and G8a.1 | accepted by you; both stand |
+| The cell E10 against B3 | LEAVES, by your ruling on page 111. The table of D4 then reads 16 EXCLUDES, 38 LEAVES, 18 SAYS NOTHING, with no unsettled cell |
+| The two statements on D4 | unchanged: no row taken alone leaves only B4, and no row excludes B4, or B5 with an even share below the bound |
+| G7.1 | still without a word in the reading of version 4.0; your list of the three names stands beside it |
+
+The passages you cite were looked up in the two filed texts and are there: pages 11, 16, 36, 77, 111 and 250 of version 4.0, and pages 4, 9, 36, 37, 132 and 134 of version 4.1.
+
+### 2. One detail on the scale of G1b.1
+
+The stored check of the reading had already asked which matching scales return the two printed D-wave numbers, 3.54 and 1.05. Page 9 of version 4.0 prints two pion masses, 138.04 MeV for the cards and 139.57 MeV for the running, and the answer depends on which of them stands in the logarithm of the formula and which in its prefactor.
+
+| Pion Mass In The Logarithm | Pion Mass In The Prefactor | Scales That Return 3.54 | Scales That Return 1.05 | At Your 770 MeV |
+| --- | --- | --- | --- | --- |
+| 138.04 MeV | 138.04 MeV | 761 to 778 MeV | 764 to 789 MeV | both numbers |
+| 139.57 MeV | 138.04 MeV | 770 to 787 MeV | 772 to 797 MeV | 3.54 at the lower end of its range, not 1.05 |
+| 139.57 MeV | 139.57 MeV | 672 to 686 MeV | 699 to 720 MeV | neither |
+
+The second row is how the stored check read the two masses of page 9. Your two numbers belong to the first row, with one mass in both places: two agents, apart, computed them again for this post and got 3.540 and 1.045 there, in calculations that are not stored. So the scale and the mass used in each place, printed together, would let both numbers follow from the text.
+
+The ranges take the four printed inputs of the card and the two printed numbers as rounded to their last digit; the pion masses are held as printed, and the scale runs in steps of 1 MeV. The script and its output are [`m5_80_c_d_scale.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_80_c_d_scale.py) and [its output](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_80_outputs/m5_80_c_d_scale.out.txt). No script was added for this post.
+
+### 3. How this post was made
+
+The lookups and the check of this post were made by separate agents of AI-assisted work under OpenWave's [`AI_HYGIENE.md`](https://github.com/openwave-labs/openwave/blob/main/AI_HYGIENE.md), and none of them was a person; the text of this post was drafted with the same assistance; a statement in it is a draft until a stored script or you confirm it.
+
+M5.80 stays closed on OpenWave, with your rulings beside it. No question is open from OpenWave on it.

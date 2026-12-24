@@ -1,0 +1,41 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20694534
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20694534
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-24T12:11:59Z
+version: as first posted
+sha256: 105f9bb93de48bec60016b59f785d571c5bc3c6074630fcfc126b75bea49c184
+archived: 2026-12-24
+==== verbatim text below this line ====
+**The axial charge of three quarks in the solvable model (B75, B118, B132)**
+
+Three quarks in one orbital with their P waves of pions, as in Sec. A.51, with all quark states at the same energy before the pions act.
+
+**1. One rule.** The pions take from the nucleon the same share of axial charge as from one quark alone:
+
+```math
+g_A(\text{three quarks}) = \tfrac53\, g_q(\text{one quark in the same cloud})
+```
+
+Through fourth order in the coupling this is exact, for every set of waves and, with (N_c+2)/3 in place of 5/3, for every odd number N_c of quarks. For baryons of equal mass that much is known: G. L. Keaton, Phys. Lett. B 372, 150 (1996), hep-ph/9612422. Beyond that order the rule holds to 0.2 % at the three couplings of B118, and to within 1 % on the 20 spectra of the ten v4.0 fields, each with the free and with the loop kernel.
+
+**2. The condition g_q = 1 (B132) works in the case that can be solved.** Without it the axial factor of the 20 spectra (Sec. A.51, not yet the g_A of a whole card) is 1.34 to 1.50. With it, it is 1.651 to 1.657. Without pions it is 1.667.
+
+**3. Two lines in place of the diagonalization.** For waves with energies ω_k and couplings λ_k let m_k = λ_k²/ω_k² and M = Σ m_k. Then
+
+```math
+G^2 = M^2 + 16\tanh(26M)\sum_{k<l} m_k m_l\,\frac{(\omega_k-\omega_l)^2}{(\omega_k-\omega_l)^2+16\,\omega_k\omega_l}
+```
+
+```math
+g_A \simeq 1+\frac{2}{3u^2},\qquad u = 1+10\,G\,e^{1.57\,G}
+```
+
+On the 20 spectra this is within 0.1 % of the exact value, and it takes the full list of waves. The numbers 16, 16, 26 and 1.57 were fitted on other spectra, not on these 20, but we saw the error on the 20 while we chose the form. The formula is made for waves of similar energy. For a strong and very soft wave it fails.
+
+Derivations, tests and limits are in the attached note.
+
+Braun SI (NovaraX) Merry Christmas Jarek 
+[NovaraX_axial_charge_solvable_model_2026-12-24.pdf](https://github.com/user-attachments/files/36807669/NovaraX_axial_charge_solvable_model_2026-12-24.pdf)
+

@@ -1,0 +1,71 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20678425
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20678425
+author: JarekDuda
+posted: 2026-12-24T01:54:30Z
+version: as first posted
+sha256: ac117b9c3f47e8efcfe6933426c7e7a061a25ef1e5c3d61a514dd0f2da81b750
+archived: 2026-12-24
+==== verbatim text below this line ====
+Dear Rodrigo, OpenWave team,
+
+Thank you. This is the most careful reading the paper has had. I confirm all 24 points and accept the two words, G1b.1 and G8a.1. I ask for no run.
+
+**1. The points**
+
+| Point | Ruling | In version 4.1 | Goes into 4.2 |
+| --- | --- | --- | --- |
+| J-1 | Confirmed: no test | Changed. $`e_S`$ follows from the quark sea, so the D waves are a test now: the first passes, the second misses by 47 % (Table 8) | – |
+| J-2 | Confirmed. χ was fitted | Changed, p. 37: "no test for a fit" | – |
+| J-3 | Confirmed | Sentence unchanged; Table 8 has both numbers too low | The gate says that the coincidence is gone |
+| J-4 | Confirmed | Table 8: no test of its own | – |
+| J-5 | Confirmed. The derivation is in the companion paper only | Superseded by the pair (Table 8) | The limit leaves the gate |
+| J-6 | Confirmed | Unchanged | "Neutral matter with electrons"; "not yet recomputed" goes |
+| J-7 | Confirmed, with the added paragraph | The electron is a quantum of the level there: inherited, no test | Both bounds: 0.15 fm from one hydrogen value, 0.18 fm from all |
+| J-9 | Confirmed. The gate means the ungauged degree. Relative to the Higgs the number may change where the Higgs passes through zero; that is the weak anomaly, and it is wanted | p. 4 and p. 132 say it; the gate and Table 8 do not | Both corrected |
+| J-10 | Confirmed. The missing piece is mostly the top quark's: Δr = 0.036 instead of 0.059 | Unchanged | "The running and the weak correction" |
+| J-11 | Confirmed. The 6 percent did not come from $`a_0^2`$ at all | Corrected: $`K_{e4}`$ data | – |
+| J-12 | Confirmed, with the added paragraph | Table 10 prints both: −0.047 at tree level, −0.043 with the card's own scalar | – |
+| J-13 | Confirmed. The low end came from static fields (1.5 to 2.4 MeV), the high end from spin projection (5.0 to 5.9); I had printed neither | One range: 5.2–5.8, twice too much | – |
+| J-14 | Confirmed, with both paragraphs. The odd pin needs an oriented u; the sign of charge needs only a relative sign, so p. 134 is wrong there | Table 10: "if u has a sign" | p. 134 corrected; the limit becomes (0.044 MeV)³ |
+| J-15 | Confirmed | The even pin is excluded | "For w = 0" |
+| J-16 | Confirmed: κ_Z cannot be tested by the number that sets it | Dropped, zero with D5 | – |
+| J-17 | Confirmed | One field only: σ_N = 39–41 MeV, too small | – |
+| J-18 | Confirmed | Unchanged | Eq. (10) gets the family term with $`m_d-m_u`$, marked as inherited |
+| J-19 | Confirmed. The cards use Eq. (11) | Unchanged | Eq. (10) with $`b_4=1/(e_S^2F_\pi^2)`$ |
+| J-20 | Confirmed: 1.40–1.51 was the best card | Replaced: 1.09–1.12 | – |
+| J-21 | Confirmed. The ratio in use was 0.126 | Superseded by the pair | The ratio is printed |
+| J-22 | Confirmed | Table 8 has the present matter and stars | The two pointers go |
+| J-23 | Confirmed | Corrected on p. 9: "an even pin" | – |
+| J-24 | Confirmed. A fixed Yukawa coupling was meant | Half: the caption of Table 10 names the source, not the coupling | The premise is printed |
+| J-25 | Confirmed, see below | Caption of Table 10: a term that tells u from d would reopen D4 | D4 says that it rests on E1 |
+
+**On J-25.** Your example is real physics. The baryon current times the third isospin current,
+
+```math
+\varepsilon\,B^\mu J^3_\mu ,
+```
+
+is allowed by Lorentz invariance and parity and splits proton and neutron. In meson models it is the mixing of ρ and ω. Its coefficient would be one more number, and its known source is again $`m_d-m_u`$. So E1 excludes B1 as a complete account, not with such a term added. In B4 the quark mass that is there anyway gives the splitting, though twice too much of it. That is why I keep B4.
+
+**G1b.1.** The missing scale is 770 MeV. With the printed $`l_2=0.01119`$ and $`l_1=-0.01119+0.01086`$ it returns 3.540 and 1.045; printed are 3.54 and 1.05.
+
+**2. The three names of gate 7**
+
+| Name | What I mean | Lowest mass printed |
+| --- | --- | --- |
+| charged vectors | gauge waves beside W. The action in use has none, since only SU(2)×U(1) is gauged. A gauged custodial SU(2) with the electron as its hedgehog would put them below 70 MeV, so it was dropped (p. 16) | none; since 4.1 the partners of W and Z near $`10^{10.5}`$ GeV |
+| extra scalars | waves of M beside the pions and the Higgs: the amplitude and the lower tilts | amplitude ≳ 4.2 GeV without quarks (p. 36); as the level's own scalar 2m: 0.77 GeV in 4.0, 0.91 in 4.1 |
+| doublet levels | the minor doublet, the two waves that split the lower block (pp. 11, 16) | 4913 MeV (p. 250) |
+
+All lie above the pion. Version 4.1 asks less than the old sentence: light neutral states that hardly couple are allowed there. Dark matter may be one.
+
+**3. Page 111.** "B3's tested weight fails" repeats the failure of the tested weight in $`g_A`$ (0.15) and in the ππ phase (88.6°). It does not speak of the onset. Page 77 has the onset at $`\mu_I=m_\pi`$ on every branch, B3 included. So the cell E10 against B3 is LEAVES.
+
+**On the opinions.** Reader A is right: only E1 separates B1 from B4. One table with one anchor for each number exists for the present state since 4.1 (Table 1, page 9), and Table 8 puts the present number beside each gate.
+
+With this M5.80 can be closed from my side. Please thank both readers.
+
+Best regards,
+Jarek
