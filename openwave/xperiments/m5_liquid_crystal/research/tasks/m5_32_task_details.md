@@ -3849,3 +3849,58 @@ From "The de Broglie clock", version 4.0, and "Effective models of topological v
 | the spin doublet | in an exterior with an equal minor pair the clock's charge comes in units of 2ħ, and "a half unit needs a biaxial vacuum sector or a bound fermion" (the clock paper's § 13) | no doublet is expected from the tensor alone over a uniaxial exterior, in the author's account |
 | the weakly biaxial ring | on the capstone's own action the ring below the sphere was "on present evidence, an artefact of the midpoint rule"; with two or three Gauss points per element it lies above the sphere (S on one grid; the clock paper's § 4.3) | a statement on another action and another code; the check itself (the same state read at a second quadrature) carries over to any stored ring |
 | line energies | textures that vary only with the angle "measure the quadratic metric, since the derivative commutator vanishes there"; the tension law proportional to the gap squared comes from a model with a quadratic stiffness (the vortex paper's §§ 2 and 8) | the gap-squared tension is not to be read as a result for an action whose only stiffness is the commutator's |
+
+## TASK REVIEW (2026-12-24 UTC, the close of the ladder; approved the same day)
+
+**Task Duration:** no single hh:mm; first go 2026-08-27 17:03 UTC, last rung (R32) closed 2026-11-08. The 17 rung reviews (R15, R16-0, R17 to R27, R29 to R32) carry an hh:mm each, in sum 140:31; R0 to R14 and R16 have no review, and their times are in the [RUNG LOG](#rung-log). R5 was never opened, and R28 was not a run.
+**Usage Cap Triggered:** NO in each of the 17 reviews; one pause for the weekly cap (the pause record of 2026-08-28).
+
+**Results**
+
+**The definition of done was not met.** BREAKTHROUGH asked that "one candidate `L'` passes the whole breakthrough battery (§ 8, G1 to G7) at instrument grade, in the STRONG clock form, and survives the three-lens breakthrough panel ...": no candidate was carried through the battery. EXHAUSTION asked for "every term class of § 4 scanned to `exhausted`, the free-rung budget spent, no candidate alive": classes C7 and C8 were never opened, C5 was closed at a fixed coefficient only, and at most 6 of the 12 free rungs are logged.
+
+The label column gives the main labels only; the full set is in the reviews.
+
+| Rungs | Verdict | Main labels in the rungs' reviews | Where |
+| --- | --- | --- | --- |
+| R0 to R8 | No constant coefficient at current order reversed the boost weight and kept the vacuum; the λ family and $`K_T`$ failed their gates; C3 and C6 closed, C5 undecidable on the ansatz | audited, no review | [RUNG LOG](#rung-log); [method note § 4](../findings/m5_32_method_note.md#4-results-each-with-its-pre-registered-gate) |
+| R9 to R12 | The point hedgehog is not a protected soliton; the ring's half-winding survived the descent, its radius undecided; no localized clock on either; the squared quartic refuted at a fixed coefficient | audited, no review | RUNG LOG; R11 / R12 RECORD |
+| R13, R14 | The certified action has no fixed-J minimizer for any clock convention; the two-derivative class is infeasible on the frozen rows | audited, no review (two free rungs pre-audit) | R13-W; R14 |
+| R15 to R19 | The author's floor witness holds on the vacuum (on the relaxed hedgehog both forms are negative) and the tilt channel exactly; no coexistence wall, no core-bound doublet, no condensate reached; the mixed bracket's like pair repels | ✅; 🔶 fixed J (R15), ring read (R16-0), fixed-K runs (R17), condensate (R18); ⚠️ reconstruction not grid-converged (R17), 3D cores of R16 and R17 unconverged (R18), g = 8 (R19); R16 has no review | reviews of R15 to R19; R16 |
+| R20 to R24 | The three axis energies were set by the pin and by optimizer stalls (R20, R21); no compact endpoint on the uniaxial vacuum at the one box and spacing read, and the pinned pair returned the grounded-box Coulomb energy in its charge-odd part (R22); one linear invariant confined the halo and restored a clean unit hedgehog, with no exponent certified (R23); the halo ends first order (R24) | ✅ Coulomb, charge-odd; halo confined; first-order end; 🔶 axis energies, W1 ladder and box read (R21), charge-even part, tail read and physical point (R23), collapse read (R24); ⚠️ polish (R21), core seeds (R22), no exponent (R23) | reviews of R20 to R24 |
+| R25 to R27 | The smooth strand's small-δ constant is the author's 0.258, but the strand is a saddle with wall textures below it; the smoothness term melts the walls and splits the full strand | ✅ tension; 🔶 charge slope (R25), census (R26), wall ladder (R27); ⚠️ strand at δ = 0.3 (R25), spin gate (R26), free shell (R27) | reviews of R25 to R27 |
+| R28 | A poll of directions, no run; D8 was taken | none | R28 PLANNING |
+| R29, R29-4 | GHOST in the K-negative sector on every rung; the K-positive gap NOT RESOLVED, its ladder values upper bounds | ✅ GHOST; 🔶 gap | reviews of R29, R30 |
+| R30 | The author's S3 claim CONFIRMED: no counterexample over the declared space, not a lower bound | ✅ | review of R30 |
+| R31, R32 | INFORMATIVE NULL on the lepton ratios; the sextic flip mostly removed the strands' host; the article's tau reproduced | ✅; ⚠️ two anchor numbers, closed in [M5.36](m5_36_task_details.md); ❌ the fill of R31's sweep box, not reached | reviews of R31, R32; R32 CLOSED |
+
+**Issues / blockers.** In each rung's review. The recurring one: a stall read as an endpoint (R20 to R22), then a symmetric saddle that passed the force gate (R24).
+
+**Deviations from plan.** Three pause records, the second at the plan's SAFETY stop (R10); from R11 on, rungs that followed the author's posts, not the class order; results sent along the way, not in one closing note (§ 13); the poll of R28. The RUNG LOG and the method note stop at R19, the candidate ledger at R27. No one-script reproduction is on record.
+
+**What stays open.** A selection; the rest is in each rung's review and under "Cut or unfinished" in the [candidate ledger](../findings/m5_32_candidate_ledger.md), §§ 6.12 to 6.18; for the rungs with no review, in the [method note](../findings/m5_32_method_note.md), §§ 6, 11.4 and 14.4.
+
+Carried by a roadmap row, in whole or in part:
+
+- the spin doublet of a relaxed hedgehog: test 7 of [M5.72](m5_72_task_details.md);
+- direction D1 of the poll (the unwinding path and its barrier), in part: tests 2 and 5 of M5.72, and [M5.66](m5_66_task_details.md).
+
+Not filed as a task:
+
+- the scope's two criteria, attraction between boosted masses and a finite clock frequency (among Q49 to Q61 and Q65 of the [tracker](../m5_question_tracker.md));
+- a relaxed host that binds Dirac states, the author's condition for a further S-run (nearest row: [M5.10](m5_10_task_details.md), which does not name it);
+- a converged gap pencil, a time integrator (D9), a second action on `I1^h` (rung candidates in [M5.38](m5_38_task_details.md) § 1);
+- direction D4 (the first part of [M5.78](m5_78_task_details.md) read a pair's energy against its distance on another functional, and closed NOT DECIDED, NOT CONVERGING);
+- directions D2, D3, D5 to D7, the rest of D1, S3b, S4;
+- classes C7 and C8, the dilation test of $`(F \cdot F)^2`$, the ring at fixed J with a scaled taper;
+- the constraint structure of the time-space components (R24);
+- the wall ladder at h = 1/8, the capped rows and the like pair of R25-2, the census on a larger box;
+- the velocity convention of the generator catalog in [`m5_21_3_a_4d.py`](../scripts/m5_21_3_a_4d.py) (R26-1).
+
+**Action needed.** The roadmap row moves to DONE. The generator catalog's fix was left as a decision (R26, R27). The [registry](../m5_theory_canonical.md) and the [briefing](../../__M5_model_briefing.md), whose sweep TASK PLANNING § 14 assigned to the close, were read and not edited. Two points are left: the registry's fixed-J recipe (M5.21.9) does not say that R13-W found no fixed-J minimizer in the full field space, and the minimum of M5.21.15 is one inside a guarded family; and the registry lists no anti-recipe from this task.
+
+**Scope**: the ladder licenses each rung's audited word on the action, vacuum, boxes and spacings it names; it does not license the statement that no corrected action exists, nor one on the continuum theory.
+
+**Findings.** Within the classes scanned, no term gave the certified 4×4 action both an attractive boosted pair and a clock frequency set by the object instead of the box. On that action a fixed-J search has no minimizer in the full field space, and on the instrument of R29 (g = 8, the degenerate vacuum) the relaxed charged hedgehog is a saddle of the static energy along negative-norm directions.
+
+**Research docs created / updated.** This page; [method note](../findings/m5_32_method_note.md); [candidate ledger](../findings/m5_32_candidate_ledger.md); [term catalog](../findings/m5_32_term_catalog.md); [`m5_32_ledger.json`](../data/m5_32_ledger.json); [thread record](m5_32_convo.md); [roadmap](../m5_roadmap.md).
