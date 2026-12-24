@@ -3,7 +3,7 @@
   "candidate_pin": "v0.2.1 (5f409928a37a2bb99b100a798d293ae198895e66)",
   "preregistration_commit": "6aa3e85899182187f7e5f867da4984815f5f1a2c",
   "raw_results_branch": "collab/openwave-m13-7-p282",
-  "raw_results_commit": "6f2ade8c9678a2ba0fbc19111d03194c3b33da88",
+  "raw_results_commit": "0768eb8a596e4a2f3fbb0b9ca9f9b93a87fcae22",
   "verdicts": {
     "row29": "PASSES ON P282 BENCHMARK",
     "row30": "PASSES ON P282 BENCHMARK"
@@ -97,7 +97,7 @@
     "R1_B1_m0_c2": 0.9980056052587764,
     "R1_B1_m2_m2": 9.128033154763369,
     "R1_B1_m2_c2": 0.9981793744035085,
-    "nl_ratio": 0.24998677533325978,
+    "nl_ratio": 0.24998677515063425,
     "R2_B2_c2": 0.9999994708024161,
     "R2_B2_m2": 3.5184166886724397,
     "R2_B2_max_holdout_rel": 2.4927017704506693e-07,

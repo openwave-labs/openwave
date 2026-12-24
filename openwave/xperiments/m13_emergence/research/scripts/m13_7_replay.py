@@ -561,6 +561,56 @@ def evaluate_row29(primary: dict[str, Any], g5: dict[str, Any]) -> dict[str, Any
     return {"verdict": "HONEST NEGATIVE / GATE MISS", "g1_ok": g1_ok, "g2_ok": g2_ok, "metrics": metrics_out}
 
 
+def recompute_b1_lin_resid(r: dict[str, Any], ts: np.ndarray) -> tuple[bool, float, str]:
+    """
+    Independently reconstruct the exact solver-matched linear KG reference U_m(t) on the
+    (N, L, dt) Delta_4 + classical RK4 scheme from the 8 saved pi1_modes (m = 0..7) and
+    recompute r(eps) = ||pi1(t)/eps - pi1_lin(t)||_2 / ||pi1_lin||_2 strictly from raw modes!
+    """
+    for fld in ("N", "L", "dt", "eps", "m_pi"):
+        if not is_finite_num(r.get(fld)):
+            return False, float("nan"), f"missing_{fld}"
+    N = int(r["N"]); L = float(r["L"]); dt = float(r["dt"])
+    eps = float(r["eps"]); m_pi = float(r["m_pi"])
+    if N <= 0 or L <= 0.0 or dt <= 0.0 or abs(eps) <= 1e-15:
+        return False, float("nan"), "bad_b1_params"
+    h = L / N
+    x = -0.5 * L + np.arange(N, dtype=np.float64) * h
+    a = np.exp(-0.5 * (x / 0.60) ** 2)
+    a_mean = float(np.mean(a))
+    U0 = (np.fft.rfft(a) / N) * (a_mean ** 2)
+    steps = np.rint(ts / dt).astype(np.int64)
+    modes = r.get("pi1_modes", {})
+    n_tot = len(ts)
+    num2 = 0.0
+    den2 = 0.0
+    for m in range(8):
+        rec = modes.get(str(m)) if isinstance(modes, dict) else None
+        if not isinstance(rec, dict) or "re" not in rec:
+            return False, float("nan"), f"missing_mode_{m}"
+        ur = _as_finite_vec(rec["re"], n_tot)
+        if ur is None:
+            return False, float("nan"), f"bad_mode_re_{m}"
+        if rec.get("im") is not None:
+            ui = _as_finite_vec(rec["im"], n_tot)
+            if ui is None:
+                return False, float("nan"), f"bad_mode_im_{m}"
+        else:
+            ui = np.zeros(n_tot, dtype=np.float64)
+        y = math.sin(math.pi * m / N) ** 2
+        w = math.sqrt(m_pi**2 + 4.0 * y * (1.0 + y / 3.0) / (h * h))
+        z = 1j * w * dt
+        R4 = 1.0 + z + 0.5 * (z**2) + (z**3) / 6.0 + (z**4) / 24.0
+        u_lin = U0[m] * np.real(R4 ** steps)
+        u_nl = (ur + 1j * ui) / eps
+        diff = u_nl - u_lin
+        num2 += float(np.sum(np.abs(diff) ** 2))
+        den2 += float(np.sum(np.abs(u_lin) ** 2))
+    if den2 <= 1e-30:
+        return False, float("nan"), "zero_linear_norm"
+    return True, math.sqrt(num2 / den2), "ok"
+
+
 def evaluate_row30(primary: dict[str, Any], g5: dict[str, Any]) -> dict[str, Any]:
     """Recompute G3, G4B, and G5_B strictly from raw series and route Row 30 verdict."""
     req_b1 = ("R1_B1_eps", "R1_B1_half", "R2_B1_eps", "R2_B1_half", "R1_B1_m0", "R1_B1_m2")
@@ -591,9 +641,19 @@ def evaluate_row30(primary: dict[str, Any], g5: dict[str, Any]) -> dict[str, Any
             return {"verdict": "INCONCLUSIVE — NUMERICS", "reason": f"b1_unresolved:{k}:{d.get('reason')}"}
         b1_disp[k] = d
 
-    if not (is_finite_num(runs["R2_B1_eps"].get("lin_resid_norm"))
-            and is_finite_num(runs["R2_B1_half"].get("lin_resid_norm"))
-            and float(runs["R2_B1_eps"]["lin_resid_norm"]) > 1e-15):
+    # Independently reconstruct lin_resid_norm from the 8 saved pi1_modes (NO stale summary trust!)
+    b1_nl_rc: dict[str, float] = {}
+    b1_replay_mismatches: list[str] = []
+    for k in ("R1_B1_eps", "R1_B1_half", "R2_B1_eps", "R2_B1_half"):
+        ts_k = np.asarray(runs[k]["spec_times"], dtype=np.float64)
+        ok_rc, rc_val, why_rc = recompute_b1_lin_resid(runs[k], ts_k)
+        if not ok_rc:
+            return {"verdict": "INCONCLUSIVE — NUMERICS", "reason": f"b1_nl_reconstruct_failed:{k}:{why_rc}"}
+        b1_nl_rc[k] = rc_val
+        stored = runs[k].get("lin_resid_norm")
+        if not is_finite_num(stored) or abs(float(stored) - rc_val) > 1e-9:
+            b1_replay_mismatches.append(f"{k}:lin_resid_norm({stored}!={rc_val})")
+    if b1_nl_rc["R2_B1_eps"] <= 1e-15:
         return {"verdict": "INCONCLUSIVE — NUMERICS", "reason": "b1_nl_resid_undefined"}
 
     b2_disp: dict[str, dict[str, Any]] = {}
@@ -657,7 +717,9 @@ def evaluate_row30(primary: dict[str, Any], g5: dict[str, Any]) -> dict[str, Any
             and _ref_ok(abs(b2_disp["R1_B2_warped"]["m2"] - LAM1_DIR_REF) / LAM1_DIR_REF, abs(d2_b2["m2"] - LAM1_DIR_REF) / LAM1_DIR_REF)):
         return {"verdict": "INCONCLUSIVE — NUMERICS", "reason": "r1_r2_refinement_diverged_row30"}
 
-    # Priority 2: G5_B independent audit on R1 overlap (B1_half, B2_warped)
+    # Priority 2: replay mismatch on raw B1 nonlinear residual, or G5_B independent audit on R1 overlap
+    if b1_replay_mismatches:
+        return {"verdict": "AUDIT CONFLICT — UNRESOLVED", "reason": f"replay_mismatch:{';'.join(b1_replay_mismatches)}"}
     g5_runs = g5.get("runs", {})
     if not _g5_eq_audit_ok(g5):
         return {"verdict": "AUDIT CONFLICT — UNRESOLVED", "reason": "eq_to_code_audit_failed"}
@@ -697,9 +759,9 @@ def evaluate_row30(primary: dict[str, Any], g5: dict[str, Any]) -> dict[str, Any
             or _side_of_limit_conflict(d2_b2["m2"], g5_d["B2_warped"]["m2"], LAM1_DIR_REF, 5e-3, rel=True)):
         return {"verdict": "AUDIT CONFLICT — UNRESOLVED", "reason": "g5_b_side_of_limit_straddle"}
 
-    # Physical gates G3 + G4B
-    r_eps = float(runs["R2_B1_eps"]["lin_resid_norm"])
-    r_half = float(runs["R2_B1_half"]["lin_resid_norm"])
+    # Physical gates G3 + G4B (strictly using raw-reconstructed lin_resid_norm!)
+    r_eps = b1_nl_rc["R2_B1_eps"]
+    r_half = b1_nl_rc["R2_B1_half"]
     nl_ratio = r_half / r_eps
     g3_ok = (
         abs(d2_b1["c2"] - 1.0) < 5e-3
@@ -805,6 +867,26 @@ def _synth_a1_run(
     return run
 
 
+def _synth_b1_rk4_modes(ts: np.ndarray, N: int, L: float, dt: float, eps: float, m_pi: float, nl_scale: float) -> dict[str, dict[str, Any]]:
+    """Generate realistic solver-matched RK4 linear modes + O(eps^2) nonlinear perturbation."""
+    h = L / N
+    x = -0.5 * L + np.arange(N, dtype=np.float64) * h
+    a = np.exp(-0.5 * (x / 0.60) ** 2)
+    U0 = (np.fft.rfft(a) / N) * (float(np.mean(a)) ** 2)
+    steps = np.rint(ts / dt).astype(np.int64)
+    out = {}
+    for m in range(8):
+        y = math.sin(math.pi * m / N) ** 2
+        w = math.sqrt(m_pi**2 + 4.0 * y * (1.0 + y / 3.0) / (h * h))
+        z = 1j * w * dt
+        R4 = 1.0 + z + 0.5 * (z**2) + (z**3) / 6.0 + (z**4) / 24.0
+        u_lin = U0[m] * np.real(R4 ** steps)
+        # Small amplitude-scaled perturbation -> exact residual norm proportional to nl_scale
+        u_nl = eps * (1.0 + nl_scale) * u_lin
+        out[str(m)] = {"re": u_nl.real.tolist(), "im": u_nl.imag.tolist()}
+    return out
+
+
 def run_fixture_tests() -> None:
     ts_s = np.round(np.arange(0.0, 24.0 + 1e-9, 0.05), 6)
     ref_dip = {"E_over_B_r1": 0.96396356685, "E_over_B_r2": 0.99045005491, "peak_delay": 1.73231197649}
@@ -836,24 +918,29 @@ def run_fixture_tests() -> None:
         a2_b_r2 = dict(copy.deepcopy(a2_f_r2), q1_k0={"re": np.sin(0.8591 * (ts_s - 0.5)).tolist()})
         a2_b_g5 = dict(copy.deepcopy(a2_b_r2))
 
-        b1_h_r1 = {
-            "all_finite": True, "native_numerics_ok": True,
-            "energy_drift": 2e-7, "eta_max": 1e-5, "H_defect_max": 1e-12, "E4_frac_0": 4.5e-7,
-            "lin_resid_norm": 0.00052, "iim_max_res": 1e-11,
-            "spec_times": ts_s.tolist(),
-            "pi1_modes": _synth_modes(ts_s, 12.0, M_PI_REF**2 * 1.0012, 0.9985, list(range(0, 8))),
-        }
-        b1_h_r2 = {
-            "all_finite": True, "native_numerics_ok": True,
-            "energy_drift": 1e-7, "eta_max": 1e-5, "H_defect_max": 1e-12, "E4_frac_0": 4.5e-7,
-            "lin_resid_norm": 0.00050, "iim_max_res": 1e-11,
-            "spec_times": ts_s.tolist(),
-            "pi1_modes": _synth_modes(ts_s, 12.0, M_PI_REF**2 * 1.0003, 0.9996, list(range(0, 8))),
-        }
-        b1_e_r1 = dict(copy.deepcopy(b1_h_r1), E4_frac_0=1.8e-6, lin_resid_norm=0.00208)
-        b1_e_r2 = dict(copy.deepcopy(b1_h_r2), E4_frac_0=1.8e-6, lin_resid_norm=0.00200)
-        b1_m0 = dict(copy.deepcopy(b1_h_r1), E4_frac_0=7.0e-7, pi1_modes=_synth_modes(ts_s, 12.0, 0.0, 0.9995, list(range(1, 8))))
-        b1_m2 = dict(copy.deepcopy(b1_h_r1), E4_frac_0=2.2e-7, pi1_modes=_synth_modes(ts_s, 12.0, (2.0 * M_PI_REF) ** 2, 0.9995, list(range(0, 8))))
+        def _mk_b1(N: int, eps: float, m_pi: float, nl_scale: float, e4: float) -> dict[str, Any]:
+            modes = _synth_b1_rk4_modes(ts_s, N, 12.0, 0.0125, eps, m_pi, nl_scale)
+            run = {
+                "N": N, "L": 12.0, "dt": 0.0125, "eps": eps, "m_pi": m_pi,
+                "all_finite": True, "native_numerics_ok": True,
+                "energy_drift": 1e-7, "eta_max": 1e-5, "H_defect_max": 1e-12, "E4_frac_0": e4,
+                "iim_max_res": 1e-11,
+                "spec_times": ts_s.tolist(),
+                "pi1_modes": modes,
+            }
+            ok_rc, rc_val, _ = recompute_b1_lin_resid(run, ts_s)
+            assert ok_rc
+            run["lin_resid_norm"] = rc_val
+            return run
+
+        b1_h_r1 = _mk_b1(48, 0.02, M_PI_REF, 1.72e-5, 4.5e-7)
+        b1_h_r2 = _mk_b1(64, 0.02, M_PI_REF, 1.71e-5, 4.5e-7)
+        b1_e_r1 = _mk_b1(48, 0.04, M_PI_REF, 6.88e-5, 1.8e-6)
+        b1_e_r2 = _mk_b1(64, 0.04, M_PI_REF, 6.85e-5, 1.8e-6)
+        b1_m0 = dict(copy.deepcopy(b1_h_r1), m_pi=0.0, E4_frac_0=7.0e-7, lin_resid_norm=None,
+                     pi1_modes=_synth_modes(ts_s, 12.0, 0.0, 0.9995, list(range(1, 8))))
+        b1_m2 = dict(copy.deepcopy(b1_h_r1), m_pi=2.0 * M_PI_REF, E4_frac_0=2.2e-7, lin_resid_norm=None,
+                     pi1_modes=_synth_modes(ts_s, 12.0, (2.0 * M_PI_REF) ** 2, 0.9995, list(range(0, 8))))
 
         b2_w_r1 = {
             "all_finite": True, "native_numerics_ok": True, "energy_drift": 2e-8,
@@ -984,15 +1071,28 @@ def run_fixture_tests() -> None:
     r17 = evaluate_row30(p, g)
     assert r17["verdict"] == "AUDIT CONFLICT — UNRESOLVED" and "straddle" in r17["reason"]
 
-    # 18. Row 30 Priority 4: nonlinear scaling ratio miss (0.60 outside [0.15, 0.35])
-    p, g = make_clean(); p["runs"]["R2_B1_half"]["lin_resid_norm"] = 0.0012
+    # 18. Row 30 Priority 4: genuine raw-mode nonlinear scaling ratio miss (0.60 outside [0.15, 0.35])
+    p, g = make_clean()
+    p["runs"]["R2_B1_half"]["pi1_modes"] = _synth_b1_rk4_modes(ts_s, 64, 12.0, 0.0125, 0.02, M_PI_REF, 4.11e-5)
+    ok_18, rc_18, _ = recompute_b1_lin_resid(p["runs"]["R2_B1_half"], ts_s)
+    assert ok_18
+    p["runs"]["R2_B1_half"]["lin_resid_norm"] = rc_18
     assert evaluate_row30(p, g)["verdict"] == "HONEST NEGATIVE / GATE MISS"
 
     # 19. Row 30 Priority 1: R2_B2_warped energy_drift >= 1e-6 fails G4B numerics
     p, g = make_clean(); p["runs"]["R2_B2_warped"]["energy_drift"] = 2e-6
     assert evaluate_row30(p, g)["verdict"] == "INCONCLUSIVE — NUMERICS"
 
-    print("ALL 19 M13.7 ROW 29 & ROW 30 HARDENED FIXTURES & RAW-SAMPLE MUTATIONS PASSED!")
+    # 20. Row 30 Priority 2: raw R2_B1_half pi1_modes scaled x1.001 while lin_resid_norm left stale -> replay_mismatch!
+    p, g = make_clean()
+    for m in range(8):
+        rec = p["runs"]["R2_B1_half"]["pi1_modes"][str(m)]
+        rec["re"] = [1.001 * v for v in rec["re"]]
+        rec["im"] = [1.001 * v for v in rec["im"]]
+    r20 = evaluate_row30(p, g)
+    assert r20["verdict"] == "AUDIT CONFLICT — UNRESOLVED" and "replay_mismatch" in r20["reason"]
+
+    print("ALL 20 M13.7 ROW 29 & ROW 30 HARDENED FIXTURES & RAW-SAMPLE MUTATIONS PASSED!")
 
 
 def main():
