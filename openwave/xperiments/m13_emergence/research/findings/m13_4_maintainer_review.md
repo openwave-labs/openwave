@@ -172,6 +172,24 @@ cells are not in the record, so this is a test of the algebra and not of the run
 $`\eta`$ passes 1 at contact cannot have valid numerics, and the route needs a contact that stays
 under the limit, or more than this action.
 
+**Answered by the author (2026-12-24).** In a
+[reply](https://github.com/openwave-labs/openwave/pull/841#issuecomment-8043952364) the author
+gives an argument that the bound is necessary as well as sufficient: with $`G = X X^T`$ and
+$`S = G - v v^T`$, $`\eta = \kappa_4 v^T (I + \kappa_4 G)^{-1} v`$ and
+$`\det(I + \kappa_4 S) = \det(I + \kappa_4 G)(1 - \eta)`$, so $`\eta \gt 1`$ exactly when
+$`S`$ has an eigenvalue below $`-1/\kappa_4`$, and a complex root then lies along a direction
+built from the eigenvectors of $`S`$. Our check, in
+[`m13_4_maintainer_bound_check.py`](../scripts/m13_4_maintainer_bound_check.py), added at the
+merge of [#843](https://github.com/openwave-labs/openwave/pull/843): both identities hold to
+$`5\times 10^{-12}`$ on 4,000 random states; of the 1,955 of them above the bound, each has
+exactly one such eigenvalue; below the bound, at $`\eta = 0.90`$ and $`0.999`$, none of 400
+states has a complex root in 400 random directions; above it, at $`\eta = 1.001`$, $`1.01`$,
+$`1.10`$ and $`2.0`$, all 800 states have a complex root along the direction the argument
+names, $`X^T e_3`$. We tested the statement and did not check the last step of the argument, the
+passage from the rest frame to a real direction in the lab frame, line by line. In the author's
+words, a later run for this row needs "a gentler channel that stays below $`\eta = 1`$ or more
+of the 5D tower carried through contact". The first half of idea 1 below is answered, as far as our test goes.
+
 **Ideas for the route, the author's to take or leave.**
 
 1. Settle the question above first: a proof or a counterexample for $`\eta \gt 1`$, and the
