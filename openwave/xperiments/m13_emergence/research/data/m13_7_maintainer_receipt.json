@@ -1,0 +1,25 @@
+{
+ "task": "M13.7",
+ "route": "maintainer recompute from the raw records, by an AI agent's own reader, with side checks",
+ "written": "2026-12-25T14:59:36Z",
+ "base": "b94a0679856b9176740b111d2f45b75f48fc4c81",
+ "raw_record": "vantasnerdan/emergence@0768eb8a596e4a2f3fbb0b9ca9f9b93a87fcae22, folder data/m13_7 (m13_7_results.json, m13_7_g5_results.json)",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "sha256": {
+  "scripts/m13_7_maintainer_recompute.py": "fce85e2deac46894d552532093bc3e94ed7515e5bdf59a44df26c1373ff7f36e",
+  "data/m13_7_maintainer_recompute.json": "decbf015fa5cdd65ceea5b621d41dc00eb213190ae2084d93f0a4f961385cce1",
+  "scripts/m13_7_maintainer_checks.py": "06995e6ad7f9f8856d79cecea6894e2226a164227d993b661b69b621dcb7d2a4",
+  "scripts/m13_4_maintainer_bound_check.py": "fe638918ddb83c5ae76191f22f4daf1d4bf85e4a50b4ae922675302cffa84131"
+ },
+ "commands": [
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_7_maintainer_recompute.py --full <m13_7_results.json> --g5 <m13_7_g5_results.json> --summary openwave/xperiments/m13_emergence/research/data/m13_7_summary.json --out openwave/xperiments/m13_emergence/research/data/m13_7_maintainer_recompute.json --selftest",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_7_maintainer_checks.py tower tone loop dipole",
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_4_maintainer_bound_check.py"
+ ],
+ "exit_codes": "0, 0, 0",
+ "note": "The first script checks the SHA-256 of the two raw files against the values of m13_7_receipt.json before it reads them; its self-test requires both rows to pass on the unchanged records, changes the records in memory in six ways and requires the expected verdict each time. None of the author's code was run. The dipole solution of the second script is the code of the review of the plan (pull request #840), whose table of predicted errors was posted before the runs; its values are the constants of the first script. The third script uses a fixed seed. The second and third read no file."
+}
