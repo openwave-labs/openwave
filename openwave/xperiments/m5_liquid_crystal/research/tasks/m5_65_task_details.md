@@ -297,3 +297,91 @@ Sustained compute load: yes.
 **Not in this go.** The crossing; the author's own solver or files; any action but the one of P1; the share of a ring's energy that leaves as light; a continuum limit; a claim on what the lines are as particles.
 
 **Research body.** The plan-time probes of 2026-12-25 are stored: [`m5_65_probe_terms.py`](../scripts/m5_65_probe_terms.py), [`m5_65_probe_loop.py`](../scripts/m5_65_probe_loop.py), [`m5_65_probe_slope.py`](../scripts/m5_65_probe_slope.py), [`m5_65_probe_rings.py`](../scripts/m5_65_probe_rings.py), [`m5_65_probe_z_row.py`](../scripts/m5_65_probe_z_row.py), with their [output](../data/m5_65_plan_probes.txt). The findings go in `m5_65_findings.md`; scripts `m5_65_t_run.py`, `m5_65_n_run.py`, `m5_65_reads.py`; a summary JSON and plots under `data/` and `plots/`; the heavy fields local, with their regeneration commands.
+
+## The author's answers to the plan's three questions (2026-12-25 UTC)
+
+The author answered the plan post on 2026-12-25 at 19:05 UTC ([discussioncomment-20743900](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20743900); [thread record](m5_32_convo.md); evidence, not resolution), with version 6.0 of the chain paper ([citations](../../theory/_CITATIONS.md)): "Your readings are right, and one of our numbers was printed without its box."
+
+| # | The Author's Answer | What It Settles |
+| --- | --- | --- |
+| 1 | "The number is for the quadratic term ½\|∂M\|² with the potential, without the curvature term, inside 30 core widths: 5.38, 5.39 and 5.40 δ² for δ = 0.4, 0.2 and 0.1, against (π/2) ln 30 = 5.34. In your units this is L₁ = ½, and for another box the logarithm changes." "So part T is a check of the instrument, as you write, and the rows without the quadratic term are the new part." | the 5.4 δ² is the logarithm of P4 with $`L_{1} = \tfrac12`$ between two radii in the ratio 30: $`\pi \cdot \tfrac12 \cdot \ln 30 = 5.3426`$, recomputed on OpenWave. The author gave the action and the box, so the default of P10 (no number set against 5.4) is replaced by a print (A1) |
+| 2 | "The file is `split_line_start.c` (attached), with the command in its head. Three lines with −1, 0 and +1 whole turns lie in one plane, the outer ones of radius 8 at ±23, the middle one of radius 6.5 (in core sizes). They are pushed together with 0.7 c until one line without charge is left. At t = 32.64 the time derivative is reversed, and that state is the start." The field is "a traceless symmetric 3×3 tensor" with a potential of the second, third and fourth powers, "the term ½\|∂Q\|², no curvature term, 260×140×100 points of 0.4, open walls". "Three things to know before you run it: the two short axes are equal there, so your δ is 0. The energy is put in, and at rest the line does not split. The equation is even in time, so a start built this way has to split again. What M5 can answer is whether your curvature term and δ > 0 still allow it." | the default start is accepted beside the author's own: "Your default start is fine as a second, independent one." The row held for the author's start is not run in this go (A2) |
+| 3 | "Yes, the charge axis is the long axis, for all three parts." | the reading of P1 stands for parts T and N and for part Q of [M5.78](m5_78_task_details.md) |
+
+Of the plan-time probe of P4 the author wrote that an upright line without the quadratic term breaking at the grid "fits our page 207: without that term a line loses its tension by leaning", and corrected the page at the end of the post to 215 of version 6.0. In that probe the lean was zero throughout, as it must be from an upright start, so the probe does not show a line that leans; the leaning starts of the rows Z read that. The pages 207 and 208 of version 5.0 that this plan cites are pages 215 and 216 of version 6.0.
+
+The same post names three runs "that would help most, if they fit into M5". The third is the question of part Q, unchanged. The second, "A charge at rest and a straight half-turn line with the same potential", is taken up by two rows and a print (A3). The first, the magnetic dipole of a steady clock about the charge axis, is not in this go: it needs a steady turning state and a reader of a magnetic field on this action, which this plan does not have. It is recorded as the tenth test of [M5.72](m5_72_task_details.md#a-tenth-test-the-authors-notice-of-2026-12-25-utc).
+
+## Amendment 1 (2026-12-25 UTC), written after the author's answers and before any run
+
+**Status of this amendment.** Written on 2026-12-25, before any row of the go. An independent AI agent tried to refute a first draft, a second read the rewritten text, and a third checked the numbers and the consistency of the last version; their findings are folded into the text below. No word, no control and no end rule of the plan above is changed. One row (NA) is struck. One sentence of P4 and the first default of P10 are replaced by the print of A1. Two rows, one control (CT6) and one further print (A3) are added, and the count and the cut order of P9 are extended (A4).
+
+### A1. Part T: the print beside the author's number
+
+With the author's answer the units of the 5.4 δ² are known. The sentence of P4 "It is not set against the author's 5.4, whose units, box and action differ" is replaced by a print. For every row of P2 with the quadratic term, and beside the prints of P4:
+
+| Print | Definition |
+| --- | --- |
+| $`w_{2}`$, $`w_{2V}`$, $`w`$ | $`U_{2}`$, $`U_{2} + U_{V}`$ and $`U_{2} + U_{4} + U_{V}`$ per length (the read of P3), each divided by $`\pi L_{1} \delta^{2}`$ |
+| the logarithm of the row | $`\ln (H / r_{c})`$, with $`r_{c}`$ the core radius of P3 |
+| the author's numbers in the same form | 5.38, 5.39 and 5.40 divided by π/2: 3.425, 3.431 and 3.438 at δ = 0.4, 0.2 and 0.1, beside ln 30 = 3.401 |
+
+The author's energy is the quadratic term with the potential, so $`w_{2V}`$ is the number of the same kind. On the stored row T40-12, $`w = 0.055144 / (\pi \cdot 0.03 \cdot 0.16) = 3.657`$ by the read of P3, beside $`\ln (12 / 1.0199) = 2.465`$; the plan-time probe split the same end over the whole box into 0.0384, 0.0066 and 0.0118 per length, which give $`w_{2} = 2.55`$ and $`w_{2V} = 3.33`$ on that other read.
+
+The print carries no word. The growth with the box is the logarithm, which CT1 and CT5 check as before. The constant beside the logarithm is not compared: the post does not say what the width of a core is against the reader's $`r_{c}`$, nor the shape of the region "inside 30 core widths" against a square box of half-width H with held faces; the author's energy has no curvature term and OpenWave's has one; and the rows of this plan reach at most about 18 core radii, not 30. No extrapolation to 30 is made.
+
+**Known before the run (not blind), added to P4.** The author's three numbers and their logarithm, above.
+
+### A2. Part N: the row NA is not run in this go
+
+The row NA of P6 was held for the author's start. It is struck from this go, for three reasons.
+
+| # | Reason |
+| --- | --- |
+| 1 | The file was not available when this amendment was written: the post carries no file, and the deposit of version 6.0, read on 2026-12-25, lists one file, the paper |
+| 2 | The start is a state of another field and another action: a traceless tensor with its own potential, a quadratic gradient term and no curvature term, with the two short axes equal ("so your δ is 0"). The rows of part N are at δ = 0.4 on the action of P1, and P11 lists "the author's own solver or files" and "any action but the one of P1" as not in this go |
+| 3 | On the author's own equation the start has to split again, since it is the time reverse of a merger. On the action of P1 the outcome is open, and it is what the author asks. To read it, either the author's field and its time derivative are carried over to the lengths 1, δ, 0, for which the file and a rule for carrying it are needed, or a merger is run forward on the action of P1, three closed lines pushed together until one without a whole turn is left, for which this plan has no row and no control |
+
+The driven rows ND-2, ND-4 and ND-8 read a part of the author's question, "whether your curvature term and δ > 0 still allow it": a SPLITS on one of them would show that the action of P1 at δ = 0.4 allows a split from OpenWave's own start, which the answer accepts as "a second, independent one"; a NO SPLIT leaves the author's question open, as P6 states. A row for the author's start needs the file and a dated amendment of its own. Two statements of the answer agree with the plan as written: the energy put in is printed beside every driven row (P11), and the rows at rest are the baseline against "at rest the line does not split".
+
+### A3. Two rows of a line of the long axis at δ = 0.3, and a print for the second run of the author's list of 2026-12-25
+
+**The ask and the paper.** "A charge at rest and a straight half-turn line with the same potential. Classically they are tied, for a quadratic potential Mc² = 2.76 √(α b ħc), with b the line's energy per length." Version 6.0 (the author's statements, not checked), p. 183: "Half a turn of the charge axis has one energy per length, but this paper reads three from it (Table 14; constraint)"; if the electron is a hedgehog of this axis at rest, "the axis melts in its core", with a potential proportional to $`(1 - g)^{p}`$, g the order of the axis. Page 184: the potential that gives a line its tension σ "also melts the core of a hedgehog", and the two are tied as $`M c^{2} = c_{p} \sqrt{\alpha \sigma}`$, with $`c_{p} = 2.76`$ for p = 2; "So if the strand between quarks is a line of the charge axis", one unit of charge at rest weighs 75 to 106 MeV over p from 3/2 to 6, 103 for the simplest potential, a value the paper itself lists as a constraint ("Nature has nothing like it").
+
+**Which line.** The line of pages 183 and 184 is a half turn of the charge axis itself. On OpenWave that is a half-turn line of the long axis, class J or K (P1), and not the class I line of part T, which is a line about the charge axis (p. 216). The post says only "a straight half-turn line"; the pages it rests on settle that much. K is OpenWave's choice between the two: it turns the smaller gap (1 − δ against 1), its relaxed energy per length is the lower at δ = 0.5, 0.4 and 0.32 (0.281 against 0.451 at 0.32, where the untilted J end is LOOSE), and P1 took it at δ = 0.4.
+
+**Why rows are added.** The potential of P1 depends on δ through $`c_{k} = 1 + \delta^{k}`$. The charges of part Q are at δ = 0.3 and 0.05, and the record's relaxed K lines are at δ = 0.5, 0.4 and 0.32 ([M5.63](m5_63_task_details.md)), so neither the plan nor the record holds a charge and a line of the long axis on one potential. Two rows are added at δ = 0.3, the δ of the ladders QB and QZ.
+
+| Row | Class | δ | $`L_{1}`$ | Half-Width H | Spacing (Nodes Per Side) | Start |
+| --- | --- | --- | --- | --- | --- | --- |
+| K30-12 | K | 0.3 | 0.03 | 12 | 0.3 (81) and 0.25 (97) | the analytic K line, upright |
+
+They run as the rows R-K40 of M5.63 ran at δ = 0.4, through the new driver: the analytic line of class K along x with core blend 0.6, the continuation `run_cont` with the gate $`10^{-5}`$ and the restart tolerance of M5.63 unscaled (the gap of a K line is 1 − δ, not δ), all six faces held at the seed, the cap of 10 000 iterations. The driver's window table for reader (k) of M5.63 gets an entry for δ = 0.3, 2.0 to 9.0, the entry of δ = 0.32; that reader is used here only for the flag RESTART MOVED of M5.63 (S40.3), and a row with that flag gives no read. Only a CONVERGED end gives a read. The reads are those of P3: the energy per length by term over the middle half, $`r_{c}`$, the class (K around, 1 beside), the lean, and RES, printed with the row. RES does not gate the print: where $`r_{c} \lt h`$, b and M²/b at that spacing carry the label UNRESOLVED beside the number. No row without the quadratic term is added for this class: the drafter of part Q expects the ladder QZ to end without converged states (Q3 of M5.78), so such a line would have no partner.
+
+| Control | Input | Met When | An Input On Which It Returns The Other Answer |
+| --- | --- | --- | --- |
+| CT6, the K line through the new driver | the stored row R-K40-030 of M5.63, run again by the new driver | the rerun ends CONVERGED with U within $`10^{-9}`$, relative, of the U of the stored end, 4.902100701941859 (4.902101 in the table of M5.63) | $`L_{1}`$ set to 0.3: it differs |
+
+CT6 has three tries, as the controls of P5. If it is not met, the rows K30-12 are printed as found, and b and M²/b are not printed; M is printed from part Q in any case.
+
+**Known before the run (not blind).** M5.63 holds CONVERGED K lines on half-width 12 at $`L_{1} = 0.03`$: at δ = 0.32, 0.281373 and 0.281702 per length at spacings 0.3 and 0.25, with $`r_{c} = 0.3383`$, 1.13 spacings at 0.3; at δ = 0.4 and spacing 0.3, 0.196958 per length with $`r_{c} = 0.4926`$. Those rows ended within 426 to 624 iterations. At δ = 0.3 the closed form of the seed's core radius is 0.295, under one spacing of 0.3, where the reader reads about 10 percent low on the analytic line. **The drafter's expectation, not scored:** both rows CONVERGED, near 0.30 per length; RES may read not met at spacing 0.3.
+
+**The print, without a word.** In OpenWave's units, on the potential of δ = 0.3:
+
+| Print | From |
+| --- | --- |
+| M, the energy of the charge at rest | $`U_{2} + U_{4} + U_{V}`$ of the whole box, the three terms printed beside it, for every end of QB at spacing 0.375 (half-boxes 6, 9, 12, 18) that is SMOOTH and CONVERGED; the same for each of the two starts of a row of QZ at spacing 0.375 that gives a radius by the rule of Q1 of M5.78 |
+| b, the energy per length of the line | the sum of the three terms per length by the read of P3, each term printed beside it, for K30-12 at each spacing that ends CONVERGED |
+| M²/b | QB at half-box 12 with K30-12 at spacing 0.3, and with K30-12 at spacing 0.25: two numbers, each with the two spacings and the two boxes stated beside it. A number is formed only where M of that QB end and b of that spacing are both printed. No ratio is formed for QZ |
+
+In the ratio M²/b the charge enters at spacing 0.375 and the line at 0.3 and 0.25, each on one box, of half-width 12. The two values of b measure the spacing of the line. For the charge, M at half-box 9 is printed at spacings 0.375 and 0.25 where both ends are SMOOTH and CONVERGED (the finer row is the control CQ5 of part Q); the finer one enters no ratio.
+
+**Why it is not set against 2.76.** Four things are stated with the print, so that it is not read as a test of the relation. With the quadratic term both numbers follow the box: outside its loop the charge is the hedgehog of the long axis, whose quadratic energy grows in proportion to the box (Q3 of M5.78), and the line's grows with the logarithm (the K line of CT1), so M and b are numbers of a stated box and not of the state alone. Without the quadratic term the record holds one converged charge at δ = 0.3 (half-box 6) and no line at that δ; the only line without that term is the probe of P4, of class I at δ = 0.4, which left its plateau by a break. The relation is stated for the chain's action, for a hedgehog whose core the potential melts and a potential proportional to $`(1 - g)^{p}`$, while the charge at rest on OpenWave's action is a closed loop with the hedgehog outside it and the potential of P1 is the sum of the squared deviations of the three traces from $`c_{k}`$. And α in OpenWave's units is not read in this go. The print gives the author the two numbers on one potential, in one system of units, with their boxes.
+
+### A4. The budget and the cut order
+
+The two added rows and the rerun of CT6 are three runs, of 81, 97 and 81 nodes per side: at their cap about $`1.4 \times 10^{10}`$ node-evaluations for the two rows, 7 percent of part T, which then holds 24 new runs in place of 22; the stored K rows ended far below the cap. The fit into one go is measured on the first rows, as P9 states. In the cut order of P9 the two rows stand third, after the two ladders at half-box 27 and before ND-8: cut, CT6 goes with them, their own prints are withheld, and b and M²/b are not printed; M is printed from part Q in any case, and no word depends on them.
+
+### A5. What stands
+
+Every section of the plan above stands as written, with its words, its controls and its end rules, apart from the one sentence of P4 and the first default of P10 (A1), the row NA (A2), and the count and the cut order of P9 (A4). Of the three defaults of P10: the third is the author's answer; the second is accepted by the author as a second start beside their own; the first is replaced by the print of A1. The lists of P11 stand, with one consumer added: the author's relation of pages 183 and 184 of version 6.0, for the print of A3. No cell of [`MODELS.md`](../../../../../MODELS.md) moves from this go.

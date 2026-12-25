@@ -651,3 +651,9 @@ QZ reads the author's sentence directly. SATURATES on QZ would say that on OpenW
 **Not in part Q.** A box beyond the largest row; the broken sector; the term $`g^{2} V \lvert \partial M \rvert^{2}`$ or a connection, which are not in OpenWave's action; any statement about the author's chain action.
 
 **Research body.** The findings in `m5_78_q_findings.md`; the driver `m5_78_q_run.py` and a reader script; a summary JSON and plots under `data/` and `plots/`; the heavy fields local, with their regeneration commands.
+
+## The author's answer of 2026-12-25 UTC, for part Q
+
+The author answered the plan post on 2026-12-25 at 19:05 UTC ([discussioncomment-20743900](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20743900); [thread record](m5_32_convo.md); evidence, not resolution): "Yes, the charge axis is the long axis, for all three parts." The reading of part Q stands, and no row, read, word or control of part Q changes. The same post lists the question again, as the third of three runs: "The core of a charge at rest: which term of M5 holds it?" Part Q answers a part of it, as its scope states: whether the loop has a radius of its own with the quadratic term and without it, and no word on which single term holds the loop beyond that comparison.
+
+[Amendment 1 of M5.65](m5_65_task_details.md#amendment-1-2026-12-25-utc-written-after-the-authors-answers-and-before-any-run) adds one print that reads the ends of the ladders QB and QZ of this part: the energy of the charge at rest beside the energy per length of a straight half-turn line of the long axis on the same potential, at δ = 0.3, without a word. It asks nothing new of part Q, whose rows already print the three terms of every end.

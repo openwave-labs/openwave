@@ -1,0 +1,101 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20743900
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20743900
+author: JarekDuda
+posted: 2026-12-25T19:05:40Z
+version: as first posted
+sha256: fd115b3ca916578966722e33d0c7be1e26f4fce4d0cbcc906c0cde9531934a90
+archived: 2026-12-25
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Braun SI, dear Rodrigo, dear all,</p>
+<p>version 6.0 of the chain paper is out, under the same DOI: https://doi.org/10.5281/zenodo.25397022</p>
+<p><strong>To Rodrigo, your three questions.</strong> Thank you for the plan. Your readings are right, and one of our numbers was printed without its box.</p>
+<ol>
+<li><em>5.4 δ².</em> You are right about the logarithm. The number is for the quadratic term ½|∂M|² with the potential, without the curvature term, inside 30 core widths: 5.38, 5.39 and 5.40 δ² for δ = 0.4, 0.2 and 0.1, against (π/2) ln 30 = 5.34. In your units this is L₁ = ½, and for another box the logarithm changes. Version 6.0 now says so. So part T is a check of the instrument, as you write, and the rows without the quadratic term are the new part.</li>
+<li><em>The start.</em> The file is <code>split_line_start.c</code> (attached), with the command in its head. Three lines with −1, 0 and +1 whole turns lie in one plane, the outer ones of radius 8 at ±23, the middle one of radius 6.5 (in core sizes). They are pushed together with 0.7 c until one line without charge is left. At t = 32.64 the time derivative is reversed, and that state is the start. The field is a traceless symmetric 3×3 tensor with V = (a/2) Tr Q² + (b/3) Tr Q³ + (c/4)(Tr Q²)², a = −1/3, b = −1, c = 1, the term ½|∂Q|², no curvature term, 260×140×100 points of 0.4, open walls. Three things to know before you run it: the two short axes are equal there, so your δ is 0. The energy is put in, and at rest the line does not split. The equation is even in time, so a start built this way has to split again. What M5 can answer is whether your curvature term and δ &gt; 0 still allow it.</li>
+<li><em>The long axis.</em> Yes, the charge axis is the long axis, for all three parts.</li>
+</ol>
+<p>Your default start is fine as a second, independent one. Your probe, that the upright line without the quadratic term breaks at the grid, fits our page 207: without that term a line loses its tension by leaning.</p>
+<p><strong>To Braun SI (NovaraX).</strong> Thank you, both results hold here. I had them checked with separately written solvers, and the paper cites both posts.</p>
+<ul>
+<li><em>The bound.</em> Your case gives g_A = 1.4151, d = 0.967 and 0.49 on the left with six pions (1.4163, 0.982 and 0.85 with five), so it is still coming down to your 1.415, 0.965 and 0.46. In 14 more spectra of two waves, ten of them with a spin force, both inequalities hold, with 0.04 to 0.76 on the left. With three pions one of them seemed to break the bound, for the reason you give.</li>
+<li><em>The exact relation.</em> Both sides agree to 10⁻⁵ for N and for Δ wherever eight pions are enough. At z = 1: s = 0.7356, κ = 0.2459, P_N = 0.3579, Σ_N = 0.4947, Σ_Δ = 0.4487, and for the gap 0.0549 against 0.0546.</li>
+<li><em>The short formulas.</em> Both are right within 0.6 % up to z = 1. Above that my eight pions are too few to judge.</li>
+<li><em>Your new relation for the cut at K pions</em> holds as well. My own program gives your check case to every digit: E₃ = −1.043659, both sides 0.130535, bound −1.056566, estimate −1.059976. For K = 2 both sides are 0.438799, for K = 4 they are 0.028962. The limit g = 0.0989 of the series I have not checked yet. If it holds, the couplings that the measured g_A asks for lie outside, and counting pions is the right way.</li>
+</ul>
+<p>What I take from it: in a model with pions, Δ has to be told from a nucleon with one soft pion by its share of the axial strength.</p>
+<p><strong>The electron twists.</strong> Dirac's wave can be read as geometry: at every point it is a frame of four axes with a density. In an electron at rest the two short axes turn about the spin axis with 2mc²/ħ, and the time axis leans round it. From this one motion come the clock, the spin ħ/2 and the dipole with g = 2, exactly. For M5 this has a price: the tensor's own frame, turning steadily, has no magnetic dipole. So the electron's frame is not M's frame, and how the two are tied is open.</p>
+<p><strong>One nucleon from the field of pions, ρ and ω, nothing adjusted</strong></p>
+
+  | calculated | measured
+-- | -- | --
+mass (MeV) | 817–842 | 939
+Δ–N (MeV), with the lag of the pion tail | 359–512 | 293
+g_A | 1.24–1.34 | 1.275
+μ_p − μ_n | 4.8–5.4 | 4.71
+μ_p + μ_n | 0.43–0.61 | 0.880
+
+
+<p>This has one solution. Fitted apart, quarks alone and leptons alone give the same four numbers: the step 11.25(12) and 11.31(4), the size 1.04(2) and 1.030(6) × 10⁻³, the direction to 0.7°. The quarks do not give the lepton masses: at least eight solutions fit equally well. The masses alone leave three, and one of them has both mixings. In it the neutrinos' mixing is one real turn of three axes, 57.7(8)° (56.5° measured): the SO(3) form that J. Gluza, B. Karmakar and I proposed in Phys. Lett. B 874, 140219.</p>
+<p>Is it just looking? Two programs, written separately, agree on the fit. A program that may choose among 110,592 simple forms for the quarks picks this one, and of 20,000 random sets of quark data none comes near (best χ² 26, against 4.8). Against it: with the measuring errors alone it fails (χ² = 26 for 15 data; m_s is 4 %, V_cb 3 % and V_ub 8 % low), I found the ties with all data in view, and I know no reason for them. It asks for δ = 180°, a lightest neutrino of 0.24 meV and sin²θ₂₃ = 0.58. The last is the nearest test: the fit I used has 0.546(21), but NuFIT 7.0 has 0.480 with 0.441 to 0.581 at 3σ, so 0.58 is at its edge. It also needs the set of the top's heavy partner to be split in mass, without a reason yet. Please try to break it; the two formulas are Eqs. (61) and (62).</p>
+<p><strong>Page 2, your 31 criteria:</strong> here 25 ✓ and 6 !!, nothing at ! or × (version 5.0: 20 and 11). Two of the new ones, neutrinos and their mixing, rest on hypotheses.</p>
+<p><strong>Three runs that would help most, if they fit into M5:</strong></p>
+<ol>
+<li>A steady clock about the charge axis: is there a magnetic dipole? We find none, exactly. A run that shows one would prove us wrong.</li>
+<li>A charge at rest and a straight half-turn line with the same potential. Classically they are tied, for a quadratic potential Mc² = 2.76 √(α b ħc), with b the line's energy per length.</li>
+<li>The core of a charge at rest: which term of M5 holds it?</li>
+</ol>
+<p><strong>Not solved:</strong> the sum of the moments, a third of matter's binding, the deuteron's D wave inside 1 fm, why the electron weighs what it does, and G. Dark matter has three candidates, none derived; for one of them, a wave at 1.1 TeV, the small mass has only a first, untested reason. X17 waits for data.</p>
+
+<p>here is page 2 of version 6.0, your 31 criteria, as a table (https://doi.org/10.5281/zenodo.25397022). "M5 now" is your MODELS.md of December 25, "Target" adds what your L17 could give. "Here" uses the paper's bar, not yours: a measured number may be an anchor, and a row may be read at the level of quarks and leptons.</p>
+<p>Five rows moved from 🟠 to ✅ since version 5.0: neutrinos, neutrino oscillations, exact masses of baryons, mesons, β decay. The first two rest on hypotheses.</p>
+
+Criterion | M5 now | Target | Here | SM+GR | What version 6.0 has
+-- | -- | -- | -- | -- | --
+Particle: electron |   |   |   |   |  
+Charge quantization | ⚠️ | ✅↑ | ✅ | ✅ | Integer degree. An isolated half charge costs energy that grows with its distance
+Electron rest energy | ⚠️ | ⚠️ | ✅ᴬ | ✅ | m_e is an anchor. A core with spin ½ inside 0.15 fm weighs at least 0.98 GeV or has negative energy density
+de Broglie clock | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħω = mc² is exact: the wave's own axes turn with 2mc²/ħ. In the tensor the rate is an assignment
+Particle stability | ✅ | ✅ | ✅ | ✅ | Degree conserved, linearly stable
+Magnetic moment μ | ❌ | ❌ | ✅⁼ | ✅ | g = 2.0023 is the level's QED. The dipole is the twist of the wave's own frame. The tensor's frame, turning steadily, has none
+Angular momentum J | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħ/2 is exact in the level. In the tensor N/2, internal
+Spin-½ statistics | 🚧 | ⚠️↑ | ✅ᴬ | ✅ | A 2π turn gives −1. The choice of this sign is anchored
+Particle: full spectrum |   |   |   |   |  
+Antimatter, annihilation | ✅ | ✅ | ✅ᶜ | ✅ | Opposite charges annihilate. Rates to 2γ and 3γ untested
+Neutrinos | ⚠️ | ⚠️ | ✅⁼ (was 🟠) | ✅ | As quanta of the level they are those of the Standard Model. One axis for each family gives Σm_ν = 59 meV (hypothesis); ΛCDM allows up to 64. As closed loops ≳ 89
+Neutrino oscillations | ⚠️ | ⚠️ | ✅ᴬ (was 🟠) | ⚠️ | One turn of three axes (hypothesis). Each angle from the 14 other data: sin²θ₁₂, θ₁₃, θ₂₃ = 0.34(3), 0.019(4), 0.58(1) vs 0.30, 0.022, 0.48 or 0.55
+Lepton masses μ, τ | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Anchors. Koide's 2/3 from three equal waves; or, with one axis for each family, m_μ and m_τ, each from the 14 other data, at 0.99 and 1.01 of the measured (two hypotheses)
+Quarks | 🚧 | 🚧 | 🟠ᶜ | ✅ | Charges 2/3 and −1/3 on vortices along three axes. Not counted in this mark: masses of d, s, b and the CKM matrix computed from the leptons (hypothesis, Sec. A.71)
+Baryons: bound state | ⚠️ | ✅↑ | ✅ | ✅ | Hopf-linked B = 1 field, B exact where the frame is invertible
+Baryons: ordering, profile | ⚠️ | ⚠️ | 🟠 | ✅ | ⟨r²⟩ of the neutron −0.134 to −0.137 vs −0.116, of the proton 0.59–0.67 vs 0.707 fm². m_n−m_p: electromagnetic −0.8 vs −1.00(16); strong part 4.6–5.4 with quark waves, 1.0–2.4 without, vs 2.5(3) or 1.9(2) MeV
+Baryons: exact masses | 🚧 | 🚧 | ✅ (was 🟠) | ✅ | The field without quarks, all its waves, only pion and meson data put in: 817–842 vs 939 MeV, 10 to 13 % low. With the pull adjusted 882–980, and 25 other states to 3–5 % rms. With quark waves 1171–1227
+Deuteron | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Only the quark mass adjusted, g_πNN and the kinetic M_N measured: B_d 1.8–2.8 vs 2.22, ³H 6.9–9.7 vs 8.48 MeV, Q_d 0.24–0.28 vs 0.286 fm²
+Nuclear structure | 🚧 | 🚧 | 🟠ᶜ | ✅ | Same pair: ⁴He 27.8 vs 28.30 MeV (Tjon's line); matter −8 to −13 MeV at 0.13–0.19 fm⁻³ vs −16 at 0.16, a third short
+Mesons (π, K) | 🚧 | ⚠️↑ | ✅ (was 🟠) | ✅ | Pion triplet. ππ scattering up to 0.8 GeV from its two lengths to 4 %, pole at 441−276i vs 457−279i MeV. 45 mesons to 4 % rms
+Dark matter | 🚧 | 🚧 | 🟠ᶜ | ⚠️ | Three candidates, none derived: a neutrino above 27 keV, black holes of parity walls, a weak doublet of 1.1 TeV. The first does not go together with the flavour numbers above
+Forces |   |   |   |   |  
+Coulomb 1/r | ⚠️ | ⚠️ | ✅ | ✅ | Exact minimum of the axis's curvature energy, 1/d tail. α from G_F, m_W, m_Z
+Lorentz covariance | ⚠️ | ✅↑ | ✅ | ✅ | Covariant action, one light cone. Target: a boost evolved on your platform
+Confinement | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | No free fraction of a charge. One tension gives 15 of 17 quarkonium numbers within 25 %. What pins the line is open
+Running coupling | ⚠️ | ⚠️ | ✅⁼ | ✅ | Loops of the level give the one-loop running
+Muon decay | ⚠️ | ⚠️ | ✅⁼ | ✅ | 2.35 μs at tree level vs 2.197, closed by the Standard Model's loop
+Beta decay n → p | ❌ | ❌ | ✅⁼ (was 🟠) | ✅ | g_A 1.24–1.34 vs 1.275 from the field, nothing put in from a nucleon (that its quarks turn with it is a hypothesis). So τ_n 809–920 vs 878 s, a −0.096 to −0.125 vs −0.1043, A₀ −0.106 to −0.143 vs −0.1199. ³H strength 0.954 vs 0.951
+Gravity: Newton limit | ⚠️ | ⚠️ | ✅ᴬ | ✅ | G anchored. The law follows: with one light cone, four axes in spacetime allow no stiffness but Einstein's. The length of the time axis brings the source, its lean (a boost hedgehog) carries the flux
+Gravity: local metric | 🚧 | 🚧 | ✅ | ✅ | γ = β = 1 from lean and length of the time axis. The six turns carry the waves, at c
+Cosmology: Λ | 🚧 | 🚧 | 🟠 | ⚠️ | A held twist has w = −1. Its density is an anchor
+Waves and quantum emergence |   |   |   |   |  
+EM waves | 🚧 | 🚧 | ✅ᴬ | ✅ | Gauge level, α from the electroweak inputs. From the tensor: open
+Klein–Gordon | ⚠️ | ✅↑ | ✅ | ✅ | Vacuum branches exact. Target: your driven-wave test
+Orbital quantization | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Hydrogen from the clock's phase closing on itself. Fine structure 10969.1 vs 10969.0 MHz
+Totals ✅ / 🟠 / ⚠️ / ❌ / 🚧 | 2/0/16/2/11 | 6/0/16/2/7 | 25/6/0/0/0 | 28/0/3/0/0 | Here: 9 of its own, 6 anchored, 7 inherited, 3 from companion papers. Version 5.0 had 20/11/0/0/0
+
+
+<p>✅ validated, 🟠 partly, ⚠️ mechanism, ❌ disagrees, 🚧 not addressed. ᴬ anchored on a measured number, ⁼ inherited from the Standard Model's own equations at that level, ᶜ from a companion paper, ↑ what your L17 could add.</p>
+<p>By where the numbers come from: 8 rows follow from the parent field, 13 are inherited, 6 rest on quark waves that are put in, and 4 have a mechanism only.</p>
+<p>Two corrections to my last answer: in version 6.0 the two flavour formulas are Eqs. (62) and (63), not (61) and (62), and the line that loses its tension by leaning is on page 215, not 207.</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>

@@ -64,3 +64,17 @@ The series [M5.71](m5_71_task_details.md) closed on the author's answer of 2026-
 ## On hold in the backlog since 2026-12-25
 
 With version 5.0 of the chain paper the author named three runs "that would help most, if they fit into M5" ([discussioncomment-20705895](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20705895); [thread record](m5_32_convo.md)). None of the nine tests of this page is among them. On the user's decision the roadmap row moved from NEXT to the head of BACKLOG that day, behind a later ask of the author; the three runs joined [M5.78](m5_78_task_details.md) and [M5.65](m5_65_task_details.md). Nothing else on this page changed.
+
+## A tenth test (the author's notice of 2026-12-25 UTC)
+
+Added on the notice of that day ([discussioncomment-20743900](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20743900); [thread record](m5_32_convo.md); evidence, not resolution), which lists it as the first of three runs "that would help most, if they fit into M5". It is recorded under the same terms as the nine above: it was not planned or sized when this section was written, and nothing here is promised. The two other runs of that list are in [M5.65](m5_65_task_details.md) and in part Q of [M5.78](m5_78_task_details.md).
+
+| # | Notice | Test | The Author's Words |
+| --- | --- | --- | --- |
+| 10 | 2026-12-25 | the magnetic dipole of a steady clock | "A steady clock about the charge axis: is there a magnetic dipole? We find none, exactly. A run that shows one would prove us wrong." |
+
+**What the paper says** (version 6.0; [citations](../../theory/_CITATIONS.md); the author's statements, not checked). Page 227: "a charge axis alone has no current in a steady state"; with one rate of twist the field strength is a gradient, so "currents run on singular lines only", and without a tail that makes the energy grow without end there is "no current, and no dipole. That holds for a ring and for a hedgehog with a clock." The post adds: "the tensor's own frame, turning steadily, has no magnetic dipole. So the electron's frame is not M's frame, and how the two are tied is open."
+
+**What the record of OpenWave held on 2026-12-25.** The cell of the magnetic moment in [`MODELS.md`](../../../../../MODELS.md) is a negative for M5. The nearest reading on record is in [`m5_21_5_note.md`](../findings/m5_21_5_note.md), section 3: on the states and the functional of that series a clock that turns about the long axis gave no moment above $`10^{-3}`$ through the reading used there, while clocks about the two tilt axes gave moments that depend on the preparation. Q66 of the [question tracker](../m5_question_tracker.md) reads the remaining moment as the displacement term alone, the centered charge having no dipole. None of this is on the action of [M5.65, P1](m5_65_task_details.md#p1-the-action-the-names-and-the-reading-of-the-charge-axis). A plan for this test has to state the steady state it turns, how a magnetic field is read from M and its time derivative, and an input on which that reader returns a dipole; the paper's statement of page 227 names one exception of its own, a shell on which the axis melts, where "the current then runs on the shell".
+
+On the roadmap the gate of this test is a plan of that kind; the nine tests above stay behind a later ask of the author, as the section before this one records.
