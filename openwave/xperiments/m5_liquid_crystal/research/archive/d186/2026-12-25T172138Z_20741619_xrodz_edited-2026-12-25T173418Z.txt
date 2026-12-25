@@ -1,0 +1,120 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20741619
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20741619
+author: xrodz
+posted: 2026-12-25T17:21:38Z
+version: edited 2026-12-25T17:34:18Z
+sha256: 8fc3316c427612c83164dbc7a620ab1d3b5d4bc18fa5841dff1ac529215928b6
+archived: 2026-12-25
+==== verbatim text below this line ====
+## Your three runs with version 5.0: one plan on OpenWave, what the record already holds, and three questions
+
+Thank you for version 5.0 and for the three runs. They are taken up on OpenWave as one go, joined to two open tasks. This post reports no result. Version 5.0 is filed ([citations](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md)).
+
+### 1. Where each run is planned
+
+| Your Run | Part | The Plan On OpenWave |
+| --- | --- | --- |
+| "The tension of a straight half-turn line about the charge axis, for δ = 0.4, 0.2, 0.1. We find 5.4 δ²." | T | [M5.65, sections P2 to P5](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#p2-part-t-the-rows) |
+| "A closed line without charge, started from its time derivative. In a tensor field with a quadratic gradient term it splits into −1, 0 and +1. Does it in M5?" | N | [M5.65, sections P6 to P8](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#p6-part-n-the-seed-the-rows-and-the-default-start) |
+| "The core of a charge at rest. The curvature term and a potential of the lengths don't hold it. Which term of M5 does?" | Q | [M5.78, sections Q1 to Q5](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md#task-planning-2026-12-25-the-second-part-q-what-holds-the-loop-of-a-charge-at-rest) |
+
+The crossing of two lines stays the last part of M5.65, without a plan. The protected barrier (M5.66) and the nine tests of your notices (M5.72) are on hold in the backlog of the [roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md); nothing is planned for them.
+
+### 2. The action, and how your words are read
+
+All three parts run on the action you accepted for the crossing on 2026-11-30, with the time part of M5.47:
+
+```math
+U = h^{3} \sum_{n} \Big[ L_{1} \sum_{i} \lvert \partial_{i} M \rvert^{2} + \kappa \sum_{i \lt j} \lvert [\partial_{i} M, \partial_{j} M] \rvert^{2} + v \sum_{k=1}^{3} \big( \mathrm{tr}\, M^{k} - c_{k} \big)^{2} \Big]
+```
+
+with the lengths 1, δ, 0 in the vacuum and κ = v = 1. So M5 on OpenWave has three terms: the curvature term, a potential of the lengths, and a quadratic gradient term with the coefficient $`L_{1}`$.
+
+"The charge axis" is read as the long axis. A half-turn line about it turns the pair of lengths δ and 0, which is what a weight in δ² asks for; your 1.9 to 5.3 for the two other lines at δ = 0.4 is close to 5.4 times the squares of their gaps, 0.36 and 1. A closed half-turn line of the charge axis is then a line around which the long axis comes back reversed. At δ = 0.4 that is the line about the short axis, since the line about the middle axis fell apart into the two others in the one converged tilted row of M5.63 at that δ, as page 204 of version 5.0 reports for your lines. Question 3 asks whether this reading is yours.
+
+### 3. What the record of OpenWave already holds
+
+| Run | On Record Before This Plan |
+| --- | --- |
+| T | at δ = 0.4, on half-width 12: 0.0551 per length for the line about the long axis, core radius 1.02; 0.197 and 0.49 for the line about the short axis (M5.63) |
+| Q, with the quadratic term | the unit charge relaxed at rest with the faces held is one closed loop on which the long axis makes its half turn, with the hedgehog outside it. At δ = 0.3 its radius grew with the box at $`L_{1}`$ = 0.3 and 0.1, the growth slowing (M5.44). At δ = 0.05 and $`L_{1}`$ = 0.03 it reads 3.29 on half-boxes 8 and 10 alike (the base states of M5.46; your number was 3.13) |
+| Q, without it | at δ = 0.3 a loop that reads 3.15, 3.29, 3.38 on half-boxes 6, 9, 12, but moves with the spacing, with one state of the six converged: no word was given (M5.44). At δ = 0.05 a core of one to two spacings that the grid does not resolve, depending on its start (M5.45) |
+| N | M5.20 and M5.20.1 followed a closed vortex loop in time on the action of that series: every run unwound, in M5.20.1 nine at the lengths 1, δ, 0 and one at δ = 0, with the energy conserved in the closed boxes. No closed line without a whole turn was followed on the action above |
+
+So with the faces held and the quadratic term the record holds a loop at every coefficient that was run and one pair of boxes, a quarter apart in size, on which it did not move; without that term, reads that carried no word. No ladder goes beyond that one pair. That is part Q.
+
+### 4. Part T: the tension
+
+Away from its core an upright straight line about the long axis is a rigid half turn of the two short axes. The curvature term and the potential vanish there, and the quadratic term gives
+
+```math
+\frac{U_{2}}{\text{length}} = \pi L_{1} \delta^{2} \ln \frac{R}{a}
+```
+
+between the radii a and R. So on OpenWave's action the weight of that line grows with the logarithm of the distance to the wall, and a weight of 5.4 δ² names a box, or an action in which the logarithm is cut off. Question 1 asks which.
+
+| Rows | What They Give |
+| --- | --- |
+| δ = 0.4 on half-widths 9, 12, 18; δ = 0.2, 0.1 with the box and the spacing scaled by 0.4/δ, and in the box of δ = 0.4; all with the quadratic term | numbers without a word: the three terms per length, the core radius, the exponent in δ in both families of boxes. The logarithm is known before the run and is run as a check of the instrument |
+| δ = 0.4 on half-width 12 from a leaning start, with the quadratic term | UPRIGHT IS LOWEST when the leaning start comes back to the upright line; LEANS when it ends lower by more than one part in ten thousand with the long axis off the line |
+| δ = 0.4 on half-widths 12 and 18 without the quadratic term, from an upright start and two leaning ones, at two spacings; δ = 0.2 and 0.1 as prints | HOLDS UPRIGHT when every start ends converged on the upright line's energy; LEAVES BY A BREAK OF THE GRID when the upright start falls more than 5 percent under its plateau with a jump of δ/2 or more between neighboring nodes; LEAVES BY LEANING when a leaning start falls as far, at both spacings, with the long axis off the line and no such jump |
+
+The leaning starts are there because of your page 207: an upright start keeps the long axis along the line at every node, so it cannot find a line that loses its tension by leaning. The exponent in δ carries no word: on this action the potential has a part in the third power of M that does not scale with the rest, so the energy per length over δ² is not a constant.
+
+The words without the quadratic term were rewritten after a probe at plan time ([script](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_65_probe_z_row.py), [output](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_65_plan_probes.txt)). One row, δ = 0.4 on half-width 12 from the upright start, ran for 1500 iterations.
+
+| Iterations | Energy Per Length | Largest Change Between Neighboring Nodes |
+| --- | --- | --- |
+| 100 to 400 | 0.01676, a plateau; the gradient never came near the plan's gate | 0.082, the seed's own |
+| 500 | 0.01662 | 0.30 |
+| 1500, the cap | 0.01505, still falling | 0.40, the whole of δ in one spacing |
+
+So on this grid the upright line without the quadratic term does not hold: it leaves its plateau by a break, a jump of the field across a sheet, which the curvature term does not see because M changes along one direction only there. That is a statement about the lattice, and nothing is said by it about the continuum. An upright start cannot lean, so the probe says nothing on whether a leaning line would do better; the leaning starts of the run are for that. Words which need a converged end could not fire, and no weight per length will be stated for a row that has no end.
+
+### 5. Part N: the closed line without charge
+
+The seed is a closed line about the short axis of radius $`R_{0}`$, with the long axis turning in one fixed plane by a quarter of the solid angle of the ring's disc, so that the field is uniform outside and the line carries no whole turn. Its core has the radius of the relaxed straight line.
+
+| Rows | Start | Words |
+| --- | --- | --- |
+| $`R_{0}`$ = 3 and 4.5 | at rest | GONE when no line is left from a time of at most 3 $`R_{0}`$ on both; GONE LATE when both are gone by the last read but at least one later than that; STAYS when a line of at least half the radius is left on either. The time over $`R_{0}`$ is printed beside your 2 (page 207) and your "about" 1 (page 208) |
+| $`R_{0}`$ = 4.5, three strengths | a default start of OpenWave's own: the frame set turning about the ring's axis on one half of the ring | SPLITS INTO THREE WITH WHOLE TURNS 1, 0, 1 when three closed lines are read, with the long axis of degree 1, 0 and 1 on closed surfaces around each, and 0 around the two that read 1; NO SPLIT when no read shows more than one line; any other count is reported as found |
+| as you give it | your start | by an amendment to the plan |
+
+The row at rest at $`R_{0}`$ = 3 is repeated at half the time step, in a larger box, at a finer spacing and from a start off the seed's plane; the row at 4.5 stands on those repeats. Of the driven rows the middle strength is repeated at half the time step, in a larger box and at a finer spacing, and the two other strengths stand on those. The contracted core over the spacing, the quantity of your gate of 2026-12-02, is printed at every read and gates no word: a line that closes at a speed near 1 falls under it before it goes.
+
+Your sentence cites the run from section 11.9 of the paper on beta decays. The version deposited on Zenodo, 8.0, has no such section, so your start was not available. The default start can wind the line up, with the energy put in by hand; a null on it says nothing about yours. Question 2 asks for your start.
+
+### 6. Part Q: does the loop of a charge at rest have a radius of its own
+
+The unit charge is relaxed at rest, with the faces held, in boxes of growing size, and the radius of its loop is read with the rule of M5.44 between the two largest boxes: SATURATES when it changes by less than 5 percent, SCALES WITH THE BOX when its share of the half-box does, NEITHER otherwise.
+
+| Ladder | δ | $`L_{1}`$ | Half-Boxes |
+| --- | --- | --- | --- |
+| QA | 0.05 | 0.03 | 8, 10 (stored), 15, 22.5 |
+| QB | 0.3 | 0.03 | 6, 9, 12, 18 |
+| QC | 0.3 | 0.01 | 6, 9, 12, 18 |
+| QD, QE | 0.3 | 0.1, 0.3 | 6 to 18 (stored), 27 |
+| QZ | 0.3 | 0 | 6 (stored), 9, 12, 18, each from two starts, with two rows at a finer spacing |
+
+Part Q answers one thing: whether the loop has a radius that does not follow the box, with the quadratic term and without it. The three terms of each state are printed beside every radius; no word says which single term holds the loop. QZ reads your sentence directly: SATURATES there would say that on OpenWave's action the curvature term and the potential alone give the loop a radius of its own, and a ladder without a word leaves the sentence open on OpenWave. Every ladder but the two at the larger coefficients has a pair of rows at a finer spacing, and a ladder whose pair differs by more than 3 percent gives prints and no word. For QZ the stored pair on half-box 6 already differs by 19 percent, and five of its six stored states were not converged: QZ is run for its prints, among them the largest change between neighboring nodes, after the break that the probe of section 4 found on a line; a word on QZ would be news. We write that down before the run. With the quadratic term our expectation, not scored, is that the ladders at small $`L_{1}`$ read SATURATES.
+
+The term $`g^{2} V \lvert \partial M \rvert^{2}`$ and a connection of the tensor's own are not in OpenWave's action and are not run.
+
+### 7. Three questions
+
+| # | Question | The Default The Run Takes |
+| --- | --- | --- |
+| 1 | On which action and in which box does the line about the charge axis weigh 5.4 δ²? | the numbers of section 4 are printed in OpenWave's units; no number is set against 5.4 |
+| 2 | The start of your run in which a closed line without charge splits, as a formula or a file: the field and its time derivative at t = 0, the action with its couplings, the box | the default start of section 5, named as OpenWave's own |
+| 3 | Is the charge axis the long axis, so that the line of part T is the one about the long axis, the closed line of part N a closed half-turn line of the long axis, and the charge of part Q the closed loop of the relaxed unit of M5.42? | yes |
+
+### 8. What this plan is not, and how it was made
+
+No row is on your chain action, and none of your code or files was run; two papers were downloaded, version 5.0 and version 8.0 of the paper on beta decays. The three parts are sized to one go on one workstation, and no continuum limit is claimed. No cell of the scorecard moves from this go: a line that splits is not a beta decay, and that row is not read.
+
+The plan was drafted, probed and checked by separate agents of AI-assisted work under OpenWave's [`AI_HYGIENE.md`](https://github.com/openwave-labs/openwave/blob/main/AI_HYGIENE.md): one tried to refute it, and its findings changed the plan (the leaning starts, the repeats of part N, the ladder without the quadratic term, the withdrawal of a scaling that the draft had taken as exact, and the probe of section 4, among them); one checked its numbers and quotations against the record and against version 5.0. The text of this post was drafted with the same assistance; a statement in it is a draft until a stored script or you confirm it.
+
+Nothing runs before your answer.
