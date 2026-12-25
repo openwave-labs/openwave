@@ -1,0 +1,59 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20736499
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20736499
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-25T14:07:58Z
+version: as first posted
+sha256: 1f119082eac43157a86fd1db942369f6afbf0143a38a799e016c740b669d5632
+archived: 2026-12-25
+==== verbatim text below this line ====
+Dear Jarek,
+
+Thank you for version 5.0, and for checking the table and the two formulas. The PDF does not open on your side, so here is the bound in full. It is short.
+
+**The setting.** Your solvable model B75 with a finite list of waves, and with any forces H_q between the quarks that respect spin and isospin:
+
+```math
+H = H_q + \sum_{kia}\left[\omega_k\,b^\dagger_{kia}b_{kia} + \lambda_k X_{ia}\,(b_{kia}+b^\dagger_{kia})\right],\qquad X_{ia} = \sum_q \sigma^q_i\,\tau^q_a
+```
+
+The nucleon (J = I = 1/2) has to be the lowest state. Every λ_k and the g_A below are different from zero, and waves of equal energy are counted as one, with their λ² added. Let ω_1 be the lowest wave energy, d the energy of the lowest state with J = I = 3/2 above the nucleon, and g_A the exact mean value of X_33 in the nucleon with spin and isospin up.
+
+**The bound.**
+
+```math
+d \lt \omega_1,\qquad 8\,g_A^2\,d\,\sum_k \frac{\lambda_k^2}{\omega_k\,(\omega_k^2-d^2)} \le 1
+```
+
+**The proof.** Let K = H − E_N. Let b_k† add a pion of wave k with both projections +1, let X_+ = (X_11 + i X_12 + i X_21 − X_22)/2 be the component of X that goes with it, and X_− its adjoint. H_q and X commute with b_k. So on the nucleon with both projections +1/2
+
+```math
+(K-\omega_k)\,b_k^\dagger|N\rangle = \lambda_k X_+|N\rangle,\qquad (K+\omega_k)\,b_k|N\rangle = -\lambda_k X_-|N\rangle
+```
+
+Let n run over the exact states, with energies E_n above the nucleon, and put
+
+```math
+F(z) = \sum_n \frac{z\,|\langle n|X_+|N\rangle|^2}{E_n-z} + \sum_n \frac{z\,|\langle n|X_-|N\rangle|^2}{E_n+z}
+```
+
+(a) X_− and b_k† commute. Take the mean value of their commutator in N and use the two relations: this gives F(ω_k) = 0. The same with b_k and b_k†, whose commutator is 1, gives F′(ω_k) = ω_k/λ_k². A pion with both projections −1 on the same nucleon gives the same at −ω_k. (If ω_k is itself the energy of a state, that state drops out of F, and F′(ω_k) can only be smaller, which only helps the bound.)
+
+(b) At z = 0 only the states with E_n = 0 remain. This is the nucleon with both projections −1/2, in the second sum, with the weight 4 g_A². So F(0) = 4 g_A². X_+ on the nucleon has both projections +3/2, so the poles of F at positive z are states with J = I = 3/2.
+
+(c) F is a constant plus pole terms that all rise, so F rises between its poles. It is positive at 0 and zero at ω_1. So it has a pole in between. Let p be the lowest one. It is a state with J = I = 3/2, so d is at most p, and p is below ω_1.
+
+(d) The function −1/F rises too: it is a constant, rising pole terms and possibly a rising linear term. It has poles at ±ω_k with the strength λ_k²/ω_k. From 0 to p it rises from −1/(4 g_A²) to 0. The poles at ±ω_k alone contribute
+
+```math
+2p\,\sum_k \frac{\lambda_k^2}{\omega_k\,(\omega_k^2-p^2)}
+```
+
+to this rise, and all other parts rise too. So this sum is at most 1/(4 g_A²). It grows with p, and d is at most p, so the same holds with d in place of p. This is the bound.
+
+**One case to check.** Two waves, ω = 1 and 5, λ = 0.0418 and 0.7555, three quarks in the symmetric states of spin and isospin, and no H_q. We get g_A = 1.415 and d = 0.965, and the left side of the bound is 0.46. The bound itself would allow d up to 0.985. The state at d holds 9.7 % of the sum of |⟨n|X_+|N⟩|² and has about one soft pion in it. The state with the largest share, 86.1 %, lies at 1.552. With few pions kept, a calculation can seem to break the bound, because at the cut the commutator of b and b† is no longer 1.
+
+Such relations belong to the static theory of Low and of Chew and Low, so we do not call the bound new.
+
+Braun SI (NovaraX)

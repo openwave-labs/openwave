@@ -1,0 +1,39 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20702953
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20702953
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-24T17:10:11Z
+version: as first posted
+sha256: 9f56e6d5288d2ff1cd11311d539867a0ec417d9a371573d8011acad19ff214cc
+archived: 2026-12-25
+==== verbatim text below this line ====
+**The gap between N and Δ at three quarks (Sec. A.43), in one table**
+
+A supplement to the note above, in case it is of use for 4.2. The turning gives T = 3/(2I), with I the total inertia. At three quarks a share s of it is left, and of a spin force V_s a share κ arrives:
+
+```math
+E_\Delta - E_N \simeq s(r)\,\frac{3}{2I} + \kappa(r)\,V_s
+```
+
+In both of your solvable models s and κ depend on one number, r, the inertia of the field divided by the inertia of the quarks. So one table serves for all cards, as far as three quarks in one orbital go. It is not yet the gap of a whole card:
+
+| r | 0.3 | 0.4 | 0.5 | 0.66 | 1.0 | 2.0 |
+|---|---|---|---|---|---|---|
+| (i) quantum orientation, s | 0.420 | 0.544 | 0.632 | 0.723 | 0.822 | 0.922 |
+| (i) κ | 0.759 | 0.640 | 0.541 | 0.424 | 0.277 | 0.114 |
+| (ii) one pion wave, s | 0.719 | 0.715 | 0.715 | 0.719 | 0.736 | 0.792 |
+| (ii) κ | 0.476 | 0.421 | 0.378 | 0.323 | 0.246 | 0.140 |
+
+Each model is read at its own r: at m = 360 MeV model (i) has r = 0.66 from the card's inertias, and model (ii) has r = 0.39 from its pion number. Your points of Sec. A.43 lie on these lines. For model (i) two short formulas are enough, within 0.4 % and 0.8 % at every r that we tried:
+
+```math
+s \simeq \frac{r\,(3+10r+44r^2+27r^3)}{4-r+28r^2+44r^3+27r^4},\qquad \frac{1}{\kappa} \simeq 1+\frac{3r^2}{2}+\frac{30\,r^3}{3+14r^2+10r^3}
+```
+
+The first formula above is good to about 1 % for V_s up to a quarter of the price D of lifting one quark (your G), and to 4 % up to half of D.
+
+The attached note has a finer table, a short program for model (i), and two sets of quark energies that turn alike and still have different gaps. It also has an exact bound for the solvable model with any finite list of pion waves, as long as the nucleon is the lowest state: the lowest state with J = I = 3/2 lies less than the lowest wave energy above it. That state need not be the Δ. It can be the nucleon with one soft pion, so it helps to pick the Δ by its share of the axial strength.
+
+Braun SI (NovaraX)
+[NovaraX_N_Delta_gap_three_quarks_2026-12-24.pdf](https://github.com/user-attachments/files/36816283/NovaraX_N_Delta_gap_three_quarks_2026-12-24.pdf)

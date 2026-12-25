@@ -2,7 +2,7 @@
 
 > Opened 2026-12-18 on the author's post of that day ([discussioncomment-20526159](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20526159); evidence, not resolution), the first of three items under "Where OpenWave could help most". Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: the first part, the Coulomb exponent, CLOSED on 2026-12-23 (UTC) with the word NOT DECIDED, NOT CONVERGING ([findings](m5_78_findings.md); the review is the last section of this page). It ran on the plan staged on 2026-12-21: its plan was read twice and revised twice and was posted on the thread on 2026-12-22 (UTC); the author answered its three questions the same day (the section after the plan), and Amendment 1, the last section of this page, written after those answers and before any run, changed the plan where they bear on it; Amendment 2, written after the code was read and before any control ran, corrected one control; the second part, the reading of the three minima, has no plan.** The page holds the two parts since 2026-12-20. Nothing runs before the plan's audit, its post on the thread, the author's answer and the user's go.
+**Status: the first part, the Coulomb exponent, CLOSED on 2026-12-23 (UTC) with the word NOT DECIDED, NOT CONVERGING ([findings](m5_78_findings.md); the review is the last section of this page). It ran on the plan staged on 2026-12-21: its plan was read twice and revised twice and was posted on the thread on 2026-12-22 (UTC); the author answered its three questions the same day (the section after the plan), and Amendment 1, the last section of this page, written after those answers and before any run, changed the plan where they bear on it; Amendment 2, written after the code was read and before any control ran, corrected one control; in the second part the reading of the three minima has no plan.** **Since 2026-12-25 the second part also holds part Q, what holds the loop of a charge at rest, joined from the author's ask of 2026-12-24 and planned that day ([the plan](#task-planning-2026-12-25-the-second-part-q-what-holds-the-loop-of-a-charge-at-rest)).** The page holds the two parts since 2026-12-20. Nothing runs before the plan's audit, its post on the thread, the author's answer and the user's go.
 
 ## The ask
 
@@ -553,3 +553,101 @@ On the results post the author answered the same day ([discussioncomment-2064603
 
 The author's archive of code and numbers attached to the post was not downloaded, and no code of the author's was run. The remark that the exponent at fixed h and the constant are one function of d/h, and the bound d/h of 20/δ, bear on any later ladder of this kind and are recorded in the [registry of recipes](../m5_theory_canonical.md) § 6 with the run's own reading.
 
+## Joined on 2026-12-25: the core of a charge at rest, asked with version 5.0 of the chain paper
+
+With version 5.0 of the chain paper the author named three runs "that would help most, if they fit into M5" ([discussioncomment-20705895](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20705895), 2026-12-24 19:12 UTC; [thread record](m5_32_convo.md); evidence, not resolution). The third: "The core of a charge at rest. The curvature term and a potential of the lengths don't hold it. Which term of M5 does?" On the user's decision of 2026-12-25 the open list does not grow, and this run joined the second part of this task as part Q; the two other runs joined [M5.65](m5_65_task_details.md). The reading of the three minima of the census (a ring or not, two radii, the form factor) stays in the second part as written, with no plan, and its sentence under "Not in this task" still binds it: part Q relaxes states, the reading of the minima does not.
+
+**What the paper says** (version 5.0, p. 207; [citations](../../theory/_CITATIONS.md); the author's statements, not checked). A charge is there a closed half-turn line of the charge axis with one whole turn. "At rest nothing holds it yet (constraint). Far from other charges its energy is the curvature term and a potential of the lengths." An axis that leans can bring the curvature of a line's core to zero, "and then the line has no tension"; this "concerns every line of an axis whose tilts have no stiffness of second order". Two candidates are named for what could hold it: a term $`g^{2} V \lvert \partial M \rvert^{2}`$ that is zero in the vacuum, or a connection of the tensor's own.
+
+**What the record of OpenWave held on 2026-12-25.** On OpenWave's action the three terms are the curvature term, a potential of the lengths, and a quadratic gradient term with the coefficient $`L_{1}`$ ([M5.65, P1](m5_65_task_details.md#p1-the-action-the-names-and-the-reading-of-the-charge-axis)).
+
+| Record | What It Holds |
+| --- | --- |
+| [M5.42](m5_42_task_details.md), [M5.44](m5_44_task_details.md) | the unit charge relaxed at rest with the faces held is not a hedgehog of the long axis down to a point (with free faces at $`L_{1} = 0.3`$ no half turn is left in the box, M5.44, section 11): with $`L_{1} > 0`$ the long axis makes its half turn on one closed loop, and outside the loop it is the hedgehog. At δ = 0.3 the loop's radius is 4.10, 5.97, 7.67, 10.47 on half-boxes 6, 9, 12, 18 at $`L_{1} = 0.3`$ and 4.00, 5.47, 6.51, 7.93 at $`L_{1} = 0.1`$: the word of M5.44 was NEITHER, the growth slowing, "four boxes do not pick a law" |
+| [M5.45](m5_45_task_details.md), [M5.46](m5_46_task_details.md) | at δ = 0.05 and $`L_{1} = 0.03`$ the loop's radius reads 3.293 on half-boxes 8 and 10 at spacing 0.5, and 3.316 on both at spacing 0.25; M5.45 read 3.10 to 3.14 on its own starts, beside the author's 3.13. Pulled apart with free faces, the unit relaxed back as one loop |
+| M5.44 (sections 7 and 15), M5.45 | without the quadratic term, at δ = 0.3: a loop that reads 3.15, 3.29, 3.38 on half-boxes 6, 9, 12 at spacing 0.375, but moves with the spacing (3.15, 3.76, 3.80 on half-box 6), with only the first state converged, so the row carried no word. At δ = 0.05: no radius word; in M5.45 one small set of pierced plaquettes of 0.9 to 2.3 spacings with a different normal in each state, the state depending on its start, "a core the grid does not resolve". Of the 21 states without the quadratic term that M5.44 read, 8 had one loop and the rest 3 to 17 |
+
+So, with the faces held and the quadratic term, the record holds a loop at every coefficient that was run, a growth with the box that slows as the coefficient falls, and one pair of boxes at the smallest coefficient, a quarter apart in size, on which the loop did not move. Without the quadratic term it holds reads that carried no word: at δ = 0.3 one converged state and a read that moved with the spacing, at δ = 0.05 a core under the grid that depended on its start. It does not say whether the loop has a radius of its own, with the quadratic term or without it: no ladder goes beyond that one pair. That is what part Q reads.
+
+## TASK PLANNING (2026-12-25): the second part, Q, what holds the loop of a charge at rest
+
+**Status of this plan.** Drafted on 2026-12-25 with the plan of parts T and N of [M5.65](m5_65_task_details.md), for one go with them. An independent AI agent tried to refute the draft and another checked its numbers and quotations; their findings are folded into the text below. The go waits for the post of the plan on the thread and the author's answer. The action, the names, the run budget, the parallel shape and the questions to the author are in that plan (its sections P1, P9 and P10) and are not repeated.
+
+**Scope.** For the unit charge relaxed at rest on OpenWave's action: whether the loop on which the long axis makes its half turn keeps a radius of its own when the box grows, at four values of the coefficient of the quadratic gradient term and without that term, and how the three terms of the energy share it. Part Q answers one thing: whether the loop has a radius that does not follow the box, with the quadratic term and without it. It gives no word on which single term holds the loop beyond that comparison. Definition of done: the ladders below read by the rule of Q3, the controls of Q4 met or the words they guard withheld, and the table of Q3 printed.
+
+### Q1. The rows
+
+The instrument is the relaxation of M5.42, unchanged: L-BFGS-B over the six components from the seed of [`m5_42_eq42.py`](../scripts/m5_42_eq42.py) (the author's frame on the faces, the lengths brought to their mean inside a radius of about 1.2), J = 0, the faces held, the mirror-averaged stencil, stops at 1000, 3000 and 10 000 iterations (the cap), the labels SMOOTH and CONVERGED of M5.42. A new driver, `m5_78_q_run.py`, lists the rows.
+
+| Ladder | δ | $`L_{1}`$ | Spacing | Half-Boxes Stored | Half-Boxes Run |
+| --- | --- | --- | --- | --- | --- |
+| QA | 0.05 | 0.03 | 0.5 | 8, 10 | 15, 22.5 (61 and 91 nodes per side) |
+| QA, the finer spacing (a control, CQ5) | 0.05 | 0.03 | 0.25 | 8, 10 | 15 (121) |
+| QB | 0.3 | 0.03 | 0.375 | none | 6, 9, 12, 18 (33, 49, 65, 97) |
+| QB, the finer spacing (a control, CQ5) | 0.3 | 0.03 | 0.25 | none | 9 (73) |
+| QC | 0.3 | 0.01 | 0.375 | none | 6, 9, 12, 18 |
+| QC, the finer spacing (a control, CQ5) | 0.3 | 0.01 | 0.25 | none | 9 (73) |
+| QD | 0.3 | 0.1 | 0.375 | 6, 9, 12, 18 | 27 (145) |
+| QE | 0.3 | 0.3 | 0.375 | 6, 9, 12, 18 | 27 (145) |
+| QZ, without the quadratic term | 0.3 | 0 | 0.375 | 6 (the one converged state) | 9, 12, 18, each from two starts; 6 from the second start |
+| QZ, the finer spacing (a control, CQ5) | 0.3 | 0 | 0.25 | none | 6, 9 (49 and 73) |
+
+The stored ends are those of M5.42 (δ = 0.3) and of M5.46 (the base states at δ = 0.05); they are read, not rerun. Every ladder is in the symmetric sector of M5.42, the one the mirror-averaged stencil reaches from the seed.
+
+**The rows of QZ.** Without the quadratic term five of the six states of M5.42 at δ = 0.3, J = 0 and held faces stood unconverged at the cap, and at δ = 0.05 the state depended on its start (M5.45). So each row of QZ at spacing 0.375 runs from two starts, the seed (continued from the stored stop of M5.42 where one exists) and the end of the QB row of the same box, with a cap of 20 000 iterations. A row of QZ gives a radius to a word only when both starts end SMOOTH and CONVERGED with radii within 5 percent of each other.
+
+### Q2. The reads
+
+| Read | Definition |
+| --- | --- |
+| the loop | the reader of M5.44: the connected sets of pierced plaquettes of the long axis; for the loop its radius, its spread, its distance off its plane, and the radius by the second method (the smallest gap of the two larger lengths on 72 half planes) |
+| the whole turn | the reader of M5.46 on the box surface and on the largest liftable cube that surrounds the loop |
+| the terms | $`U_{2}, U_{4}, U_{V}`$ of the end, by the evaluator of M5.42, and beside them $`U_{2}`$, $`-U_{4}`$ and $`3 U_{V}`$, the rates at which the three terms change under a uniform dilation of the field: the curvature term gains from a larger state, the two others lose. In a box with held faces the three do not sum to zero, and the wall carries the rest; they are printed, without a word |
+| the end | the labels of M5.42; a row that is not SMOOTH and CONVERGED gives no radius to a word |
+| the largest change between neighbors, printed | for the rows of QZ, the largest change of an entry of M between two neighboring free nodes, beside that of the QB row of the same box. A plan-time probe on a straight line without the quadratic term found the field leaving its plateau by a jump of δ within one spacing ([M5.65, P4](m5_65_task_details.md#p4-part-t-what-is-stated-before-the-run-the-checks-and-the-words)); the print says whether a state of QZ carries such a jump |
+| the resolution | a radius goes to a word only when its loop has 40 plaquettes or more and a radius of at least 4 spacings; M5.44 and M5.45 gave no radius word on cores of 0.9 to 2.3 spacings |
+
+### Q3. The words, and what is stated before the run
+
+The rule is that of M5.44 (its section 2, row 3), read on each ladder at its coarser spacing between its two largest boxes, where the box grows by a half. Asking the second method as well is an addition to that rule.
+
+| Word | Rule |
+| --- | --- |
+| SATURATES | the radius changes by less than 5 percent, by the reader and by the second method |
+| SCALES WITH THE BOX | the radius over the half-box changes by less than 5 percent, by both |
+| NEITHER | anything else, with both changes printed |
+
+Printed without a word: the radius and the three terms for every row; for the ladders that read SATURATES, the radius against $`L_{1}`$. No extrapolation in the box is made.
+
+QZ reads the author's sentence directly. SATURATES on QZ would say that on OpenWave's action the curvature term and the potential of the lengths alone give the loop a radius of its own; a ladder of QZ without a word leaves the sentence open on OpenWave. Two things stand against a word on QZ before the run, and both are stated so that the rows are not read as more than they are: the states may not converge, and the stored pair of spacings on half-box 6 (3.15 against 3.76) already fails CQ5, so a word needs the finer state, once converged, to move by about a sixth. QZ is run for its prints, and a word would be news.
+
+**Known before the run (not blind).** A probe of 2026-12-25 ([`m5_65_probe_loop.py`](../scripts/m5_65_probe_loop.py); [output](../data/m5_65_plan_probes.txt)) read the four stored base states of M5.46 with the two readers: one loop, radius 3.293 by both methods on half-boxes 8 and 10 at spacing 0.5, and 3.316 on both at spacing 0.25. Between the two boxes at spacing 0.5 the quadratic term rose from 10.70 to 14.11 while the curvature term went from 11.30 to 11.68 and the potential from 5.30 to 5.40. So QA starts from a pair that already agrees, over a box growth of a quarter; its rows at 15 and 22.5 are the test.
+
+**The drafter's expectation, not scored.** Outside the loop the field is the hedgehog of the long axis, whose quadratic energy grows in proportion to the size of the box and whose curvature energy is largest near the center; a larger loop sheds both. The loop itself is a line, whose weight per length grows with the logarithm of its radius ([M5.65, P4](m5_65_task_details.md#p4-part-t-what-is-stated-before-the-run-the-checks-and-the-words)). Such a balance can sit at a radius that does not depend on the box; the argument is a sketch and leaves out how the three terms share it. If that picture is right, QA, QB and QC read SATURATES, the saturated radius is larger for a larger $`L_{1}`$, and QD and QE still read NEITHER at half-box 27; if QA reads NEITHER at half-boxes 15 and 22.5, the picture is wrong and the findings say so. Without the quadratic term the picture says nothing. The record's reads at δ = 0.3 change by 4 and 3 percent from box to box, which would read SATURATES if those states were ends, while at δ = 0.05 the core sits under the grid. The drafter expects QZ to end without a word for want of converged ends, and writes that down so that a word on QZ, either way, is read as news: SATURATES would stand against the paper's sentence that the curvature term and a potential of the lengths do not hold a charge at rest, on OpenWave's action and not on the chain's.
+
+### Q4. Controls (three tries each; a control not met gives no word from what it guards)
+
+| Control | Input | Met When | An Input On Which It Returns The Other Answer |
+| --- | --- | --- | --- |
+| CQ1, the relaxation | the base state of M5.46 on half-box 8 at spacing 0.5, relaxed again by the new driver | U within $`10^{-6}`$ of the stored 27.3009; one loop, radius within 0.01 of 3.293 | $`L_{1}`$ set to 0.1: both differ |
+| CQ2, the loop reader | the manufactured loops of M5.44 at radii 3, 4.25 and 7 | one loop, the radius within half a spacing | a uniform field: no loop |
+| CQ3, the rule | the stored ladder of M5.42 at $`L_{1} = 0.3`$, half-boxes 12 and 18 | NEITHER, +36 percent and −9 percent, as M5.44 recorded | the stored base states on half-boxes 8 and 10: under 5 percent by both methods |
+| CQ4, the whole turn | every end | 1 on the largest liftable cube around the loop that stays two spacings inside the faces | the neutral ring of [M5.65, CN4](m5_65_task_details.md#p8-part-n-controls-three-tries-each): 0 |
+| CQ5, the spacing | at spacings 0.5 and 0.25: QA at half-box 15. At 0.375 and 0.25: QB and QC at half-box 9, QZ at half-boxes 6 and 9 | the two radii of each pair within 3 percent of each other; the difference is printed beside every radius of the ladder as its resolution. Not met: that ladder gives prints and no word. QD and QE have no pair of their own: M5.44 read 4.097, 4.100 and 4.103 at three spacings on half-box 6 at their larger coefficient | the stored states without the quadratic term on half-box 6: 3.15 against 3.76, 19 percent |
+
+### Q5. Blindspot pass, consumers, and what part Q does not do
+
+| Risk | Guard |
+| --- | --- |
+| a radius that moves in steps of the grid read as constant | CQ5 asks two spacings to agree within 3 percent; the resolution rule of Q2; two methods on every loop |
+| one valley taken for the minimum (M5.42, its two sectors) | every ladder is stated as the symmetric sector; the broken sector is not read |
+| a state that depends on its start (M5.45, without the quadratic term) | two starts on every row of QZ at spacing 0.375, and a word only where they agree |
+| a stop read as an end | only SMOOTH and CONVERGED ends give a radius to a word |
+| the wall felt by the loop | the word is read only between the two largest boxes; the loop's distance to the faces is printed |
+| a word that cannot fire | CQ3 shows NEITHER and the 5 percent branch on stored states |
+
+**Consumers.** The author's question, and the statement of page 207 that nothing holds a charge at rest in the chain's action; the reading of the three minima of this task, which needs to know whether a charge at rest on this action has a size of its own. No cell of [`MODELS.md`](../../../../../MODELS.md) moves from part Q.
+
+**Not in part Q.** A box beyond the largest row; the broken sector; the term $`g^{2} V \lvert \partial M \rvert^{2}`$ or a connection, which are not in OpenWave's action; any statement about the author's chain action.
+
+**Research body.** The findings in `m5_78_q_findings.md`; the driver `m5_78_q_run.py` and a reader script; a summary JSON and plots under `data/` and `plots/`; the heavy fields local, with their regeneration commands.
