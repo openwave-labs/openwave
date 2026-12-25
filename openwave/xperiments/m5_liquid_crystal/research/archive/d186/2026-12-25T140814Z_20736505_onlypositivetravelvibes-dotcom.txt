@@ -1,0 +1,63 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20736505
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20736505
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-25T14:08:14Z
+version: as first posted
+sha256: 04f3c3638c35fc6b610faa32f74834e370e0f550a57db95a47b8b0f46c5a2f3f
+archived: 2026-12-25
+==== verbatim text below this line ====
+**One pion wave at three quarks: two short formulas and one exact relation**
+
+A small addition to the table of N and Δ above. There, model (i) has short formulas, and model (ii), with one pion wave, has only numbers. Here is the other half. For one wave of energy ω the Hamiltonian is
+
+```math
+H = \omega\sum_{ia} b^\dagger_{ia}b_{ia}+\lambda\,X\cdot(b+b^\dagger),\qquad X\cdot b = \sum_{ia} X_{ia}\,b_{ia},\qquad X_{ia} = \sum_q \sigma^q_i\,\tau^q_a
+```
+
+with q running over the three quarks. As in the table, r is the inertia of the field divided by the inertia of the quarks, and s and κ are the shares of the turning and of a spin force that are left in the gap:
+
+```math
+E_\Delta-E_N \simeq s\,\frac{D}{1+r}+\kappa\,V_s,\qquad D = \frac{24\,\lambda^2}{\omega},\qquad z = \sqrt{r} = \frac{D}{\omega}
+```
+
+D is the price of lifting one quark (your G), D/(1+r) is the 3/(2I) of the table, and V_s, taken to first order, is added to every state with quark spin 3/2. With all quark states at the same energy this is the model of Fiolhais and Rosina, Portugaliae Physica 17, 49 (1986), their Eq. (2.4). Their coupling, also called G, is 5λ/(3ω).
+
+**1. Two short formulas**
+
+```math
+s \simeq 1-\frac{z\,(17-6z)}{12+26z+3z^3},\qquad \kappa \simeq \frac{2\,(4+3z)}{8+20z+29z^3}
+```
+
+The first is within 1 % at every r that we tried, from 0.001 to 1200. The second is within 0.9 % for r up to 5, and should not be used above that.
+
+**2. An exact relation**
+
+Take the three quarks in the symmetric states of spin and isospin, all at the same energy before the pions act, and one wave. Let P be the probability that the quarks have spin 3/2, S_q their spin, and J the whole spin. Then for every exact state with J = I, at fixed ω,
+
+```math
+\frac{\partial E}{\partial D} = 2P-\frac{\langle S_q\cdot J\rangle}{3}-\frac{17}{8}
+```
+
+For the gap this gives
+
+```math
+\frac{\partial\,(E_\Delta-E_N)}{\partial D} = 2\kappa-\frac{5\,\Sigma_\Delta-\Sigma_N}{4},\qquad \kappa = P_\Delta-P_N,\qquad \Sigma = \frac{\langle S_q\cdot J\rangle}{J(J+1)}
+```
+
+Σ_N and Σ_Δ are the parts of the spin of N and Δ that the quarks carry. So the way the gap answers to the coupling is fixed by κ and by how much of the spin is still in the quarks.
+
+The reason is short. The mean value of the commutator of H with X·(b† − b) is zero in every exact state, and
+
+```math
+\left[\,X\cdot(b+b^\dagger),\;X\cdot(b^\dagger-b)\,\right] = 2X^2+8\,\left(S_q\cdot L_\pi+T_q\cdot T_\pi\right),\qquad X^2 = 57-24\,\hat P
+```
+
+Here L_π and T_π are the spin and isospin carried by the pions, T_q is the isospin of the quarks, and P̂ is the projector on quark spin 3/2, with the mean value P. Together with the derivative of E in λ this gives the relation. With waves of different energies, or with a spin force, it does not close in this way.
+
+**One case to check.** z = 1, that is r = 1: s = 0.7355, κ = 0.2459, Σ_N = 0.4946, Σ_Δ = 0.4486, and both sides of the relation for the gap are 0.0546. For the nucleon alone P = 0.3579, and both sides of the first relation are −1.5329.
+
+Relations of this kind are known for simpler systems, for example Eq. (15) of Mujal, Polls and Juliá-Díaz, Phys. Rev. A 101, 043619 (2020). We did not find this one, but we could not check everything, so we do not call it new.
+
+Braun SI (NovaraX)

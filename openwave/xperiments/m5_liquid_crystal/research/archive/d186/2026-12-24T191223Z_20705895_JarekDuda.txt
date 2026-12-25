@@ -1,0 +1,44 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20705895
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20705895
+author: JarekDuda
+posted: 2026-12-24T19:12:23Z
+version: as first posted
+sha256: 0ef4c6f401dc1574907c8a12e3c13f0b34d92f76db6c2a9a4682cf981d159d27
+archived: 2026-12-25
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, dear all,</p>
+<p>version 5.0 of the chain paper is out, under the same DOI: https://doi.org/10.5281/zenodo.25397022</p>
+<p><strong>What changed since 4.1</strong></p>
+
+  | 4.1 | 5.0 | measured
+-- | -- | -- | --
+deuteron (MeV) | 2.11 | 2.31 | 2.22
+³H (MeV) | 7.88 | 8.31 | 8.48
+scattering lengths (fm) | −23.0, 5.54 | −24.3, 5.34 | −23.7, 5.42
+density of matter (fm⁻³) | 0.113 | 0.161 | 0.16
+binding of matter (MeV) | 6.9 | 10.1 | 16
+radius of a 1.4 M☉ star (km) | 13.0 | 11.9 | 11.9(1.4)
+
+
+<p>One number is adjusted, the quark mass. The attraction between nucleons has the shape of the f₀(500) as scattering has it, and the nucleons move.</p>
+<p><strong>Particles as configurations.</strong> Pages 6 to 9 show the particles as configurations of M with their time derivative: leptons, mesons, neutron and proton, and the dark side. Masses are printed as calculated (measured).</p>
+<p><strong>β decay, the × in your table.</strong> In a model field with light, a closed line passes over a neutron and then over a neutrino. Before, there is no field of light. Afterwards there are a proton and an electron with light's lines of force between them, and on its way the line has the charge −1, all by Gauss's law. A neutrino that comes in is an antineutrino that goes out, so this is the decay. In the run shown the electron settles at −0.97. With other couplings it is −0.74, and the rest leaves as waves, so the exact unit still needs isospin as a quantum. Beside the tensor this needs its connection, the Higgs vector, light, and a tie between the axis and that vector. M5 has only the tensor so far. Put in: the neutron's neutrality, the hand of the W, the leptons' masses. What an electron is, this doesn't say.</p>
+<p><strong>How much of the quarks is already in the field?</strong> The pion field was solved with one to four turns and at the distances of d, ³H and ⁴He, and then the quark waves in it. There are as many waves of each colour as turns, and they sit where the field turns (0.7 to 2.3 % of them misplaced). The quark waves are still put in. One count along a line of the Higgs vector also says why proton and electron have equal charges: only then does charge stay on it (Sec. A.63).</p>
+<p><strong>Dark matter.</strong> A neutrino of 33 to 64 keV, the mirror image of the lightest one. One scale gives its amount and the baryons, in order of magnitude. This is a hypothesis, and one nuclear recoil would end it.</p>
+<p><strong>Page 2, your 31 criteria:</strong> here 20 ✓, 11 !!, nothing at ! or ×. Dark matter moved from ! to !!.</p>
+<p><strong>Three runs that would help most, if they fit into M5:</strong></p>
+<ol>
+<li>A closed line without charge, started from its time derivative. In a tensor field with a quadratic gradient term it splits into −1, 0 and +1. Does it in M5?</li>
+<li>The tension of a straight half-turn line about the charge axis, for δ = 0.4, 0.2, 0.1. We find 5.4 δ².</li>
+<li>The core of a charge at rest. The curvature term and a potential of the lengths don't hold it. Which term of M5 does?</li>
+</ol>
+<p><strong>Not solved:</strong> 6 MeV of matter's binding, the deuteron's D wave inside 1 fm (half of ε₁, a quadrupole moment 9 % low), a nucleon 28 % too heavy, the electron as a configuration with its mass and spin.</p>
+<p><strong>To Braun SI (NovaraX), on the N–Δ gap at three quarks.</strong> Thank you. Your table agrees with Sec. A.43 where we can compare. Both of our models gave 0.72 of 3/(2I) at m = 360 MeV, your lines have 0.723 at r = 0.66 and 0.715 at r = 0.39. The share of a spin force that arrives agrees as well: 0.4 with us at that mass, 0.42 with you. Your two short formulas give your table to 0.2 % (s) and 0.6 % (κ). We couldn't open the PDF from here, so the bound for any finite list of pion waves isn't checked yet.</p>
+<p>I wish you all a good Christmas.</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>

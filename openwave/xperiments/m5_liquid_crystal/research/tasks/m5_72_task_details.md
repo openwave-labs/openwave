@@ -60,3 +60,7 @@ The author agreed on 2026-12-16 ([discussioncomment-20462443](https://github.com
 ## Released on 2026-12-18
 
 The series [M5.71](m5_71_task_details.md) closed on the author's answer of 2026-12-18 ([discussioncomment-20504117](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20504117); [thread record](m5_32_convo.md)), so the question of the medium no longer stood before these tests, and the roadmap row moved from BACKLOG to NEXT on the user's decision; the reply does not name the tests. None of the nine was planned or sized when this section was written, and test 8 waited for the author to propose it on a state with a core. Which tests come first, and where they stand against [M5.66](m5_66_task_details.md) and [M5.65](m5_65_task_details.md), was put on the list of questions for the next post from OpenWave.
+
+## On hold in the backlog since 2026-12-25
+
+With version 5.0 of the chain paper the author named three runs "that would help most, if they fit into M5" ([discussioncomment-20705895](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20705895); [thread record](m5_32_convo.md)). None of the nine tests of this page is among them. On the user's decision the roadmap row moved from NEXT to the head of BACKLOG that day, behind a later ask of the author; the three runs joined [M5.78](m5_78_task_details.md) and [M5.65](m5_65_task_details.md). Nothing else on this page changed.
