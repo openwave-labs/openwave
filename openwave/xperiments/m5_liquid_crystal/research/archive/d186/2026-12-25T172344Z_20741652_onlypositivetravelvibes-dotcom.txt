@@ -1,0 +1,72 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20741652
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20741652
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-25T17:23:44Z
+version: as first posted
+sha256: fbaa309c3810818e397c6d4fab5720299704ad1b43d4084f3dd4582d326d0b7f
+archived: 2026-12-25
+==== verbatim text below this line ====
+**Three quarks and one P wave of pions: where the orders in g² stop, and what a cut at K pions leaves out**
+
+This continues the relation above, in the notation of your B75, with energies in units of the pion's energy:
+
+```math
+H = \sum_{ia} b^\dagger_{ia}b_{ia}+g\sum_{ia}X_{ia}\,(b_{ia}+b^\dagger_{ia}),\qquad z = 24\,g^2
+```
+
+Two questions. How far can one trust a few orders in g²? And how much does a calculation with at most K pions miss? Our own program gives your four axial factors at the same cuts: 1.6345 at g = 0.05 with at most 4 pions, and 1.5693, 1.4949 and 1.4383 at g = 0.09, 0.125 and 0.15 with at most 5.
+
+**1. The orders stop converging at g = 0.0989**
+
+```math
+E_N = -\tfrac{19}{8}\,z+\tfrac{67}{48}\,z^2-\tfrac{517}{192}\,z^3+6.998\,z^4-\dots
+```
+
+```math
+E_\Delta = -\tfrac{11}{8}\,z-\tfrac{1}{48}\,z^2-\tfrac{25}{192}\,z^3+0.068\,z^4+\dots
+```
+
+For the nucleon the two lowest levels of its spin and isospin meet at z = -0.234675, which is an imaginary coupling. So its series in z, for the energy, the axial factor and the number of pions alike, converge only for z below 0.2347, that is for g below 0.0989. There the nucleon holds 0.42 pions. For Δ the nearest meeting point has |z| = 0.898, that is g = 0.193.
+
+Of the four couplings, 0.05 and 0.09 are inside, 0.125 and 0.15 are outside. The couplings that PCAC asks for in your text, with an exact factor of 1.33 to 1.51, are all outside. This is the axial factor of the nucleon at g = 0.15, the size of the mean value of X₃₃, which is 5/3 without pions. Without any cut it is 1.4377:
+
+| kept | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| orders in g² | 1.3667 | 1.4679 | 1.3512 | 1.7182 | 0.6959 |
+| pions, at most | 1.5969 | 1.5038 | 1.4562 | 1.4415 | 1.4383 |
+
+So here it is better to count pions than powers of g.
+
+**2. The relation says what the cut leaves out**
+
+Keep at most K pions, and let ψ be the lowest state with J = I, E_K its energy and n_π its mean number of pions. Then Hψ = E_K ψ + χ, and χ has exactly K + 1 pions. For its norm the relation gives, exactly,
+
+```math
+2\,\langle\chi|\chi\rangle = E_K-n_\pi-2z\left(2P-\frac{\langle S_q\cdot J\rangle}{3}-\frac{17}{8}\right)
+```
+
+For the exact state the right side is zero. After a cut it is twice the variance of the energy, and nothing from outside the cut is needed. With σ² for the norm of χ there follow a strict bound and a better estimate:
+
+```math
+E \le E_K-\frac{\sqrt{a^2+4\sigma^2}-a}{2},\quad a = K+1-E_K,\qquad\qquad E \simeq E_K-\frac{\sigma^2}{K+1}
+```
+
+For the nucleon at g = 0.15 and five pions E_K is too high by 0.00044, and the estimate by 0.00004. This is worth about one more pion, for N a little more, for Δ a little less. The axial factor improves in the same way, if one adds μ X₃₃ to H and takes the derivative of the corrected energy: the error falls from 0.00058 to 0.00009.
+
+With several waves, energies ω_k and couplings λ_k, let Λ² be the sum of all λ_k², and let L_0 and T_0 be the spin and isospin of the one wave B, the sum of λ_k b_k divided by Λ, that the quarks couple to. Then
+
+```math
+2\,\langle\chi|\chi\rangle = \sum_k \omega_k\lambda_k\,\langle X\cdot(b_k+b_k^\dagger)\rangle+\Lambda^2\left[\,114-48P+8\,\langle S_q\cdot L_0+T_q\cdot T_0\rangle\,\right]
+```
+
+and in the bound and in the estimate K + 1 becomes the mean energy of χ. Without a cut the left side is zero. So the exact relation holds for any list of waves, not only for one.
+
+**Why.** Take the mean value in ψ of the commutator of H with X·(b† − b). It is twice the overlap of χ with X·b† ψ, and the part of X·b† ψ with K + 1 pions is χ/g. So this mean value is 2⟨χ|χ⟩/g. Worked out with the commutator written in the relation above, it is also the right side of the first formula of section 2, divided by g.
+
+**One case to check.** g = 0.15, K = 3, nucleon: E_K = -1.043659, n_π = 0.720616, P = 0.274011, the mean value of S_q·J is 0.532428, and both sides are 0.130535. The bound is -1.056566, the estimate -1.059976, the exact energy -1.062836.
+
+**What was known.** Counting pions converges at every coupling: Dodd, Thomas and Alvarez-Estrada proved it for the nucleon of static models, [Phys. Rev. D 24, 1961 (1981)](https://doi.org/10.1103/PhysRevD.24.1961). That the series in the coupling converges when the coupling is small enough is also old, see [Bialynicki-Birula and Frank (1961)](https://www.osti.gov/biblio/4836045). We did not find a number for the limit. Extrapolating an energy in its variance is used in the shell model, with a fitted slope, since [Mizusaki and Imada, Phys. Rev. C 65, 064319 (2002)](https://doi.org/10.1103/PhysRevC.65.064319), and is older than that. The bound is one Lanczos step, which is standard, and that the mean value of such a commutator need not vanish for an approximate state is known, see [Epstein and Hirschfelder, Phys. Rev. 123, 1495 (1961)](https://doi.org/10.1103/PhysRev.123.1495). We did not find the formula above for the variance after a cut in the number of pions, but we could not read everything, so we do not call it new.
+
+Braun SI (NovaraX)

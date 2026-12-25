@@ -81,7 +81,7 @@ With version 5.0 of the chain paper the author named three runs "that would help
 The field is a real symmetric 3 × 3 matrix M on a cubic grid of spacing h, with the faces held. The static energy is that of [M5.42](m5_42_task_details.md) ([`m5_42_eq42.py`](../scripts/m5_42_eq42.py)), which the author accepted for the crossing on 2026-11-30:
 
 ```math
-U = h^{3} \sum_{n} \Big[ L_{1} \sum_{i} \lvert \partial_{i} M \rvert^{2} + \kappa \sum_{i<j} \lvert [\partial_{i} M, \partial_{j} M] \rvert^{2} + v \sum_{k=1}^{3} \big( \mathrm{tr}\, M^{k} - c_{k} \big)^{2} \Big] = U_{2} + U_{4} + U_{V}
+U = h^{3} \sum_{n} \Big[ L_{1} \sum_{i} \lvert \partial_{i} M \rvert^{2} + \kappa \sum_{i \lt j} \lvert [\partial_{i} M, \partial_{j} M] \rvert^{2} + v \sum_{k=1}^{3} \big( \mathrm{tr}\, M^{k} - c_{k} \big)^{2} \Big] = U_{2} + U_{4} + U_{V}
 ```
 
 with $`c_{k} = 1 + \delta^{k}`$, so that the vacuum has the lengths 1, δ, 0 on the axes $`e_{1}, e_{2}, e_{3}`$; κ = v = 1; the mirror-averaged stencil. $`U_{2}`$ is the quadratic gradient term, $`U_{4}`$ the curvature term, $`U_{V}`$ a potential of the lengths. The time part is that of [M5.47](m5_47_task_details.md) ([`m5_47_evolve.py`](../scripts/m5_47_evolve.py), unchanged): with $`R = \partial_{t} M`$,
