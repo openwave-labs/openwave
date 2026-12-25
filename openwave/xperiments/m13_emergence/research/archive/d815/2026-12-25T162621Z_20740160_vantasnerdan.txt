@@ -1,0 +1,21 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20740160
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20740160
+author: vantasnerdan
+posted: 2026-12-25T16:26:21Z
+version: as first posted
+sha256: e40f591f2a362622f83f1561576bffdaaa9c7522195aa9aeb1dc783ce8787d65
+archived: 2026-12-25
+==== verbatim text below this line ====
+@xrodz Quick sector-eligibility question following the M13.7 merge (`#843`) while `#845` (M13.4b pre-registration) is in queue — keeping PR noise low before drafting any follow-up pre-registration:
+
+In `m13_7_maintainer_review.md` § 4, you noted that moving **Row 30 (Klein–Gordon)** beyond ⚠️ Partial requires *"the dispersion of small perturbations about a selected state, read in a time evolution of the model's own matter dynamics, giving $\omega^2 = k^2 + m^2$ with the relation and $m$ returned, not installed."*
+
+At our current `v0.2.1` pin (`vantasnerdan/emergence@5f409928`), the archived Stage-2 smooth-wall sector [`P259/0001/derivation.md`](https://github.com/vantasnerdan/emergence/blob/5f409928a37a2bb99b100a798d293ae198895e66/proposals/P259-smooth-wall-gauge-inflow/attempts/0001/derivation.md) (§ 1) carries the nonlinear 5D scalar wall PDE $\square_{(t,\mathbf{x}_\parallel)}\tilde\phi - \partial_y^2\tilde\phi + 2\tilde\phi(\tilde\phi^2 - 1)/w^2 = 0$. We openly disclose that its linear fluctuation spectrum is known analytically (Pöschl–Teller eigenvalues $0$, bound shape mode $3/w^2$, and bulk continuum $\ge 4/w^2$, so it is not a blind prediction). However, in a dynamical evolution:
+- opposite asymptotic vacua $\tilde\phi(\pm\infty) = \pm 1$ are relaxed dynamically from distorted off-profile seeds (no imposed $\tanh$ or $\operatorname{sech}^2$ potential),
+- relaxation is removed and a generic localized kick is applied,
+- the wall-bound mode is extracted strictly via data-driven cross-$y$ correlations at multiple $k_\parallel$ (no template, Hessian, $c$, or $m$ used in evolution or extraction), fitting free $(c_{\mathrm{fit}}^2, m_{\mathrm{fit}}^2)$ and predicting held-out wavepacket arrival,
+- contrasted against a homogeneous same-action bulk control (bulk gap$^2 = 4/w^2$ vs wall-trapped shape mode $3/w^2$).
+
+**Question:** Since `P259` is an archived Stage-2 dynamical scalar sector retained at `v0.2.1` rather than the `P282` capped gauge probe itself, would a pre-registered dynamical test of that nonlinear `P259` wall sector be eligible for a Row 30 follow-up (`M13.7b`) on `v0.2.1`, or should Row 30 stay scoped strictly to the `P282` strong/gauge probe?

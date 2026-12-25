@@ -2,7 +2,7 @@
 
 > Rebuilt by [`archive_discussion.py`](../../../../../../dev_docs/utils/archive_discussion.py) on each run. One row per post, oldest first; an edited post lists one file per version. What the files are and how they are made: [`README.md`](README.md).
 
-Posts: 8. Files: 14. Latest post: 2026-12-23T07:36:03Z.
+Posts: 10. Files: 16. Latest post: 2026-12-25T18:22:52Z.
 
 No longer in the live thread at the last run: none.
 
@@ -16,3 +16,5 @@ No longer in the live thread at the last run: none.
 | 2026-12-22T18:46:51Z | xrodz | comment | [as posted](2026-12-22T184651Z_20634978_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20634978) |
 | 2026-12-22T20:56:57Z | xrodz | comment | [as posted](2026-12-22T205657Z_20637855_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20637855) |
 | 2026-12-23T07:36:03Z | vantasnerdan | comment | [as posted](2026-12-23T073603Z_20652694_vantasnerdan.txt) | [live](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20652694) |
+| 2026-12-25T16:26:21Z | vantasnerdan | comment | [as posted](2026-12-25T162621Z_20740160_vantasnerdan.txt) | [live](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20740160) |
+| 2026-12-25T18:22:52Z | xrodz | comment | [as posted](2026-12-25T182252Z_20742857_xrodz.txt) | [live](https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20742857) |

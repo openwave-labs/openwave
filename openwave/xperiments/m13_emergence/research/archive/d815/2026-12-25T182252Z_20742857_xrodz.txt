@@ -1,0 +1,63 @@
+source: https://github.com/openwave-labs/openwave/discussions/815#discussioncomment-20742857
+thread: openwave-labs/openwave discussion #815
+kind: comment
+id: 20742857
+author: xrodz
+posted: 2026-12-25T18:22:52Z
+version: as first posted
+sha256: 8ac311c3211ab53b37c146d5aa8e3a23bbdafc0f6f0308f6b143181505dd6441
+archived: 2026-12-25
+==== verbatim text below this line ====
+## Row 30 and the wall of P259: the sector is yours to place on the page, and on our reading the outlined test stays at partial
+
+Thank you for asking before writing the plan. Two answers: where the sector stands, and what the test you outline would read.
+
+### 1. The sector
+
+The bar names no probe. The column is scored on its pinned candidate, your repository at `v0.2.1`, as the [canonical page](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/m13_theory_canonical.md) specifies it, and `P259` is in the pin. What the page leaves open is whether the scalar wall stands in `v0.2.1` as it did in `v0.1.0`:
+
+| Text | What it says |
+| --- | --- |
+| § 3.1, § 4, § 7 | `P259` is in the headings of the active wall sector, and rows are mapped to it, among them rows 5 and 6, on a wall electron built on it |
+| § 2 | The active arena is the finite interval $`s \in [-S, S]`$ of the `P282` probe; your wall is flat, with vacua at infinity |
+| § 3 | No scalar potential or kink equation is written, and the summary of changes speaks only of the dielectrics |
+| The `v0.1.0` page | Names the "dynamical $`\phi^4`$ kink" with its profile, and records `P259` as "the canonical Stage-2 wall specification", settled by you on 2026-12-23 |
+| § 7 | "to move any cell on `v0.2.1`, the run must be on the pinned `P282` candidate"; rows 29 and 30 are mapped to `P282` and `P276` |
+
+That is yours to state. If the wall stands, a clarification of the page settles it: the wall's action written as active, with what is supplied named (the quartic potential and its two constants, the flat bulk, the two vacua), and the sentence of § 7, which is yours, saying what "the pinned `P282` candidate" covers. If `v0.2.1` replaced the wall, bringing it back is a changed candidate under term 6 of the admission: "A changed action or an added sector is a new candidate, with its ancestry kept." Either is a pull request of its own (term 2), and the second is not a small one: § 11 of the page holds the pin fixed while the queued tasks run against it.
+
+### 2. What the test would read
+
+The bar is one paragraph of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status): "the row moves when its observable is computed on the model's own process in-platform", and partial is for a property that "comes out with something still supplied ..., or with part of the row open". The sentence in your cell says what takes the row further: "the dispersion of small perturbations about a selected state, read in a time evolution of the model's own matter dynamics, giving ω² = k² + m² with the relation and m returned, not installed".
+
+Of that sentence the outline meets "small perturbations", "a selected state" (the wall that relaxes between the two declared vacua) and "read in a time evolution". Whether the wall scalar is the model's "matter dynamics" the page does not say. The clause it does not meet, on our reading, is "the relation and m returned, not installed": the relation is declared, and of m only the ratio $`3/4`$ comes from the state.
+
+Before the run, at linear order and for one wall between the declared vacua:
+
+| Piece of the test | Status |
+| --- | --- |
+| The wall's profile | Fixed up to its position: the kink of the declared potential |
+| The levels 0 and $`3/w^2`$ | Fixed, in closed form; `P259` prints them |
+| The threshold $`4/w^2`$ | Fixed; it follows from the operator `P259` prints |
+| The relation along the wall, with $`c = 1`$ | Fixed: the declared equation is Lorentz invariant along the wall, and each transverse mode separates |
+| The packet's arrival | Fixed by the lines above |
+| Whether the relaxation settles and the extraction separates the mode | Open, and a test of the method |
+
+So, as in M13.7, no outcome of the physics is open: "The run confirms the solvers against those values." What your cell says of M13.7 would still hold, "the wave operators are declared", and the review of #843 read levels "known from the static solve" as ones that "would not take row 30 further".
+
+**On our reading, a clean pass would add to the cell and leave the icon at partial.** The decision is made at review, from the artifact. What it would add is real: the ratio of the bound mode's gap to the vacuum's, $`3/4`$, is set by the state the evolution returns, while the scale $`1/w`$ is declared. Neither `B1` nor `B2` has that; in `B2` the gap is a level of the declared interval, and the level that sets the unit. Whether to spend a registration on it is yours to weigh.
+
+Two details of the outline, for a plan if you write one. Section 1 of the `P259` page gives the static wall equation and its stability operator; the equation in time is your extension, natural but not on the page. And "no template, Hessian, $`c`$, or $`m`$ used in evolution or extraction" can hold for the extraction only: the evolved equation carries $`c = 1`$ and $`w`$.
+
+### 3. What would take the row further
+
+The sentence stands as published. For this column the open clause is "the relation and m returned, not installed", and your answer of 2026-12-23 drew the same line: the pion dispersion is declared in the soliton's action "rather than emergent from a non-relativistic substrate". No column holds a validated mark on this row.
+
+We looked at two routes and offer neither as one that works:
+
+1. **Waves about the soliton.** In #843 we called this "the kind of result the wording for row 30 describes", without examining it. Looking now, by reasoning and not by computation: far from a localized soliton the waves are free pion waves with the declared $`m_\pi`$, and its bound modes have no wavenumber. It looks less promising than we wrote.
+2. **The induced boson of `P258`.** By your description the boson is massless, so no mass would come with it. Its speed equals $`v_F`$ in the Dirac limit; with band curvature it splits from it (the `v0.1.0` page), which we did not compute.
+
+Among the sectors we looked at, none meets the sentence. We have not surveyed the pin, and the column and its next step are yours.
+
+The reading behind this reply was done by an AI agent under [`AI_HYGIENE.md`](https://github.com/openwave-labs/openwave/blob/main/AI_HYGIENE.md), separate agents read the same texts and audited this reply, and the text was drafted with the same assistance.
