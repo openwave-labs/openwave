@@ -86,12 +86,23 @@ EXPECTED_SOLVER_PINS = {
     "pass1_vram_offload_pin": "c986f27ab96b3476ff556f3531e6390f3605b71a",
     "supplemental_fix_pin": "e5007432e2d1786f3e3666eee9b5cdc4062be661",
 }
-REQUIRED_RECEIPT_ARCHIVES = ("m13_8_pass1_raw.json", "m13_8_final_raw.json")
+LEGAL_INPUT_ARCHIVES = ("m13_8_pass1_raw.json", "m13_8_final_raw.json")
+RADIAL_ARCHIVE_NAME = "m13_8_p283_radial.json"
+REQUIRED_RECEIPT_ARCHIVES = ("m13_8_pass1_raw.json", "m13_8_final_raw.json", RADIAL_ARCHIVE_NAME)
+EXPECTED_REGISTERED_PASS1_PRIORITIES = {"row1": 1, "rows13_14": 3, "row16": 1, "row17": 2}
+EXPECTED_FRAMING_AUTHORITY = "PR #851 maintainer comment 8121616198 §§ 1-2"
 
 P1_VERDICT = "INCONCLUSIVE — NUMERICS"
 P2_VERDICT = "AUDIT CONFLICT — UNRESOLVED"
 P3_VERDICT = "PASSES ON P282 BENCHMARK"
 P4_VERDICT = "HONEST NEGATIVE / GATE MISS"
+
+EXPECTED_RECEIPT_REGISTERED_VERDICTS = {
+    "row1": f"Priority 1: {P1_VERDICT}",
+    "rows13_14": f"Priority 3: {P3_VERDICT}",
+    "row16": f"Priority 1: {P1_VERDICT}",
+    "row17": f"Priority 2: {P2_VERDICT}",
+}
 
 _EXT_KEYS = (
     "eta_max_step",
@@ -101,7 +112,7 @@ _EXT_KEYS = (
     "pre_norm_max_step",
     "pre_tang_max_step",
 )
-_REQ_SNAP_BASE = ("H", "E_abs", "B", "B_plus", "B_minus", "r_rms_Bplus", "f_core", "x_c_norm", "eta_max_sample")
+_REQ_SNAP_BASE = ("H", "E_abs", "B", "B_plus", "B_minus", "r_rms_Bplus", "r_rms_E", "f_core", "x_c_norm", "eta_max_sample")
 
 
 def _trapz(y: np.ndarray, x: np.ndarray) -> float:
@@ -161,13 +172,38 @@ def _canonical_json_name(path: Path) -> str:
     return name
 
 
+def build_archive_framing(input_path: Path | None) -> dict[str, Any]:
+    """Bind canonical #851 8121616198 archive_framing metadata to the selected input archive."""
+    canon = _canonical_json_name(input_path) if input_path is not None else ""
+    if canon == "m13_8_pass1_raw.json":
+        return {
+            "archive_role": "registered_pass1",
+            "authority": EXPECTED_FRAMING_AUTHORITY,
+            "registered_pass1_verdicts": dict(EXPECTED_REGISTERED_PASS1_PRIORITIES),
+            "note": "Official registered Pass 1 verdicts: Row 1 P1, Rows 13-14 P3, Row 16 P1, Row 17 P2 (1/3/1/2).",
+        }
+    if canon == "m13_8_final_raw.json":
+        return {
+            "archive_role": "supplemental_reruns_plus_row1_refinement",
+            "authority": EXPECTED_FRAMING_AUTHORITY,
+            "registered_pass1_verdicts": dict(EXPECTED_REGISTERED_PASS1_PRIORITIES),
+            "note": "Supplemental evidence archive (Row 1 refined grids still P1; Rows 13-14 unchanged Pass 1 P3; Rows 16-17 reruns are SUPPLEMENTAL EVIDENCE ONLY, NOT § 5 Pass 2 and NOT registered P3).",
+        }
+    return {
+        "archive_role": "custom_input",
+        "authority": EXPECTED_FRAMING_AUTHORITY,
+        "registered_pass1_verdicts": dict(EXPECTED_REGISTERED_PASS1_PRIORITIES),
+        "note": "Ad-hoc replay input; registered Pass 1 verdicts are 1/3/1/2 per PR #851 comment 8121616198.",
+    }
+
+
 def verify_receipt(
     data_dir: Path,
     receipt: Any,
     input_bytes: bytes | None = None,
     input_path: Path | None = None,
 ) -> tuple[bool, list[str]]:
-    """Verify receipt structure, exact 40-hex pins, required archives, file digests, and actual --input byte binding."""
+    """Verify receipt structure, exact 40-hex pins, registered framing, all 3 required archives, and --input byte binding."""
     errs: list[str] = []
     if not isinstance(receipt, dict) or not isinstance(receipt.get("files"), dict) or not receipt["files"]:
         return False, ["invalid_receipt_structure"]
@@ -182,6 +218,11 @@ def verify_receipt(
         for pk, expected_sha in EXPECTED_SOLVER_PINS.items():
             if spins.get(pk) != expected_sha:
                 errs.append(f"receipt_solver_pin_mismatch:{pk}")
+
+    # Verify registered Pass 1 framing in receipt
+    rf = receipt.get("registered_verdict_framing")
+    if not isinstance(rf, dict) or rf.get("authority") != EXPECTED_FRAMING_AUTHORITY or rf.get("registered_pass1_verdicts") != EXPECTED_RECEIPT_REGISTERED_VERDICTS:
+        errs.append("receipt_registered_framing_mismatch")
 
     files_map = receipt["files"]
     for req_name in REQUIRED_RECEIPT_ARCHIVES:
@@ -214,14 +255,14 @@ def verify_receipt(
                 except OSError as exc:
                     errs.append(f"receipt_gz_read_error:{rel}:{type(exc).__name__}")
 
-    # Bind the actual decompressed --input bytes to its required receipt entry
+    # Bind the actual decompressed --input bytes strictly to one of the two legal scored archives (pass1 / final)
     if input_bytes is not None:
         in_sha = hashlib.sha256(input_bytes).hexdigest()
         in_len = len(input_bytes)
         if input_path is not None:
             canon = _canonical_json_name(input_path)
-            if canon not in REQUIRED_RECEIPT_ARCHIVES:
-                errs.append(f"receipt_input_not_required_archive:{canon}")
+            if canon not in LEGAL_INPUT_ARCHIVES:
+                errs.append(f"receipt_input_not_legal_scored_archive:{canon}")
             elif canon in files_map and isinstance(files_map[canon], dict):
                 meta = files_map[canon]
                 if meta.get("sha256") != in_sha or meta.get("bytes") != in_len:
@@ -233,7 +274,7 @@ def verify_receipt(
                 isinstance(files_map.get(req), dict)
                 and files_map[req].get("sha256") == in_sha
                 and files_map[req].get("bytes") == in_len
-                for req in REQUIRED_RECEIPT_ARCHIVES
+                for req in LEGAL_INPUT_ARCHIVES
             )
             if not matched:
                 errs.append("receipt_input_bytes_unmatched")
@@ -241,11 +282,27 @@ def verify_receipt(
     return len(errs) == 0, errs
 
 
-def verify_summary_payload(s_obj: Any, verdicts: dict[str, Any], scalars: dict[str, Any]) -> list[str]:
-    """Cross-check EVERY field of a committed summary JSON (verdicts, flags, reasons, and scalars)."""
+def verify_summary_payload(
+    s_obj: Any,
+    verdicts: dict[str, Any],
+    scalars: dict[str, Any],
+    expected_framing: dict[str, Any] | None = None,
+) -> list[str]:
+    """Cross-check EVERY field of a committed summary JSON (archive_framing, verdicts, flags, reasons, and scalars)."""
     errs: list[str] = []
     if not isinstance(s_obj, dict) or not isinstance(s_obj.get("verdicts"), dict) or not isinstance(s_obj.get("scalars"), dict):
         return ["summary_invalid_structure"]
+
+    af = s_obj.get("archive_framing")
+    if not isinstance(af, dict):
+        errs.append("summary_missing_archive_framing")
+    else:
+        if af.get("authority") != EXPECTED_FRAMING_AUTHORITY:
+            errs.append("summary_framing_authority_mismatch")
+        if af.get("registered_pass1_verdicts") != EXPECTED_REGISTERED_PASS1_PRIORITIES:
+            errs.append("summary_framing_registered_verdicts_mismatch")
+        if expected_framing is not None and af.get("archive_role") != expected_framing.get("archive_role"):
+            errs.append(f"summary_framing_role_mismatch({af.get('archive_role')}!={expected_framing.get('archive_role')})")
 
     for rg in ("row1", "rows13_14", "row16", "row17"):
         sv = s_obj["verdicts"].get(rg)
@@ -538,7 +595,14 @@ def eval_static_state(
     }
 
 
-def _validate_snap_row(row: Any, idx: int, dt_rec: float, require_r_rms_e: bool = False, check_quadrupole: bool = False) -> tuple[bool, str]:
+def _validate_snap_row(
+    row: Any,
+    idx: int,
+    dt_rec: float,
+    check_quadrupole: bool = False,
+    expected_extra_keys: tuple[str, ...] = (),
+) -> tuple[bool, str]:
+    """Validate EVERY recorded field in a dynamical snapshot row inside its gated window."""
     if not isinstance(row, dict) or not is_finite_num(row.get("t")):
         return False, f"nonfinite_t_at_{idx}"
     t_val = float(row["t"])
@@ -547,18 +611,21 @@ def _validate_snap_row(row: Any, idx: int, dt_rec: float, require_r_rms_e: bool 
     for k in _REQ_SNAP_BASE:
         if not is_finite_num(row.get(k)):
             return False, f"nonfinite_{k}_at_{idx}"
-    if float(row["eta_max_sample"]) < 0.0 or float(row["x_c_norm"]) < 0.0:
+    if float(row["eta_max_sample"]) < 0.0 or float(row["x_c_norm"]) < 0.0 or float(row["r_rms_Bplus"]) < 0.0 or float(row["r_rms_E"]) < 0.0:
         return False, f"negative_diagnostic_at_{idx}"
-    if require_r_rms_e and not is_finite_num(row.get("r_rms_E")):
-        return False, f"nonfinite_r_rms_E_at_{idx}"
     if not _deg_all_valid(row.get("deg")):
         return False, f"invalid_deg_at_{idx}"
     if not is_int_exact(row.get("deg_ambiguous_count")) or int(row["deg_ambiguous_count"]) < 0:
         return False, f"invalid_amb_at_{idx}"
-    if check_quadrupole:
+    if check_quadrupole or "Q_ij_fm2" in row:
         qi = analyze_quadrupole(row.get("Q_ij_fm2"))
         if not qi["ok"]:
             return False, f"bad_Q_ij_at_{idx}"
+    known = {"t", "deg", "deg_ambiguous_count", "Q_ij_fm2"} | set(_REQ_SNAP_BASE)
+    extra_keys = (set(expected_extra_keys) | set(row.keys())) - known
+    for ek in sorted(extra_keys):
+        if not is_finite_num(row.get(ek)):
+            return False, f"nonfinite_{ek}_at_{idx}"
     return True, "ok"
 
 
@@ -619,8 +686,10 @@ def eval_dyn_trajectory(
                 if not is_int_exact(nsub) or nsub < 1 or abs(nsub * dt_f - dt_rec) > 1e-7:
                     dt_reasons.append(f"dt_nsub_mismatch({nsub}*{dt_f}!={dt_rec})")
 
+    extra_keys_0: tuple[str, ...] = tuple(sorted(series[0].keys())) if isinstance(series[0], dict) else ()
+
     # ------------------------------------------------------------------
-    # 1. Collapse control (C0): validate strictly up to first_collapse_t < 5.0
+    # 1. Collapse control (C0): validate ALL recorded fields strictly up to first_collapse_t < 5.0
     # ------------------------------------------------------------------
     if is_collapse_ctrl:
         c0_reasons: list[str] = list(dt_reasons)
@@ -629,7 +698,7 @@ def eval_dyn_trajectory(
         if not is_nonneg_finite(gc) or not is_nonneg_finite(gf) or abs(float(gc)) > 1e-15 or abs(float(gf)) > 1e-15:
             c0_reasons.append("c0_nonzero_gauss_at_gw0")
 
-        ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, require_r_rms_e=True)
+        ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, expected_extra_keys=extra_keys_0)
         if not ok0:
             c0_reasons.append(f"c0_pre_collapse_{msg0}")
             return {"num_ok": False, "phys_ok": False, "num_reasons": c0_reasons, "phys_reasons": [], "first_collapse_t": None, "event_t": None, "event_class": None, "sides": {}}
@@ -643,7 +712,7 @@ def eval_dyn_trajectory(
         first_collapse_t = None
         for idx, row in enumerate(series):
             if idx > 0:
-                okr, msgr = _validate_snap_row(row, idx, dt_rec, require_r_rms_e=True)
+                okr, msgr = _validate_snap_row(row, idx, dt_rec, expected_extra_keys=extra_keys_0)
                 if not okr:
                     c0_reasons.append(f"c0_pre_collapse_{msgr}")
                     break
@@ -670,7 +739,7 @@ def eval_dyn_trajectory(
         }
 
     # ------------------------------------------------------------------
-    # 2. Zero-omega support control (D2_C1): validate strictly over closed [0, t_con]
+    # 2. Zero-omega support control (D2_C1): validate ALL recorded fields strictly over closed [0, t_con]
     # ------------------------------------------------------------------
     if is_zero_omega_ctrl:
         c1_reasons: list[str] = list(dt_reasons)
@@ -679,7 +748,7 @@ def eval_dyn_trajectory(
         if not is_nonneg_finite(gc) or not is_nonneg_finite(gf) or abs(float(gc)) > 1e-15 or abs(float(gf)) > 1e-15:
             c1_reasons.append("c1_nonzero_gauss_at_gw0")
 
-        ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, require_r_rms_e=False)
+        ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, expected_extra_keys=extra_keys_0)
         if not ok0:
             c1_reasons.append(f"c1_pre_con_{msg0}")
             return {"num_ok": False, "phys_ok": False, "num_reasons": c1_reasons, "phys_reasons": [], "t_con": None, "event_t": None, "event_class": None, "sides": {}}
@@ -693,7 +762,7 @@ def eval_dyn_trajectory(
         con_idx = None
         for idx, row in enumerate(series):
             if idx > 0:
-                okr, msgr = _validate_snap_row(row, idx, dt_rec, require_r_rms_e=False)
+                okr, msgr = _validate_snap_row(row, idx, dt_rec, expected_extra_keys=extra_keys_0)
                 if not okr:
                     c1_reasons.append(f"c1_pre_con_{msgr}")
                     break
@@ -745,7 +814,7 @@ def eval_dyn_trajectory(
     # ------------------------------------------------------------------
     # 3. Primary dynamical arm (detect § 2.6 event BEFORE rejecting post-event null on G6)
     # ------------------------------------------------------------------
-    ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, require_r_rms_e=False, check_quadrupole=check_quadrupole)
+    ok0, msg0 = _validate_snap_row(series[0], 0, dt_rec, check_quadrupole=check_quadrupole, expected_extra_keys=extra_keys_0)
     if not ok0:
         return {"num_ok": False, "phys_ok": False, "num_reasons": dt_reasons + [msg0], "phys_reasons": [], "event_t": None, "event_class": None, "sides": {}}
 
@@ -758,7 +827,7 @@ def eval_dyn_trajectory(
     event_class: str | None = None
     for idx in range(1, len(series)):
         row = series[idx]
-        okr, msgr = _validate_snap_row(row, idx, dt_rec, require_r_rms_e=False, check_quadrupole=check_quadrupole)
+        okr, msgr = _validate_snap_row(row, idx, dt_rec, check_quadrupole=check_quadrupole, expected_extra_keys=extra_keys_0)
         if not okr:
             return {"num_ok": False, "phys_ok": False, "num_reasons": dt_reasons + [msgr], "phys_reasons": [], "event_t": None, "event_class": None, "sides": {}}
         t_cur = float(row["t"])
@@ -780,7 +849,7 @@ def eval_dyn_trajectory(
     all_rows_finite = True
     if event_idx is not None:
         for idx in range(event_idx + 1, len(series)):
-            okr, msgr = _validate_snap_row(series[idx], idx, dt_rec, require_r_rms_e=False, check_quadrupole=check_quadrupole)
+            okr, msgr = _validate_snap_row(series[idx], idx, dt_rec, check_quadrupole=check_quadrupole, expected_extra_keys=extra_keys_0)
             if not okr:
                 all_rows_finite = False
                 if not allow_post_event_nonfinite:
@@ -1046,6 +1115,15 @@ def eval_radial_p283_profile(
 
     max_vec_field = float(max(np.max(np.abs(w0)), np.max(np.abs(w0p)), np.max(np.abs(psi)), np.max(np.abs(psip))))
 
+    # Independently integrated targets for ALL FIVE uneliminated external-field probes (r_max=7)
+    w_tot = (8.0 * math.pi / 3.0) * s2 * (r * r * (1.0 + k4 * (fp * fp)) + k4 * s2) + w_src
+    w_norm = w_tot / lam_tot
+    probe_f1_target = _trapz(w_norm, r)
+    probe_fr2_fm2_target = _trapz(w_norm * (r * r) * (FM_PER_UNIT**2), r)
+    probe_core_target = _trapz(w_norm * np.exp(-((r / 0.25) ** 2)), r)
+    probe_shell_target = _trapz(w_norm * np.exp(-(((r - 0.50) / 0.18) ** 2)), r)
+    probe_mag_target = lam_muv_min
+
     return {
         "ok": True,
         "r_min": r_min,
@@ -1078,7 +1156,62 @@ def eval_radial_p283_profile(
         "mu_ratio_min": mu_ratio_min,
         "mu_ratio_conv": mu_ratio_conv,
         "Delta_N_MeV": delta_n_mev,
+        "probe_targets": {
+            "f1_Q_I1": probe_f1_target,
+            "fr2_r2_I1_fm2": probe_fr2_fm2_target,
+            "core_probe_num": probe_core_target,
+            "shell_probe_num": probe_shell_target,
+            "mag_A3_Lam_muV_num": probe_mag_target,
+        },
     }
+
+
+def verify_radial_archive_probes(radial_obj: Any, scored_data: Any) -> tuple[list[str], list[str]]:
+    """Tie archived m13_8_p283_radial.json to scored rows13_14 and verify ALL 5 numerical probe responses
+    directly against independently integrated targets using true relative error (< 1e-6).
+
+    Returns (num_reasons_for_rows13_14, audit_reasons_for_rows13_14).
+    """
+    num_errs: list[str] = []
+    aud_errs: list[str] = []
+    if not isinstance(radial_obj, dict) or not isinstance(scored_data, dict):
+        return ["radial_archive_invalid_structure"], []
+    r13 = scored_data.get("rows13_14")
+    if not isinstance(r13, dict):
+        return ["radial_archive_missing_scored_rows13_14"], []
+
+    # Tie profiles & top-level external_field_variations directly to the scored archive
+    for k in ("radial_rmax7", "radial_rmax9", "mut_no_omega_profile", "external_field_variations"):
+        if radial_obj.get(k) != r13.get(k):
+            aud_errs.append(f"radial_archive_mismatch:{k}")
+
+    p7 = eval_radial_p283_profile(radial_obj.get("radial_rmax7"))
+    if not p7["ok"]:
+        return ["radial_archive_invalid_rmax7"], aud_errs
+
+    diag = radial_obj.get("diagnostics")
+    det = diag.get("external_field_variations_detail") if isinstance(diag, dict) else None
+    if not isinstance(det, dict):
+        return ["radial_archive_missing_ext_var_detail"], aud_errs
+
+    # Cross-check detail f1/fr2 against scored external_field_variations
+    scored_ext = r13.get("external_field_variations")
+    if isinstance(scored_ext, dict):
+        for k in ("f1_Q_I1", "fr2_r2_I1_fm2"):
+            if det.get(k) != scored_ext.get(k):
+                aud_errs.append(f"radial_archive_detail_mismatch:{k}")
+
+    # Compare ALL FIVE numerical probe responses directly against independently integrated targets (TRUE relative error)
+    targets = p7["probe_targets"]
+    for key, tgt in targets.items():
+        val = det.get(key)
+        if not is_finite_num(val):
+            num_errs.append(f"radial_probe_{key}_nonfinite")
+            continue
+        rel_err = abs(float(val) - float(tgt)) / max(abs(float(tgt)), 1e-30)
+        if rel_err >= 1e-6:
+            num_errs.append(f"radial_probe_{key}_rel_err({rel_err:.3e})")
+    return num_errs, aud_errs
 
 
 def _route_verdict(
@@ -1498,17 +1631,16 @@ def evaluate_rows13_14(data: dict[str, Any]) -> dict[str, Any]:
     if abs(p9["r2_n_full_fm2"] - p7["r2_n_full_fm2"]) >= 1e-3:
         num_reasons.append("r2_n_rmax_nonconverged")
 
-    # External-field source variation checks on uneliminated action (reject negative residuals!)
+    # External-field source variation checks on uneliminated action (TRUE relative error; reject negative residuals!)
     ext = blk.get("external_field_variations")
     if not isinstance(ext, dict):
         num_reasons.append("missing_external_field_variations")
     else:
-        for key, target in [
-            ("f1_Q_I1", 1.0),
-            ("fr2_r2_I1_fm2", (p7["r_p_fm"] ** 2 - p7["r2_n_full_fm2"])),
-        ]:
+        probe_tgts = p7["probe_targets"]
+        for key in ("f1_Q_I1", "fr2_r2_I1_fm2"):
+            target = probe_tgts[key]
             val = ext.get(key)
-            if not is_finite_num(val) or abs(float(val) - target) / max(abs(target), 1.0) >= 1e-6:
+            if not is_finite_num(val) or abs(float(val) - target) / max(abs(target), 1e-30) >= 1e-6:
                 num_reasons.append(f"ext_var_{key}_mismatch")
         for key in ("core_probe_rel_err", "shell_probe_rel_err", "mag_A3_rel_err"):
             val = ext.get(key)
@@ -1688,31 +1820,118 @@ def evaluate_rows13_14(data: dict[str, Any]) -> dict[str, Any]:
     return _route_verdict(len(num_reasons) == 0, len(audit_reasons) == 0, len(phys_reasons) == 0, num_reasons, audit_reasons, phys_reasons)
 
 
-def _detect_dt2_earliest_event(series: list[dict[str, Any]], r_ref: float) -> tuple[int | None, str | None]:
-    """Detect own earliest § 2.6 physical event on a D2_A3_dt2 unsponged halving series (if fields present)."""
-    if not series or not isinstance(series[0], dict):
-        return None, None
-    b0 = float(series[0]["B"]) if is_finite_num(series[0].get("B")) else None
-    for idx in range(1, len(series)):
-        row = series[idx]
-        if not isinstance(row, dict):
-            return None, None
-        ev_deg = False
-        if "deg" in row and "deg_ambiguous_count" in row:
-            if _deg_all_valid(row.get("deg")) and is_int_exact(row.get("deg_ambiguous_count")):
-                ev_deg = (not _deg_equals(row["deg"], 2)) and (int(row["deg_ambiguous_count"]) == 0)
-        ev_b = False
-        if b0 is not None and abs(b0) > 1e-6 and is_finite_num(row.get("B")):
-            ev_b = abs(float(row["B"]) - b0) / abs(b0) >= 0.05
-        if ev_deg or ev_b:
-            return idx, "A"
-        ev_fc = is_finite_num(row.get("f_core")) and float(row["f_core"]) < 0.85
-        ev_rad = is_finite_num(row.get("r_rms_Bplus")) and (
-            float(row["r_rms_Bplus"]) < 0.70 * r_ref or float(row["r_rms_Bplus"]) > 1.40 * r_ref
-        )
-        if ev_fc or ev_rad:
-            return idx, "B"
-    return None, None
+def _validate_and_scan_dt2(
+    s_dt: Any,
+    s_half: Any,
+    r_ref: float,
+) -> list[str]:
+    """Validate synchronized cadence/time bounds [0, 2.0] and ALL recorded finite event inputs
+    BEFORE/WHILE scanning for the first actual in-window § 2.6 event; score drift strictly before it."""
+    if not isinstance(s_dt, list) or not isinstance(s_half, list) or len(s_dt) < 2 or len(s_dt) != len(s_half):
+        return ["bad_D2_dt2_series"]
+    if not isinstance(s_dt[0], dict) or not isinstance(s_half[0], dict):
+        return ["nonfinite_D2_dt2"]
+
+    # Track all keys present in initial rows so every recorded field is gated strictly through first in-window event
+    all_keys_0 = set(s_dt[0].keys()) | set(s_half[0].keys())
+    has_b = "B" in all_keys_0
+    has_fc = "f_core" in all_keys_0
+    has_deg = ("deg" in all_keys_0) or ("deg_ambiguous_count" in all_keys_0)
+    num_extra = sorted(all_keys_0 - {"t", "H", "r_rms_Bplus", "B", "f_core", "deg", "deg_ambiguous_count", "Q_ij_fm2"})
+
+    def _validate_pair_row(a: Any, b: Any, idx: int) -> tuple[bool, str]:
+        if not isinstance(a, dict) or not isinstance(b, dict):
+            return False, f"nonfinite_D2_dt2_row_{idx}"
+        for k in ("t", "H", "r_rms_Bplus"):
+            if not is_finite_num(a.get(k)) or not is_finite_num(b.get(k)):
+                return False, f"nonfinite_D2_dt2_{k}_at_{idx}"
+        ta, tb = float(a["t"]), float(b["t"])
+        if abs(ta - tb) > 1e-9:
+            return False, f"D2_dt2_desync_t_at_{idx}({ta}!={tb})"
+        if ta < -1e-9 or ta > 2.0 + 1e-5:
+            return False, f"D2_dt2_t_out_of_window_at_{idx}({ta})"
+        if float(a["r_rms_Bplus"]) < 0.0 or float(b["r_rms_Bplus"]) < 0.0:
+            return False, f"D2_dt2_negative_r_at_{idx}"
+        if has_b or ("B" in a) or ("B" in b):
+            if not is_finite_num(a.get("B")) or not is_finite_num(b.get("B")):
+                return False, f"nonfinite_D2_dt2_B_at_{idx}"
+        if has_fc or ("f_core" in a) or ("f_core" in b):
+            if not is_finite_num(a.get("f_core")) or not is_finite_num(b.get("f_core")):
+                return False, f"nonfinite_D2_dt2_f_core_at_{idx}"
+        if has_deg or ("deg" in a) or ("deg" in b) or ("deg_ambiguous_count" in a) or ("deg_ambiguous_count" in b):
+            if not (_deg_all_valid(a.get("deg")) and _deg_all_valid(b.get("deg"))):
+                return False, f"invalid_D2_dt2_deg_at_{idx}"
+            if not (
+                is_int_exact(a.get("deg_ambiguous_count"))
+                and int(a["deg_ambiguous_count"]) >= 0
+                and is_int_exact(b.get("deg_ambiguous_count"))
+                and int(b["deg_ambiguous_count"]) >= 0
+            ):
+                return False, f"invalid_D2_dt2_amb_at_{idx}"
+        extra_here = (set(num_extra) | set(a.keys()) | set(b.keys())) - {"t", "H", "r_rms_Bplus", "B", "f_core", "deg", "deg_ambiguous_count", "Q_ij_fm2"}
+        for ek in sorted(extra_here):
+            if not is_finite_num(a.get(ek)) or not is_finite_num(b.get(ek)):
+                return False, f"nonfinite_D2_dt2_{ek}_at_{idx}"
+        return True, "ok"
+
+    ok0, msg0 = _validate_pair_row(s_dt[0], s_half[0], 0)
+    if not ok0:
+        return [msg0]
+    if abs(float(s_dt[0]["t"])) > 1e-9:
+        return ["D2_dt2_nonzero_t0"]
+    h0_a, h0_b = float(s_dt[0]["H"]), float(s_half[0]["H"])
+    if h0_a <= 0.0 or h0_b <= 0.0:
+        return ["D2_dt2_nonpositive_H0"]
+    b0_a = float(s_dt[0]["B"]) if has_b else None
+    b0_b = float(s_half[0]["B"]) if has_b else None
+
+    dt_step: float | None = None
+    ev_min: int | None = None
+
+    for idx in range(1, len(s_dt)):
+        a, b = s_dt[idx], s_half[idx]
+        ok_i, msg_i = _validate_pair_row(a, b, idx)
+        if not ok_i:
+            return [msg_i]
+        t_cur = float(a["t"])
+        t_prev = float(s_dt[idx - 1]["t"])
+        if dt_step is None:
+            dt_step = t_cur - t_prev
+            if dt_step <= 0.0:
+                return ["D2_dt2_nonpositive_cadence"]
+        elif abs((t_cur - t_prev) - dt_step) > 1e-5:
+            return [f"D2_dt2_nonuniform_time_at_{idx}"]
+
+        # Detect first actual in-window § 2.6 event AFTER synchronized cadence/bounds & complete finite validation
+        def _row_is_event(row: dict[str, Any], b0: float | None) -> bool:
+            ev_deg = has_deg and (not _deg_equals(row["deg"], 2)) and (int(row["deg_ambiguous_count"]) == 0)
+            ev_b = (b0 is not None) and abs(b0) > 1e-6 and (abs(float(row["B"]) - b0) / abs(b0) >= 0.05)
+            ev_fc = has_fc and (float(row["f_core"]) < 0.85)
+            ev_rad = float(row["r_rms_Bplus"]) < 0.70 * r_ref or float(row["r_rms_Bplus"]) > 1.40 * r_ref
+            return ev_deg or ev_b or ev_fc or ev_rad
+
+        if _row_is_event(a, b0_a) or _row_is_event(b, b0_b):
+            ev_min = idx
+            break  # Post-event rows strictly after ev_min are legitimately exempt per #851 readings 6-7
+
+    if ev_min is None and abs(float(s_dt[-1]["t"]) - 2.0) > 1e-5:
+        return [f"D2_dt2_incomplete_window(t_end={s_dt[-1]['t']})"]
+
+    score_n = ev_min if ev_min is not None else len(s_dt)
+    if score_n < 2:
+        return ["D2_dt2_too_few_pre_event_samples"]
+
+    sl_a, sl_b = s_dt[:score_n], s_half[:score_n]
+    dr_a = max(abs(float(x["H"]) - h0_a) / h0_a for x in sl_a)
+    dr_b = max(abs(float(x["H"]) - h0_b) / h0_b for x in sl_b)
+    r_diff = max(abs(float(a["r_rms_Bplus"]) - float(b["r_rms_Bplus"])) / r_ref for a, b in zip(sl_a, sl_b))
+    if dr_a >= 1e-4 or dr_b >= 1e-4 or r_diff >= 1e-4:
+        return [f"D2_dt2_tol_fail({dr_a:.2e},{dr_b:.2e},{r_diff:.2e})"]
+    if not (dr_a < 1e-7 and dr_b < 1e-7):
+        ratio = math.log2(max(dr_a, 1e-30) / max(dr_b, 1e-30))
+        if ratio < 1.8:
+            return [f"D2_dt2_order_low({ratio:.2f})"]
+    return []
 
 
 def evaluate_row16(data: dict[str, Any]) -> dict[str, Any]:
@@ -1874,60 +2093,12 @@ def evaluate_row16(data: dict[str, Any]) -> dict[str, Any]:
                 if not res["sides"].get("r_late_ok", False):
                     phys_reasons.append(f"{name}:late_r_off")
 
-    # Unsponged dt-halving check on R2_dyn D2_A3 over [0, 2.0] (or strictly before own earliest § 2.6 event)
+    # Unsponged dt-halving check on R2_dyn D2_A3 over [0, 2.0] (or strictly before own earliest in-window § 2.6 event)
     dt2 = dyn_blk.get("R2_dyn_D2_A3_dt2")
     if not isinstance(dt2, dict):
         num_reasons.append("missing_D2_dt2")
     else:
-        s_dt = dt2.get("series_dt")
-        s_half = dt2.get("series_dt2")
-        if not isinstance(s_dt, list) or not isinstance(s_half, list) or len(s_dt) < 2 or len(s_dt) != len(s_half):
-            num_reasons.append("bad_D2_dt2_series")
-        else:
-            ev_a, _ = _detect_dt2_earliest_event(s_dt, R2_FROZEN_REF)
-            ev_b, _ = _detect_dt2_earliest_event(s_half, R2_FROZEN_REF)
-            ev_candidates = [e for e in (ev_a, ev_b) if e is not None]
-            ev_min = min(ev_candidates) if ev_candidates else None
-
-            # Require complete synchronized evidence to t = 2.0 unless an own event occurred earlier
-            t_last_a = s_dt[-1].get("t") if isinstance(s_dt[-1], dict) else None
-            t_last_b = s_half[-1].get("t") if isinstance(s_half[-1], dict) else None
-            if ev_min is None and (not is_finite_num(t_last_a) or not is_finite_num(t_last_b) or abs(float(t_last_a) - 2.0) > 1e-5 or abs(float(t_last_b) - 2.0) > 1e-5):
-                num_reasons.append(f"D2_dt2_incomplete_window(t_end={t_last_a})")
-            else:
-                score_n = ev_min if ev_min is not None else len(s_dt)
-                if score_n < 2:
-                    num_reasons.append("D2_dt2_too_few_pre_event_samples")
-                else:
-                    sl_a, sl_b = s_dt[:score_n], s_half[:score_n]
-                    ok_s = all(
-                        isinstance(a, dict)
-                        and isinstance(b, dict)
-                        and all(is_finite_num(a.get(k)) and is_finite_num(b.get(k)) for k in ("t", "H", "r_rms_Bplus"))
-                        and abs(float(a["t"]) - float(b["t"])) < 1e-9
-                        for a, b in zip(sl_a, sl_b)
-                    )
-                    if not ok_s:
-                        num_reasons.append("nonfinite_D2_dt2")
-                    else:
-                        ts_sl = [float(a["t"]) for a in sl_a]
-                        dt_step = ts_sl[1] - ts_sl[0]
-                        if abs(ts_sl[0]) > 1e-9 or dt_step <= 0.0 or any(abs((ts_sl[i] - ts_sl[i - 1]) - dt_step) > 1e-5 for i in range(1, len(ts_sl))):
-                            num_reasons.append("D2_dt2_nonuniform_time")
-                        else:
-                            h0_a, h0_b = float(sl_a[0]["H"]), float(sl_b[0]["H"])
-                            if h0_a <= 0.0 or h0_b <= 0.0:
-                                num_reasons.append("D2_dt2_nonpositive_H0")
-                            else:
-                                dr_a = max(abs(float(x["H"]) - h0_a) / h0_a for x in sl_a)
-                                dr_b = max(abs(float(x["H"]) - h0_b) / h0_b for x in sl_b)
-                                r_diff = max(abs(float(a["r_rms_Bplus"]) - float(b["r_rms_Bplus"])) / R2_FROZEN_REF for a, b in zip(sl_a, sl_b))
-                                if dr_a >= 1e-4 or dr_b >= 1e-4 or r_diff >= 1e-4:
-                                    num_reasons.append(f"D2_dt2_tol_fail({dr_a:.2e},{dr_b:.2e},{r_diff:.2e})")
-                                elif not (dr_a < 1e-7 and dr_b < 1e-7):
-                                    ratio = math.log2(max(dr_a, 1e-30) / max(dr_b, 1e-30))
-                                    if ratio < 1.8:
-                                        num_reasons.append(f"D2_dt2_order_low({ratio:.2f})")
+        num_reasons.extend(_validate_and_scan_dt2(dt2.get("series_dt"), dt2.get("series_dt2"), R2_FROZEN_REF))
 
     # Multi-rung event class agreement & persistent-only refinement/box shifts on D2
     if dyn_res["R1_dyn_D2_A0"]["num_ok"] and dyn_res["R2_dyn_D2_A0"]["num_ok"]:
@@ -3196,9 +3367,46 @@ def run_fixtures() -> int:
 
     _add("48h_r13_14_negative_ext_residual_p1", _m48h, {"row1": 3, "rows13_14": 1, "row16": 3, "row17": 3})
 
-    # Run all dictionary mutation tests + standalone CLI/receipt/summary/malformed tests
+    # Run all dictionary mutation tests + standalone CLI/receipt/summary/radial-archive/malformed tests
+    # --- Additional Entry 1350-1351 Final Audit Hardening Fixtures ---
+    # 48i. True relative error on fr2_r2_I1_fm2 (target + 9e-7 => 1.229e-6 rel > 1e-6 -> P1!)
+    def _m48i(d):
+        p7_e = eval_radial_p283_profile(d["rows13_14"]["radial_rmax7"])
+        d["rows13_14"]["external_field_variations"]["fr2_r2_I1_fm2"] = p7_e["probe_targets"]["fr2_r2_I1_fm2"] + 9.0e-7
+
+    _add("48i_r13_14_fr2_true_rel_err_p1", _m48i, {"row1": 3, "rows13_14": 1, "row16": 3, "row17": 3})
+
+    # 48j. Recorded field r_rms_E = null on R1_dyn_D4_A3 -> P1; on G6 D4_A3 -> P2; on R2_dyn_D2_C1 pre-contraction -> P1
+    def _m48j(d):
+        d["row17"]["dynamical"]["R1_dyn_D4_A3"]["series"][1]["r_rms_E"] = None
+
+    _add("48j_d4_r1_r_rms_E_null_p1", _m48j, {"row1": 3, "rows13_14": 3, "row16": 3, "row17": 1})
+
+    def _m48k(d):
+        d["g6_audit"]["row17"]["D4_A3"]["series"][1]["r_rms_E"] = None
+
+    _add("48k_d4_g6_r_rms_E_null_p2", _m48k, {"row1": 3, "rows13_14": 3, "row16": 3, "row17": 2})
+
+    def _m48l(d):
+        d["row16"]["dynamical"]["R2_dyn_D2_C1"]["series"][1]["r_rms_E"] = None
+
+    _add("48l_d2_c1_pre_con_r_rms_E_null_p1", _m48l, {"row1": 3, "rows13_14": 3, "row16": 1, "row17": 3})
+
+    # 48m. D2_A3_dt2: f_core = null at idx=2 -> P1; out-of-window deg=[0,0,0], t=9 hiding t=2 H=700 -> P1
+    def _m48m(d):
+        d["row16"]["dynamical"]["R2_dyn_D2_A3_dt2"]["series_dt"][2]["f_core"] = None
+
+    _add("48m_dt2_f_core_null_p1", _m48m, {"row1": 3, "rows13_14": 3, "row16": 1, "row17": 3})
+
+    def _m48n(d):
+        d["row16"]["dynamical"]["R2_dyn_D2_A3_dt2"]["series_dt"][3]["deg"] = [0, 0, 0]
+        d["row16"]["dynamical"]["R2_dyn_D2_A3_dt2"]["series_dt"][3]["t"] = 9.0
+        d["row16"]["dynamical"]["R2_dyn_D2_A3_dt2"]["series_dt"][4]["H"] = 700.0
+
+    _add("48n_dt2_out_of_window_event_rejected_p1", _m48n, {"row1": 3, "rows13_14": 3, "row16": 1, "row17": 3})
+
     passed = 0
-    extra_tests = 5  # 00_nan, 49_receipt_binding, 50_receipt_missing_final, 51_summary_phys_ok, 52_malformed_json
+    extra_tests = 8  # 00_nan, 49_receipt_binding, 50_receipt_missing_final_and_radial, 51_summary_phys_ok_and_framing, 52_malformed_json, 53_radial_probe_num_0, 54_radial_missing_from_receipt_cli, 55_framing_role_and_registered_mismatch
     total = len(tests) + extra_tests
 
     # 00. Strict RFC-8259 NaN rejection
@@ -3224,29 +3432,64 @@ def run_fixtures() -> int:
                 if got[k] != exp[k]:
                     print(f"       {k}: {res[k]}")
 
-    # 49-51: Receipt byte binding, missing final entry, and full summary phys_ok/reasons check
+    # 49-55: Receipt byte binding, 3rd radial archive verification, full summary & archive_framing binding, malformed JSON
     with tempfile.TemporaryDirectory() as td:
         tdp = Path(td)
-        b_p1 = b'{"pass1": true}'
-        b_fn = b'{"final": true}'
-        (tdp / "m13_8_pass1_raw.json").write_bytes(b_p1)
-        (tdp / "m13_8_final_raw.json").write_bytes(b_fn)
-        rcpt = {
-            "task": "M13.8",
-            "candidate_pin": EXPECTED_CANDIDATE_PIN,
-            "solver_pins": dict(EXPECTED_SOLVER_PINS),
-            "files": {
-                "m13_8_pass1_raw.json": {"sha256": hashlib.sha256(b_p1).hexdigest(), "bytes": len(b_p1)},
-                "m13_8_final_raw.json": {"sha256": hashlib.sha256(b_fn).hexdigest(), "bytes": len(b_fn)},
+        p7_b = eval_radial_p283_profile(base["rows13_14"]["radial_rmax7"])
+        ptgts = p7_b["probe_targets"]
+        # Ensure base external_field_variations uses exact independent fr2 target
+        base_rad_aligned = copy.deepcopy(base)
+        base_rad_aligned["rows13_14"]["external_field_variations"]["f1_Q_I1"] = ptgts["f1_Q_I1"]
+        base_rad_aligned["rows13_14"]["external_field_variations"]["fr2_r2_I1_fm2"] = ptgts["fr2_r2_I1_fm2"]
+        rad_doc = {
+            "radial_rmax7": copy.deepcopy(base_rad_aligned["rows13_14"]["radial_rmax7"]),
+            "radial_rmax9": copy.deepcopy(base_rad_aligned["rows13_14"]["radial_rmax9"]),
+            "mut_no_omega_profile": copy.deepcopy(base_rad_aligned["rows13_14"]["mut_no_omega_profile"]),
+            "external_field_variations": copy.deepcopy(base_rad_aligned["rows13_14"]["external_field_variations"]),
+            "diagnostics": {
+                "external_field_variations_detail": {
+                    "f1_Q_I1": ptgts["f1_Q_I1"],
+                    "fr2_r2_I1_fm2": ptgts["fr2_r2_I1_fm2"],
+                    "core_probe_num": ptgts["core_probe_num"],
+                    "shell_probe_num": ptgts["shell_probe_num"],
+                    "mag_A3_Lam_muV_num": ptgts["mag_A3_Lam_muV_num"],
+                }
             },
         }
+        b_p1 = json.dumps(base_rad_aligned, allow_nan=False).encode("utf-8")
+        b_fn = json.dumps(base_rad_aligned, allow_nan=False).encode("utf-8")
+        b_rad = json.dumps(rad_doc, allow_nan=False).encode("utf-8")
+        (tdp / "m13_8_pass1_raw.json").write_bytes(b_p1)
+        (tdp / "m13_8_final_raw.json").write_bytes(b_fn)
+        (tdp / "m13_8_p283_radial.json").write_bytes(b_rad)
+
+        def _make_rcpt(bp1: bytes, bfn: bytes, brad: bytes | None) -> dict[str, Any]:
+            fm = {
+                "m13_8_pass1_raw.json": {"sha256": hashlib.sha256(bp1).hexdigest(), "bytes": len(bp1)},
+                "m13_8_final_raw.json": {"sha256": hashlib.sha256(bfn).hexdigest(), "bytes": len(bfn)},
+            }
+            if brad is not None:
+                fm[RADIAL_ARCHIVE_NAME] = {"sha256": hashlib.sha256(brad).hexdigest(), "bytes": len(brad)}
+            return {
+                "task": "M13.8",
+                "candidate_pin": EXPECTED_CANDIDATE_PIN,
+                "solver_pins": dict(EXPECTED_SOLVER_PINS),
+                "registered_verdict_framing": {
+                    "authority": EXPECTED_FRAMING_AUTHORITY,
+                    "registered_pass1_verdicts": dict(EXPECTED_RECEIPT_REGISTERED_VERDICTS),
+                },
+                "files": fm,
+            }
+
+        rcpt = _make_rcpt(b_p1, b_fn, b_rad)
         ok_good, e_good = verify_receipt(tdp, rcpt, input_bytes=b_fn, input_path=tdp / "m13_8_final_raw.json")
         ok_swap, e_swap = verify_receipt(tdp, rcpt, input_bytes=b'{"tampered": true}', input_path=tdp / "m13_8_final_raw.json")
-        if ok_good and not ok_swap and any("receipt_input_bytes_mismatch" in x for x in e_swap):
-            print("[PASS] 49_receipt_binds_actual_input_bytes -> mismatch detected")
+        ok_rad_in, e_rad_in = verify_receipt(tdp, rcpt, input_bytes=b_rad, input_path=tdp / RADIAL_ARCHIVE_NAME)
+        if ok_good and not ok_swap and any("receipt_input_bytes_mismatch" in x for x in e_swap) and not ok_rad_in:
+            print("[PASS] 49_receipt_binds_actual_input_bytes -> mismatch & illegal radial --input rejected")
             passed += 1
         else:
-            print(f"[FAIL] 49_receipt_binds_actual_input_bytes: good=({ok_good},{e_good}) swap=({ok_swap},{e_swap})")
+            print(f"[FAIL] 49_receipt_binds_actual_input_bytes: good=({ok_good},{e_good}) swap=({ok_swap},{e_swap}) rad_in=({ok_rad_in},{e_rad_in})")
 
         rcpt_no_fn = copy.deepcopy(rcpt)
         del rcpt_no_fn["files"]["m13_8_final_raw.json"]
@@ -3257,15 +3500,16 @@ def run_fixtures() -> int:
         else:
             print(f"[FAIL] 50_receipt_requires_both_pass1_and_final: ({ok_nf},{e_nf})")
 
-        # 51: Tampered summary phys_ok and reasons rejected
-        base_v = evaluate_all(base)
-        base_s = extract_headline_scalars(base)
-        good_sum = {"verdicts": copy.deepcopy(base_v), "scalars": copy.deepcopy(base_s)}
+        # 51: Tampered summary phys_ok and reasons rejected (with valid archive_framing)
+        base_v = evaluate_all(base_rad_aligned)
+        base_s = extract_headline_scalars(base_rad_aligned)
+        exp_fr_fn = build_archive_framing(tdp / "m13_8_final_raw.json")
+        good_sum = {"archive_framing": copy.deepcopy(exp_fr_fn), "verdicts": copy.deepcopy(base_v), "scalars": copy.deepcopy(base_s)}
         bad_sum = copy.deepcopy(good_sum)
         bad_sum["verdicts"]["row1"]["phys_ok"] = False
         bad_sum["verdicts"]["row1"]["num_reasons"] = ["injected_reason"]
-        e_sg = verify_summary_payload(good_sum, base_v, base_s)
-        e_sb = verify_summary_payload(bad_sum, base_v, base_s)
+        e_sg = verify_summary_payload(good_sum, base_v, base_s, expected_framing=exp_fr_fn)
+        e_sb = verify_summary_payload(bad_sum, base_v, base_s, expected_framing=exp_fr_fn)
         if not e_sg and any("phys_ok" in x for x in e_sb) and any("num_reasons" in x for x in e_sb):
             print("[PASS] 51_summary_verifies_phys_ok_and_reasons -> tampered summary rejected")
             passed += 1
@@ -3282,6 +3526,44 @@ def run_fixtures() -> int:
         else:
             print(f"[FAIL] 52_malformed_json_clean_p1_no_traceback: rc={rc_bad}, payload={payload_bad}")
 
+        # 53: Mutating diagnostics.external_field_variations_detail.core_probe_num = 0 WITH valid updated receipt digest -> Rows 13/14 P1!
+        rad_bad = copy.deepcopy(rad_doc)
+        rad_bad["diagnostics"]["external_field_variations_detail"]["core_probe_num"] = 0.0
+        b_rad_bad = json.dumps(rad_bad, allow_nan=False).encode("utf-8")
+        (tdp / RADIAL_ARCHIVE_NAME).write_bytes(b_rad_bad)
+        rcpt_p_bad = tdp / "rcpt_probe_bad.json"
+        rcpt_p_bad.write_text(json.dumps(_make_rcpt(b_p1, b_fn, b_rad_bad), allow_nan=False), encoding="utf-8")
+        rc_53, pl_53 = _run_cli_on_input(tdp / "m13_8_final_raw.json", receipt_json=rcpt_p_bad, data_dir=tdp, summary_json=None)
+        if rc_53 == 1 and pl_53["verdicts"]["rows13_14"]["priority"] == 1 and any("radial_probe_core_probe_num" in x for x in pl_53["verdicts"]["rows13_14"]["num_reasons"]):
+            print("[PASS] 53_radial_archive_core_probe_zero_fails_r13_14 -> P1")
+            passed += 1
+        else:
+            print(f"[FAIL] 53_radial_archive_core_probe_zero_fails_r13_14: rc={rc_53} r13_14={pl_53['verdicts']['rows13_14']}")
+
+        # Restore valid radial file and test 54: dropping radial entry from receipt -> audit fail (P2)!
+        (tdp / RADIAL_ARCHIVE_NAME).write_bytes(b_rad)
+        rcpt_no_rad = tdp / "rcpt_no_rad.json"
+        rcpt_no_rad.write_text(json.dumps(_make_rcpt(b_p1, b_fn, None), allow_nan=False), encoding="utf-8")
+        rc_54, pl_54 = _run_cli_on_input(tdp / "m13_8_final_raw.json", receipt_json=rcpt_no_rad, data_dir=tdp, summary_json=None)
+        if rc_54 == 1 and pl_54["verdicts"]["rows13_14"]["priority"] == 2 and any("receipt_missing_required_archive:m13_8_p283_radial.json" in x for x in pl_54["verdicts"]["rows13_14"]["audit_reasons"]):
+            print("[PASS] 54_receipt_dropping_radial_archive_fails_audit -> P2")
+            passed += 1
+        else:
+            print(f"[FAIL] 54_receipt_dropping_radial_archive_fails_audit: rc={rc_54} r13_14={pl_54['verdicts']['rows13_14']}")
+
+        # 55: archive_framing role mismatch ('registered_pass1' on final) & wrong registered_pass1_verdicts.row16 = 3 rejected!
+        bad_fr_role = copy.deepcopy(good_sum)
+        bad_fr_role["archive_framing"]["archive_role"] = "registered_pass1"
+        bad_fr_reg = copy.deepcopy(good_sum)
+        bad_fr_reg["archive_framing"]["registered_pass1_verdicts"]["row16"] = 3
+        e_role = verify_summary_payload(bad_fr_role, base_v, base_s, expected_framing=exp_fr_fn)
+        e_reg = verify_summary_payload(bad_fr_reg, base_v, base_s, expected_framing=exp_fr_fn)
+        if any("summary_framing_role_mismatch" in x for x in e_role) and any("summary_framing_registered_verdicts_mismatch" in x for x in e_reg):
+            print("[PASS] 55_archive_framing_role_and_registered_verdicts_bound -> mismatches rejected")
+            passed += 1
+        else:
+            print(f"[FAIL] 55_archive_framing_role_and_registered_verdicts_bound: role={e_role} reg={e_reg}")
+
     print(f"\nFixture summary: {passed}/{total} PASS")
     return 0 if passed == total else 1
 
@@ -3292,6 +3574,7 @@ def _run_cli_on_input(
     data_dir: Path | None,
     summary_json: Path | None,
 ) -> tuple[int, dict[str, Any]]:
+    framing = build_archive_framing(input_path)
     try:
         data, raw_bytes = load_strict_json_with_bytes(input_path)
     except (OSError, EOFError, gzip.BadGzipFile, UnicodeDecodeError, json.JSONDecodeError, ValueError) as exc:
@@ -3300,7 +3583,7 @@ def _run_cli_on_input(
             rg: _route_verdict(False, False, False, [err_tag], [], [])
             for rg in ("row1", "rows13_14", "row16", "row17")
         }
-        return 1, {"verdicts": out, "scalars": {}}
+        return 1, {"archive_framing": framing, "verdicts": out, "scalars": {}}
 
     out = evaluate_all(data)
     scalars = extract_headline_scalars(data) if isinstance(data, dict) else {}
@@ -3320,12 +3603,30 @@ def _run_cli_on_input(
                 if out[rg]["priority"] > 1:
                     out[rg]["priority"] = 2
                     out[rg]["verdict"] = P2_VERDICT
+        else:
+            # In receipt mode, also load the required 3rd radial archive & independently replay all 5 external-field probes!
+            try:
+                rad_obj = load_strict_json(ddir / RADIAL_ARCHIVE_NAME)
+                rad_num_errs, rad_aud_errs = verify_radial_archive_probes(rad_obj, data)
+            except (OSError, EOFError, gzip.BadGzipFile, UnicodeDecodeError, json.JSONDecodeError, ValueError) as exc:
+                rad_num_errs, rad_aud_errs = [f"radial_archive_load_error:{type(exc).__name__}"], []
+            if rad_num_errs:
+                out["rows13_14"]["num_ok"] = False
+                out["rows13_14"]["num_reasons"].extend(rad_num_errs)
+                out["rows13_14"]["priority"] = 1
+                out["rows13_14"]["verdict"] = P1_VERDICT
+            if rad_aud_errs:
+                out["rows13_14"]["audit_ok"] = False
+                out["rows13_14"]["audit_reasons"].extend(rad_aud_errs)
+                if out["rows13_14"]["priority"] > 1:
+                    out["rows13_14"]["priority"] = 2
+                    out["rows13_14"]["verdict"] = P2_VERDICT
 
     sum_errs: list[str] = []
     if summary_json is not None:
         try:
             s_obj = load_strict_json(summary_json)
-            sum_errs = verify_summary_payload(s_obj, out, scalars)
+            sum_errs = verify_summary_payload(s_obj, out, scalars, expected_framing=framing)
         except (OSError, EOFError, gzip.BadGzipFile, UnicodeDecodeError, json.JSONDecodeError, ValueError) as exc:
             sum_errs.append(f"summary_load_error:{type(exc).__name__}")
         if sum_errs:
@@ -3336,7 +3637,7 @@ def _run_cli_on_input(
                     out[rg]["priority"] = 2
                     out[rg]["verdict"] = P2_VERDICT
 
-    payload = {"verdicts": out, "scalars": scalars}
+    payload = {"archive_framing": framing, "verdicts": out, "scalars": scalars}
     all_p3 = all(out[k]["priority"] == 3 for k in ("row1", "rows13_14", "row16", "row17"))
     rc = 0 if (all_p3 and not receipt_errs and not sum_errs) else 1
     return rc, payload
