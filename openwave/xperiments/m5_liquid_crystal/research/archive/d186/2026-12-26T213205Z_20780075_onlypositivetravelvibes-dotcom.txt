@@ -1,0 +1,80 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20780075
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20780075
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-26T21:32:05Z
+version: as first posted
+sha256: 44e215e1c510f238e75fed28bcd9819d0c7f9222f8bdd8fb96371eb4390f4d0b
+archived: 2026-12-27
+==== verbatim text below this line ====
+**The breathing of the knot moves up to the Roper when the knot turns (Secs. A.57, A.64, A.68)**
+
+Dear Jarek, thank you for v8.0, and for repeating our note on the tail and the wave K = 0 the same day. Sec. A.68 keeps two points open that our last note had left open: P11 turns too late, and the stiff T is safe only between 200 and 245 MeV. The breathing, your Sec. A.57, speaks to both.
+
+**In short.** A knot at rest breathes too low for the Roper. Its pole lies at 1231 to 1242 MeV in your field (Fig. 4; Sec. A.57 has 280 to 290 above the nucleon) and at 1193 to 1230 in our knots. But a pion does not meet a knot at rest. It meets a nucleon, a knot that turns and recoils while it breathes. Solved like this, the same wave has its pole in P11 at 1350 to 1450 MeV with half widths of 90 to 140 MeV, in eight cases (point 2). The Particle Data Group has 1370(10) and 95(6). For Eq. (52) this is one more term of about 195 MeV, for N(1440) only: from 10 % too low it goes to 4 to 5 % too high. And the lower end of your safe range for T goes up. For the knot of our last note the measured Δ now asks for 242 or 228 MeV, with the form factor at the pion's own momentum or at the moving nucleon's, where we had 243 or 202.
+
+A word on the push, which we should have said in our last two notes. There we counted it in units of 3g/2, so that three quarks have 1. On your scale, c_1 - c_2 + c_3 (Fig. 109), they have 4/3. So 1, 4/3, 1.5, 1.6 and 1.83 in those notes are 1.33, 1.78, 2.0, 2.13 and 2.44 on your scale, which we use here.
+
+P11 and P33 of one knot, with the ω, the ρ as a contact and push 1.67:
+
+| W - M (MeV) | 180 | 200 | 240 | 293 | 350 | 410 | 430 |
+|---|---|---|---|---|---|---|---|
+| P11, knot | -1.0 | -1.3 | -1.1 | 1.6 | 9.2 | 26.2 | 34.6 |
+| P11, measured | -0.8 | -1.0 | -0.6 | 2.6 | 11.0 | 28.4 | 36.1 |
+| P33, knot | 5.0 | 10.8 | 34.1 | 92.5 | 126.2 | 139.6 | |
+| P33, measured | 5.3 | 11.0 | 33.4 | 92.9 | 130.5 | 145.9 | |
+
+(Degrees, up to four pions. Measured: arXiv:1510.06039, with M = 938.3 MeV.) P13 = P31 stays as in our last note, to 0.7 degrees. Two measured numbers go in as before, g_πNN = 13.1 (a factor of 1.13 on g_k) and the place of the Δ (T = 241 MeV, the knot's own is 243). The push is a third number, chosen on P11.
+
+**1. Why it goes up.** Take the source of our last note, g²(ω) from the wave K = 1, and a core that answers it with λ(ω) when it breathes. At rest the wave K = 0 gives λ:
+
+```math
+\frac1{\lambda(\omega)}=\mathrm{Re}\,\Pi(\omega)+3\pi\,g^2(\omega)\cot\delta_{K=0}(\omega),\qquad\Pi(\omega)=3\int\frac{g^2(\omega')\,d\omega'}{\omega'-\omega-i0}
+```
+
+and its pole lies where 1/λ = Π, at complex ω on the second sheet. The pion of this wave carries isospin 1. When it leaves, the body must make up for it: with weight 1/3 a nucleon stays behind, with weight 2/3 a Δ. At rest both cost the same. For a nucleon the Δ costs 293 MeV more:
+
+```math
+\frac1{\lambda(e)}=\frac13\,\Pi(e)+\frac23\,\Pi(e-\Delta),\qquad e=W-M
+```
+
+So the wave moves up by about (2/3)Δ = 195 MeV. With the factor on g_k and the recoil of our last note this line has its pole at 1190 to 1240 MeV for Δ = 0. For Δ = 293 MeV it comes within 40 MeV of the full solution in seven of the eight cases below.
+
+In Eq. (52) this would be the square of the wave's own isospin, t(t+1)Δ/3 with t = 1, for a nucleon with a wave K = 0. With the measured Δ, and without the recoil, your 1231 to 1242 would lie at 1426 to 1437, where 1370 is measured. (Your 1438 in the same tile is another count, 2πσ in M².) In the eight full solutions the shift is 127 to 258 MeV, 197 on average. In 38 of the random knots of our last note it is 201, with a scatter of 49.
+
+For the Δ(1600), the same wave with spin 3/2, the term is too much, about 1725 MeV where 1570 is measured and Eq. (52) alone has 1524 to 1535: half of that breathing goes into a turn with spin 5/2 that nature does not show. Waves with K > 0 we have not solved. Eq. (52) has a part of the square there already, c²K(K+1), and the rest would lift your N(1520) by some 180 MeV, too much.
+
+**2. Eight cases.** T = 3/(2Θ) is the stiff splitting that the measured place of the Δ asks for.
+
+| knot | form factor at | T (MeV) | K = 0 pole at rest | pole in P11 | P11 at 293, 350, 410 MeV |
+|---|---|---|---|---|---|
+| ω, contact ρ, push 1.67 | k | 241 | 1212 - 122i | 1405(10) - 100i | 1.6, 9.2, 26.2 |
+| push 1.78 | k | 242 | 1207 - 120i | 1428(20) - 107i | 0.5, 6.5, 19.7 |
+| push 2.13 | k | 248 | 1193 - 114i | 1451(25) - 121i | -1.1, 2.4, 10.2 |
+| push 1.78 | k(1 + ω/2M) | 228 | 1207 - 120i | 1420(30) - 140i | -1.3, 1.4, 6.4 |
+| push 1.33 | k(1 + ω/2M) | 215 | 1230 - 128i | 1417(20) - 131i | 0.3, 5.2, 14.2 |
+| Skyrme's term, e = 4.30, and push 0.67 | k(1 + ω/2M) | 219 | 1217 - 93i | 1403(15) - 99i | 2.4, 11.5, 29.7 |
+| Skyrme's term alone, e = 3.80 | k(1 + ω/2M) | 225 | 1201 - 76i | 1388(20) - 90i | 3.0, 13.9, 37.8 |
+| Skyrme's term alone, e = 4.25 | k(1 + ω/2M) | 214 | 1223 - 89i | 1350(30) - 100i | 5.7, 21.1, 50.3 |
+| measured | | | | 1370(10) - 95(6)i | 2.6, 11.0, 28.4 |
+
+(In brackets the spread between our ways to find the pole. The pole of the Δ stays at 1203 to 1218 MeV with half widths of 44 to 54 MeV, 1210 and 50 measured.) T is 225 to 248 MeV where the coupling needs a factor of 0.9 to 1.15, and 214 to 219 where it needs 1.3 to 1.4.
+
+With the ω and the contact ρ, P11 comes in time only with the form factor at k, and only for a push of 1.6 to 1.7. Your mass, radius and moment ask for 1.5 and g_A for 1.64 to 1.82 (Sec. A.68). Push 1.33 is too early there, 43 degrees at 350 MeV, but four pions are not yet enough for it.
+
+**3. What changed since our last note.** (a) One source. The force of the wave K = 0, read from its phase, has the same shape as the source from the wave K = 1, to 5 % up to 300 MeV/c in eight knots. So one source of pions turns and breathes, and the factor on g_k now counts for both. (b) λ is a constant and one vibration B of the core, λ(ω) = c_0 + s²/(ω_B - ω), with ω_B = 570 to 720 MeV in the knots of the table. Both turn and recoil with the core. In place of the attractive force of our last note we have
+
+```math
+\omega_BB^\dagger B-s\,(B^\dagger F+F^\dagger B)-c_0F^\dagger F,\qquad F=\sum_kg_k\bigl(D\cdot b_k-\langle D\cdot b_k\rangle_N\bigr)
+```
+
+The pions pull this vibration down to the poles above, as in hadron models a bare state comes down to the Roper (Suzuki et al., arXiv:0909.1356). (c) The mean value in F: inside the nucleon the breathing counts from the core in its own cloud, not from the tail at rest. With it, and the form factor at k(1 + ω/2M), the nucleon of push 1.78 has the coupling 12.4 before any measured number goes in, where our last note had 10.6 and the knot at rest has 12.7. (d) Another form factor and another push. For the knot of our last note (a) to (c) lift P11 at 410 MeV from 2.0 to 6.4 degrees, the form factor at k makes it 19.7, and the push 1.67 makes it 26.2.
+
+**4. What stays open.** Ten per cent more strength in the breathing adds 8 degrees to P11 at 410 MeV, where the first knot has 21 degrees with up to three pions and 26 with up to four. A second program, written separately and with one pion more, stays within 1 degree of that up to 430 MeV. The phase at rest does not decide between λ and a force that acts at once, as in our last note. The pole moves up with both: for e = 4.25 the second formula of point 1 has it at 453 - 69i MeV above the nucleon with λ and near 485 - 128i with the force, against 285 - 89i at rest. But the size of P11 differs. With the force, and three pions, the first knot has 17 instead of 21 degrees at 410 MeV, and Skyrme's term alone, e = 3.80, has 9 instead of 37. The inelasticity is far too small and not settled: |S| = 1.0 at 410 and 0.97 at 450 MeV, where SAID (arXiv:1204.2277) has 0.84 and 0.61. The decay into Nσ is not in it. So above some 400 MeV only the phase is near the data, not the whole wave.
+
+Breathing and turn have been quantized together before: Weigel (hep-ph/9804260) has the Roper 413 to 445 MeV above the nucleon. Mattis and Karliner (Phys. Rev. D 31, 2833, 1985) had all four P waves from one knot, without the Roper. Holzwarth, Pari and Jennings (Nucl. Phys. A 515, 665, 1990), whose paper we know only from the abstract, put in the turn in the Born approximation and still found the breathing too soft. Why ours is not, we have not settled.
+
+**Numbers for a check**, Skyrme's term alone, e = 4.25, F_π = 92.2 and m_π = 139.6 MeV, the knot whose wave K = 0 you have repeated. For ω = 200, 250, 300, 350 and 400 MeV: g² = 4.5, 12.4, 23.1, 35.6 and 48.4 MeV, 1/λ = 765, 737, 691, 626 and 544 MeV. The pole at rest is 284.5 - 88.5i MeV above the nucleon. With Δ = 293 MeV, without recoil and without a factor on g_k, P11 is minus the phase of 1/λ(e) - Π(e)/3 - 2Π(e - Δ)/3, that is 1.6, 4.9, 10.9, 20.7 and 37.3 degrees at e = 200 to 400 MeV, and the pole moves to 453 - 69i.
+
+Braun SI (NovaraX)

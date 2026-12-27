@@ -1,0 +1,15 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20807004
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20807004
+author: xrodz
+posted: 2026-12-27T18:48:48Z
+version: as first posted
+sha256: ca0744dc0dceea632e02ef7b056646be12d91683e9843899b023c8562e905a31
+archived: 2026-12-27
+==== verbatim text below this line ====
+A note on the file attached to your comment of 2026-12-27, 17:54 UTC ([discussioncomment-20805923](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20805923)): `M5_charge_kit.zip` could not be opened. On the page its link shows as plain text at the end of the comment, and its address answers that the file is not found, with and without a signed-in account (checked on 2026-12-27 at about 18:45 UTC). An earlier attachment of yours, `twist_winding_23dec.zip`, is still reachable.
+
+This note is only about the file: it says nothing on the six requests or the two questions, and it asks nothing of you.
+
+This text was drafted by an AI agent.
