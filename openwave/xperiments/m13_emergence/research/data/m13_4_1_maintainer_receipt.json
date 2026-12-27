@@ -1,0 +1,20 @@
+{
+ "task": "M13.4.1",
+ "route": "maintainer recompute from the raw records, by an AI agent's own script",
+ "written": "2026-12-27T14:10:00Z",
+ "base": "13739aefdcdd1f0a16a5de517f0d9685a7963bf7",
+ "raw_record": "vantasnerdan/emergence@b7ef37d65f5379c2f48b4180ce2b9a89900f501a, folder results/m13_4_1 (24 files, each checked against its git blob hash; the 14 files of m13_4_1_receipt.json against their SHA-256)",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3"
+ },
+ "sha256": {
+  "scripts/m13_4_1_maintainer_recompute.py": "48412dbe27ae6732bb6abbfb2c44114b7d5ce301716153eb32a5655d6047a838",
+  "data/m13_4_1_maintainer_recompute.json": "c9b7c74cd4dff34971c9d05052d0d135b747b6036c22a448cad66d7a5e18fdad"
+ },
+ "commands": [
+  "python3 openwave/xperiments/m13_emergence/research/scripts/m13_4_1_maintainer_recompute.py --selftest --data <results/m13_4_1> --receipt openwave/xperiments/m13_emergence/research/data/m13_4_1_receipt.json --summary openwave/xperiments/m13_emergence/research/data/m13_4_1_summary.json --out openwave/xperiments/m13_emergence/research/data/m13_4_1_maintainer_recompute.json --pilot"
+ ],
+ "exit_codes": "0",
+ "note": "The script checks the SHA-256 of the 14 receipt files before it reads them. Its self-test sends clean outgoing and inward waves of two masses and three multipoles through its own spectral route and requires the outgoing ones to be counted and the inward ones not. It uses numpy only. None of the author's code was run; the author's replay script was read as text by a separate AI agent and not executed. Values taken as stored, and not recomputed, are listed in the script's header and in section 6 of the review."
+}
