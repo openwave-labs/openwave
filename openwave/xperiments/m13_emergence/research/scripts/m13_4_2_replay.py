@@ -355,6 +355,7 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float, *, by
         "verified_pos": 0.0, "singlet_pos": 0.0,
         "kk_verified_pos_share": None, "singlet_pos_share": None,
         "n_reached_lag": 0, "n_reached_disp": 0, "n_pass_disp": 0,
+        "power_reached_disp": 0.0,
     }
     if not isinstance(kk_traces, dict):
         reasons.append("missing_kk_traces")
@@ -406,6 +407,7 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float, *, by
     n_reached_lag = 0
     n_reached_disp = 0
     n_pass_disp = 0
+    power_reached_disp = 0.0
     seen_ids: set[str] = set()
 
     for ch in channels:
@@ -478,6 +480,7 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float, *, by
             k_eff = invert_hankel_phase(int(ell), float(dphi[k]), R1_SHELL_FPI, R2_SHELL_FPI)
             if k_eff is None:
                 continue
+            power_reached_disp += float(pos_k[k])
             om_k = float(omega[k])
             disp_err = abs(om_k * om_k - k_eff * k_eff - float(mass) ** 2) / (om_k * om_k)
             if disp_err <= 0.15 + EQ_EPS:
@@ -517,6 +520,7 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float, *, by
         "n_reached_lag": int(n_reached_lag),
         "n_reached_disp": int(n_reached_disp),
         "n_pass_disp": int(n_pass_disp),
+        "power_reached_disp": float(power_reached_disp),
     })
     return out
 
@@ -553,14 +557,15 @@ def validate_pre_exec(pre: Any) -> list[str]:
     if not isinstance(mut, dict):
         errs.append("pre_exec_missing_pvar_mutation")
     else:
-        b = mut.get("baseline") or {}
-        na = mut.get("noang_mut") or {}
-        dm = mut.get("pde_damp_mut") or {}
-        for tag, blk, pred in (
-            ("baseline", b, lambda x: 0.0 <= x < 5e-4),
-            ("noang", na, lambda x: x > 0.05),
-            ("pde_damp", dm, lambda x: x > 0.05),
+        for tag, key, pred in (
+            ("baseline", "baseline", lambda x: 0.0 <= x < 5e-4),
+            ("noang", "noang_mut", lambda x: x > 0.05),
+            ("pde_damp", "pde_damp_mut", lambda x: x > 0.05),
         ):
+            blk = mut.get(key)
+            if not isinstance(blk, dict):
+                errs.append(f"pre_exec_mut_{tag}_not_dict")
+                continue
             for sh in ("bal1_var", "bal2_var"):
                 val = blk.get(sh)
                 if not (is_finite_num(val) and pred(float(val))):
@@ -927,6 +932,7 @@ def evaluate_m13_4_2(
     summary: Any = None,
     receipt_errors: list[str] | None = None,
     summary_load_error: str | None = None,
+    summary_checked: bool = False,
 ) -> dict[str, Any]:
     g1_reasons = validate_pre_exec(pre_exec)
     g2_int_reasons: list[str] = []
@@ -1107,12 +1113,16 @@ def evaluate_m13_4_2(
     else:
         prio, verdict = 4, VERDICT_P4
 
-    if summary is not None or summary_load_error is not None:
+    if summary_checked or summary is not None or summary_load_error is not None:
         if summary_load_error is None:
-            if not isinstance(summary, dict) or summary.get("verdict") != verdict or summary.get("priority") != prio:
-                sum_mismatches.append(f"summary_verdict_mismatch({summary.get('verdict') if isinstance(summary, dict) else None}!={verdict})")
+            if not isinstance(summary, dict):
+                sum_mismatches.append("summary_not_dict_or_null")
+            elif summary.get("verdict") != verdict or summary.get("priority") != prio:
+                sum_mismatches.append(f"summary_verdict_mismatch({summary.get('verdict')}!={verdict})")
+            elif not isinstance(summary.get("scalars"), dict):
+                sum_mismatches.append("summary_scalars_not_dict")
             else:
-                sc_s = summary.get("scalars") or {}
+                sc_s = summary["scalars"]
                 for k, v in scalars.items():
                     vs = sc_s.get(k)
                     if isinstance(v, bool) or v is None:
@@ -1464,16 +1474,18 @@ def run_self_test() -> int:
                      and kk10["n_reached_lag"] > 5 and kk10["kk_verified_pos_share"] < 0.05
                      and kk10_nolag["kk_verified_pos_share"] >= 0.60))
 
-    # 11. TRUE single-fault dispersion-only fail: unambiguous positive-phase interior bins that
-    #     PASS lag (n_reached_disp > 5) and fail ONLY dispersion (share < 0.01)!
+    # 11. TRUE single-fault dispersion-only fail: >= 60% of positive denominator reaches
+    #     dispersion check after passing lag & Hankel inversion, yet verified share < 0.01!
     p, g, r = _make_clean_bundle()
     for k in ("R1_A_fast", "R2_A_fast", "G6_A_fast"):
-        r[k] = _make_synth_run(k, disp_mass_override=5.0, om_w_override=0.8)
+        r[k] = _make_synth_run(k, disp_mass_override=5.0, om_w_override=1.2)
     res11 = evaluate_m13_4_2(p, g, r)
     kk11 = analyze_kk_traces(r["R2_A_fast"]["kk_traces"], r["R2_A_fast"]["H0"], r["R2_A_fast"]["per_step_extrema"]["W2_win_step"])
     check("11_true_single_fault_dispersion_only_p4", res11, VERDICT_P4,
           lambda x: (list(_only_reasons(x).keys()) == ["G3_physical"]
-                     and kk11["n_reached_disp"] > 5 and kk11["kk_verified_pos_share"] < 0.01))
+                     and kk11["denom_pos"] > 0.0
+                     and (kk11["power_reached_disp"] / kk11["denom_pos"]) >= 0.60
+                     and kk11["kk_verified_pos_share"] < 0.01))
 
     # 12. TRUE single-fault clean physical miss (dQ_mid=0.20 ONLY; dQ_outer & half-ball balance clean!) -> P4
     p, g, r = _make_clean_bundle()
@@ -1571,28 +1583,48 @@ def run_self_test() -> int:
     check("27_invalid_kk_vector_n0_rejected_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
           lambda x: any("kk_bad_channel_meta" in s for s in x["reasons"]["G3_integrity"]))
 
-    # 28. Receipt missing mandatory 'bytes' field rejected -> P2
-    p, g, r = _make_clean_bundle()
+    # 28. True single-fault receipt missing 'bytes' on complete 6-file archive -> P2
     import tempfile
+    p, g, r = _make_clean_bundle()
     with tempfile.TemporaryDirectory() as td:
         tdp = Path(td)
-        (tdp / "pre_exec.json").write_text("{}", encoding="utf-8")
-        ok_r, errs_r = verify_receipt(tdp, {"files": {"pre_exec.json": {"sha256": hashlib.sha256(b"{}").hexdigest()}}})
+        (tdp / "raw").mkdir()
+        fmap = {}
+        for rel, obj in [("pre_exec.json", p), ("g6_audit.json", g)] + [(f"raw/{k}.json", r[k]) for k in ALL_KEYS]:
+            raw_b = strict_json_dumps(obj).encode("utf-8")
+            (tdp / rel).write_bytes(raw_b)
+            fmap[rel] = {"sha256": hashlib.sha256(raw_b).hexdigest(), "bytes": len(raw_b)}
+        del fmap["pre_exec.json"]["bytes"]
+        ok_r, errs_r = verify_receipt(tdp, {"files": fmap})
     total += 1
-    if (not ok_r) and any("receipt_bytes_mismatch:pre_exec.json" in e for e in errs_r):
+    if (not ok_r) and errs_r == ["receipt_bytes_mismatch:pre_exec.json"]:
         passed += 1
-        print(f"  [PASS] {'28_receipt_missing_bytes_rejected':52s} -> {errs_r[0]}")
+        print(f"  [PASS] {'28_single_fault_receipt_missing_bytes_p2':52s} -> {errs_r[0]}")
     else:
-        print(f"  [FAIL] {'28_receipt_missing_bytes_rejected':52s} -> ok={ok_r} errs={errs_r}")
+        print(f"  [FAIL] {'28_single_fault_receipt_missing_bytes_p2':52s} -> ok={ok_r} errs={errs_r}")
 
-    # 29. Strict RFC-8259 rejects NaN/Inf
+    # 29. Non-dict mutation block & literal null / non-dict summary scalars -> clean P1/P2 (no AttributeError)
+    p, g, r = _make_clean_bundle()
+    p["pvar_sensitivity_mutation"]["baseline"] = [1]
+    res29a = evaluate_m13_4_2(p, g, r)
+    p, g, r = _make_clean_bundle()
+    res29b = evaluate_m13_4_2(p, g, r, summary=None, summary_checked=True)
+    res29c = evaluate_m13_4_2(p, g, r, summary={"verdict": VERDICT_P3, "priority": 3, "scalars": [1]}, summary_checked=True)
+    total += 1
+    if res29a["verdict"] == VERDICT_P1 and res29b["verdict"] == VERDICT_P2 and res29c["verdict"] == VERDICT_P2:
+        passed += 1
+        print(f"  [PASS] {'29_non_dict_blocks_and_null_summary_p1_p2':52s} -> P1 / P2 / P2 (zero AttributeError)")
+    else:
+        print(f"  [FAIL] {'29_non_dict_blocks_and_null_summary_p1_p2':52s} -> {res29a['priority']}/{res29b['priority']}/{res29c['priority']}")
+
+    # 30. Strict RFC-8259 rejects NaN/Inf
     total += 1
     try:
         strict_json_loads('{"x": NaN}')
-        print(f"  [FAIL] {'29_rfc8259_rejects_nan':52s}")
+        print(f"  [FAIL] {'30_rfc8259_rejects_nan':52s}")
     except ValueError:
         passed += 1
-        print(f"  [PASS] {'29_rfc8259_rejects_nan':52s} -> ValueError raised")
+        print(f"  [PASS] {'30_rfc8259_rejects_nan':52s} -> ValueError raised")
 
     print(f"\nFixture summary: {passed}/{total} PASSED.")
     return 0 if passed == total else 1
@@ -1635,7 +1667,8 @@ def main(argv: list[str] | None = None) -> int:
         summary, summary_load_err = safe_load_json(args.summary_json)
 
     res = evaluate_m13_4_2(
-        pre, g6a, runs, summary=summary, receipt_errors=receipt_errs, summary_load_error=summary_load_err
+        pre, g6a, runs, summary=summary, receipt_errors=receipt_errs,
+        summary_load_error=summary_load_err, summary_checked=(args.summary_json is not None),
     )
     if args.write_summary is not None:
         out_sum = {
