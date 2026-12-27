@@ -538,9 +538,11 @@ def _eval_c_rebound_physical(obs: dict[str, Any]) -> dict[str, Any]:
         if not ooc_ok:
             reasons.append(f"out_of_core_fail({ooc:.4f}>=0.25)")
 
-    passed = half_ok and reb_min_ok and reb_init_ok and ooc_ok
+    rebound_event = bool(half_ok and reb_min_ok and reb_init_ok)
+    passed = rebound_event and ooc_ok
     return {
         "pass": passed,
+        "rebound_event": rebound_event,
         "half_ok": half_ok,
         "reb_min_ok": reb_min_ok,
         "reb_init_ok": reb_init_ok,
@@ -1587,9 +1589,9 @@ def evaluate_m13_4b(
 
     # R1 / R2 event-status & out-of-core side-of-limit agreement on C_rebound -> P1 if disagreement
     if "R1_C_rebound" in g5_run_evals and "R2_C_rebound" in g5_run_evals:
-        if g5_run_evals["R1_C_rebound"]["pass"] != g5_run_evals["R2_C_rebound"]["pass"]:
+        if g5_run_evals["R1_C_rebound"]["rebound_event"] != g5_run_evals["R2_C_rebound"]["rebound_event"]:
             g4_reasons.append(
-                f"C_rebound_R1_R2_event_disagreement(R1={g5_run_evals['R1_C_rebound']['pass']},R2={g5_run_evals['R2_C_rebound']['pass']})"
+                f"C_rebound_R1_R2_event_disagreement(R1={g5_run_evals['R1_C_rebound']['rebound_event']},R2={g5_run_evals['R2_C_rebound']['rebound_event']})"
             )
         if g5_run_evals["R1_C_rebound"]["ooc_ok"] != g5_run_evals["R2_C_rebound"]["ooc_ok"]:
             g4_reasons.append(
@@ -2905,6 +2907,24 @@ def run_self_test() -> int:
         evaluate_m13_4b(pre32, g6m32, runs32),
         VERDICT_P4B,
         lambda r: r["primary_integrity_ok"] and r["gates"]["G6"] and len(r["reasons"]["G2_integrity"]) == 0 and any("nontrivial_half_deg(1,-1)" in s for s in r["reasons"]["G2_physical"]),
+    )
+
+    # 33. C_rebound R1/R2 rebound_event disagreement masked by shared OOC failure -> must still route to P1!
+    pre33, g6m33, runs33 = _make_clean_bundle()
+    for k in ("R1_C_rebound", "G6_C_rebound", "R2_C_rebound"):
+        runs33[k] = _make_synth_run(
+            k,
+            d_min_rebound=0.50,
+            d_rebound_target=1.15 if k.startswith("R2") else 0.44,
+            out_of_core_target=0.30,
+            w_proj_evol_frac=2.8e-4,
+            max_hik=0.005,
+        )
+    check(
+        "33_c_rebound_R1_R2_event_disagree_both_ooc_fail_p1",
+        evaluate_m13_4b(pre33, g6m33, runs33),
+        VERDICT_P1,
+        lambda r: any("C_rebound_R1_R2_event_disagreement" in s for s in r["reasons"]["G4"]),
     )
 
     print(f"\nFixture summary: {tests_passed}/{tests_total} PASSED.")
