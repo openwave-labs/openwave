@@ -1,0 +1,112 @@
+{
+  "verdicts": {
+    "row1": {
+      "priority": 1,
+      "verdict": "INCONCLUSIVE \u2014 NUMERICS",
+      "num_ok": false,
+      "audit_ok": false,
+      "phys_ok": false,
+      "num_reasons": [
+        "fd_grad_err(0.0010274731064300329)",
+        "R1_z_pt0_hysteresis",
+        "R1_z_pt1_bad_deg",
+        "R1_z_pt1_occupancy",
+        "R1_z_pt1_hysteresis",
+        "R1_z_pt1_bridge_code_check(admissible)",
+        "R1_z_pt2_bad_deg",
+        "R1_z_pt2_occupancy",
+        "R1_z_pt2_bridge_code_check(admissible)",
+        "R1_z_pt3_bad_deg",
+        "R1_z_pt3_occupancy",
+        "R1_z_pt3_bridge_code_check(admissible)",
+        "R1_diag_pt0_hysteresis",
+        "R1_diag_pt1_hysteresis",
+        "R1_diag_pt2_bad_deg",
+        "R1_diag_pt2_occupancy",
+        "R1_diag_pt2_bridge_code_check(admissible)",
+        "R1_diag_pt3_bad_deg",
+        "R1_diag_pt3_occupancy",
+        "R1_diag_pt3_bridge_code_check(admissible)",
+        "R1_snap_wrong_deg([0, 0, 0]!=B1)",
+        "R1_snap_stationarity(9.64e-01)",
+        "R1_snap_B_int_drift(-0.00000)",
+        "R1_snap_nonpositive_energy_or_radius",
+        "R1_dyn_S1_sub_z:pre_proj_defect(6.97e-08,1.80e-05)",
+        "R1_dyn_S1_sub_diag:pre_proj_defect(7.81e-08,1.84e-05)",
+        "R1_dyn_S1_sup_z:pre_proj_defect(2.16e-07,5.26e-05)",
+        "R3_dyn_S1_sup_z:pre_proj_defect(2.16e-07,5.26e-05)"
+      ],
+      "audit_reasons": [
+        "g6_row1_barrier_disagree",
+        "g6_row1_barrier_side_flip",
+        "g6_S1_sub_z_native_fail",
+        "g6_S1_sup_z_native_fail"
+      ],
+      "phys_reasons": [
+        "R1_z_barrier_too_low(-1.000)",
+        "R1_diag_barrier_too_low(-1.000)"
+      ]
+    },
+    "rows13_14": {
+      "priority": 3,
+      "verdict": "PASSES ON P282 BENCHMARK",
+      "num_ok": true,
+      "audit_ok": true,
+      "phys_ok": true,
+      "num_reasons": [],
+      "audit_reasons": [],
+      "phys_reasons": []
+    },
+    "row16": {
+      "priority": 1,
+      "verdict": "INCONCLUSIVE \u2014 NUMERICS",
+      "num_ok": false,
+      "audit_ok": false,
+      "phys_ok": true,
+      "num_reasons": [
+        "R2_B2_sep11:stationarity(2.64e-04)",
+        "setA_ctrl_unexpectedly_bound"
+      ],
+      "audit_reasons": [
+        "g6_D2_A3_native_fail"
+      ],
+      "phys_reasons": []
+    },
+    "row17": {
+      "priority": 2,
+      "verdict": "AUDIT CONFLICT \u2014 UNRESOLVED",
+      "num_ok": true,
+      "audit_ok": false,
+      "phys_ok": true,
+      "num_reasons": [],
+      "audit_reasons": [
+        "g6_D4_A3_native_fail"
+      ],
+      "phys_reasons": []
+    }
+  },
+  "scalars": {
+    "rows13_14_mu_ratio_min": -1.4430881472563248,
+    "rows13_14_mu_ratio_conv": -1.5254592332851467,
+    "rows13_14_g_A_pcac_full": 0.8209253409483339,
+    "rows13_14_r2_n_full_fm2": -0.24761088278692336,
+    "rows13_14_r_p_fm": 0.69605776725997,
+    "rows13_14_Delta_N_MeV": 392.3040493219607,
+    "rows13_14_delta_E_em_MeV": 1.1526081749972672,
+    "rows13_14_r_flip_fm": 0.5363259818715393,
+    "rows13_14_Lam_tot": 0.3532973983815602,
+    "row16_R2_E1": 14.551283210766591,
+    "row16_R2_E2_torus": 27.841534686508453,
+    "row16_R2_E2_sep11": 27.841536622093336,
+    "row16_R2_Delta_cl_MeV": 116.51933231628506,
+    "row16_R2_Qd_fm2": 0.04551283439973386,
+    "row16_setA_Delta_cl": 3.5958694868842705e-12,
+    "row17_R2_E3_per_B": 13.499804161248449,
+    "row17_R2_E4_per_B": 13.180807649031722,
+    "row17_R2_gap3_MeV": 174.95066021014418,
+    "row17_R2_gap4_MeV": 215.05777509077842,
+    "row1_R2_split_z_d12_frac": 0.9802022986029713,
+    "row1_R2_split_diag_d12_frac": 1.0306420136389562,
+    "row1_fd_grad_rel_err": 0.0010274731064300329
+  }
+}

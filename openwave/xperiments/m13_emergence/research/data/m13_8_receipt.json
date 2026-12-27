@@ -1,0 +1,23 @@
+{
+  "task": "M13.8",
+  "candidate_pin": "5f409928a37a2bb99b100a798d293ae198895e66",
+  "solver_pins": {
+    "pass1_prerun_pin": "f2913704f5fc0bf97585dc789fb948511131637e",
+    "pass1_vram_offload_pin": "c986f27a272a76f977746d4c491bdcf6a35e9567",
+    "pass2_fix_pin": "e5007432e2d1786f3e3666eee9b5cdc4062be661"
+  },
+  "files": {
+    "m13_8_pass1_raw.json": {
+      "sha256": "f2cee155f03b00e9fbffd91c66fba3694007c7d8fc74f7973fb41442dbfa5d38",
+      "bytes": 4789728,
+      "gz_sha256": "bd34e3a17c53328cf57b40acdcf5b9689217cfb20cf15a8069f12e9efa3367f1",
+      "gz_bytes": 1778058
+    },
+    "m13_8_final_raw.json": {
+      "sha256": "1074b490fa1cd010593cfa801cdd3e956b28672fff5a989399266f4e4a692830",
+      "bytes": 6055770,
+      "gz_sha256": "3e0b1affe38fcc483418e86bde6613a64044e0ed4608c7ff5afbc87ea895c6d6",
+      "gz_bytes": 1819146
+    }
+  }
+}
