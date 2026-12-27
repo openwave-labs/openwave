@@ -1,0 +1,34 @@
+{
+  "schema_version": "m13_4b_v2",
+  "verdict": "ANNIHILATION TO RADIATION ON 5D PARENT P282",
+  "priority": 3,
+  "priority_label": "3",
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true
+  },
+  "scalars": {
+    "R2_A_close_W2_over_H0": 0.9768254225285488,
+    "R2_A_close_H_chi1_over_H0": 0.011488839722084414,
+    "R2_A_close_W2_win_over_H0": 0.6986392589107667,
+    "R2_A_close_kk_verified_pos_share": 0.8118197037556802,
+    "R2_A_close_singlet_pos_share": 0.012665498926814619,
+    "R2_A_close_t_ann": 4.85,
+    "R2_A_far_W2_over_H0": 0.9792850072522865,
+    "R2_A_far_H_chi1_over_H0": 0.010298543088482668,
+    "R2_A_far_W2_win_over_H0": 0.8353970935323609,
+    "R2_A_far_kk_verified_pos_share": 0.6107190208559536,
+    "R2_A_far_singlet_pos_share": 0.04382590799753203,
+    "R2_A_far_t_ann": 5.6,
+    "t_ann_diff": 0.75,
+    "signed_clock_sep": 0.7936419885897933,
+    "R2_C_rebound_d0": 1.2001162881446894,
+    "R2_C_rebound_d_late": 4.524014185670236,
+    "R2_C_rebound_d_rebound": 3.9895380422843987,
+    "R2_C_rebound_out_of_core_frac": 0.0011986108941136968
+  }
+}
