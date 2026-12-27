@@ -1,27 +1,31 @@
 #!/usr/bin/env python3
 """
-M13.4.2 Hardened Raw-Series Replay Verifier & Exposing Mutation Suite.
+M13.4.2 Hardened Raw-Series Replay Verifier & Single-Fault Exposing Mutation Suite.
 
 Standalone verifier (Python 3 stdlib + NumPy only; single-thread BLAS pinned;
 zero repo-internal imports; strict RFC-8259 JSON parsing rejecting NaN/Inf;
-transparent .json.gz support verifying exact decompressed byte SHA-256).
+transparent .json.gz support verifying exact decompressed byte SHA-256 & length).
 
-Key hardening over M13.4.1 (closing all #852 § 4 review items):
+Key hardening over M13.4.1 (closing all #852 § 4 and D17 review items):
   - Lean 4-run prospective fresh-arm roster (A_fast: v = +/-0.30, d0 = 1.30 f_pi^-1):
     R1_A_fast, R2_A_fast, dt2_A_fast (T=5 prefix, kk_applicable=False), G6_A_fast
-  - Explicit mixed-instrument metadata gated in every run JSON:
-    balance_and_G3a_flux == "P_var", inbound_G3b_G3c_flux == "P_band",
-    r1_fpi == 1.50, r2_fpi == 1.90, quintic_C2, taper_halfwidth_fpi == 0.05
-  - Shell ledgers (W_chi1, W_chi2), max dual-shell P_var balances, inbound W2_in,
-    and the matched 1601-point Hann-windowed W2_win_step are recomputed DIRECTLY
-    from compact per-step step_series arrays (<= 4001 samples/run)
+  - Exact 17-digit P282 unit conversion f = 92.4 / (775.26 / sqrt(LAM1)) = 0.2235951412633094
+    and pinned Ny=24 discrete KK eigenbasis masses (pion, singlet, vectors n=1..5)
+  - Explicit mixed-instrument metadata + rung/arm/solver_family gated in every run JSON:
+    balance_and_G3a_flux == "P_var" (full-action YM+CS Noether flux),
+    inbound_G3b_G3c_flux == "P_band", r1=1.50, r2=1.90, quintic_C2, delta=0.05
+  - Shell ledgers (W_chi1, W_chi2), dual-shell P_var balances, inbound W2_in, and
+    the matched 1601-point Hann-windowed W2_win_step recomputed directly from compact
+    per-step step_series arrays and cross-checked against ALL snapshot series & extrema
+  - Stored per-step extrema (Gauss, W_proj_evol, high_k, min_core_rms_width) verified
+    non-negative and cross-checked to bound snapshot series (Gauss is stored per-step only)
   - Tight P_var conservation budgets: < 1.0e-3 on R1/G6, < 5.0e-4 on R2/dt2
-  - Numeric inequality checks on pre_exec.json (including runnable P_var mutation)
-    and g6_audit.json (independent spatial-operator & 2nd-order integrator checks)
-  - G2 global triple-charge checked across ALL recorded snapshots (not just final)
-  - Strict P1 -> P2 -> P3 -> P4 verdict precedence: P1 primary integrity ALWAYS
-    evaluated before P2 receipt/audit mismatch; bad receipt NEVER returns P3
-  - Dedicated single-fault exposing fixtures for every gate clause
+  - Numeric inequality checks on pre_exec.json (incl. full-action var_energy_work_err
+    & runnable P_var mutation) and g6_audit.json (independent 2x2 SU(2) spatial solver)
+  - G2 global triple-charge checked across ALL recorded snapshots; post-fade admissible
+    missing half-degree (null) routes to Priority 1 (integrity), not P4 (physical miss)
+  - Strict P1 -> P2 -> P3 -> P4 precedence even on corrupt/malformed receipt/summary files
+  - Verified single-fault exposing fixture suite asserting predicate reachability
 """
 from __future__ import annotations
 
@@ -38,7 +42,6 @@ for _blas_var in (
     os.environ.setdefault(_blas_var, "1")
 
 import argparse
-import copy
 import gzip
 import hashlib
 import json
@@ -50,14 +53,18 @@ from typing import Any
 import numpy as np
 
 # ---------------------------------------------------------------------------
-# Frozen M13.4.2 Specification Constants
+# Frozen M13.4.2 Specification Constants (exact full-precision P282 values)
 # ---------------------------------------------------------------------------
 SCHEMA_VERSION = "m13_4_2_v1"
 
-F_PI_OVER_MU = 0.223595
-M_PI_OVER_MU = 0.337740
-M_PI_FPI = M_PI_OVER_MU / F_PI_OVER_MU
-Y_CIGAR = 1.153731
+LAM1 = 3.5194559625500417
+UNIT_MEV = 775.26 / math.sqrt(LAM1)
+F_PI_OVER_MU = 92.4 / UNIT_MEV          # 0.2235951412633094 (matches primary & G6)
+M_PI_OVER_MU = 139.57 / UNIT_MEV        # 0.33773997690606156
+M_PI_FPI = 139.57 / 92.4                # 1.5104978354978353
+Y_CIGAR = 1.153730541483533
+# Exact discrete Ny=24 Sturm-Liouville massive vector KK eigenvalues sqrt(lam_n) / F_PI_OVER_MU
+M_VEC_NY24_FPI = (8.37796009, 14.04088379, 19.82187548, 25.54164348, 31.18826644)
 
 V_FAST = 0.30
 D0_FAST_FPI = 1.30
@@ -78,9 +85,13 @@ VERDICT_P2 = "AUDIT CONFLICT — UNRESOLVED"
 VERDICT_P3 = "ANNIHILATION TO RADIATION ON 5D PARENT P282"
 VERDICT_P4 = "HONEST NEGATIVE / ALTERNATIVE"
 
+PRIMARY_SOLVER_FAMILY = "primary_rkmk4_quaternion"
+G6_SOLVER_FAMILY = "g6_indep_2x2_su2_verlet_midpoint_cs"
+
 ROSTER: dict[str, dict[str, Any]] = {
     "R1_A_fast": {
         "rung": "R1", "arm": "A_fast", "is_primary": True,
+        "solver_family": PRIMARY_SOLVER_FAMILY,
         "Nr": 288, "Nz": 576, "Ny": 24, "R_cigar": 31.5,
         "h_rz_cigar": 31.5 / 288, "dy_cigar": 2.0 * Y_CIGAR / 24,
         "dt_solver_fpi": 0.0025, "T_fpi": 10.0,
@@ -88,6 +99,7 @@ ROSTER: dict[str, dict[str, Any]] = {
     },
     "R2_A_fast": {
         "rung": "R2", "arm": "A_fast", "is_primary": True,
+        "solver_family": PRIMARY_SOLVER_FAMILY,
         "Nr": 360, "Nz": 720, "Ny": 24, "R_cigar": 31.5,
         "h_rz_cigar": 31.5 / 360, "dy_cigar": 2.0 * Y_CIGAR / 24,
         "dt_solver_fpi": 0.0025, "T_fpi": 10.0,
@@ -95,6 +107,7 @@ ROSTER: dict[str, dict[str, Any]] = {
     },
     "dt2_A_fast": {
         "rung": "dt2", "arm": "A_fast", "is_primary": True,
+        "solver_family": PRIMARY_SOLVER_FAMILY,
         "Nr": 360, "Nz": 720, "Ny": 24, "R_cigar": 31.5,
         "h_rz_cigar": 31.5 / 360, "dy_cigar": 2.0 * Y_CIGAR / 24,
         "dt_solver_fpi": 0.00125, "T_fpi": 5.0,
@@ -102,6 +115,7 @@ ROSTER: dict[str, dict[str, Any]] = {
     },
     "G6_A_fast": {
         "rung": "G6", "arm": "A_fast", "is_primary": False,
+        "solver_family": G6_SOLVER_FAMILY,
         "Nr": 288, "Nz": 576, "Ny": 24, "R_cigar": 31.5,
         "h_rz_cigar": 31.5 / 288, "dy_cigar": 2.0 * Y_CIGAR / 24,
         "dt_solver_fpi": G6_NATIVE_DT_FPI, "T_fpi": 10.0,
@@ -206,6 +220,16 @@ def strict_json_load_file(path: Path) -> Any:
     return strict_json_loads(raw.decode("utf-8"))
 
 
+def safe_load_json(path: Path) -> tuple[Any, str | None]:
+    try:
+        raw = _read_raw_or_gz_bytes(path)
+        if raw is None:
+            return None, f"file_not_found:{path.name}"
+        return strict_json_loads(raw.decode("utf-8")), None
+    except (OSError, ValueError, EOFError, UnicodeDecodeError, gzip.BadGzipFile) as exc:
+        return None, f"json_load_error:{path.name}:{type(exc).__name__}"
+
+
 def strict_json_dumps(obj: Any) -> str:
     return json.dumps(obj, indent=2, allow_nan=False)
 
@@ -308,9 +332,30 @@ def _wrap_neg_pi_pos_pi(x: float) -> float:
     return math.pi if y <= -math.pi else y
 
 
-def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float) -> dict[str, Any]:
+def _validate_kk_channel_basis(sp: Any, n_lvl: Any, ell: Any, mass: Any, pcomp: Any) -> bool:
+    if not (is_exact_int(ell) and 0 <= int(round(float(ell))) <= 8 and is_exact_int(n_lvl) and is_finite_num(mass)):
+        return False
+    nv = int(round(float(n_lvl)))
+    mv = float(mass)
+    if sp == "pion":
+        return nv == 0 and abs(mv - M_PI_FPI) <= 1e-4 and pcomp == "E"
+    if sp == "singlet":
+        return nv == 0 and abs(mv) <= 1e-12 and pcomp == "E"
+    if sp == "vector":
+        return 1 <= nv <= 5 and abs(mv - M_VEC_NY24_FPI[nv - 1]) <= 2e-3 and pcomp in ("E", "F")
+    return False
+
+
+def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float, *, bypass_lag: bool = False) -> dict[str, Any]:
     reasons: list[str] = []
-    out: dict[str, Any] = {"ok": False, "parseval_ok": False, "reasons": reasons}
+    out: dict[str, Any] = {
+        "ok": False, "parseval_ok": False, "reasons": reasons,
+        "W2_win_recomputed": float(W2_win_recomputed),
+        "denom_pos": 0.0, "resolved_pos": 0.0, "rem_pos": 0.0,
+        "verified_pos": 0.0, "singlet_pos": 0.0,
+        "kk_verified_pos_share": None, "singlet_pos_share": None,
+        "n_reached_lag": 0, "n_reached_disp": 0, "n_pass_disp": 0,
+    }
     if not isinstance(kk_traces, dict):
         reasons.append("missing_kk_traces")
         return out
@@ -358,6 +403,9 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float) -> di
     resolved_pos = 0.0
     verified_pos = 0.0
     singlet_pos = 0.0
+    n_reached_lag = 0
+    n_reached_disp = 0
+    n_pass_disp = 0
     seen_ids: set[str] = set()
 
     for ch in channels:
@@ -369,10 +417,8 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float) -> di
         ell = ch.get("ell")
         n_lvl = ch.get("n")
         mass = ch.get("mass_fpi")
-        pcomp = ch.get("phase_component", "E")
-        if not (isinstance(cid, str) and cid not in seen_ids and sp in ("pion", "vector", "singlet")
-                and is_exact_int(ell) and 0 <= int(ell) <= 8 and is_exact_int(n_lvl) and 0 <= int(n_lvl) <= 5
-                and is_finite_num(mass) and float(mass) >= 0.0 and pcomp in ("E", "F")):
+        pcomp = ch.get("phase_component")
+        if not (isinstance(cid, str) and cid and cid not in seen_ids and _validate_kk_channel_basis(sp, n_lvl, ell, mass, pcomp)):
             reasons.append(f"kk_bad_channel_meta:{cid}")
             return out
         seen_ids.add(cid)
@@ -423,16 +469,19 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float) -> di
                 continue
             if ambig[k - 1] or ambig[k] or ambig[k + 1]:
                 continue
+            n_reached_lag += 1
             tau_g = (dphi[k + 1] - dphi[k - 1]) / (2.0 * dw)
             sig_t = 0.5 * abs(((dphi[k + 1] - dphi[k]) / dw) - ((dphi[k] - dphi[k - 1]) / dw))
-            if not (tau_g - sig_t > 0.0):
+            if not bypass_lag and not (tau_g - sig_t > 0.0):
                 continue
+            n_reached_disp += 1
             k_eff = invert_hankel_phase(int(ell), float(dphi[k]), R1_SHELL_FPI, R2_SHELL_FPI)
             if k_eff is None:
                 continue
             om_k = float(omega[k])
             disp_err = abs(om_k * om_k - k_eff * k_eff - float(mass) ** 2) / (om_k * om_k)
             if disp_err <= 0.15 + EQ_EPS:
+                n_pass_disp += 1
                 verified_pos += float(pos_k[k])
 
     parseval_res_err = abs(w_res_spec - w_res_time) / H0
@@ -465,6 +514,9 @@ def analyze_kk_traces(kk_traces: Any, H0: float, W2_win_recomputed: float) -> di
         "singlet_pos": float(singlet_pos),
         "kk_verified_pos_share": float(share),
         "singlet_pos_share": float(sing_share),
+        "n_reached_lag": int(n_reached_lag),
+        "n_reached_disp": int(n_reached_disp),
+        "n_pass_disp": int(n_pass_disp),
     })
     return out
 
@@ -478,19 +530,19 @@ def validate_pre_exec(pre: Any) -> list[str]:
         return ["pre_exec_missing_or_bad_schema"]
     for k in ("pure_gauge_max_err_e", "pure_gauge_max_err_S", "pure_gauge_max_err_Pvar", "pure_gauge_max_err_Q"):
         v = pre.get(k)
-        if not (is_finite_num(v) and float(v) < 1e-10):
+        if not (is_finite_num(v) and 0.0 <= float(v) < 1e-10):
             errs.append(f"pre_exec_{k}_fail({v})")
     for k in ("face_bc_minus_Y_err", "face_bc_plus_Y_err"):
         v = pre.get(k)
-        if not (is_finite_num(v) and float(v) < 1e-12):
+        if not (is_finite_num(v) and 0.0 <= float(v) < 1e-12):
             errs.append(f"pre_exec_{k}_fail({v})")
     for k, lim in (("unproj_gauss_order", 3.5), ("unproj_energy_order", 3.5)):
         v = pre.get(k)
         if not (is_finite_num(v) and float(v) > lim):
             errs.append(f"pre_exec_{k}_fail({v})")
-    for k, lim in (("unproj_gauss_err_fine", 1e-6), ("unproj_energy_err_fine", 1e-8)):
+    for k, lim in (("unproj_gauss_err_fine", 1e-6), ("unproj_energy_err_fine", 1e-8), ("var_energy_work_err", 1e-8)):
         v = pre.get(k)
-        if not (is_finite_num(v) and float(v) < lim):
+        if not (is_finite_num(v) and 0.0 <= float(v) < lim):
             errs.append(f"pre_exec_{k}_fail({v})")
     qdp, qff, bu = pre.get("static_single_Q_dP"), pre.get("static_single_Q_FF"), pre.get("static_single_B_U")
     if not (is_finite_num(qdp) and abs(float(qdp) - 1.0) <= 0.02 + EQ_EPS
@@ -505,7 +557,7 @@ def validate_pre_exec(pre: Any) -> list[str]:
         na = mut.get("noang_mut") or {}
         dm = mut.get("pde_damp_mut") or {}
         for tag, blk, pred in (
-            ("baseline", b, lambda x: x < 5e-4),
+            ("baseline", b, lambda x: 0.0 <= x < 5e-4),
             ("noang", na, lambda x: x > 0.05),
             ("pde_damp", dm, lambda x: x > 0.05),
         ):
@@ -522,7 +574,7 @@ def validate_g6_audit(g6a: Any, g6_run_obs: dict[str, Any] | None) -> list[str]:
         return ["g6_audit_missing_or_bad_schema"]
     if not (is_finite_num(g6a.get("native_dt_fpi")) and abs(float(g6a["native_dt_fpi"]) - G6_NATIVE_DT_FPI) <= 1e-12):
         errs.append(f"g6_audit_bad_native_dt({g6a.get('native_dt_fpi')})")
-    if not (isinstance(g6a.get("solver_family"), str) and "indep" in g6a["solver_family"]):
+    if g6a.get("solver_family") != G6_SOLVER_FAMILY:
         errs.append(f"g6_audit_bad_solver_family({g6a.get('solver_family')})")
     for k, lim in (
         ("pure_gauge_max_err_e", 1e-10),
@@ -536,7 +588,7 @@ def validate_g6_audit(g6a: Any, g6_run_obs: dict[str, Any] | None) -> list[str]:
         ("parseval_unit_err", 1e-10),
     ):
         v = g6a.get(k)
-        if not (is_finite_num(v) and float(v) < lim):
+        if not (is_finite_num(v) and 0.0 <= float(v) < lim):
             errs.append(f"g6_audit_{k}_fail({v})")
     vo = g6a.get("verlet_order")
     if not (is_finite_num(vo) and float(vo) > 1.8):
@@ -551,19 +603,22 @@ def validate_g6_audit(g6a: Any, g6_run_obs: dict[str, Any] | None) -> list[str]:
     return errs
 
 
-def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
-    spec = ROSTER[run_key]
+def validate_single_run(run_key: str, run: Any, *, spec_override: dict[str, Any] | None = None) -> dict[str, Any]:
+    spec = spec_override if spec_override is not None else ROSTER[run_key]
     g1_reasons: list[str] = []
     g4_single_reasons: list[str] = []
     out: dict[str, Any] = {
         "valid_schema": False, "g1_single_ok": False, "g1_reasons": g1_reasons,
         "g4_single_ok": False, "g4_single_reasons": g4_single_reasons, "obs": {},
     }
-    if not isinstance(run, dict) or run.get("schema_version") != SCHEMA_VERSION or run.get("run_key") != run_key:
+    if (not isinstance(run, dict) or run.get("schema_version") != SCHEMA_VERSION
+            or run.get("run_key") != run_key
+            or run.get("rung") != spec["rung"]
+            or run.get("arm") != spec["arm"]):
         g1_reasons.append(f"{run_key}:bad_header")
         return out
 
-    # Explicit mixed-instrument metadata validation
+    # Explicit mixed-instrument metadata + solver_family validation
     inst = run.get("instrument")
     if not isinstance(inst, dict):
         g1_reasons.append(f"{run_key}:missing_instrument_meta")
@@ -572,6 +627,7 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
         ("balance_and_G3a_flux", "P_var"),
         ("inbound_G3b_G3c_flux", "P_band"),
         ("taper_profile", "quintic_C2"),
+        ("solver_family", spec["solver_family"]),
     )
     for k, exp in expected_inst:
         if inst.get(k) != exp:
@@ -580,7 +636,7 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
         ("r1_fpi", R1_SHELL_FPI), ("r2_fpi", R2_SHELL_FPI),
         ("taper_halfwidth_fpi", TAPER_DELTA_FPI),
         ("dt_solver_fpi", spec["dt_solver_fpi"]), ("dt_rec_fpi", DT_REC_FPI),
-        ("arm_v", V_FAST), ("arm_d0_fpi", D0_FAST_FPI),
+        ("arm_v", spec.get("arm_v", V_FAST)), ("arm_d0_fpi", spec.get("arm_d0_fpi", D0_FAST_FPI)),
     ):
         v = inst.get(k)
         if not (is_finite_num(v) and abs(float(v) - exp) <= 1e-12):
@@ -613,7 +669,7 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
     n_snap = int(round(spec["T_fpi"] / DT_REC_FPI)) + 1
     dt_cig = spec["dt_solver_fpi"] / F_PI_OVER_MU
 
-    # Compact per-step arrays: recompute W_chi1, W_chi2, max_balance_r1/r2, W2_in, W2_win_step directly!
+    # Compact per-step arrays: recompute W_chi1, W_chi2, max_balance_r1/r2, W2_in, W2_win_step directly
     ss = run.get("step_series")
     if not isinstance(ss, dict):
         g1_reasons.append(f"{run_key}:missing_step_series")
@@ -631,6 +687,8 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
     if not bool(np.all(np.abs(s_idx - np.arange(n_steps + 1, dtype=np.float64)) <= 1e-12)):
         g1_reasons.append(f"{run_key}:bad_step_idx_grid")
         return out
+    if float(np.min(s_P2in)) < -1e-14:
+        g1_reasons.append(f"{run_key}:negative_step_P2_in({float(np.min(s_P2in)):.3e})")
 
     # Exact trapezoidal cumulative work and per-step shell balances recomputed directly from step_series
     W1_step = np.zeros(n_steps + 1, dtype=np.float64)
@@ -644,7 +702,7 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
     recomp_bal2 = float(np.max(np.abs(s_H2 + W2_step - s_H2[0]) / H0))
     recomp_W2_in_T = float(W2in_step[-1])
 
-    # Snapshot series validation
+    # Snapshot series & per-step extrema validation
     ser = run.get("series")
     ext = run.get("per_step_extrema")
     if not isinstance(ser, dict) or not isinstance(ext, dict):
@@ -657,7 +715,8 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
         return out
 
     req_f = ("Q_dP", "Q_FF", "H_chi1", "H_chi2", "W_chi1", "W_chi2", "W2_in", "max_e_chi1",
-             "Q_dP_left", "Q_dP_right", "Q_dP_omega_L", "Q_mid_cum", "Q_outer_cum", "min_z0_antipode", "high_k_frac")
+             "Q_dP_left", "Q_dP_right", "Q_dP_omega_L", "Q_mid_cum", "Q_outer_cum",
+             "min_z0_antipode", "high_k_frac", "W_proj_evol_cum")
     sv: dict[str, np.ndarray] = {}
     for k in req_f:
         v = as_finite_vec(ser.get(k), n_snap)
@@ -671,32 +730,63 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
         return out
     z1 = as_nullable_float_list(ser.get("z_core_1"), n_snap)
     z2 = as_nullable_float_list(ser.get("z_core_2"), n_snap)
+    w_snap = as_nullable_float_list(ser.get("core_rms_width_cigar"), n_snap)
     hd_l = as_nullable_int_list(ser.get("half_deg_L"), n_snap)
     hd_r = as_nullable_int_list(ser.get("half_deg_R"), n_snap)
-    if z1 is None or z2 is None or hd_l is None or hd_r is None:
+    if z1 is None or z2 is None or w_snap is None or hd_l is None or hd_r is None:
         g1_reasons.append(f"{run_key}:bad_nullable_series")
         return out
 
-    # Cross-check step_series vs snapshot series (anti-tamper!)
+    # Full anti-tamper cross-check: ALL 5 step_series ledgers vs snapshot series
     rec_stride = int(round(DT_REC_FPI / spec["dt_solver_fpi"]))
-    if float(np.max(np.abs(W2_step[::rec_stride] - sv["W_chi2"])) / H0) > 1e-11:
-        g1_reasons.append(f"{run_key}:step_vs_snap_W2_mismatch")
-    if float(np.max(np.abs(s_H1[::rec_stride] - sv["H_chi1"])) / H0) > 1e-11:
-        g1_reasons.append(f"{run_key}:step_vs_snap_H1_mismatch")
-    if abs(recomp_W2_in_T - float(sv["W2_in"][-1])) / H0 > 1e-11:
-        g1_reasons.append(f"{run_key}:step_vs_snap_W2in_mismatch")
+    for s_arr, k_snap in (
+        (W1_step[::rec_stride], "W_chi1"),
+        (W2_step[::rec_stride], "W_chi2"),
+        (s_H1[::rec_stride], "H_chi1"),
+        (s_H2[::rec_stride], "H_chi2"),
+        (W2in_step[::rec_stride], "W2_in"),
+    ):
+        if float(np.max(np.abs(s_arr - sv[k_snap])) / H0) > 1e-11:
+            g1_reasons.append(f"{run_key}:step_vs_snap_{k_snap}_mismatch")
 
-    # Per-step stored extrema (Gauss, W_proj, high_k, min_core_rms_width) + anti-tamper vs recomputed balances
-    for k in ("max_post_gauss_resid", "W_proj_evol", "W_proj_evol_t5", "max_high_k_frac", "min_core_rms_width_cigar"):
+    # Mandatory finite stored per-step extrema + non-negativity + anti-tamper bounds vs snapshots
+    for k in ("max_post_gauss_resid", "W_proj_evol", "W_proj_evol_t5",
+              "max_balance_r1", "max_balance_r2", "max_high_k_frac", "min_core_rms_width_cigar"):
         if not is_finite_num(ext.get(k)):
             g1_reasons.append(f"{run_key}:bad_ext_{k}")
             return out
-    if is_finite_num(ext.get("max_balance_r1")) and abs(float(ext["max_balance_r1"]) - recomp_bal1) > 1e-11:
+    for k in ("max_post_gauss_resid", "W_proj_evol", "W_proj_evol_t5",
+              "max_balance_r1", "max_balance_r2", "max_high_k_frac"):
+        if float(ext[k]) < -1e-14:
+            g1_reasons.append(f"{run_key}:negative_ext_{k}({ext[k]})")
+    if float(ext["min_core_rms_width_cigar"]) <= 0.0:
+        g1_reasons.append(f"{run_key}:nonpositive_min_width({ext['min_core_rms_width_cigar']})")
+    if float(np.min(sv["high_k_frac"])) < -1e-14:
+        g1_reasons.append(f"{run_key}:negative_snap_high_k")
+    if float(np.min(sv["W_proj_evol_cum"])) < -1e-14:
+        g1_reasons.append(f"{run_key}:negative_W_proj_cum")
+    if n_snap > 1 and float(np.min(np.diff(sv["W_proj_evol_cum"]))) < -1e-12 * H0:
+        g1_reasons.append(f"{run_key}:nonmonotone_W_proj_cum")
+
+    idx_t5 = int(round(5.0 / DT_REC_FPI))
+    if abs(float(sv["W_proj_evol_cum"][idx_t5]) - float(ext["W_proj_evol_t5"])) / H0 > 1e-11:
+        g1_reasons.append(f"{run_key}:W_proj_t5_mismatch")
+    if abs(float(sv["W_proj_evol_cum"][-1]) - float(ext["W_proj_evol"])) / H0 > 1e-11:
+        g1_reasons.append(f"{run_key}:W_proj_T_mismatch")
+    if float(np.max(sv["high_k_frac"])) > float(ext["max_high_k_frac"]) + 1e-11:
+        g1_reasons.append(f"{run_key}:ext_high_k_below_snap")
+    finite_widths = [w for w in w_snap if w is not None]
+    if any(w <= 0.0 for w in finite_widths):
+        g1_reasons.append(f"{run_key}:nonpositive_snap_width")
+    if finite_widths and min(finite_widths) < float(ext["min_core_rms_width_cigar"]) - 1e-11:
+        g1_reasons.append(f"{run_key}:ext_min_width_above_snap")
+
+    if abs(float(ext["max_balance_r1"]) - recomp_bal1) > 1e-11:
         g1_reasons.append(f"{run_key}:ext_bal1_mismatch")
-    if is_finite_num(ext.get("max_balance_r2")) and abs(float(ext["max_balance_r2"]) - recomp_bal2) > 1e-11:
+    if abs(float(ext["max_balance_r2"]) - recomp_bal2) > 1e-11:
         g1_reasons.append(f"{run_key}:ext_bal2_mismatch")
 
-    # G1 checks
+    # G1 physics/numerics checks
     if abs(float(sv["Q_dP_left"][0]) - 1.0) > 0.02 + EQ_EPS or abs(float(sv["Q_dP_right"][0]) + 1.0) > 0.02 + EQ_EPS:
         g1_reasons.append(f"{run_key}:init_half_charge_fail({sv['Q_dP_left'][0]:.4f},{sv['Q_dP_right'][0]:.4f})")
     if float(sv["H_chi2"][0]) / H0 < 0.98 - EQ_EPS:
@@ -725,6 +815,8 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
     if max_hik >= 0.02:
         g4_single_reasons.append(f"{run_key}:high_k_fail({max_hik:.4f})")
     min_w = float(ext["min_core_rms_width_cigar"])
+    if finite_widths:
+        min_w = min(min_w, min(finite_widths))
     if min_w < 4.0 * spec["h_rz_cigar"] - EQ_EPS:
         g4_single_reasons.append(f"{run_key}:core_width_fail({min_w:.4f}<{4.0*spec['h_rz_cigar']:.4f})")
 
@@ -741,12 +833,16 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
             return out
         hann_w2 = (np.sin(math.pi * np.arange(KK_NW, dtype=np.float64) / float(KK_NW - 1)) ** 2) ** 2
         recomp_W2_win = float(KK_DT_FPI * np.sum(hann_w2 * (p2b_win / F_PI_OVER_MU)))
-        if is_finite_num(ext.get("W2_win_step")) and abs(float(ext["W2_win_step"]) - recomp_W2_win) / H0 > 1e-11:
+        if not is_finite_num(ext.get("W2_win_step")):
+            g1_reasons.append(f"{run_key}:missing_ext_W2_win_step")
+        elif abs(float(ext["W2_win_step"]) - recomp_W2_win) / H0 > 1e-11:
             g1_reasons.append(f"{run_key}:ext_W2_win_mismatch")
         kk_res = analyze_kk_traces(run.get("kk_traces"), H0, recomp_W2_win)
     else:
         if run.get("kk_traces") is not None:
             g1_reasons.append(f"{run_key}:unexpected_kk_on_prefix_run")
+        if ext.get("W2_win_step") is not None:
+            g1_reasons.append(f"{run_key}:unexpected_W2_win_step_on_prefix_run")
 
     d_vals, d_ok = compute_d_series(z1, z2, sv["Q_dP_left"], sv["Q_dP_right"])
     if not d_ok:
@@ -754,8 +850,6 @@ def validate_single_run(run_key: str, run: Any) -> dict[str, Any]:
     t_070 = compute_first_inward_crossing(t_arr, d_vals, 0.70) if d_ok else None
     t_ann = compute_t_ann(t_arr, sv["H_chi1"] / H0)
 
-    # Index at t = 5.0 for dt2 prefix comparison
-    idx_t5 = int(round(5.0 / DT_REC_FPI))
     h1_t5 = float(sv["H_chi1"][idx_t5] / H0)
     w2_t5 = float(sv["W_chi2"][idx_t5] / H0)
 
@@ -811,13 +905,17 @@ def verify_receipt(data_dir: Path, receipt: Any) -> tuple[bool, list[str]]:
         if rel not in fmap:
             errs.append(f"receipt_missing_entry:{rel}")
     for rel, meta in fmap.items():
-        raw = _read_raw_or_gz_bytes(data_dir / rel)
+        try:
+            raw = _read_raw_or_gz_bytes(data_dir / rel)
+        except (OSError, EOFError, gzip.BadGzipFile) as exc:
+            errs.append(f"receipt_read_error:{rel}:{type(exc).__name__}")
+            continue
         if raw is None:
             errs.append(f"receipt_file_not_found:{rel}")
             continue
         if not isinstance(meta, dict) or meta.get("sha256") != hashlib.sha256(raw).hexdigest():
             errs.append(f"receipt_sha256_mismatch:{rel}")
-        if isinstance(meta, dict) and "bytes" in meta and meta["bytes"] != len(raw):
+        if not isinstance(meta, dict) or not is_exact_int(meta.get("bytes")) or int(round(float(meta["bytes"]))) != len(raw):
             errs.append(f"receipt_bytes_mismatch:{rel}")
     return len(errs) == 0, errs
 
@@ -828,6 +926,7 @@ def evaluate_m13_4_2(
     runs: dict[str, Any],
     summary: Any = None,
     receipt_errors: list[str] | None = None,
+    summary_load_error: str | None = None,
 ) -> dict[str, Any]:
     g1_reasons = validate_pre_exec(pre_exec)
     g2_int_reasons: list[str] = []
@@ -836,7 +935,7 @@ def evaluate_m13_4_2(
     g3_phys_reasons: list[str] = []
     g4_reasons: list[str] = []
     g6_reasons: list[str] = list(receipt_errors or [])
-    sum_mismatches: list[str] = []
+    sum_mismatches: list[str] = ([summary_load_error] if summary_load_error else [])
 
     prim: dict[str, dict[str, Any]] = {}
     for k in PRIMARY_KEYS:
@@ -859,7 +958,6 @@ def evaluate_m13_4_2(
     # G2 & G3 evaluated on BOTH R1_A_fast and R2_A_fast
     if prim["R1_A_fast"]["valid_schema"] and prim["R2_A_fast"]["valid_schema"]:
         o1, o2 = prim["R1_A_fast"]["obs"], prim["R2_A_fast"]["obs"]
-        # One-resolution-only capture crossing -> P1
         if (o1["t_070"] is None) != (o2["t_070"] is None):
             g2_int_reasons.append(f"one_res_only_crossing(R1={o1['t_070']},R2={o2['t_070']})")
         elif o1["t_070"] is None:
@@ -880,19 +978,24 @@ def evaluate_m13_4_2(
             else:
                 if o["min_z0_T"] < 0.15 - EQ_EPS:
                     g2_int_reasons.append(f"{tag}:post_fade_z0_cut_ambig({o['min_z0_T']:.4f})")
+                elif o["half_deg_L_T"] is None or o["half_deg_R_T"] is None:
+                    g2_int_reasons.append(f"{tag}:post_fade_missing_half_deg({o['half_deg_L_T']},{o['half_deg_R_T']})")
                 elif o["half_deg_L_T"] != 0 or o["half_deg_R_T"] != 0:
                     g2_phys_reasons.append(f"{tag}:nontrivial_half_deg({o['half_deg_L_T']},{o['half_deg_R_T']})")
 
-            # G3 Parseval integrity & physical radiation clauses
+            # G3 Parseval integrity & physical radiation clauses (safe against kk=None or early error)
             kk = o["kk"]
-            if kk is None or not kk["parseval_ok"]:
-                g3_int_reasons.extend([f"{tag}:{r}" for r in (kk["reasons"] if kk else ["missing_kk"])])
+            kk_valid = isinstance(kk, dict) and bool(kk.get("parseval_ok"))
+            if not kk_valid:
+                g3_int_reasons.extend([f"{tag}:{r}" for r in (kk["reasons"] if isinstance(kk, dict) and kk.get("reasons") else ["missing_kk"])])
             if o["W2_over_H0"] < 0.65 - EQ_EPS:
                 g3_phys_reasons.append(f"{tag}:W2_below_065({o['W2_over_H0']:.4f})")
-            if o["W2_win_over_H0"] is None or o["W2_win_over_H0"] < 0.25 - EQ_EPS or (kk and kk["denom_pos"] <= 0.0):
-                g3_phys_reasons.append(f"{tag}:W2_win_below_025({o['W2_win_over_H0']})")
-            if kk is None or kk["kk_verified_pos_share"] < 0.60 - EQ_EPS:
-                g3_phys_reasons.append(f"{tag}:kk_share_below_060({kk['kk_verified_pos_share'] if kk else None})")
+            if kk_valid:
+                if o["W2_win_over_H0"] is None or o["W2_win_over_H0"] < 0.25 - EQ_EPS or kk["denom_pos"] <= 0.0:
+                    g3_phys_reasons.append(f"{tag}:W2_win_below_025({o['W2_win_over_H0']})")
+                sh = kk["kk_verified_pos_share"]
+                if sh is None or sh < 0.60 - EQ_EPS:
+                    g3_phys_reasons.append(f"{tag}:kk_share_below_060({sh})")
 
         # G4 R1 -> R2 refinement
         if (o1["t_ann"] is None) != (o2["t_ann"] is None):
@@ -903,8 +1006,10 @@ def evaluate_m13_4_2(
             g4_reasons.append(f"R1_R2_W2_diff({abs(o1['W2_over_H0']-o2['W2_over_H0']):.4f})")
         if abs(o1["H_chi1_over_H0"] - o2["H_chi1_over_H0"]) > 0.05 + EQ_EPS:
             g4_reasons.append(f"R1_R2_H1_diff({abs(o1['H_chi1_over_H0']-o2['H_chi1_over_H0']):.4f})")
-        if o1["kk"] and o2["kk"] and abs(o1["kk"]["kk_verified_pos_share"] - o2["kk"]["kk_verified_pos_share"]) > 0.05 + EQ_EPS:
-            g4_reasons.append(f"R1_R2_kk_diff({abs(o1['kk']['kk_verified_pos_share']-o2['kk']['kk_verified_pos_share']):.4f})")
+        sh1 = o1["kk"].get("kk_verified_pos_share") if isinstance(o1["kk"], dict) else None
+        sh2 = o2["kk"].get("kk_verified_pos_share") if isinstance(o2["kk"], dict) else None
+        if sh1 is not None and sh2 is not None and abs(sh1 - sh2) > 0.05 + EQ_EPS:
+            g4_reasons.append(f"R1_R2_kk_diff({abs(sh1 - sh2):.4f})")
         if not (o2["max_hik"] <= o1["max_hik"] + EQ_EPS or (o1["max_hik"] < 1e-4 and o2["max_hik"] < 1e-4)):
             g4_reasons.append(f"R1_R2_high_k_growth({o1['max_hik']:.2e}->{o2['max_hik']:.2e})")
 
@@ -931,7 +1036,8 @@ def evaluate_m13_4_2(
         g6_reasons.extend(rg6["g4_single_reasons"])
         if rg6["valid_schema"]:
             g6_obs = rg6["obs"]
-            if g6_obs["kk"] is None or not g6_obs["kk"]["parseval_ok"]:
+            g6_kk_valid = isinstance(g6_obs["kk"], dict) and bool(g6_obs["kk"].get("parseval_ok"))
+            if not g6_kk_valid:
                 g6_reasons.append("G6_A_fast:parseval_fail")
             if g6_obs["half_ball_err"] > 0.02 + EQ_EPS:
                 g6_reasons.append(f"G6_A_fast:half_ball_fail({g6_obs['half_ball_err']:.4f})")
@@ -944,8 +1050,9 @@ def evaluate_m13_4_2(
                 for fld in ("W2_over_H0", "H_chi1_over_H0"):
                     if abs(o1[fld] - g6_obs[fld]) > 0.05 + EQ_EPS:
                         g6_reasons.append(f"G6_vs_R1_{fld}_diff({abs(o1[fld]-g6_obs[fld]):.4f})")
-                if o1["kk"] and g6_obs["kk"]:
-                    sh1, shg = o1["kk"]["kk_verified_pos_share"], g6_obs["kk"]["kk_verified_pos_share"]
+                sh1 = o1["kk"].get("kk_verified_pos_share") if isinstance(o1["kk"], dict) else None
+                shg = g6_obs["kk"].get("kk_verified_pos_share") if isinstance(g6_obs["kk"], dict) else None
+                if sh1 is not None and shg is not None:
                     if abs(sh1 - shg) > 0.05 + EQ_EPS:
                         g6_reasons.append(f"G6_vs_R1_kk_diff({abs(sh1-shg):.4f})")
                     if (sh1 >= 0.60 - EQ_EPS) != (shg >= 0.60 - EQ_EPS):
@@ -1000,18 +1107,19 @@ def evaluate_m13_4_2(
     else:
         prio, verdict = 4, VERDICT_P4
 
-    if summary is not None:
-        if not isinstance(summary, dict) or summary.get("verdict") != verdict or summary.get("priority") != prio:
-            sum_mismatches.append(f"summary_verdict_mismatch({summary.get('verdict') if isinstance(summary,dict) else None}!={verdict})")
-        else:
-            sc_s = summary.get("scalars") or {}
-            for k, v in scalars.items():
-                vs = sc_s.get(k)
-                if isinstance(v, bool) or v is None:
-                    if vs != v:
+    if summary is not None or summary_load_error is not None:
+        if summary_load_error is None:
+            if not isinstance(summary, dict) or summary.get("verdict") != verdict or summary.get("priority") != prio:
+                sum_mismatches.append(f"summary_verdict_mismatch({summary.get('verdict') if isinstance(summary, dict) else None}!={verdict})")
+            else:
+                sc_s = summary.get("scalars") or {}
+                for k, v in scalars.items():
+                    vs = sc_s.get(k)
+                    if isinstance(v, bool) or v is None:
+                        if vs != v:
+                            sum_mismatches.append(f"summary_scalar_mismatch:{k}")
+                    elif not (is_finite_num(vs) and abs(float(vs) - float(v)) <= 1e-10 * max(1.0, abs(float(v)))):
                         sum_mismatches.append(f"summary_scalar_mismatch:{k}")
-                elif not (is_finite_num(vs) and abs(float(vs) - float(v)) <= 1e-10 * max(1.0, abs(float(v)))):
-                    sum_mismatches.append(f"summary_scalar_mismatch:{k}")
         if sum_mismatches and prim_int_ok:
             prio, verdict = 2, VERDICT_P2
 
@@ -1042,12 +1150,11 @@ def evaluate_m13_4_2(
 
 
 # ---------------------------------------------------------------------------
-# Self-Contained Single-Fault Exposing Mutation Fixture Suite
+# Verified Single-Fault Exposing Mutation Fixture Suite
 # ---------------------------------------------------------------------------
 def _synth_hankel_channel(
     t: np.ndarray, mass: float, ell: int, om_c: float, om_w: float, target_w2: float,
-    phase_sign: float = +1.0, phase_scale: float = 1.0, disp_mass_override: float | None = None,
-    phase_comp: str = "E",
+    phase_sign: float = +1.0, flat_phase_at_omc: bool = False, disp_mass_override: float | None = None,
 ):
     n_w = len(t); dt = float(t[1] - t[0])
     w = np.sin(math.pi * np.arange(n_w, dtype=np.float64) / float(n_w - 1)) ** 2
@@ -1055,6 +1162,7 @@ def _synth_hankel_channel(
     s1 = np.zeros(len(omega), dtype=np.complex128)
     s2 = np.zeros(len(omega), dtype=np.complex128)
     m_eff = mass if disp_mass_override is None else disp_mass_override
+    phi_flat = hankel_phase_advance(ell, math.sqrt(max(om_c * om_c - m_eff * m_eff, 1e-6))) if flat_phase_at_omc else 0.0
     t_mid = 0.5 * (t[0] + t[-1])
     for k in range(1, len(omega)):
         om = float(omega[k])
@@ -1064,13 +1172,12 @@ def _synth_hankel_channel(
         if amp < 1e-9:
             continue
         k_eff = math.sqrt(om * om - m_eff * m_eff)
-        phi = phase_sign * phase_scale * hankel_phase_advance(ell, k_eff)
+        phi = max(0.2, phi_flat - 0.04 * (om - om_c)) if flat_phase_at_omc else (phase_sign * hankel_phase_advance(ell, k_eff))
         base = amp * np.exp(-1j * om * t_mid)
         s1[k] = base
         s2[k] = base * np.exp(-1j * phi)
     x1 = np.fft.irfft(s1, n=n_w)
     x2 = np.fft.irfft(s2, n=n_w)
-    # Build raw fields so w*raw == x (with clean support where w > 1e-3)
     safe = w > 1e-3
     e1 = np.zeros(n_w); e2 = np.zeros(n_w)
     e1[safe] = x1[safe] / w[safe]; e2[safe] = x2[safe] / w[safe]
@@ -1084,8 +1191,8 @@ def _synth_hankel_channel(
 
 def _make_synth_run(
     run_key: str, *, H0: float = 6.1, bal_inject: float = 0.0,
-    phase_sign: float = +1.0, phase_scale: float = 1.0, disp_mass_override: float | None = None,
-    mixed_inward_frac: float = 0.0, t_ann_shift: float = 0.0,
+    phase_sign: float = +1.0, flat_phase_at_omc: bool = False, disp_mass_override: float | None = None,
+    om_w_override: float = 1.5, mixed_inward_frac: float = 0.0, t_ann_shift: float = 0.0,
 ):
     spec = ROSTER[run_key]
     n_steps = int(round(spec["T_fpi"] / spec["dt_solver_fpi"]))
@@ -1095,21 +1202,8 @@ def _make_synth_run(
     t_snap = DT_REC_FPI * np.arange(n_snap, dtype=np.float64)
     rec_stride = int(round(DT_REC_FPI / spec["dt_solver_fpi"]))
 
-    # Smooth annihilation pulse centered near t = 4.2 + t_ann_shift
     tc = 4.2 + t_ann_shift
     sig = 0.55
-    frac_rad = 0.96 * 0.5 * (1.0 + np.tanh((t_step - tc) / sig))
-    frac_rad -= frac_rad[0]
-    W_step = H0 * frac_rad
-    H1_step = H0 * (1.0 - frac_rad) + bal_inject * H0 * np.sin(0.5 * math.pi * t_step / spec["T_fpi"])
-    H2_step = H0 * (1.0 - frac_rad)
-    # Exact discrete trapezoidal derivative P such that cumsum(0.5*dt_cig*(P[:-1]+P[1:])) == W_step
-    dW = np.diff(W_step) / dt_cig
-    P_var = np.zeros(n_steps + 1, dtype=np.float64)
-    for i in range(n_steps):
-        P_var[i + 1] = 2.0 * dW[i] - P_var[i]
-    P_var = np.clip(P_var, -1e9, 1e9)
-    # Clean smooth non-oscillatory P_var & exact consistent H1/H2 from it
     P_var = H0 * (0.96 / (2.0 * sig)) * (1.0 / np.cosh((t_step - tc) / sig) ** 2) * F_PI_OVER_MU
     W_ex = np.zeros(n_steps + 1, dtype=np.float64)
     W_ex[1:] = np.cumsum(0.5 * dt_cig * (P_var[:-1] + P_var[1:]))
@@ -1119,7 +1213,6 @@ def _make_synth_run(
     W2_in = np.zeros(n_steps + 1, dtype=np.float64)
     W2_in[1:] = np.cumsum(0.5 * dt_cig * (P2_in[:-1] + P2_in[1:]))
 
-    # KK channels and matched P2_band
     P2_band = P_var.copy()
     kk_obj = None
     w2_win_val = None
@@ -1129,11 +1222,11 @@ def _make_synth_run(
         k1 = int(round(KK_T_END_FPI / spec["dt_solver_fpi"]))
         t_kk = np.round(KK_T_START_FPI + KK_DT_FPI * np.arange(KK_NW), 10)
         e1, f1, e2, f2 = _synth_hankel_channel(
-            t_kk, 8.38, 1, 12.0, 2.0, 0.55 * H0,
-            phase_sign=phase_sign, phase_scale=phase_scale, disp_mass_override=disp_mass_override,
+            t_kk, M_VEC_NY24_FPI[0], 1, 11.5, om_w_override, 0.55 * H0,
+            phase_sign=phase_sign, flat_phase_at_omc=flat_phase_at_omc, disp_mass_override=disp_mass_override,
         )
         chans = [{
-            "id": "vec1_l1", "species": "vector", "n": 1, "ell": 1, "mass_fpi": 8.38,
+            "id": "vec1_l1", "species": "vector", "n": 1, "ell": 1, "mass_fpi": M_VEC_NY24_FPI[0],
             "phase_component": "E", "E_r1": e1.tolist(), "F_r1": f1.tolist(),
             "E_r2": e2.tolist(), "F_r2": f2.tolist(),
         }]
@@ -1157,11 +1250,10 @@ def _make_synth_run(
             "r1_fpi": R1_SHELL_FPI, "r2_fpi": R2_SHELL_FPI,
             "t_start_fpi": KK_T_START_FPI, "t_end_fpi": KK_T_END_FPI,
             "dt_fpi": KK_DT_FPI, "N_w": KK_NW, "t": t_kk.tolist(),
-            "kk_masses_fpi": {"pion": M_PI_FPI, "singlet": 0.0, "vector": [8.38]},
+            "kk_masses_fpi": {"pion": M_PI_FPI, "singlet": 0.0, "vector": list(M_VEC_NY24_FPI)},
             "channels": chans, "remainder_flux_r2": rem.tolist(),
         }
 
-    # Charge & centroid trajectories
     q_fade = 0.5 * (1.0 - np.tanh((t_snap - 2.1) / 0.20))
     ql = q_fade / max(q_fade[0], 1e-12)
     qr = -ql
@@ -1169,6 +1261,11 @@ def _make_synth_run(
     z2 = [(+0.5 * D0_FAST_FPI - V_FAST * float(ti)) if qli > 0.15 else None for ti, qli in zip(t_snap, ql)]
     q_mid = 1.0 - ql
     q_out = np.full(n_snap, 1e-4) * q_mid
+
+    wp_end = (5e-8 if run_key == "dt2_A_fast" else 1e-7) * H0
+    wp_cum = np.linspace(0.0, wp_end, n_snap)
+    idx_t5 = int(round(5.0 / DT_REC_FPI))
+    wp_t5 = float(wp_cum[idx_t5])
 
     return {
         "schema_version": SCHEMA_VERSION,
@@ -1184,7 +1281,7 @@ def _make_synth_run(
             "dt_solver_fpi": spec["dt_solver_fpi"], "dt_rec_fpi": DT_REC_FPI,
             "dt_kk_fpi": KK_DT_FPI, "kk_window_fpi": [KK_T_START_FPI, KK_T_END_FPI],
             "arm_v": V_FAST, "arm_d0_fpi": D0_FAST_FPI, "arm_charges": [1, -1],
-            "solver_family": "g6_indep_2x2_su2_verlet_midpoint_cs" if not spec["is_primary"] else "primary_rkmk4_quaternion",
+            "solver_family": spec["solver_family"],
         },
         "grid": {
             "Nr": spec["Nr"], "Nz": spec["Nz"], "Ny": spec["Ny"],
@@ -1199,8 +1296,8 @@ def _make_synth_run(
             "max_pre_gauss_resid": 1e-6,
             "max_post_gauss_resid": 1e-12,
             "max_pcg_resid": 1e-11,
-            "W_proj_evol": 1e-7 * H0,
-            "W_proj_evol_t5": (5e-8 if run_key == "dt2_A_fast" else 1e-7) * H0,
+            "W_proj_evol": wp_end,
+            "W_proj_evol_t5": wp_t5,
             "max_balance_r1": float(np.max(np.abs(H1_step + W_ex - H1_step[0]) / H0)),
             "max_balance_r2": float(np.max(np.abs(H2_step + W_ex - H2_step[0]) / H0)),
             "W2_win_step": w2_win_val,
@@ -1224,7 +1321,7 @@ def _make_synth_run(
             "z_core_1": z1, "z_core_2": z2,
             "high_k_frac": [1e-4] * n_snap,
             "core_rms_width_cigar": [0.75] * n_snap,
-            "W_proj_evol_cum": [1e-7 * H0] * n_snap,
+            "W_proj_evol_cum": wp_cum.tolist(),
             "H_chi1": H1_step[::rec_stride].tolist(),
             "H_chi2": H2_step[::rec_stride].tolist(),
             "W_chi1": W_ex[::rec_stride].tolist(),
@@ -1252,6 +1349,7 @@ def _make_clean_bundle():
         "face_bc_minus_Y_err": 0.0, "face_bc_plus_Y_err": 0.0,
         "unproj_gauss_order": 4.0, "unproj_gauss_err_fine": 1e-10,
         "unproj_energy_order": 4.0, "unproj_energy_err_fine": 1e-12,
+        "var_energy_work_err": 1e-12,
         "static_single_Q_dP": 1.0, "static_single_Q_FF": 0.999, "static_single_B_U": 1,
         "pvar_sensitivity_mutation": {
             "baseline": {"bal1_var": 1.5e-4, "bal2_var": 6.3e-5},
@@ -1263,7 +1361,7 @@ def _make_clean_bundle():
     g6a = {
         "schema_version": SCHEMA_VERSION,
         "native_dt_fpi": G6_NATIVE_DT_FPI,
-        "solver_family": "g6_indep_2x2_su2_verlet_midpoint_cs",
+        "solver_family": G6_SOLVER_FAMILY,
         "pure_gauge_max_err_e": 1e-14, "pure_gauge_max_err_S": 1e-14,
         "pure_gauge_max_err_Pvar": 1e-14, "pure_gauge_max_err_Q": 1e-14,
         "action_fd_deriv_rel_err": 1e-10, "gauss_conservation_err": 1e-12,
@@ -1274,23 +1372,28 @@ def _make_clean_bundle():
     return pre, g6a, runs
 
 
+def _only_reasons(res: dict[str, Any]) -> dict[str, list[str]]:
+    return {k: v for k, v in res["reasons"].items() if v}
+
+
 def run_self_test() -> int:
-    print("Running M13.4.2 single-fault exposing fixture suite...")
+    print("Running M13.4.2 verified single-fault exposing fixture suite...")
     passed = 0; total = 0
 
     def check(name: str, res: dict[str, Any], exp_v: str, pred=None):
         nonlocal passed, total
         total += 1
         ok = (res["verdict"] == exp_v) and (pred is None or pred(res))
-        print(f"  [{'PASS' if ok else 'FAIL'}] {name:50s} -> P{res['priority']} {res['verdict']}")
+        print(f"  [{'PASS' if ok else 'FAIL'}] {name:52s} -> P{res['priority']} {res['verdict']}")
         if not ok:
-            print("    REASONS:", {k: v for k, v in res["reasons"].items() if v})
+            print("    REASONS:", _only_reasons(res))
         else:
             passed += 1
 
     # 01. Clean P3
     p, g, r = _make_clean_bundle()
-    check("01_clean_p3_pass", evaluate_m13_4_2(p, g, r), VERDICT_P3, lambda x: x["scalars"]["dt2_A_fast_kk_applicable"] is False)
+    check("01_clean_p3_pass", evaluate_m13_4_2(p, g, r), VERDICT_P3,
+          lambda x: x["scalars"]["dt2_A_fast_kk_applicable"] is False and _only_reasons(x) == {})
 
     # 02. Mixed inward/outward wave still passes when verified outward >= 60% of positive denom
     p, g, r = _make_clean_bundle()
@@ -1298,80 +1401,111 @@ def run_self_test() -> int:
         r[k] = _make_synth_run(k, mixed_inward_frac=0.10)
     check("02_mixed_inward_outward_valid_p3", evaluate_m13_4_2(p, g, r), VERDICT_P3)
 
-    # 03. Tight P_var balance fail on R2 (6e-4 >= 5e-4) -> P1
+    # 03. Tight P_var balance fail on R2 (6e-4 >= 5e-4) -> P1 alone
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"] = _make_synth_run("R2_A_fast", bal_inject=6e-4)
-    check("03_tight_pvar_balance_6e4_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("bal1_var_fail" in s for s in x["reasons"]["G1"]))
+    check("03_tight_pvar_balance_6e4_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"] and len(x["reasons"]["G1"]) == 1 and "bal1_var_fail" in x["reasons"]["G1"][0])
 
-    # 04. Wrong instrument label -> P1
+    # 04. Wrong instrument label -> P1 alone
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"]["instrument"]["balance_and_G3a_flux"] = "P_band"
-    check("04_wrong_instrument_flux_label_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1)
+    check("04_wrong_instrument_flux_label_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"])
 
-    # 05. Single-fault triple-charge disagreement -> P1
+    # 05. TRUE single-fault triple-charge disagreement (|Q_dP|=0.015, |Q_FF|=0.015 pass G2; |Q_dP-Q_FF|=0.030 fails G1 alone!)
     p, g, r = _make_clean_bundle()
-    r["R2_A_fast"]["series"]["Q_FF"][50] = 0.05
-    check("05_triple_charge_disagreement_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("triple_charge_fail" in s for s in x["reasons"]["G1"]))
+    r["R2_A_fast"]["series"]["Q_dP"][50] = +0.015
+    r["R2_A_fast"]["series"]["Q_FF"][50] = -0.015
+    r["R2_A_fast"]["series"]["B_U"][50] = 0
+    check("05_single_fault_triple_charge_only_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"] and len(x["reasons"]["G1"]) == 1 and "triple_charge_fail" in x["reasons"]["G1"][0])
 
-    # 06. Valid integer intermediate global charge fault (Q_dP=Q_FF=B_U=1 at mid-run, 0 at end) -> P1!
+    # 06. Intermediate integer global charge fault (Q_dP=Q_FF=B_U=1 at mid-run, 0 at end) -> G2_integrity P1 alone
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"]["series"]["Q_dP"][50] = 1.0
     r["R2_A_fast"]["series"]["Q_FF"][50] = 1.0
     r["R2_A_fast"]["series"]["B_U"][50] = 1
-    check("06_intermediate_integer_global_charge_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("global_Q_nonzero" in s for s in x["reasons"]["G2_integrity"]))
+    check("06_intermediate_integer_global_charge_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G2_integrity"])
 
-    # 07. Single-fault Gauss residual fail -> P1
+    # 07. Single-fault Gauss residual fail -> G1 P1 alone
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"]["per_step_extrema"]["max_post_gauss_resid"] = 2e-8
-    check("07_post_gauss_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("post_gauss_fail" in s for s in x["reasons"]["G1"]))
+    check("07_post_gauss_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"] and "post_gauss_fail" in x["reasons"]["G1"][0])
 
-    # 08. Single-fault W_proj_evol fail -> P1
+    # 08. Single-fault W_proj_evol fail (consistent with monotone snap series) -> G1 P1 alone
     p, g, r = _make_clean_bundle()
-    r["R1_A_fast"]["per_step_extrema"]["W_proj_evol"] = 2e-3 * r["R1_A_fast"]["H0"]
-    check("08_W_proj_evol_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("W_proj_evol_fail" in s for s in x["reasons"]["G1"]))
+    h0_1 = r["R1_A_fast"]["H0"]
+    wp_arr = np.linspace(0.0, 2e-3 * h0_1, len(r["R1_A_fast"]["series"]["W_proj_evol_cum"]))
+    r["R1_A_fast"]["series"]["W_proj_evol_cum"] = wp_arr.tolist()
+    r["R1_A_fast"]["per_step_extrema"]["W_proj_evol"] = float(wp_arr[-1])
+    r["R1_A_fast"]["per_step_extrema"]["W_proj_evol_t5"] = float(wp_arr[100])
+    check("08_W_proj_evol_fail_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"] and "W_proj_evol_fail" in x["reasons"]["G1"][0])
 
-    # 09. Single-fault core RMS width fail -> P1
+    # 09. Single-fault core RMS width fail -> G4 P1 alone
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"]["per_step_extrema"]["min_core_rms_width_cigar"] = 0.30
-    check("09_core_width_below_4h_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1, lambda x: any("core_width_fail" in s for s in x["reasons"]["G4"]))
+    check("09_core_width_below_4h_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G4"] and "core_width_fail" in x["reasons"]["G4"][0])
 
-    # 10. Single-fault wrong-lag-only (inward phase_sign=-1, dispersion still matched!) -> P4
+    # 10. TRUE single-fault lag-only fail: unambiguous positive flat phase (dphi = const > 0,
+    #     tau_g = 0 <= sig_t) rejecting interior bins that PASS dispersion when lag alone is bypassed!
     p, g, r = _make_clean_bundle()
     for k in ("R1_A_fast", "R2_A_fast", "G6_A_fast"):
-        r[k] = _make_synth_run(k, phase_sign=-1.0)
-    check("10_wrong_lag_only_inward_p4", evaluate_m13_4_2(p, g, r), VERDICT_P4, lambda x: any("kk_share_below_060" in s for s in x["reasons"]["G3_physical"]))
+        r[k] = _make_synth_run(k, flat_phase_at_omc=True, om_w_override=0.6)
+    res10 = evaluate_m13_4_2(p, g, r)
+    kk10 = analyze_kk_traces(r["R2_A_fast"]["kk_traces"], r["R2_A_fast"]["H0"], r["R2_A_fast"]["per_step_extrema"]["W2_win_step"])
+    kk10_nolag = analyze_kk_traces(r["R2_A_fast"]["kk_traces"], r["R2_A_fast"]["H0"], r["R2_A_fast"]["per_step_extrema"]["W2_win_step"], bypass_lag=True)
+    check("10_true_single_fault_lag_only_p4", res10, VERDICT_P4,
+          lambda x: (list(_only_reasons(x).keys()) == ["G3_physical"]
+                     and kk10["n_reached_lag"] > 5 and kk10["kk_verified_pos_share"] < 0.05
+                     and kk10_nolag["kk_verified_pos_share"] >= 0.60))
 
-    # 11. Single-fault wrong-dispersion-only (outward lag > 0, wrong mass M'=1.5 in vector channel!) -> P4
+    # 11. TRUE single-fault dispersion-only fail: unambiguous positive-phase interior bins that
+    #     PASS lag (n_reached_disp > 5) and fail ONLY dispersion (share < 0.01)!
     p, g, r = _make_clean_bundle()
     for k in ("R1_A_fast", "R2_A_fast", "G6_A_fast"):
-        r[k] = _make_synth_run(k, disp_mass_override=1.5)
-    check("11_wrong_dispersion_only_p4", evaluate_m13_4_2(p, g, r), VERDICT_P4, lambda x: any("kk_share_below_060" in s for s in x["reasons"]["G3_physical"]))
+        r[k] = _make_synth_run(k, disp_mass_override=5.0, om_w_override=0.8)
+    res11 = evaluate_m13_4_2(p, g, r)
+    kk11 = analyze_kk_traces(r["R2_A_fast"]["kk_traces"], r["R2_A_fast"]["H0"], r["R2_A_fast"]["per_step_extrema"]["W2_win_step"])
+    check("11_true_single_fault_dispersion_only_p4", res11, VERDICT_P4,
+          lambda x: (list(_only_reasons(x).keys()) == ["G3_physical"]
+                     and kk11["n_reached_disp"] > 5 and kk11["kk_verified_pos_share"] < 0.01))
 
-    # 12. Clean physical miss (low dQ_mid) -> P4 (NOT relabeled P1!)
+    # 12. TRUE single-fault clean physical miss (dQ_mid=0.20 ONLY; dQ_outer & half-ball balance clean!) -> P4
     p, g, r = _make_clean_bundle()
     for k in ("R1_A_fast", "R2_A_fast", "G6_A_fast"):
+        q_out_end = r[k]["series"]["Q_outer_cum"][-1]
         r[k]["series"]["Q_mid_cum"][-1] = 0.20
-        r[k]["series"]["Q_outer_cum"][-1] = 0.80
-    check("12_clean_physical_miss_p4_not_p1", evaluate_m13_4_2(p, g, r), VERDICT_P4, lambda x: x["primary_integrity_ok"])
+        r[k]["series"]["Q_dP_omega_L"][-1] = r[k]["series"]["Q_dP_omega_L"][0] - (0.20 + q_out_end)
+    check("12_single_fault_dQ_mid_miss_only_p4", evaluate_m13_4_2(p, g, r), VERDICT_P4,
+          lambda x: list(_only_reasons(x).keys()) == ["G2_physical"] and all("dQ_mid_miss" in s for s in x["reasons"]["G2_physical"]))
 
-    # 13. Pre-exec P_var mutation fails to expose damping -> P1
+    # 13. Pre-exec P_var mutation blind -> P1 alone
     p, g, r = _make_clean_bundle()
     p["pvar_sensitivity_mutation"]["pde_damp_mut"]["bal1_var"] = 1e-4
-    check("13_pre_exec_pvar_mutation_blind_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1)
+    check("13_pre_exec_pvar_mutation_blind_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: list(_only_reasons(x).keys()) == ["G1"])
 
-    # 14. Receipt-only error with clean primary -> P2 (NEVER P3!)
+    # 14. Receipt-only error with clean primary -> P2 (NEVER P3)
     p, g, r = _make_clean_bundle()
-    check("14_receipt_only_error_p2_never_p3", evaluate_m13_4_2(p, g, r, receipt_errors=["receipt_sha256_mismatch:raw/R2_A_fast.json"]), VERDICT_P2)
+    check("14_receipt_only_error_p2_never_p3",
+          evaluate_m13_4_2(p, g, r, receipt_errors=["receipt_sha256_mismatch:raw/R2_A_fast.json"]), VERDICT_P2)
 
-    # 15. Simultaneous P1 + bad receipt -> P1 wins strictly over P2!
+    # 15. Simultaneous P1 + bad receipt -> P1 wins strictly over P2
     p, g, r = _make_clean_bundle()
     r["R2_A_fast"]["per_step_extrema"]["max_post_gauss_resid"] = 1e-5
-    check("15_simultaneous_p1_and_bad_receipt_p1_wins", evaluate_m13_4_2(p, g, r, receipt_errors=["receipt_sha256_mismatch:raw/R2_A_fast.json"]), VERDICT_P1)
+    check("15_simultaneous_p1_and_bad_receipt_p1_wins",
+          evaluate_m13_4_2(p, g, r, receipt_errors=["receipt_sha256_mismatch:raw/R2_A_fast.json"]), VERDICT_P1)
 
-    # 16. G6 independent spatial-operator audit numeric fail -> P2
+    # 16. G6 independent spatial-operator audit FD derivative fail -> P2 alone
     p, g, r = _make_clean_bundle()
     g["action_fd_deriv_rel_err"] = 1e-5
-    check("16_g6_audit_fd_deriv_fail_p2", evaluate_m13_4_2(p, g, r), VERDICT_P2)
+    check("16_g6_audit_fd_deriv_fail_p2", evaluate_m13_4_2(p, g, r), VERDICT_P2,
+          lambda x: list(_only_reasons(x).keys()) == ["G6"])
 
     # 17. Tampered step_series vs per_step_extrema balance -> P1
     p, g, r = _make_clean_bundle()
@@ -1383,14 +1517,82 @@ def run_self_test() -> int:
     del r["R2_A_fast"]
     check("18_missing_primary_run_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1)
 
-    # 19. Strict RFC-8259 rejects NaN/Inf
+    # 19. R2 kk_traces = null -> P1 (no KeyError!)
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["kk_traces"] = None
+    check("19_R2_null_kk_traces_no_keyerror_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: "G3_integrity" in _only_reasons(x))
+
+    # 20. G6 kk_traces = null -> P2 (no KeyError!)
+    p, g, r = _make_clean_bundle()
+    r["G6_A_fast"]["kk_traces"] = None
+    check("20_G6_null_kk_traces_no_keyerror_p2", evaluate_m13_4_2(p, g, r), VERDICT_P2,
+          lambda x: list(_only_reasons(x).keys()) == ["G6"])
+
+    # 21. Tampered snapshot series.W_chi1 -> P1
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["series"]["W_chi1"][100] = 444.0
+    check("21_tampered_snap_W_chi1_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("step_vs_snap_W_chi1" in s for s in x["reasons"]["G1"]))
+
+    # 22. Tampered snapshot core_rms_width below extrema -> P1
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["series"]["core_rms_width_cigar"][0] = 0.01
+    check("22_snap_width_below_extrema_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("ext_min_width_above_snap" in s for s in x["reasons"]["G1"]))
+
+    # 23. Tampered snapshot W_proj_evol_cum[-1] -> P1
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["series"]["W_proj_evol_cum"][-1] = 1.0
+    check("23_tampered_snap_W_proj_cum_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("W_proj_T_mismatch" in s for s in x["reasons"]["G1"]))
+
+    # 24. dt2 per_step_extrema.W2_win_step non-null -> P1
+    p, g, r = _make_clean_bundle()
+    r["dt2_A_fast"]["per_step_extrema"]["W2_win_step"] = 99.0
+    check("24_dt2_nonnull_W2_win_step_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("unexpected_W2_win_step_on_prefix_run" in s for s in x["reasons"]["G1"]))
+
+    # 25. G6 claiming primary solver_family -> P2
+    p, g, r = _make_clean_bundle()
+    r["G6_A_fast"]["instrument"]["solver_family"] = PRIMARY_SOLVER_FAMILY
+    check("25_G6_wrong_solver_family_p2", evaluate_m13_4_2(p, g, r), VERDICT_P2,
+          lambda x: any("bad_instrument_solver_family" in s for s in x["reasons"]["G6"]))
+
+    # 26. Post-fade admissible missing half_deg (null) -> P1 integrity (NOT P4!)
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["series"]["half_deg_L"][-1] = None
+    check("26_post_fade_missing_half_deg_p1_not_p4", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("post_fade_missing_half_deg" in s for s in x["reasons"]["G2_integrity"]))
+
+    # 27. Arbitrary KK vector mass / n=0 rejected -> P1
+    p, g, r = _make_clean_bundle()
+    r["R2_A_fast"]["kk_traces"]["channels"][0]["n"] = 0
+    check("27_invalid_kk_vector_n0_rejected_p1", evaluate_m13_4_2(p, g, r), VERDICT_P1,
+          lambda x: any("kk_bad_channel_meta" in s for s in x["reasons"]["G3_integrity"]))
+
+    # 28. Receipt missing mandatory 'bytes' field rejected -> P2
+    p, g, r = _make_clean_bundle()
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        tdp = Path(td)
+        (tdp / "pre_exec.json").write_text("{}", encoding="utf-8")
+        ok_r, errs_r = verify_receipt(tdp, {"files": {"pre_exec.json": {"sha256": hashlib.sha256(b"{}").hexdigest()}}})
+    total += 1
+    if (not ok_r) and any("receipt_bytes_mismatch:pre_exec.json" in e for e in errs_r):
+        passed += 1
+        print(f"  [PASS] {'28_receipt_missing_bytes_rejected':52s} -> {errs_r[0]}")
+    else:
+        print(f"  [FAIL] {'28_receipt_missing_bytes_rejected':52s} -> ok={ok_r} errs={errs_r}")
+
+    # 29. Strict RFC-8259 rejects NaN/Inf
     total += 1
     try:
         strict_json_loads('{"x": NaN}')
-        print("  [FAIL] 19_rfc8259_rejects_nan")
+        print(f"  [FAIL] {'29_rfc8259_rejects_nan':52s}")
     except ValueError:
         passed += 1
-        print("  [PASS] 19_rfc8259_rejects_nan                             -> ValueError raised")
+        print(f"  [PASS] {'29_rfc8259_rejects_nan':52s} -> ValueError raised")
 
     print(f"\nFixture summary: {passed}/{total} PASSED.")
     return 0 if passed == total else 1
@@ -1413,19 +1615,28 @@ def main(argv: list[str] | None = None) -> int:
 
     receipt_errs: list[str] = []
     if args.receipt_json is not None:
-        rec = strict_json_load_file(args.receipt_json)
-        _, receipt_errs = verify_receipt(args.data_dir, rec)
+        rec, rec_err = safe_load_json(args.receipt_json)
+        if rec_err is not None:
+            receipt_errs.append(f"receipt_load_failed:{rec_err}")
+        else:
+            _, r_errs = verify_receipt(args.data_dir, rec)
+            receipt_errs.extend(r_errs)
 
-    pre = strict_json_load_file(args.data_dir / "pre_exec.json") if _read_raw_or_gz_bytes(args.data_dir / "pre_exec.json") else None
-    g6a = strict_json_load_file(args.data_dir / "g6_audit.json") if _read_raw_or_gz_bytes(args.data_dir / "g6_audit.json") else None
+    pre, _ = safe_load_json(args.data_dir / "pre_exec.json")
+    g6a, _ = safe_load_json(args.data_dir / "g6_audit.json")
     runs: dict[str, Any] = {}
     for k in ALL_KEYS:
-        p = args.data_dir / "raw" / f"{k}.json"
-        if _read_raw_or_gz_bytes(p) is not None:
-            runs[k] = strict_json_load_file(p)
-    summary = strict_json_load_file(args.summary_json) if args.summary_json is not None else None
+        obj, _ = safe_load_json(args.data_dir / "raw" / f"{k}.json")
+        if obj is not None:
+            runs[k] = obj
+    summary = None
+    summary_load_err = None
+    if args.summary_json is not None:
+        summary, summary_load_err = safe_load_json(args.summary_json)
 
-    res = evaluate_m13_4_2(pre, g6a, runs, summary=summary, receipt_errors=receipt_errs)
+    res = evaluate_m13_4_2(
+        pre, g6a, runs, summary=summary, receipt_errors=receipt_errs, summary_load_error=summary_load_err
+    )
     if args.write_summary is not None:
         out_sum = {
             "schema_version": SCHEMA_VERSION,
