@@ -1,4 +1,15 @@
 {
+  "archive_framing": {
+    "archive_role": "supplemental_reruns_plus_row1_refinement",
+    "authority": "PR #851 maintainer comment 8121616198 \u00a7\u00a7 1-2",
+    "registered_pass1_verdicts": {
+      "row1": 1,
+      "rows13_14": 3,
+      "row16": 1,
+      "row17": 2
+    },
+    "note": "Supplemental evidence archive (Row 1 refined grids still P1; Rows 13-14 unchanged Pass 1 P3; Rows 16-17 reruns are SUPPLEMENTAL EVIDENCE ONLY, NOT \u00a7 5 Pass 2 and NOT registered P3)."
+  },
   "verdicts": {
     "row1": {
       "priority": 1,
@@ -54,18 +65,24 @@
     "rows13_14_delta_E_em_MeV": 1.1526081749972672,
     "rows13_14_r_flip_fm": 0.5363259818715393,
     "rows13_14_Lam_tot": 0.3532973983815602,
+    "rows13_14_g_A_rel_diff": 9.799148617900147e-08,
+    "rows13_14_g_A_rel_diff_twosided": 7.115109818945601e-09,
     "row16_R2_E1": 14.551283210766591,
     "row16_R2_E2_torus": 27.841534686508453,
     "row16_R2_E2_sep11": 27.84153655494305,
     "row16_R2_Delta_cl_MeV": 116.51933231628506,
+    "row16_R2_Delta_rot_MeV": 236.52522941141828,
     "row16_R2_Qd_fm2": 0.04551283439973386,
     "row16_setA_Delta_cl": -1.5647228400676525,
     "row17_R2_E3_per_B": 13.499804161248449,
     "row17_R2_E4_per_B": 13.180807649031722,
     "row17_R2_gap3_MeV": 174.95066021014418,
     "row17_R2_gap4_MeV": 215.05777509077842,
-    "row1_R2_split_z_d12_frac": 0.9829307066838955,
-    "row1_R2_split_diag_d12_frac": 1.0442273907754336,
+    "row1_R2_B1_ref_E": 14.553289388977062,
+    "row1_R2_split_z_d12_frac": 0.9826573586956644,
+    "row1_R2_split_diag_d12_frac": 1.0439455930086878,
+    "row1_R2_split_z_d12_hyst_frac": 0.0008256570323872058,
+    "row1_R1_split_z_d12_hyst_frac": 0.028310119274025526,
     "row1_fd_grad_rel_err": 3.001098337440191e-08
   }
 }

@@ -2,9 +2,19 @@
   "task": "M13.8",
   "candidate_pin": "5f409928a37a2bb99b100a798d293ae198895e66",
   "solver_pins": {
-    "pass1_prerun_pin": "f2913704f5fc0bf97585dc789fb948511131637e",
-    "pass1_vram_offload_pin": "c986f27a272a76f977746d4c491bdcf6a35e9567",
-    "pass2_fix_pin": "e5007432e2d1786f3e3666eee9b5cdc4062be661"
+    "pass1_prerun_pin": "f2913704f44babef07cb35a208d270bf7d5662ea",
+    "pass1_vram_offload_pin": "c986f27ab96b3476ff556f3531e6390f3605b71a",
+    "supplemental_fix_pin": "e5007432e2d1786f3e3666eee9b5cdc4062be661"
+  },
+  "registered_verdict_framing": {
+    "authority": "PR #851 maintainer comment 8121616198 \u00a7\u00a7 1-2",
+    "registered_pass1_verdicts": {
+      "row1": "Priority 1: INCONCLUSIVE \u2014 NUMERICS",
+      "rows13_14": "Priority 3: PASSES ON P282 BENCHMARK",
+      "row16": "Priority 1: INCONCLUSIVE \u2014 NUMERICS",
+      "row17": "Priority 2: AUDIT CONFLICT \u2014 UNRESOLVED"
+    },
+    "supplemental_final_note": "m13_8_final_raw.json.gz holds Row 1 refinement (still P1) and supplemental rerun evidence for Rows 16 & 17 (explicitly NOT \u00a7 5 Pass 2 and NOT registered P3 verdicts)."
   },
   "files": {
     "m13_8_pass1_raw.json": {
@@ -18,6 +28,12 @@
       "bytes": 6055770,
       "gz_sha256": "3e0b1affe38fcc483418e86bde6613a64044e0ed4608c7ff5afbc87ea895c6d6",
       "gz_bytes": 1819146
+    },
+    "m13_8_p283_radial.json": {
+      "sha256": "f2924e7f6d4240a636eaaceeecbe96af1797eb7e55f6c000ca8386f8cdd28d90",
+      "bytes": 2236584,
+      "gz_sha256": "36b2105e823abc3893dac3e8634e729e740a618c74c8cdd6fb6c5fc6a76706cf",
+      "gz_bytes": 765408
     }
   }
 }
