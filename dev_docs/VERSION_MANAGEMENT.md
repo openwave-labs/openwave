@@ -142,6 +142,42 @@ An alternative approach is to use `setuptools-scm` to derive versions from git t
 - Can be confusing when working with uncommitted changes
 - Simple dual-file approach is more transparent and explicit
 
+## Cutting a Release
+
+A release is one command, run from any checkout of the repository, on any branch:
+
+```bash
+dev_docs/utils/new_release.sh --dry-run   # says what would be released, writes nothing
+dev_docs/utils/new_release.sh             # asks once, then does every step
+```
+
+[`utils/new_release.sh`](utils/new_release.sh) never takes a number: it reads the highest
+`v<YY>.<N>` tag and counts on from it (§ Which Number to Use).
+
+| Step | What The Script Does |
+| --- | --- |
+| 1. Read | Fetches the remote, then reads the last tag, the version the two files state on `main`, and what was merged since the last tag. It stops when the two files disagree, when nothing was merged, or when the highest tag is not the latest release |
+| 2. Branch | Makes a single-use branch `release-v<version>` from `main` in a temporary worktree. The checkout it was called from is not touched, and nothing that waits on another branch rides along |
+| 3. Bump | Edits `version` in `pyproject.toml` and `__version__` in `openwave/__init__.py`, commits (signed off, `Bump version to <version>`) and pushes that branch. The commit hook runs as on any commit |
+| 4. Merge | Opens the pull request, which changes those two lines and nothing else, and merges it with a merge commit |
+| 5. Release | Creates the tag `v<version>` and the release `Release v<version>` on that merge commit, with the notes GitHub generates from the merged pull requests, marked as latest. It then checks that the tag sits on the commit that states the version |
+| 6. Clean Up | Deletes the single-use branch and the worktree. The branch of the checkout is fast-forwarded to `main` when it has no commit of its own ahead of it, and is left alone otherwise |
+
+| Option | Effect |
+| --- | --- |
+| `--dry-run` | Step 1 only: the next version and what it would hold |
+| `--yes` | No question before step 2, for an unattended call |
+| `--draft` | The release is left as a draft, to read and publish on the web. GitHub makes the tag when the draft is published |
+| `--no-sync` | Step 6 leaves the branch of the checkout as it is |
+| `--selftest` | Runs every step, a failed merge, a failed release, the first release of a year and the guards against a made repository in a temp folder, with a stand-in for `gh`. Nothing outside that folder is read or written |
+
+The script can be called again after a step failed. Each call reads from the remote what is done
+already (the branch pushed, the pull request open, the bump merged) and goes on from there, so a
+second call never makes a second bump.
+
+It needs `git`, `perl` and a signed-in `gh`, and the right to merge on the repository: the merge
+uses `--admin`, as a maintainer's own pull request does.
+
 ## When to Bump Version
 
 ### Recommended Workflow: Bump BEFORE Creating Tag/Release
@@ -163,33 +199,32 @@ This ensures:
 - Clear history: `git log` shows when each version was created
 - The git tag and the package version are synchronized
 
-#### Typical Workflow Example
+#### The Same Steps By Hand
+
+What the script does, as commands, for a release made without it:
 
 ```bash
-# 1. Make your changes and test them
-git add .
-git commit -m "Add new feature X"
-
-# 2. Bump the version: the previous release plus one, or YY.1 for the first release of a year
+# 1. The number: the previous release plus one, or YY.1 for the first release of a year
+git fetch origin --tags
 git tag --list 'v*' --sort=-v:refname | head -1   # the previous release, e.g. v26.11
+
+# 2. A branch of its own from main, holding only the bump
+git switch -c release-v26.12 origin/main
 # Edit: openwave/__init__.py → __version__ = "26.12"
 # Edit: pyproject.toml → version = "26.12"
-
-# 3. Commit the version bump
 git add openwave/__init__.py pyproject.toml
-git commit -m "Bump version to 26.12"
+git commit -s -m "Bump version to 26.12"
+git push origin release-v26.12
 
-# 4. Create a git tag
-git tag -a v26.12 -m "Release version 26.12"
+# 3. The pull request, merged with a merge commit
+gh pr create --base main --head release-v26.12 --title "Bump version to 26.12" \
+    --body "Version bump for release v26.12."
+gh pr merge release-v26.12 --merge
 
-# 5. Push everything
-git push origin main
-git push origin v26.12
+# 4. The tag and the release on main, with the generated notes
+gh release create v26.12 --target main --title "Release v26.12" --generate-notes --latest
 
-# 6. Create GitHub release (via UI or gh cli)
-gh release create v26.12 --title "v26.12" --notes "Release notes here"
-
-# 7. (Optional) Publish to PyPI
+# 5. (Optional) Publish to PyPI
 python -m build
 python -m twine upload dist/*
 ```
@@ -258,12 +293,14 @@ is simply the last released version until the day a new one is cut.
 
 ### Automation Options
 
-Version bumping needs no tool now that the number is a count, and `bumpver update --patch`
-style commands no longer map onto anything. If any automation is added later, the useful
-target is checking that the two files agree and that the tag matches, not computing the number:
+The number is a count, so no version-bumping tool maps onto it: `bumpver update --patch` style
+commands have nothing to bump. What is automated is the release as a whole, by
+[`utils/new_release.sh`](utils/new_release.sh) (§ Cutting a Release), which reads the number from
+the tags, checks that the two files agree, and checks that the tag sits on the commit that states
+the version. To check the two files alone:
 
 ```bash
-# Verify the two version strings are in sync before tagging
+# Verify the two version strings are in sync
 python -c "import tomllib,re,sys; \
 t=tomllib.load(open('pyproject.toml','rb'))['project']['version']; \
 i=re.search(r'__version__ = \"([^\"]+)\"',open('openwave/__init__.py').read()).group(1); \
@@ -277,5 +314,6 @@ sys.exit(0 if t==i else f'version mismatch: pyproject {t} vs __init__ {i}')"
 1. Use the pattern shown above when accessing version in code
 1. Keep version numbers synchronized between source and build config
 1. Use `YY.N`, the previous release plus one (`YY.1` in a new year), with no zero padding and no `v` prefix in the files
-1. Create dedicated version bump commits
+1. Create dedicated version bump commits, in a pull request of their own
+1. Cut the release with `dev_docs/utils/new_release.sh`, which does all of the above
 1. Document version changes in commit messages and release notes
