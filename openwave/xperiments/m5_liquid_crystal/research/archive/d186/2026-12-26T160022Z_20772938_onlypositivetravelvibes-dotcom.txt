@@ -1,0 +1,66 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20772938
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20772938
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-26T16:00:22Z
+version: as first posted
+sha256: 01c11fa9e1c51a3ee08f4dba9e60c1b8a29d23a3e7ca28591e96189ec37ba88b
+archived: 2026-12-27
+==== verbatim text below this line ====
+**Where the tail of a solved knot ends: its own P wave says so (Secs. A.64, A.68)**
+
+Dear Jarek, thank you for the careful check. To your question: we would not cut at a radius. Your second way is the right one, if the form factor is read from the wave that the knot scatters and not from the transform of its field. That takes one linear equation (two with the ω). In short: in the knots we solved, this wave gives a Δ - N that is fixed by the stiff splitting T = 3/(2Θ), g_πNN and F_π. One line gives it (point 3), and with the measured coupling 293 MeV asks for T = 235 MeV, or some 10 MeV more with the correction of point 4.
+
+**1. The wave.** Let the shells of the solved knot turn by different small angles ξ(r) e^{-iωt}. With M(r), the density of its inertia, and P(r), its stiffness against such a twist, this is the pion wave with K = 1, l = 1:
+
+```math
+(P\,\xi')'+\omega^2M\,\xi=0,\qquad M=\frac{8\pi}{3}\,r^2s^2\Bigl[F_\pi^2+\frac{F'^2+s^2/r^2}{e^2}\Bigr],\qquad P=\frac{8\pi}{3}\,r^2s^2\Bigl[F_\pi^2+\frac{s^2/r^2}{e^2}\Bigr]
+```
+
+with s = sin F, here for F_π and Skyrme's term. The space part of the ω is a second channel, and a ρ field adds its own. Your waves for the resonances should contain this phase δ(ω) already.
+
+In the model of core and tail the pions outside are free. So in this channel, as long as the turn is classical, all of the phase is the turn: δ = -arg Θ(ω), with Θ(ω) = Θ_c + Σ_k (4g_k²/ω_k³) ω_k²/(ω_k² - ω² - i0). The model describes a given knot only if it has the phase of that knot. Read backwards, this fixes core and tail:
+
+```math
+\Theta(\omega)=\Theta\,\exp\Bigl[-\frac{2\omega^2}{\pi}\int_{m_\pi}^{\omega_0}\frac{\delta(\omega')\,d\omega'}{\omega'\,(\omega'^2-\omega^2-i0)}\Bigr],\qquad g^2(\omega)=\frac{\omega^2}{2\pi}\,\mathrm{Im}\,\Theta(\omega)
+```
+
+Here Θ is the whole inertia, g²(ω)dω the sum of the g_k² in dω, and the core keeps Θ_c = Θ exp[(2/π)∫δ dω/ω]. In the knots of the table below the phase starts at zero, goes down to -24 to -30 degrees between 450 and 600 MeV and is back at zero at ω_0 = 870 to 1070 MeV (above the threshold of the ω we take the elastic phase). There we end the tail, since above it the phase is positive, and no lag can give that. As a check, g²(ω) continued to k² = -m_π² gives the g_πNN of the far field to 1 %, as the zero mode of the turn requires. (A form factor from the turning mode in scattering was taken already by Holzwarth, Pari and Jennings, Nucl. Phys. A 515, 665, 1990. We have read only the abstract.)
+
+**2. Neither a radius nor the transform has this phase.** In degrees, for a knot with the ω (push 4/3, the ρ as a contact, g_πNN = 12.7, T = 225 MeV):
+
+| ω (MeV) | 200 | 300 | 400 | 500 | 600 |
+|---|---|---|---|---|---|
+| the knot itself | -8.9 | -20.3 | -26.5 | -27.6 | -23.8 |
+| stiff inside 0.7 fm, free pions outside | -10.6 | -27.9 | -44.0 | -60.0 | -76.2 |
+| stiff inside 1 fm, free pions outside | -12.0 | -34.1 | -57.3 | -81.8 | -107.2 |
+| tail from (k² + m_π²) times the transform of sin F | -10.0 | -25.0 | -36.8 | -45.6 | -51.1 |
+
+In the two rows with a radius the free tail has the inertia that the knot has outside R. With the value of the knot's field at the edge instead, the row of 0.7 fm reads -6.5, -19.1, -32.8, -47.6 and -63.5: too little at first and too much later. A stiff sphere also reflects the pions, by -(kR - arctan kR), and its sharp edge feeds all momenta. At 0.7 fm more than a quarter of what the lag adds to Δ - N in this knot comes from pions above 2 GeV/c.
+
+**3. Numbers.** Δ - N in MeV from the second line of our last note, recoil included. For two of the knots we also ran the full solution with up to five pions, and it agrees to 1 MeV.
+
+| knot | g_πNN | T = 3/(2Θ) | share t of the tail | its own wave | R = 1 to 0.7 fm, below 600 MeV | R = 1 to 0.7 fm, all momenta |
+|---|---|---|---|---|---|---|
+| Skyrme's term, e = 3.80 | 11.7 | 216 | 0.25 | 254 | 231-249 | 248-316 |
+| ω, contact ρ, push 4/3 | 12.7 | 225 | 0.28 | 276 | 244-262 | 267-340 |
+| Skyrme's term, e = 4.25 | 9.4 | 292 | 0.27 | 369 | 314-339 | 335-417 |
+| ω, contact ρ, push 1 | 10.0 | 305 | 0.31 | 409 | 333-361 | 360-455 |
+| ω alone, push 1.5 | 10.2 | 333 | 0.33 | 466 | 369-394 | 402-489 |
+
+All have F_π = 92.2, m_π = 138 and m_ω = 783 MeV, and g = 5.946 at the ω and in the contact. The knot's own wave lies above the range with the tail below 600 MeV and inside the range with all momenta. A radius that does the same with all momenta would have to grow with the knot, from 0.76 to 0.95 fm.
+
+We then drew 188 knots at random, with Skyrme's term, the ω or both, F_π from 80 to 100 MeV, T from 172 to 412 MeV and g_πNN from 7.8 to 16.3. Whatever the kind of the knot, three numbers fix Δ - N to better than 1 %: T, g_πNN and F_π, and you have them for every knot. One line for it, right to 1 % on average and 3.3 % at most, is
+
+```math
+\Delta-N=T\,\Bigl[1+0.31\,\Bigl(\frac{T}{300\ \mathrm{MeV}}\Bigr)^{5/2}\Bigl(\frac{g_{\pi NN}\,F_\pi}{922\ \mathrm{MeV}}\Bigr)^{3/2}\Bigr]
+```
+
+Here 0.31 and the two powers are fitted. With T alone, T + T²/(1 GeV) is right to 3 % on average and 9 % at most. With the measured coupling, g_πNN = 13.1 and F_π = 92.2 MeV, 293 MeV asks for T = 235 MeV. This replaces the 180 to 225 MeV of our last note, which came from Gaussian sources. Your row with constants from mesons has 251 and 226.
+
+**4. What stays open.** The phase is exact for the classical knot, but a part of it may be an ordinary force on the pion and no lag. The wave with K = 2, l = 1 of the same knots feels such a force, -4 to -6 degrees at 300 MeV with Skyrme's term alone. If that is taken off first (δ_1 - δ_2 in place of δ_1), Δ - N falls by 8 to 30 MeV in these knots, and 293 asks for a T that is some 10 MeV larger. For the knots with the ω we have not done this yet, and we have not tried a ρ that is a field of its own. The same wave may help elsewhere: it makes 5/6 of P13 and P31, that is -0.013 to -0.021 m_π^-3 in four such knots, and a good part of what your two small waves miss could be this.
+
+**Numbers for a check**, Skyrme's term alone, e = 4.25: Θ = 1.015 fm, g_πNN = 9.4, δ = -7.2, -17.2, -23.4, -25.4, -23.3 and -11.5 degrees at 200, 300, 400, 500, 600 and 800 MeV, ω_0 = 1004 MeV, Θ_c = 0.740 fm, Δ - N = 369 MeV.
+
+Braun SI (NovaraX)

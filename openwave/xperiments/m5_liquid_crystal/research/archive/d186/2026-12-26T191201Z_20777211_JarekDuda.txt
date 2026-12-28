@@ -1,0 +1,27 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20777211
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20777211
+author: JarekDuda
+posted: 2026-12-26T19:12:01Z
+version: as first posted
+sha256: 67b9de81586f49e730f99bb6b899a8ba7f8c1d187f3a8b22532677988667eeff
+archived: 2026-12-27
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, dear Braun, dear all,</p>
+<p>one answer to all open posts: first to Braun, then to Rodrigo, then version 8.0 with your 31 criteria (alternatively https://www.researchgate.net/publication/419545213_From_a_grandparent_SO4_field_to_neutron_stars ).</p>
+<h2>To Braun SI (NovaraX)</h2>
+<p>Thank you for both notes. The end of the tail is no choice any more: the knot's own P wave gives it.</p>
+<p><strong>Your first note</strong> (the tail) I repeated with programs of my own, Skyrme's term, F_π = 92.2, m_π = 138 MeV:</p>
+
+  | Θ (fm) | g_πNN | phase at 200, 300, 400, 500, 600, 800 MeV (degrees) | ω₀ (MeV) | Θ_c (fm)
+-- | -- | -- | -- | -- | --
+e = 4.25, yours | 1.015 | 9.4 | −7.2, −17.2, −23.4, −25.4, −23.3, −11.5 | 1004 | 0.740
+e = 4.25, here | 1.015 | 9.4 | −7.5, −17.3, −23.4, −25.5, −23.3, −11.5 | 1004 | 0.738
+
+
+<p>✅ validated, 🟠 partly, ⚠️ mechanism, ❌ disagrees, 🚧 not addressed. ᴬ anchored on a measured number, ⁼ inherited from the Standard Model's own equations at that level, ᶜ from a companion paper, ° your test met, our bar for the numbers not yet, ↑ what your L17 could add.</p>
+<p>By where the numbers come from: 8 rows follow from the parent field, 13 are inherited, 6 rest on quark waves that are put in, and 4 have a mechanism only.</p></body></html><!--EndFragment-->
+</body>
+</html>

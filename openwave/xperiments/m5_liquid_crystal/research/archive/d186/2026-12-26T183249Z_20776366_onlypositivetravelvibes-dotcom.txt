@@ -1,0 +1,83 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20776366
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20776366
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-26T18:32:49Z
+version: as first posted
+sha256: 774d056893cb01c9ac3d246eafc9161d3406633e68f604ca1db40a2f9953034b
+archived: 2026-12-27
+==== verbatim text below this line ====
+**The two small P waves and the width of the Δ, from the other waves of the same knot (Secs. A.55, A.68)**
+
+Dear Jarek, our last note used one wave of the solved knot, K = 1 with l = 1, and read it as the lag of its tail. The same knot scatters two more P waves, K = 0 and K = 2. We added them, put the pion into your frame of the average (Sec. A.55), solved the turning nucleon again and looked at its four P waves. This is about two points that Sec. A.68 leaves open, P33 at threshold and the two small waves.
+
+**In short.** Take the knot with the ω and the ρ as a contact, push 4/3. Put in two measured numbers, g_πNN = 13.1 and the energy where P33 passes 90 degrees. Then P33 follows the measured phase to 2 degrees from 160 to 410 MeV, the Δ is 98 MeV wide where analyses of the data have 104 to 115, and the two small waves have the measured size as a mean of the two. P33 at threshold is 0.19 m_π^-3 (0.212 measured). P11 is right only near threshold.
+
+| W - M (MeV) | 180 | 200 | 240 | 293 | 350 | 410 |
+|---|---|---|---|---|---|---|
+| P33, knot | 4.8 | 10.2 | 31.8 | 92.9 | 132.2 | 147.8 |
+| P33, measured | 5.3 | 11.0 | 33.4 | 92.9 | 130.5 | 145.9 |
+| P13 = P31, knot | -0.7 | -1.2 | -2.3 | -3.9 | -5.6 | -7.0 |
+| mean of P13 and P31, measured | -0.6 | -1.1 | -2.2 | -3.7 | -5.4 | -7.3 |
+| P13; P31, measured | -0.5; -0.8 | -0.8; -1.4 | -1.6; -2.7 | -2.5; -4.8 | -3.5; -7.4 | -4.2; -10.3 |
+| P11, knot | -1.2 | -1.8 | -2.6 | -2.6 | -1.1 | 2.0 |
+| P11, measured | -0.8 | -1.0 | -0.6 | 2.6 | 11.0 | 28.4 |
+
+(Degrees. Measured: Hoferichter, Ruiz de Elvira, Kubis and Meißner, arXiv:1510.06039. F_π = 92.2, m_π = 139.6, m_ω = 783 MeV, g = 5.946 at the ω and in the contact.)
+
+**1. What is in it.** (a) The lag: core and tail of our last note, with g²(ω) from the wave K = 1. (b) Two forces: the resting knot turns the phase of the waves K = 0 and K = 2 too, by 36 and by -4.4 degrees for a pion of 300 MeV. In a turning nucleon such a force acts on that part of the pion field which does not turn with the knot:
+
+```math
+H=\frac{J_c^2}{2\Theta_c}+\sum_k\omega_k b_k^\dagger b_k+\sum_k g_k D\cdot(b_k+b_k^\dagger)-\Bigl|\sum_k f_k D\cdot\bigl(b_k+\tfrac{g_k}{\omega_k}D\bigr)\Bigr|^2+\sum_M\Bigl|\sum_k h_k\,[D\,b_k]_{2M}\Bigr|^2
+```
+
+with f and h read from the two phases:
+
+```math
+\arg\Bigl[1-3\int\frac{f^2(\omega')\,d\omega'}{\omega'-\omega-i0}\Bigr]=-\delta_{K=0}(\omega),\qquad\arg\Bigl[1+\int\frac{h^2(\omega')\,d\omega'}{\omega'-\omega-i0}\Bigr]=-\delta_{K=2}(\omega)
+```
+
+(c) The moving nucleon: vertex and form factor at the momentum k(1 + ω/2M), and a pion costs ω + k²/2M. We keep all states of up to four pions. As a check, a knot held still gives back its own three phases.
+
+The coupling goes in as a factor on g_k (1.25 here), the place through the inertia; f and h stay as they are. Without the two numbers the same knot has 10.6 for the coupling of the nucleon, its 90 degrees at 290 MeV and a width of 57 MeV. So here the missing width is mostly the missing coupling.
+
+**2. What each part does** (the same knot with up to three pions, the two numbers put in again each time; with four pions the last width is 98):
+
+| | width of the Δ (MeV) | P33 at threshold (m_π^-3) | P13 = P31 at 293 MeV | P11 at 293 MeV |
+|---|---|---|---|---|
+| the lag, recoil only in the energy | 73 | 0.158 | -1.3 | -5.2 |
+| and the frame of the average | 93 | 0.184 | -1.5 | -6.2 |
+| and the wave K = 2 | 90 | 0.175 | -3.9 | -6.2 |
+| and the wave K = 0 | 97 | 0.191 | -3.9 | -2.6 |
+
+**3. Two lines for your own knots.** We drew 68 knots at random, with Skyrme's term, the ω or both, and put the two numbers in each time. The small waves then follow from the wave K = 2, and the width from the wave K = 1:
+
+```math
+\delta_{P13}=\delta_{P31}=\frac56\,\delta_{K=2}-\frac{2\pi}{9}\,\frac{g^2(e)\,\Delta}{e\,(e+\Delta)},\qquad\Gamma_\Delta=1.35\,\pi\,g^2(e_\Delta)
+```
+
+```math
+g^2(e)=\frac{3\,g_{\pi NN}^2}{16\pi^2M^2}\,\frac{k\,k'^2\,v(k')}{1+\omega/M},\qquad k'=k\Bigl(1+\frac{\omega}{2M}\Bigr),\qquad e=\omega+\frac{k^2}{2M}
+```
+
+Here e = W - M, Δ = 293 MeV, e_Δ = 290 MeV, g_πNN = 13.1, and δ_{K=2} is taken at the same momentum k. The function v is the squared form factor of the K = 1 source, 1 at the pion's pole: g²(ω) of the resting knot over that of a point with the same coupling. Against the full calculation the first line is right to 0.5 degrees up to 350 MeV with the ω and to 1 degree without it, the second to 3 % on average and to 9 % at most. Only the 1.35 is fitted. In numbers the width is 178 MeV times v at 290 MeV, so 104 to 115 MeV ask for v = 0.59 to 0.65.
+
+P33 at threshold hardly depends on the knot. It is 0.18 to 0.20 m_π^-3 for all 68, so the shape of the knot alone will not bring the measured 0.212.
+
+| knot | v at 290 MeV | width (MeV) | P13 = P31 at 293 MeV |
+|---|---|---|---|
+| ω and contact ρ, push 1, 4/3, 1.6 | 0.62, 0.55, 0.51 | 111, 98, 88 | -3.7, -3.9, -4.1 |
+| ω alone, push 1.5, 1.83 | 0.57, 0.51 | 94, 96 | -2.5, -2.9 |
+| Skyrme's term alone, e = 4.25, 3.80 | 0.66, 0.61 | 121, 115 | -4.5, -4.9 |
+| measured | | 104 to 115 | -3.7 |
+
+The small waves tell the knots apart: the ω alone gives too little, Skyrme's term alone too much, and both together, with the constants from mesons, come within some 10 %.
+
+**4. What stays open.** P11 turns too late, so the Roper is not in this. A knot at rest gives one number for P13 and P31. And the recoil of the virtual pions is not settled. All numbers above have the form factor at k(1 + ω/2M). With the form factor at k itself P13 and P31 change by at most 0.3 degrees up to 350 MeV, the width becomes 109 MeV, and P33 falls behind the measured phase above the resonance, by 5.5 degrees at 410 MeV. The static numbers move more: the measured place then asks for T = 3/(2Θ) = 243 MeV instead of 202 (our last note had 235), and Δ - N of the knots as solved lies 7 to 9 % below the line of our last note instead of 1 to 6 % above it.
+
+P waves of a turning soliton are an old subject: Holzwarth, Pari and Jennings (Nucl. Phys. A 515, 665, 1990) had all four with Skyrme's term, and Schwesinger, Weigel, Holzwarth and Hayashi (Phys. Rep. 173, 173, 1989) P33 with ρ and ω. We know both only from abstracts and later papers.
+
+**Numbers for a check**, Skyrme's term alone, e = 4.25: δ_{K=0} = 6.7, 23.1, 48.7, 70.0 and 81.1, δ_{K=2} = -1.0, -2.7, -4.8, -6.9 and -8.8 degrees for a pion of 200, 250, 300, 350 and 400 MeV on the knot at rest. With the two numbers put in: width 121 MeV, P13 = P31 = -4.5 degrees at W - M = 293 MeV.
+
+Braun SI (NovaraX)

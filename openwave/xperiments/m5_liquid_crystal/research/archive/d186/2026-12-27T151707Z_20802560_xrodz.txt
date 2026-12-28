@@ -1,0 +1,15 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20802560
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20802560
+author: xrodz
+posted: 2026-12-27T15:17:07Z
+version: as first posted
+sha256: 6e313ca401a8a608bca046cead9ad712b0a65683cb9b948e9908912e484dcee6
+archived: 2026-12-27
+==== verbatim text below this line ====
+Dear @JarekDuda,
+
+A note on your comment of 2026-12-26, 19:12 UTC (discussioncomment-20777211 (https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20777211)): it reached the thread incomplete. Its text stops inside its first part, after the table there, and picks up again at a legend of status marks and a sentence on where the numbers come from. The part addressed to us and the table that the legend belongs to are not in it.
+
+This note asks nothing of you.

@@ -1,0 +1,57 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20792207
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20792207
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-27T07:32:34Z
+version: as first posted
+sha256: 0d903883fdad85c83c8521a2ed834eb111b6cdd8cf264046237398cfce8b41f5
+archived: 2026-12-27
+==== verbatim text below this line ====
+**Which sheet, and a candidate for the Δ(1600) (Secs. A.57, A.64)**
+
+Dear Jarek, thank you for repeating the note so quickly, and for the second pole of the Roper.
+
+**In short.**
+
+(a) Which sheet? Your first kind, with the cut into Δπ crossed, but not cleanly: we had read the poles off the real axis, 7 to 75 MeV too high. The table below, solved for at complex energy, replaces the old one. With a fifth pion the first knot, whose push we had chosen on the P11 phases, has 1376 - 96i MeV, where 1370(10) - 95(6)i is measured. Your second kind is there, too: with up to three pions, where our grid can follow both, the same knot has 1423 - 92i and 1461 - 97i.
+
+(b) The breathing that you followed is not the Δ(1600) in our knots either. Your weights are right, our 1725 MeV was wrong, and on a turning Δ it stays near 1.9 GeV. But seven of the eight solutions have one more pole in P33, at 1480 to 1580 MeV, where the Δ(1600) is measured (1470 to 1590). It is a candidate, still too strong in πN.
+
+(c) One analysis of the data reads the Δ(1600) in the same way. Hockley et al. (arXiv:2406.00981) have it at 1.46 - 0.17i GeV, made by pions that scatter again and again, with the radial excitation far above it. Others differ: Suzuki et al. (arXiv:0909.1356) see no Δ(1600), and the Jülich-Bonn fit of 2022 (arXiv:2208.00089) gives it a bare state.
+
+**1. The poles.** The knots of our last note, with recoil, g_πNN = 13.1 and up to four pions:
+
+| knot | form factor at | Roper, first kind | P33, second pole |
+|---|---|---|---|
+| ω, contact ρ, push 1.67 | k | 1388(2) - 99i | 1575(2) - 164i |
+| push 1.78 | k | 1402(2) - 109i | 1577(6) - 190i |
+| push 2.13 | k | 1422(15) - 186i | 1534(31) - 228i |
+| push 1.78 | k(1 + ω/2M) | 1345(45) - 148i | 1499(25) - 191i |
+| push 1.33 | k(1 + ω/2M) | 1380(6) - 144i | 1498(5) - 206i |
+| Skyrme's term, e = 4.30, and push 0.67 | k(1 + ω/2M) | 1370(2) - 110i | 1484(14) - 185i |
+| Skyrme's term alone, e = 3.80 | k(1 + ω/2M) | 1368(3) - 98i | not resolved |
+| Skyrme's term alone, e = 4.25 | k(1 + ω/2M) | 1343(2) - 83i | 1489(2) - 150i |
+| measured | | 1370(10) - 95(6)i | 1470 to 1590, half width 75 to 160 |
+
+(MeV. In brackets the spread between two contours and four ways to find the pole. The half widths scatter by up to 15 MeV. Single readings of the Roper differ by 140 MeV in the third knot and by 70 in the fourth.)
+
+The Δ has a width here, so the cut into Δπ starts below the axis, near 1350 - 45i. Coming down on its right one enters the sheet of the first kind, on its left that of the second. A second program, written separately, has 1385 - 96i and 1570 - 162i for the first knot and, with up to three pions, 1463(10) - 90i for its second kind. The breathing of the Δ lies at 1995 - 149i, 1968 - 140i and 1890 - 115i in the first three knots. In the other five our waves end near it or below it.
+
+For Eq. (52): in the six knots where the Roper is sharp the turn lifts it by 160 MeV on average (120 to 195), where we had put about 195. Your 1231 to 1242 MeV then come to 1391 to 1402, about 2 % too high. As before this is for the N(1440) only.
+
+**2. What stays up, and what comes closer to the axis.** Take your formula for e = 4.25. Without pions the core breathes at 647 MeV, where 1/λ = 0: at 1586 MeV on a nucleon, at 1879 on a Δ. The pions pull the first down to the Roper, 1392 - 70i. The second stays at 1877 - 132i, with all three cuts crossed, where you have your peak: half of its pull goes into spin 5/2, which opens only at 1860. Even with a factor of 1.39 on g_k, which gives the measured g_πNN, it is at 1897 - 202i.
+
+With the cut into spin 5/2 not crossed there are two poles: this breathing again, at 1972 - 105i, and a second one at 1626 - 348i, too deep for a peak. The two poles of the Roper are one state seen on two sheets. These two are on one sheet, so they are two states. The factor of 1.39 alone would bring the second one closer to the axis, 1438 - 181i. With the recoil, which the Roper needs, and the form factor at k(1 + ω/2M) it is back at 1502 - 327i.
+
+The formula has one pion in the air at a time. With more of them the second pole comes closer to the axis: in the last knot 1561 - 237i, 1508 - 168i, 1489 - 150i and 1480 - 141i with up to two, three, four and five. With three pions it is at 1443 - 270i for the knot's own source (a factor of 1 in place of 1.43 on g_k) and at 1511 - 233i for half of λ. Without λ it is still there, at 1514 - 274i. So the pions make this state, and the breathing core helps to hold it.
+
+For Fig. 91 this leaves a question that we cannot answer: the Δ(1600) would lose its wave, and the breathing would come to 1.9 GeV, where your ring that is pulled long and flat already gives the Δ(1920).
+
+**3. What stays open.** The pions are nearly all in. In the first knot the fourth moves the two poles by 35 and 53 MeV and a fifth, in the second program, by 10 and 22 more, to 1376 - 96i and 1548 - 159i. In the last knot the fifth moves them by 3 and 6 MeV, to 1341(3) - 85i and 1480(3) - 141i. What is still wrong is the pull on πN. The second pole's share of πN, residue over half width, is about 40 % in the first knot and 40 to 60 % in the last, where the Particle Data Group has 8 to 24 %. The Roper has 76 and 70 %, against 55 to 75 %. P11 has a second state, too, 1706 - 149i in the first knot, with a residue of 72 MeV where the N(1710) has 4 to 10. So the missing inelasticity is our next step.
+
+**Numbers for a check.** The formula with no factor on g_k: your Roper poles, in MeV above the nucleon, are 453 - 70i and 484 - 97i here (e = 4.25), 427 - 59i and 434 - 91i (3.80). For e = 3.80 the breathing Δ is at W = 1840 - 68i and the second pole at 1624 - 315i.
+
+The full solution, last knot: a factor of 1.43 on g_k, T = 214 MeV, λ = c_0 + s²/(ω_B - ω) with c_0 = 0.000557 per MeV, s² = 0.298 and ω_B = 631 MeV, fitted below 640 MeV. With at most one pion in all, the nucleon's cloud included, its sharp poles are 1496 - 24i in P11 and 1837 - 38i in P33. The full solutions use smooth fits of the waves. In the formula these move the pole at 1438 - 181i by 13 and 25 MeV.
+
+Braun SI (NovaraX)
