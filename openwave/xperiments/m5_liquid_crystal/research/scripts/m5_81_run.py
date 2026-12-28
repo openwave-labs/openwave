@@ -5,12 +5,14 @@ Runs programs of the author's kit as they are, from a copy unpacked from the pin
 archive, inside a macOS sandbox profile that refuses the network and every write
 outside the work folder. It edits no file of the kit.
 
-  m5_81_run.py --zip <kit.zip> --sha256 <hex> --work <folder> --cc <compiler> --part R|G|P|FD
+  m5_81_run.py --zip <kit.zip> --sha256 <hex> --work <folder> --cc <compiler> --part R|G|P|FD|X
                [--procs 12] [--hours 48] [--d-runs 3] [--sizes 24,32] [--scale full|tiny] [--list] [--guard-dir <folder>]
 
 Parts, in the order of the plan: R the seven quick scripts, one after the other; G six
 short runs of dual4d.c on 8^4 for the second gate of part D; P the pilot of part D
-(16^4); FD the scan of flux4d.c and dual4d.c on 24^4 in one pool, the largest job first.
+(16^4); FD the scan of flux4d.c and dual4d.c on 24^4 in one pool, the largest job first;
+X the extra reading of amendment 1 (section 10 of the plan), flux4d.c on 16^4 at the couplings,
+starts and lengths of part F, called after FD has ended, in the wall time that is left.
 Each job writes <work>/out/<name>.txt when it ends (the kit's programs print only at
 their end), so a job that is stopped leaves nothing and is listed. A job whose output
 exists is not run again.
@@ -20,6 +22,10 @@ queued only if the gate of histories/quick405.py is open; part D only if the gat
 histories/quick408.py and the build gate are open, and without the cores the pilot cuts.
 --hours is the wall time left of the go when the driver is called. --d-runs and --sizes are the
 cut order of the plan (section 8): fewer runs of each core, then part F on the larger size alone.
+Part X is queued only if the gate of histories/quick405.py is open and the reader's gate of part X is
+open: the last call of FD that ran at full scale took no cut, ran a job and has ended, not at the cap or
+on a power warning. A call of X with that gate closed stops before it writes anything. For that gate every
+call writes its part, scale and options in its call record, and an end record when it returns.
 A trial at a reduced scale (--scale tiny) writes to its own folder, out_tiny, and reads no gate.
 """
 import argparse
@@ -92,7 +98,22 @@ def profile(work):
     return p
 
 
-def jobs_F(binp, scale, sizes):
+END = []                                                   # amendment 1: the manifest and the id of this call, for its end record
+
+
+def records(manifest):
+    """The records of the manifest; a line cut short is no record."""
+    out = []
+    if os.path.exists(manifest):
+        for line in open(manifest):
+            try:
+                out.append(json.loads(line))
+            except ValueError:
+                pass
+    return out
+
+
+def jobs_F(binp, scale, sizes, tag="F"):
     out = []
     for L in (sorted(sizes, reverse=True) if scale == "full" else (6,)):
         for i, K in enumerate(rd.K_SCAN):
@@ -101,7 +122,7 @@ def jobs_F(binp, scale, sizes):
                     nm, sk = F_RUN
                     run_nt, run_nm = (nt, nm) if scale == "full" else (nt // 100, nm // 20)
                     seed = 100000 * L + 100 * i + 10 * start + j
-                    name = "F_L%d_K%.5f_s%d_t%d" % (L, K, start, nt)
+                    name = "%s_L%d_K%.5f_s%d_t%d" % (tag, L, K, start, nt)
                     cmd = [binp["flux4d"], str(L), str(L), "%.5f" % K, "0", str(run_nt), str(run_nm), str(sk), str(seed), str(start), "0", "-"]
                     out.append((name, cmd, float(L) ** 4 * (run_nt + run_nm * sk)))
     return out
@@ -136,7 +157,7 @@ def main():
     ap.add_argument("--sha256", required=True)
     ap.add_argument("--work", required=True)
     ap.add_argument("--cc", required=True)
-    ap.add_argument("--part", required=True, choices=("R", "G", "P", "FD"))
+    ap.add_argument("--part", required=True, choices=("R", "G", "P", "FD", "X"))
     ap.add_argument("--procs", type=int, default=12)
     ap.add_argument("--hours", type=float, default=48.0)
     ap.add_argument("--d-runs", type=int, default=3, choices=(2, 3))      # the cut order of the plan: the third run of each core,
@@ -148,7 +169,9 @@ def main():
     if a.procs > 12 or a.hours > 48:
         sys.exit("STOP: at most 12 processes and 48 hours")
     if a.scale != "full" and a.part in ("R", "G"):
-        sys.exit("STOP: part R and the gate runs have one scale; a trial at a reduced scale is of P and FD")
+        sys.exit("STOP: part R and the gate runs have one scale; a trial at a reduced scale is of P, FD and X")
+    if a.part == "X" and (a.sizes != "24,32" or a.d_runs != 3):
+        sys.exit("STOP: the options of the cut order belong to part FD; part X takes none")
     if a.sizes != "24,32" and a.d_runs != 2:
         sys.exit("STOP: the cut order of the plan: the third run of each core is cut before part F on 24^4")
     work = os.path.abspath(a.work)
@@ -156,6 +179,10 @@ def main():
     sizes = [int(x) for x in a.sizes.split(",")]
     if not set(sizes) <= set(rd.F_SIZES):
         sys.exit("STOP: sizes outside the plan")
+    if a.part == "X" and a.scale == "full":               # amendment 1: the gate of part X is read before this call writes anything
+        gx = rd.extra_gate(records(os.path.join(work, "manifest.jsonl")))
+        if gx["word"] != "OPEN":
+            sys.exit("STOP: the gate of part X is CLOSED: %s" % gx["why"])
     for d in (out, os.path.join(work, "tmp"), os.path.join(work, "bin"), os.path.join(work, "shim")):
         os.makedirs(d, exist_ok=True)
     kit = unpack(a.zip, a.sha256, os.path.join(work, "kit"))
@@ -174,8 +201,10 @@ def main():
         man.flush()
 
     here = os.path.dirname(os.path.abspath(__file__))
+    call_id = "%d-%d" % (os.getpid(), int(time.time() * 1000))                 # amendment 1: what the gate of part X reads of a call
     log(part="call", argv=sys.argv[1:], run_sha256=sha256(os.path.join(here, "m5_81_run.py")), read_sha256=sha256(os.path.join(here, "m5_81_read.py")),
-        compiler=os.path.realpath(a.cc))
+        compiler=os.path.realpath(a.cc), id=call_id, which=a.part, scale=a.scale, listing=a.list, d_runs=a.d_runs, sizes=a.sizes)
+    END.append((man, call_id))
 
     guard = None
     if a.guard_dir:
@@ -222,6 +251,14 @@ def main():
         jobs += jobs_dual(binp, a.scale, "G")
     elif a.part == "P":
         jobs += jobs_dual(binp, a.scale, "P")
+    elif a.part == "X":                                    # amendment 1: after the pool of parts F and D, under the same gate as part F
+        p405 = os.path.join(out, "R_quick405.json")
+        gf = rd.gate(json.load(open(p405)) if os.path.exists(p405) else [])
+        log(part="gates", gate_F=gf["word"], gate_X="OPEN" if a.scale == "full" else "not read")
+        print("gate of part F: %s; gate of part X: %s" % (gf["word"], "OPEN" if a.scale == "full" else "not read at a reduced scale"), flush=True)
+        if a.scale != "full" or gf["word"] == "OPEN":      # at full scale the gate of part X was read at the start of this call
+            jobs += jobs_F(binp, a.scale, (rd.X_SIZE,), tag="X")
+        log(part="queue", sizes=[rd.X_SIZE])
     else:
         def rows(name):
             p = os.path.join(out, "R_%s.json" % name)
@@ -301,4 +338,8 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    if END:                                                # amendment 1: a call that returned writes its end; one that stopped itself does not
+        END[0][0].write(json.dumps(dict(part="end", id=END[0][1], rc=code), sort_keys=True) + "\n")
+        END[0][0].flush()
+    sys.exit(code)

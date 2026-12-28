@@ -141,7 +141,7 @@ OpenWave implements classical-field-theory-with-topology-and-nonlinearity approa
 | [Coordinate System](dev_docs/COORDINATE_SYSTEM.md) | Spatial conventions |
 | [Floating Point Precision](dev_docs/FLOATING_POINT_PRECISION.md) | Numerical precision rules |
 | [Scaling Factor](dev_docs/SCALING_FACTOR.md) | Physics unit scaling |
-| [Version Management](dev_docs/VERSION_MANAGEMENT.md) | Release versioning |
+| [Version Management](dev_docs/VERSION_MANAGEMENT.md) | Release versioning; a release is cut with [`dev_docs/utils/new_release.sh`](dev_docs/utils/new_release.sh) |
 | [Wave Diagnostics](dev_docs/WAVE_DIAGNOSTICS.md) | Validation diagnostics |
 | [Method Note](dev_docs/METHOD_NOTE.md) | **MANDATORY** standard for any report/email to a model's theory owner or external physicist; also the single source for the [equation format](dev_docs/METHOD_NOTE.md#equation-format) of every doc and post |
 | [AI Hygiene](AI_HYGIENE.md) | **MANDATORY** working contract for AI-assisted research: division of labor, failure modes, verification habits |
