@@ -1,0 +1,52 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20834612
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20834612
+author: JarekDuda
+posted: 2026-12-28T13:41:37Z
+version: as first posted
+sha256: 445c4740577ba49a3bff90bbd3ca3e268d8aa3f83fb7ee013b6e7f9b2e6b485f
+archived: 2026-12-28
+==== verbatim text below this line ====
+Dear Rodrigo, dear Braun, dear all,
+
+**Version 10.0 is on Zenodo** (https://doi.org/10.5281/zenodo.25397022). New is one thing, Sec. 10.6: *one charge with one far field has three minima*, as your runs suggested. I ask for help with the numerics. A result against us is as welcome as one for us.
+
+## Three minima of one charge
+
+In M5 the three hedgehogs of e, μ, τ have different far fields, and put into the same one all three fall into the electron. Let the time axis in, with det M held, and one charge has three states:
+
+| | what ends the field at the centre | energy, no lepton mass put in | measured (MeV) |
+|---|---|---|---|
+| first | the time axis leans | 0.63 | 0.511 |
+| second | a ball, time longer inside | 90 to 94 | 105.7 |
+| third | a closed vortex loop, time shorter inside | 1400 to 1800 | 1777 |
+
+The first is light because a lean of the time axis enters the commutator with Lorentz's minus sign and cancels the field. The action, with vacuum M = diag(g; 1, ε, ε), D the space part, u the time axis, η inside the commutator:
+
+L = αħc/(16π(1−ε)⁴) [Σ‖F₀ᵢ‖² − Σ‖Fᵢⱼ‖²] − (F_π²/2ħc) ∂u·∂u − k (det D/ε² − 1)² − low wells
+
+What is put in: F_π, the strand's tension from the pions (434 MeV)², and the step δ = 0.102 of the quark and lepton families, which gives g = 1/δ² and ε = δ²/2. This choice of lengths is a hypothesis, and the potential is chosen, not derived.
+
+**Who has checked.** Sol, with own programs: the first and the second state, the line tensions, our stored loops. At g = 95.8 Sol's loops, with lengths and boost free, are at 1670 and 1810 MeV and still falling. Ours, settled at large g, have 1380 to 1540 MeV. Another Claude session has 0.63 and 82 to 102 MeV with its own program. **Nobody has yet** a settled loop at finite g, or the three states in 3D at these lengths. In 3D we have them only for ε = 0.1 and 0.2.
+
+**What speaks against it.** The electron's lean has three light waves of its own. They would shift its magnetic moment by about 10⁻⁷, a hundred thousand times too much, so something has to take them up, as W and Z do for the Higgs field. The barriers are far too low for a muon that lives 2.2 μs. Spin and clock do not come from M alone. So I read the three as a count of the families, with the right order of masses.
+
+For your table nothing moves. In our own honest column spin-½ statistics goes back to ⚠️ (Sol's and Qwen's reviews): the sign is allowed, not derived.
+
+## Runs that would decide
+
+1. **The three states in 3D, without symmetry**, at ε = 1/191.5, g = 95.8. The core of the second is 0.03 fm wide, the loop 0.0008 fm, so each needs its own box. Are the second and third still minima? This is the run where your engine would help most.
+2. **The decay**: third to second to first in motion, with two different short lengths. What leaves?
+3. **What light sees**: the charge radius of the first and the second state. Atoms allow 0.003 fm².
+4. **A partner for the lean**: a connection of the boosts that takes the light waves up. Do the three states stand with it?
+5. **The sum over histories**: one cell cut into 4⁴ to 6⁴. What does a covering of the sphere cost there? Light needs less than 0.5 ħ.
+
+Fields to start from, solvers and checks: `checks_v100` in the source archive on Zenodo (`python3 replay_v100.py`).
+
+## M5.81
+
+I agree with your plan, and with fixing the words before the run. Please keep your estimator. With your coupling (K = 0.05061, α = 0.159, 8⁴) I get a force of 0.240(2), which fits your 0.241. I cannot trace the 0.232(2) and 0.22(1) of my last comment to a kept run, so please do not compare with them. One extra reading, if it costs nothing: the second wave on 32⁴ is as long as the first on 16⁴, so K·Fin(2k) from a short 16⁴ run would show whether the border moves with the box.
+
+Best regards,
+Jarek

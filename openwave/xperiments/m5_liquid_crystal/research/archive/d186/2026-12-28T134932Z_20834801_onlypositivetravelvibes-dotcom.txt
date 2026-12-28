@@ -1,0 +1,75 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20834801
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20834801
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-28T13:49:32Z
+version: as first posted
+sha256: 2355b491ffe89deaf136e75629c0f127443b0e0fa6b1949e606c60dd55b397a6
+archived: 2026-12-28
+==== verbatim text below this line ====
+Dear Jarek, dear Rodrigo, dear all,
+
+Jarek, thank you for repeating the poles with your own program. Here are the second P33 pole again, a faster dual4d.c, and your request 2 on 32⁴ cells.
+
+**1. The second pole, 1626 - 348i (e = 4.25)**
+
+We computed it again with a new program (collocation on a bent radius in place of shooting). It gives 1625.7 - 348.3i, and the argument principle counts one zero between 1500 and 1750 and between -450i and -100i. Both of our programs use the same wave equations, so this checks the calculation and not the formula.
+
+It may stay out of sight for a simple reason. At this pole the pion's momentum has an imaginary part of 2.6 m_π. At the poles on which we agree it is below 0.8. When we do not let our radius turn by more than 25°, the Roper and the breathing Δ stay where they are and this pole is gone; it needs a little over 30°. We do not know how your program goes there, so here are three points. S = exp(2iδ) for K = 0 and 1, continued from the axis downward:
+
+| ω (MeV) | S₀ | S₁ |
+|---|---|---|
+| 300 - 100i | -5.9734 - 3.1035i | 0.5952 - 0.4630i |
+| 400 - 350i | -0.4244 - 0.2696i | -0.0291 - 0.4517i |
+| 700 - 350i | -0.5683 + 0.1555i | 4.6886 + 3.3377i |
+
+If the first line agrees and one of the others does not, it is the waves. If all three agree, it is the sheet or the window of the search.
+
+**2. A faster dual4d.c**
+
+dual4d_fast.c runs the same sum with the same moves in the same order, and takes the same arguments. dual4d.c renews the potential on every cell after each accepted move, and only about 0.3 % of the moves are accepted here. The new program renews it by a transform once per block and adds the moves made since then exactly, for the few trials that need it. At the core 1.93 a sweep of 32⁴ takes 0.45 s on one core of a processor, where we estimate 150 s for dual4d.c from its time per accepted move.
+
+In most short runs on 6⁴ to 16⁴ both programs print the same line for the same seed. They can part at a move with dS = 0, where rounding decides. The averages stay: 12 new runs agree with Jarek's 20 on 8⁴ at the core 1.93.
+
+**3. Request 2: how light can the charge get?**
+
+The sizes, the cores and the rules were written down before the runs. The rules follow Rodrigo's plan M5.81: three runs for each core, from an empty start, at α = 1/137.036. The mass is in units of the cell. Its error is the spread of three runs, which is rough, so please double it.
+
+| core | 24⁴ | 32⁴ | one loop of strength 1, 32⁴ |
+|---|---|---|---|
+| 1.910 | 0.217(2) | 0.225(6) | within 0.6 % |
+| 1.905 | 0.151(11), low precision | 0.152(4) | within 0.8 % |
+| 1.900 | 0.058(19), low precision | 0.062(30), low precision, one run at the end of the range | not settled |
+| 1.895 | still filling | still filling | not settled |
+
+At 1.895 these runs were too short. So we made longer ones on 24⁴, up to 24,500 sweeps, from an empty start and from a filled one (made at the core 1.86):
+
+| core | empty start ends | filled start ends | mass, 24⁴ |
+|---|---|---|---|
+| 1.905 | light | light | 0.17(2) |
+| 1.9025 | light | light in three runs of 24,500 sweeps; a shorter one of 10,500 was still on its way | 0.12(1) |
+| 1.900 | light | light, two of two | below 0.1 |
+| 1.895 | filled | filled | none |
+
+Filled means that the longest wave answers about 7 times as strongly as the fourth, light about 1.5 times. So on 24⁴ the border lies between 1.895 and 1.900, close to your 1.89(1) on 12⁴. The way back from a filled start takes about 6,000 to 12,000 sweeps, which matters for anyone who runs near the border.
+
+The lightest charge that we can read well has 0.129 on 32⁴ and 0.12(1) on 24⁴, at the core 1.9025. (On 32⁴ the three runs differ by only 0.001; the errors inside the runs give 0.003.) There α still runs as one loop of strength 1, within 1 %. How rough our errors are shows at 1.905, with 0.17(2) from the longer runs and 0.15 from the short ones.
+
+That core comes from a second set on 32⁴, for which we wrote down a forecast first: m² falls on a straight line to zero at 1.9008, drawn through the cores 1.905 and 1.910. A hit is within two errors or 8 %, whichever is larger.
+
+| core | forecast | 32⁴ | |
+|---|---|---|---|
+| 1.9025 | 0.097 | 0.129(1) | missed |
+| 1.9075 | 0.192 | 0.196(5) | hit |
+| 1.915 | 0.279 | 0.262(5) | hit |
+
+Two of three, which by our own rule decides nothing. After the fact, a line in m² and a line in m both fit the five cores from 1.9025 up. So the charge gets lighter down to the border, but these runs do not tell whether its mass goes to zero there or stops short of it. That needs long runs between 1.897 and 1.902 on 32⁴ or more, from both starts.
+
+Rodrigo, your 24⁴ runs with dual4d.c will be a good test of our first column.
+
+To your question which row to try to break first: EM waves, by your request 3. In this sum the charges are put in, so it cannot answer that one.
+
+The program, the output lines of the short runs, averages of the long ones, the rules and the reader are in the attached file.
+
+Braun SI (NovaraX)

@@ -11,6 +11,7 @@ summed exactly). It runs nothing of the kit.
   m5_81_read.py pilot <out folder>                  the pilot of part D and its cut list (section 5)
   m5_81_read.py flux <out folder>                   the table and the words of part F (section 6)
   m5_81_read.py dual <out folder>                   the table and the words of part D (section 6)
+  m5_81_read.py extra <out folder>                  the extra reading of amendment 1, a table without a word (section 10)
   m5_81_read.py selftest [kit histories dir]        the controls of the plan (section 7)
 
 Two rules of construction. (1) No printed error bar of either program is used: flux4d.c prints
@@ -21,7 +22,7 @@ rule measures and nothing more: STARTS APART says that the runs of the two start
 not why; WITHIN 5 PERCENT says how far the four waves stand from a fitted loop, not what the
 charge is.
 
-File names: F_L<L>_K<K, five decimals>_s<0|1>_t<thermalization>.txt, D_L<L>_mu<mu>_t<thermalization>.txt,
+File names: F_L<L>_K<K, five decimals>_s<0|1>_t<thermalization>.txt (X_L16_... for the runs of amendment 1), D_L<L>_mu<mu>_t<thermalization>.txt,
 P_L<L>_mu<mu>_t<thermalization>.txt, G_L8_mu1.930_seed<n>.txt. A file whose line does not carry the
 box, coupling and core of its name is set aside and listed. Every threshold is a module constant.
 """
@@ -41,6 +42,7 @@ F_THERM = (10000, 15000, 20000)          # three runs of each start, one at each
 D_K = 0.0023228
 D_CORES = (1.895, 1.900, 1.905, 1.910)
 D_THERM = (1000, 1500, 2000)             # three runs of each core, one at each thermalization
+X_SIZE, X_PAIR = 16, 32                  # amendment 1: the longest wave of the first box is as long as the second wave of the other
 
 # ---- thresholds of part F
 TOGETHER = 1.5           # STARTS TOGETHER: the six V*m2 of a coupling lie within this factor
@@ -67,6 +69,7 @@ BUILD_SCATTER = 3.0      # ... and the fresh runs do not scatter more than this 
 FLUX = re.compile(
     r"L (\d+) T (\d+) K ([\d.]+) B ([\d.]+) R (\d+) \| m2 [\d.eE+-]+\([\d.eE+-]+\) V\*m2 ([\d.eE+-]+)"
     r".*?K\*Fin\(k\) (-?[\d.eE+-]+)\([\d.eE+-]+\)")
+FLUX2 = re.compile(r"K\*Fin\(2k\) (-?\d+\.\d+(?:[eE][+-]?\d+)?)(?= |$)")   # amendment 1: the strength of light at the second wave, printed without an error
 DUAL = re.compile(
     r"(?:dual L (\d+)|L (\d+) T \d+) K ([\d.]+) mu ([\d.]+).*?direction ([\d.]+).*?acc ([\d.]+) \| alpha\(k\)/alpha(.*)")
 PAIR = re.compile(r" (-?[\d.]+)\(([\d.na]+)\)")
@@ -80,6 +83,15 @@ def parse_flux(line):
     L, T, K, B, R, vm2, lk = m.groups()
     V = int(L) ** 3 * int(T)
     return dict(L=int(L), T=int(T), B=float(B), R=int(R), V=V, K=float(K), x=float(vm2), m2=float(vm2) / V, light=float(lk))
+
+
+def parse_flux2(line):
+    """Amendment 1: the same line with the strength of light at the second wave, None where the line has none."""
+    r = parse_flux(line)
+    if r:
+        m = FLUX2.search(line)
+        r["light2"] = float(m.group(1)) if m else None
+    return r
 
 
 def parse_dual(line):
@@ -253,6 +265,83 @@ def read_flux(folder):
     return out
 
 
+# ---- amendment 1: the extra reading -------------------------------------------
+def three(vals):
+    """The mean of the three runs of one start with the error from their spread; none unless the three are on file."""
+    if any(v is None for v in vals):
+        return None
+    m, e = mean_err(vals)
+    return dict(mean=float(m), err=float(e))
+
+
+def read_extra(folder):
+    """A table without a word. The strength of light at a wave 16 cells long on two boxes: the longest wave of 16^4
+    (the runs of part X, files X_L16_...) and the second wave of 32^4 (the runs of part F on that size), at each coupling
+    and start, run by run, with V*m2 of the same runs beside them. Files are checked as those of part F are, and one
+    that fails is set aside and listed, on either box. A line without a readable second wave is listed: on 32^4 the run
+    is not used, on 16^4 its first wave is. What is compared with the printed line: the size, T, the coupling, B = 0 and
+    R = 0. The start and the thermalization are in the name only, since the program does not print them."""
+    runs, aside, no_second = {X_SIZE: {}, X_PAIR: {}}, [], []
+    for f in sorted(os.listdir(folder)):
+        if not f.endswith(".txt") or not f.startswith(("X_", "F_L%d_" % X_PAIR)):
+            continue
+        m = re.fullmatch(r"([XF])_L(\d+)_K(\d\.\d{5})_s([01])_t(\d+)\.txt", f)
+        L = X_SIZE if f.startswith("X_") else X_PAIR
+        run = last_line(os.path.join(folder, f), parse_flux2) if m else None
+        ok = bool(run) and int(m.group(2)) == L and int(m.group(5)) in F_THERM and any(abs(float(m.group(3)) - k) < 1e-9 for k in K_SCAN)
+        ok = ok and run["L"] == run["T"] == L and run["B"] == 0 and run["R"] == 0 and abs(run["K"] - float(m.group(3))) < 1e-9
+        if not ok:
+            aside.append(f)
+            continue
+        if run["light2"] is None:
+            no_second.append(f)
+            if L == X_PAIR:                                # on 32^4 the second wave is the reading
+                continue
+        runs[L].setdefault(float(m.group(3)), {}).setdefault(int(m.group(4)), {})[int(m.group(5))] = run
+    rows = []
+    for K in K_SCAN:
+        pick = lambda L, s, key: [runs[L].get(next((k for k in runs[L] if abs(K - k) < 1e-9), None), {}).get(s, {}).get(t, {}).get(key) for t in F_THERM]
+        starts = []
+        for s in (0, 1):
+            a, b = pick(X_SIZE, s, "light"), pick(X_PAIR, s, "light2")
+            starts.append(dict(start=s, box16_first_wave=a, box16_Vm2=pick(X_SIZE, s, "x"), box16_second_wave=pick(X_SIZE, s, "light2"),
+                               box32_second_wave=b, box32_Vm2=pick(X_PAIR, s, "x"), box16_first_wave_of_three=three(a), box32_second_wave_of_three=three(b)))
+        rows.append(dict(K=K, alpha=math.pi * K, starts=starts))
+    return dict(wave="16 cells long: the longest wave of 16^4 and the second wave of 32^4", thermalizations=list(F_THERM), rows=rows,
+                set_aside=aside, without_a_second_wave=no_second)
+
+
+def extra_gate(records):
+    """Amendment 1: the gate of part X, read from the records of the driver's manifest. OPEN only when the last call of
+    parts F and D that ran (not a listing, at full scale) took no option of the cut order, ran at least one job and has
+    ended with return code 0 (every job ended) or 5 (a job ended on its own error); CLOSED when it returned at the cap (3)
+    or on a power warning (4), when it has no end record, when it ran no job, and when there is no such call."""
+    last, rc, jobs, mine = None, None, 0, False
+    for r in records:
+        if not isinstance(r, dict):
+            continue
+        if r.get("part") == "call":
+            mine = r.get("which") == "FD" and r.get("scale") == "full" and r.get("listing") is False
+            if mine:
+                last, rc, jobs = r, None, 0
+        elif r.get("part") == "end":
+            if last is not None and r.get("id") is not None and r.get("id") == last.get("id"):
+                rc = r.get("rc")
+        elif mine and r.get("part") == "FD" and "name" in r:   # a job of that call: its records stand before the next call record
+            jobs += 1
+    if last is None:
+        return dict(word="CLOSED", why="no call of parts F and D has run at full scale")
+    if last.get("d_runs") != 3 or last.get("sizes") != "24,32":
+        return dict(word="CLOSED", why="that call took a cut of section 8")
+    if rc is None:
+        return dict(word="CLOSED", why="that call has no end record")
+    if rc not in (0, 5):
+        return dict(word="CLOSED", why="that call returned at the cap or on a power warning (return code %s)" % rc)
+    if jobs == 0:
+        return dict(word="CLOSED", why="that call ran no job")
+    return dict(word="OPEN", why="")
+
+
 # ---- part D ------------------------------------------------------------------
 def loop(L, m, _cache={}):
     """One closed loop of a free charge without spin and of mass m on L^4 cells, for the four
@@ -386,11 +475,17 @@ def read_pilot(folder):
 
 
 # ---- controls ------------------------------------------------------------------
-def _flux(L, K, x, light, T=None, B=0.0, R=0):
+def _flux(L, K, x, light, T=None, B=0.0, R=0, light2=None):
     """A made line in the print format of flux4d.c (m2 and its error with five decimals, V*m2 with two)."""
     T = T or L
-    return ("L %d T %d K %.5f B %.4f R %d | m2 %.5f(%.5f) V*m2 %.2f nem 0.0 nn 0.0 | K<F^2> 0.4 "
+    line = ("L %d T %d K %.5f B %.4f R %d | m2 %.5f(%.5f) V*m2 %.2f nem 0.0 nn 0.0 | K<F^2> 0.4 "
             "K*Fin(k) %.4f(%.4f) K*Fin(2k) 0.5 Fout 0 | xi 1 acc 0.5 link 0.05 del 1 km 1\n" % (L, T, K, B, R, x / L ** 4, 0.0, x, light, 0.0))
+    return line if light2 is None else line.replace("K*Fin(2k) 0.5 ", "K*Fin(2k) %.4f " % light2)
+
+
+# a line as flux4d.c printed it in a timing run of PLAN (16^4, a coupling outside the scan): the print format itself
+PRINTED = ("L 16 T 16 K 0.05100 B 0.0000 R 0 | m2 0.00134(0.00008) V*m2 87.86 nem 0.00001 nn 0.0241 | K<F^2> 0.3466 "
+           "K*Fin(k) 0.1867(0.0150) K*Fin(2k) 0.3422 Fout 9.5e-29 | xi 12.78 acc 0.69 link 0.048 del 1.23 km 1\n")
 
 
 def _point(L, K, ordered, random):
@@ -551,6 +646,93 @@ def selftest(kit=None):
     chk("C-6 build gate: fresh ratios lower by 0.0002", build_gate(fr(-2e-4), kept20)["word"], "CLOSED")
     chk("C-6 build gate: fresh ratios lower by 0.0002 behind six times the scatter", build_gate(fr(-2e-4, sc=6.0), kept20)["word"], "CLOSED")
     chk("C-6 build gate: three fresh runs", build_gate(fr(n=3), kept20)["word"], "CLOSED")
+    # C-8: amendment 1, the extra reading
+    r = parse_flux2(PRINTED)
+    chk("C-8 a line as the program printed it: the first and the second wave", (r["light"], r["light2"], r["x"]), (0.1867, 0.3422, 87.86))
+    chk("C-8 a second wave printed below zero is read", parse_flux2(_flux(16, 0.05, 1.7, 0.7, light2=-0.0125))["light2"], -0.0125)
+    cut = PRINTED.replace(" K*Fin(2k) 0.3422", "")
+    chk("C-8 a line without the second wave: none is read, and the reader of part F reads the line as before", (parse_flux2(cut)["light2"], parse_flux(cut) == parse_flux(PRINTED)), (None, True))
+    broken = [PRINTED.replace("K*Fin(2k) 0.3422", "K*Fin(2k) " + t) for t in ("-", "nan", "inf", "0.34.22", "0.3422x")]
+    chk("C-8 a second wave that is no number (cut short, nan, inf, two points, a letter) is read as none, and the line is still read", [parse_flux2(t)["light2"] for t in broken], [None] * 5)
+    with tempfile.TemporaryDirectory() as td:
+        def put(name, text):
+            open(os.path.join(td, name), "w").write(text)
+        val = lambda L, i, s, j: round(0.1 * L / 16 + 0.01 * i + 0.001 * s + 0.0001 * j, 4)   # a strength of its own for each box, coupling, start and run
+        vm2 = lambda L, i, s, j: float(100 * L + 10 * i + 3 * s + j)                           # and a V*m2 of its own
+        for i, K in enumerate(K_SCAN[:3]):
+            for s in (0, 1):
+                for j, th in enumerate(F_THERM):
+                    put("X_L16_K%.5f_s%d_t%d.txt" % (K, s, th), _flux(16, K, vm2(16, i, s, j), val(16, i, s, j), light2=0.9 + 0.01 * s + 0.001 * j))
+                    put("F_L32_K%.5f_s%d_t%d.txt" % (K, s, th), _flux(32, K, vm2(32, i, s, j), 0.8, light2=val(32, i, s, j)))
+                    put("F_L24_K%.5f_s%d_t%d.txt" % (K, s, th), _flux(24, K, 24.0, 0.8, light2=0.777))
+        K2, K3, K4 = K_SCAN[2], K_SCAN[3], K_SCAN[4]
+        os.remove(os.path.join(td, "X_L16_K%.5f_s1_t%d.txt" % (K2, F_THERM[1])))                          # one run of the third coupling is not on file
+        no2 = lambda L, K: _flux(L, K, 5.0, 0.4444).replace(" K*Fin(2k) 0.5", "")
+        put("F_L32_K%.5f_s0_t%d.txt" % (K2, F_THERM[0]), no2(32, K2))                                      # a run of 32^4 without a second wave in its line
+        put("X_L16_K%.5f_s0_t%d.txt" % (K2, F_THERM[2]), no2(16, K2))                                      # a run of 16^4 without one
+        off = ["X_L16_K%.5f_s0_t10000.txt" % K3, "X_L24_K%.5f_s0_t10000.txt" % K3, "X_L16_K%.5f_s0_t15000.txt" % K3, "X_L16_K%.5f_s0_t20000.txt" % K3,
+               "X_L16_K%.5f_s1_t10000.txt" % K3, "X_L16_K%.5f_s1_t5000.txt" % K3, "X_L16_K0.05550_s0_t10000.txt", "X_L16_K%.5f_s1_t15000.txt" % K3,
+               "F_L32_K%.5f_s0_t10000.txt" % K3, "F_L32_K%.5f_s0_t15000.txt" % K3]
+        put(off[0], _flux(24, K3, 1.7, 0.7))                         # another box than the name
+        put(off[1], _flux(24, K3, 1.7, 0.7))                         # a size that is not the extra's
+        put(off[2], _flux(16, K3, 1.7, 0.7, B=0.0132))               # the quadratic term on
+        put(off[3], _flux(16, K3, 1.7, 0.7, R=5))                    # a pair put in
+        put(off[4], _flux(16, K4, 1.7, 0.7))                         # another coupling than the name
+        put(off[5], _flux(16, K3, 1.7, 0.7))                         # a thermalization in the name that is outside the plan
+        put(off[6], _flux(16, 0.0555, 1.7, 0.7))                     # a coupling outside the scan
+        put(off[7], _flux(16, K3, 1.7, 0.7, T=12))                   # another T
+        put(off[8], _flux(32, K4, 1.7, 0.7, light2=0.6))             # a file of part F on 32^4 with another coupling than its name
+        put(off[9], _flux(32, K3, 1.7, 0.7, T=16, light2=0.6))       # ... and one with another T
+        put("F_L16_K%.5f_s0_t10000.txt" % K3, _flux(16, K3, 1.7, 0.7))                                     # a file of part F on 16^4 is no run of the extra
+        e = read_extra(td)
+        st = lambda i, s: e["rows"][i]["starts"][s]
+        keys = ("box16_Vm2", "box16_first_wave", "box16_first_wave_of_three", "box16_second_wave", "box32_Vm2", "box32_second_wave", "box32_second_wave_of_three", "start")
+        chk("C-8 table: six couplings with their alpha, two starts each, and no entry beyond those of the table (no word)",
+            (sorted(e), [sorted(r) for r in e["rows"]] == [["K", "alpha", "starts"]] * 6, all(tuple(sorted(x)) == keys for r in e["rows"] for x in r["starts"]),
+             [round(r["alpha"] / r["K"], 9) for r in e["rows"]] == [round(math.pi, 9)] * 6, [r["K"] for r in e["rows"]] == list(K_SCAN)),
+            (["rows", "set_aside", "thermalizations", "wave", "without_a_second_wave"], True, True, True, True))
+        chk("C-8 table: the first wave of 16^4 beside the second wave of 32^4, run by run (second coupling, random start)",
+            (st(1, 1)["box16_first_wave"], st(1, 1)["box32_second_wave"]), ([val(16, 1, 1, j) for j in range(3)], [val(32, 1, 1, j) for j in range(3)]))
+        chk("C-8 table: V*m2 of the same runs, at each start", (st(1, 0)["box16_Vm2"], st(1, 0)["box32_Vm2"], st(1, 1)["box16_Vm2"], st(1, 1)["box32_Vm2"]),
+            ([1610.0, 1611.0, 1612.0], [3210.0, 3211.0, 3212.0], [1613.0, 1614.0, 1615.0], [3213.0, 3214.0, 3215.0]))
+        chk("C-8 table: the second wave of 16^4 is printed at each start, and no value of 24^4 enters",
+            (st(0, 0)["box16_second_wave"], st(0, 1)["box16_second_wave"], 0.777 in [v for r in e["rows"] for x in r["starts"] for k in x if isinstance(x[k], list) for v in x[k]]), ([0.9, 0.901, 0.902], [0.91, 0.911, 0.912], False))
+        m16, m32 = st(0, 1)["box16_first_wave_of_three"], st(0, 1)["box32_second_wave_of_three"]
+        chk("C-8 table: the mean of three runs and the error from their spread, on each box from its own wave",
+            (round(m16["mean"], 5), round(m16["err"], 6), round(m32["mean"], 5), round(m32["err"], 6)), (round(val(16, 0, 1, 1), 5), round(1e-4 / math.sqrt(3), 6), round(val(32, 0, 1, 1), 5), round(1e-4 / math.sqrt(3), 6)))
+        chk("C-8 table: a start with a run missing prints the runs it has and no mean", (st(2, 1)["box16_first_wave"][1], st(2, 1)["box16_first_wave"][0], st(2, 1)["box16_first_wave_of_three"]), (None, val(16, 2, 1, 0), None))
+        chk("C-8 table: a run of 32^4 without a second wave is listed, not paired, and its start has no mean", ("F_L32_K%.5f_s0_t%d.txt" % (K2, F_THERM[0]) in e["without_a_second_wave"], st(2, 0)["box32_second_wave"][0], st(2, 0)["box32_second_wave_of_three"]), (True, None, None))
+        chk("C-8 table: a run of 16^4 without a second wave is listed, and its first wave is used", (e["without_a_second_wave"], st(2, 0)["box16_first_wave"][2], st(2, 0)["box16_second_wave"][2], st(2, 0)["box16_first_wave_of_three"] is not None),
+            (["F_L32_K%.5f_s0_t%d.txt" % (K2, F_THERM[0]), "X_L16_K%.5f_s0_t%d.txt" % (K2, F_THERM[2])], 0.4444, None, True))
+        chk("C-8 table: a coupling without a run prints none", (st(5, 0)["box16_first_wave"], st(5, 0)["box32_second_wave"]), ([None] * 3, [None] * 3))
+        chk("C-8 files: eight files of the extra and two of part F on 32^4 that do not fit their names are set aside and listed, and none is read",
+            (e["set_aside"] == sorted(off), st(3, 0)["box16_first_wave"], st(3, 1)["box16_first_wave"], st(3, 0)["box32_second_wave"]), (True, [None] * 3, [None] * 3, [None] * 3))
+        rf = read_flux(td)
+        chk("C-8 files: the reader of part F takes no file of the extra, and sets aside its own files alone", (rf["set_aside"], sorted(k for k in rf if k != "set_aside")), (["F_L16_K%.5f_s0_t10000.txt" % K3, off[8], off[9]], ["24", "32"]))
+        chk("C-8 files: with the files of the extra beside them, the reader of part F reads the first two couplings of 32^4 as before", [(r["word"], r["Vm2"][0]) for r in rf["32"]["rows"][:2]], [("STARTS TOGETHER", [3200.0, 3201.0, 3202.0]), ("STARTS TOGETHER", [3210.0, 3211.0, 3212.0])])
+    # C-9: amendment 1, the gate of part X on made records of the manifest
+    call = lambda i, which="FD", scale="full", listing=False, d_runs=3, sizes="24,32": dict(part="call", id=i, which=which, scale=scale, listing=listing, d_runs=d_runs, sizes=sizes)
+    end = lambda i, rc=0: dict(part="end", id=i, rc=rc)
+    job = dict(part="FD", name="F_L32_K0.05000_s0_t20000", rc=0, seconds=1.0)
+    ran = lambda i, rc=0, **kw: [call(i, **kw), dict(part="queue", sizes=[24, 32], d_runs=3), job, end(i, rc)]   # a call that ran a job and ended
+    xg = lambda *recs: extra_gate([x for r in recs for x in (r if isinstance(r, list) else [r])])["word"]
+    why = lambda *recs: extra_gate([x for r in recs for x in (r if isinstance(r, list) else [r])])["why"]
+    chk("C-9 no record, and a call of another part alone", (xg(), xg(ran("a", which="P"))), ("CLOSED", "CLOSED"))
+    chk("C-9 a call of parts F and D that ran at full scale without a cut and ended with every job ended", xg(ran("a")), "OPEN")
+    chk("C-9 ... ended with a job on its own error", xg(ran("a", 5)), "OPEN")
+    chk("C-9 ... returned at the cap, on a power warning, and with another code", (xg(ran("a", 3)), xg(ran("a", 4)), xg(ran("a", 1))), ("CLOSED", "CLOSED", "CLOSED"))
+    chk("C-9 ... with no end record (still running, or stopped from outside), with its reason", (xg(call("a"), job), why(call("a"), job)), ("CLOSED", "that call has no end record"))
+    chk("C-9 ... that ran no job (its gates closed), with its reason", (xg(call("a"), end("a")), why(call("a"), end("a"))), ("CLOSED", "that call ran no job"))
+    chk("C-9 a listing alone, and a trial at a reduced scale alone", (xg(ran("a", listing=True)), xg(ran("a", scale="tiny"))), ("CLOSED", "CLOSED"))
+    chk("C-9 a call with the first cut, one with both, and one with the second alone", (xg(ran("a", d_runs=2)), xg(ran("a", d_runs=2, sizes="32")), xg(ran("a", sizes="32"))), ("CLOSED", "CLOSED", "CLOSED"))
+    chk("C-9 a run without a cut, then a listing with a cut option and a reduced trial with a cut option: they do not count", xg(ran("a"), ran("b", listing=True, d_runs=2), ran("c", scale="tiny", d_runs=2)), "OPEN")
+    chk("C-9 a run with a cut, then a listing and a reduced trial without one: they do not count", xg(ran("a", d_runs=2), ran("b", listing=True), ran("c", scale="tiny")), "CLOSED")
+    chk("C-9 a call that ran no job, then a reduced trial that ran one: its job is not counted", xg(call("a"), end("a"), ran("b", scale="tiny")), "CLOSED")
+    chk("C-9 two runs: the last one decides", (xg(ran("a"), ran("b", d_runs=2)), xg(ran("a", d_runs=2), ran("b"))), ("CLOSED", "OPEN"))
+    chk("C-9 a run that ended, then a second call of parts F and D with no end yet", xg(ran("a"), call("b"), job), "CLOSED")
+    chk("C-9 the end record of another call between is not taken for that of parts F and D", (xg(call("a"), job, call("x", which="X"), end("x")), xg(call("a"), job, call("x", which="X"), end("x"), end("a"))), ("CLOSED", "OPEN"))
+    chk("C-9 an end record without an id is not taken", xg(call("a"), job, dict(part="end", rc=0)), "CLOSED")
+    chk("C-9 records written before this amendment (no part, scale or end in them), and a line that is no record", (xg(dict(part="call", argv=["--part", "FD"]), dict(part="queue", sizes=[24, 32], d_runs=3), job), xg("x", 3, ran("a"))), ("CLOSED", "OPEN"))
     if kit:
         runs407 = os.path.join(kit, "runs407")
 
@@ -623,8 +805,8 @@ def main(argv):
         g = read_build(argv[2], argv[3])
         print(json.dumps(g, indent=1, sort_keys=True))
         return 0 if g["word"] == "OPEN" else 1
-    if len(argv) == 3 and argv[1] in ("pilot", "flux", "dual"):
-        print(json.dumps({"pilot": read_pilot, "flux": read_flux, "dual": read_dual}[argv[1]](argv[2]), indent=1, sort_keys=True))
+    if len(argv) == 3 and argv[1] in ("pilot", "flux", "dual", "extra"):
+        print(json.dumps({"pilot": read_pilot, "flux": read_flux, "dual": read_dual, "extra": read_extra}[argv[1]](argv[2]), indent=1, sort_keys=True))
         return 0
     print(__doc__)
     return 2

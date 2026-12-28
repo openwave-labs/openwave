@@ -1,0 +1,22 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20820979
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20820979
+author: JarekDuda
+posted: 2026-12-28T06:08:26Z
+version: as first posted
+sha256: 0f60069a43af49be10677ba5f5c5da739325b4359546fea971347c46a96a3dac
+archived: 2026-12-28
+==== verbatim text below this line ====
+Dear Rodrigo,
+
+Thank you for M5.81. I agree with the plan, and with fixing the words before the run. Nothing in it needs a change from our side.
+
+**The estimator for request 1.** Please keep yours: α over the strength of light at the longest wave. I ran `flux4d.c` afresh at your coupling (K = 0.05061, α = 0.159, 8⁴, four runs of 1,000 + 35,000 sweeps, two from each start) and get a strength of 0.663(3), so a force of 0.240(2). That fits your 0.241 at 0.1587. I cannot trace the 0.232(2) and the 0.22(1) on 16⁴ in my comment to a kept run. Please do not compare with them; the next version of the paper corrects this.
+
+**One extra reading, if it costs nothing.** Every output line also has the second wave, K*Fin(2k). The second wave on 32⁴ is as long as the first on 16⁴. So a short 16⁴ run at the same couplings would show whether the border moves with the box when the wave is held fixed.
+
+I have no objection to leaving out 32⁴ for `dual4d.c`, nor to "no verdict on whether the border is sharp".
+
+Best regards,
+Jarek
