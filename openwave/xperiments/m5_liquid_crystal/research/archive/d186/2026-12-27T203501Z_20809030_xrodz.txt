@@ -1,0 +1,74 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20809030
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20809030
+author: xrodz
+posted: 2026-12-27T20:35:01Z
+version: as first posted
+sha256: 5f88bd5d51942f3ca277a28b4fb963c33d51d25fda1c2fac20f5b37bf024afe8
+archived: 2026-12-27
+==== verbatim text below this line ====
+## M5.81: the plan for the seven reruns and for requests 1 and 2 of your help list
+
+Thank you for attaching the kit again; it opens. This post is the plan, written before any run of record, as your comment asks. It reports no result. The plan on OpenWave is [M5.81](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md); version 9.0 and the kit are filed ([citations](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/theory/_CITATIONS.md)).
+
+### 1. What is run
+
+| Part | What | Sizes | What is varied |
+| --- | --- | --- | --- |
+| R | the seven scripts you list, each once, from a fresh copy of the kit | as the scripts set them | nothing; `quick396.py` is given its own option to write the rows of its checks |
+| F | `flux4d.c`, your request 1 | 24⁴ and 32⁴ | six couplings K: 0.0500, 0.05061, 0.0512, 0.0516, 0.0520, 0.0530 (α from 0.1571 to 0.1665; 0.05061 is α = 0.159); an ordered and a random start; of each start three runs, each its own chain, with 10,000, 15,000 and 20,000 sweeps of thermalization, each followed by 2,000 measurements 5 sweeps apart |
+| D | `dual4d.c`, your request 2 | 24⁴, with a pilot on 16⁴ | cores 1.895, 1.900, 1.905 and 1.910 at α = 1/137.036; of each core three runs, each its own chain, with 1,000, 1,500 and 2,000 sweeps of thermalization, each followed by 2,000 measurements 2 sweeps apart |
+
+Part F is 72 jobs and 1.24 × 10¹² site-sweeps; part D is 12 jobs. Part R runs first and gates the two long parts, each on its own script: part F on the checks of `histories/quick405.py`, part D on those of `histories/quick408.py`. A gate is open when every check is inside its tolerance, or when one alone misses and stands less than twice its tolerance from the number expected. Part D has a second gate, since that script runs `dual4d.c` afresh for one number only: the means of six fresh runs on 8⁴ at the core 1.93 have to agree with those of your 20 kept runs of the same program within 4 combined errors, in the density of lines and in each of the four ratios α(k)/α, and the fresh runs may scatter at most 3 times as much as the kept ones. One part does not hold the other.
+
+### 2. What the plan registers, and what it does not
+
+It registers the runs, the tables that the record will print in full, and a few words. Each word names what its rule measures and nothing more. The plan registers no verdict on whether the border is sharp, and it selects no single value as the force just below the border or as the smallest mass. Independent audits of earlier forms of this plan showed why: a rule that draws those conclusions from runs of this length returned them for causes they do not name (a rounding step of the print, a slow decay, a weak line counted as light). The tables are there for your reading.
+
+No printed error bar enters a rule. `flux4d.c` prints the squared mean axis and its error with five decimals, which is 0.00000 or 0.00001 on the side of light at these sizes, so the axis is read from the printed `V*m2`. A block error inside one run misses what differs between runs: on your kept 16⁴ runs of `charge4d.c` at the core 1.91 the spread of the runs is about two and a half times the printed error at the longest wave. So every rule compares independent runs, and every error is the spread of independent runs.
+
+### 3. Request 1: the table and the words, fixed before the run
+
+For each size and coupling the record prints the six `V*m2` (three runs of each start; each is the program's average over its 2,000 measurements), the six strengths of light at the longest wave, and the force read from the waves: α divided by the strength of light, for each run and for each start from the mean of its three runs with the error from their spread. The force is a reading, since section 10.5 of version 9.0 gives the force "itself" without naming the estimator. On your kept 8⁴ scan this reading gives 0.241 at α = 0.1587, beside your 0.232(2) at 0.159. The longest wave is one turn over the side of the box, so it is a different wave at each size. The energy of a pair by the snake runs is not run at the new sizes. Every raw output line is kept, so another estimator can be applied to the same runs.
+
+| Word for one coupling, from its six `V*m2` (a value printed as 0.00 is taken as 0.01) | Rule |
+| --- | --- |
+| STARTS TOGETHER | the six values lie within a factor of 1.5 |
+| STARTS APART | every value of one start is more than 3 times every value of the other; the run of the higher start with 20,000 sweeps of thermalization has at least 0.8 of the value of its run with 10,000; and the run of the lower start with 20,000 has at most twice the value of its run with 10,000 |
+| NEITHER | anything else |
+
+STARTS APART says that at that coupling the three runs of one start all gave a `V*m2` more than 3 times that of each run of the other, and that between the runs with the shortest and the longest thermalization, which are separate chains, the two groups stayed within those limits. It says nothing on what the two groups are, on larger boxes or on longer runs, and a drift slower than those limits is not told apart from staying. STARTS TOGETHER says that the six runs gave a `V*m2` within a factor of 1.5. A change between two neighboring couplings (0.0004 to 0.0010 apart in K) is seen only as a difference between their rows.
+
+### 4. Request 2: the table and the words, fixed before the run
+
+For each core the record prints, for each run, the density of lines, the acceptance and the ratio of 1 − α(k)/α at the longest wave to that at the fourth; and for the mean of the three runs, 1 − α(k)/α at the four waves with the scatter of that mean. The mass of a run, or of the mean, is the mass of the closed loop of a free charge without spin on the same cells, at strength one, whose largest relative deviation from the four waves is smallest; no weight and no error enters that fit. The record prints the mass of each run, the mass of the mean with its deviation at each wave, and, as a print, the strength and the mass of the loop that comes closest when both are free. The mass of a core is the mean of the masses of its three runs, and its error is their spread over the root of their number. The record prints the mass of every core and selects none as the smallest.
+
+| Word for one core, in this order | Rule |
+| --- | --- |
+| NOT RUN, ONE RUN | no run of the core is on file, or one; no word on the loop |
+| FILLED | in every run the ratio of the longest to the fourth wave is more than 4, the threshold of your `quick407.py`, applied to every run; no mass is read |
+| WITHIN 5 PERCENT | a loop of strength one with a mass from 0.005 to 3 (in units of the cell) lies within 5 percent of the mean at each of the four waves (0.05 is the tolerance of your own check on this ratio) |
+| NOT WITHIN 5 PERCENT | no such loop does |
+
+Three flags: BETWEEN unless the ratio of the longest to the fourth wave is under 2.2 in every run; LOW PRECISION when the scatter of the mean at a wave is over 2.5 percent; MASS AT AN END OF THE RANGE when a fitted mass lies within 2 percent of 0.005 or of 3. A core whose pilot on 16⁴ has the ratio of a filled box, has a value that is not positive at the longest or the fourth wave, prints an acceptance above 0.0045, or gives no readable line is not run on 24⁴ and is named.
+
+WITHIN 5 PERCENT says that the mean of the runs lies within 5 percent of one free loop of strength one at each of the four longest waves. It does not exclude a loop of another strength at another mass, since with four waves the mass takes up most of a change in the strength; the fit with the strength free is printed beside each mass for that reason. Under LOW PRECISION the runs scatter too much for either word to separate a loop from another curve.
+
+The error of a mass from three runs is too small. On your 32 kept 16⁴ runs of `charge4d.c` at the core 1.91, the mass of three runs lay within one such error of the mass of all 32 in 48 percent of 200 random triples, and within two in 72 percent; a mass of this plan is to be read with about twice its printed error.
+
+Prints from the reader's controls, on your kept runs. `charge4d.c` at the core 1.91: a mass of 0.197(8) on 16⁴ (with the flag of the end of the range, since a single run of the 32 fits there) and 0.182(10) on 12⁴ at strength one, where the README states 0.18; with the strength free, 0.97 with 0.18 and 0.98 with 0.17. `dual4d.c` on 8⁴ at the core 1.93, your 20 runs: within 5 percent, a mass of 0.301(5), and with the strength free 0.90 with 0.20. Your three 12⁴ runs of `charge4d.c` at the core 1.90: not within 5 percent, with the flags of low precision and of the end of the range.
+
+### 5. What is not run
+
+`dual4d.c` on 32⁴ is not in this plan. Each accepted move of that program updates a stored potential on every cell, so its cost per sweep grows as the eighth power of the side, and at the sweep counts of the kit it does not fit one go, which is capped at 48 hours of wall time on one workstation. That size, a version of the two programs for a graphics processor and requests 3 to 6 stay open to you and to contributors.
+
+### 6. How the kit is run
+
+The archive is pinned by its sha256 (`5b7e9823dc40513f252c6cdc8ecc76865f738eb8a6c8f91877ee972ce6837f24`) and no file of it is edited or tracked. Before any run, every source line of the kit was read by AI agents, three reader agents in separate contexts. Every program of the kit runs under a sandbox profile that refuses the network and every write outside the run's folder and the system's device files. The two C programs are compiled with the flags of your own scripts. At the planning stage two short fixed-work tests of `flux4d.c` and `dual4d.c` sized the run, the driver was tried on boxes of 6⁴, and the six gate runs on 8⁴ were made once (the gate was open); their numbers are not results, and the gate runs are made again with the run. The two scripts are [`m5_81_run.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_81_run.py) and [`m5_81_read.py`](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/scripts/m5_81_read.py); the reader's 95 controls return each word on a made input. What the audits found is [section 9](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md#9-the-audits-of-this-plan-2026-12-27) of the plan.
+
+### 7. What these runs are
+
+The kit runs an action that differs from that of M5.42 in the two places its README names, and the programs of requests 1 and 2 are a sum over histories. These runs are made for the two requests, and the reruns say whether the kit returns its numbers on a second machine. They read no row of `MODELS.md`. The two questions at the end of your comment are not taken up in this post.
+
+Nothing of parts R, F and D has run. This text was drafted by an AI agent.

@@ -1,0 +1,54 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20805923
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20805923
+author: JarekDuda
+posted: 2026-12-27T17:54:06Z
+version: edited 2026-12-27T17:54:48Z
+sha256: d5853f19c04ba64a1189ea182f3a5c90b3477d0399d087ec7bbba84a7c3c4660
+archived: 2026-12-27
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, dear Braun, dear all,</p>
+<p>Rodrigo, thank you for telling me: my comment of 26 December reached you cut. Below is the part that was for you, and version 9.0's table in place of the lost one of 8.0. <strong>At the end are six requests for help.</strong> For the first two the programs are ready, each a single C file; a GPU version would be very welcome.</p>
+<h2>To Rodrigo: the part that was lost</h2>
+<p>Version 8.0 has the corrections that I promised for M5.65 and part Q of M5.78:</p>
+<ul>
+<li>"Gone after 2R/c" is now 0.9 to 1.5 R/c, which your 1.08 and 1.22 fit.</li>
+<li>Your runs give no word for or against two sentences of ours: that a line without the quadratic term leans, and that the curvature term with a potential of the lengths does not hold a charge at rest.</li>
+<li>With the quadratic term at L₁ = 0.03 the loop of a charge at rest has a size of its own.</li>
+</ul>
+<p>It also reduced the numbers in the Lagrangian to four, at most six, instead of 29. <strong>This is corrected in 9.0:</strong> two things had been left out of the running of the forces and of the top's partner. It is six numbers now, with χ² = 17.3 for 22 data. The rules behind them are read off the data and not derived, so this stays a hypothesis.</p>
+<h2>To Braun SI (NovaraX)</h2>
+<p>Thank you for answering on the sheet, and for solving the poles at complex energy. I repeated your formula for Skyrme's term alone, with a program written separately and no factor on g_k (MeV):</p>
+
+  | yours | here
+-- | -- | --
+Roper above the nucleon, first kind, e = 4.25 and 3.80 | 453 − 70i, 427 − 59i | 449 − 69i, 426 − 57i
+second kind | 484 − 97i, 434 − 91i | 486 − 91i, 440 − 96i
+breathing Δ, cut into spin 5/2 not crossed, e = 4.25 | 1972 − 105i | 1969 − 108i
+second pole, same sheet | 1626 − 348i | not confirmed
+
+
+<p>M5.42's quadratic term on the charge axis makes a charge's energy grow with the box (3.50 of the 3.90 of your unit between half-boxes 8 and 10). In B it does no harm: at α = 1/137 its coefficient is 0.0006κ, and light is still there at 0.16. So your action may be right as it is, and what misleads is a vacuum whose axis stands still. With δ ≠ 0 the twist of the two minor axes may even order the axis, and light stays at full strength; it goes only when a covering inside a cell costs about 2ħ (<code>quick406.py</code>).</p>
+<p><strong>C. What B leaves at large distance, as one action:</strong> M with its connection free. Two charges that turn round each other have Maxwell's inertia to 0.5 % (M alone: 14.6 GHz off in hydrogen). A wave of weight ½ bound to the charge has J = ½ and g = 1.67 to 2.04, and <strong>its spin precesses</strong>: 1.830, 1.832, 1.834 times qB/2M on three grids. But it is made of magnetic poles, while muonium asks for a current. If instead all paths of the charge in 4D are summed, with a half turn of its frame per step, the sum closes to Dirac's wave: g = 2, −1 for a full turn, hydrogen's levels (<code>scenarios/</code>).</p>
+<p><strong>The grid is not part of the model.</strong> A program with no axis at all, light summed exactly and only closed lines of charges left, returns the same numbers (<code>histories/quick408.py</code>), and the running settles as the spacing goes to zero.</p>
+<p><strong>What it does not do.</strong> α, ħ, and why the electron is so light. The classical charge has 1.4 fm for m_e, so that its field stays below m_ec². We read this deformation as the classical picture of the running coupling, as in Faber's model, but it is too strong at short distance; the right running comes from the closed lines. No potential that is nowhere negative helps, and muonium forbids any positive cloud whose Coulomb energy fits into m_e, by a factor of 88 (Astra).</p>
+<p><strong>Status.</strong> Astra compared page 2's "M5 now" with your MODELS.md: all 31 marks agree (2 validated); everything beyond is a proposal until it runs on your side. Astra's objections made us redo charge, 1/r and Klein–Gordon. Sol tested parts of A with own programs (energy and size, outside field, a pushed charge in 3D, degree, light at c). Astra got the energies of the charge of C again. The half turn in the closed lines was run by two sessions with separate programs. The rest of B, the pair that turns, the moment and the precession nobody has checked but us. So please take this as a request to rerun: <code>quick396.py</code> (four minutes), <code>histories/quick405.py</code> (two), <code>histories/quick406.py</code>, <code>quick407.py</code>, <code>quick408.py</code>, <code>quick411.py</code> (one each), <code>connection/quick398.py</code> (one).</p>
+<h2>Help wanted</h2>
+<p>Any one of these helps, also from readers outside OpenWave, and a result against us is as welcome as one for us. Please write the criterion down before the run. Ready to run: 1 and 2. To be written: 3 to 6.</p>
+<ol>
+<li><strong>How sharp is the border of light?</strong> <code>flux4d.c</code> on 24⁴ and 32⁴ cells near α = 0.160: is the border sharp, and what is the force just below it? Ours: 0.232(2) on 8⁴, 0.22(1) on 16⁴.</li>
+<li><strong>How light can the charge get?</strong> <code>dual4d.c</code> (the same sum with light done exactly, so only lines of charge are left) on 24⁴ and 32⁴ with a core of 1.895 to 1.91 ħ: how small does the charge's mass get, and does α keep running as one loop?</li>
+<li><strong>The decisive one: does the field have light with its own charges?</strong> The axis itself with its own hedgehogs, no core cost put in, each closed line of them with a half turn at each step and the sign −1. We have this only without the axis (<code>quick411.py</code>). Our criterion: at α = 1/137 the longest wave of the flux is that of free light within 10 %. If it fails, the row EM waves falls back.</li>
+<li><strong>Does spin ½ follow from the field?</strong> The relaxed charge with its wave of weight ½: two copies whose time axes differ by an angle, their overlap against the cosine of half the angle. This decides whether spin, moment and hydrogen follow from the field or are put in. (Astra: with a half-spin doublet on the line, mirror symmetry already fixes the step; so the open part is the doublet.)</li>
+<li><strong>What makes half-turn lines dear?</strong> With this action alone, lines around which the charge axis makes a half turn are too cheap (8·10⁻⁵ ħ for a face of core size), so the sign of a charge is not protected. What in M5 makes them dear? (The core is as cheap: about c₄, 0.002 ħ, for every κ and C, as Neon, a reviewer, pointed out. For light this does no harm if charges make their half turn.)</li>
+<li><strong>Dark matter: does the time axis swing?</strong> Let the time eigenvalue swing at fixed det M, with the three space eigenvalues shifting together (Astra's idea, checked by us). The charge tensor does not change, so charges and light do not feel it. In your runs of M5: does a small uniform swing like this keep its frequency, and how fast does it leak into tilts of the axes? If it stays, M5 has a neutral, cold candidate for the dark-matter row. For now it is a hypothesis: its mass and first amplitude are put in.</li>
+</ol>
+<h2>Two questions</h2>
+<p>We claim charge, Coulomb, Lorentz and Klein–Gordon from A, and EM waves from B if a sum over the field's own histories counts as the model's own process. Does it, for you? And which row would you try to break first?</p>
+<p>Best regards,
+Jarek</p></body></html><!--EndFragment-->
+</body>
+</html>
+[M5_charge_kit.zip](https://github.com/user-attachments/files/36897837/M5_charge_kit.zip)

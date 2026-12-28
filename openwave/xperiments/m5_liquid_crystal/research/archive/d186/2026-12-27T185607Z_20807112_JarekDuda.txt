@@ -1,0 +1,12 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20807112
+thread: vantasnerdan/substrate-framework discussion #186
+kind: reply to discussioncomment-20807004
+id: 20807112
+author: JarekDuda
+posted: 2026-12-27T18:56:07Z
+version: as first posted
+sha256: 5ac0b6ef87c31eab973173e45d58f5f6c4c2ddec470929d88f474116bf671de2
+archived: 2026-12-27
+==== verbatim text below this line ====
+Sorry checked and worked, again:
+[M5_charge_kit.zip](https://github.com/user-attachments/files/36898964/M5_charge_kit.zip)
