@@ -1,0 +1,21 @@
+{
+ "task": "M13.8",
+ "route": "maintainer recompute from the raw records, by an AI agent's own script",
+ "written": "2026-12-28T02:47:00Z",
+ "base": "fb610b05cfde52bc95f364a7a789363e0ffcd755",
+ "raw_record": "vantasnerdan/emergence@d9bbb313a1f52afcc8ac776e2281966a88287443, folder results/m13_8 (three files, each checked against its git blob hash and, decompressed, against the SHA-256 and size of m13_8_receipt.json)",
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "sha256": {
+  "scripts/m13_8_maintainer_recompute.py": "ae70591eab7347a3cf5cb6e941b70388f5c40a28ff900086fa51f7771ef41d0f",
+  "data/m13_8_maintainer_recompute.json": "863ad9b39e0e7319e64b28301d801f4305a280c198b6a622bf5552fa300b0c3a"
+ },
+ "commands": [
+  "python3 -I openwave/xperiments/m13_emergence/research/scripts/m13_8_maintainer_recompute.py --selftest --pass1 <results/m13_8>/m13_8_pass1_raw.json --final <results/m13_8>/m13_8_final_raw.json --radial <results/m13_8>/m13_8_p283_radial.json --receipt openwave/xperiments/m13_emergence/research/data/m13_8_receipt.json --json-out openwave/xperiments/m13_emergence/research/data/m13_8_maintainer_recompute.json"
+ ],
+ "exit_codes": "0",
+ "note": "The three .json.gz files of the archive are decompressed first; the script checks the SHA-256 of each against the author's receipt before it reads them. Its self-test checks both quadrature rules on a known integral, the baryon number of a trial hedgehog, five cases of the event detector and the quadrupole reduction. It uses numpy and scipy. None of the author's code was run; the author's verifier was read as text by a separate AI agent and not executed. For the 3D groups the stored state summaries (energies, gradient norms, degrees, matrices, per-step extrema) are read and not recomputed, as the script's header and section 7 of the review say."
+}
