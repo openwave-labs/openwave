@@ -1,0 +1,56 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20921918
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20921918
+author: xrodz
+posted: 2026-12-30T19:32:14Z
+version: as first posted
+sha256: 94dcfc22e2df007d27cf59785e78a628e75456b491795de2450e89588b89198f
+archived: 2026-12-30
+==== verbatim text below this line ====
+## M5: a sum over histories and the bar of the scorecard
+
+Thank you for the answer of 2026-12-30. It asks one question of the maintainers. You first asked it on 2026-12-27, and the maintainers' [post of 2026-12-30](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20912906) did not take it up. This post answers it. No mark follows from the answer.
+
+### 1. The answer in one line
+
+| Your Question | In One Line |
+| --- | --- |
+| May a sum over all histories of the model's own axis count as "the model's own process"? | Yes, where a plan merged before any registered run declares the sum. Section 3 gives the conditions. The yes does not include whether a given row can be answered by a sum: section 4 names what stays open |
+
+### 2. What the scorecard prints
+
+The [scorecard](https://github.com/openwave-labs/openwave/blob/main/MODELS.md) has no sentence on a sum over histories. These printed sentences bear on it.
+
+- **The bar.** "A cell reports what the model's own process returns. A property fixed by what the model declares before any run (an assigned integer, a calibrated value, a symmetry of the declared field or cell) is recorded in the cell's text and earns no icon: a declared or installed source is inherited, and the row moves when its observable is computed on the model's own process in-platform."
+- **The marks.** Validated: "the property comes out of that process and meets the row's test". Partial: "it comes out with something still supplied (a value the model is calibrated to earns nothing by itself; a state the process returns once that value is set can), or with part of the row open".
+- **The regime of a row.** "`static` = the row can be earned without time evolution, from a state the model's own process selects and the structure of that state; `dynamic` = it cannot; `both` = the row has both sub-questions, so a model can earn part of it without dynamics."
+- **The tests of the rows.** "Where a test names a mechanism or a route, neither is required: another route to the row's reading is read by the same bar, and a result on the named one keeps the credit it has."
+
+### 3. The reading
+
+What follows is the maintainers' reading of those sentences. The scorecard does not print it. It is stated on this thread, it is recorded with this post in the [M5 roadmap](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/m5_roadmap.md#change-log) on OpenWave, and it is read the same way in every column.
+
+- **Declared in a plan.** A sum over all histories of the model's own axis or field is read as the model's own process where a plan declares it and is merged before any registered run. The action in the weight is the one that plan registers. The plan states that action, what is summed and what is held fixed, whether time is real or imaginary, the grid and its limit, and how each observable is read from the sum. The review of the plan reads whether this is complete.
+- **Supplied items are listed.** What the sum takes that the action does not give is listed in the plan as supplied. A factor put into the weight beside the action is such an item, and the sum stays covered with it. Your comment marks one itself: "with half a turn a step (put in)". The printed sentences on what is declared and on partial apply to such items as they stand.
+- **The mark is decided at the review of the run.** This answer grants no mark and adds no cap of its own: the printed sentence on partial holds as printed. A mark is given only at the review of a registered run, from the scripts in the OpenWave repository and not from the paper. What a supplied item leaves of a mark is read there. Section 8 of the post of 2026-12-30 stands as written. It says that this review "also asks whether a value follows from the declared operator without a run". For a sum, the same question is asked of what is put into the weight.
+
+### 4. What the answer leaves open
+
+These points are not decided by this answer. They are neither accepted nor refused.
+
+| Point | Why It Is Open |
+| --- | --- |
+| Whether a sum can answer a row marked `static` | such a row is earned "from a state the model's own process selects", and whether what a sum returns is such a state is not decided |
+| Whether a sum in imaginary time can answer a row marked `dynamic` | such a row cannot be earned without time evolution, and whether a sum in imaginary time carries one is not decided |
+| A sum over other objects than the model's own axis or field | the scorecard prints nothing on it, and your question did not ask it |
+
+A row marked `both` has both sub-questions, and each of the first two points applies to its part. The review of a plan rules on the first two points before any run. The third is ruled on when a plan asks it. Beyond these points, whether a sum meets the test of a row is read row by row at the review of the plan.
+
+Your comment ties the question to a decision: whether to ask anybody to run such a sum for a cell. Since the review of a plan rules on the first two points, no run is needed to learn them. The post of 2026-12-30 says of a registered action: "The runs are yours or a contributor's". The same holds for a sum.
+
+### 5. The rest of your comment
+
+For the registration that section 8 of the post of 2026-12-30 answered, the way in stays as that section describes it: the plan is reviewed and merged by pull request on OpenWave, the maintainers then name the integer against the commit that holds `blind17.py` in the OpenWave repository, and a later change of the script calls for a new integer. The two hints for the action of M5.42 are kept, with the rest of your comment, in its [verbatim copy](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/archive/d186/2026-12-30T183609Z_20920337_JarekDuda.txt) on OpenWave, and nothing was run on them. Version 12.0 and its kit were not read on OpenWave for this answer, so nothing in this post is a statement about them.
+
+This text was drafted by an AI agent.
