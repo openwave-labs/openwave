@@ -13,12 +13,14 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 [M12.2](tasks/m12_2_task_details.md) | Coupled three-dimensional step | Compare the FFT solver with a direct Taylor calculation on two reserved periodic grids. Check all eleven stages of the first step at each resolution and both magnetic impulses separately. No cell moves. | Requires the public code at the recorded commit, merged registration and author release. |
 
-## STATUS AT A GLANCE (2026-12-15)
+## STATUS AT A GLANCE (2026-12-30)
 
 | Question | Answer |
 | --- | --- |
 | Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested. The certification gate, [M12.1](tasks/m12_1_task_details.md), closed 2026-12-15: the written equations and scheme return the author's number |
+| What is next? | M12.2 is queued for a coupled three-dimensional comparison. The primary cases remain reserved |
 | What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [canonical](m12_theory_canonical.md) § 3 |
 | What kind of column? | Tier 1: the author adopted the energy function as the generator and wrote the action in phase-space form ([canonical](m12_theory_canonical.md) § 3) |
 | What is outside the column? | By the author's statements: the application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials. The lattice, the dimension, the coupling and the Maxwell term are postulates ([canonical](m12_theory_canonical.md) § 8) |
@@ -53,3 +55,5 @@
 **M12.1: G6 AGREES WITH THE AUTHOR'S VALUE (2026-12-15).** The author revealed the reference file on the thread; its hash matches the replacement commitment, and the solver room's frequency is $4.6 \times 10^{-11}$ from the author's value of 0.5192263651, against the tolerance of $10^{-9}$ declared before the reveal. The [method note](findings/m12_1_method_note.md) carries the equations, the code map and all six checks. No `MODELS.md` cell moves; the row moves to DONE on the maintainer's approval.
 
 **M12.1 CLOSED (2026-12-15, maintainer approval).** The terminal review was approved and the row moved to DONE. The certification gate is passed: the written equations and stepping scheme, implemented in clean rooms by two routes, return the author's number on the gate's preparation. No `MODELS.md` cell moves. The next rows are the author's to create.
+
+**M12.2 PROPOSED (2026-12-30).** The author proposes a [coupled step comparison](tasks/m12_2_task_details.md) following [discussion #790](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20889447). D4 and D5 served as development cases. C4 and C5 remain reserved.
