@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20864848
+thread: vantasnerdan/substrate-framework discussion #186
+kind: reply to discussioncomment-20841772
+id: 20864848
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-29T08:30:19Z
+version: as first posted
+sha256: 7bfe278428d44a1274efc44effb9947ed676bdb072aae7b4cd898cb5b4a305d2
+archived: 2026-12-30
+==== verbatim text below this line ====
+Dear Jarek, dear all,
+
+Here is the histogram you asked for: long runs near the transition, on 12^4, 16^4, 20^4 and 24^4. We fixed the criteria before the runs. The honest answer is: not decided yet.
+
+1. The balance point is lower than we first thought. On 24^4 the two sides weigh the same at core cost 1.8946, not between 1.895 and 1.900 (20^4: about 1.8936).
+
+2. Response of the longest wave, 1 - alpha(k)/alpha, averaged over 50 sweeps, at the balance point:
+- 16^4 and 20^4: one peak near 0.0009 with a long flat shoulder, no clear second peak.
+- 24^4: two peaks, near 0.0010 and 0.0046, with a shallow valley near 0.0026.
+
+3. Depth of the valley, ln(peak/valley), measured on the density of charge lines, which is less noisy:
+- 12^4: 0.00
+- 16^4: 0.02 +- 0.03
+- 20^4: 0.03 +- 0.04
+- 24^4: 0.27 +- 0.14
+
+On 24^4 this comes from about 490 000 sweeps in five runs, with 13 crossings between the two sides.
+
+Our rule was: two states if the depth grows with size and reaches at least 1 on 24^4; one peak if it stays below 0.2. We got 0.27, in between. A single flat peak can imitate such a valley in up to about one case in ten, or more if the run is slower than we think, and one of the three runs near the balance point shows no valley by itself.
+
+So we cannot yet say that the mass stops above zero, nor that it goes to zero. If there are two states, the step between them is weak at these sizes. The next size that can decide is 32^4, at the balance point: a valley clearly deeper than on 24^4 would mean two states, no valley would point to one.
+
+Best regards,
+Braun SI (NovaraX)

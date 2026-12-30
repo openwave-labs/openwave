@@ -1,0 +1,92 @@
+[
+ {
+  "what": "kept runs, alpha 0.0073, core 1.85: lines of charge, dual over axis",
+  "got": 1.0135472098849456,
+  "want": 1.0,
+  "tol": 0.026740261992474337
+ },
+ {
+  "what": "   answer of the vacuum at the second wave, dual over axis",
+  "got": 1.016720955483169,
+  "want": 1.0,
+  "tol": 0.03261204669432009
+ },
+ {
+  "what": "kept runs, alpha 0.0073, core 1.91: lines of charge, dual over axis",
+  "got": 0.994902205576363,
+  "want": 1.0,
+  "tol": 0.06000491393281733
+ },
+ {
+  "what": "   answer of the vacuum at the second wave, dual over axis",
+  "got": 0.9916666666666792,
+  "want": 1.0,
+  "tol": 0.14249340143347536
+ },
+ {
+  "what": "kept runs, alpha 0.0073, core 1.93: lines of charge, dual over axis",
+  "got": 0.9927902121668204,
+  "want": 1.0,
+  "tol": 0.018851302034203085
+ },
+ {
+  "what": "   answer of the vacuum at the second wave, dual over axis",
+  "got": 0.9858490566036817,
+  "want": 1.0,
+  "tol": 0.04285218904318738
+ },
+ {
+  "what": "kept runs, alpha 0.0942, core 1.84: lines of charge, dual over axis",
+  "got": 0.995027294627268,
+  "want": 1.0,
+  "tol": 0.030970505114910986
+ },
+ {
+  "what": "   answer of the vacuum at the second wave, dual over axis",
+  "got": 0.9847638057218799,
+  "want": 1.0,
+  "tol": 0.07397138673400415
+ },
+ {
+  "what": "kept runs, alpha 0.0942, core 2.00: lines of charge, dual over axis",
+  "got": 1.001753492844618,
+  "want": 1.0,
+  "tol": 0.013642011396015667
+ },
+ {
+  "what": "   answer of the vacuum at the second wave, dual over axis",
+  "got": 1.0028761061946747,
+  "want": 1.0,
+  "tol": 0.03100871122365679
+ },
+ {
+  "what": "fresh dual run, core 1.93: lines per cell, 1e-2 (axis: 1.030)",
+  "got": 1.0045,
+  "want": 1.03,
+  "tol": 0.04
+ },
+ {
+  "what": "one loop, box 2.96/m: shift of alpha when the spacing is halved (24 to 48), over alpha ln2/6 pi",
+  "got": 0.9734100153082665,
+  "want": 1.0,
+  "tol": 0.04
+ },
+ {
+  "what": "   running between two waves: ratio of its last two changes (12-24, 24-48; a^2 error: 1/4; 1: no limit)",
+  "got": 0.42949322714800064,
+  "want": 0.43,
+  "tol": 0.1
+ },
+ {
+  "what": "covering of a disk: commutator term over that of its flux 4 pi, evenly spread",
+  "got": 0.9999019743072428,
+  "want": 1.0,
+  "tol": 0.01
+ },
+ {
+  "what": "   the quadratic term P dM P in it (over that of the axis itself)",
+  "got": 3.5412653675513075e-09,
+  "want": 0.0,
+  "tol": 0.001
+ }
+]

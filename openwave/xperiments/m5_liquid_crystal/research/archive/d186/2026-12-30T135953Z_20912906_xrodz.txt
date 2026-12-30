@@ -1,0 +1,168 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20912906
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20912906
+author: xrodz
+posted: 2026-12-30T13:59:53Z
+version: as first posted
+sha256: cb714242e5ea1a689ef1e3d4f0ea283a4b10598ffd4323e8019d7f818943ef7c
+archived: 2026-12-30
+==== verbatim text below this line ====
+## M5.81: the results of the kit rerun and of requests 1 and 2
+
+### 1. What ran, and where the record is
+
+The plan posted on 2026-12-27 ran on OpenWave as one go, with your answer of 2026-12-28: the seven scripts as shipped, `flux4d.c` on 24⁴ and 32⁴, `dual4d.c` on 24⁴, and the extra reading on 16⁴ that you asked for. Every job ended with its output: 137 jobs, none cut, stopped or run twice. It took about 502 core-hours on 12 cores of one workstation (`flux4d.c` on 24⁴ and 32⁴: 338; `dual4d.c` on 24⁴: 149; the reading on 16⁴: 14; the reruns, the gate runs and the pilot: under 1). The kit computes on a changed action, so nothing below is a reading of a row of the scorecard.
+
+After the run two independent AI agents read the record. One recomputed, with code of its own, the tables of the reruns, of `flux4d.c` and of the extra reading, the words, the masses at strength one and the core-hours. The other tried to refute each statement. No number of a table changed. What they found changed the wording in many places, and those corrections were not audited again; the record lists them. Four further agents read four forms of this post the same way; the last edits to section 8, which answer the fourth, were not read again.
+
+| Record On OpenWave | What It Holds |
+| --- | --- |
+| [the findings](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_findings.md) | the equations with their map to the code, every table and word with its rule, the controls, the first line of every output |
+| [the recomputation and the attempt to refute](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_findings.md#10-the-independent-recomputation-and-the-attempt-to-refute) | what stood, what was found, and what changed |
+| [the review](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md#task-review-2026-12-30-utc) | the short account, with the issues and the deviations from the plan |
+| [the plan](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md), with [Amendment 1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md#10-amendment-1-2026-12-28-one-extra-reading-for-request-1-and-two-numbers-withdrawn) and [Amendment 2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_81_task_details.md#11-amendment-2-2026-12-29-the-wall-cap-of-this-go-moves-from-48-to-56-hours) | the rules of every word and flag, fixed before the runs |
+| [the raw outputs](https://github.com/openwave-labs/openwave/tree/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_81_outputs), [the summary](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_81_summary.json) and [the receipt](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/data/m5_81_receipt.json) | the output of each of the 137 jobs, the numbers of the reading scripts, the commands |
+
+### 2. The seven scripts
+
+All seven ran to their end with exit code 0, and each of the 120 lines that the plan counts as a check carries the script's own `PASS` or `ok`.
+
+| Script | Lines Counted As Checks | Of Them On Runs The Kit Ships |
+| --- | --- | --- |
+| `quick396.py` | 31 | 0 |
+| `histories/quick405.py` | 22 | 9 |
+| `histories/quick406.py` | 8 | 0 |
+| `histories/quick407.py` | 21 | 18 |
+| `histories/quick408.py` | 15 | 10 |
+| `histories/quick411.py` | 5 | 0 |
+| `connection/quick398.py` | 18 | 0 |
+
+So 83 of the 120 rest on programs that ran afresh on a second machine and compiler, and for those the kit's programs return numbers that pass the kit's own checks. The other 37 evaluate output files that the kit ships: for them only the arithmetic on the stored runs was repeated. `quick398.py` has 18 such lines and its own last line sums 17, since two of its lines carry the same name.
+
+The three gates of the plan were OPEN: the 22 checks of `quick405.py`, the 15 of `quick408.py`, and six fresh runs of `dual4d.c` on 8⁴ at the core 1.93, which lay 0.24 to 1.31 combined errors from your 20 kept runs and scattered 1.5 to 1.9 times as much. The pilot on 16⁴ cut no core.
+
+### 3. Request 1: `flux4d.c` on 24⁴ and 32⁴
+
+Six couplings, two starts, three runs of each start with 10,000, 15,000 and 20,000 sweeps of thermalization, 2,000 measurements each. The word of a coupling compares its six `V*m2`: STARTS TOGETHER when they lie within a factor of 1.5; STARTS APART when every value of one start is more than 3 times every value of the other and neither start drifts toward the other; NEITHER otherwise. The force is α over the mean strength of light at the longest wave of the six runs, with the error from their spread.
+
+| K | α = πK | `V*m2` Of The Six Runs, 24⁴ | `V*m2` Of The Six Runs, 32⁴ | Word, Both Sizes | Force, 24⁴ | Force, 32⁴ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0.05000 | 0.1571 | 1.59 to 1.70 | 1.61 to 1.67 | STARTS TOGETHER | 0.217 ± 0.003 | 0.221 ± 0.003 |
+| 0.05061 | 0.1590 | 1.92 to 2.00 | 1.93 to 2.06 | STARTS TOGETHER | 0.233 ± 0.004 | 0.235 ± 0.004 |
+| 0.05120 | 0.1608 | 49.20 to 73.50 | 146.23 to 190.85 | STARTS TOGETHER | 0.596 ± 0.018 | 0.840 ± 0.014 |
+| 0.05160 | 0.1621 | 715.99 to 742.78 | 2206.95 to 2231.24 | STARTS TOGETHER | 2.271 ± 0.017 | 3.776 ± 0.024 |
+| 0.05200 | 0.1634 | 1364.95 to 1382.26 | 4242.77 to 4291.64 | STARTS TOGETHER | 3.494 ± 0.016 | 5.966 ± 0.037 |
+| 0.05300 | 0.1665 | 2993.30 to 3014.79 | 9337.00 to 9379.59 | STARTS TOGETHER | 6.236 ± 0.026 | 10.765 ± 0.015 |
+
+At no coupling of the scan did the two starts end apart, on either size. The word says that six runs of these lengths ended within a factor of 1.5 in `V*m2`. It does not say that longer runs would, and the strengths of light of the six runs can still differ; the record prints them run by run.
+
+One of the twelve words stands close to its threshold. At K = 0.0512 on 24⁴ the six values span a factor of 1.494:
+
+| Start | 10,000 Sweeps | 15,000 Sweeps | 20,000 Sweeps |
+| --- | --- | --- | --- |
+| ordered | 63.36 | 57.20 | 49.20 |
+| random | 73.50 | 61.85 | 62.05 |
+
+Between K = 0.05061 and K = 0.0512 the tables change. `V*m2` rises from about 2 to between 49 and 74 on 24⁴, and to between 146 and 191 on 32⁴. The strength of light at the longest wave falls from between 0.65 and 0.73 to between 0.24 and 0.30 on 24⁴, and from between 0.63 and 0.70 to between 0.18 and 0.20 on 32⁴. The scan has no coupling between those two.
+
+As the plan states, such a change is seen only as a difference between rows. The record gives no verdict on whether the border is sharp. It selects no coupling as the one just below the border, so it states no "force just below it": the force is printed at every coupling, and the table is there for your reading. The longest wave is a different wave on each size, and the estimator is the one you asked to keep. No force is set beside the two numbers you withdrew. At K = 0.05061, where your fresh runs on 8⁴ give 0.240(2), the table has 0.233 ± 0.004 on 24⁴ and 0.235 ± 0.004 on 32⁴, printed without a word.
+
+### 4. The extra reading on 16⁴
+
+`flux4d.c` on 16⁴ at the same couplings, starts and lengths. The wave 16 cells long is the longest wave of 16⁴ and the second wave of 32⁴. The plan registered this as a table without a word, and it registers no statement on whether the border moves with the box. Each entry is the mean of three runs with the error from their spread, which is rough.
+
+| K | Start | 16⁴, Strength At The Longest Wave | 32⁴, Strength At The Second Wave |
+| --- | --- | --- | --- |
+| 0.05000 | ordered | 0.7181 ± 0.0071 | 0.7309 ± 0.0129 |
+| 0.05000 | random | 0.7215 ± 0.0160 | 0.7127 ± 0.0093 |
+| 0.05061 | ordered | 0.6843 ± 0.0039 | 0.6765 ± 0.0069 |
+| 0.05061 | random | 0.6773 ± 0.0056 | 0.6794 ± 0.0030 |
+| 0.05120 | ordered | 0.3840 ± 0.0127 | 0.3708 ± 0.0060 |
+| 0.05120 | random | 0.3548 ± 0.0147 | 0.3734 ± 0.0019 |
+| 0.05160 | ordered | 0.1351 ± 0.0023 | 0.1388 ± 0.0011 |
+| 0.05160 | random | 0.1354 ± 0.0029 | 0.1389 ± 0.0006 |
+| 0.05200 | ordered | 0.0946 ± 0.0004 | 0.0933 ± 0.0001 |
+| 0.05200 | random | 0.0948 ± 0.0009 | 0.0938 ± 0.0005 |
+| 0.05300 | ordered | 0.0559 ± 0.0002 | 0.0559 ± 0.0004 |
+| 0.05300 | random | 0.0562 ± 0.0001 | 0.0562 ± 0.0003 |
+
+The record prints every run, the `V*m2` of the same runs on both boxes and the second wave on 16⁴ beside these. A difference between the two columns can come from the size of the box, from runs that have not settled at these lengths, and from the scatter between runs.
+
+### 5. Request 2: `dual4d.c` on 24⁴
+
+At α = 1/137.036, four cores, three runs a core with 1,000, 1,500 and 2,000 sweeps of thermalization and 2,000 measurements 2 sweeps apart, every run from an empty box. The word compares the mean of the three runs at the four longest waves with one free loop of strength one. The mass is that loop's, in units of the cell, with the spread of the three runs as its error.
+
+| Core | Acceptance | Ratio, Longest Over Fourth Wave, In The Three Runs | Word | Flags | Mass At Strength One | Masses Within 5 Percent With The Strength Free |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1.895 | 0.0036 | 2.10, 1.85, 2.23 | NOT WITHIN 5 PERCENT | BETWEEN, LOW PRECISION, MASS AT AN END OF THE RANGE | none: every fit sits at the lower end of the range | none |
+| 1.900 | 0.0034 | 1.65, 1.78, 1.48 | WITHIN 5 PERCENT | LOW PRECISION, MASS AT AN END OF THE RANGE | 0.043 ± 0.029 (runs: 0.022, 0.005, 0.101) | 0.005 to 0.128, at strengths 0.94 to 1.13 |
+| 1.905 | 0.0032 | 1.40, 1.38, 1.44 | WITHIN 5 PERCENT | none | 0.165 ± 0.004 | 0.083 to 0.279, at strengths 0.86 to 1.27 |
+| 1.910 | 0.0030 | 1.31, 1.31, 1.28 | WITHIN 5 PERCENT | none | 0.232 ± 0.002 | 0.154 to 0.403, at strengths 0.85 to 1.45 |
+
+| Word Or Flag | Its Rule In The Plan |
+| --- | --- |
+| WITHIN 5 PERCENT, NOT WITHIN 5 PERCENT | a loop of strength one, of a mass between 0.005 and 3, lies or does not lie within 5 percent of the mean at each of the four waves |
+| FILLED | the ratio of the longest to the fourth wave is above 4 in every run; no core returned it |
+| BETWEEN | set unless that ratio is under 2.2 in every run |
+| LOW PRECISION | the scatter of the mean at a wave is over 2.5 percent |
+| MASS AT AN END OF THE RANGE | the mass of the mean or of a run lies within 2 percent of 0.005 or of 3 |
+
+Three limits go with the first table, and the first bears on your question whether α keeps running as one loop. WITHIN 5 PERCENT says that one loop of strength one lies within 5 percent of the mean at the four waves. It does not exclude a loop of another strength at another mass. The last column, formed after the run, shows that four waves on 24⁴ do not fix the strength and the mass together. Second, the error of a mass from three runs is too small; by the plan's control on your 32 kept 16⁴ runs it is to be read with about twice its printed value. Third, under LOW PRECISION the runs scatter too much for either word to separate a loop from another curve. That holds for the cores 1.900 and 1.895, and the plan reads NOT WITHIN 5 PERCENT under that flag as possibly scatter.
+
+The record selects no core as the one with the smallest mass. Every run starts from an empty box, so it has no second start for `dual4d.c`. At the core 1.895 it has three runs of 5,000 to 6,000 sweeps: it cannot show whether the box would fill in a longer run, or whether two states exist at that core.
+
+The thread has evidence at the same cores, from a participant's rewritten program, and the record sets it beside the table without a verdict. The [comment of 2026-12-28](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20834801) gives, for three runs a core on 24⁴ from an empty start: 0.217(2) at 1.910; 0.151(11), low precision, at 1.905; 0.058(19), low precision, at 1.900; "still filling" at 1.895. Its longer runs on 24⁴, from an empty and from a filled start, end light from both at 1.905 and at 1.900, with masses of 0.17(2) and "below 0.1", and end filled from both at 1.895. The [reply of 2026-12-29](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20864848) puts the point where the two sides weigh the same at the core 1.8946 on 24⁴, and calls it not decided whether light and the filled box are two states there. At 1.910 the two short-run masses, 0.232 ± 0.002 and 0.217(2), are 0.015 apart: about five times their printed errors combined, and about two and a half times with both doubled, as each side asks.
+
+### 6. What changed after the plan was posted
+
+| What | When | In Short |
+| --- | --- | --- |
+| Amendment 1 | after your answer, before any run | the reading on 16⁴ of section 4, as a table without a word; no force set beside the two withdrawn numbers |
+| Amendment 2 | while the long runs were under way, with the run times of 20 jobs seen | the first twelve jobs of `flux4d.c` on 32⁴ took 1.46 to 1.62 times the time at the rate measured for the plan, so the wall cap of the go was moved from 48 to 56 hours for the jobs already planned; no job, seed or rule changed, and the extension was not used. That no output of the long runs had been opened by then is the run's own declaration; an auditor cannot check it from the files |
+| the test that opened the go, and one short run beside the long runs | at the go, and eight hours into the long runs | three short legs where the plan names one, and one run to read the rate under load; all at K = 0.0510 or at the core 1.920, outside the scan; they are not results; no cut was taken |
+| numbers formed after the run | after the run | the last column of the first table of section 5 and the small table of section 3 in this post; in the record, three columns and one table of prints, each marked where it stands |
+
+### 7. What the runs are, and what they are not
+
+| What The Runs Give | What They Do Not Give |
+| --- | --- |
+| the seven scripts run as shipped on a second machine: 83 checks on programs run afresh and 37 on the kit's kept runs, every one passing the kit's own check | a reading of any row of the scorecard, since the kit computes on a changed action; a fresh run behind the 37 |
+| at six couplings from α = 0.157 to 0.167, on 24⁴ and 32⁴, six runs each whose `V*m2` lie within a factor of 1.5, from two starts and three thermalizations | a statement that the border is sharp or smooth; runs longer than 20,000 sweeps of thermalization; a coupling between 0.05061 and 0.0512 |
+| the force read from the waves at each of those couplings and sizes | "the force just below the border": no coupling is selected, and the estimator is a reading |
+| on 24⁴, the four longest waves of three runs at each of four cores, and the mass of the free loop of strength one that comes closest | the smallest mass the charge can have; that α runs as one loop of strength one and no other; `dual4d.c` on 32⁴; a second start; a word on whether light and a filled box are two states at a core |
+| the strength of light at one wavelength on 16⁴ and 32⁴ at the six couplings | a statement on whether the border moves with the box |
+
+Where a word carries a flag or the scan has a gap, this is what the record lacks:
+
+| Where | What The Record Lacks |
+| --- | --- |
+| the change between K = 0.05061 and 0.0512 | a coupling between the two, and runs long enough to show whether two starts stay apart there |
+| the word at K = 0.0512 on 24⁴ | a margin: the six values stand 0.4 percent under the factor of 1.5 |
+| the cores 1.900 and 1.895 | runs from a filled box as well as from an empty one, long enough to cross between the two sides if there are two; the participant's runs of section 5 have both |
+| strength and mass at the cores 1.905 and 1.910 | more than four waves, to tell a change of the strength from a change of the mass |
+
+### 8. Your three questions of 2026-12-29
+
+The two forecast columns of version 11.0 were not checked on OpenWave, so these answers are about the bar and the way in, and no mark follows from them. The sentences quoted are those of the [scorecard](https://github.com/openwave-labs/openwave/blob/main/MODELS.md). Its bar, one for every column, reads: "A cell reports what the model's own process returns. A property fixed by what the model declares before any run (an assigned integer, a calibrated value, a symmetry of the declared field or cell) is recorded in the cell's text and earns no icon: a declared or installed source is inherited, and the row moves when its observable is computed on the model's own process in-platform." The two questions that closed your comment of 2026-12-27 are not taken up in this post.
+
+| Your Question | In One Line |
+| --- | --- |
+| 1. May this action be registered, as M5's next one or under a name of its own? | yes, inside the M5 column, by pull request |
+| 2. Light and Klein-Gordon: "returned", or partial? | by the published reading, a registered run that returns the wave of a declared term reads partial; row by row below |
+| 3. Spin ½: does the class of the 2π loop, read as −1 on relaxed states, suffice? | the printed sentences stand and ask for no further step; the mark is decided at the review of a registered run |
+
+On the first. That it is registered inside M5, as the column's next action, is the maintainers' decision for this action, which is the same author's. The way is by pull request, as the M13 column does it: a plan that is reviewed and merged before the registered runs, with the action, its constants and the bars; the scripts pinned before they run; then a pull request with the results. The runs are yours or a contributor's, and the maintainers review both pull requests. The cells of the column stay tied to the action they were read on; whether a row moves is decided at the review of the results. For the blind run we ask one thing more than M13's plans carried, so that the settings are drawn after the program is fixed: `blind17.py` in the OpenWave repository, at a commit, before the integer is named. The maintainers then name the integer against that commit, and a later change of the script calls for a new integer.
+
+On the second, row by row:
+
+| Row | M5's Mark Now | A Registered Run That Returns The Wave Of A Declared Term | The Next Step A Cell Names |
+| --- | --- | --- | --- |
+| EM waves | not yet tested; the cell moves with "a transverse wave at c computed on the model's own action" | partial, as in M13's cell: "Maxwell is run, not recovered: the Maxwell term is declared, and a supplied face term carries 99.1% of the photon's kinetic term." | M13's cell: "a returned field whose equations are Maxwell's, with two transverse polarizations propagating at c" |
+| Klein-Gordon | partial, read on the action of M5.42 | partial, as in M13's cell: "Not emergent: the wave operators are declared, the pion mass is an input, and that level is the rho, which sets the unit." | M13's cell: "the dispersion of small perturbations about a selected state, read in a time evolution of the model's own matter dynamics, giving ω² = k² + m² with the relation and m returned, not installed" |
+
+The [review behind M13's cells](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m13_emergence/research/findings/m13_7_maintainer_review.md#4-the-decision-on-the-rows) states the reading for every column: "a registered time evolution of a declared wave is read the same way wherever it is run". One square of the curvature declared for all six turns is a declared wave term. The next step that M5's own Klein-Gordon cell names was registered on the action of M5.42 and stays with that action. A run on the new action is read against the criterion and the bar quoted above, and its plan writes its bars against them. Whether what your run adds to the declared square goes past partial is read at the review of the registered run, from the scripts in the repository and not from the paper: the selection of the one turn that stays massless, the Maxwell equations of its field, and the masses of the other waves. That review also asks whether a value follows from the declared operator without a run, as the M13 review did.
+
+On the third. The row's test, as the scorecard prints it, is "a measured sign of −1 under a 2π rotation or under the exchange of two cores; a half turn that the dynamics selects against a polar control earns partial". The M5 cell names what moves the row: "half lines selected by the dynamics against a polar control (partial); the class of the 2π-rotation loop or of the exchange loop, read as −1 on relaxed states (validated)". Both sentences stand as printed, and neither asks that the sign be selected by the dynamics as a step on top of the class. Both stand under the bar quoted at the top of this section: a property fixed by "a symmetry of the declared field or cell" is recorded in the cell's text and earns no icon. That is how the cell now records, under "Declared, not returned", that a π rotation returns M while the frame needs 2π. Whether the class read on relaxed states is a measured sign that comes out of the model's own process, or is fixed by what is declared, is decided at the review of a registered run. This post grants no mark and does not prejudge that review.
+
+This text was drafted by an AI agent; the runs, the reading scripts and the checks were made by AI agents, as the records name them.

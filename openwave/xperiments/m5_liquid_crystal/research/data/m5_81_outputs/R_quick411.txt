@@ -1,0 +1,17 @@
+   shift average, own errors 0.023933897718101817 0.009065131647907686
+4^4 cells, half turn, longest wave: change of 1/alpha (their program 2.13(14))                    2.0534        2.13  PASS
+   next wave (theirs 1.67(4))                                                                     1.6676        1.67  PASS
+   box  4^4, longest wave: 1.6734  -> light has 0.9879 of its strength at 1/137
+   box  6^4, longest wave: 1.9633  -> light has 0.9859 of its strength at 1/137
+   box  8^4, longest wave: 2.2136  -> light has 0.9841 of its strength at 1/137
+   box 12^4, longest wave: 2.3960  -> light has 0.9828 of its strength at 1/137
+   box 16^4, longest wave: 2.4395  -> light has 0.9825 of its strength at 1/137
+   box 20^4, longest wave: 2.4554  -> light has 0.9824 of its strength at 1/137
+the change stays finite as the box grows: box 20 over box 16                                      1.0065           1  PASS
+   smallest eigenvalue of 1-K over all waves (gap): 0.986
+gap of the half-turn lines at the field's own weight is open                                           1           1  PASS
+   no half turn, weight 0.1000 (border 1/8): change of 1/alpha 0.006, smallest 1-K 0.2000
+   no half turn, weight 0.1200 (border 1/8): change of 1/alpha 0.031, smallest 1-K 0.0400
+   no half turn, weight 0.1249 (border 1/8): change of 1/alpha 0.735, smallest 1-K 0.0008
+no half turn at the field's own weight: 1-K has negative waves, the sum has no value (vacuum fills)           1           1  PASS
+5 checks, ALL PASS

@@ -1,0 +1,250 @@
+[
+ {
+  "row": "program",
+  "what": "axial force against the energy, relative miss",
+  "got": 8.042697619004002e-10,
+  "want": 0.0,
+  "tol": 1e-07,
+  "ok": true
+ },
+ {
+  "row": "program",
+  "what": "3D force against the energy, relative miss",
+  "got": 8.238357773748817e-10,
+  "want": 0.0,
+  "tol": 1e-07,
+  "ok": true
+ },
+ {
+  "row": "det M held",
+  "what": "energy written in M (det M = const, all lengths > 0) against the traceless form, relative miss",
+  "got": 6.661338147750939e-16,
+  "want": 0.0,
+  "tol": 1e-12,
+  "ok": true
+ },
+ {
+  "row": "rest energy",
+  "what": "radial charge, box 20: E a/c4",
+  "got": 14.663782360509769,
+  "want": 14.6637,
+  "tol": 0.002,
+  "ok": true
+ },
+ {
+  "row": "rest energy",
+  "what": "radial charge, box 40: E a/c4",
+  "got": 14.66371209172071,
+  "want": 14.6637,
+  "tol": 0.002,
+  "ok": true
+ },
+ {
+  "row": "rest energy",
+  "what": "radius at which the melt is half over, in a",
+  "got": 1.7362334564842965,
+  "want": 1.74,
+  "tol": 0.02,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "start as a ball: E on the grid 0.25",
+  "got": 14.748300477120031,
+  "want": 14.745,
+  "tol": 0.02,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "starts as a rod and as a ring end in the same charge: largest difference of E",
+  "got": 8.716387611684695e-10,
+  "want": 0.0,
+  "tol": 0.002,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "tension of the half line, c4/a^2",
+  "got": 0.5423407728354899,
+  "want": 0.5423,
+  "tol": 0.001,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "held open at radius 3: E, above the one before: True",
+  "got": 17.37424001752435,
+  "want": 17.37,
+  "tol": 0.05,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "held open at radius 6: E, above the one before: True",
+  "got": 24.667766435181196,
+  "want": 24.67,
+  "tol": 0.05,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "let go from radius 6 it closes: E",
+  "got": 14.735416152802898,
+  "want": 14.735,
+  "tol": 0.02,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "held open at radius 10: E, above the one before: True",
+  "got": 36.82791729156004,
+  "want": 36.83,
+  "tol": 0.05,
+  "ok": true
+ },
+ {
+  "row": "Coulomb",
+  "what": "opposite charges 12 a apart: -E d/16 pi (1: strength of one charge's own tail)",
+  "got": 1.0440640764365683,
+  "want": 1.0447,
+  "tol": 0.003,
+  "ok": true
+ },
+ {
+  "row": "Coulomb",
+  "what": "opposite charges 16 a apart: -E d/16 pi (1: strength of one charge's own tail)",
+  "got": 1.0215038359209847,
+  "want": 1.0225,
+  "tol": 0.003,
+  "ok": true
+ },
+ {
+  "row": "Coulomb",
+  "what": "opposite charges 24 a apart: -E d/16 pi (1: strength of one charge's own tail)",
+  "got": 1.0123073769029398,
+  "want": 1.013,
+  "tol": 0.003,
+  "ok": true
+ },
+ {
+  "row": "Coulomb",
+  "what": "strength between 12 and 24 a from differences only (P/d^4 of the two sizes included)",
+  "got": 1.0758207759701968,
+  "want": 1.076,
+  "tol": 0.02,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "0.5 c along the lattice, grid 0.25: speed kept",
+  "got": 0.97496,
+  "want": 0.9755,
+  "tol": 0.003,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "the same, grid 0.167 (the drag is the lattice: it falls as the grid does)",
+  "got": 0.98965,
+  "want": 0.99,
+  "tol": 0.003,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "width along the way times gamma",
+  "got": 0.9979,
+  "want": 1.0,
+  "tol": 0.01,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "E/(gamma M)",
+  "got": 1.00004,
+  "want": 1.0,
+  "tol": 0.0005,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "3D, skew line, 0.5 c, coarse grid 0.4, box 6: speed kept (paper: 0.998 on the grid 0.25)",
+  "got": 0.9919,
+  "want": 0.992,
+  "tol": 0.006,
+  "ok": true
+ },
+ {
+  "row": "Lorentz",
+  "what": "3D: width times gamma",
+  "got": 0.9986,
+  "want": 1.001,
+  "tol": 0.006,
+  "ok": true
+ },
+ {
+  "row": "EM waves",
+  "what": "exact formula: curvature against Lienard-Wiechert, circling charge, largest relative miss",
+  "got": 1.6769832218130626e-10,
+  "want": 0.0,
+  "tol": 1e-07,
+  "ok": true
+ },
+ {
+  "row": "EM waves",
+  "what": "pushed charge, 20-24 a away: rms of cos(axis) against Maxwell's field of its own path (short, hard push; paper: 0.002 to 0.011 for the long one)",
+  "got": 0.01676,
+  "want": 0.0168,
+  "tol": 0.005,
+  "ok": true
+ },
+ {
+  "row": "EM waves",
+  "what": "the same place: Coulomb's field at the present place is worse by a factor of (4 or more counts as 4)",
+  "got": 4.0,
+  "want": 4.0,
+  "tol": 1e-09,
+  "ok": true
+ },
+ {
+  "row": "Klein-Gordon",
+  "what": "split of the last pair driven at 1.5 m beside a charge, source near: (omega^2-k^2)/m^2",
+  "got": 0.99827,
+  "want": 1.0,
+  "tol": 0.02,
+  "ok": true
+ },
+ {
+  "row": "charge",
+  "what": "3D, all faces free: OpenWave's clause (a)(b)(c) held on every surface around the core (1 = held)",
+  "got": 1.0,
+  "want": 1.0,
+  "tol": 0.0,
+  "ok": true
+ },
+ {
+  "row": "spin 1/2",
+  "what": "a relaxed charge (3D) turned once about 12 random axes: windings that are odd (class 1)",
+  "got": 12.0,
+  "want": 12.0,
+  "tol": 0.0,
+  "ok": true
+ },
+ {
+  "row": "spin 1/2",
+  "what": "turned twice: windings that are even (class 0)",
+  "got": 12.0,
+  "want": 12.0,
+  "tol": 0.0,
+  "ok": true
+ },
+ {
+  "row": "CONSTRAINT",
+  "what": "an opposite charge that passes sideways: extra inertia over its Coulomb energy (Maxwell: 0; hydrogen allows none)",
+  "got": 0.99959,
+  "want": 1.0,
+  "tol": 0.003,
+  "ok": true
+ }
+]

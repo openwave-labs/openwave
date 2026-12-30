@@ -1,0 +1,9 @@
+J = 0.8: squared mean axis times the number of cells (independent axes: 1)                 1.2571   1.3000 +- 0.4    PASS
+  strength of light (free light: 1)                                                        0.9407   1.0000 +- 0.1    PASS
+J = 2, random start: squared mean axis (order)                                             0.5208   0.5200 +- 0.01   PASS
+  strength of light                                                                        0.9642   1.0000 +- 0.1    PASS
+J = 2, ordered start: squared mean axis                                                    0.5247   0.5200 +- 0.01   PASS
+  strength of light                                                                        0.9980   1.0000 +- 0.1    PASS
+J = 2, a covering costs 1 hbar: strength of light                                          0.1956   0.1830 +- 0.02   PASS
+J = 2, a covering costs 2 hbar: strength of light                                          0.0001   0.0000 +- 0.005  PASS
+ALL PASS

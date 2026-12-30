@@ -1,0 +1,23 @@
+alpha = .094: V times the squared mean axis (independent axes: 1)                                            1.0000     1.0000 +- 0.15    ok
+  strength of light at the longest wave (free light: 1)                                                      0.9798     1.0000 +- 0.06    ok
+  at half this wavelength                                                                                    0.9966     1.0000 +- 0.06    ok
+  frequency of polarization 1 over that of light on these cells                                              1.0047     1.0000 +- 0.05    ok
+  frequency of polarization 2 over that of light on these cells                                              1.0278     1.0000 +- 0.05    ok
+alpha = .188: length of the mean axis (0: no order)                                                          0.2162     0.2160 +- 0.02    ok
+  strength of light at the longest wave                                                                      0.0871     0.0880 +- 0.02    ok
+alpha = .141, 4^4 cells: K<F^2> against the second program check405.c                                        0.4454     0.4459 +- 0.004   ok
+alpha = 1/137 with the quadratic term of M5.42 on the axis: strength of light                                1.0481     1.0000 +- 0.09    ok
+  V times the squared mean axis                                                                              0.9600     1.0000 +- 0.2     ok
+  with 340 times that term the axis stands still: length of the mean axis                                    0.2577     0.2560 +- 0.03    ok
+energy of two charges, one cell apart, over Coulomb with the strength of light, 4^4 cells                    1.0058     1.0100 +- 0.06    ok
+  the same with a third of the flux on a line of a third of a turn, times nine                               0.9576     1.0100 +- 0.06    ok
+kept runs: critical coupling pi K, 12^4 cells                                                                0.1618     0.1620 +- 0.002   ok
+kept runs: energy of two charges over the bare Coulomb law, alpha = 0.094                                    1.0072     1.0070 +- 0.001   ok
+kept runs: energy of two charges over the bare Coulomb law, alpha = 0.141                                    1.1060     1.1060 +- 0.001   ok
+kept runs: energy per length of the line, alpha = .188 (hbar c per cell^2)                                   0.6529     0.6530 +- 0.002   ok
+  largest departure of a single step from it                                                                 0.0126     0.0000 +- 0.015   ok
+kept runs: thirds below the border, energy over one ninth of the bare Coulomb law                            0.9831     1.0000 +- 0.03    ok
+kept runs: thirds above it, energy per length of the line (hbar c per cell^2)                                0.0998     0.1000 +- 0.002   ok
+kept runs: speed of polarization 1 over c                                                                    0.9972     1.0000 +- 0.005   ok
+kept runs: speed of polarization 2 over c                                                                    0.9990     1.0000 +- 0.005   ok
+22 checks, ALL PASS
