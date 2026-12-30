@@ -1,0 +1,19 @@
+{
+ "energy at rest, kappa 0.25": 28.881015948489217,
+ "   its balance (virial)": -5.088140092829225e-09,
+ "tension of the half-turn line, kappa 0.25": 1.1563089853329325,
+ "energy at rest, kappa 1": 45.32020105490692,
+ "tension of the half-turn line, kappa 1": 2.6100071555463584,
+ "g, kappa 0.1": 1.6741655558257442,
+ "g, kappa 0.577": 1.7502852072055417,
+ "g, kappa 4": 1.934788868753951,
+ "energy at rest on the grid of 1/2 (radial 37.580)": 37.44764315245209,
+ "two opposite charges at rest: E12 d/16 pi near 9 a": -1.0752,
+ "   near 13 a (Coulomb: -1)": -1.0111,
+ "a pair that turns at 12 a: inertia over Maxwell's": 0.9923,
+ "   beyond the two masses (Maxwell 150.80, one axis alone 753.98)": 136.32,
+ "a pulse of light, polarized at 60 degrees: push along E over (q/M) int E dt": 0.941,
+ "   across": 0.004,
+ "dipole field of the wave of weight 1/2 at rest: g from 4.5 to 6 a": 1.8379,
+ "Larmor: turns about B, times 2M/qB (dipole at rest: 1.81)": 1.878
+}

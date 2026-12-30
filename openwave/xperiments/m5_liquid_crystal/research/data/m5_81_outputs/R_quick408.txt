@@ -1,0 +1,16 @@
+kept runs, alpha 0.0073, core 1.85: lines of charge, dual over axis                                     1.0135    1.0000 +- 0.0267 PASS
+   answer of the vacuum at the second wave, dual over axis                                              1.0167    1.0000 +- 0.0326 PASS
+kept runs, alpha 0.0073, core 1.91: lines of charge, dual over axis                                     0.9949    1.0000 +- 0.06   PASS
+   answer of the vacuum at the second wave, dual over axis                                              0.9917    1.0000 +- 0.142  PASS
+kept runs, alpha 0.0073, core 1.93: lines of charge, dual over axis                                     0.9928    1.0000 +- 0.0189 PASS
+   answer of the vacuum at the second wave, dual over axis                                              0.9858    1.0000 +- 0.0429 PASS
+kept runs, alpha 0.0942, core 1.84: lines of charge, dual over axis                                     0.9950    1.0000 +- 0.031  PASS
+   answer of the vacuum at the second wave, dual over axis                                              0.9848    1.0000 +- 0.074  PASS
+kept runs, alpha 0.0942, core 2.00: lines of charge, dual over axis                                     1.0018    1.0000 +- 0.0136 PASS
+   answer of the vacuum at the second wave, dual over axis                                              1.0029    1.0000 +- 0.031  PASS
+fresh dual run, core 1.93: lines per cell, 1e-2 (axis: 1.030)                                           1.0045    1.0300 +- 0.04   PASS
+one loop, box 2.96/m: shift of alpha when the spacing is halved (24 to 48), over alpha ln2/6 pi         0.9734    1.0000 +- 0.04   PASS
+   running between two waves: ratio of its last two changes (12-24, 24-48; a^2 error: 1/4; 1: no limit)    0.4295    0.4300 +- 0.1    PASS
+covering of a disk: commutator term over that of its flux 4 pi, evenly spread                           0.9999    1.0000 +- 0.01   PASS
+   the quadratic term P dM P in it (over that of the axis itself)                                       0.0000    0.0000 +- 0.001  PASS
+15 checks, ALL PASS

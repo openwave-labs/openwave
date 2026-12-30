@@ -1,0 +1,22 @@
+core 3: lines of charge per cell over the first term, 12 exp(-4 mu - 2 pi^2 K) (next terms: some %)         1.1359    1.0500 +- 0.15   PASS
+core 1.93, 8^4: vacuum response at the longest wave, 1e-4 (sixteen long runs: 3.17(4))                      3.3000    3.1700 +- 0.6    PASS
+core 1.7: response times k^2, longest over next wave (light with a mass: near 1)                            0.9839    1.0000 +- 0.07   PASS
+kept runs, core 1.91, 12^4: response over one free loop with m a = 0.18, wave 1                             0.9982    1.0000 +- 0.05   PASS
+kept runs, core 1.91, 12^4: response over one free loop with m a = 0.18, wave 4                             0.9973    1.0000 +- 0.05   PASS
+kept runs, core 1.91, 16^4: response over one free loop with m a = 0.18, wave 1                             0.9693    1.0000 +- 0.05   PASS
+kept runs, core 1.91, 16^4: response over one free loop with m a = 0.18, wave 4                             0.9702    1.0000 +- 0.05   PASS
+kept runs, core 1.93, 12^4: response over one free loop with m a = 0.37, wave 1                             0.9993    1.0000 +- 0.05   PASS
+kept runs, core 1.93, 12^4: response over one free loop with m a = 0.37, wave 4                             1.0147    1.0000 +- 0.05   PASS
+kept runs, core 184: energy of a pair at distance 1 over Coulomb with 16 pi c4                              0.9985    0.9990 +- 0.002  PASS
+kept runs, core 184: energy of a pair at distance 2 over Coulomb with 16 pi c4                              1.0130    1.0130 +- 0.002  PASS
+kept runs, core 184: energy of a pair at distance 3 over Coulomb with 16 pi c4                              1.0190    1.0190 +- 0.002  PASS
+kept runs, core 184: energy of a pair at distance 4 over Coulomb with 16 pi c4                              1.0119    1.0120 +- 0.002  PASS
+kept runs, core 174: energy of a pair at distance 1 over Coulomb with 16 pi c4                              0.9753    0.9750 +- 0.002  PASS
+kept runs, core 174: energy of a pair at distance 2 over Coulomb with 16 pi c4                              0.9523    0.9520 +- 0.002  PASS
+kept runs, core 174: energy of a pair at distance 3 over Coulomb with 16 pi c4                              0.9079    0.9080 +- 0.002  PASS
+kept runs, core 174: energy of a pair at distance 4 over Coulomb with 16 pi c4                              0.8418    0.8420 +- 0.002  PASS
+kept runs, alpha = 0.0073: response, longest over fourth wave, just below the border (above 4: filled)      7.1602    6.5000 +- 2.5    PASS
+   just above it (below 2.2: light)                                                                         1.8958    1.9000 +- 0.3    PASS
+kept runs, alpha = 0.0942: response, longest over fourth wave, just below the border (above 4: filled)      6.6541    6.5000 +- 2.5    PASS
+   just above it (below 2.2: light)                                                                         1.7880    1.9000 +- 0.3    PASS
+21 checks, ALL PASS

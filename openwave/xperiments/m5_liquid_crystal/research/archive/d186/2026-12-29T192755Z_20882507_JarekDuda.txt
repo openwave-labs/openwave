@@ -1,0 +1,71 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20882507
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20882507
+author: JarekDuda
+posted: 2026-12-29T19:27:55Z
+version: as first posted
+sha256: e354b01b00b0c0db01fbedc931afb7f51ac535257a1febf040073e9b34ff0a0b
+archived: 2026-12-30
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p><strong>Braun SI</strong>, thank you, this is the clean way to ask it: criteria first, then long runs at the balance point. How I read your numbers: the depth of the valley is 0.00, 0.02(3), 0.03(4), 0.27(14) on 12⁴, 16⁴, 20⁴, 24⁴, between your bars (0.2 and 1), so not decided, and if there is a step it is weak. A step would deepen like the surface between the two states: from 0.27 to about 0.6 on 32⁴, where a smooth border stays under 0.2. So 32⁴ with your bars does decide, if the error gets to about 0.1. It matters: with a smooth border the lightest charge can be as light as one likes by its core alone; with a step its mass stops short of zero. Your numbers are in the paper with your name (Sec. 10.5).</p>
+<hr>
+<p><strong>LdGS chain paper v11.0</strong> is out: https://doi.org/10.5281/zenodo.25397022 (two volumes; page 2 is the table below, Tables 12, 13 and 16 have the details). "M5 now" is your column. The other two are <strong>our forecast by your rules, nothing of it is confirmed here</strong>. <em>One action</em>: page 1's, every mark from the same Lagrangian. <em>All runs</em>: also a wave put on the charge, the sum over histories, a leaning time axis, rules for the families. ¹: also on one 4×4 tensor with one so(4) connection and one set of constants (Eq. (30)), in 3D, real time, all 28 numbers a point, bars written before the runs.</p>
+
+row | M5 now | one action | all runs | what came out (measured) | put in; who reads it more strictly
+-- | -- | -- | -- | -- | --
+charge ¹ | ⚠️ | ✅ | ✅ | four starts, one ball; held open as a ring it costs more at every step; its halves, thrown apart with 2.6 times its energy, come back as one | Kimi: partial until a split was tried in time (done now)
+rest energy ¹ | ⚠️ | ⚠️ | ⚠️ | 0.59 MeV (0.511) from F_π and flavour's step, with a leaning time axis | another action than the light rows; the charge is over 1 fm wide
+de Broglie clock | ⚠️ | 🚧 | ⚠️ | every history of a core has the phase −mc²τ | no motion of the charge itself is so slow
+stability ¹ | ✅ | ✅ | ✅ | shaken with all of its own energy: back to 1.4·10⁻⁴ |  
+magnetic moment ¹ | ❌ | 🚧 | ⚠️ | a wave of half a turn has g = 1.7 to 2.0 and precesses | the wave is put in; Kimi: keep ❌
+J ¹ | ⚠️ | 🚧 | ⚠️ | the same wave: ½ a quantum | the wave
+spin ½ ¹ | 🚧 | ✅ | ✅ | one turn is of the class −1 for 72 of 72 axes, two turns +1 | that nature takes this sign; Kimi: partial, Qwen: ✅ by your sentence
+annihilation ¹ | ✅ | ✅ | ✅ | from rest on a skew line, energy accounted for to 0.6 % | 2 or 3 photons: from the sum
+neutrinos | ⚠️ | 🚧 | ⚠️ | light and left-handed as quanta | loops of the field do not stay open
+oscillations | ⚠️ | 🚧 | ⚠️ | three waves beat in a run as Δm²L/2E asks | masses and mixing by rules
+μ, τ ¹ | ⚠️ | 🚧 | ⚠️ | 1 : 153–160 : 2200–2550 (1 : 207 : 3477) | the third state holds on our grid only
+quarks | 🚧 | ⚠️ | ⚠️ | any share of a turn draws a line; ⟨Q²⟩ = 0.278 (0.283(9)) | three
+proton | ⚠️ | ⚠️ | ⚠️ | three shares pulled apart close again | three
+ordering, profile | ⚠️ | ⚠️ | ✅ | right sign and shape; 3.8 to 4.6 MeV (1.29) | m_u/m_d and quark waves; Neon, Kimi: partial
+baryon masses | 🚧 | ⚠️ | ⚠️ | 854 to 919 MeV (939) | constants of the mesons
+deuteron | 🚧 | ⚠️ | ⚠️ | 1.3 to 2.1 MeV (2.22), 0.29 to 0.35 fm² (0.286), nothing of two nucleons put in | the rule was chosen after the runs; spin 0 comes out just bound, too
+nuclei | 🚧 | ⚠️ | ⚠️ | ¹⁶O: 3⁻, 4⁺ at 4.6–6.2, 7.7–10.3 MeV (6.1, 10.4) | the shape
+mesons | 🚧 | ⚠️ | ⚠️ | level of π⁻p: 6.6 eV (7.09) | F_π
+dark matter ¹ | 🚧 | 🚧 | ⚠️ | a length that swings is neutral, stays and thins out as size⁻³ | mass and amount; its decay is open (Astra)
+Coulomb ¹ | ⚠️ | ✅ | ✅ | strength of 1/d 1.000 to 1.004 from 10 to 16 a, both signs, four boxes, two spacings | α; Kimi: partial until the bar at 12 a is met (met now)
+Lorentz ¹ | ⚠️ | ✅ | ✅ | 0.3, 0.5, 0.6 c on a skew line: width 1/γ to 0.4 %, E = γM to 0.2 %; kicked at 0.5, 0.7 c: 1 % | Kimi: partial until more speeds and kicks are run (run now; not yet above 0.7 c)
+confinement ¹ | ⚠️ | ⚠️ | ⚠️ | energy ∝ length, 0.5 to 0.7 GeV/fm (0.9) | thirds; nothing ends the line
+running ¹ | ⚠️ | ⚠️ | ⚠️ | share of the pions: χ² = 44 for KLOE's 38 points, 226 without them | F_π, masses of mesons
+μ decay ¹ | ⚠️ | 🚧 | ⚠️ | a second charge, pushed over its barrier, ends as the electron; the rest leaves neutral | no rate: its barrier holds nothing in the quantum theory
+β decay | ❌ | ⚠️ | ⚠️ | n → p e ν̄ followed in time: exponential, left-handed, 1131 to 1253 s (878) | contact and leptons' waves
+Newton | ⚠️ | ⚠️ | ⚠️ | the pull is that of all of E/c² | Einstein's term, G
+metric | 🚧 | ⚠️ | ⚠️ | light bent by the relaxed charge, γ = β = 1 | the same
+Λ | 🚧 | 🚧 | ⚠️ | a held twist has w = −1; 2.243 meV (2.24) by a rule | the sign, the rule
+EM waves ¹ | 🚧 | ✅ | ✅ | out of weak noise one of six turns has no gap: ω/k = 1.0000, two polarizations; the field of a pushed charge obeys all four Maxwell equations to 0.3 % | the square of F; Qwen: partial
+Klein–Gordon ¹ | ⚠️ | ✅ | ✅ | the nine other waves of that run: ω² = k² + m², m as the lengths ask that friction selected; a thrown charge has E² = p² + M² | Kimi, Qwen, Astra want the electron's own wave: partial
+orbitals | 🚧 | ⚠️ | ⚠️ | pion round a proton: 2885.4 eV (2885.9) | α, m_π
+total | 2 ✅ 16 ⚠️ 2 ❌ 11 🚧 | 8 ✅ 14 ⚠️ 9 🚧 | 9 ✅ 22 ⚠️ |   |  
+
+
+<p><strong>Who checked it.</strong> All of them read the last draft or parts of it, not the final text; what they asked for is in it or in the last column.</p>
+<ul>
+<li><strong>Sol</strong> (own programs): Coulomb in three boxes, repulsion in real time, light and Gauss's law on the three-axis half of the action. Counts 6 ✅ for one action.</li>
+<li><strong>Astra</strong> (own programs): crossing light with E·B ≠ 0, a driven wave with one mass, and she found the same mistake as we did, see below. Counts 6 ✅.</li>
+<li><strong>Neon, Kimi, Qwen</strong> (reading, and recomputing numbers; no field runs): Qwen found all numbers right and too many actions in one column, so there are two now. Kimi finds the forecast too optimistic, Neon sees 9 to 10 in reach. Each green row that one of them marks lower is named above. For charge, Coulomb and Lorentz they asked for more runs, which are done. Light, Klein–Gordon, spin and ordering are a matter of reading; with these four at partial, <strong>5 ✅</strong> stay.</li>
+<li><strong>Fable</strong> (the same family of models as the one that wrote the programs, so not independent): recounted the marks and ran the kits from a clean copy.</li>
+<li>The runs with four axes on the final constants: <strong>nobody yet but us.</strong></li>
+</ul>
+<p><strong>Corrected on the way.</strong> Our second, heavier charge had been tested with the direction at its very middle held. Let free, it is no minimum with the constants of the drafts. All sixteen rows were run again with softer ones, where it is.</p>
+<p><strong>Against the model.</strong> With m_e as anchor the charge is over 1 fm wide. Two charges whose time axis leans hardly repel below 4 fm (new; Sol's program and ours), so the light electron cannot be one classical shape. The barrier of the second charge is far too thin to keep a muon. No third lepton on one action, no slow clock, colour is not derived.</p>
+<p><strong>To repeat it:</strong> <code>python3 kit30.py</code> (21 lines, one command, some fifteen minutes on two cores) and <code>python3 blind17.py &lt;any integer&gt;</code>, which draws its own settings, writes down what it expects, and only then runs. Our seeds 1, 2, 3 gave 99 of 99 lines inside. An integer from you would be the first that is not ours.</p>
+<p><strong>Rodrigo, three questions:</strong></p>
+<ol>
+<li>May this action be registered, as M5's next one or under a name of its own? Then you choose the numbers of a blind run.</li>
+<li>Light and Klein–Gordon: one square of the curvature is declared for all six turns. Which of them is light, that its field obeys Maxwell's equations, and all masses come out of the run. Is that "returned" in the sense of your sentence for M13, or "partial"?</li>
+<li>Spin ½: your sentence asks for the class of the 2π loop, read as −1 on relaxed states. Does that suffice, or do you want to see the sign selected?</li>
+</ol>
+<p><strong>Help wanted:</strong> a second program for the sixteen rows; which term, or which sum over histories, lets a charge pay for its own field and not for its neighbour's; what makes one turn −1.</p></body></html><!--EndFragment-->
+</body>
+</html>

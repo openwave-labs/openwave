@@ -1,0 +1,50 @@
+[
+ {
+  "what": "J = 0.8: squared mean axis times the number of cells (independent axes: 1)",
+  "got": 1.25712,
+  "want": 1.3,
+  "tol": 0.4
+ },
+ {
+  "what": "strength of light (free light: 1)",
+  "got": 0.9407,
+  "want": 1,
+  "tol": 0.1
+ },
+ {
+  "what": "J = 2, random start: squared mean axis (order)",
+  "got": 0.52081,
+  "want": 0.52,
+  "tol": 0.01
+ },
+ {
+  "what": "strength of light",
+  "got": 0.9642,
+  "want": 1,
+  "tol": 0.1
+ },
+ {
+  "what": "J = 2, ordered start: squared mean axis",
+  "got": 0.5247,
+  "want": 0.52,
+  "tol": 0.01
+ },
+ {
+  "what": "strength of light",
+  "got": 0.998,
+  "want": 1,
+  "tol": 0.1
+ },
+ {
+  "what": "J = 2, a covering costs 1 hbar: strength of light",
+  "got": 0.1956,
+  "want": 0.183,
+  "tol": 0.02
+ },
+ {
+  "what": "J = 2, a covering costs 2 hbar: strength of light",
+  "got": 0.0001,
+  "want": 0,
+  "tol": 0.005
+ }
+]

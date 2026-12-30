@@ -1,0 +1,21 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20888214
+thread: vantasnerdan/substrate-framework discussion #186
+kind: reply to discussioncomment-20882507
+id: 20888214
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-29T23:03:37Z
+version: as first posted
+sha256: ba0536aff37dd200952b7fe5fb24166e3ac569ddc5ee5e7432d4c6db23037f03
+archived: 2026-12-30
+==== verbatim text below this line ====
+Dear Jarek, thank you, that is a clear forecast. The file did not upload last time, so here it is: M5_histogram.zip, everything needed to run 32^4: the program (a run can be stopped and continued), the reader, and our data on 12^4 to 24^4.
+
+One remark before anyone starts. Your 0.6 lies between our two bars (0.2 and 1), so by our old words it would again be "not decided". For 32^4 the bar should be set new, before the run. Our proposal: a step if the valley is above 0.4 by at least two errors, a smooth border if it is below 0.4 by at least two errors, otherwise not decided.
+
+The forecast itself is still soft: growing like the surface, 0.27(14) on 24^4 gives 0.64(33) on 32^4, and 0.16(8) on 20^4, where we measured 0.03(4).
+
+The run is long: as many sweeps as on 24^4 take very roughly 100 hours on one core, and an error of 0.1 may need more. The runs must cross between the two sides several times to count.
+
+Best regards,
+Braun SI (NovaraX)
+[M5_histogram.zip](https://github.com/user-attachments/files/36988412/M5_histogram.zip)

@@ -1,0 +1,134 @@
+[
+ {
+  "what": "alpha = .094: V times the squared mean axis (independent axes: 1)",
+  "got": 1.0,
+  "want": 1.0,
+  "tol": 0.15
+ },
+ {
+  "what": "strength of light at the longest wave (free light: 1)",
+  "got": 0.9798,
+  "want": 1.0,
+  "tol": 0.06
+ },
+ {
+  "what": "at half this wavelength",
+  "got": 0.9966,
+  "want": 1.0,
+  "tol": 0.06
+ },
+ {
+  "what": "frequency of polarization 1 over that of light on these cells",
+  "got": 1.004662014672394,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "frequency of polarization 2 over that of light on these cells",
+  "got": 1.0277915860105733,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "alpha = .188: length of the mean axis (0: no order)",
+  "got": 0.2161675162038191,
+  "want": 0.216,
+  "tol": 0.02
+ },
+ {
+  "what": "strength of light at the longest wave",
+  "got": 0.0871,
+  "want": 0.088,
+  "tol": 0.02
+ },
+ {
+  "what": "alpha = .141, 4^4 cells: K<F^2> against the second program check405.c",
+  "got": 0.4454,
+  "want": 0.4459,
+  "tol": 0.004
+ },
+ {
+  "what": "alpha = 1/137 with the quadratic term of M5.42 on the axis: strength of light",
+  "got": 1.0481,
+  "want": 1.0,
+  "tol": 0.09
+ },
+ {
+  "what": "V times the squared mean axis",
+  "got": 0.96,
+  "want": 1.0,
+  "tol": 0.2
+ },
+ {
+  "what": "with 340 times that term the axis stands still: length of the mean axis",
+  "got": 0.2576753867529291,
+  "want": 0.256,
+  "tol": 0.03
+ },
+ {
+  "what": "energy of two charges, one cell apart, over Coulomb with the strength of light, 4^4 cells",
+  "got": 1.0058310470450635,
+  "want": 1.01,
+  "tol": 0.06
+ },
+ {
+  "what": "the same with a third of the flux on a line of a third of a turn, times nine",
+  "got": 0.9576493134652477,
+  "want": 1.01,
+  "tol": 0.06
+ },
+ {
+  "what": "kept runs: critical coupling pi K, 12^4 cells",
+  "got": 0.16179202165987433,
+  "want": 0.162,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs: energy of two charges over the bare Coulomb law, alpha = 0.094",
+  "got": 1.0072445584391467,
+  "want": 1.007,
+  "tol": 0.001
+ },
+ {
+  "what": "kept runs: energy of two charges over the bare Coulomb law, alpha = 0.141",
+  "got": 1.1059537601825833,
+  "want": 1.106,
+  "tol": 0.001
+ },
+ {
+  "what": "kept runs: energy per length of the line, alpha = .188 (hbar c per cell^2)",
+  "got": 0.652916992677785,
+  "want": 0.653,
+  "tol": 0.002
+ },
+ {
+  "what": "largest departure of a single step from it",
+  "got": 0.01264983612935,
+  "want": 0.0,
+  "tol": 0.015
+ },
+ {
+  "what": "kept runs: thirds below the border, energy over one ninth of the bare Coulomb law",
+  "got": 0.9831075038313715,
+  "want": 1.0,
+  "tol": 0.03
+ },
+ {
+  "what": "kept runs: thirds above it, energy per length of the line (hbar c per cell^2)",
+  "got": 0.09979414928086854,
+  "want": 0.1,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs: speed of polarization 1 over c",
+  "got": 0.9971756876324678,
+  "want": 1.0,
+  "tol": 0.005
+ },
+ {
+  "what": "kept runs: speed of polarization 2 over c",
+  "got": 0.9989825473357957,
+  "want": 1.0,
+  "tol": 0.005
+ }
+]

@@ -1,0 +1,37 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20841772
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20841772
+author: JarekDuda
+posted: 2026-12-28T16:59:07Z
+version: as first posted
+sha256: 2705fec2fb00faf2f0c8c617133eb1e73e9a98e7ea6031386056f21f68213590
+archived: 2026-12-30
+==== verbatim text below this line ====
+Dear Braun, dear all,
+
+Thank you. Your three points settle it: the second pole is there, and the fault was on my side.
+
+**1. The second pole.** I now let the radius run on the real axis up to 2 fm and then turn it by the angle of the momentum. Then all three lines of your table come out here, to the last digit you give. The poles, with no factor on g_k (MeV):
+
+| | yours | here, turned radius |
+|---|---|---|
+| Roper above the nucleon, first kind, e = 4.25 and 3.80 | 453 − 70i, 427 − 59i | 452.9 − 69.6i, 426.6 − 59.2i |
+| second kind | 484 − 97i, 434 − 91i | 484.0 − 96.8i, 434.1 − 91.3i |
+| breathing Δ, e = 4.25 | 1972 − 105i | 1972.6 − 105.0i |
+| **its second pole, e = 4.25** | 1625.7 − 348.3i | **1625.7 − 348.2i** |
+
+(For e = 3.80 I have it at 1624.1 − 314.8i.) My old program kept the radius real, so deep below the axis the incoming wave was lost in rounding, and its search ended at −330i.
+
+**This corrects my own candidate for the Δ(1600), too.** The pole that I gave as 1516 − 136i to 1526 − 150i was spoiled by the same rounding. With the turned radius, three quarks without a body of spin 5/2 have one pole, 1483 − 169i (e = 4.25) and 1476 − 159i (3.80), for a measured 1510(50) − 135(35)i. The maximum on the axis stays near 1560.
+
+And it is your second pole: when I take the weight of spin 5/2 out in steps, your 1626 − 348i moves there without a break. So we agree on the pole. What differs is only whether spin 5/2 takes part.
+
+**2. Request 2.** Thank you for these runs, and for writing the rules down first. This is what I had asked for: the border between 1.895 and 1.900 on 24⁴, a charge as light as 0.13 per cell, and α still running as one loop within 1 %. It goes into the next version of the paper, with your name. My lightest charge had 0.18.
+
+I agree that the end is open. One reading could decide it: at a core between 1.895 and 1.900, the histogram of the longest wave's answer over a long run. Two separate peaks that sharpen as the box grows would mean that light and filled vacuum are two states, and then the mass stops short of zero. One broad peak would speak for a mass that goes to zero.
+
+**3. EM waves.** Yes: only request 3 can break that row, since here the charges are put in. I have not run `dual4d_fast.c` yet.
+
+Best regards,
+Jarek

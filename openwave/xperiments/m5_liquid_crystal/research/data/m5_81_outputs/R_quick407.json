@@ -1,0 +1,128 @@
+[
+ {
+  "what": "core 3: lines of charge per cell over the first term, 12 exp(-4 mu - 2 pi^2 K) (next terms: some %)",
+  "got": 1.1359390448164195,
+  "want": 1.05,
+  "tol": 0.15
+ },
+ {
+  "what": "core 1.93, 8^4: vacuum response at the longest wave, 1e-4 (sixteen long runs: 3.17(4))",
+  "got": 3.2999999999999696,
+  "want": 3.17,
+  "tol": 0.6
+ },
+ {
+  "what": "core 1.7: response times k^2, longest over next wave (light with a mass: near 1)",
+  "got": 0.9839381569514413,
+  "want": 1.0,
+  "tol": 0.07
+ },
+ {
+  "what": "kept runs, core 1.91, 12^4: response over one free loop with m a = 0.18, wave 1",
+  "got": 0.9982495083514084,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 1.91, 12^4: response over one free loop with m a = 0.18, wave 4",
+  "got": 0.997301360986484,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 1.91, 16^4: response over one free loop with m a = 0.18, wave 1",
+  "got": 0.9693136606411681,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 1.91, 16^4: response over one free loop with m a = 0.18, wave 4",
+  "got": 0.9702374789536651,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 1.93, 12^4: response over one free loop with m a = 0.37, wave 1",
+  "got": 0.9992970720922132,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 1.93, 12^4: response over one free loop with m a = 0.37, wave 4",
+  "got": 1.0146747610707971,
+  "want": 1.0,
+  "tol": 0.05
+ },
+ {
+  "what": "kept runs, core 184: energy of a pair at distance 1 over Coulomb with 16 pi c4",
+  "got": 0.9985416454266867,
+  "want": 0.999,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 184: energy of a pair at distance 2 over Coulomb with 16 pi c4",
+  "got": 1.0130220473344795,
+  "want": 1.013,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 184: energy of a pair at distance 3 over Coulomb with 16 pi c4",
+  "got": 1.0189634765099922,
+  "want": 1.019,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 184: energy of a pair at distance 4 over Coulomb with 16 pi c4",
+  "got": 1.0119457621808898,
+  "want": 1.012,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 174: energy of a pair at distance 1 over Coulomb with 16 pi c4",
+  "got": 0.9752996399903738,
+  "want": 0.975,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 174: energy of a pair at distance 2 over Coulomb with 16 pi c4",
+  "got": 0.9522978480455682,
+  "want": 0.952,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 174: energy of a pair at distance 3 over Coulomb with 16 pi c4",
+  "got": 0.9079237605579843,
+  "want": 0.908,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, core 174: energy of a pair at distance 4 over Coulomb with 16 pi c4",
+  "got": 0.8418186218419261,
+  "want": 0.842,
+  "tol": 0.002
+ },
+ {
+  "what": "kept runs, alpha = 0.0073: response, longest over fourth wave, just below the border (above 4: filled)",
+  "got": 7.160173160173053,
+  "want": 6.5,
+  "tol": 2.5
+ },
+ {
+  "what": "just above it (below 2.2: light)",
+  "got": 1.8958333333332367,
+  "want": 1.9,
+  "tol": 0.3
+ },
+ {
+  "what": "kept runs, alpha = 0.0942: response, longest over fourth wave, just below the border (above 4: filled)",
+  "got": 6.654104120089415,
+  "want": 6.5,
+  "tol": 2.5
+ },
+ {
+  "what": "just above it (below 2.2: light)",
+  "got": 1.788035450516984,
+  "want": 1.9,
+  "tol": 0.3
+ }
+]

@@ -2,7 +2,7 @@
 
 > Opened 2026-12-27 on the author's comment of that day ([discussioncomment-20805923](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20805923); evidence, not resolution) and the kit attached to the reply under the note that followed it ([discussioncomment-20807112](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20807112)). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md).
 
-**Status: planned on 2026-12-27; the go was given on 2026-12-28, and the runs were in progress when Amendment 2 (§ 11) was written.** The plan below fixes the inputs, the runs, the readers and the words before any run of record. At PLAN, two short fixed-work tests of the kit's two C programs sized the run, the driver was tried at a reduced scale, and six short runs of `dual4d.c` on 8⁴ tried the build gate of § 3; their numbers are not results.
+**Status: planned on 2026-12-27, run from 2026-12-28 to 2026-12-30 under two amendments (§ 10 and § 11), closed on 2026-12-30. The record is [`m5_81_findings.md`](m5_81_findings.md); the review is at the end of this page.** The plan below fixes the inputs, the runs, the readers and the words before any run of record. At PLAN, two short fixed-work tests of the kit's two C programs sized the run, the driver was tried at a reduced scale, and six short runs of `dual4d.c` on 8⁴ tried the build gate of § 3; their numbers are not results.
 
 ## The ask
 
@@ -261,3 +261,31 @@ A further call runs the jobs that have no output and no other: a finished job is
 | the status line of this page still read "not run" | corrected |
 
 The changes made after the audit were checked by the trials of the script's branches, not by a further audit.
+
+## TASK REVIEW (2026-12-30 UTC)
+
+**Task Duration:** 43:19h (502 core-hours on 12 cores of one workstation), from the go to the review; the last job ended in the 43rd hour of the go
+**Usage Cap Triggered:** NO
+
+**Results.**
+
+| Part | Status |
+| --- | --- |
+| part R, the seven scripts as shipped | ✅ every script ended with exit code 0; 120 lines count as checks by the plan's rule and every one is REPRODUCED: 83 rest on programs run afresh, 37 evaluate runs the kit ships |
+| the gates and the pilot | ✅ the gate of part F OPEN, the two gates of part D OPEN and OPEN, no core cut by the pilot |
+| part F, `flux4d.c` on 24⁴ and 32⁴ | ✅ STARTS TOGETHER at each of the six couplings on both sizes; at K = 0.0512 on 24⁴ the six values span a factor of 1.494 against the 1.5 of the rule; the force read from the waves is printed at every coupling and none is selected |
+| part D, `dual4d.c` on 24⁴ | ✅ core 1.895 NOT WITHIN 5 PERCENT (BETWEEN, LOW PRECISION, MASS AT AN END OF THE RANGE); core 1.900 WITHIN 5 PERCENT (LOW PRECISION, MASS AT AN END OF THE RANGE); cores 1.905 and 1.910 WITHIN 5 PERCENT, with masses at strength one of 0.165 ± 0.004 and 0.232 ± 0.002, to be read with twice those errors |
+| part X, `flux4d.c` on 16⁴ (Amendment 1) | ✅ the table, without a word |
+| the readers' controls, run again after the run | ✅ 127 checks, every one PASS |
+
+**Issues / blockers.** The word of one coupling stands half a percent under its threshold (K = 0.0512 on 24⁴). The words of part D do not exclude a loop of another strength at another mass: with the strength free, masses from 0.154 to 0.403 lie within 5 percent at the core 1.910 (resolution mistaken for accuracy, had the mass been stated without that limit). The cores 1.900 and 1.895 are not readable from runs of this length from one start; a participant's longer runs on the thread end filled at 1.895 from both starts. The masses of this run and that participant's at the same cores differ by more than their printed errors, and the record sets them side by side with no verdict. The attempt to refute the first form of the findings found 19 defects in the wording around numbers that held; all were corrected, and those corrections were not audited again.
+
+**Deviations from plan.** The fixed-work test at the go had three legs, not one. Under the sustained load of the pool the programs ran 1.46 to 1.62 times slower than at the rate of PLAN; Amendment 2 moved the wall cap from 48 to 56 hours while the pool ran, and the extension was not used. One short run beside the pool read the rate, and the trials of Amendment 2 ran beside the pool, each in a folder of its own and outside the scan. The script that would have made the further calls of Amendment 2 was replaced once before it made a call. Columns and prints formed after the run are marked where they stand in the findings.
+
+**Action needed.** The result goes to the author in one post on the thread, with the core-hours and with what the runs are and are not. No task follows from this record on the maintainers' side. No cell of [`MODELS.md`](../../../../../MODELS.md) moves: the kit computes on a changed action. The registry of recipes and the model briefing state nothing that this run changes, so neither was edited.
+
+**Scope**: the two programs of the author's kit as shipped, on periodic boxes of 16⁴, 24⁴ and 32⁴ cells, at the couplings, cores, starts and run lengths of the plan; it licenses the printed tables and the words as their rules define them, and it licenses no statement on the action of this column's cells, on a box larger than 32⁴, on runs longer than these, on a particle, and no move of any mark.
+
+**Findings.** The kit's programs reproduce on a second machine for the 83 checks that run afresh. On 24⁴ and 32⁴ the two starts of `flux4d.c` end together at all six couplings, and the tables change between K = 0.05061 and K = 0.0512, a gap the scan does not resolve; the record gives no verdict on whether the border is sharp. On 24⁴ the mass of the charge at strength one falls from 0.232 to 0.165 between the cores 1.910 and 1.905 and is not readable at 1.900 and 1.895 from runs of this length; four waves do not fix the strength and the mass together.
+
+**Research docs created / updated.** [`m5_81_findings.md`](m5_81_findings.md); [`m5_81_summary.json`](../data/m5_81_summary.json); [`m5_81_receipt.json`](../data/m5_81_receipt.json); the raw outputs under [`research/data/m5_81_outputs/`](../data/m5_81_outputs/); the scripts [`m5_81_run.py`](../scripts/m5_81_run.py) and [`m5_81_read.py`](../scripts/m5_81_read.py); this page; the [roadmap](../m5_roadmap.md).
