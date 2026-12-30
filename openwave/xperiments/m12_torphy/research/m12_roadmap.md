@@ -13,12 +13,14 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 [M12.2](tasks/m12_2_task_details.md) | Coupled three-dimensional step | Compare the FFT solver with a direct Taylor calculation on two reserved periodic grids. Check all eleven stages of the first step at each resolution and both magnetic impulses separately. No cell moves. | Requires the public code at the recorded commit, merged registration and author release. |
 
-## STATUS AT A GLANCE (2026-12-15)
+## STATUS AT A GLANCE (2026-12-30)
 
 | Question | Answer |
 | --- | --- |
 | Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested. The certification gate, [M12.1](tasks/m12_1_task_details.md), closed 2026-12-15: the written equations and scheme return the author's number |
+| What is next? | M12.2 is queued for a coupled three-dimensional comparison. The primary cases remain reserved |
 | What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [canonical](m12_theory_canonical.md) § 3 |
 | What kind of column? | Tier 1: the author adopted the energy function as the generator and wrote the action in phase-space form ([canonical](m12_theory_canonical.md) § 3) |
 | What is outside the column? | By the author's statements: the application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials. The lattice, the dimension, the coupling and the Maxwell term are postulates ([canonical](m12_theory_canonical.md) § 8) |
@@ -53,3 +55,9 @@
 **M12.1: G6 AGREES WITH THE AUTHOR'S VALUE (2026-12-15).** The author revealed the reference file on the thread; its hash matches the replacement commitment, and the solver room's frequency is $4.6 \times 10^{-11}$ from the author's value of 0.5192263651, against the tolerance of $10^{-9}$ declared before the reveal. The [method note](findings/m12_1_method_note.md) carries the equations, the code map and all six checks. No `MODELS.md` cell moves; the row moves to DONE on the maintainer's approval.
 
 **M12.1 CLOSED (2026-12-15, maintainer approval).** The terminal review was approved and the row moved to DONE. The certification gate is passed: the written equations and stepping scheme, implemented in clean rooms by two routes, return the author's number on the gate's preparation. No `MODELS.md` cell moves. The next rows are the author's to create.
+
+**M12.2 PROPOSED (2026-12-30).** The author proposes a [coupled step comparison](tasks/m12_2_task_details.md) following [discussion #790](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20889447). D4 and D5 served as development cases. C4 and C5 remain reserved.
+
+**M12.2 REGISTERED (2026-12-30).** The plan was accepted by the merge of [pull request #861](https://github.com/openwave-labs/openwave/pull/861); the review there states what the maintainers checked and what they did not. It discloses that their check applied the first stage of the coarse step to the two reserved inputs and computed the second stage's impulse without applying it; no stage after the first was applied to them, and no candidate, reference or comparison was run on them. The author answered [on the pull request](https://github.com/openwave-labs/openwave/pull/861#issuecomment-8227417881): C4 and C5 stand unchanged, the state after the first P is recorded as an observed intermediate state, the check is treated as input qualification, and the disclosure goes into the results record. The pinned solver commit carries the tag `openwave-m12-2-registration`. The author's definition of the vacuum for the transverse test is recorded in the [canonical](m12_theory_canonical.md) § 7.
+
+**M12.2 READINGS CONFIRMED BY THE AUTHOR (2026-12-30).** In the same answer the author confirmed two readings stated in the review: the second auditor's review, with the independent review of the task page's § 7, is the author's to supply with the results, separate from the review of the pull request; and an INVALID verdict that carries a missed candidate limit records an open disagreement between the candidate and the reference, with the attribution left open. Where a candidate limit is missed and a witness fails, the author undertook to report the missed limit first, as the maintainers asked, and to keep both reasons.
