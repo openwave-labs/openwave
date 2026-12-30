@@ -6,7 +6,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🔶 [M12.2](tasks/m12_2_task_details.md) | Coupled three-dimensional step | The [results](findings/m12_2_method_note.md) give PASS for C4, C5 and the pair. Peak discrepancy across both histories was 4.35e-15 against 3e-11. The stage checks caught a wrong split of the magnetic impulses that the endpoint missed. No cell moves. | Maintainer review of the results |
 
 ## BACKLOG
 
@@ -20,7 +19,7 @@
 | Question | Answer |
 | --- | --- |
 | Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)) and scaffolded ([T13](../../../../dev_docs/tasks/t13_task_details.md)): the [briefing](../__M12_model_briefing.md), the [canonical](m12_theory_canonical.md) and the `MODELS.md` column, every row at 🚧. No cell is tested. The certification gate, [M12.1](tasks/m12_1_task_details.md), closed 2026-12-15: the written equations and scheme return the author's number |
-| What is next? | Review the [M12.2 results](findings/m12_2_method_note.md) and the [second audit](findings/m12_2_second_audit.md) for closure |
+| What is next? | M12.2 closed on 2026-12-30 ([results](findings/m12_2_method_note.md), [maintainer review](findings/m12_2_maintainer_review.md)). The next task is the author's to bring |
 | What is the pinned candidate? | A two-component complex field on a periodic three-dimensional lattice, first order in time, coupled to a noncompact U(1) field, with three free coefficients. Written out in the [canonical](m12_theory_canonical.md) § 3 |
 | What kind of column? | Tier 1: the author adopted the energy function as the generator and wrote the action in phase-space form ([canonical](m12_theory_canonical.md) § 3) |
 | What is outside the column? | By the author's statements: the application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials. The lattice, the dimension, the coupling and the Maxwell term are postulates ([canonical](m12_theory_canonical.md) § 8) |
@@ -43,6 +42,7 @@
 | TaskID | Title | Description | Completed |
 | --- | --- | --- | --- |
 | ✅ [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | Closed 2026-12-15. Two clean rooms, working from the written specification alone, reproduce the author's revealed frequency to $4.6 \times 10^{-11}$ against a tolerance of $10^{-9}$; no cell moves. Full record: [note](findings/m12_1_method_note.md) + [task](tasks/m12_1_task_details.md) | 2026-12-15 |
+| ✅ [M12.2](tasks/m12_2_task_details.md) | Coupled three-dimensional step | Closed 2026-12-30. Author-run: on both grids the FFT solver stays within $4.4 \times 10^{-15}$ of the Taylor reference against a limit of $3 \times 10^{-11}$, and all seven injected faults are seen, the impulse checks catching the one that the endpoint misses. Verdict PASS on C4, C5 and the pair, recomputed by the maintainers' separate implementation; no cell moves. Full record: [note](findings/m12_2_method_note.md) + [review](findings/m12_2_maintainer_review.md) | 2026-12-30 |
 
 ## CHANGE-LOG
 
@@ -63,3 +63,5 @@
 **M12.2 READINGS CONFIRMED BY THE AUTHOR (2026-12-30).** In the same answer the author confirmed two readings stated in the review: the second auditor's review, with the independent review of the task page's § 7, is the author's to supply with the results, separate from the review of the pull request; and an INVALID verdict that carries a missed candidate limit records an open disagreement between the candidate and the reference, with the attribution left open. Where a candidate limit is missed and a witness fails, the author undertook to report the missed limit first, as the maintainers asked, and to keep both reasons.
 
 **M12.2 RESULTS SUBMITTED (2026-12-30).** The author reports C4 PASS, C5 PASS and aggregate PASS under the [registered plan](tasks/m12_2_task_details.md). The [method note](findings/m12_2_method_note.md) links the pinned evidence, reader and receipt. The [first-P disclosure](findings/m12_2_disclosure.md) carries forward the observation in #861. The [second auditor](findings/m12_2_second_audit.md) confirmed 15 claims and qualified three. No `MODELS.md` cell moves. Closure awaits maintainer approval.
+
+**M12.2 CLOSED (2026-12-30).** The results were accepted by the merge of [pull request #864](https://github.com/openwave-labs/openwave/pull/864): C4 PASS, C5 PASS, aggregate PASS under the registered plan. The [maintainer review](findings/m12_2_maintainer_review.md) records what was checked: an implementation of the step written for the review by an AI agent, with no FFT and no Taylor series, agrees with every stored state of the author's record to an absolute `9e-15`; the readouts recomputed from the stored arrays agree with the author's summary to roundoff; our reading of the verdict rules gives PASS for both cases and the pair, with the author's 22 receipts read as stored; and the author's reader reproduces its headline file and stops on five altered copies of the record. The same page lists what was not checked, among it the author's other programs, which were not run. Four notes ride with the closure: the two reference degrees are identical in this arithmetic, so their comparison cannot show an error that both share; edges of the offline reader and of the scalar checker, which act on no measured value; and the place of the evidence, on tagged side branches of the author's repository. No `MODELS.md` cell moves.
