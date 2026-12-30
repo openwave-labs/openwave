@@ -1,0 +1,26 @@
+source: https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20889447
+thread: openwave-labs/openwave discussion #790
+kind: reply to discussioncomment-20433628
+id: 20889447
+author: fiedorowiczsz-eng
+posted: 2026-12-29T23:55:42Z
+version: as first posted
+sha256: 2783f9613eb15a293b7bcc032291c4059c9da69ea7bc9b880568bc5e104c32d2
+archived: 2026-12-30
+==== verbatim text below this line ====
+Hi @xrodz,
+
+Sorry for late reply. Christmas time. Thank you for independently reproducing M12.1 and for the careful analysis of the transverse branch.
+
+For the transverse electromagnetic propagation test, I define the vacuum in M12 as the matter-free state $z_r = (0,0)$, with $\bar{\rho} = 0$ and $A = E = 0$ before the electromagnetic perturbation, keeping $\kappa$ and $q$ unchanged.
+
+I agree with your calculation of the 0.5 frequency gap at $\bar{\rho} = 1$. I interpret this positive-density background as a material medium. In the matter-free vacuum, the linearized transverse branch reduces to $\omega_T^2 = K$, and the gap vanishes in the long-wavelength limit.
+
+For the next step, I have prepared a proposal for a fully coupled 3D test involving both matter components, all three spatial directions and nonzero magnetic plaquettes. The plan includes an independent numerical reference, deliberately broken controls, and a publicly pinned solver commit under admission term 5.
+
+Are there any particular failure modes you would like me to include before I freeze the protocol and run any prospective cases?
+
+I used AI assistance to organize and draft this reply.
+
+Best,
+Szymon

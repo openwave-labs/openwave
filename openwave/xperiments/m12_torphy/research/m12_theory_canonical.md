@@ -154,6 +154,21 @@ The Maxwell term is supplied (the author's statement), so § 9's rule on declare
 pieces applies to both rows. The other rows carry what the pinned system does not
 address, in [`MODELS.md` § TorPhy (M12)](../../../../MODELS.md#torphy-m12).
 
+**The vacuum of the first target (the author's definition, 2026-12-29).** For the
+transverse propagation test the author defines the vacuum as the matter-free state:
+$z_r = (0, 0)$, $\bar\rho = 0$ and $A = E = 0$ before the electromagnetic
+perturbation, with $\kappa$ and $q$ unchanged
+([reply of 2026-12-29](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20889447)).
+The maintainers' comment of 2026-12-15
+([discussioncomment-20433628](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20433628))
+gave the transverse branch about a uniform background of density $\bar\rho$ as
+$\omega_T^2 = K + 2\kappa q^2 \bar\rho$ (there $K = 2 - 2\cos k$, for a wave number $k$), with a gap of 0.5 at $\kappa = q = 1/2$ and
+$\bar\rho = 1$ that closes where $\bar\rho$ is zero. The author agrees with that gap
+and reads that background of positive density as a material medium. For the matter-free
+state the author gives the linearized branch as $\omega_T^2 = K$, with no gap in the
+long-wavelength limit. The maintainers therefore do not place the gap at positive
+density against this target.
+
 ## 8. Outside the candidate, and its ancestry
 
 **Declared beside the pinned system** (the author's statements on the thread):
