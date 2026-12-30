@@ -1,0 +1,155 @@
+{
+  "task": "M12.2",
+  "review": "independent second audit",
+  "claims": [
+    {
+      "id": "A01",
+      "subject": "Revision and custody",
+      "disposition": "CONFIRMED",
+      "finding": "The local source tree, staged inventory, solver, accepted task, two producer seals, handoff and analysis manifest match their recorded digests.",
+      "evidence": "comparison.json#logs"
+    },
+    {
+      "id": "A02",
+      "subject": "Cardinality",
+      "disposition": "CONFIRMED",
+      "finding": "Both cases have their scheduled levels, starts, indices, shapes, types and complete archives. No reported job failed or was interrupted.",
+      "evidence": "comparison.json#cases/*/inventory"
+    },
+    {
+      "id": "A03",
+      "subject": "Eligibility",
+      "disposition": "CONFIRMED",
+      "finding": "Both decoded starts meet the initial, activity, coverage and gauge-start requirements. Integer Gauss holds before rounding.",
+      "evidence": "derived.json#cases/*/activity"
+    },
+    {
+      "id": "A04",
+      "subject": "Reference health",
+      "disposition": "CONFIRMED",
+      "finding": "Both reference degrees agree within the bound at every saved time and pass the reference norm and Gauss limits.",
+      "evidence": "comparison.json#cases/*/diagnostics/reference_health"
+    },
+    {
+      "id": "A05",
+      "subject": "State agreement",
+      "disposition": "CONFIRMED",
+      "finding": "All six first-step and whole-history comparisons meet the strict limits without gauge or phase alignment.",
+      "evidence": "derived.json#cases/*/levels"
+    },
+    {
+      "id": "A06",
+      "subject": "Traces",
+      "disposition": "CONFIRMED",
+      "finding": "All required entry and exit byte comparisons, B copies, first-step stage gaps and both impulse checks pass.",
+      "evidence": "derived.json#cases/*/levels"
+    },
+    {
+      "id": "A07",
+      "subject": "Gauge and returns",
+      "disposition": "CONFIRMED",
+      "finding": "All valid gauge starts, gauged histories, single-step returns, Gauss maxima and norm maxima meet their bounds.",
+      "evidence": "derived.json#cases/*/values"
+    },
+    {
+      "id": "A08",
+      "subject": "Local equations",
+      "disposition": "CONFIRMED",
+      "finding": "The retained first-step transitions agree numerically with the specified clean or altered equations in the independent local checks.",
+      "evidence": "derived.json#cases/*/local_residuals"
+    },
+    {
+      "id": "A09",
+      "subject": "B",
+      "disposition": "CONFIRMED",
+      "finding": "Both reversed-impulse controls exceed the required E gap and match the predicted signed error. Gauss alone misses each.",
+      "evidence": "derived.json#cases/*/mutants/B"
+    },
+    {
+      "id": "A10",
+      "subject": "BS",
+      "disposition": "CONFIRMED",
+      "finding": "Both signed changes and impulse gaps are witnessed. Both compensated endpoints pass against clean and R12.",
+      "evidence": "derived.json#cases/*/mutants/BS"
+    },
+    {
+      "id": "A11",
+      "subject": "X, Y, Z",
+      "disposition": "CONFIRMED",
+      "finding": "Each first-visit sign flip is detected in its own electric component with the predicted sign and a normal second visit.",
+      "evidence": "derived.json#cases/*/mutants"
+    },
+    {
+      "id": "A12",
+      "subject": "S2 and P",
+      "disposition": "CONFIRMED",
+      "finding": "Each omitted phase or drift is visible at the intended stage and exceeds its required final component gap.",
+      "evidence": "derived.json#cases/*/local_negatives"
+    },
+    {
+      "id": "A13",
+      "subject": "Reader sensitivity",
+      "disposition": "CONFIRMED",
+      "finding": "All scheduled storage and numerical challenges have supporting evidence and were independently detected.",
+      "evidence": "comparison.json#cases/*/reader"
+    },
+    {
+      "id": "A14",
+      "subject": "Refinement",
+      "disposition": "CONFIRMED",
+      "finding": "All candidate and R12 pairs resolve inside the inclusive interval. No decision is implementation-sensitive.",
+      "evidence": "derived.json#cases/*/decision"
+    },
+    {
+      "id": "A15",
+      "subject": "Section 7",
+      "disposition": "CONFIRMED",
+      "finding": "The two case decisions and their aggregate are PASS with no missed gates, unresolved ratios or missing required measurements.",
+      "evidence": "comparison.json#verdict"
+    },
+    {
+      "id": "A16",
+      "subject": "Execution history",
+      "disposition": "QUALIFIED",
+      "finding": "The supplied record supports the disclosed first P, the logged release and one collection and assessment. Offline logs cannot prove the absence of unseen work or authenticate remote history independently.",
+      "evidence": "comparison.json#logs"
+    },
+    {
+      "id": "A17",
+      "subject": "Auxiliary eigen report",
+      "disposition": "QUALIFIED",
+      "finding": "Retained operands, reported peak arithmetic, hierarchy and cardinalities check out. Fresh operands and global maxima over unretained fresh arrays were not independently regenerated.",
+      "evidence": "comparison.json#cases/*/inventory/reported_maxima"
+    },
+    {
+      "id": "A18",
+      "subject": "Decision scope",
+      "disposition": "QUALIFIED",
+      "finding": "The actual comparison and reviewed priority cases are supported. A standalone scalar rule can classify a finite-input overflow as FAIL while the full reader raises an error. Bare summaries cannot certify the underlying evidence.",
+      "evidence": "comparison.json#cases/*/negative"
+    }
+  ],
+  "claim_counts": {
+    "CONFIRMED": 15,
+    "REFUTED": 0,
+    "QUALIFIED": 3
+  },
+  "verdicts": {
+    "C4": "PASS",
+    "C5": "PASS",
+    "pair": "PASS"
+  },
+  "absent_measurements": [],
+  "candidate_misses": [],
+  "failed_witnesses": [],
+  "unresolved_ratios": [],
+  "sensitive_pairs": [],
+  "exclusions": [
+    "Historical exclusivity beyond the supplied record",
+    "Fresh full trajectories",
+    "Asymptotic order",
+    "Performance comparisons",
+    "Mechanism or experimental physics",
+    "Public release or task closure"
+  ]
+}
