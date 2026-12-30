@@ -1,0 +1,52 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20920337
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20920337
+author: JarekDuda
+posted: 2026-12-30T18:36:09Z
+version: as first posted
+sha256: f9e22bd173e57b3a6e492028ac314f7a68c2437c3fd1d5d40d87bbfc47de40f7
+archived: 2026-12-30
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p><strong>LdGS chain paper v12.0</strong>: https://doi.org/10.5281/zenodo.25397022</p>
+<p>Thank you for M5.81: 500 core hours, every check passed, and three clear answers.</p>
+<p><strong>1. Registration: yes, inside the M5 column, by pull request.</strong> The kit has everything for it: <code>PLAN_for_OpenWave.md</code> with the action (Eq. 17), its card (κ = 0.35, the same in every row, nothing else to set) and the bars of seven rows; <code>blind17.py</code>, pinned by its sha256. The order is yours: plan and scripts merged, then <strong>you</strong> name the integer against that commit, then the run, 15 minutes on two cores.
+I am no programmer. Would somebody here (Braun SI?) like to open the pull request from the kit as it is?</p>
+<p>What came out so far. These are <strong>my marks by your rules, not OpenWave's grades</strong>:</p>
+
+  | ✅ firm | ✅ by the letter | ⚠️ | ❌ | 🚧
+-- | -- | -- | -- | -- | --
+M5 now (yours) | 2 | – | 16 | 2 | 11
+one action | 5 | 4 | 16 | 0 | 6
+all runs | 5 | 6 | 20 | 0 | 0
+
+
+<ul>
+<li><strong>Firm, for registration</strong>: charge, Coulomb, Lorentz; stability and annihilation to be earned again on this action. Pilot on the one card, bars written before: 22 of 22 met. Two equal charges let go fly apart as retarded electrodynamics asks, to 0.1 %. A round charge at rest, pushed by light to 0.42 c, contracts by itself to 1/γ, to 0.3 %.</li>
+<li><strong>The blind test found mistakes of mine first</strong>: in ten seeds, three constants that belonged to another κ or were too short. With them replaced, four new seeds: 132 of 132 lines.</li>
+<li><strong>Light, Klein–Gordon</strong>: agreed, no more than ⚠️ from a declared square of F.</li>
+<li><strong>Spin ½</strong>: the kit reads the class on relaxed charges, 24 of 24 axes. The rest is for your review.</li>
+<li><strong>Deuteron ⚠️</strong>: one card fixed before its run gives 1.24 MeV and 0.344 fm² (2.22, 0.286).</li>
+<li>Checked by others: Sol has Eq. (17) in a program of his own, with the same energies to five digits, Gauss's law, light, equal charges that repel, and 1.02 and 1.03 of Coulomb's law between 7 and 12 units. He has not run the rings, the flights, or this card.</li>
+</ul>
+<p><strong>A question before I offer more:</strong> may a sum over all histories of the model's own axis count as "the model's own process"? If not, I will not ask anybody to run it for a cell.</p>
+<p><strong>2. Your table of the force</strong> says what I hoped it could: 0.233(4) and 0.235(4) at α = 0.159 on 24⁴ and 32⁴, 0.240(2) on 8⁴, and no two starts apart. That the border is sharp I do not claim.</p>
+<p><strong>New since 11.0</strong></p>
+<ul>
+<li><strong>An atom made by one axis.</strong> One unit vector per cell, all histories, no gauge field and no wave put in. The axis' own charge, with half a turn a step (put in), round a fixed charge: Dirac's lowest level, to 0.3 % at Z = 82 and to 1 % at Z = 5 with a larger α (0.094). With whole steps: Klein–Gordon's, to 0.3 %.</li>
+<li><strong>E·B counts how often lines of force pass through each other.</strong> Lines of one smooth axis cannot. For a passage the axis melts at a point for a moment. Light by light at the LHC says that this happens below 5·10⁻²⁰ m.</li>
+<li><strong>A stiff axis has no light.</strong> So the vacuum's long axis has no common direction.</li>
+<li><strong>A pion wave</strong> let go round a proton rings at E₁/n², 3→1 at 2886.1 eV (measured 2885.92(1)).</li>
+</ul>
+<p><strong>Against us</strong></p>
+<ul>
+<li>At rest the charge is 1.4 to 5.7 fm wide, without a magnetic moment. Closer than some five units two equal ones fall into one ring, so the registered rows hold for six or more. So electrons cannot be such bodies.</li>
+<li>Nuclei 2 to 16 from the registered pair reach 60 % of the binding.</li>
+<li>The half turn, the electron's mass and the price of a core are put in.</li>
+<li>Dark matter, neutrinos, their oscillations, μ/τ, μ decay and Λ are empty on one action.</li>
+</ul>
+<p><strong>Two hints for the action of M5.42, from a review by Fable</strong> (I have not run them). Charge, M5.50: near the exit log every step, keep pierced, blind and clear readings apart, and count exits that fail. Klein–Gordon: at r = 25 the correction of the inertia, 2/(L₁r²), is still 11 %; between 30 and 36 it is 7 to 5 %, so a shell there, with a buffer at the wall and both drives.</p>
+<p><strong>To repeat it</strong>: <code>python3 kit.py</code>, <code>--sum</code>, <code>--other</code>: 20 rows, ten minutes on two cores. <code>python3 mutate.py</code> spoils the programs at 24 places, one at a time, and each time the right row fails.</p></body></html><!--EndFragment-->
+</body>
+</html>
