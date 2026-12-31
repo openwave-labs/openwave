@@ -29,15 +29,15 @@
 | Attribute | M12 |
 | --- | --- |
 | Substrate | A periodic cubic lattice with unit spacing. Each dual site carries a unit quaternion and tangent momentum. Each oriented primal link carries a pair described by phase and electric coordinate |
-| Vacuum / dynamics | Tier 1. Local phase-space action with a geometric coupling. The reference vacuum has uniform texture, zero momenta and flat links. See [§§ 2–5](research/m12_theory_canonical.md) for the chart, energies and step |
+| Vacuum / dynamics | Tier 1. Local phase-space action with a geometric coupling. The reference vacuum has uniform texture, zero momenta and flat links. See [§§ 2 to 5](research/m12_theory_canonical.md) for the chart, energies and step |
 | Particle | The proposed particle is a localized unit-degree texture. Its persistence and species identification remain open |
-| Charge | Gauss’s law uses signed texture density with a fixed compensator. The charge scale $q$ is an input |
+| Charge | Gauss's law uses signed texture density with a fixed compensator. The charge scale $q$ is an input |
 | Derrick escape | The quadratic and quartic costs compete. A free evolution test under finite perturbations in growing boxes is required |
 | Clock | Link clocks are variables. A clock carried by a particle has yet to be demonstrated |
 | EM | The oriented product of four link clocks gives the nonlinear face energy. The proposed weak-field limit and its assumptions are in [§§ 3 and 6](research/m12_theory_canonical.md) |
 | Quantum | Classical dynamics. No quantum observables claimed |
 | Gravity | None on the pinned system. The exponential clock metric of the author's papers is declared outside the candidate |
-| Free parameters | $q=1/2$, $S=J=4$, $\alpha=1/16$, $m=3$, $\kappa=1$ in lattice units. [§§ 2–6](research/m12_theory_canonical.md) name the normalization, channel, inertia and coupling assumptions |
+| Free parameters | $q=1/2$, $S=J=4$, $\alpha=1/16$, $m=3$, $\kappa=1$ in lattice units. [§§ 2 to 6](research/m12_theory_canonical.md) name the normalization, channel, inertia and coupling assumptions |
 | Lab anchor | None on the pinned system |
 | Formal artifacts | [Frozen C++17 source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) and [inventory](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/SOURCE_SHA256SUMS). The original Lean library provides no in-platform validation of v2 |
 | Next falsifier | Loss of a resolved localized core under free perturbation. For the wave target, a persistent gap or a missing transverse polarization |

@@ -6,7 +6,7 @@
 > thread ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790))
 > and the author's public repository. The author owns the science; corrections by
 > pull request or discussion are welcome.
-
+>
 > **Scope.** This is the original onboarding evaluation. References to the pinned system and numbered canonical sections below refer to the [pre-v2 canonical](m12_theory_canonical_pre_v2.md). The [v2 canonical](m12_theory_canonical.md) governs future work.
 
 ## 1. What TorPhy is
