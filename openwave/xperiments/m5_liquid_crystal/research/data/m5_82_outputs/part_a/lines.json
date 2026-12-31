@@ -1,0 +1,735 @@
+{
+ "words": {
+  "charge": "MET",
+  "coulomb": "MET",
+  "release": "MET",
+  "lorentz": "MET",
+  "spin": "MET",
+  "light": "MET",
+  "stability": "MET",
+  "annihilation": "MET"
+ },
+ "not_whole": [],
+ "lines": [
+  {
+   "row": "charge",
+   "what": "held as a ring of 3 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs",
+   "values": [
+    1.0106670733774672,
+    1.010674401550905,
+    1.0089977696309937
+   ],
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, box of 16 a over box of 20 a",
+   "values": [
+    0.999992749224254
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, spacing 0.5 a over 0.4 a",
+   "values": [
+    1.0016544176773392
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "held as a ring of 5 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs",
+   "values": [
+    1.0112456593030643,
+    1.0112822066395917,
+    1.008845314430368
+   ],
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, box of 16 a over box of 20 a",
+   "values": [
+    0.9999638603979311
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, spacing 0.5 a over 0.4 a",
+   "values": [
+    1.0023792992229454
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "held as a ring of 7 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs",
+   "values": [
+    1.006830160888992,
+    1.0069384140851152,
+    1.005767492385597
+   ],
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, box of 16 a over box of 20 a",
+   "values": [
+    0.9998924927338068
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, spacing 0.5 a over 0.4 a",
+   "values": [
+    1.0010565747167612
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "held as a ring of 9 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs",
+   "values": [
+    1.0051209979947324,
+    1.0053949877466264,
+    1.0043444782843056
+   ],
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, box of 16 a over box of 20 a",
+   "values": [
+    0.9997274804875365
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "   the same, spacing 0.5 a over 0.4 a",
+   "values": [
+    1.000773160730423
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "2E(4a) - 3E(6a) + E(10a), free of the tension, over 4 pi^2 c4/10a",
+   "values": [
+    1.052733735721982,
+    1.042290869831871
+   ],
+   "wanted": 1.0,
+   "bar": 0.06,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "surfaces inside every ring read 0, outside 1",
+   "values": "",
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "let go from 5 a, energy over that of the ball",
+   "values": [
+    1.0000270344269586,
+    1.0000270268326807
+   ],
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "and one charge",
+   "values": "",
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "the ball over the radial equation",
+   "values": [
+    0.9971286911453852,
+    0.9981650389617954
+   ],
+   "wanted": 1.0,
+   "bar": 0.004,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "free faces: every surface reads 1, is cut, reads 0",
+   "values": "(12 surfaces, 130 readings)",
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "free faces: every surface reads 1, is cut, reads 0",
+   "values": "(14 surfaces, 91 readings)",
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "tail: density x r^4 / 2 c4 at 12, 14, 16 a",
+   "values": [
+    1.0027449320150341,
+    1.0009978391940877,
+    1.0006127999652399
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "|E12| d / 16 pi c4, the outside of the box added, all boxes and spacings, 12 a",
+   "values": [
+    1.0285752614354786,
+    1.000996232974807,
+    1.0248711204513334,
+    0.9994078931623335,
+    1.0235161718660504,
+    0.9990185263381827,
+    1.0228991723755807,
+    0.9988969320969975,
+    1.0225756981649106,
+    0.9988511982582701,
+    1.0240184183158514,
+    0.9989280192286668
+   ],
+   "wanted": 1.0,
+   "bar": 0.03,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "   the same, 16 a",
+   "values": [
+    1.0095196716243637,
+    1.0039787209782876,
+    1.0053254764844262,
+    1.0010623764396933,
+    1.003859778673356,
+    1.000289871613914,
+    1.0032400421289154,
+    1.0000555012355352,
+    1.0029267874969279,
+    0.9999684690717137,
+    1.004460431185687,
+    1.0003778728936368
+   ],
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "opposite charges, 12 a: energy in a box of 30 a over the prediction from 14 to 26 a",
+   "values": [
+    1.0000029943292637
+   ],
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "opposite charges, 12 a: strength from five boxes alone, over that with the outside added",
+   "values": [
+    0.9992768402747775
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "equal charges, 12 a: energy in a box of 30 a over the prediction from 14 to 26 a",
+   "values": [
+    1.00000312060401
+   ],
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "equal charges, 12 a: strength from five boxes alone, over that with the outside added",
+   "values": [
+    0.9998068080859105
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "opposite charges, 16 a: energy in a box of 30 a over the prediction from 14 to 26 a",
+   "values": [
+    0.9999930301643977
+   ],
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "opposite charges, 16 a: strength from five boxes alone, over that with the outside added",
+   "values": [
+    0.9988971024304211
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "equal charges, 16 a: energy in a box of 30 a over the prediction from 14 to 26 a",
+   "values": [
+    0.9999934141724577
+   ],
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "equal charges, 16 a: strength from five boxes alone, over that with the outside added",
+   "values": [
+    0.9993520349821707
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "release",
+   "what": "equal charges let go: distance after 20, 30, 40 a/c over classical electrodynamics",
+   "values": [
+    1.0006893324712163,
+    1.0025607902116693,
+    1.0027393623398422
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "release",
+   "what": "nearer to it than to the same force without delay and radiation",
+   "values": "(1.041 1.047 1.046)",
+   "ok": true
+  },
+  {
+   "row": "release",
+   "what": "energy in the box and at the walls over the start",
+   "values": [
+    0.9999968175329086,
+    1.0
+   ],
+   "wanted": 1.0,
+   "bar": 0.0001,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.3 c, spacing 0.33 a: speed kept",
+   "values": [
+    0.9958920852518468
+   ],
+   "wanted": 1.0,
+   "bar": 0.008,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.3 c, spacing 0.33 a: width along the path x gamma",
+   "values": [
+    0.9975972542245398
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.3 c, spacing 0.33 a: width across",
+   "values": [
+    0.9972820105363103
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.3 c, spacing 0.33 a: energy over gamma M",
+   "values": [
+    0.9996795743195608
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.3 c, two finest grids, spacing to zero: speed kept",
+   "values": [
+    0.9999857560339871
+   ],
+   "wanted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.5 c, spacing 0.25 a: speed kept",
+   "values": [
+    0.9975609486171964
+   ],
+   "wanted": 1.0,
+   "bar": 0.008,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.5 c, spacing 0.25 a: width along the path x gamma",
+   "values": [
+    0.9996884642290429
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.5 c, spacing 0.25 a: width across",
+   "values": [
+    0.9996826334221125
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.5 c, spacing 0.25 a: energy over gamma M",
+   "values": [
+    0.9993855657354861
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.5 c, two finest grids, spacing to zero: speed kept",
+   "values": [
+    0.9999811621770025
+   ],
+   "wanted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.6 c, spacing 0.25 a: speed kept",
+   "values": [
+    0.9975997231369435
+   ],
+   "wanted": 1.0,
+   "bar": 0.008,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.6 c, spacing 0.25 a: width along the path x gamma",
+   "values": [
+    0.9993993234693401
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.6 c, spacing 0.25 a: width across",
+   "values": [
+    0.9990033413653396
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.6 c, spacing 0.25 a: energy over gamma M",
+   "values": [
+    0.9990001828445423
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.6 c, two finest grids, spacing to zero: speed kept",
+   "values": [
+    0.999991416744481
+   ],
+   "wanted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.8 c, spacing 0.20 a: speed kept",
+   "values": [
+    0.9986993254398568
+   ],
+   "wanted": 1.0,
+   "bar": 0.008,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.8 c, spacing 0.20 a: width along the path x gamma",
+   "values": [
+    0.9993897577642066
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.8 c, spacing 0.20 a: width across",
+   "values": [
+    0.9991246467849563
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.8 c, spacing 0.20 a: energy over gamma M",
+   "values": [
+    0.9983139529514002
+   ],
+   "wanted": 1.0,
+   "bar": 0.005,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "0.8 c, two finest grids, spacing to zero: speed kept",
+   "values": [
+    0.9999851340448664
+   ],
+   "wanted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "the axes turned once: odd",
+   "values": "(36 axes, 3 charges)",
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "turned twice: even",
+   "values": "(36 axes, 3 charges)",
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "distance of a winding from an integer",
+   "values": [
+    3.3306690738754696e-16,
+    6.661338147750939e-16,
+    6.661338147750939e-16
+   ],
+   "wanted": 0.0,
+   "bar": 1e-06,
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "energy over that of the ball",
+   "values": [
+    0.996883942781004,
+    0.9981475817511575,
+    0.9992149189502364
+   ],
+   "wanted": 1.0,
+   "bar": 0.004,
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "one charge on both surfaces, and no point of a path lost",
+   "values": "",
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "speed over c, finest grid",
+   "values": [
+    0.9975202096898329
+   ],
+   "wanted": 1.0,
+   "bar": 0.004,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "speed over c, all grids",
+   "values": [
+    0.9975202096898329,
+    0.9966451514660174,
+    0.9923915268371706
+   ],
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "nearer to c on every finer grid",
+   "values": "",
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "turn of the field's direction, degrees",
+   "values": [
+    -1.4210854715202004e-14,
+    -4.7114881866150427e-05,
+    -4.9780899459506145e-05,
+    -5.039298250153479e-05,
+    -0.0002586422079957629,
+    -1.4210854715202004e-14,
+    -9.767418330852706e-05,
+    -0.00010353628204029519,
+    -0.0001053449709047527,
+    -0.00026096238872241884,
+    -1.4210854715202004e-14,
+    -0.00023834962696867024,
+    -0.00025412520857059917,
+    -0.00026088962005133,
+    -0.0029130809293178572
+   ],
+   "wanted": 0.0,
+   "bar": 0.1,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "two that cross against the sum",
+   "values": [
+    2.8316416573166693e-05,
+    5.936252854454806e-05,
+    0.000142423377151374
+   ],
+   "wanted": 0.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "with E.B of a third of the largest field squared",
+   "values": "",
+   "ok": true
+  },
+  {
+   "row": "stability",
+   "what": "one charge at every reading",
+   "values": "(120 readings)",
+   "ok": true
+  },
+  {
+   "row": "stability",
+   "what": "cooled down, energy over that of the ball, 30, 60, 100 % on two grids",
+   "values": [
+    1.0003409562271,
+    1.0006584849385063,
+    1.001044636677376,
+    1.0001600370577728,
+    1.0003102120254326,
+    1.0004956842769168
+   ],
+   "wanted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "first time without a charge, a/c",
+   "values": [
+    11.0,
+    12.0
+   ],
+   "wanted": 12.0,
+   "bar": 3.0,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "none seen from 20 to 40 a/c",
+   "values": "(last seen at [10.0, 11.0] a/c)",
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "energy within 5 a of the middle at the end, over the start",
+   "values": [
+    0.09637674238960066,
+    0.09740929577302494
+   ],
+   "wanted": 0.125,
+   "bar": 0.125,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "energy in the box and at the walls over the start, smallest and largest",
+   "values": [
+    0.9991929524353212,
+    1.0044708355376757
+   ],
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  }
+ ]
+}

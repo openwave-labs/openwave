@@ -1,0 +1,95 @@
+radial equations: ball 32.0448 c4/a, tension 1.40509 c4/a^2
+
+CHARGE (7 of 7 records whole)
+  PASS  held as a ring of 3 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs: 1.0107 1.0107 1.0090 (1.0000 +- 0.015)
+  PASS     the same, box of 16 a over box of 20 a: 1.0000 (1.0000 +- 0.005)
+  PASS     the same, spacing 0.5 a over 0.4 a: 1.0017 (1.0000 +- 0.01)
+  PASS  held as a ring of 5 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs: 1.0112 1.0113 1.0088 (1.0000 +- 0.015)
+  PASS     the same, box of 16 a over box of 20 a: 1.0000 (1.0000 +- 0.005)
+  PASS     the same, spacing 0.5 a over 0.4 a: 1.0024 (1.0000 +- 0.01)
+  PASS  held as a ring of 7 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs: 1.0068 1.0069 1.0058 (1.0000 +- 0.015)
+  PASS     the same, box of 16 a over box of 20 a: 0.9999 (1.0000 +- 0.005)
+  PASS     the same, spacing 0.5 a over 0.4 a: 1.0011 (1.0000 +- 0.01)
+  PASS  held as a ring of 9 a, energy over 2 pi T a + 4 pi^2 c4/a, three runs: 1.0051 1.0054 1.0043 (1.0000 +- 0.015)
+  PASS     the same, box of 16 a over box of 20 a: 0.9997 (1.0000 +- 0.005)
+  PASS     the same, spacing 0.5 a over 0.4 a: 1.0008 (1.0000 +- 0.01)
+  PASS  2E(4a) - 3E(6a) + E(10a), free of the tension, over 4 pi^2 c4/10a: 1.0527 1.0423 (1.0000 +- 0.06)
+  PASS  surfaces inside every ring read 0, outside 1 
+  PASS  let go from 5 a, energy over that of the ball: 1.0000 1.0000 (1.0000 +- 0.001)
+  PASS  and one charge 
+  PASS  the ball over the radial equation: 0.9971 0.9982 (1.0000 +- 0.004)
+  PASS  free faces: every surface reads 1, is cut, reads 0 (12 surfaces, 130 readings)
+  PASS  free faces: every surface reads 1, is cut, reads 0 (14 surfaces, 91 readings)
+  -> MET
+
+COULOMB (7 of 7 records whole)
+  PASS  tail: density x r^4 / 2 c4 at 12, 14, 16 a: 1.0027 1.0010 1.0006 (1.0000 +- 0.01)
+  PASS  |E12| d / 16 pi c4, the outside of the box added, all boxes and spacings, 12 a: 1.0286 1.0010 1.0249 0.9994 1.0235 0.9990 1.0229 0.9989 1.0226 0.9989 1.0240 0.9989 (1.0000 +- 0.03)
+  PASS     the same, 16 a: 1.0095 1.0040 1.0053 1.0011 1.0039 1.0003 1.0032 1.0001 1.0029 1.0000 1.0045 1.0004 (1.0000 +- 0.012)
+  PASS  opposite charges, 12 a: energy in a box of 30 a over the prediction from 14 to 26 a: 1.0000 (1.0000 +- 0.001)
+  PASS  opposite charges, 12 a: strength from five boxes alone, over that with the outside added: 0.9993 (1.0000 +- 0.01)
+  PASS  equal charges, 12 a: energy in a box of 30 a over the prediction from 14 to 26 a: 1.0000 (1.0000 +- 0.001)
+  PASS  equal charges, 12 a: strength from five boxes alone, over that with the outside added: 0.9998 (1.0000 +- 0.01)
+  PASS  opposite charges, 16 a: energy in a box of 30 a over the prediction from 14 to 26 a: 1.0000 (1.0000 +- 0.001)
+  PASS  opposite charges, 16 a: strength from five boxes alone, over that with the outside added: 0.9989 (1.0000 +- 0.01)
+  PASS  equal charges, 16 a: energy in a box of 30 a over the prediction from 14 to 26 a: 1.0000 (1.0000 +- 0.001)
+  PASS  equal charges, 16 a: strength from five boxes alone, over that with the outside added: 0.9994 (1.0000 +- 0.01)
+  -> MET
+
+RELEASE (1 of 1 records whole)
+  PASS  equal charges let go: distance after 20, 30, 40 a/c over classical electrodynamics: 1.0007 1.0026 1.0027 (1.0000 +- 0.01)
+  PASS  nearer to it than to the same force without delay and radiation (1.041 1.047 1.046)
+  PASS  energy in the box and at the walls over the start: 0.999997 1.000000 (1.0000 +- 0.0001)
+  -> MET
+
+LORENTZ (11 of 11 records whole)
+  PASS  0.3 c, spacing 0.33 a: speed kept: 0.9959 (1.0000 +- 0.008)
+  PASS  0.3 c, spacing 0.33 a: width along the path x gamma: 0.9976 (1.0000 +- 0.01)
+  PASS  0.3 c, spacing 0.33 a: width across: 0.9973 (1.0000 +- 0.01)
+  PASS  0.3 c, spacing 0.33 a: energy over gamma M: 0.9997 (1.0000 +- 0.005)
+  PASS  0.3 c, two finest grids, spacing to zero: speed kept: 1.0000 (1.0000 +- 0.002)
+  PASS  0.5 c, spacing 0.25 a: speed kept: 0.9976 (1.0000 +- 0.008)
+  PASS  0.5 c, spacing 0.25 a: width along the path x gamma: 0.9997 (1.0000 +- 0.01)
+  PASS  0.5 c, spacing 0.25 a: width across: 0.9997 (1.0000 +- 0.01)
+  PASS  0.5 c, spacing 0.25 a: energy over gamma M: 0.9994 (1.0000 +- 0.005)
+  PASS  0.5 c, two finest grids, spacing to zero: speed kept: 1.0000 (1.0000 +- 0.002)
+  PASS  0.6 c, spacing 0.25 a: speed kept: 0.9976 (1.0000 +- 0.008)
+  PASS  0.6 c, spacing 0.25 a: width along the path x gamma: 0.9994 (1.0000 +- 0.01)
+  PASS  0.6 c, spacing 0.25 a: width across: 0.9990 (1.0000 +- 0.01)
+  PASS  0.6 c, spacing 0.25 a: energy over gamma M: 0.9990 (1.0000 +- 0.005)
+  PASS  0.6 c, two finest grids, spacing to zero: speed kept: 1.0000 (1.0000 +- 0.002)
+  PASS  0.8 c, spacing 0.20 a: speed kept: 0.9987 (1.0000 +- 0.008)
+  PASS  0.8 c, spacing 0.20 a: width along the path x gamma: 0.9994 (1.0000 +- 0.01)
+  PASS  0.8 c, spacing 0.20 a: width across: 0.9991 (1.0000 +- 0.01)
+  PASS  0.8 c, spacing 0.20 a: energy over gamma M: 0.9983 (1.0000 +- 0.005)
+  PASS  0.8 c, two finest grids, spacing to zero: speed kept: 1.0000 (1.0000 +- 0.002)
+  -> MET
+
+SPIN (3 of 3 records whole)
+  PASS  the axes turned once: odd (36 axes, 3 charges)
+  PASS  turned twice: even (36 axes, 3 charges)
+  PASS  distance of a winding from an integer: 3.3e-16 6.7e-16 6.7e-16 (0.0000 +- 1e-06)
+  PASS  energy over that of the ball: 0.9969 0.9981 0.9992 (1.0000 +- 0.004)
+  PASS  one charge on both surfaces, and no point of a path lost 
+  -> MET
+
+LIGHT (3 of 3 records whole)
+  PASS  speed over c, finest grid: 0.9975 (1.0000 +- 0.004)
+  PASS  speed over c, all grids: 0.9975 0.9966 0.9924 (1.0000 +- 0.01)
+  PASS  nearer to c on every finer grid 
+  PASS  turn of the field's direction, degrees: -0.0000 -0.0000 -0.0000 -0.0001 -0.0003 -0.0000 -0.0001 -0.0001 -0.0001 -0.0003 -0.0000 -0.0002 -0.0003 -0.0003 -0.0029 (0.0000 +- 0.1)
+  PASS  two that cross against the sum: 0.0000 0.0001 0.0001 (0.0000 +- 0.001)
+  PASS  with E.B of a third of the largest field squared 
+  -> MET
+
+STABILITY (2 of 2 records whole)
+  PASS  one charge at every reading (120 readings)
+  PASS  cooled down, energy over that of the ball, 30, 60, 100 % on two grids: 1.0003 1.0007 1.0010 1.0002 1.0003 1.0005 (1.0000 +- 0.002)
+  -> MET
+
+ANNIHILATION (2 of 2 records whole)
+  PASS  first time without a charge, a/c: 11.0000 12.0000 (12.0000 +- 3)
+  PASS  none seen from 20 to 40 a/c (last seen at [10.0, 11.0] a/c)
+  PASS  energy within 5 a of the middle at the end, over the start: 0.0964 0.0974 (0.1250 +- 0.125)
+  PASS  energy in the box and at the walls over the start, smallest and largest: 0.9992 1.0045 (1.0000 +- 0.012)
+  -> MET

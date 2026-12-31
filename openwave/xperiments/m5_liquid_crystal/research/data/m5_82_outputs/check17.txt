@@ -1,0 +1,16 @@
+# check17.py, started 2026-12-31 15:20:29 UTC, OMP_NUM_THREADS=2
+# machine: model name	: AMD Ryzen 9 5950X 16-Core Processor, 32 threads, Linux 6.8.0-149-generic
+# compiler: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+# python 3.10.12, NumPy/SciPy 2.2.6 1.15.3
+# 11 of 11 digests as on the page
+PASS  energies: largest relative difference of the five terms: 6.7e-16 (at most 1e-10)
+PASS  forces: their work + the change of the energy, over the latter: 4.7e-09 (at most 1e-06)
+PASS  gauge: largest relative change of the five terms: 2.2e-16 (at most 1e-10)
+PASS  gauss: the law after 3 a/c, over its size before it was imposed: 9.7e-11 (at most 1e-07)
+PASS  degree: wrong readings of 32: 0.0e+00 (at most 0e+00)
+PASS  points: wrong counts of 4 (found [0, 1, 2, 2]): 0.0e+00 (at most 0e+00)
+PASS  outside: a cube of half width 7 a: 3.8e-15 (at most 1e-06)
+PASS  virial: ball, over its energy: 1.8e-09 (at most 2e-04)
+PASS  virial: line, over its energy: 4.2e-08 (at most 2e-04)
+PASS  two_body: distance, largest relative difference: 7.3e-04 (at most 1e-03)
+check17: 10 passed, 0 failed

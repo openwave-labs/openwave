@@ -1,0 +1,244 @@
+
+== charge: ladder_h5_L16
+ball 31.9528 4s
+ring 3.0: E 40.068, above the ball 8.115, surfaces inside 0 outside 1111111111111111111111, thinnest gaps at radius 3.03 |z| 0.00 28 a/c 15s
+ring 5.0: E 52.623, above the ball 20.670, surfaces inside 0000 outside 111111111111111111, thinnest gaps at radius 5.00 |z| 0.00 24 a/c 23s
+   let go: E 31.9536 after 36 a/c, degree ['1', '1', '1'] 28s
+ring 7.0: E 67.900, above the ball 35.947, surfaces inside 000000 outside 11111111111111, thinnest gaps at radius 7.01 |z| 0.00 24 a/c 35s
+ring 9.0: E 84.272, above the ball 52.319, surfaces inside 00000000 outside 1111111111, thinnest gaps at radius 9.01 |z| 0.00 24 a/c 42s
+T 1.4051, 2 pi T 8.8285; slopes [6.278 7.638 8.186] over 2 pi T [0.711 0.865 0.927]
+
+== charge: ladder_h5_L20
+ball 31.9528 46s
+ring 3.0: E 40.068, above the ball 8.115, surfaces inside 0 outside 111111111111111111111111111111, thinnest gaps at radius 3.03 |z| 0.00 28 a/c 65s
+ring 5.0: E 52.625, above the ball 20.672, surfaces inside 0000 outside 11111111111111111111111111, thinnest gaps at radius 5.00 |z| 0.00 24 a/c 79s
+ring 7.0: E 67.907, above the ball 35.954, surfaces inside 000000 outside 1111111111111111111111, thinnest gaps at radius 7.01 |z| 0.00 24 a/c 91s
+ring 9.0: E 84.295, above the ball 52.342, surfaces inside 00000000 outside 111111111111111111, thinnest gaps at radius 9.01 |z| 0.00 24 a/c 97s
+T 1.4051, 2 pi T 8.8285; slopes [6.279 7.641 8.194] over 2 pi T [0.711 0.865 0.928]
+
+== charge: ladder_h4_L16
+ball 31.9860 99s
+ring 3.0: E 40.002, above the ball 8.016, surfaces inside 00 outside 1111111111111111111111111111, thinnest gaps at radius 3.00 |z| 0.00 28 a/c 107s
+ring 5.0: E 52.498, above the ball 20.512, surfaces inside 00000 outside 11111111111111111111111, thinnest gaps at radius 4.99 |z| 0.00 24 a/c 113s
+   let go: E 31.9869 after 36 a/c, degree ['1', '1', '1'] 119s
+ring 7.0: E 67.828, above the ball 35.842, surfaces inside 00000000 outside 111111111111111111, thinnest gaps at radius 6.99 |z| 0.00 24 a/c 125s
+ring 9.0: E 84.207, above the ball 52.221, surfaces inside 00000000000 outside 1111111111111, thinnest gaps at radius 8.99 |z| 0.00 24 a/c 131s
+T 1.4051, 2 pi T 8.8285; slopes [6.248 7.665 8.189] over 2 pi T [0.708 0.868 0.928]
+
+== charge: ladder_h5_L22
+ball 31.9528 133s
+ring 4.0: E 45.848, above the ball 13.896, surfaces inside 00 outside 11111111111111111111111111111111, thinnest gaps at radius 4.02 |z| 0.00 24 a/c 142s
+ring 6.0: E 60.067, above the ball 28.115, surfaces inside 00000 outside 1111111111111111111111111111, thinnest gaps at radius 6.01 |z| 0.00 24 a/c 150s
+ring 10.0: E 92.661, above the ball 60.708, surfaces inside 0000000000 outside 11111111111111111111, thinnest gaps at radius 10.00 |z| 0.00 28 a/c 159s
+T 1.4051, 2 pi T 8.8285; slopes [7.109 8.148] over 2 pi T [0.805 0.923]
+
+== charge: ladder_h4_L22
+ball 31.9860 166s
+ring 4.0: E 45.755, above the ball 13.769, surfaces inside 000 outside 11111111111111111111111111111111111111111, thinnest gaps at radius 4.00 |z| 0.00 24 a/c 186s
+ring 6.0: E 60.019, above the ball 28.033, surfaces inside 000000 outside 111111111111111111111111111111111111, thinnest gaps at radius 6.00 |z| 0.00 24 a/c 204s
+ring 10.0: E 92.660, above the ball 60.674, surfaces inside 0000000000000 outside 11111111111111111111111111, thinnest gaps at radius 10.00 |z| 0.00 28 a/c 224s
+T 1.4051, 2 pi T 8.8285; slopes [7.132 8.16 ] over 2 pi T [0.808 0.924]
+
+== charge: exit_h5_L10
+t 0 E 29.705 core [2.5 1.5 1. ] gap 0.000 111111111111LLLLL 224s
+t 16 E 29.534 core [2.5 1.5 1. ] gap 0.000 111111111111LLLLL 226s
+t 32 E 29.515 core [2.5 1.5 1. ] gap 0.002 111111111111LLLLL 228s
+t 48 E 29.496 core [2.5 1.5 1. ] gap 0.009 111111111111LLLL0 230s
+t 64 E 29.475 core [3.  1.5 1. ] gap 0.009 111111111111LLLL0 232s
+t 80 E 29.452 core [3.  1.5 1. ] gap 0.009 11111111111LLLLL0 234s
+t 96 E 29.426 core [3.  1.5 1. ] gap 0.015 11111111111LLLLL0 236s
+t 112 E 29.395 core [3. 2. 1.] gap 0.020 11111111111LLLL00 238s
+t 128 E 29.359 core [3.5 2.  1. ] gap 0.013 11111111111LLLL00 240s
+t 144 E 29.316 core [3.5 2.  1. ] gap 0.012 1111111111LLLLL00 241s
+t 160 E 29.263 core [3.5 2.  1.5] gap 0.018 1111111111LLLL000 243s
+t 176 E 29.194 core [4.  2.  1.5] gap 0.007 111111111LLLLL000 245s
+t 192 E 29.099 core [4.  2.  1.5] gap 0.012 111111111LLLL0000 247s
+t 208 E 28.954 core [4.5 2.  1.5] gap 0.006 11111111LLLLL0000 249s
+t 224 E 28.682 core [5.  2.  1.5] gap 0.008 1111111LLLLL00000 251s
+t 240 E 27.773 core [6.  2.  1.5] gap 0.012 11111LLLLL0000000 252s
+t 256 E 7.524 core [9.5 2.5 1.5] gap 0.243 00000000000000000 254s
+last: t 258 E 1.7991 00000000000000000
+  surface 0.5 a inside the faces: 1 x 124, pierced x 4, 0 x 2  held
+  surface 1.0 a inside the faces: 1 x 124, pierced x 4, 0 x 2  held
+  surface 1.5 a inside the faces: 1 x 123, pierced x 5, 0 x 2  held
+  surface 2.0 a inside the faces: 1 x 123, pierced x 5, 0 x 2  held
+  surface 2.5 a inside the faces: 1 x 121, pierced x 7, 0 x 2  held
+  surface 3.0 a inside the faces: 1 x 119, pierced x 8, 0 x 3  held
+  surface 3.5 a inside the faces: 1 x 116, pierced x 11, 0 x 3  held
+  surface 4.0 a inside the faces: 1 x 109, pierced x 17, 0 x 4  held
+  surface 4.5 a inside the faces: 1 x 99, pierced x 26, 0 x 5  held
+  surface 5.0 a inside the faces: 1 x 85, pierced x 38, 0 x 7  held
+  surface 5.5 a inside the faces: 1 x 65, pierced x 55, 0 x 10  held
+  surface 6.0 a inside the faces: 1 x 36, pierced x 79, 0 x 15  held
+  surface 6.5 a inside the faces: 1 x 0, pierced x 106, 0 x 24  not around the core at the start
+  surface 7.0 a inside the faces: 1 x 0, pierced x 94, 0 x 36  not around the core at the start
+  surface 7.5 a inside the faces: 1 x 0, pierced x 75, 0 x 55  not around the core at the start
+  surface 8.0 a inside the faces: 1 x 0, pierced x 50, 0 x 80  not around the core at the start
+  surface 8.5 a inside the faces: 1 x 0, pierced x 18, 0 x 112  not around the core at the start
+exit clause HELD (12 surfaces) 254s
+
+== charge: exit_h4_L9
+t 0 E 29.456 core [2.  1.2 0.8] gap 0.000 11111111111111LLLLL 254s
+t 16 E 29.260 core [2.  1.2 0.8] gap 0.000 11111111111111LLLLL 257s
+t 32 E 29.232 core [2.  1.2 0.8] gap 0.005 1111111111111LLLLLL 260s
+t 48 E 29.200 core [2.4 1.2 0.8] gap 0.005 1111111111111LLLLLL 262s
+t 64 E 29.162 core [2.4 1.6 0.8] gap 0.009 1111111111111LLLLL0 265s
+t 80 E 29.113 core [2.8 1.6 0.8] gap 0.010 111111111111LLLLLL0 268s
+t 96 E 29.051 core [2.8 1.6 1.2] gap 0.008 111111111111LLLLL00 270s
+t 112 E 28.966 core [3.2 1.6 1.2] gap 0.005 11111111111LLLLLL00 273s
+t 128 E 28.837 core [3.6 1.6 1.2] gap 0.006 1111111111LLLLLL000 275s
+t 144 E 28.602 core [4.  1.6 1.2] gap 0.007 111111111LLLLLL0000 278s
+t 160 E 27.895 core [4.4 2.  1.2] gap 0.003 1111111LLLLLL000000 280s
+t 176 E 13.550 core [7.6 2.  1.2] gap 0.000 LLLLLL0000000000000 282s
+last: t 180 E 1.5266 0000000000000000000
+  surface 0.4 a inside the faces: 1 x 85, pierced x 4, 0 x 2  held
+  surface 0.8 a inside the faces: 1 x 85, pierced x 4, 0 x 2  held
+  surface 1.2 a inside the faces: 1 x 84, pierced x 5, 0 x 2  held
+  surface 1.6 a inside the faces: 1 x 84, pierced x 5, 0 x 2  held
+  surface 2.0 a inside the faces: 1 x 83, pierced x 6, 0 x 2  held
+  surface 2.4 a inside the faces: 1 x 82, pierced x 7, 0 x 2  held
+  surface 2.8 a inside the faces: 1 x 81, pierced x 7, 0 x 3  held
+  surface 3.2 a inside the faces: 1 x 78, pierced x 10, 0 x 3  held
+  surface 3.6 a inside the faces: 1 x 75, pierced x 13, 0 x 3  held
+  surface 4.0 a inside the faces: 1 x 69, pierced x 18, 0 x 4  held
+  surface 4.4 a inside the faces: 1 x 60, pierced x 26, 0 x 5  held
+  surface 4.8 a inside the faces: 1 x 49, pierced x 36, 0 x 6  held
+  surface 5.2 a inside the faces: 1 x 33, pierced x 50, 0 x 8  held
+  surface 5.6 a inside the faces: 1 x 9, pierced x 71, 0 x 11  held
+  surface 6.0 a inside the faces: 1 x 0, pierced x 75, 0 x 16  not around the core at the start
+  surface 6.4 a inside the faces: 1 x 0, pierced x 68, 0 x 23  not around the core at the start
+  surface 6.8 a inside the faces: 1 x 0, pierced x 58, 0 x 33  not around the core at the start
+  surface 7.2 a inside the faces: 1 x 0, pierced x 44, 0 x 47  not around the core at the start
+  surface 7.6 a inside the faces: 1 x 0, pierced x 26, 0 x 65  not around the core at the start
+exit clause HELD (14 surfaces) 283s
+
+== coulomb: tail_h5_L18
+r 12.0 a: density x r^4 / 2 c4 = 1.0027 284s
+r 14.0 a: density x r^4 / 2 c4 = 1.0010 284s
+r 16.0 a: density x r^4 / 2 c4 = 1.0006 284s
+
+== coulomb: pair_h5_L14
+opposite d 12.0 (11.714): E_int box alone -1.6259, with the outside -4.4136; times d/16 pi: 0.3789, 1.0286  (one charge 31.9621, radial 32.0448) 286s
+equal d 12.0 (12.239): E_int box alone 1.3426, with the outside 4.1109; times d/16 pi: 0.3269, 1.0010  (one charge 31.9621, radial 32.0448) 286s
+opposite d 16.0 (15.855): E_int box alone -0.5508, with the outside -3.2005; times d/16 pi: 0.1737, 1.0095  (one charge 31.9599, radial 32.0448) 287s
+equal d 16.0 (16.140): E_int box alone 0.4870, with the outside 3.1268; times d/16 pi: 0.1564, 1.0040  (one charge 31.9599, radial 32.0448) 288s
+
+== coulomb: pair_h5_L18
+opposite d 12.0 (11.714): E_int box alone -2.1766, with the outside -4.3977; times d/16 pi: 0.5073, 1.0249  (one charge 31.9570, radial 32.0448) 291s
+equal d 12.0 (12.239): E_int box alone 1.8933, with the outside 4.1044; times d/16 pi: 0.4610, 0.9994  (one charge 31.9570, radial 32.0448) 292s
+opposite d 16.0 (15.855): E_int box alone -1.0433, with the outside -3.1872; times d/16 pi: 0.3291, 1.0053  (one charge 31.9595, radial 32.0448) 295s
+equal d 16.0 (16.140): E_int box alone 0.9795, with the outside 3.1177; times d/16 pi: 0.3145, 1.0011  (one charge 31.9595, radial 32.0448) 297s
+
+== coulomb: pair_h5_L22
+opposite d 12.0 (11.714): E_int box alone -2.5497, with the outside -4.3919; times d/16 pi: 0.5942, 1.0235  (one charge 31.9550, radial 32.0448) 304s
+equal d 12.0 (12.239): E_int box alone 2.2664, with the outside 4.1028; times d/16 pi: 0.5519, 0.9990  (one charge 31.9550, radial 32.0448) 306s
+opposite d 16.0 (15.855): E_int box alone -1.3864, with the outside -3.1826; times d/16 pi: 0.4373, 1.0039  (one charge 31.9560, radial 32.0448) 313s
+equal d 16.0 (16.140): E_int box alone 1.3226, with the outside 3.1153; times d/16 pi: 0.4247, 1.0003  (one charge 31.9560, radial 32.0448) 316s
+
+== coulomb: pair_h5_L26
+opposite d 12.0 (11.714): E_int box alone -2.8175, with the outside -4.3892; times d/16 pi: 0.6566, 1.0229  (one charge 31.9541, radial 32.0448) 328s
+equal d 12.0 (12.239): E_int box alone 2.5342, with the outside 4.1023; times d/16 pi: 0.6171, 0.9989  (one charge 31.9541, radial 32.0448) 332s
+opposite d 16.0 (15.855): E_int box alone -1.6382, with the outside -3.1806; times d/16 pi: 0.5167, 1.0032  (one charge 31.9546, radial 32.0448) 344s
+equal d 16.0 (16.140): E_int box alone 1.5744, with the outside 3.1145; times d/16 pi: 0.5055, 1.0001  (one charge 31.9546, radial 32.0448) 349s
+
+== coulomb: pair_h5_L30
+opposite d 12.0 (11.714): E_int box alone -3.0184, with the outside -4.3878; times d/16 pi: 0.7034, 1.0226  (one charge 31.9536, radial 32.0448) 368s
+equal d 12.0 (12.239): E_int box alone 2.7351, with the outside 4.1021; times d/16 pi: 0.6660, 0.9989  (one charge 31.9536, radial 32.0448) 375s
+opposite d 16.0 (15.855): E_int box alone -1.8299, with the outside -3.1796; times d/16 pi: 0.5772, 1.0029  (one charge 31.9540, radial 32.0448) 394s
+equal d 16.0 (16.140): E_int box alone 1.7660, with the outside 3.1143; times d/16 pi: 0.5671, 1.0000  (one charge 31.9540, radial 32.0448) 401s
+
+== coulomb: pair_h4_L20
+opposite d 12.0 (11.713): E_int box alone -2.3802, with the outside -4.3947; times d/16 pi: 0.5546, 1.0240  (one charge 31.9883, radial 32.0448) 413s
+equal d 12.0 (12.240): E_int box alone 2.0952, with the outside 4.1022; times d/16 pi: 0.5102, 0.9989  (one charge 31.9883, radial 32.0448) 417s
+opposite d 16.0 (15.855): E_int box alone -1.2290, with the outside -3.1844; times d/16 pi: 0.3877, 1.0045  (one charge 31.9896, radial 32.0448) 429s
+equal d 16.0 (16.139): E_int box alone 1.1647, with the outside 3.1156; times d/16 pi: 0.3740, 1.0004  (one charge 31.9896, radial 32.0448) 433s
+
+== release: release_h5_L26
+t   0 apart 10.268 off the line 0.002 middle [ 0.  0. -0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 437s
+t   5 apart 10.692 off the line 0.002 middle [ 0.  0. -0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 442s
+t  10 apart 11.882 off the line 0.001 middle [-0.  0.  0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 446s
+t  15 apart 13.646 off the line 0.003 middle [-0.  0.  0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 450s
+t  20 apart 15.821 off the line 0.002 middle [-0. -0.  0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 455s
+t  25 apart 18.302 off the line 0.003 middle [ 0. -0.  0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 459s
+t  30 apart 21.000 off the line 0.005 middle [ 0. -0.  0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 464s
+t  35 apart 23.847 off the line 0.006 middle [ 0. -0. -0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 468s
+t  40 apart 26.814 off the line 0.005 middle [0. 0. 0.] energy + absorbed 1.00000 of the start, degrees ['1', '1'] 472s
+
+== lorentz: throw_v3_h4
+v 0.30 h 0.400 grid (109, 115, 115): speed 0.9941 of v, off the line 0.0007, width along x gamma 0.9965 (start 1.0003), across 0.9961, E/(gamma M) 0.9996 -> 0.9995 512s
+
+== lorentz: throw_v3_h33
+v 0.30 h 0.333 grid (131, 137, 137): speed 0.9959 of v, off the line 0.0002, width along x gamma 0.9976 (start 1.0003), across 0.9973, E/(gamma M) 0.9997 -> 0.9997 586s
+
+== lorentz: throw_v5_h4
+v 0.50 h 0.400 grid (69, 75, 75): speed 0.9938 of v, off the line 0.0014, width along x gamma 0.9984 (start 1.0006), across 0.9985, E/(gamma M) 0.9985 -> 0.9985 592s
+
+== lorentz: throw_v5_h33
+v 0.50 h 0.333 grid (83, 89, 89): speed 0.9957 of v, off the line 0.0007, width along x gamma 0.9990 (start 1.0006), across 0.9990, E/(gamma M) 0.9990 -> 0.9990 604s
+
+== lorentz: throw_v5_h25
+v 0.50 h 0.250 grid (109, 117, 117): speed 0.9976 of v, off the line 0.0005, width along x gamma 0.9997 (start 1.0006), across 0.9997, E/(gamma M) 0.9994 -> 0.9994 644s
+
+== lorentz: throw_v6_h4
+v 0.60 h 0.400 grid (59, 65, 65): speed 0.9939 of v, off the line 0.0017, width along x gamma 0.9975 (start 1.0007), across 0.9964, E/(gamma M) 0.9977 -> 0.9976 646s
+
+== lorentz: throw_v6_h33
+v 0.60 h 0.333 grid (71, 77, 77): speed 0.9957 of v, off the line 0.0014, width along x gamma 0.9984 (start 1.0007), across 0.9977, E/(gamma M) 0.9983 -> 0.9983 652s
+
+== lorentz: throw_v6_h25
+v 0.60 h 0.250 grid (93, 101, 101): speed 0.9976 of v, off the line 0.0010, width along x gamma 0.9994 (start 1.0007), across 0.9990, E/(gamma M) 0.9990 -> 0.9990 673s
+
+== lorentz: throw_v8_h33
+v 0.80 h 0.333 grid (55, 61, 61): speed 0.9964 of v, off the line 0.0024, width along x gamma 0.9967 (start 1.0008), across 0.9960, E/(gamma M) 0.9957 -> 0.9957 675s
+
+== lorentz: throw_v8_h25
+v 0.80 h 0.250 grid (73, 81, 81): speed 0.9980 of v, off the line 0.0016, width along x gamma 0.9986 (start 1.0008), across 0.9982, E/(gamma M) 0.9975 -> 0.9975 682s
+
+== lorentz: throw_v8_h20
+v 0.80 h 0.200 grid (91, 101, 101): speed 0.9987 of v, off the line 0.0013, width along x gamma 0.9994 (start 1.0008), across 0.9991, E/(gamma M) 0.9983 -> 0.9983 703s
+
+== spin: class_ball
+ball, shaken, relaxed (E 31.945, degree 11; axis on the surface up to 0.5 degrees off the radius): turned once about 12 axes: windings [-1, -1, -1, 1, 1, -1, -1, -1, 1, 1, -1, 1], odd for 12; turned twice: [-2, -2, -2, 2, 2, -2, -2, -2, 2, 2, -2, 2], even for 12; farthest from an integer 3e-16
+
+== spin: class_ring
+ring of 3 a, tilted and shaken, relaxed (E 31.985, degree 11; axis on the surface up to 5.5 degrees off the radius): turned once about 12 axes: windings [-1, -1, -1, 1, 1, -1, -1, -1, 1, 1, -1, 1], odd for 12; turned twice: [-2, -2, -2, 2, 2, -2, -2, -2, 2, 2, -2, 2], even for 12; farthest from an integer 7e-16
+
+== spin: class_ring_h4
+ring of 3 a, tilted and shaken, relaxed (E 32.020, degree 11; axis on the surface up to 5.0 degrees off the radius): turned once about 12 axes: windings [-1, 1, -1, 1, 1, 1, -1, -1, -1, 1, 1, 1], odd for 12; turned twice: [-2, 2, -2, 2, 2, 2, -2, -2, -2, 2, 2, 2], even for 12; farthest from an integer 7e-16
+
+== light: light_h5
+pulse at 60 degrees: speed 0.9924 c, its field stays at 60.00 to 60.00 degrees; two that cross (E.B up to 0.86 of the largest field squared): both together against the sum of each alone, largest difference 1.4e-04 of the field
+
+== light: light_h4
+pulse at 60 degrees: speed 0.9966 c, its field stays at 60.00 to 60.00 degrees; two that cross (E.B up to 0.87 of the largest field squared): both together against the sum of each alone, largest difference 5.9e-05 of the field
+
+== light: light_h33
+pulse at 60 degrees: speed 0.9975 c, its field stays at 60.00 to 60.00 degrees; two that cross (E.B up to 0.87 of the largest field squared): both together against the sum of each alone, largest difference 2.8e-05 of the field
+
+== stability: shake_h5
+kick +30 %: E 30.212 -> 39.275; degree at every a/c: 11; energy + absorbed 1.0018 to 1.0075 of the start; cooled 1.00034 of the ball, degree 11, centre [-0.37 -0.97  1.06] 737s
+kick +60 %: E 30.212 -> 48.339; degree at every a/c: 11; energy + absorbed 1.0029 to 1.0122 of the start; cooled 1.00066 of the ball, degree 11, centre [-0.5  -1.37  1.47] 747s
+kick +100 %: E 30.212 -> 60.423; degree at every a/c: 11; energy + absorbed 1.0039 to 1.0163 of the start; cooled 1.00104 of the ball, degree 11, centre [-0.62 -1.77  1.87] 756s
+
+== stability: shake_h4
+kick +30 %: E 30.245 -> 39.318; degree at every a/c: 11; energy + absorbed 1.0014 to 1.0066 of the start; cooled 1.00016 of the ball, degree 11, centre [-0.78  0.58  0.3 ] 778s
+kick +60 %: E 30.245 -> 48.392; degree at every a/c: 11; energy + absorbed 1.0022 to 1.0108 of the start; cooled 1.00031 of the ball, degree 11, centre [-1.09  0.79  0.45] 799s
+kick +100 %: E 30.245 -> 60.490; degree at every a/c: 11; energy + absorbed 1.0030 to 1.0143 of the start; cooled 1.00050 of the ball, degree 11, centre [-1.38  0.97  0.6 ] 821s
+
+== annihilation: meet_h5
+t   0 point charges 2 melt 1.000 in the box 58.055 absorbed 0.000 sum 1.0000 822s
+t   8 point charges 2 melt 1.000 in the box 58.054 absorbed 0.001 sum 1.0000 826s
+t  16 point charges 0 melt 4.187 in the box 58.017 absorbed 0.046 sum 1.0002 830s
+t  24 point charges 0 melt 0.096 in the box 57.218 absorbed 0.835 sum 1.0000 835s
+t  32 point charges 0 melt 0.311 in the box 47.443 absorbed 10.745 sum 1.0023 839s
+t  40 point charges 0 melt 0.359 in the box 36.495 absorbed 21.819 sum 1.0045 843s
+point charges gone first at t = 11.0, last seen at 10.0; melt below a half for good from 34.0; energy + absorbed: 0.9992 to 1.0045 of the start; left in the box at the end 36.495 of 58.055, within 5 a of the middle 5.595 843s
+
+== annihilation: meet_h4
+t   0 point charges 2 melt 1.000 in the box 58.118 absorbed 0.000 sum 1.0000 845s
+t   8 point charges 2 melt 1.000 in the box 58.118 absorbed 0.001 sum 1.0000 854s
+t  16 point charges 0 melt 3.877 in the box 58.076 absorbed 0.046 sum 1.0001 863s
+t  24 point charges 0 melt 0.085 in the box 57.268 absorbed 0.852 sum 1.0000 872s
+t  32 point charges 0 melt 0.323 in the box 47.314 absorbed 10.910 sum 1.0018 881s
+t  40 point charges 0 melt 0.355 in the box 36.449 absorbed 21.868 sum 1.0034 890s
+point charges gone first at t = 12.0, last seen at 11.0; melt below a half for good from 34.0; energy + absorbed: 0.9995 to 1.0034 of the start; left in the box at the end 36.449 of 58.118, within 5 a of the middle 5.661 890s
