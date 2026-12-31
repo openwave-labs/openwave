@@ -336,7 +336,7 @@ Findings from this gate are **questions to the author**, not verdicts. The autho
 
 ## 7. Gate E: MODELS.md cell changes
 
-[`MODELS.md`](../MODELS.md) is the platform's product. Cells move in both directions, and they are earned one at a time.
+[`MODELS.md`](../MODELS.md) is the platform's product. Cells move in both directions, and they are earned one at a time. The author's side of this gate, for planning a run aimed at a row, is [`SCORECARD_GUIDE.md`](SCORECARD_GUIDE.md).
 
 | Situation | What the maintainer does |
 | --- | --- |
@@ -351,6 +351,7 @@ Findings from this gate are **questions to the author**, not verdicts. The autho
 | What can move a row is **written down**, for any row above that names it and for a row that moved with a caveat (in the review of a plan, when the ideas are offered) | It goes in the body of the submitted review, as a section of its own and in full: the sentence that moves the row, the ideas for the route with what makes each pass or miss, the routes looked at and not offered, and what would move the row down. Never only on a page the review links to: an author who reads the review and nothing else must find it. Where a maintainer review page is written, it carries the same sentence and the same ideas. A cell's line names a result and never a route. A cell below ✅ says what it moves back with, a cell at ✅ what it moves down with, and a cell that keeps its mark keeps its text |
 | The result **contradicts an existing cell in the same column** | Both cells are the author's. Route through the column's author before either changes |
 | The PR **replaces the candidate a column is scored on** (a changed equation, an added term, a different lattice, a moved pin) | A pull request of its own, with no task and no cell change in it. Quote the published rule that allows the change: the column's admission terms and the pin sentence of its canonical page. Check that the earlier page is archived as the same blob with its digest printed, that the scoring rules read word for word as before, and the new pin: the commit on the default branch of the author's repository, and its checksum list against the page. The review says which closed tasks and which marks were earned on the earlier candidate; what they mean for the new one is put to the maintainer who decides the cells, before the merge. The lines of [`README.md`](../README.md), [`CLAUDE.md`](../CLAUDE.md) and the roster that describe the candidate are read as well, and brought along as [maintainer edits](#10-maintainer-edits). The approval says what the maintainers hold no implementation of, and that a procedure described in the pinned folder is accepted only at the registration that uses it ([§ 4.1](#41-the-commitment-sweep-and-the-loud-notification)) |
+| A mark changes a column's **rank** | Reorder the columns of the two opening tables only: the score-board and the matrix of [`MODELS.md`](../MODELS.md). The per-model tables keep the order of the model IDs, so that the diff of a mark is the cell and two tables, and never a moved section |
 | The PR is **mid-flight work** | 🔶 lives on per-model pages, not in the shared matrix. 🚧 stays until something runnable exists |
 
 ### 7.1 The MODELS.md linter
@@ -371,6 +372,7 @@ What it covers, so a reviewer knows what it does not:
 | 4 | Regime | A criterion whose `regime` is not `static`, `dynamic` or `both` |
 | 5 | Simplest test | A criterion with an empty test, or a criteria set that does not match the matrix in either direction |
 | 6 | Row shape | A data row whose cell count differs from its header, which is what an unescaped `\|` inside a cell looks like from the parser's side |
+| 8 | Section order | The per-model tables out of the order of the model IDs. A change of rank reorders the score-board and the matrix, and no section |
 
 It does **not** check prose accuracy, link targets, or whether a cell's claim is supported by the artifact it links. Those are [Gate C](#5-gate-c-claim-to-artifact) and [Gate E](#7-gate-e-modelsmd-cell-changes), and they are yours.
 
@@ -888,6 +890,7 @@ One row per PR that taught us something. Newest at the bottom.
 | [`../MODELS.md`](../MODELS.md) | The coverage matrix, its status semantics, and the light-review promise |
 | [`../REPRODUCE.md`](../REPRODUCE.md) | What "reproducible" means here, and where reproduction commands live |
 | [`../ONBOARDING_MODELS.md`](../ONBOARDING_MODELS.md) | Model-author responsibilities and the scaffolding sequence for a new column |
+| [`SCORECARD_GUIDE.md`](SCORECARD_GUIDE.md) | The author's side of Gates C to E: what a plan states so that a result can be read against the bar, the row's test and the cell's line |
 | [`CROSS_MODEL_TESTING.md`](CROSS_MODEL_TESTING.md) | Scoring rules when a contribution reaches into another column |
 | [`METHOD_NOTE.md`](METHOD_NOTE.md) | The reporting shape required for model-owner-facing results |
 

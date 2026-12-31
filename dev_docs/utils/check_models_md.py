@@ -1,6 +1,6 @@
 """Lint MODELS.md: the 65-word cell budget + status/score-board consistency.
 
-Seven checks. The first two are defined in MODELS.md "Cell format (the 65-word
+Eight checks. The first two are defined in MODELS.md "Cell format (the 65-word
 rule)"; the rest keep the derived tables honest:
 1. Budget: every summary cell in the per-model RESULTS BY MODEL tables carries
    at most LIMIT words of prose. Prose = cell text minus the status tag
@@ -43,6 +43,11 @@ rule)"; the rest keep the derived tables honest:
    This is what an unescaped "|" inside a cell looks like from here, and it is
    worth its own message because such a row otherwise parses by position and
    silently reports the wrong column's contents.
+8. Section order: the per-model tables of RESULTS BY MODEL follow the order of
+   the model IDs (M4, M5, ...). The score-board and the summary-status matrix
+   are ordered by rank and move when a rank changes; the sections do not, so a
+   change of rank costs a diff of two tables and never of a section
+   (MODELS.md "Summary Count").
 
 Tables are found by SHAPE, not by heading text, so renaming a section does not
 silently disable a check:
@@ -225,6 +230,20 @@ if not status:
 if not summary:
     errors.append("no per-model tables found (header '| Criteria | Status + result summary |')")
 
+section_order = []  # model ids in the order their per-model tables appear
+for (_crit, mod), (_icon, _n, _ln) in sorted(summary.items(), key=lambda kv: kv[1][2]):
+    if mod not in section_order:
+        section_order.append(mod)
+by_id = sorted(section_order, key=lambda m: int(m[1:]))
+if section_order != by_id:
+    errors.append(
+        "per-model tables are not in the order of the model IDs: found "
+        + ", ".join(section_order)
+        + "; expected "
+        + ", ".join(by_id)
+        + ". Only the score-board and the summary-status matrix follow the rank"
+    )
+
 for key, (icon, n, ln) in sorted(summary.items(), key=lambda kv: kv[1][2]):
     crit, mod = key
     if n > LIMIT:
@@ -319,28 +338,21 @@ for doc in sorted(set(live_docs)):
             continue
         for m in STATED.finditer(line):
             if n_crit and int(m.group(1)) != n_crit:
-                errors.append(
-                    f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}"
-                )
+                errors.append(f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}")
         for m in NEARMODELS.finditer(line):
             if n_crit and int(m.group(1)) != n_crit:
-                errors.append(
-                    f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}"
-                )
+                errors.append(f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}")
         if "MODELS.md" in line:
             for m in PAREN_OF.finditer(line):
                 if n_crit and int(m.group(1)) != n_crit:
-                    errors.append(
-                        f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}"
-                    )
+                    errors.append(f"{rel}:{ln} says '{m.group(0)}', the matrix has {n_crit}")
         for m in TALLY.finditer(line):
             if "🚧" not in m.group(0):
                 continue
             total = sum(int(x) for x in NUM.findall(m.group(0)))
             if n_crit and total != n_crit:
                 errors.append(
-                    f"{rel}:{ln} tally '{m.group(0)}' sums to {total},"
-                    f" the matrix has {n_crit}"
+                    f"{rel}:{ln} tally '{m.group(0)}' sums to {total}," f" the matrix has {n_crit}"
                 )
         spans = [m.span() for m in TALLY.finditer(line)]
         for m in LONE.finditer(line):

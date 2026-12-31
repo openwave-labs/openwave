@@ -192,6 +192,8 @@ This is what fills a cell in [`MODELS.md`](MODELS.md). Every cell in that table 
 | 🔶 | in progress |
 | 🚧 | planned, not yet tested in-platform |
 
+Before a run that aims at a cell, read [`dev_docs/SCORECARD_GUIDE.md`](dev_docs/SCORECARD_GUIDE.md): the texts that decide a mark, and what to state in a plan so that the result is read as meant.
+
 To reproduce or extend one:
 
 ```bash
