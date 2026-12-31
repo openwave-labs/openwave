@@ -1,0 +1,80 @@
+# mutate17.py programs, started 2026-12-31 15:20:36 UTC, OMP_NUM_THREADS=2
+# machine: model name	: AMD Ryzen 9 5950X 16-Core Processor, 32 threads, Linux 6.8.0-149-generic
+# compiler: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+# python 3.10.12, NumPy/SciPy 2.2.6 1.15.3
+# 11 of 11 digests as on the page
+CAUGHT  lorentz       lost_line           a line that the row owes is not printed  [1 of 7 lines out, 75 s] 
+CAUGHT  spin          lost_axis           eleven axes instead of twelve  [2 of 3 lines out, 29 s] 
+CAUGHT  spin          lost_point          points of the path near an edge count as lost  [1 of 3 lines out, 31 s] 
+CAUGHT  stability     lost_reading        the shaken charge is read once less  [1 of 2 lines out, 44 s] 
+CAUGHT  annihilation  equal_pair          two equal charges are let go  [2 of 4 lines out, 106 s] 
+CAUGHT  annihilation  every_other         only every other reading is made  [3 of 4 lines out, 56 s] 
+CAUGHT  charge        tension             the axes 40 % softer than the formula of the ring is told  [4 of 7 lines out, 127 s] 
+CAUGHT  charge        half_degree         the degree of a surface counted by half  [3 of 7 lines out, 134 s] 
+CAUGHT  coulomb       flux                the energy of the flux read 3 % too large  [5 of 7 lines out, 137 s] 
+CAUGHT  coulomb       drag                a weak friction inside the box, booked as such  [2 of 7 lines out, 137 s] 
+CAUGHT  lorentz       heavy_lengths       the tensor feels its slopes 17 % too weakly: its waves run slower than light  [6 of 8 lines out, 75 s] 
+CAUGHT  lorentz       short_gamma         the thrown charge contracted by 60 % of what its speed asks  [5 of 8 lines out, 74 s] 
+CAUGHT  lorentz       all_ways            the thrown charge contracted across its path as well  [8 of 8 lines out, 74 s] 
+CAUGHT  spin          half_turn           the axes turned by half a turn instead of a whole one  [2 of 3 lines out, 31 s] 
+CAUGHT  spin          tension_spin        the axes 40 % softer than the energy of the ball is told  [1 of 3 lines out, 33 s] 
+CAUGHT  light         fast_light          the pull of the curvature 5 % too strong  [1 of 3 lines out, 14 s] 
+CAUGHT  light         one_way             that pull 5 % too strong for links along z alone  [2 of 3 lines out, 14 s] 
+CAUGHT  light         glow                all links turn faster where the field along y is strong: light acts on light  [2 of 3 lines out, 14 s] 
+CAUGHT  stability     soft_current        the turning axes push the connection the wrong way  [2 of 2 lines out, 86 s] 
+CAUGHT  stability     half_degree_shaken  the degree of a surface counted by half  [1 of 2 lines out, 44 s] 
+CAUGHT  annihilation  walls               what the walls take up booked 10 % too small for the connection  [1 of 4 lines out, 111 s] 
+CAUGHT  annihilation  equal_signs         two equal charges in place of opposite ones  [2 of 4 lines out, 110 s] 
+CAUGHT  coulomb       strong_pull         the pull of the curvature 1 % stronger than its energy says  [1 of 7 lines out, 138 s] 
+CAUGHT  annihilation  blink               the count of charges sees one more, at 25 a/c  [1 of 4 lines out, 106 s] 
+CAUGHT  annihilation  whole_box           the energy near the middle summed over the whole box  [1 of 4 lines out, 98 s] 
+CAUGHT  check         flux_check          the energy of the flux read 3 % too large  [2 of 10 lines out, 6 s] 
+CAUGHT  check         wrong_way           in the energy, the next site brought here by the inverse rotation  [3 of 10 lines out, 7 s] 
+CAUGHT  check         current_check       the turning axes push the connection the wrong way  [2 of 10 lines out, 3 s] 
+CAUGHT  check         degree_check        the degree of a surface counted by half  [1 of 10 lines out, 3 s] 
+CAUGHT  check         half_points         the degree of a small cube counted by half  [1 of 10 lines out, 3 s] 
+CAUGHT  check         outside             the energy outside the box 0.5 % too small  [1 of 10 lines out, 4 s] 
+CAUGHT  check         steep_ball          the potential 3 % too strong in the equation of the ball  [1 of 10 lines out, 2 s] 
+CAUGHT  check         steep_line          the potential 5 % too strong in one equation of the line  [1 of 10 lines out, 4 s] 
+CAUGHT  check         slow_fall           the force of the comparison falls as the power 1.98  [1 of 10 lines out, 3 s] 
+
+kinds of lines, and the spoiled places that turned them OUT
+  annihilation  energy in the box and at the walls over the start, farthest from #          walls
+  annihilation  energy within # a of the middle at the end, over the start                  every_other, whole_box
+  annihilation  first time without a charge                                                 equal_pair, equal_signs, every_other
+  annihilation  one at each end at the start, none round both; read every a/c: none from #  blink, equal_pair, equal_signs, every_other
+  charge        and degree #                                                                half_degree
+  charge        every surface inside the ring reads #, every one outside #                  half_degree
+  charge        free faces: every surface around the core reads #, then is cut, then #, and half_degree
+  charge        held open on a ring of # a, energy in c#/a                                  tension
+  charge        let go, energy                                                              tension
+  check         degree: wrong readings of #                                                 degree_check
+  check         energies: largest relative difference of the five terms                     flux_check, wrong_way
+  check         forces: their work + the change of the energy, over the latter              current_check, flux_check, wrong_way
+  check         gauge: largest relative change of the five terms                            wrong_way
+  check         gauss: the law after # a/c, over its size before it was imposed             current_check
+  check         outside: a cube of half width # a                                           outside
+  check         points: wrong counts of # (found [#, #, #, #])                              half_points
+  check         two_body: distance, largest relative difference                             slow_fall
+  check         virial: ball, over its energy                                               steep_ball
+  check         virial: line, over its energy                                               steep_line
+  coulomb       and not what the same force and inertia give without delay and radiation (# drag
+  coulomb       energy in the box and at the walls over the start, farthest from #          flux, strong_pull
+  coulomb       let go at rest # a apart: distance after # a/c                              drag
+  coulomb       |E#| d/# pi c#, equal charges # a apart                                     flux
+  coulomb       |E#| d/# pi c#, opposite charges # a apart                                  flux
+  light         direction at the end, degrees                                               one_way
+  light         speed over c                                                                fast_light, glow, one_way
+  light         two that cross with E.B not zero add                                        glow
+  lorentz       energy over gamma M                                                         all_ways, short_gamma
+  lorentz       lines printed: # of the # that the row owes                                 lost_line
+  lorentz       speed over the speed given                                                  all_ways, heavy_lengths, short_gamma
+  lorentz       width across                                                                all_ways, heavy_lengths
+  lorentz       width along the path times gamma                                            all_ways, heavy_lengths, short_gamma
+  spin          one turn: odd for each of # axes                                            half_turn, lost_axis
+  spin          the state is a relaxed charge, and no point of a path is lost               lost_point, tension_spin
+  spin          two turns: even for each                                                    half_turn, lost_axis
+  stability     cooled down, energy over that of the ball                                   soft_current
+  stability     one charge at each reading, one every a/c                                   half_degree_shaken, lost_reading, soft_current
+
+34 of 34 spoiled places caught; 0 kinds of lines never OUT

@@ -1,0 +1,384 @@
+{
+ "spoiled": [
+  {
+   "name": "lost_line",
+   "row": "lorentz",
+   "file": "blind17.py",
+   "what": "a line that the row owes is not printed",
+   "caught": true,
+   "out": [
+    "lines printed: 6 of the 8 that the row owes"
+   ]
+  },
+  {
+   "name": "lost_axis",
+   "row": "spin",
+   "file": "class17.py",
+   "what": "eleven axes instead of twelve",
+   "caught": true,
+   "out": [
+    "one turn: odd for each of 12 axes",
+    "two turns: even for each"
+   ]
+  },
+  {
+   "name": "lost_point",
+   "row": "spin",
+   "file": "class17.py",
+   "what": "points of the path near an edge count as lost",
+   "caught": true,
+   "out": [
+    "the state is a relaxed charge, and no point of a path is lost"
+   ]
+  },
+  {
+   "name": "lost_reading",
+   "row": "stability",
+   "file": "rows17.py",
+   "what": "the shaken charge is read once less",
+   "caught": true,
+   "out": [
+    "one charge at each reading, one every a/c"
+   ]
+  },
+  {
+   "name": "equal_pair",
+   "row": "annihilation",
+   "file": "rows17.py",
+   "what": "two equal charges are let go",
+   "caught": true,
+   "out": [
+    "first time without a charge",
+    "one at each end at the start, none round both; read every a/c: none from 20 a/c on"
+   ]
+  },
+  {
+   "name": "every_other",
+   "row": "annihilation",
+   "file": "rows17.py",
+   "what": "only every other reading is made",
+   "caught": true,
+   "out": [
+    "first time without a charge",
+    "one at each end at the start, none round both; read every a/c: none from 20 a/c on",
+    "energy within 5 a of the middle at the end, over the start"
+   ]
+  },
+  {
+   "name": "tension",
+   "row": "charge",
+   "file": "eq17.c",
+   "what": "the axes 40 % softer than the formula of the ring is told",
+   "caught": true,
+   "out": [
+    "held open on a ring of 3.75 a, energy in c4/a",
+    "held open on a ring of 5.9 a, energy in c4/a",
+    "held open on a ring of 7.06 a, energy in c4/a",
+    "let go, energy"
+   ]
+  },
+  {
+   "name": "half_degree",
+   "row": "charge",
+   "file": "eq17.py",
+   "what": "the degree of a surface counted by half",
+   "caught": true,
+   "out": [
+    "every surface inside the ring reads 0, every one outside 1",
+    "and degree 1",
+    "free faces: every surface around the core reads 1, then is cut, then 0, and never anything else"
+   ]
+  },
+  {
+   "name": "flux",
+   "row": "coulomb",
+   "file": "eq17.c",
+   "what": "the energy of the flux read 3 % too large",
+   "caught": true,
+   "out": [
+    "|E12| d/16 pi c4, opposite charges 13.12 a apart",
+    "|E12| d/16 pi c4, equal charges 13.54 a apart",
+    "|E12| d/16 pi c4, opposite charges 17.18 a apart",
+    "|E12| d/16 pi c4, equal charges 17.42 a apart",
+    "energy in the box and at the walls over the start, farthest from 1"
+   ]
+  },
+  {
+   "name": "drag",
+   "row": "coulomb",
+   "file": "rows17.py",
+   "what": "a weak friction inside the box, booked as such",
+   "caught": true,
+   "out": [
+    "let go at rest 12.00 a apart: distance after 19 a/c",
+    "and not what the same force and inertia give without delay and radiation (15.53)"
+   ]
+  },
+  {
+   "name": "heavy_lengths",
+   "row": "lorentz",
+   "file": "eq17.c",
+   "what": "the tensor feels its slopes 17 % too weakly: its waves run slower than light",
+   "caught": true,
+   "out": [
+    "speed over the speed given",
+    "width along the path times gamma",
+    "width across",
+    "speed over the speed given",
+    "width along the path times gamma",
+    "width across"
+   ]
+  },
+  {
+   "name": "short_gamma",
+   "row": "lorentz",
+   "file": "eq17.py",
+   "what": "the thrown charge contracted by 60 % of what its speed asks",
+   "caught": true,
+   "out": [
+    "speed over the speed given",
+    "width along the path times gamma",
+    "speed over the speed given",
+    "width along the path times gamma",
+    "energy over gamma M"
+   ]
+  },
+  {
+   "name": "all_ways",
+   "row": "lorentz",
+   "file": "eq17.py",
+   "what": "the thrown charge contracted across its path as well",
+   "caught": true,
+   "out": [
+    "speed over the speed given",
+    "width along the path times gamma",
+    "width across",
+    "energy over gamma M",
+    "speed over the speed given",
+    "width along the path times gamma",
+    "width across",
+    "energy over gamma M"
+   ]
+  },
+  {
+   "name": "half_turn",
+   "row": "spin",
+   "file": "class17.py",
+   "what": "the axes turned by half a turn instead of a whole one",
+   "caught": true,
+   "out": [
+    "one turn: odd for each of 12 axes",
+    "two turns: even for each"
+   ]
+  },
+  {
+   "name": "tension_spin",
+   "row": "spin",
+   "file": "eq17.c",
+   "what": "the axes 40 % softer than the energy of the ball is told",
+   "caught": true,
+   "out": [
+    "the state is a relaxed charge, and no point of a path is lost"
+   ]
+  },
+  {
+   "name": "fast_light",
+   "row": "light",
+   "file": "eq17.c",
+   "what": "the pull of the curvature 5 % too strong",
+   "caught": true,
+   "out": [
+    "speed over c"
+   ]
+  },
+  {
+   "name": "one_way",
+   "row": "light",
+   "file": "eq17.c",
+   "what": "that pull 5 % too strong for links along z alone",
+   "caught": true,
+   "out": [
+    "speed over c",
+    "direction at the end, degrees"
+   ]
+  },
+  {
+   "name": "glow",
+   "row": "light",
+   "file": "eq17.c",
+   "what": "all links turn faster where the field along y is strong: light acts on light",
+   "caught": true,
+   "out": [
+    "speed over c",
+    "two that cross with E.B not zero add"
+   ]
+  },
+  {
+   "name": "soft_current",
+   "row": "stability",
+   "file": "eq17.c",
+   "what": "the turning axes push the connection the wrong way",
+   "caught": true,
+   "out": [
+    "one charge at each reading, one every a/c",
+    "cooled down, energy over that of the ball"
+   ]
+  },
+  {
+   "name": "half_degree_shaken",
+   "row": "stability",
+   "file": "eq17.py",
+   "what": "the degree of a surface counted by half",
+   "caught": true,
+   "out": [
+    "one charge at each reading, one every a/c"
+   ]
+  },
+  {
+   "name": "walls",
+   "row": "annihilation",
+   "file": "eq17.c",
+   "what": "what the walls take up booked 10 % too small for the connection",
+   "caught": true,
+   "out": [
+    "energy in the box and at the walls over the start, farthest from 1"
+   ]
+  },
+  {
+   "name": "equal_signs",
+   "row": "annihilation",
+   "file": "rows17.py",
+   "what": "two equal charges in place of opposite ones",
+   "caught": true,
+   "out": [
+    "first time without a charge",
+    "one at each end at the start, none round both; read every a/c: none from 20 a/c on"
+   ]
+  },
+  {
+   "name": "strong_pull",
+   "row": "coulomb",
+   "file": "eq17.c",
+   "what": "the pull of the curvature 1 % stronger than its energy says",
+   "caught": true,
+   "out": [
+    "energy in the box and at the walls over the start, farthest from 1"
+   ]
+  },
+  {
+   "name": "blink",
+   "row": "annihilation",
+   "file": "rows17.py",
+   "what": "the count of charges sees one more, at 25 a/c",
+   "caught": true,
+   "out": [
+    "one at each end at the start, none round both; read every a/c: none from 20 a/c on"
+   ]
+  },
+  {
+   "name": "whole_box",
+   "row": "annihilation",
+   "file": "rows17.py",
+   "what": "the energy near the middle summed over the whole box",
+   "caught": true,
+   "out": [
+    "energy within 5 a of the middle at the end, over the start"
+   ]
+  },
+  {
+   "name": "flux_check",
+   "row": "check",
+   "file": "eq17.c",
+   "what": "the energy of the flux read 3 % too large",
+   "caught": true,
+   "out": [
+    "energies: largest relative difference of the five terms",
+    "forces: their work + the change of the energy, over the latter"
+   ]
+  },
+  {
+   "name": "wrong_way",
+   "row": "check",
+   "file": "eq17.c",
+   "what": "in the energy, the next site brought here by the inverse rotation",
+   "caught": true,
+   "out": [
+    "energies: largest relative difference of the five terms",
+    "forces: their work + the change of the energy, over the latter",
+    "gauge: largest relative change of the five terms"
+   ]
+  },
+  {
+   "name": "current_check",
+   "row": "check",
+   "file": "eq17.c",
+   "what": "the turning axes push the connection the wrong way",
+   "caught": true,
+   "out": [
+    "forces: their work + the change of the energy, over the latter",
+    "gauss: the law after 3 a/c, over its size before it was imposed"
+   ]
+  },
+  {
+   "name": "degree_check",
+   "row": "check",
+   "file": "eq17.py",
+   "what": "the degree of a surface counted by half",
+   "caught": true,
+   "out": [
+    "degree: wrong readings of 32"
+   ]
+  },
+  {
+   "name": "half_points",
+   "row": "check",
+   "file": "eq17.py",
+   "what": "the degree of a small cube counted by half",
+   "caught": true,
+   "out": [
+    "points: wrong counts of 4 (found [0, 0, 0, 0])"
+   ]
+  },
+  {
+   "name": "outside",
+   "row": "check",
+   "file": "eq17.py",
+   "what": "the energy outside the box 0.5 % too small",
+   "caught": true,
+   "out": [
+    "outside: a cube of half width 7 a"
+   ]
+  },
+  {
+   "name": "steep_ball",
+   "row": "check",
+   "file": "radial17.py",
+   "what": "the potential 3 % too strong in the equation of the ball",
+   "caught": true,
+   "out": [
+    "virial: ball, over its energy"
+   ]
+  },
+  {
+   "name": "steep_line",
+   "row": "check",
+   "file": "radial17.py",
+   "what": "the potential 5 % too strong in one equation of the line",
+   "caught": true,
+   "out": [
+    "virial: line, over its energy"
+   ]
+  },
+  {
+   "name": "slow_fall",
+   "row": "check",
+   "file": "two_body17.py",
+   "what": "the force of the comparison falls as the power 1.98",
+   "caught": true,
+   "out": [
+    "two_body: distance, largest relative difference"
+   ]
+  }
+ ],
+ "never": []
+}

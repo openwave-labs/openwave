@@ -1,0 +1,74 @@
+blind test, seed 3372542408
+
+CHARGE
+   spacing 0.45 a, box 15.75 a; rings of [3.22, 5.33, 8.88] a, the middle one let go; a second box with free faces, the charge at [ 0.97 -2.13 -0.56]
+   expects: ring energies 40.99, 54.87, 83.46 +- 1 %; let go 31.97 +- 0.05; surfaces round the core read 1, are cut, read 0
+   in  held open on a ring of 3.22 a, energy in c4/a: 41.1635 (expected 40.9931 +- 0.4099)
+   in  held open on a ring of 5.33 a, energy in c4/a: 54.9141 (expected 54.8709 +- 0.5487)
+   in  held open on a ring of 8.88 a, energy in c4/a: 83.2179 (expected 83.4636 +- 0.8346)
+   in  every surface inside the ring reads 0, every one outside 1 
+   in  let go, energy: 31.9716 (expected 31.9700 +- 0.0500)
+   in  and degree 1 
+   in  free faces: every surface around the core reads 1, then is cut, then 0, and never anything else (64 readings)
+   -> RETURNED (7 of 7 lines inside their bars, 34 s)
+
+COULOMB
+   spacing 0.45 a, box 18.45 a; opposite and equal charges started [11.68, 15.75] a apart; then two equal ones let go from 12.42 a on the line [-0.68 -0.72  0.13], spacing 0.5 a, box 20 a, for 24 a/c
+   expects: the strength of the 1/d law at the distance that the run settles to: 1.023/0.998, 1.003/1.000 +- 0.007; for the pair let go: retarded electrodynamics from the distance at the start, +- 0.12 a
+   in  |E12| d/16 pi c4, opposite charges 11.37 a apart: 1.0292 (expected 1.0277 +- 0.0070)
+   in  |E12| d/16 pi c4, equal charges 11.93 a apart: 0.9992 (expected 0.9988 +- 0.0070)
+   in  |E12| d/16 pi c4, opposite charges 15.60 a apart: 1.0055 (expected 1.0036 +- 0.0070)
+   in  |E12| d/16 pi c4, equal charges 15.89 a apart: 1.0007 (expected 1.0000 +- 0.0070)
+   in  let go at rest 12.60 a apart: distance after 24 a/c: 18.0854 (expected 18.1339 +- 0.1200)
+   in  and not what the same force and inertia give without delay and radiation (17.58) (followed for 24 a/c)
+   in  energy in the box and at the walls over the start, farthest from 1: 1.0000 (expected 1.0000 +- 0.0001)
+   -> RETURNED (7 of 7 lines inside their bars, 41 s)
+
+LORENTZ
+   thrown at 0.443 c along [-0.089  0.402 -0.911] on spacing 0.5 a
+   expects: speed kept to 0.9900 +- 0.0015 (the loss is the grid's: it goes as h^2 and is largest along an axis of the grid), width 1/gamma and 1 across +- 0.009, E = gamma M +- 0.006
+   in  speed over the speed given: 0.9901 (expected 0.9900 +- 0.0015)
+   in  width along the path times gamma: 0.9980 (expected 1.0000 +- 0.0090)
+   in  width across: 0.9979 (expected 1.0000 +- 0.0090)
+   in  energy over gamma M: 0.9983 (expected 1.0000 +- 0.0060)
+   thrown at 0.545 c along [ 0.272  0.388 -0.88 ] on spacing 0.5 a
+   expects: speed kept to 0.9897 +- 0.0015 (the loss is the grid's: it goes as h^2 and is largest along an axis of the grid), width 1/gamma and 1 across +- 0.009, E = gamma M +- 0.006
+   in  speed over the speed given: 0.9894 (expected 0.9897 +- 0.0015)
+   in  width along the path times gamma: 0.9956 (expected 1.0000 +- 0.0090)
+   in  width across: 0.9964 (expected 1.0000 +- 0.0090)
+   in  energy over gamma M: 0.9972 (expected 1.0000 +- 0.0060)
+   -> RETURNED (8 of 8 lines inside their bars, 5 s)
+
+SPIN
+   a tilted ring shaken with random numbers 265742, spacing 0.5 a, relaxed; its axes turned as a whole about 12 random directions
+   expects: odd class for one turn, even for two, for all 12
+   in  one turn: odd for each of 12 axes [-1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, -1]
+   in  two turns: even for each [-2, 2, -2, 2, -2, -2, 2, 2, 2, -2, -2, -2]
+   in  the state is a relaxed charge, and no point of a path is lost (E 31.985, degree 11, 0 lost)
+   -> RETURNED (3 of 3 lines inside their bars, 4 s)
+
+LIGHT
+   a pulse polarized at 42.1 degrees, spacing 0.45 a
+   expects: speed 0.9948 c +- 0.002 (1 without the grid), direction kept to 0.1 degrees; two pulses that cross add to 1e-3
+   in  speed over c: 0.9942 (expected 0.9948 +- 0.0020)
+   in  direction at the end, degrees: 42.1004 (expected 42.1000 +- 0.1000)
+   in  two that cross with E.B not zero add (to 9e-05 of the field)
+   -> RETURNED (3 of 3 lines inside their bars, 3 s)
+
+STABILITY
+   shaken in all components with 92 % of its energy, random numbers 683239, spacing 0.45 a
+   expects: one charge at every reading; cooled down, back to the ball within 0.2 %
+   in  one charge at each reading, one every a/c (14 readings)
+   in  cooled down, energy over that of the ball: 1.0000 (expected 1.0000 +- 0.0020)
+   -> RETURNED (2 of 2 lines inside their bars, 17 s)
+
+ANNIHILATION
+   opposite charges from rest 9.45 a apart on the line [-0.27 -0.74  0.62], spacing 0.5 a, box 15 a
+   expects: no charge left at 10 +- 3 a/c, and none from 20 to 36 a/c; a quarter of the energy at most left near the middle; energy kept to 1.2 %
+   in  first time without a charge: 10.0000 (expected 9.8000 +- 3.0000)
+   in  one at each end at the start, none round both; read every a/c: none from 20 a/c on (surfaces at the start 110, last seen at 9.0)
+   in  energy within 5 a of the middle at the end, over the start: 0.1276 (expected 0.1250 +- 0.1250)
+   in  energy in the box and at the walls over the start, farthest from 1: 1.0033 (expected 1.0000 +- 0.0120)
+   -> RETURNED (4 of 4 lines inside their bars, 21 s)
+
+seed 3372542408: returned charge, coulomb, lorentz, spin, light, stability, annihilation; not returned none; 125 s

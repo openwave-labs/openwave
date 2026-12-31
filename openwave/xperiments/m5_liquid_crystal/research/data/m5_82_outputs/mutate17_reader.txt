@@ -1,0 +1,12 @@
+charge: 19 of 19 lines failed at least once in 3412 changes
+coulomb: 11 of 11 lines failed at least once in 142 changes
+release: 3 of 3 lines failed at least once in 26 changes
+lorentz: 20 of 20 lines failed at least once in 1237 changes
+spin: 5 of 5 lines failed at least once in 91 changes
+light: 6 of 6 lines failed at least once in 26 changes
+stability: 2 of 2 lines failed at least once in 82 changes
+annihilation: 4 of 4 lines failed at least once in 409 changes
+
+70 lines, 0 never fail
+
+records that are not whole: 809 of 809 noticed

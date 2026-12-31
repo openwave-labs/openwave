@@ -1,0 +1,257 @@
+{
+ "seed": 3372542408,
+ "lines": [
+  {
+   "row": "charge",
+   "what": "held open on a ring of 3.22 a, energy in c4/a",
+   "value": 41.16352185096221,
+   "predicted": 40.993117335712235,
+   "bar": 0.40993117335712237,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "held open on a ring of 5.33 a, energy in c4/a",
+   "value": 54.91409360204863,
+   "predicted": 54.870890432769585,
+   "bar": 0.5487089043276958,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "held open on a ring of 8.88 a, energy in c4/a",
+   "value": 83.21785515204783,
+   "predicted": 83.46363985470458,
+   "bar": 0.8346363985470459,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "every surface inside the ring reads 0, every one outside 1",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "let go, energy",
+   "value": 31.971585121222,
+   "predicted": 31.97,
+   "bar": 0.05,
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "and degree 1",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "charge",
+   "what": "free faces: every surface around the core reads 1, then is cut, then 0, and never anything else",
+   "value": "(64 readings)",
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "|E12| d/16 pi c4, opposite charges 11.37 a apart",
+   "value": 1.0291867217768067,
+   "predicted": 1.0276764068554574,
+   "bar": 0.007,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "|E12| d/16 pi c4, equal charges 11.93 a apart",
+   "value": 0.9991560642022564,
+   "predicted": 0.9987665266704193,
+   "bar": 0.007,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "|E12| d/16 pi c4, opposite charges 15.60 a apart",
+   "value": 1.0054860666666523,
+   "predicted": 1.003609140084339,
+   "bar": 0.007,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "|E12| d/16 pi c4, equal charges 15.89 a apart",
+   "value": 1.0006545555666568,
+   "predicted": 0.9999515774186358,
+   "bar": 0.007,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "let go at rest 12.60 a apart: distance after 24 a/c",
+   "value": 18.08538799318073,
+   "predicted": 18.133875076145962,
+   "bar": 0.12,
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "and not what the same force and inertia give without delay and radiation (17.58)",
+   "value": "(followed for 24 a/c)",
+   "ok": true
+  },
+  {
+   "row": "coulomb",
+   "what": "energy in the box and at the walls over the start, farthest from 1",
+   "value": 1.0000004339384376,
+   "predicted": 1.0,
+   "bar": 0.0001,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "speed over the speed given",
+   "value": 0.9900841368229106,
+   "predicted": 0.9899671540936776,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "width along the path times gamma",
+   "value": 0.9980411836023804,
+   "predicted": 1.0,
+   "bar": 0.009,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "width across",
+   "value": 0.9979134212493805,
+   "predicted": 1.0,
+   "bar": 0.009,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "energy over gamma M",
+   "value": 0.9982992469167588,
+   "predicted": 1.0,
+   "bar": 0.006,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "speed over the speed given",
+   "value": 0.9894376694913916,
+   "predicted": 0.9896780094870086,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "width along the path times gamma",
+   "value": 0.9955516600382801,
+   "predicted": 1.0,
+   "bar": 0.009,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "width across",
+   "value": 0.9964021150046168,
+   "predicted": 1.0,
+   "bar": 0.009,
+   "ok": true
+  },
+  {
+   "row": "lorentz",
+   "what": "energy over gamma M",
+   "value": 0.9972032723295872,
+   "predicted": 1.0,
+   "bar": 0.006,
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "one turn: odd for each of 12 axes",
+   "value": "[-1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, -1]",
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "two turns: even for each",
+   "value": "[-2, 2, -2, 2, -2, -2, 2, 2, 2, -2, -2, -2]",
+   "ok": true
+  },
+  {
+   "row": "spin",
+   "what": "the state is a relaxed charge, and no point of a path is lost",
+   "value": "(E 31.985, degree 11, 0 lost)",
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "speed over c",
+   "value": 0.9942078895208605,
+   "predicted": 0.9947990027246306,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "direction at the end, degrees",
+   "value": 42.10039431714287,
+   "predicted": 42.1,
+   "bar": 0.1,
+   "ok": true
+  },
+  {
+   "row": "light",
+   "what": "two that cross with E.B not zero add",
+   "value": "(to 9e-05 of the field)",
+   "ok": true
+  },
+  {
+   "row": "stability",
+   "what": "one charge at each reading, one every a/c",
+   "value": "(14 readings)",
+   "ok": true
+  },
+  {
+   "row": "stability",
+   "what": "cooled down, energy over that of the ball",
+   "value": 1.0000485964008154,
+   "predicted": 1.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "first time without a charge",
+   "value": 10.0,
+   "predicted": 9.799999999999997,
+   "bar": 3.0,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "one at each end at the start, none round both; read every a/c: none from 20 a/c on",
+   "value": "(surfaces at the start 110, last seen at 9.0)",
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "energy within 5 a of the middle at the end, over the start",
+   "value": 0.127614729079811,
+   "predicted": 0.125,
+   "bar": 0.125,
+   "ok": true
+  },
+  {
+   "row": "annihilation",
+   "what": "energy in the box and at the walls over the start, farthest from 1",
+   "value": 1.0033444237867795,
+   "predicted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+M5.82, registered run with the files of merge commit c904e9c86d867890b672593cb252f0582327e145
+machine: AMD Ryzen 9 5950X 16-Core Processor, 32 threads seen, Linux 6.8.0-149-generic in a virtual machine
+compiler: gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+Python 3.10.12, NumPy and SciPy 2.2.6 1.15.3
+2026-12-31 15:50:56 UTC  11 of 11 files of m5_82 have the digest that the task page prints
+part_a and outputs were empty at the start
+2026-12-31 15:50:56 UTC  start: OMP_NUM_THREADS=16 python3 record17.py run BASE/part_a
+2026-12-31 16:05:47 UTC  end, exit code 0, 891 s, output in part_a_run.txt
+2026-12-31 16:05:47 UTC  start: OMP_NUM_THREADS=16 python3 record17.py read BASE/part_a --json BASE/part_a/lines.json
+2026-12-31 16:05:48 UTC  end, exit code 0, 1 s, output in part_a_read.txt
+2026-12-31 16:05:48 UTC  start: OMP_NUM_THREADS=8 python3 blind17.py 3372542408 --json BASE/outputs/part_b_3372542408_run1.json
+2026-12-31 16:07:24 UTC  end, exit code 0, 97 s, output in part_b_3372542408_run1.txt
+2026-12-31 16:07:24 UTC  start: OMP_NUM_THREADS=2 python3 mutate17.py reader BASE/part_a --json BASE/outputs/mutate17_reader.json
+2026-12-31 16:07:30 UTC  end, exit code 0, 5 s, output in mutate17_reader.txt
+2026-12-31 16:07:30 UTC  11 of 11 files of m5_82 have the digest that the task page prints

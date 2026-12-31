@@ -1,0 +1,29 @@
+part 1: the record against itself and against the plan
+ok   receipt: 47 outputs, each with its digest
+ok   receipt: no file of the outputs folder is unlisted | 47
+ok   programs: eleven digests on the task page | 11
+ok   programs: the files in this tree equal the task page
+ok   programs: the files at the merge commit of the plan equal the task page
+ok   programs: the receipt's digests equal the task page
+ok   part A: 70 lines, all inside, 8 groups MET, no record not whole
+ok   part A: the share of the bar computed here is below 1 on every line with a bar | 58 lines, largest 0.953
+ok   record from before the merge: the same 70 lines and verdicts
+ok   record from before the merge: no value moved by more than 4.3e-07 of its bar | 4.27e-07
+ok   raw records of part A: 36 jobs, with the same entries as the stored results from before the merge | 3304 numbers, 451 other entries, 0 of them differ
+ok   raw records of part A: no number differs by more than 1e-09 of its size (the stored copy keeps ten digits) | largest 5.0e-10 on 3060 numbers; 244 numbers below 1e-09 differ by at most 3.3e-16
+ok   armed: a raw number moved by a millionth of its size is seen | 1.0e-06
+ok   part B: integer 3372542408, 34 lines, all inside
+ok   part B: the share of the bar computed here is below 1 on every line with a bar | 24 lines, largest 0.494
+ok   part B: the printed output has 34 lines inside, 7 rows RETURNED and none not returned
+ok   findings: 70 rows for part A and 34 for part B | 70, 34
+ok   findings: every share of the part A table equals the share computed here | 0 differ
+ok   findings: every value and share of the part B table equals the record, to the printed digits | 0 differ
+part 2: the maintainers' rerun of part B against the author's output
+ok   rerun: the same integer and 34 lines
+ok   rerun: the same row, text, expectation and bar on every line
+ok   rerun: every line inside its bar | 34 of 34
+ok   rerun: no value differs from the author's by more than 1e-06 of its bar | largest 9.4e-10, on 24 lines with a value and a bar
+     rerun: the line closest to its bar is at 0.494 of it
+ok   rerun: the printed output equals the author's apart from run times | 74 lines, 0 differ
+ok   armed: a value moved by a thousandth of its bar is seen | 1.0e-03
+25 of 25 checks ok
