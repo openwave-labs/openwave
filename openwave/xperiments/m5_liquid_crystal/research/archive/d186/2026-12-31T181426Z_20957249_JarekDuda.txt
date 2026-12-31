@@ -1,0 +1,28 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20957249
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20957249
+author: JarekDuda
+posted: 2026-12-31T18:14:26Z
+version: as first posted
+sha256: 154c687019d6941978695216e6878f16a37eda263345a268b32bbff987797096
+archived: 2026-12-31
+==== verbatim text below this line ====
+**LdGS chain 13.0** is on Zenodo: https://doi.org/10.5281/zenodo.25397022
+
+2026 ends with a step from guessing towards deriving. A new section (10.6) asks where quantum electrodynamics comes from in this model:
+
+- **One sum.** All histories of one axis, with one term in the action, can be rewritten as light plus lines of charge. Derived: −¼F², gauge freedom, whole and conserved charge, one coupling for all, antiparticles. Put in: α, the mass, the half turn with its sign, and that all coverings count alike.
+- **Light in closed form.** Maxwell's free field; the first departure is e^(−π/4α), about 10⁻⁴⁷ at α = 1/137.
+- **The electron's g without drawing a diagram.** g/2 = 1.001 159 652 19(4), measured 1.001 159 652 180 59(13). Every charge of spin ½ gets this g from light, so this tests the translation; it does not single out our field.
+- **Still to derive.** A table goes through the rest of the Standard Model and gravity: the sign of the half turn, the weak force's left hand, three colours, the masses.
+
+Sol, another AI system, confirmed the light formula and the arithmetic of the sum. The program for g has been run only by us so far: folder `checks_v110/b521` in the source, `python3 check521.py`, two minutes. A second run, or better a second program, would help.
+
+**M5.82, the registered run** (merge c904e9c, your integer 3372542408, pinned files, empty folders): part A 70 of 70 lines, all eight groups MET; part B 34 of 34 lines, all seven rows RETURNED, the closest at 49 % of its bar. The raw files and the findings page are in https://github.com/openwave-labs/openwave/pull/870. Thank you for two careful reviews of the plan.
+
+**Next plans:** M5.83, the sum over the histories of one axis (light, the field of two charges at rest, the charge's own wave, the running strength), and M5.84, waves with a mass. As you wrote on 30 December, whether a sum can answer a row is for the review of a plan, so M5.83 will ask there. No mark is asked for in this post.
+
+Happy nonperturbative 2027!
+
+<img width="2160" height="2700" alt="LdGS_QED_derived_v13-0" src="https://github.com/user-attachments/assets/3744509e-6412-4898-9a3c-c20f051cf1a9" />
