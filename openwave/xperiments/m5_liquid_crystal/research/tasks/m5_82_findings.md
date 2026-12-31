@@ -158,7 +158,7 @@ Against the author's record from before the merge ([`m5_82_author_record.json`](
 
 ## 6. The last table of `mutate17.py programs`
 
-```
+```text
 kinds of lines, and the spoiled places that turned them OUT
   annihilation  energy in the box and at the walls over the start, farthest from #          walls
   annihilation  energy within # a of the middle at the end, over the start                  every_other, whole_box
