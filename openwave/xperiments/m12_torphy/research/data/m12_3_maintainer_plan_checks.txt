@@ -1,0 +1,43 @@
+part 1: the page
+ok   section 8: 23 digests, equal to the inventory of the canonical page name by name | 23 rows, 23 lines
+ok   armed: one altered digit of one digest is seen
+ok   pin of the solver: on the plan and on the canonical page
+ok   pin of the inventory file: on the plan and on the canonical page
+ok   pin of the commit: on the plan and on the canonical page
+ok   section 7: 50,400 primary and 4,200 free steps | 50400, 4200
+ok   section 7: 774 frames over 14 runs | {18: 333, 24: 441}
+ok   section 7: 1,028,920,320 bytes | 1028920320
+     section 7: evolution at 0.06 and 0.15 s per step comes to 1.69 CPU hours
+ok   section 5: 515 sites in the closed ball of radius 5, at most 8.84 percent | 515, 8.831
+ok   27 sites lie within sqrt(3) of a center (the shells below radius 2) | 27
+part 2: one cube
+ok   armed: a small flat cube carries edge^3 / (2 pi^2) | ratio 0.999800
+ok   armed: the mirrored cube carries the negative
+     edge certificate, dot above sqrt(3)/2: largest cube degree found 0.00841; 27 cubes hold at most 0.227
+     chart, dot above 0.6: largest cube degree found 0.06956; 27 cubes hold at most 1.878
+ok   under the edge certificate 27 cubes stay below the 0.5 that a half radius below 2 needs | 0.227
+ok   under the chart alone they do not | 1.878
+part 3: the two rest states
+ok   rest_18: digest and length | 653184 bytes
+ok   rest_18: zero momentum and zero phase
+ok   rest_18: steepest link, against the receipt | dot 0.920766, 22.96 degrees (certificate 30.00, chart 53.13)
+ok   rest_18: total degree | 1.000000000000
+ok   rest_18: B5, against the receipt | here 0.69686162, receipt 0.69686162
+ok   rest_18: B7, against the receipt | here 0.94234057, receipt 0.94234057
+ok   rest_18: A5, against the receipt | here 0.68852475, receipt 0.68852475
+ok   rest_18: R50B_min, against the receipt | here 4.12310563, receipt 4.12310563
+     rest_18: largest cube degree 0.00354; the 27 cubes within sqrt(3) of the center hold 0.0825 of 1.0121
+     rest_18: scores of the receipt: A5 0.6885, B5 0.6969, B7 0.9423, H5 0.5821, H7 0.8186, R50B_max 4.1231, R50B_min 4.1231, R50H_max 4.4721, R50H_min 4.4721
+ok   rest_18: armed, a center moved by one site changes B5 beyond the tolerance | B5 0.675090, a change of -0.0218 (step limit 0.02)
+ok   rest_24: digest and length | 1548288 bytes
+ok   rest_24: zero momentum and zero phase
+ok   rest_24: steepest link, against the receipt | dot 0.930965, 21.41 degrees (certificate 30.00, chart 53.13)
+ok   rest_24: total degree | 1.000000000000
+ok   rest_24: B5, against the receipt | here 0.61227351, receipt 0.61227351
+ok   rest_24: B7, against the receipt | here 0.88018744, receipt 0.88018744
+ok   rest_24: A5, against the receipt | here 0.60968380, receipt 0.60968380
+ok   rest_24: R50B_min, against the receipt | here 4.35889894, receipt 4.35889894
+     rest_24: largest cube degree 0.00284; the 27 cubes within sqrt(3) of the center hold 0.0672 of 1.0042
+     rest_24: scores of the receipt: A5 0.6097, B5 0.6123, B7 0.8802, H5 0.5136, H7 0.7514, R50B_max 4.3589, R50B_min 4.3589, R50H_max 5.0000, R50H_min 5.0000
+ok   rest_24: armed, a center moved by one site changes B5 beyond the tolerance | B5 0.593861, a change of -0.0184 (step limit 0.02)
+32 of 32 checks ok

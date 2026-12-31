@@ -17,7 +17,7 @@ The [design log](m12_3_design_log.md) records the prior evidence and the decisio
 
 ## 3. Fixed preparations
 
-For $n=18,24$, use one pinned, centered positive-degree rest state $(U_*,0,0,E_*)$ each, with energy $H_*$, compensation $-1/n^3$ and $q=1/2$. Center the energy maximum at the origin and use the orientation in the pinned file. Require independently checked stationarity modulo gauge to $10^{-10}$ in the maximum norm, $20\le H_*\le24.4$ and the chart, degree, Gauss and initial localization checks below. Establish rest-state qualification on the non-reserved static files, before composing any kick. The primary generator reads their bytes and never minimizes a disturbed state.
+For $`n=18,24`$, use one pinned, centered positive-degree rest state $`(U_*,0,0,E_*)`$ each, with energy $`H_*`$, compensation $`-1/n^3`$ and $`q=1/2`$. Center the energy maximum at the origin and use the orientation in the pinned file. Require independently checked stationarity modulo gauge to $`10^{-10}`$ in the maximum norm, $`20\le H_*\le24.4`$ and the chart, degree, Gauss and initial localization checks below. Establish rest-state qualification on the non-reserved static files, before composing any kick. The primary generator reads their bytes and never minimizes a disturbed state.
 
 For a real three-position $r$ in lattice units use
 
@@ -26,14 +26,14 @@ g_a(r)=\exp\left[\left(\frac n{2\pi a}\right)^2\sum_{b=1}^3(\cos(2\pi r_b/n)-1)\
 s_b(r)=\sin(2\pi r_b/n).
 $$
 
-Take $r=i+(1/2,1/2,1/2)$ on dual sites. Write $\Pi=I-U_*U_*^T$ sitewise, $e_0,e_1,e_2,e_3$ for the scalar-first quaternion basis, and normalize an entire array by its Euclidean norm. Use two different directions per box
+Take $`r=i+(1/2,1/2,1/2)`$ on dual sites. Write $`\Pi=I-U_*U_*^T`$ sitewise, $`e_0,e_1,e_2,e_3`$ for the scalar-first quaternion basis, and normalize an entire array by its Euclidean norm. Use two different directions per box
 
 - **C-R** uses $p=g_{3.6}(r)\Pi e_0$.
 - **C-A** uses $p=g_{3.6}(r)[(1+0.35s_1-0.21s_2)\Pi e_0+0.23s_3\Pi e_1+0.17s_1\Pi e_2]$. It breaks reflection symmetry and excites internal directions. Apply no symmetry projection in time.
 
-For both arms keep $U_*,E_*$. At the outgoing link midpoint $r=i+\hat a/2$ set $t_{ia}=(2,-3,1)_a\,g_{2.25}(r)$, $\Delta=0.02H_*$ and $\theta=\sqrt{0.4\Delta/J}\,t/\|Ct\|_2$. With the **full** nonlinear field cost define $\delta W=W(\theta,E_*)-W(0,E_*)$ and $P=\sqrt{2\alpha(\Delta-\delta W)}\,p/\|p\|_2$. Here $0\le\delta W\le0.2\Delta$ by $1-\cos x\le x^2/2$. The impulse is nonzero and preserves the initial Gauss law. Require positive launch energy at most 25, nonzero denominators, $|H/H_*-1.02|\le10^{-11}$ and all launch checks. The amplitude is fixed ahead of the run.
+For both arms keep $`U_*,E_*`$. At the outgoing link midpoint $`r=i+\hat a/2`$ set $`t_{ia}=(2,-3,1)_a\,g_{2.25}(r)`$, $`\Delta=0.02H_*`$ and $`\theta=\sqrt{0.4\Delta/J}\,t/\|Ct\|_2`$. With the **full** nonlinear field cost define $`\delta W=W(\theta,E_*)-W(0,E_*)`$ and $`P=\sqrt{2\alpha(\Delta-\delta W)}\,p/\|p\|_2`$. Here $`0\le\delta W\le0.2\Delta`$ by $`1-\cos x\le x^2/2`$. The impulse is nonzero and preserves the initial Gauss law. Require positive launch energy at most 25, nonzero denominators, $`|H/H_*-1.02|\le10^{-11}`$ and all launch checks. The amplitude is fixed ahead of the run.
 
-**Free control F** on both volumes uses constant $U=e_0$, $\theta=E=0$, sector 0 and $P=\sqrt{2\alpha\Delta}\,p/\|p\|_2$ with $p=(g_{1.8}-\langle g_{1.8}\rangle)e_1$ on dual sites. This tests spreading at the same added energy. All values lie on one great circle, suppressing the area cost. This arm does not match the total charged energy or isolate a unique stabilizer.
+**Free control F** on both volumes uses constant $`U=e_0`$, $`\theta=E=0`$, sector 0 and $`P=\sqrt{2\alpha\Delta}\,p/\|p\|_2`$ with $`p=(g_{1.8}-\langle g_{1.8}\rangle)e_1`$ on dual sites. This tests spreading at the same added energy. All values lie on one great circle, suppressing the area cost. This arm does not match the total charged energy or isolate a unique stabilizer.
 
 ## 4. Evolution and validation
 
