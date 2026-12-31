@@ -1,0 +1,28 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20942800
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20942800
+author: JarekDuda
+posted: 2026-12-31T09:13:15Z
+version: as first posted
+sha256: 7e4971308c8c89ce3776abefa5dddc147a89e1ca6fa654869424c4b438fbf7a1
+archived: 2026-12-31
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p><strong>LdGS chain 12.1</strong> is on Zenodo: https://doi.org/10.5281/zenodo.25397022</p>
+<p>Three rows of the 31 criteria improve by our own runs. None is registered here yet, and OpenWave's own runs decide:</p>
+
+criterion | 12.0 | 12.1 | what comes out
+-- | -- | -- | --
+magnetic moment | ! | !! | what the axis' own light adds: 0.99999(1) α/2π, so g = 2.0023 (first order, sum over histories)
+de Broglie clock | ! | !! | rate of the phase at rest over the inertia: 1.0000003 as the cells go to zero (first order in light, imaginary time); over all our runs, not for one action
+Newton limit | ! | !! | 1/r² and the pull of all of E/c²; over all our runs, not for one action
+
+
+<p>Put in: α, the half turn, one mass, and for gravity Einstein's term and G.</p>
+<p>Also new: one light for electrons and pions in one action (Eq. 17a). No small change lowers the energy of the round charge there (J ≤ 5), and an electron and a charge of the other kind attract by Coulomb's law to 0.1 %.</p>
+<p>For the platform: M5.82 (the charge of Eq. 17) is https://github.com/openwave-labs/openwave/pull/867. M5.83 (the sum over histories, with the moment) and M5.84 (waves with a mass) are ready and follow after its merge.</p>
+<p>These are our own marks. Checked before release by Neon, Qwen and Sol; Neon would give ! instead of !! to the moment for one action.</p>
+<p>Which of the three marks would you not give, and why?</p></body></html><!--EndFragment-->
+</body>
+</html>
