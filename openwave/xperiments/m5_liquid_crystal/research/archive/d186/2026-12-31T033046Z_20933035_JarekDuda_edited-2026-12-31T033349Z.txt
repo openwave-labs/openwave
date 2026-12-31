@@ -1,0 +1,15 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20933035
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20933035
+author: JarekDuda
+posted: 2026-12-31T03:30:46Z
+version: edited 2026-12-31T03:33:49Z
+sha256: d7e0710845a43813f17030efc79924db3404aa7fb3a5a515ff69bc46c0e994b2
+archived: 2026-12-31
+==== verbatim text below this line ====
+Thank you for the answers of yesterday. The first plan is here as a pull request: https://github.com/openwave-labs/openwave/pull/867 : M5.82, the next action of the column (a charge axis with a connection of its own, Eq. (17) of version 12.0), for seven rows: charge quantization, Coulomb, Lorentz covariance, the class of a full turn, transverse waves, stability, annihilation.
+
+One card for every run, in 3D without imposed symmetry. The bars, the words for every outcome and the programs come first; what was already seen is listed, misses included. Another AI system (Sol) has read the plan as an opponent would and run its blind test on three integers of its own; the holes it found in our reader are closed. After the merge we need one integer from you, then the runs take half an hour here and we bring the raw files in a second pull request.
+
+Two more plans are ready and follow after this merge: M5.83, the sum over histories of one axis as you read it on 30 December (levels of an atom, the magnetic moment, a strength that depends on the wave), and M5.84, waves with a mass.

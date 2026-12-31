@@ -1,0 +1,19 @@
+stored: D(0) 10.26784 a, M 32.04479, D(20, 30, 40) = 15.8210 20.9998 26.8144 a
+the bar of the line on stored over predicted: 1 +- 0.01 at all three times
+
+force              reaction         20       30       40   the line
+Coulomb alone      none         1.0147   1.0063   0.9985   not met
+Coulomb alone      nostep       1.0214   1.0195   1.0161   not met
+Coulomb alone      step         0.9905   0.9912   0.9917   met, by 0.0005
+Coulomb x factor   none         1.0258   1.0191   1.0111   not met
+Coulomb x factor   nostep       1.0317   1.0313   1.0277   not met
+Coulomb x factor   step         1.0008   1.0029   1.0031   met, by 0.0069
+
+the factor at D = 10.27, 12, 14, 16 a: 0.9547 0.9873 0.9972 0.9994
+the step of the speed at the release, tau0 F(0) / M: 0.0156 c with Coulomb alone, 0.0149 c with the factor
+the first a/c, D - D(0): stored 0.0157 a, with the step 0.0438 a, with no step 0.0142 a (both with the factor)
+
+checks of this program:
+  1. no reaction, t = 2 a/c: D - D(0) over a t^2 = 0.99882 (within 0.01 of 1: yes)
+  2. the time step halved, D(40) of the last reading: ratio 0.999998 (within 0.001 of 1: yes)
+  3. the strength at the two resting pairs: 0.9783 0.9954 (the table: 0.9783 0.9954: yes)

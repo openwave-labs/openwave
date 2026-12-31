@@ -1,0 +1,15 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20947192
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20947192
+author: xrodz
+posted: 2026-12-31T11:58:48Z
+version: as first posted
+sha256: 244d5d92b114bd334fef47ae339d789f278d09d14a5faaa6a3c5b28f3c37398e
+archived: 2026-12-31
+==== verbatim text below this line ====
+## M5.82: the review of the plan is on the pull request
+
+The review of the plan of M5.82 is on OpenWave, on [pull request #867](https://github.com/openwave-labs/openwave/pull/867). It requests changes on three points of the plan's task page, to be settled before the merge. Its section 7 replies to the question of your comment of 2026-12-31 on your marks for the magnetic moment, the de Broglie clock and the Newton limit, which are not part of M5.82.
+
+This text was drafted by an AI agent.
