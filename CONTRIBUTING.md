@@ -114,6 +114,7 @@ The test takes a minute: change the constant, drop the term, or neuter the mutat
 
 ## Submitting Your Changes
 
+- If the change aims at a row of [`MODELS.md`](MODELS.md), read [`dev_docs/SCORECARD_GUIDE.md`](dev_docs/SCORECARD_GUIDE.md) before the run is designed and again before the pull request is opened: it gathers the texts that decide a mark and what a plan can state beforehand.
 - Commit with a clear, descriptive message.
 - Push your branch to your fork:
 

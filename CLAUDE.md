@@ -19,7 +19,7 @@ OpenWave investigates, in one integrated simulator, four primary domains: **matt
 | # | Doc | What it is |
 | --- | --- | --- |
 | 1 | [`README.md`](README.md) | What OpenWave is: scope, scientific position, installation, the model roster, contributors |
-| 2 | [`MODELS.md`](MODELS.md) | **The coverage matrix**: which model is validated on which shared criterion. Icons at a glance, then one results table per model whose every row links the runnable script or research note that earned it |
+| 2 | [`MODELS.md`](MODELS.md) | **The coverage matrix**: which model is validated on which shared criterion. Icons at a glance, then one results table per model whose every row links the runnable script or research note that earned it. Before planning a run aimed at one of its rows, read row 18 |
 | 3 | [`AI_HYGIENE.md`](AI_HYGIENE.md) | **MANDATORY.** The AI-collaboration contract and the adversarial-audit cardinal rule |
 | 4 | `CLAUDE.md` | This file: repository layout, conventions, standards, and this doc map |
 | 5 | [`TUTORIAL.md`](TUTORIAL.md) | The contributor path: setup, run a simulation, test an existing model, open a PR |
@@ -35,6 +35,7 @@ OpenWave investigates, in one integrated simulator, four primary domains: **matt
 | 15 | `openwave/xperiments/<model>/__M<x>_model_briefing.md` | Each column's own front door: identity, profile, honest status, help wanted |
 | 16 | `openwave/xperiments/<model>/research/` | **The results of record**: roadmaps, question trackers, task documents, findings, scripts, data, plots |
 | 17 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community expectations |
+| 18 | [`dev_docs/SCORECARD_GUIDE.md`](dev_docs/SCORECARD_GUIDE.md) | **Read when planning a task or a pull request aimed at a `MODELS.md` row**, before the run is designed: the texts that decide a mark, declared against returned, what a plan can state so that the result is read as meant, the path through a plan and a results pull request, and the 31 rows one by one |
 
 Claims about this repository that cannot be traced to a runnable script or a research note under row 16 are not claims of this repository.
 

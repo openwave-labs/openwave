@@ -402,7 +402,7 @@ The one tracked artifact in `theory/` is `_CITATIONS.md`. It is the durable reco
 
 ### 3.5 Setup and the first pull request
 
-The canonical, always-current setup is [`CONTRIBUTING.md`](CONTRIBUTING.md). The short path:
+The canonical, always-current setup is [`CONTRIBUTING.md`](CONTRIBUTING.md). For every task after the first that aims at a row of the comparison table, [`dev_docs/SCORECARD_GUIDE.md`](dev_docs/SCORECARD_GUIDE.md) is the page to read while the run is planned. The short path:
 
 ```bash
 # 1. Fork the repo on GitHub (all work happens on the fork; there is no direct push).
@@ -484,6 +484,7 @@ A criterion is scored at one of those four in the [`MODELS.md`](MODELS.md) table
 | [`AI_HYGIENE.md`](AI_HYGIENE.md) | The AI-collaboration contract (read before any AI-assisted work here) |
 | [`m5_liquid_crystal/__M5_model_briefing.md`](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | The model-briefing template (section 3.3), a worked one-pager to copy |
 | [`m7_hydroboros/theory/_CITATIONS.md`](openwave/xperiments/m7_hydroboros/theory/_CITATIONS.md) | The theory-corpus citations template (section 3.4) |
+| [`dev_docs/SCORECARD_GUIDE.md`](dev_docs/SCORECARD_GUIDE.md) | Before a run aimed at a row of the comparison table: the texts that decide a mark, how to design the run, and how to carry it through a plan and a results pull request |
 | [`dev_docs/CROSS_MODEL_TESTING.md`](dev_docs/CROSS_MODEL_TESTING.md) | If the program tests another column's field family: what structure may be assumed, how a soldered family is scored, and how author-gated questions are routed |
 | [`dev_docs/METHOD_NOTE.md`](dev_docs/METHOD_NOTE.md) | The reporting standard for a substantive result: equations first, equation-to-code map, adversarial audit recorded |
 | [`dev_docs/AUTHOR_INVITATION.md`](dev_docs/AUTHOR_INVITATION.md) | Maintainer-side: the outreach that precedes this page. What an invitation to a model author should carry, with one real message kept as a reference |
