@@ -80,7 +80,7 @@ Order at a machine: `python3 check17.py` (one minute), `python3 mutate17.py prog
 
 ## 4. Part A: runs at fixed settings
 
-`python3 record17.py run OUT` makes 36 files: about five core-hours, ten minutes on 16 cores, at most 1 GB of memory. `python3 record17.py read OUT` prints the lines below. Before any bar the reader holds each record against the card of its job: the settings, every reading that is due, finite numbers, the job's name. A record that is missing, cut short, made with another card or not readable makes the row NOT RUN, and the reader says which record it was and what it lacks. Its predictions come from the radial equations and, for the largest box of the Coulomb row, from the four smaller boxes. It takes no number from what the runs print.
+`python3 record17.py run OUT` makes 36 files: about five core-hours, ten minutes on 16 cores, at most 1 GB of memory. `python3 record17.py read OUT` prints the lines below. Before any bar the reader holds each record against the card of its job: the settings, every reading that is due, finite numbers, the job's name. A record that is missing, cut short, made with another card or not readable makes the row NOT RUN, and the reader says which record it was and what it lacks. The check covers what a record holds. A record does not hold κ, the digests of the programs or a date, nor the box of the stability runs and the random numbers of the spin runs, and `run` does not repeat a job whose file is there. So both parts are run after the merge, with the files as pinned in § 3, into empty folders. That this was done rests on the author's statement with the results. Its predictions come from the radial equations, for the largest box of the Coulomb row from the four smaller boxes, and for the released pair from the two-body program (see below the table). It takes no number from what the runs print.
 
 | Row | Line | The runs it covers | Bar |
 | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Order at a machine: `python3 check17.py` (one minute), `python3 mutate17.py prog
 | coulomb | the same, started 16 a apart | the same six boxes | 1 ± 0.012 |
 | coulomb | energy in the box of 30 a over what the boxes of 14 to 26 a give for it (powers 1, 1/L, 1/L³, 1/L⁵) | equal and opposite, 12 and 16 a | 1 ± 0.001 |
 | coulomb | strength from the five boxes alone, over that with the outside added | the same four | 1 ± 0.01 |
-| release | distance of two equal charges let go 10 a apart, over classical electrodynamics with nothing adjusted | after 20, 30, 40 a/c; spacing 0.5 a in 26 a | 1 ± 0.01 |
+| release | distance of two equal charges let go 10 a apart, over the two-body program of `two_body17.py`: Coulomb's force with its delay, times a factor for the force at short distance, and radiation reaction to first order | after 20, 30, 40 a/c; spacing 0.5 a in 26 a | 1 ± 0.01 |
 | release | it is nearer to that than to the same force without delay and radiation | the same three times | all three |
 | release | energy in the box and at the walls over the start | smallest and largest of the run | 1 ± 0.0001 |
 | lorentz | a charge thrown along (1,2,2): speed kept, over the speed given | 0.3 c at 1/3 a, 0.5 and 0.6 c at 0.25 a, 0.8 c at 0.2 a | 1 ± 0.008 |
@@ -118,6 +118,8 @@ Order at a machine: `python3 check17.py` (one minute), `python3 mutate17.py prog
 | annihilation | energy in the box and at the walls over the start | smallest and largest of both runs | 1 ± 0.012 |
 
 "Held" means: the field within 0.8 a of the half-turn line is fixed to the profile of the straight line, and everything else relaxes. "Release" belongs to the row of the electric force.
+
+The two-body program takes numbers from earlier runs of the author. Its factor is built from the strengths of two resting equal pairs, 8.43 and 10.33 a apart (κ = 0.35, box of 26 a). It is 0.955 at the start, 0.987 at 12 a and 0.997 at 14 a. The reaction term acts from the first instant, which is a step of 0.015 c at the release. Nothing is fitted to a released pair. By the reviewers' own program the line is also met with Coulomb's force alone, by 0.0005, and on no reading without the step. The 12 a/c of the annihilation row is the time seen in earlier runs of the author at this card, not a prediction.
 
 ## 5. What would show that a line cannot fail
 
@@ -151,9 +153,9 @@ Reserved: the integer. Until it is named nobody has run it, and no script of a r
 | --- | --- |
 | MET / NOT MET | part A, for a row: every line inside its bar / any line outside |
 | NOT RUN | a record of the row is missing or not whole: a job that was stopped, ran out of memory or found no compiler, or a file that is not what its job makes |
-| RETURNED / NOT RETURNED | part B, for a row: every line that it owes is printed and inside its bar / any line outside or missing. A row whose program stops with an error prints the error as a line of its own and is NOT RETURNED; if the machine was the cause, the same integer may be run again and both outputs are kept |
+| RETURNED / NOT RETURNED | part B, for a row: every line that it owes is printed and inside its bar / any line outside or missing. A row whose program stops with an error prints the error as a line of its own and is NOT RETURNED |
 
-The first complete output of each part is the one that is scored. A second run is made only for a file that is missing, or on a second machine, and then both are printed.
+An output of part B is complete if the program ran to its end and no row stopped for a cause of the machine. The first complete output is scored, with all rows from the same one. Causes of the machine are: no memory, no space on the disk, no compiler that works, a process ended from outside. The message of the error shows them, and it is kept. After such a cause the same integer is run again, all rows, until one output is complete, and every output is printed. A row that stops with any other error is NOT RETURNED, and the output counts as complete. If the program ends before any row has a word, there is no output: the message is kept and the run is made again. In part A only a job whose file is missing is run again. A run on a second machine is printed beside the first and is not scored.
 
 | Part A | Part B | What the author asks for the row |
 | --- | --- | --- |
@@ -209,3 +211,34 @@ This is not a forecast by someone who has not looked. Every line of part A was m
 | The marks | the maintainers | |
 
 No step asks the maintainers for a derivation or for the long runs.
+
+## 11. The review of the plan, and what changed at the merge
+
+> Added by the maintainers at the merge, 2026-12-31. Sections 1 to 10 are the author's. This section was drafted by an AI agent working for the maintainers.
+
+The plan was reviewed on [pull request #867](https://github.com/openwave-labs/openwave/pull/867). The [first review](https://github.com/openwave-labs/openwave/pull/867#pullrequestreview-6573834022) asked for three points to be settled on the page. The author answered with the sentences for each ([reply of 2026-12-31](https://github.com/openwave-labs/openwave/pull/867#issuecomment-8257356336) on the pull request), and they were written in at the merge, word for word:
+
+| Place | Change | Point of the review |
+| --- | --- | --- |
+| § 4, first paragraph | four sentences added after "what it lacks." | 3.2 |
+| § 4, first paragraph | the sentence "Its predictions come from ..." replaced | 3.1 |
+| § 4, the first line of "release" | the cell of the line replaced | 3.1 |
+| § 4, below the table | one paragraph added ("The two-body program takes ...") | 3.1 |
+| § 7, the row RETURNED / NOT RETURNED | the cell now ends at "NOT RETURNED" | 3.3 |
+| § 7, below the first table | two sentences replaced by one paragraph ("An output of part B is complete ...") | 3.3 |
+
+No file of § 3 changed, so its digests hold. By the author's reply, where the docstrings of `two_body17.py` (line 1) and of `record17.py` (lines 8 to 11) say something else than this page, the page holds.
+
+"The reviewers' own program" of § 4 is [`m5_82_maintainer_release.py`](../scripts/m5_82_maintainer_release.py), with its output in [`m5_82_maintainer_release.txt`](../data/m5_82_maintainer_release.txt). It takes the stored distances and the stored rest energy of the author's record and the first two entries of the table of resting pairs of `two_body17.py` as data, and it runs no file of § 3. The reader of § 4 starts the prediction of the released pair at the first stored distance of the record, 10.27 a in the author's record, and the 0.955 and the 0.015 c of § 4 are the values there.
+
+Three readings were stated at the approval:
+
+1. Part A repeats a record that was already seen (§ 9), so its word is read as a reproduction. The table of § 7 stays as it is. The author raised no objection.
+2. As long as no output of part B is complete (§ 7), no word of part B is scored for any row, and no mark is asked for it.
+3. The row of the electric force has two groups in the reader, `coulomb` and `release`. Where one has a line outside its bar and the other a record that is missing or not whole, the row is NOT MET and NOT RUN at once, and the two are read together: no mark is asked, and the line outside stays in the record.
+
+The author may object to the second and the third on the pull request before the first registered run.
+
+Three outcomes of part B have no single reading in § 7, and the approval names them. In the first, the program ends after a row has its word, for a cause that is not one of the four of § 7: the compiled library crashes inside a later row, or the result file cannot be written after the last row. In the second, the first machine gives no complete output for a cause of the machine, and the same integer then gives a complete output on a second machine. In the third, one row of an output stops for a cause of the machine and another row with any other error. The maintainers stated no reading for them. If one of them occurs, the review of the results decides how it is read, from the outputs as they were printed. A sentence of the author on the pull request before the first registered run settles a case, and is then recorded in the change-log of the [roadmap](../m5_roadmap.md).
+
+The integer of § 6 is named by the maintainers in a comment on the pull request, after the merge and against the merge commit.
