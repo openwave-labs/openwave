@@ -6,6 +6,8 @@
 > thread ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790))
 > and the author's public repository. The author owns the science; corrections by
 > pull request or discussion are welcome.
+>
+> **Scope.** This is the original onboarding evaluation. References to the pinned system and numbered canonical sections below refer to the [pre-v2 canonical](m12_theory_canonical_pre_v2.md). The [v2 canonical](m12_theory_canonical.md) governs future work.
 
 ## 1. What TorPhy is
 
@@ -22,7 +24,7 @@ coupling and the Maxwell term; deriving them from a single pair is open.
 Among the columns, M12 is a field model like M4 to M7, but it opens one step
 earlier: no particle is claimed on the pinned system yet (the author has no
 derivation of one). It is tier 1, an action principle in phase-space form. The
-specification of record is [`m12_theory_canonical.md`](m12_theory_canonical.md).
+specification of record is [`m12_theory_canonical_pre_v2.md`](m12_theory_canonical_pre_v2.md).
 
 ## 2. The gap map (what the M12 program must supply)
 
@@ -31,7 +33,7 @@ specification of record is [`m12_theory_canonical.md`](m12_theory_canonical.md).
 | No particle claimed on the pin | The author has no derivation of a persistent particle on the pinned system | A configuration that stays localized, with finite size and excess energy, in free evolution, after perturbations and as the box grows (the author's criterion) |
 | Charge is assigned | Both components carry one input coupling $q$; no unit of charge is derived | Open, by the author's statement |
 | The postulates | The lattice, its dimension, the spatial coupling and the Maxwell term are postulated | Their derivation from a single pair, open |
-| The electromagnetic rows rest on a supplied term | The Maxwell term is supplied (the author's statement) | A row computed on the pinned system still names it; the rule is [`m12_theory_canonical.md`](m12_theory_canonical.md) § 9 |
+| The electromagnetic rows rest on a supplied term | The Maxwell term is supplied (the author's statement) | A row computed on the pinned system still names it; the rule is [`m12_theory_canonical_pre_v2.md`](m12_theory_canonical_pre_v2.md) § 9 |
 | No gravity on the pin | The pinned system has no gravitational sector; the exponential clock metric is declared outside it | Open |
 | No prediction on the pin | None is filed on the pinned system. The application's numbers belong to formulas outside the candidate. The targets of its first check were measured before the formulas were written; its forward items are falsifiers of the objects outside the candidate | A forward number from the pinned system, filed before its run |
 
@@ -61,7 +63,7 @@ the author's code run.
 | Round 1: the application's two checks | Every number reproduces (table below). Both checks sit on closed formulas and a declared metric, so their rows would stay 🚧 after a certification |
 | Round 1: the parameter count | The coupling is one observable against at least three choices (table below); the lepton ratios at phase 2/9 are the same numbers as M10's lepton register, counted there as a fit; $6\pi^5$ is a known numerical coincidence (Lenz, 1951) |
 | Round 2: the named process against the code | The process named in the author's first answer (a lattice on $\mathbb{T}^d$ with $U(1)$ and $U(2)$ links and a Skyrme term) did not match the code at its pin `5d4d3d1`, which held a one-dimensional ring with fixed links and velocity Verlet, and no Skyrme force. The specification of record printed no time-evolution field equation |
-| Round 3: the replacement | The author confirmed the reading, withdrew the description, documented the ring in Paper 0 § 5 (v2.6.0) and wrote out the pinned system in full. The maintainers checked it at fixed states ([`m12_theory_canonical.md`](m12_theory_canonical.md) § 3) |
+| Round 3: the replacement | The author confirmed the reading, withdrew the description, documented the ring in Paper 0 § 5 (v2.6.0) and wrote out the pinned system in full. The maintainers checked it at fixed states ([`m12_theory_canonical_pre_v2.md`](m12_theory_canonical_pre_v2.md) § 3) |
 | Tier | Tier 2 as filed (evolution equations); the equations are the Hamilton equations of one energy function. On 2026-12-13 the author adopted that function as the generator and wrote the action: tier 1 |
 | Not checked | The author's private implementation; the Lean build and its theorem count; the NumPy suite; the papers beyond Paper 0 § 5; what the pinned system returns on any row |
 

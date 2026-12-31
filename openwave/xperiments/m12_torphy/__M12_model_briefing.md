@@ -1,14 +1,12 @@
 # M12 TorPhy (Torus Physics): Model Briefing
 
-> **What M12 brings.** A pair of complex phase oscillations, $(z_1, z_2)$, on every
-> site of a periodic three-dimensional lattice, coupled to its neighbors through a
-> dynamical $U(1)$ gauge field. The matter equation is first order in time, the
-> link fields carry a lattice Maxwell term, and one energy function generates the
-> whole evolution: an action principle in phase-space form. The lattice, the
-> dimension, the coupling and the Maxwell term are postulated, and no particle is
-> claimed on the pinned system yet. It was admitted with every criterion not yet
-> tested in-platform (discussion #790, 2026-12-13). Model ID M12 was assigned in
-> the maintainers' first reply on that thread (2026-12-11).
+> **What M12 brings.** TorPhy v2 couples a unit quaternion texture to compact
+> link clocks. The author proposes to test whether a localized texture persists
+> and whether weak disturbances propagate as transverse electromagnetic waves.
+> Both questions use one Hamiltonian on a periodic cubic lattice.
+> The [original candidate](research/m12_theory_canonical_pre_v2.md) was admitted
+> on 2026-12-13 in [discussion #790](https://github.com/openwave-labs/openwave/discussions/790).
+> The two closed tasks apply only to that candidate.
 >
 > **Hero image: placeholder.** Every model briefing opens with one. The author
 > chooses the image and the link it opens, and adds it here by pull request.
@@ -21,58 +19,55 @@
 | Name | Torus Physics (Lekcja modulo), short name TorPhy |
 | Author | Szymon Fiedorowicz, independent researcher, sole author of the formalism, the Lean 4 library and the papers (the application) |
 | Author contact | GitHub [@fiedorowiczsz-eng](https://github.com/fiedorowiczsz-eng), for author-gated questions (definitions, intent, which statement is the specification of record); routing convention in [`dev_docs/CROSS_MODEL_TESTING.md`](../../../dev_docs/CROSS_MODEL_TESTING.md) § 6 |
-| Lineage | As the application states it: the modular phase-clock decomposition $x = nT + r$, de Broglie phase clocks, Skyrme solitons, the Fock and Kustaanheimo-Stiefel Hopf projection, the Yilmaz and Watt-Misner exponential clock metric, the Koide and Brannen phase clock, Boyle and Turok's Weyl cancellation. The pinned system itself is a gauged two-component lattice field of nonlinear Schrödinger type with a noncompact lattice Maxwell term in temporal gauge |
-| Primary sources | The pinned system is the author's comment on the application thread, with the generator and the scope in the author's next comment ([`research/m12_theory_canonical.md`](research/m12_theory_canonical.md) § 1). Author repository [fiedorowiczsz-eng/torus-physics](https://github.com/fiedorowiczsz-eng/torus-physics), pinned at v2.6.0 (`7edbceb`) for the papers; registry in [`theory/_CITATIONS.md`](theory/_CITATIONS.md). The author's implementation of the pinned system is private |
-| In-repo | Headless only. No launcher. The first task is the certification gate [`research/tasks/m12_1_task_details.md`](research/tasks/m12_1_task_details.md) |
+| Lineage | As the application states it: the modular phase-clock decomposition $x = nT + r$, de Broglie phase clocks, Skyrme solitons, the Fock and Kustaanheimo-Stiefel Hopf projection, the Yilmaz and Watt-Misner exponential clock metric, the Koide and Brannen phase clock, Boyle and Turok's Weyl cancellation. The [pre-v2 model](research/m12_theory_canonical_pre_v2.md) coupled a complex doublet to a noncompact Maxwell field |
+| Primary sources | [v2 specification](research/m12_theory_canonical.md), [public code and inputs](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2) at [`openwave-m12-v2-freeze`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/openwave-m12-v2-freeze). The [registry](theory/_CITATIONS.md) separates the original papers and thread from this candidate |
+| In-repo | Headless only. [Original certification gate](research/tasks/m12_1_task_details.md) and [coupled-step comparison](research/tasks/m12_2_task_details.md) closed on the earlier system |
 | Application | [discussion #790](https://github.com/openwave-labs/openwave/discussions/790); admission reply [discussioncomment-20368182](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20368182); verbatim copy in [`research/archive/d790/`](research/archive/d790/_INDEX.md) |
 
 ## Model Profile (what it brings, short form)
 
 | Attribute | M12 |
 | --- | --- |
-| Substrate | A periodic three-dimensional lattice. Each site carries $z_r \in \mathbb{C}^2$; each link a real potential and a real electric field, in temporal gauge. A fixed neutralizing background enters Gauss's law. The lattice, its dimension, the spatial coupling and the Maxwell term are postulated |
-| Vacuum / dynamics | Tier 1: an action in phase-space form, whose generator $H$ (electric and plaquette energy, covariant hopping, a total-density interaction $\frac{\lambda}{2}\rho^2$) gives first-order matter equations and the link equations. Gauss's law is imposed at the start and carried by the flow. No Skyrme term, no second link group, no drive, no relaxation |
-| Particle | None claimed: the author has no derivation of a persistent particle on the pinned system. A candidate must stay localized, with finite size and excess energy, in free evolution, after perturbations and as the box grows |
-| Charge | Assigned: one input coupling $q$, the same for both components, with the source $q(\rho - \bar\rho)$. No unit of charge is derived |
-| Derrick escape | Not addressed: no localized state is claimed, and the pinned system has no Skyrme term |
-| Clock | Not addressed: no particle state is claimed to carry one |
-| EM | A dynamical $U(1)$ link field with a lattice Maxwell term. The Maxwell term is supplied (the author's statement) |
-| Quantum | A deterministic evolution of complex amplitudes in units with $\hbar = 1$; no quantum observable is addressed on the pin |
+| Substrate | A periodic cubic lattice with unit spacing. Each dual site carries a unit quaternion and tangent momentum. Each oriented primal link carries a pair described by phase and electric coordinate |
+| Vacuum / dynamics | Tier 1. Local phase-space action with a geometric coupling. The reference vacuum has uniform texture, zero momenta and flat links. See [§§ 2 to 5](research/m12_theory_canonical.md) for the chart, energies and step |
+| Particle | The proposed particle is a localized unit-degree texture. Its persistence and species identification remain open |
+| Charge | Gauss's law uses signed texture density with a fixed compensator. The charge scale $q$ is an input |
+| Derrick escape | The quadratic and quartic costs compete. A free evolution test under finite perturbations in growing boxes is required |
+| Clock | Link clocks are variables. A clock carried by a particle has yet to be demonstrated |
+| EM | The oriented product of four link clocks gives the nonlinear face energy. The proposed weak-field limit and its assumptions are in [§§ 3 and 6](research/m12_theory_canonical.md) |
+| Quantum | Classical dynamics. No quantum observables claimed |
 | Gravity | None on the pinned system. The exponential clock metric of the author's papers is declared outside the candidate |
-| Free parameters | $\kappa$, $\lambda$, $q$, plus the inputs of the author's ledger ([`research/m12_theory_canonical.md`](research/m12_theory_canonical.md) § 6) |
+| Free parameters | $q=1/2$, $S=J=4$, $\alpha=1/16$, $m=3$, $\kappa=1$ in lattice units. [§§ 2 to 6](research/m12_theory_canonical.md) name the normalization, channel, inertia and coupling assumptions |
 | Lab anchor | None on the pinned system |
-| Formal artifacts | A Lean 4 library, a proof graph and a NumPy suite in the author's repository, none run in-platform; the implementation of the pinned system is private |
-| Next falsifier | The author's, for the first physical targets: a gap that persists in the long-wavelength vacuum limit (against transverse electromagnetic propagation), and no stable 1/r range for a resolved source (against the electrostatic potential) |
+| Formal artifacts | [Frozen C++17 source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) and [inventory](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/SOURCE_SHA256SUMS). The original Lean library provides no in-platform validation of v2 |
+| Next falsifier | Loss of a resolved localized core under free perturbation. For the wave target, a persistent gap or a missing transverse polarization |
 
 ## Decision-Relevant Attributes
 
 | Attribute | M12 |
 | --- | --- |
-| The defining open problem | A particle on the pinned system: a configuration that meets the author's own criterion. None is claimed yet ([`research/m12_background.md`](research/m12_background.md) § 2) |
+| The defining open problem | Does the proposed texture retain a finite localized core as the box grows? See [the v2 specification](research/m12_theory_canonical.md) § 6 |
 | How a cell moves | A row's observable computed on the pinned system in-platform, with the supplied pieces named; a declared piece is recorded in the cell's text and earns no icon of its own ([`research/m12_theory_canonical.md`](research/m12_theory_canonical.md) § 9) |
-| Predictions | None filed on the pinned system. The constants in the application come from formulas the author places outside the candidate |
+| Predictions | No prospective outcome filed. The [design log](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/m12_3_design_log.md) discloses earlier exploratory work |
 | Outside the candidate | The application's two checks, the closed-form invariants, the exponential clock metric and the standalone potentials (the author's statements). Not scored; the numbers of the two checks were recomputed in the maintainers' first reply ([`research/m12_background.md`](research/m12_background.md) § 4) |
 
 ## Field Configuration of Particles
 
-Standing demand: state the field configuration of each particle, and whether it
-uses topological vortices. On the pinned system no particle is claimed yet: the
-author has no derivation of one.
+The proposed configuration and its topology are distinct questions from the identification of a physical particle.
 
 | Particle | Configuration in TorPhy | Topological vortex? |
 | --- | --- | --- |
-| Any species, on the pinned system | None claimed. The author's criterion for a candidate: localized, finite size, excess energy, persistent in free evolution, under perturbation and as the box grows | Not claimed |
-| The application's picture | Closed stationary winding loops held against collapse by a three-term Skyrme energy, with a smooth core. Outside the candidate: the pinned system has no Skyrme term | Not part of the pinned system |
+| Unit texture | No species is identified. The proposed classical configuration is a map to $S^3$ of degree one, with a localized excess-energy core | Three-dimensional degree. No line vortex assumed |
+| The application's picture | The closed winding loops of the application remain outside v2 | Separate proposal |
 
 ## Implementation Status
 
-Registered column. Every `MODELS.md` cell is at 🚧, and the per-row summaries are
-in [`MODELS.md` § TorPhy (M12)](../../../MODELS.md#torphy-m12). Nothing below is an
-in-platform result.
+Historical certification below concerns the [archived system](research/m12_theory_canonical_pre_v2.md) alone. Every `MODELS.md` cell is at 🚧, and the per-row summaries are
+in [`MODELS.md` § TorPhy (M12)](../../../MODELS.md#torphy-m12).
 
 | Sector | Status |
 | --- | --- |
-| The pinned system | Written in full; checked by the maintainers as identities at fixed states (constraint, continuity, Hamilton form, gauge covariance, norm); stepped in time on one preparation by M12.1 |
+| The pinned system | [TorPhy v2](research/m12_theory_canonical.md). Static inputs and author-side development checks are available. Prospective evolution remains reserved |
 | All criteria rows | 🚧 No row is addressed by a result on the pinned system |
 | Certification gate | ✅ M12.1 closed 2026-12-15: two clean rooms, from the written specification alone, reproduce the author's frequency of a longitudinal density oscillation within $4.6 \times 10^{-11}$ against a tolerance of $10^{-9}$. It certifies the equations and the scheme on one preparation, so no cell moves. Note: [`research/findings/m12_1_method_note.md`](research/findings/m12_1_method_note.md) |
 
@@ -81,16 +76,16 @@ in-platform result.
 | Task | What lands |
 | --- | --- |
 | M12.1 | Certification gate, closed 2026-12-15: a blind, maintainer-run recompute of the frequency of a small longitudinal density oscillation on a 32 by 8 by 8 lattice. The author's number agrees. It certified the written equations and scheme and moved no cell |
-| Later tasks | Created and ordered by the author on [`research/m12_roadmap.md`](research/m12_roadmap.md). The author's stated order: the full three-dimensional coupling, then transverse electromagnetic propagation in vacuum and the electrostatic potential |
+| Later tasks | Created separately on the [roadmap](research/m12_roadmap.md). The author plans particle stability first, then electromagnetic waves with the same source revision |
 | Rendering | Not before a cell exists. Headless first |
 
 ## Help Wanted
 
 | Contribution | What it would settle |
 | --- | --- |
-| A particle candidate on the pinned system | The column's defining open problem: a configuration tested against the author's criterion, on the column's own equations |
-| The two first targets, run independently | Whether transverse waves propagate with no long-wavelength gap, and whether a resolved source has a stable 1/r range, read against the author's falsifiers |
-| A second implementation of the stepping scheme | An independent check of the scheme beyond M12.1's one preparation, with the plaquette stages exercised |
+| Particle stability | Test core persistence after finite perturbations at fixed spacing as the volume grows |
+| Wave propagation | Check both transverse polarizations and the weak-field equations after a separate registration |
+| A second implementation of the stepping scheme | Check the v2 current and both reciprocal reactions. Keep all prospective starts reserved pending registration and release |
 
 Flow: [`ONBOARDING_MODELS.md`](../../../ONBOARDING_MODELS.md) STEP 3, then
 [`CONTRIBUTING.md`](../../../CONTRIBUTING.md): fork, branch, pull request, DCO

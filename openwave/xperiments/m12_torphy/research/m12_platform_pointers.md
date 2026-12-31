@@ -32,7 +32,7 @@ Read these before proposing a cell move. Each is a cell that already exists.
 
 | Pointer | What it teaches |
 | --- | --- |
-| [`MODELS.md` § OPH (M10)](../../../../MODELS.md#oph-m10), the EM waves row | a declared Maxwell stencil leaves the row inherited from the installed field. M12's Maxwell term is supplied in the same sense |
+| [`MODELS.md` § OPH (M10)](../../../../MODELS.md#oph-m10), the EM waves row | a declared Maxwell stencil leaves the row inherited from the installed field. The [pre-v2 Maxwell term](m12_theory_canonical_pre_v2.md) was supplied in the same sense. For v2 assess the [W1 inputs and weak-field limit](m12_theory_canonical.md) together |
 | [`MODELS.md` § MIT (M8)](../../../../MODELS.md#mit-m8), the gravity rows | importing field equations is not importing a solution: the rows stay not yet tested while Einstein's equations are imported unchanged |
 | [`MODELS.md` § NSM (M9)](../../../../MODELS.md#nsm-m9) | installed physics is inherited: the Standard Model rows sit at not yet tested, with the cell saying the matter is installed and not emerged |
 | [`MODELS.md` § Liquid Crystal (M5)](../../../../MODELS.md#liquid-crystal-m5), the particle stability row | what a column showed before that row moved: a localized state of the model's own field, held against Derrick collapse, with its evidence linked |
