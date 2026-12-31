@@ -70,10 +70,10 @@ There are twelve unordered perpendicular pairs per star. The vacuum is any const
 
 Interpolate each dual simplex by $F=Y/|Y|$ with barycentric $Y=\sum_l\lambda_l U_l$. Take the arithmetic mean over four consistent cube triangulations, each using six axis orders about a body diagonal. On a dual cell $s$ of dimension $3-k$ integrate the form $\nu_u(a,b,c)=\det(u,a,b,c)/(2\pi^2)$ at $F$, feeding in the $k$ variations first and the oriented spatial tangents last. Denote the result by $T_s^k$. Use outward primal link and face normals for the dual square and segment. Define
 
-$$
+```math
 B_i=T_{i^*}^0,\qquad j_e=-T_{e^*}^1,\qquad L_f=T_{f^*}^2,\qquad
 dB=-Dj,\qquad dj=C^T L.
-$$
+```
 
 The identities follow by Stokes cancellation on shared faces. $B$ denotes signed texture density. Magnetic flux is $\phi/q$. Within the regular chart the sum of $B$ is the integer degree $N$. Fix a uniform compensator $-N/M$ before release. For $N=0$ it vanishes. Use
 
