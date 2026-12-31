@@ -13,13 +13,14 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
+| 🚧 [M12.3](tasks/m12_3_task_details.md) | Free 3D persistence of a unit texture | Two box sizes, finite kicks, step refinement, dispersal and magnetic controls. Row 4 requested for review. | Accepted v2 candidate and pinned public inputs |
 
 ## STATUS AT A GLANCE (2026-12-31)
 
 | Question | Answer |
 | --- | --- |
 | Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)). Both [closed tasks](#done) belong to the [pre-v2 specification](m12_theory_canonical_pre_v2.md). All criteria remain at 🚧. See the [briefing](../__M12_model_briefing.md) |
-| What is next? | The author plans separate registrations for particle stability and then transverse waves using one [frozen source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp). Neither task is registered by the candidate update |
+| What is next? | [M12.3](tasks/m12_3_task_details.md) is the proposed particle stability test. A later wave test would use the same [frozen source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) |
 | What is the pinned candidate? | [TorPhy v2](m12_theory_canonical.md) at [`openwave-m12-v2-freeze`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/openwave-m12-v2-freeze). A unit texture with tangent momentum couples to oriented link pairs through a geometric current on a periodic cubic lattice |
 | What kind of column? | Tier 1. The [canonical](m12_theory_canonical.md) § 4 gives the Hamiltonian, the symplectic form and a local phase-space action |
 | What is outside the column? | The application's closed formulas, clock metric and standalone potentials. The [canonical](m12_theory_canonical.md) §§ 6 to 8 distinguish the supplied coupling and normalization from the proposed observables |
