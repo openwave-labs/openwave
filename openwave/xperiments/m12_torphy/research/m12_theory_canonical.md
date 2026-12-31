@@ -1,191 +1,142 @@
-# M12 TorPhy (Torus Physics): theory canonical (draft)
+# M12 TorPhy (Torus Physics) · theory canonical, candidate v2
 
-> Canonical when later documents in this column disagree. Drafted by the
-> maintainers at scaffold time (2026-12-14) from the application thread
-> ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)),
-> where the author wrote out the pinned system and answered the admission
-> questions. The author owns it: corrections by pull request. It records what the
-> column is scored against and what is not claimed. Nothing on this page is an
-> in-platform result.
+> This page specifies TorPhy v2 for future M12 tasks. For **every reference from M12.1 or M12.2**, including the equations, step and vacuum, use the [complete pre-v2 specification](m12_theory_canonical_pre_v2.md). Both tasks remain closed on that system. No result or score transfers to v2.
 
-## 1. Specification of record, and the pin
+The author updated the candidate on 2026-12-31. The [admission record](archive/d790/_INDEX.md), [onboarding evaluation](m12_background.md) and [roadmap](m12_roadmap.md) preserve the history. The column scores one candidate at a time. A change to the equations, terms or lattice requires a new candidate with explicit ancestry. This page registers no task.
 
-| Item | Value |
-| --- | --- |
-| The pinned system | The field system of the author's comment of 2026-12-13 on discussion #790 ([discussioncomment-20352365](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20352365)), restated in § 3 |
-| The generator and the scope | The author's answers of 2026-12-13 to the admission questions ([discussioncomment-20374344](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20374344)): the energy function of § 3 as the model's own generator, the action of § 3, the stepping scheme's axis stage (§ 4), and the scope of § 5 to § 7 |
-| Hashes of the two comments | SHA-256 of each comment's `body` field exactly as the GitHub GraphQL API returned it (UTF-8, CRLF line endings kept, nothing canonicalized): `7447f60142dbadc8999bbd3e711a1096226e0f02247310d6948be6d78714ba76` (20352365, 3,925 bytes) and `f41e5b6d19d3fbc0c27bdf9845d3d07e8422c7739bf5b0b1a6ab0e1b27925101` (20374344, 3,027 bytes). A verbatim copy of the thread is in [`archive/d790/`](archive/d790/_INDEX.md) |
-| The author's implementation | Private: commit `d8feec0f2b5029b32ee7809f97ac0be1115da183` of the author's laboratory repository (`torus_fiz/t3/em.py`, `T3KernelEM.step`), absent from the public repository (the author's statement). Not read by the maintainers |
-| The author's public repository | [fiedorowiczsz-eng/torus-physics](https://github.com/fiedorowiczsz-eng/torus-physics), pinned at release v2.6.0, [`7edbceb`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/7edbceb996451bae17f91d01629939fb9b14bfe8), for the papers and for the record of the withdrawn description (§ 8) |
-| Refereed status | The papers are published in the author's repository and on the author's site. The application names no refereed venue |
+## 1. Identity and ancestry
 
-**One candidate at a time.** The column scores the system of § 3. A changed
-equation, an added term or a different lattice is a new candidate, with its
-ancestry kept visible (admission term 6). Moving the pin is a pull request that
-says what changed.
+The [previous specification](https://github.com/openwave-labs/openwave/blob/8ab54e86fd13b1b9dfc9836e76eb02077cc3c1ba/openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) is the complete specification for M12.1 and M12.2. Its [verbatim archival copy](m12_theory_canonical_pre_v2.md) has SHA-256 `3b39dc4afb4e1314bdf6994fbd4e06c98434892985219a4e19da8a321035b739`. The old longitudinal oscillation and coupled-step checks apply only there. The archive preserves the admission history, input ledger, caveats and historical source references. The previous matter-free state had two zero amplitudes. Its noncompact field had a supplied Maxwell term.
 
-## 2. Arena
+TorPhy v2 replaces the matter variables, field energy, coupling, vacuum and integrator together. It retains a periodic cubic spatial lattice, an oriented link phase and continuous Hamiltonian time. It is an effective classical lattice model. The label v2 identifies this candidate independently of any repository release number. The same source serves particle and wave tasks.
 
-A periodic lattice of $N_x \times N_y \times N_z$ sites, in units where $\hbar$ and
-the lattice spacing are 1. Each site $r$ carries a pair of complex amplitudes
-$z_r \in \mathbb{C}^2$, with density $\rho_r = z_r^\dagger z_r$. Each link from $r$
-along axis $\mu$ carries two real fields, the potential $A_{r\mu}$ and the electric
-field $E_{r\mu}$, in temporal gauge. A fixed neutralizing background of density
-$\bar\rho$, the initial spatial mean of $\rho$, enters the constraint.
+| Artifact | Pin |
+|---|---|
+| `solver_v2.cpp` | SHA-256 `7641caddc1433788650543033de7fcb9d2f00238ca84da4905b7bd7af9ed6f98` |
+| Author repository | [`fiedorowiczsz-eng/torus-physics`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2), commit [`34a0142595295b6cef38762e62ab3faedf780d79`](https://github.com/fiedorowiczsz-eng/torus-physics/commit/34a0142595295b6cef38762e62ab3faedf780d79), tag [`openwave-m12-v2-freeze`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/openwave-m12-v2-freeze), directory `openwave/m12_v2/` |
+| Implementation | [C++17 source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp), [build and record format](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/README.md), [design history and prior exposure](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/m12_3_design_log.md) |
+| [`SOURCE_SHA256SUMS`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/SOURCE_SHA256SUMS) | SHA-256 `fe7b8afa7407a9bd73b3d4a4174e8ee636123f1ed09ed5f9882408220b080684`. |
+| Historical tasks | [M12.1](tasks/m12_1_task_details.md) and [M12.2](tasks/m12_2_task_details.md) remain on the pre-v2 equations and scheme. |
+| Code for M12.2 | [Registration](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34e981366ec986c23cc4b737028957258147e8a0/openwave/m12_2) and [results](https://github.com/fiedorowiczsz-eng/torus-physics/tree/82168197286da0a1f4623cf31c9b045d98e5d1d8/openwave/m12_2/results) remain pinned independently. |
 
-The lattice, its dimension, the spatial coupling and the Maxwell term are
-postulates. Deriving them from a single pair is open (the author's statement).
+## 2. State, geometry and signs
 
-## 3. Dynamics
+Use unit spacing on a periodic cubic lattice of side $n$, volume $M=n^3$. At each dual site $i+(1/2,1/2,1/2)$ the unit quaternion $U$ has independent tangent momentum $P$. On each outgoing primal link keep a real phase lift $\theta=qA$ with conjugate momentum $-E/q$. For an oriented normalized pair $(a,b)$ in the channel eigenbasis the Bloch coordinates are $X=|a|^2-|b|^2=E/S$ and $w=2a\bar b=\sqrt{1-X^2}\exp(i\theta)$. Write $r_e=\sqrt{1-X_e^2}$ for the transverse clock amplitude. Reverse the edge by exchanging the two components. Use the same constants everywhere
 
-Tier 1 in the terms of [`ONBOARDING_MODELS.md`](../../../../ONBOARDING_MODELS.md#fit-scorecard):
-an action principle, here in its phase-space form. The author adopts the energy
-function below, with each plaquette counted once, as the continuous-time generator
-of the candidate.
+$$
+q=1/2,\qquad J=S=4,\qquad \alpha=1/16,\qquad m=3,\qquad \kappa=1.
+$$
 
-Write $r+\mu$ for the next site along $\mu$ and $U_{r\mu} = e^{iqA_{r\mu}}$. The
-evolution equations, as the author wrote them:
+Here $\kappa$ multiplies the geometric coupling. It is unrelated to the old hopping coefficient. The divergence $D$ counts outgoing minus incoming. $C$ is oriented circulation in the cyclic planes $yz,zx,xy$. Thus $DC^T=0$. Let $\phi=\mathrm{Arg}\exp(iC\theta)$ and let $W_f$ be the product of the four oriented raw clocks on face $f$. Equivalently, $W_f=\exp(i\phi_f)\prod_{e\in f}r_e$. A reverse traversal uses $\bar w$. The gauge action is $\theta\mapsto\theta-D^T\chi$. All other stored variables are invariant.
 
-```math
+## 3. What selects the two spatial costs
+
+The following is the author's conditional construction of the face rule. The reduced code evolves the resulting clocks directly. It does not simulate the auxiliary apparatus. The name Primordial Creation Unit (PCU) refers to the pair in [Paper 0](../theory/_CITATIONS.md). The interactions below require additional assumptions.
+
+Take three addressable channels with exchange rotations and a returned auxiliary channel. Assume a conditional traceless anti-Hermitian generator for each pair at fixed neighbours. On an oriented square also require compatibility with the same instantaneous velocities on three successive junction pairs $(b_1,a_2),(c_1,b_2),(d_1,c_2)$, each with a common generator for both signs of its first input, for every interior configuration. Here $a,b,c,d$ denote pairs. For $f(a)=\bar a_1 a_2$ an edge velocity reads
+
+$$
+(i\delta_a a_1+i m_a a_2,\ i\bar m_a a_1-i\delta_a a_2).
+$$
+
+Comparing the two signs at a junction equates the diagonal coefficients and gives $m_a f(a)=m_b f(b)$. For configurations with nonzero components, $m_a/\prod_{\ell\ne a}f(\ell)$ is common and independent of each pair in turn. Each expression for that ratio omits its own pair, so the common value is constant. Write it as $\zeta=x+iy$. With $W_f=16\overline{f(a)f(b)f(c)f(d)}$, the mixing contribution is $\dot X_a=-4\,\mathrm{Im}(m_af(a))=\mathrm{Im}(\bar\zeta W_f)/4$. Reversing a traversal reverses the sign of its electric coordinate. The common diagonal contribution cancels when oriented faces are summed on the torus. With homogeneous additive readout, differentiation of $X,w$ gives the face energy up to a constant
+
+$$
+\frac S{4q}\big[x-\mathrm{Re}(\bar\zeta W_f)\big].
+$$
+
+Require the empty field to minimize the total energy on every periodic size, with at least one excitation of positive cost. Both signs of small uniform quantized flux at $E=0$ give a cost proportional to $x(1-\cos\phi)-y\sin\phi$, forcing $y=0$ as $\phi\to0$. Positive cost then requires $x>0$. Choose $x=2$ as the time convention and $S=2/q$ for the field normalization. This gives $J=Sx/(4q)=4$. The selected nonlinear law is called W1. Rotations of isolated pairs about the $X$ axis conserve $X$ and cannot produce this interaction.
+
+For the six directed dual neighbours define $d_a=U_i\cdot U_{i+a}$ and
+
+$$
+Z_a=\frac{2(2d_a+1)}{3(2d_a-1)(d_a+1)}(U_{i+a}-d_aU_i).
+$$
+
+This is a chosen threefold comparison with length $(2/3)\tan(3\arccos(d_a)/2)$. In an oriented tangent frame compare two orders of the normalized pulses $\sqrt{1-s^2|z|^2}I+is\,z\cdot\sigma$, where $\sigma$ are Pauli matrices. Dividing their commutator by $2s^2$ gives $-i[z\times(t+\xi)]\cdot\sigma$ when the second input is $t+\xi$. Use half the squared Frobenius norm of this output as the cost, averaged over four zero-mean tetrahedral offsets of covariance $I/32$. The result is $|z\times t|^2+|z|^2/16$. Summing all 24 ordered perpendicular pairs yields the star below. The reference distribution, signal map and use of intensity as energy are assumptions.
+
+## 4. Energy and geometric coupling
+
+$$
 \begin{aligned}
-F_{r\mu\nu} &= A_{r\mu} + A_{r+\mu,\nu} - A_{r+\nu,\mu} - A_{r\nu} \\
-j_{r\mu} &= 2\kappa \ \mathrm{Im}\left( z_r^\dagger U_{r\mu}^{*} z_{r+\mu} \right) \\
-i \dot z_r &= \kappa \sum_\mu \left( 2 z_r - U_{r\mu}^{*} z_{r+\mu} - U_{r-\mu,\mu} z_{r-\mu} \right) + \lambda \rho_r z_r \\
-\dot A_{r\mu} &= -E_{r\mu} \\
-\dot E_{r\mu} &= \sum_{\nu \ne \mu} \left( F_{r\mu\nu} - F_{r-\nu,\mu\nu} \right) - q j_{r\mu}
+V&=\alpha\sum_i\left[\tfrac14\sum_a |Z_a|^2+
+ 2\sum_{\{a,b\},\,a\perp b}|Z_a\wedge Z_b|^2\right],\\
+T&=\sum_i\frac{|P_i|^2}{2\alpha},\qquad
+W=J\sum_f(1-\mathrm{Re}\,W_f),\qquad H=V+T+W .
 \end{aligned}
-```
+$$
 
-The constraint (Gauss's law), imposed on the initial state:
+There are twelve unordered perpendicular pairs per star. The vacuum is any constant $U$ with $P=E=0$ and flat links. Use $U=(1,0,0,0)$ and $\theta=0$ for the reference vacuum.
 
-```math
-\sum_\mu \left( E_{r\mu} - E_{r-\mu,\mu} \right) = q \left( \rho_r - \bar\rho \right)
-```
+Interpolate each dual simplex by $F=Y/|Y|$ with barycentric $Y=\sum_l\lambda_l U_l$. Take the arithmetic mean over four consistent cube triangulations, each using six axis orders about a body diagonal. On a dual cell $s$ of dimension $3-k$ integrate the form $\nu_u(a,b,c)=\det(u,a,b,c)/(2\pi^2)$ at $F$, feeding in the $k$ variations first and the oriented spatial tangents last. Denote the result by $T_s^k$. Use outward primal link and face normals for the dual square and segment. Define
 
-The generator, with one plaquette term per pair $\mu \lt \nu$:
+$$
+B_i=T_{i^*}^0,\qquad j_e=-T_{e^*}^1,\qquad L_f=T_{f^*}^2,\qquad
+dB=-Dj,\qquad dj=C^T L.
+$$
 
-```math
-H = \frac{1}{2} \sum_{r,\mu} E_{r\mu}^2 + \frac{1}{2} \sum_{r} \sum_{\mu \lt \nu} F_{r\mu\nu}^2 + \kappa \sum_{r,\mu} \lVert z_{r+\mu} - U_{r\mu} z_r \rVert^2 + \frac{\lambda}{2} \sum_r \rho_r^2
-```
+The identities follow by Stokes cancellation on shared faces. $B$ denotes signed texture density. Magnetic flux is $\phi/q$. Within the regular chart the sum of $B$ is the integer degree $N$. Fix a uniform compensator $-N/M$ before release. For $N=0$ it vanishes. Use
 
-The action, in temporal gauge with $\Pi = -E$ as the momentum of $A$ (the
-author's answer of 2026-12-13):
+$$
+\Omega=\Omega_{T^*S^3}-q^{-1}\sum_e d\theta_e\wedge dE_e
+ -\kappa\left(\sum_e d\theta_e\wedge j_e+\sum_f\phi_f L_f\right),\qquad
+G=DE/q-\kappa(B-N/M)=0 .
+$$
 
-```math
-S = \int dt \left[ \frac{i}{2} \sum_r \left( z_r^\dagger \dot z_r - \dot z_r^\dagger z_r \right) - \sum_{r,\mu} E_{r\mu} \dot A_{r\mu} - H \right]
-```
+With $\Omega_{T^*S^3}=\sum_i dU_i\wedge dP_i$ restricted to the cotangent bundle and $\iota_{\dot z}\Omega=dH$, the equations in tangent form are
 
-Its stationary points are $i \dot z_r = \partial H / \partial z_r^\dagger$,
-$\dot A_{r\mu} = -\partial H / \partial E_{r\mu}$ and
-$\dot E_{r\mu} = \partial H / \partial A_{r\mu}$, which are the evolution equations
-above. The constraint is not an equation of motion of this action. It is imposed
-at the start and carried by the flow.
+$$
+\begin{aligned}
+\dot U&=P/\alpha,\qquad \dot\theta=-q\,\partial_E W,\\
+\dot E&=qJ C^T\mathrm{Im}\,W_f-q\kappa j(\dot U),\\
+\nabla_t P&=-\mathrm{grad}\,V-\kappa\sum_e\dot\theta_e j_e-\kappa\sum_f\phi_f\iota_{\dot U}L_f .
+\end{aligned}
+$$
 
-The free coefficients are $\kappa$, $\lambda$ and $q$. Both components carry the
-same charge. There is no second link group, no Skyrme term, no external drive and
-no relaxation.
+Identify covectors with tangent vectors using the round metric. The normal component of $\dot P$ is $-|P|^2U/\alpha$. Both geometric reactions use the same coefficient. The divergence identity gives $\dot G=0$.
 
-**Maintainer checks at admission and scaffold.** Identities evaluated at fixed
-states, nothing stepped in time; not platform results, and no cell rests on them.
+The form is chart-local. Write $D_3$ for the face-to-cube incidence map. Applying the same Stokes identity at the endpoints gives $dL=-D_3^T T^3$. Thus $d\Omega=0$ since $d\phi=C\,d\theta$, $dj=C^T L$ and $D_3\phi=0$. The canonical position-momentum pairing remains invertible since the added terms involve only positions. On a contractible patch, choose $d\mathcal A=-\Omega$. The phase-space action is $\int(\mathcal A_z(\dot z)-H)\,dt$. No choice of a global potential is required. With $|\phi|<\pi/3$ the oriented cube sum of the principal flux vanishes, including sectors with nonzero torus periods. No extension through link poles is assumed.
 
-| Check | Result |
+## 5. Discrete map
+
+Use the symmetric composition $V_{h/2}W_{h/2}T_hW_{h/2}V_{h/2}$. The first flow kicks $P$ by the negative tangent gradient times its duration. For W1 solve implicit midpoint in the lifted link variables, holding $U$ fixed, and add $-\kappa(\Delta\theta)^Tj$ to $P$. For the kinetic part let $a,b$ be the two endpoint textures, $u_s$ their normalized straight chord and $\Pi_a=I-aa^T$ sitewise. With fixed principal flux form the endpoint covectors $M_i(v)=\kappa\int_0^1\sum_f\phi_f L_f(u'_s,D_i u_s v)\,ds$ for $i=0,1$. Solve on the near branch
+
+$$
+P_0=(\alpha/h)\Pi_a b+M_0,\quad P_1=-(\alpha/h)\Pi_b a-M_1,\quad
+\Delta E=-q\kappa\int_0^1 j(u'_s)\,ds,\quad \Delta\theta=0.
+$$
+
+The code stores $-j$ internally. Exact submaps conserve Gauss by the two incidence identities. Finite iteration, quadrature and floating-point residuals must be measured. No energy correction is applied. Reject inputs or substeps with neighbour dot ≤ 0.6, $|P|>0.1$, $|E|\ge1$, $|\phi|\ge\pi/3-0.08$, failed tangent, sphere, branch, convergence, lift or quadrature checks. Numerical guards restrict the domain of a claim.
+
+### From equations to the frozen file
+
+| Object | Implementation in [`solver_v2.cpp`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) |
 | --- | --- |
-| Time derivative of the constraint, from the right-hand sides, at a random state | Zero to rounding |
-| Continuity, $\dot\rho_r$ plus the lattice divergence of $j$ | Zero to rounding |
-| The evolution equations as Hamilton equations of $H$ | Hold, by finite differences of $H$ |
-| Gauge covariance of the right-hand sides | Holds to rounding |
-| Time derivative of the total norm $\sum_r \rho_r$ | Zero to rounding |
-| The Euler-Lagrange equations of $S$ for a generic $H$ (symbolic) | $i \dot z = \partial H / \partial z^\dagger$, $\dot A = -\partial H / \partial E$, $\dot E = \partial H / \partial A$ |
+| Domain and texture gradient | [`chart` and `star`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L313-L380) |
+| Face product and electric reaction | [`wvec`, `triangle` and `Wstep`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L381-L511) |
+| Chord, magnetic reaction and transported charge | [`curve`, `magnetic` and `Tstep`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L512-L611) |
+| Composition | [`step`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L613-L627) uses the same path for a texture and the vacuum. The magnetic omission switch is a fault control only. |
+| Observables | [`energy` and `volume`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L630-L723), [frame records](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp#L771-L838) |
 
-## 4. The stepping scheme
+## 6. Inputs, returns and falsifiers
 
-The author's discrete evolution, a symmetric splitting that approximates the flow
-of $H$ to second order in the step $h$. One step applies eleven exact subflows in
-the order P, B, X, Y, Z, S, Z, Y, X, B, P, each for $h/2$ except S for $h$.
+The lattice, oriented faces, channel access, conditional control, junction consistency, additive readout, nontrivial global floor, dual interpolation, comparison rule, inertia, background, coupling sign and scale, and initial states are supplied. In the author’s proposed interpretation, a lower-level realization of the mixed form uses shared continuous carriers with prepared occupation and coherent orientation in a slow or stiff limit. In one construction, sixteen nonnegative pair intervals $4|\det(u,v)|^2$ select a texture frame and its clock contact before slow elimination. The shared carriers, occupancy and contact rules are additional inputs. The reduced model fixes their effective coefficient to one. Neither a single isolated rotation nor an arbitrary finite sample of carriers establishes it. No microscopic carrier population is evolved. The coupling in § 4 is an effective input here. The inventory includes no derivation of the population from one isolated pair.
 
-| Stage | What it does |
-| --- | --- |
-| P | Advances $A$ by $-E$ times the stage length |
-| B | Adds the plaquette force to $E$ |
-| X, Y, Z | The exact flow of the whole covariant hopping operator of that axis at fixed $A$, all bonds at once; that axis of $E$ changes by $-q$ times the time integral of the oriented current over the same stage |
-| S | Multiplies $z_r$ by $e^{-ih\lambda\rho_r}$ |
+Linearize about the reference vacuum. $B$ starts at cubic order, $j$ contains two spatial gradients and $L$ one. The face expansion counts each link four times, giving $W_2=(2J/S^2)\sum E^2+(Jq^2/2)\sum(CA)^2$. Hence $\dot A=-E$ and $\dot E=C^T C A$ in the chosen units. On trivial flux lifts let $\mathcal B=CA$. Then $\dot{\mathcal B}=-CE$, $\dot E=C^T\mathcal B$, $DE=0$ and the cube divergence of $\mathcal B$ vanishes. The symbol has two transverse eigenvalues $K=4\sum_a\sin^2(k_a/2)$ and a longitudinal gauge direction for $k\ne0$. At zero momentum harmonic links remain. The speed $2qJ/S=1$ sets units. Matching the neutral speed by the inertia is a calibration. Maxwell recovery is a weak-field statement. Finite-amplitude departures and propagation are measurable tests.
 
-Arithmetic is IEEE double precision. The author's own code carries roundoff guards
-for "line closure and total norm"; the author asks that M12.1's checks G2 and G3
-read the raw evolution, with no projection and no norm reset (the author's answer
-of 2026-12-13).
+The particle candidate is a finite-excess-energy unit-degree texture, with a persistent localized core defined by fixed-radius fractions and quantiles across volumes. Degree alone cannot certify persistence. Dispersal, resolved collapse or loss of the specified core under free perturbations count against this proposal. For waves, a persistent gap, missing polarization or failure of the field equations counts against recovery. Prior development explored both observables. A future task must distinguish those choices from prospective outcomes. The dimensionless $\alpha$ in this specification is a stiffness, unrelated to the fine-structure constant. The model takes the charge scale as an input. It makes no claim here about a two-body force, dark matter, particle species, a continuum limit or Lorentz invariance. Maintainers decide each cell from reproducible evidence under the standing M12 rules.
 
-## 5. Particle and charge
+## 7. Candidate tests and exposure boundary
 
-**Particle.** None claimed on this pin: the author has no derivation of a
-persistent particle on the pinned system. By the author's criterion, a particle candidate
-would have to stay localized, with finite size and excess energy, in free
-evolution, after perturbations and as the box grows.
+The first target is a localized unit texture after a finite disturbance in free evolution, at fixed spacing as the box grows. The second is transverse electromagnetic propagation about the v2 vacuum of § 4. Both are intended to use this exact source revision. The matter-free definition and dispersion discussion cited in the historical M12.2 roadmap entry are in [pre-v2 § 7](m12_theory_canonical_pre_v2.md#7-the-row-map-as-filed).
 
-**Charge.** Assigned: both components carry the same coupling $q$, an input, and
-the source of the electric field is $q(\rho - \bar\rho)$. The author has no
-derivation of the unit of charge on this pin.
+The author has seen earlier exploratory core, wave and pair simulations. The [design log](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/m12_3_design_log.md) separates those observations from prospective work. The [development receipt](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/qualification.json) concerns small test fixtures and synthetic decisions. The [static receipt](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/inputs/static.json) checks two rest states and six reserved inputs at time zero. These files convey no physical verdict.
 
-## 6. The ledger: inputs, calibration targets, predictions
+**Reservation applies to reviewers as well.** The charged and free inputs for sides 18 and 24 are reserved, including variants and omission controls. No evolution, substage, derivative probe or reference step has been taken on those inputs. The author requires a separate merged registration and explicit release before any such operation. Checking the inventory below requires only hashing bytes.
 
-| Kind | On the pinned system |
-| --- | --- |
-| Inputs (the author's list) | The periodic three-dimensional lattice, time, the two complex amplitudes, the link fields, the Maxwell term, $\kappa$, $\lambda$, $q$, the initial state and the fixed neutralizing background |
-| Calibration targets | None |
-| Predictions | None filed on the pinned system |
+## 8. Scope and historical material
 
-The constants in the application (the coupling at $m = 1/5$, the lepton ratios at
-phase 2/9, $6\pi^5$, the exponential metric's values) belong to formulas the author
-places outside the candidate (§ 8). Their own ledger is the application's, with
-the maintainers' first-pass count in [`m12_background.md`](m12_background.md) § 4.
-
-## 7. The row map, as filed
-
-No row is addressed by a result on the pinned system. After certification the
-author would first check the full three-dimensional coupling. The first physical
-targets the author names:
-
-| Target | `MODELS.md` row | What would count against it (the author's statement) |
-| --- | --- | --- |
-| Transverse electromagnetic propagation in vacuum | EM waves (Maxwell) | A gap that persists in the long-wavelength vacuum limit |
-| The electrostatic potential | Electric force (Coulomb 1/r, electrostatics) | No stable 1/r range for a resolved source |
-
-The Maxwell term is supplied (the author's statement), so § 9's rule on declared
-pieces applies to both rows. The other rows carry what the pinned system does not
-address, in [`MODELS.md` § TorPhy (M12)](../../../../MODELS.md#torphy-m12).
-
-**The vacuum of the first target (the author's definition, 2026-12-29).** For the
-transverse propagation test the author defines the vacuum as the matter-free state:
-$z_r = (0, 0)$, $\bar\rho = 0$ and $A = E = 0$ before the electromagnetic
-perturbation, with $\kappa$ and $q$ unchanged
-([reply of 2026-12-29](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20889447)).
-The maintainers' comment of 2026-12-15
-([discussioncomment-20433628](https://github.com/openwave-labs/openwave/discussions/790#discussioncomment-20433628))
-gave the transverse branch about a uniform background of density $\bar\rho$ as
-$\omega_T^2 = K + 2\kappa q^2 \bar\rho$ (there $K = 2 - 2\cos k$, for a wave number $k$), with a gap of 0.5 at $\kappa = q = 1/2$ and
-$\bar\rho = 1$ that closes where $\bar\rho$ is zero. The author agrees with that gap
-and reads that background of positive density as a material medium. For the matter-free
-state the author gives the linearized branch as $\omega_T^2 = K$, with no gap in the
-long-wavelength limit. The maintainers therefore do not place the gap at positive
-density against this target.
-
-## 8. Outside the candidate, and its ancestry
-
-**Declared beside the pinned system** (the author's statements on the thread):
-the application's two checks (the coupling at $m = 1/5$ with the lepton ratios and
-the reactor angle at phase 2/9; the exponential clock metric with its core), the
-closed-form invariants, the exponential clock metric, and the standalone
-potentials. None of them is scored. The single-site four-line update of Paper 0
-is local kinematics and creates no space and no neighbor coupling (the author's
-statement).
-
-**Ancestry.** The process first named on the thread (a lattice in several
-dimensions with $U(1)$ and $U(2)$ links and a Skyrme term) did not match the code
-at its pin, which held a one-dimensional ring with fixed links. The author
-confirmed the reading, withdrew the description, and documented the ring in
-[Paper 0 § 5 at v2.6.0](https://github.com/fiedorowiczsz-eng/torus-physics/blob/7edbceb996451bae17f91d01629939fb9b14bfe8/papers/PAPER0_PRIMORDIAL_CREATION_UNIT.md#L105-L122).
-The pinned system of § 3 replaced it. The history is in
-[`m12_background.md`](m12_background.md) § 4.
+The application’s closed formulas, exponential clock metric, standalone potentials and two checks remain outside this candidate. See the [archived scope and ancestry](m12_theory_canonical_pre_v2.md#8-outside-the-candidate-and-its-ancestry). The choice of a lattice, the comparison channels, W1 hypotheses and geometric coupling are explicit. A two-body force and its strength would need their own evidence. The index of open questions remains in [the M12 column](../../../../MODELS.md#torphy-m12).
 
 ## 9. Consumption rules: how this column is scored
 
@@ -203,18 +154,32 @@ model's own process returns."
 | A calibrated value is a calibration | It is labeled as one and earns no credit for the values it was fitted to ([`ONBOARDING_MODELS.md`](../../../../ONBOARDING_MODELS.md) § 1.1) |
 | The author's map is not the platform's score | Statuses on the author's own site or papers are the author's estimates. The platform's claims are the cells in `MODELS.md` and the scripts behind them |
 
-## 10. Falsifiers
+## 10. Frozen source inventory
 
-On the pinned system, the two of § 7. On the objects outside the candidate, the
-application lists five (the black-hole shadow at $2eM$, a two-pulse
-gravitational-wave detector asymmetry, the deuteron quadrupole sign in a full
-three-dimensional relaxation, the reactor angle, second-order light deflection);
-they are the author's and are not scored here.
+The following 23 lines reproduce [`SOURCE_SHA256SUMS`](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/SOURCE_SHA256SUMS) verbatim. Its own digest is in § 1. From [`openwave/m12_v2/`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2), `shasum -a 256 -c SOURCE_SHA256SUMS` checks the files without executing the solver.
 
-## 11. Open, and author-gated
-
-| Item | State |
-| --- | --- |
-| The postulates | The lattice, its dimension, the spatial coupling and the Maxwell term are postulated; their derivation from a single pair is open |
-| A particle | None claimed on this pin. Which configuration is first tested against the author's criterion (§ 5) is the author's program |
-| The first row | The author's order: the full three-dimensional coupling, then the two targets of § 7, as tasks the author creates on [`m12_roadmap.md`](m12_roadmap.md) |
+```text
+b11672b3fa2266822c33dfba5181f4334a16a0a450348b971a8d4bcf6149e34c  README.md
+09ab31ab071f76729c3baa1868a21ec273ec48bfc34ca678f69d0d8450c69682  development_m12_3.py
+e68dc6278d330194ed5fc51ae809922537bd1d5ae27d44f9df8e81083da0cdee  inputs/C-A_18.bin
+250ffa5ffe3a9ec9c2189909cb94c34f8e9b2f9dd7ab74f9613b81e61d28f784  inputs/C-A_24.bin
+01c9b0d8051cc794a99112c22371db4e5d363d78be1b7bf2007b59b0063660d7  inputs/C-R_18.bin
+4e2e2451bd8e5557e9aa3fe01c5df03e4f638fb5fa4e040672d21735d056f13b  inputs/C-R_24.bin
+0519df6ca59f27d806988c8e5b707fa922296ba2989e43a8b7725cba4494dfd1  inputs/F_18.bin
+9a7c594b12ee607ff3d39bc4170f3fa587520a1e52f2217b2cbc074c8b13aded  inputs/F_24.bin
+d571475755135e2471d1667ae628587834cb9109874a6de1457e998684e810d8  inputs/static.json
+48b65d844f04088fd47757688263a06fa83d8251f3151d03226953db08ec8d34  m12_3_design_log.md
+260570824b95ddbfd401ea343b03c128eea77642ebc04c9bbcd8ad48b4088123  measure_m12_3.py
+78c89d8685d7b413e176a3ffb30a6299018bdf75ad6e399727972bd293db8faf  prepare_m12_3.py
+ee42db683027e0e040cf391d1f46c01165b93e2fd5db26de55e6d245ae0adc92  qualification.json
+de4032dec5c1bbeb90269dd19d7096a92f2a714266bd974047560cadafe54382  reader_m12_3.py
+d98d76c120d1e87e55fa91ff4a85d4b00ffa2b938d6e11cc1df6ae6f88920c52  record_m12_3.py
+bf1826dc437fc99994aa0661229ad6c1c170aa23b506029fac7c70ac4d7bfef2  reference.py
+994ff5da3893fd65e9cada617cdafcf7b615b4718f58065249d35e340121840c  rest_18.bin
+49ba5ef9d95af072b0b077c401d41802c33cd60e33d17114787786766614cdae  rest_24.bin
+3b890954d4908a3bcc6bb3c80f1c6f1b42c2e98c713d149aadf0cfbc260c86ea  smoke.py
+7641caddc1433788650543033de7fcb9d2f00238ca84da4905b7bd7af9ed6f98  solver_v2.cpp
+792631ac3bb92c59f064018ea4f8ec109f26a53a86c6abada02259bf69ad918c  test_m12_3.py
+c719ee3a82e976d9b2db6529c050edec8781d287904527d32d58572e9213e814  torphy.py
+4bd024380f18696f0f18010067754cb70cf941b926742c7178666938146df6be  verdict_m12_3.py
+```

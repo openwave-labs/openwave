@@ -14,10 +14,13 @@ CC-BY-4.0. Nothing from `papers/` is copied into this tree.
 The entries below are the four papers the application names, with the claim each
 one backs. Titles are those of the files at release v2.6.0, commit `7edbceb`, read
 by the maintainers on 2026-12-14; the papers themselves were not read beyond
-Paper 0 § 5. No refereed venue is named in the application. The pinned system of
-this column is stated on the application thread, not in a paper
-([`../research/m12_theory_canonical.md`](../research/m12_theory_canonical.md) § 1).
-Nothing here was invented.
+Paper 0 § 5. No refereed venue is named in the application. The [original M12 system](../research/m12_theory_canonical_pre_v2.md) was specified on the application thread.
+
+The author’s [TorPhy v2 specification](../research/m12_theory_canonical.md)
+is backed by the [public code and static inputs](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2) at
+[`34a0142595295b6cef38762e62ab3faedf780d79`](https://github.com/fiedorowiczsz-eng/torus-physics/commit/34a0142595295b6cef38762e62ab3faedf780d79), tag [`openwave-m12-v2-freeze`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/openwave-m12-v2-freeze).
+The [implementation notes](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/README.md) and [design log](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/m12_3_design_log.md)
+document the candidate and prior exploration. The four papers below predate this change.
 
 ## Bibliography
 

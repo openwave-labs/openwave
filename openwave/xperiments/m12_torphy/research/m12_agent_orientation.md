@@ -15,7 +15,7 @@
 | # | Doc | What it gives you |
 | --- | --- | --- |
 | 1 | [`__M12_model_briefing.md`](../__M12_model_briefing.md) | the column at a glance: identity, model profile, status, help wanted |
-| 2 | [`research/m12_theory_canonical.md`](m12_theory_canonical.md) | THE SPEC OF RECORD (canonical when docs disagree): the pin, the arena, the equations, the generator and the action, the stepping scheme, what is outside the candidate, and § 9, the rules this column is scored by |
+| 2 | [`research/m12_theory_canonical.md`](m12_theory_canonical.md) | THE SPEC OF RECORD (canonical when docs disagree): the v2 pin, dynamics, scope and § 9 scoring rules. For M12.1 and M12.2 use the [archived specification](m12_theory_canonical_pre_v2.md) |
 | 3 | [`research/m12_background.md`](m12_background.md) | the gap map (what TorPhy has, what it lacks), the evidence-weight grading, the onboarding evaluation of record, and the admission terms |
 | 4 | [`research/m12_roadmap.md`](m12_roadmap.md) | the program: tasks, gates, current status. The author creates and orders these tasks |
 | 5 | [`research/m12_platform_pointers.md`](m12_platform_pointers.md) | the cross-model reading map and the house standards; ALSO load its § 1 platform-contract docs, [`AI_HYGIENE.md`](../../../../AI_HYGIENE.md) above all |
@@ -26,7 +26,7 @@
 
 | Phase | What to do |
 | --- | --- |
-| PLAN | a roadmap row and a task document first: scope, definition of done, and **the gates, inputs and what fails them, written BEFORE any numerics**. Say which pieces are supplied (the Maxwell term, the coupling, the lattice, the initial state) and which the pinned system returns |
+| PLAN | a roadmap row and a task document first: scope, definition of done, and **the gates, inputs and what fails them, written BEFORE any numerics**. Say which pieces are supplied (the W1 assumptions, geometric coupling, lattice and initial state) and which the pinned system returns |
 | EXECUTE | on the author's compute. Scripts, data and findings under `research/` with the task's `m12_<id>_` prefix; every claim backed by a runnable script; the heavy run record stays in the author's repository at a pinned public commit |
 | FINISH | a method note per [`dev_docs/METHOD_NOTE.md`](../../../../dev_docs/METHOD_NOTE.md): equations first, equation-to-code map, the audit record. A negative is a result and is reported the same way |
 | REVIEW | one pull request, from the author's fork, DCO signed. The maintainers review it under [`dev_docs/PR_REVIEW_STANDARDS.md`](../../../../dev_docs/PR_REVIEW_STANDARDS.md) and decide any cell |
