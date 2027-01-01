@@ -6,7 +6,6 @@
 
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
-| 🔶 [M12.3](tasks/m12_3_task_details.md) | Free 3D persistence of a unit texture | The [results](findings/m12_3_method_note.md) give PASS at both step sizes on sides 18 and 24 through times 36 and 48. All 340 paired times agree within tolerance. The author requests full row 4 review. | Maintainer review of the results |
 
 ## BACKLOG
 
@@ -15,12 +14,12 @@
 | TaskID | Title | Description | Gated By |
 | --- | --- | --- | --- |
 
-## STATUS AT A GLANCE (2026-12-31)
+## STATUS AT A GLANCE (2027-01-01)
 
 | Question | Answer |
 | --- | --- |
-| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)). Both [closed tasks](#done) belong to the [pre-v2 specification](m12_theory_canonical_pre_v2.md). All criteria remain at 🚧. See the [briefing](../__M12_model_briefing.md) |
-| What is next? | The [M12.3 results](findings/m12_3_method_note.md) await review for particle stability. A later wave test would use the same [frozen source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) |
+| Where is M12? | Admitted 2026-12-13 ([discussion #790](https://github.com/openwave-labs/openwave/discussions/790)). M12.1 and M12.2, in [DONE](#done), belong to the [pre-v2 specification](m12_theory_canonical_pre_v2.md). Particle stability is at ✅ since M12.3 on TorPhy v2; the other criteria remain at 🚧. See the [briefing](../__M12_model_briefing.md) |
+| What is next? | [M12.3](tasks/m12_3_task_details.md) is closed. A later wave test would use the same [frozen source](https://github.com/fiedorowiczsz-eng/torus-physics/blob/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2/solver_v2.cpp) |
 | What is the pinned candidate? | [TorPhy v2](m12_theory_canonical.md) at [`openwave-m12-v2-freeze`](https://github.com/fiedorowiczsz-eng/torus-physics/tree/openwave-m12-v2-freeze). A unit texture with tangent momentum couples to oriented link pairs through a geometric current on a periodic cubic lattice |
 | What kind of column? | Tier 1. The [canonical](m12_theory_canonical.md) § 4 gives the Hamiltonian, the symplectic form and a local phase-space action |
 | What is outside the column? | The application's closed formulas, clock metric and standalone potentials. The [canonical](m12_theory_canonical.md) §§ 6 to 8 distinguish the supplied coupling and normalization from the proposed observables |
@@ -44,6 +43,7 @@
 | --- | --- | --- | --- |
 | ✅ [M12.1](tasks/m12_1_task_details.md) | Certification gate: the frequency of a longitudinal density oscillation | Closed 2026-12-15. Two clean rooms, working from the written specification alone, reproduce the author's revealed frequency to $4.6 \times 10^{-11}$ against a tolerance of $10^{-9}$; no cell moves. Full record: [note](findings/m12_1_method_note.md) + [task](tasks/m12_1_task_details.md) | 2026-12-15 |
 | ✅ [M12.2](tasks/m12_2_task_details.md) | Coupled three-dimensional step | Closed 2026-12-30. Author-run: on both grids the FFT solver stays within $4.4 \times 10^{-15}$ of the Taylor reference against a limit of $3 \times 10^{-11}$, and all seven injected faults are seen, the impulse checks catching the one that the endpoint misses. Verdict PASS on C4, C5 and the pair, recomputed by the maintainers' separate implementation; no cell moves. Full record: [note](findings/m12_2_method_note.md) + [review](findings/m12_2_maintainer_review.md) | 2026-12-30 |
+| ✅ [M12.3](tasks/m12_3_task_details.md) | Free 3D persistence of a unit texture | Closed 2027-01-01. Author-run: after two 2% kicks on sides 18 and 24 the unit texture keeps its core through times 36 and 48 at both step sizes, with at least 47% of the energy inside radius 5. Registered verdict PASS; the maintainers computed the maps and scores from the stored states. Particle stability moves to ✅, limits in the cell. Full record: [note](findings/m12_3_method_note.md) + [review](findings/m12_3_maintainer_review.md) | 2027-01-01 |
 
 ## CHANGE-LOG
 
@@ -74,3 +74,5 @@
 **M12.3 REGISTERED (2026-12-31).** The plan was accepted by the merge of [pull request #869](https://github.com/openwave-labs/openwave/pull/869); the review there states what the maintainers checked and what they did not. One maintainer edit: four lines of § 3 of the [task page](tasks/m12_3_task_details.md) carry their formulas in a form that typesets, with no other change. The review answers the author's question on the reviewer procedure of the pinned README: the reviewer and the receipt are the author's to supply, as the second auditor of M12.2 was, and the maintainers review the results on their pull request. It states five readings taken from the pinned scripts and README, and two consequences of the rules as written: the suite is INVALID before it is a failure, also after a confirmed miss; and every recorded state must keep each neighbor dot above $`\sqrt{3}/2`$, under which, by a bound computed for the review, the lower limit on the half radius of the absolute charge cannot be missed. The maintainers' [checks](scripts/m12_3_maintainer_plan_checks.py) and their [output](data/m12_3_maintainer_plan_checks.txt) are in the repository. The six starts stay reserved until the author's release. Row 4 is decided at the results.
 
 **M12.3 RESULTS SUBMITTED (2026-12-31).** The author reports PASS under the [registration](tasks/m12_3_task_details.md). The [method note](findings/m12_3_method_note.md) gives the measured margins, controls, dated deviations, [independent audit](findings/m12_3_method_note.md#independent-audit-scope-and-path) and [pinned evidence](https://github.com/fiedorowiczsz-eng/torus-physics/tree/07a593a9322e85ab76a21c11094677c82b94c75b/openwave/m12_3_results). The [offline check](scripts/m12_3_reproduce.py) regenerates the headline from saved shell profiles. Row 4 and closure await maintainer review.
+
+**M12.3 CLOSED, PARTICLE STABILITY AT ✅ (2027-01-01).** [Pull request #874](https://github.com/openwave-labs/openwave/pull/874) was merged. The registered verdict is PASS. The [maintainer review](findings/m12_3_maintainer_review.md), made with AI agents, computed the energy and charge maps of all 774 stored states with a [program of its own](scripts/m12_3_maintainer_recompute.py) ([output](data/m12_3_maintainer_recompute.txt)), computed every score again, and evolved two of the 14 runs again. The author [answered](https://github.com/openwave-labs/openwave/pull/874#issuecomment-8279946112) the first review: the stabilizer was chosen to resist collapse, with the criterion of the row known, before the earlier runs in time on these boxes, and those runs set none of the model values; the order rests on that statement. The mark is read off the bar, the row's test, the cell's sentence and the marked cells of the row. Limits are in the cell and the review. The row moves down with: on the pinned system and an otherwise valid suite, an inequality of the M12.3 plan missed after launch for the same case and stored time at both step sizes; or a record showing that the stabilizer, the comparison or the charge source was chosen from what persisted in runs in time. What "in-platform" requires, and how a piece kept after runs were seen is read, stay open by name.

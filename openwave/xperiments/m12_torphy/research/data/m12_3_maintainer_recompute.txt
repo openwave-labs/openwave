@@ -1,0 +1,83 @@
+part 0: the instrument, armed on one stored state (C-A, side 18, step 850)
+ok   the energy map computed here equals the stored map | largest gap 1.81e-15
+ok   armed: one direction moved by 1e-6, far from the core, is seen in the energy map | 8.00e-10, against 1.8e-15 without the change
+ok   armed: one momentum moved by 1e-6 is seen | 1.99e-09
+ok   armed: one link phase moved by 1e-4 is seen | 1.04e-07
+ok   armed: one link field moved by 1e-5 is seen | 4.02e-09
+ok   armed: a center moved by one site changes H5 | -0.02526
+ok   the charge map integrated here equals the stored map | largest gap 1.87e-14, total 0.999999999999
+ok   armed: the mirrored state carries the opposite charge
+ok   armed: one direction reversed is seen in the charge map | 1.39e-01
+part 1: every stored state
+ok   14 runs, 774 states, 54,604 steps | 14 runs, 774 states, 54604 steps
+ok   final times 2n (primary), n (free), one step (copies); a state every 0.5; sectors
+ok   the runs of one kick start from the same stored state at both step sizes
+ok   energy map computed here against the stored map, all 774 states, per site | largest gap 3.31e-15 (the plan's limit for the reader's maps is 1e-9)
+ok   total energy here against the author's reader, all 774 states | largest gap 1.78e-11
+ok   charge map integrated here (order 8) against the stored map, all 774 states, per site | largest gap 8.29e-14 in C-R_18_h at step 50
+ok   total of the charge map integrated here equals the sector (1 or 0) | largest gap 1.76e-12
+ok   edge certificate: every neighbor dot above sqrt(3)/2 on all 774 states | least dot 0.910600 in C-R_18_h at step 50 (limit 0.866025)
+ok   Gauss residual with the fixed sector, from the stored link field and the charge map integrated here | largest 8.293e-14 (limit 1e-10)
+part 2: the scores of the eight primary runs (680 states) and of the four copies at launch
+ok   every inequality of the plan's section 5 holds on the 684 scored states
+ok   the five fractions here against the author's reader | largest gap 1.76e-12
+ok   the four half radii here equal the author's reader's (whole shells)
+ok   the charge scores from the map integrated here against the same scores from the stored map | largest gap of B5, A5, B7 1.76e-12; half radii equal
+     states with more than one exactly tied energy maximum: 0
+     least B5 over the 680 primary states: 0.582326 in C-A_24_h at t = 14 (floor 0.45)
+     least A5 over the 680 primary states: 0.579022 in C-A_24_h at t = 14 (floor 0.43)
+     least B7 over the 680 primary states: 0.859190 in C-A_24_h at t = 14 (floor 0.6)
+     least H5 over the 680 primary states: 0.473028 in C-A_24_h at t = 14 (floor 0.35)
+     least H7 over the 680 primary states: 0.709542 in C-A_24_h at t = 14 (floor 0.5)
+     side 18: 292 states; total energy 24.429664 to 24.429673; least B5 0.671175, A5 0.661327, B7 0.929119, H5 0.542827, H7 0.779928; charge half radius 3.742 to 4.123; energy half radius 4.123 to 4.583
+     side 24: 388 states; total energy 22.840851 to 22.840857; least B5 0.582326, A5 0.579022, B7 0.859190, H5 0.473028, H7 0.709542; charge half radius 4.123 to 4.583; energy half radius 4.359 to 5.099
+     centers (the energy maximum, chosen again at every state): C-R_18_h 1 site(s); C-R_18_half 1 site(s); C-A_18_h 3 site(s); C-A_18_half 3 site(s); C-R_24_h 1 site(s); C-R_24_half 1 site(s); C-A_24_h 4 site(s); C-A_24_half 4 site(s)
+part 3: the time course on the four runs at h = 0.01
+     C-R_18_h: H5 at launch 0.5842, least 0.5447 at t = 8.5, last 0.6324; means of the four quarters 0.5929, 0.5695, 0.5768, 0.5744
+     C-R_18_h: texture energy 23.9499 to 24.2375, kinetic 0.0956 to 0.3832, link field 0.0965 to 0.0967; their sum stays within 8.40e-06
+     C-A_18_h: H5 at launch 0.5839, least 0.5428 at t = 8.5, last 0.6186; means of the four quarters 0.5905, 0.5652, 0.5733, 0.5721
+     C-A_18_h: texture energy 23.9499 to 24.2199, kinetic 0.1126 to 0.3832, link field 0.0966 to 0.0976; their sum stays within 8.28e-06
+     C-R_24_h: H5 at launch 0.5168, least 0.4773 at t = 48, last 0.4773; means of the four quarters 0.5306, 0.4951, 0.5126, 0.4907
+     C-R_24_h: texture energy 22.3921 to 22.6324, kinetic 0.1181 to 0.3583, link field 0.0904 to 0.0906; their sum stays within 6.45e-06
+     C-A_24_h: H5 at launch 0.5166, least 0.4730 at t = 14, last 0.4831; means of the four quarters 0.5280, 0.4912, 0.5104, 0.4887
+     C-A_24_h: texture energy 22.3921 to 22.6182, kinetic 0.1314 to 0.3583, link field 0.0904 to 0.0913; their sum stays within 6.27e-06
+part 4: the step comparison, the drift, the free control and the omission
+ok   340 paired times: fractions within 0.02 and half radii within 0.5
+     largest step difference of B5: +3.69607e-06 (fine minus coarse) in C-R_18 at t = 22
+     largest step difference of A5: -3.91168e-06 (fine minus coarse) in C-R_18 at t = 33.5
+     largest step difference of B7: -1.53857e-06 (fine minus coarse) in C-R_18 at t = 32.5
+     largest step difference of H5: -3.45287e-06 (fine minus coarse) in C-R_18 at t = 34
+     largest step difference of H7: -1.54173e-06 (fine minus coarse) in C-R_18 at t = 32.5
+     side 18: largest step difference of a fraction 3.912e-06
+     side 24: largest step difference of a fraction 3.236e-06
+     largest step difference of a half radius: 0.0 (radii are whole shells)
+ok   relative energy drift within 1e-5 on all 774 states | largest 9.6115914e-06 in F_24 at t = 2
+     side 18: largest relative energy drift of its seven runs 9.504e-06 in F_18 at t = 2
+     side 24: largest relative energy drift of its seven runs 9.612e-06 in F_24 at t = 2
+     largest primary drift at h = 0.01: 3.43825e-07; at h = 0.005: 8.59488e-08; ratio 4.000
+ok   free control, side 18: H5 at the origin at least 0.75 at launch, and a largest H5 over all centers below 0.35 at a state in [n/2, n] | launch 0.948659; least in the window 0.105193 at t = 9; 19 of 19 states below; least of the run 0.105193 at t = 9; last state 0.299888; gap to the reader 2.6e-15
+ok   free control, side 24: H5 at the origin at least 0.75 at launch, and a largest H5 over all centers below 0.35 at a state in [n/2, n] | launch 0.976206; least in the window 0.055955 at t = 12; 25 of 25 states below; least of the run 0.054444 at t = 11.5; last state 0.154617; gap to the reader 3.3e-15
+ok   omission, side 18: after one step the momenta of the two copies differ by more than 1e-10 | largest difference 3.910960e-07 (the reader's 3.910960e-07); the other fields differ by 3.1e-08
+ok   omission, side 24: after one step the momenta of the two copies differ by more than 1e-10 | largest difference 3.375785e-07 (the reader's 3.375785e-07); the other fields differ by 2.7e-08
+part 5: the two rest states, with the same functions
+ok   rest_18: the digest pinned by the plan
+ok   rest_18: zero momentum and phase, total degree 1, energy maximum at the origin | degree 0.999999999999
+     rest_18: energy 23.950651 (texture 23.9499, link field 0.0007); H5 0.5821, H7 0.8186, B5 0.6969, A5 0.6885, B7 0.9423; half radius of the energy 4.472, of the absolute charge 4.123; energy inside radius 5: 13.9418; largest site energy 0.08262
+ok   rest_24: the digest pinned by the plan
+ok   rest_24: zero momentum and phase, total degree 1, energy maximum at the origin | degree 1.000000000000
+     rest_24: energy 22.392991 (texture 22.3921, link field 0.0009); H5 0.5136, H7 0.7514, B5 0.6123, A5 0.6097, B7 0.8802; half radius of the energy 5.000, of the absolute charge 4.359; energy inside radius 5: 11.5005; largest site energy 0.06071
+     from side 18 to side 24 at rest: total energy -6.5 percent, energy inside radius 5 -17.5 percent, largest site energy -26.5 percent
+ok   C-R, side 18: the launch energy is 1.02 times the rest energy | ratio minus 1.02: +2.2e-15
+ok   C-A, side 18: the launch energy is 1.02 times the rest energy | ratio minus 1.02: +2.2e-15
+     C-R_18_h: energy inside radius 5 against the rest state's 13.9418: -4.6 to +15.1 percent, last state +10.8, mean over the window +1.4; the kick added 0.4790 to the whole box
+     C-A_18_h: energy inside radius 5 against the rest state's 13.9418: -4.9 to +14.4 percent, last state +8.4, mean over the window +0.8; the kick added 0.4790 to the whole box
+ok   C-R, side 24: the launch energy is 1.02 times the rest energy | ratio minus 1.02: -1.7e-14
+ok   C-A, side 24: the launch energy is 1.02 times the rest energy | ratio minus 1.02: -1.7e-14
+     C-R_24_h: energy inside radius 5 against the rest state's 11.5005: -5.2 to +17.0 percent, last state -5.2, mean over the window +0.8; the kick added 0.4479 to the whole box
+     C-A_24_h: energy inside radius 5 against the rest state's 11.5005: -6.1 to +16.4 percent, last state -4.1, mean over the window +0.3; the kick added 0.4479 to the whole box
+part 6: a second evolution of the pinned solver, set beside the author's stored states
+ok   C-A_24_h: 97 states of the second evolution against the stored ones | largest gap of a state value 8.02e-14 (first state 0.0e+00, last 8.0e-14); of a value of the maps stored with them 3.32e-15; of the total energy 7.11e-15
+ok   C-A_24_h: H5 of the second evolution, from the energy map computed here | largest gap to the stored run 2.94e-15; least 0.473028 at t = 14
+ok   F_24: 49 states of the second evolution against the stored ones | largest gap of a state value 0.00e+00 (first state 0.0e+00, last 0.0e+00); of a value of the maps stored with them 8.67e-19; of the total energy 0.00e+00
+ok   F_24: drift and spreading of the second evolution | largest drift 9.6115914e-06 at t = 2; least largest H5 in the window 0.055955 at t = 12
+40 of 40 checks ok

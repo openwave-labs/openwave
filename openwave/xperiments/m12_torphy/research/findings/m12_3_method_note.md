@@ -6,19 +6,19 @@
 
 Use the [registered plan](../tasks/m12_3_task_details.md) and [TorPhy v2](../m12_theory_canonical.md). A dual site carries a unit quaternion $`U_i`$ and a tangent momentum $`P_i`$. A primal link carries a phase $`\theta_e`$ and field $`E_e`$. Write $`d_a=U_i\cdot U_{i+a}`$ for each of the six directed neighbors and let $`C`$ denote oriented face circulation. The constants are $`q=1/2`$, $`J=S=4`$, $`\alpha=1/16`$ and $`\kappa=1`$.
 
-$$
+```math
 Z_a=\frac{2(2d_a+1)(U_{i+a}-d_aU_i)}{3(2d_a-1)(d_a+1)},\qquad
 W_f=\exp(i(C\theta)_f)\prod_{e\in f}\sqrt{1-(E_e/S)^2}.
-$$
+```
 
-$$
+```math
 \begin{aligned}
 V_i&=\alpha\left(\frac14\sum_a |Z_a|^2+
 2\sum_{\{a,b\},\ a\perp b}|Z_a\wedge Z_b|^2\right),\\
 T_i&=|P_i|^2/(2\alpha),\qquad
 H=\sum_i(V_i+T_i)+J\sum_f(1-\mathrm{Re}\,W_f).
 \end{aligned}
-$$
+```
 
 The area sum counts twelve unordered pairs per site. The signed density $`B_i`$ integrates the unit three-sphere volume form divided by $`2\pi^2`$ over the normalized affine interpolant of the dual cube, averaging four triangulations. For outward divergence $`D`$, the constraint is $`G=DE/q-(B-N/n^3)`$. Fix $`N=1`$ before the charged runs and $`N=0`$ for F. The symmetric step is $`V_{h/2}W_{h/2}T_hW_{h/2}V_{h/2}`$. The tangent kick, implicit link midpoint and chord update include the current and both geometric reactions in canonical sections 4 to 5. There is no drive, damping, projection onto a spatial symmetry or Gauss cleaning.
 
@@ -28,12 +28,12 @@ The [two equilibria and kick formulas](../tasks/m12_3_task_details.md#3-fixed-pr
 
 Assign one eighth of each incident star and its kinetic cost, and one quarter of each incident face cost, to the primal site. Denote the resulting density by $`h_i`$. At every global maximum of that frame's $`h_i`$, take closed balls $`D_R`$ in Euclidean minimum-image distance. Keep the least favorable value for each bound, with independent centers at the two step sizes.
 
-$$
+```math
 B_R=\sum_{i\in D_R}B_i,\qquad
 A_R=\frac{\sum_{i\in D_R}|B_i|}{\sum_i|B_i|},\qquad
 H_R=\frac{\sum_{i\in D_R}h_i}{H},\qquad
 R_p(w)=\min\left\{R:\sum_{i\in D_R}w_i\ge (p/100)\sum_i w_i\right\}.
-$$
+```
 
 Here $`w`$ is absolute charge or energy. Whole shells determine the radii. The [archived profiles](https://github.com/fiedorowiczsz-eng/torus-physics/blob/07a593a9322e85ab76a21c11094677c82b94c75b/openwave/m12_3_results/observations.json) also carry R90, signed charge and energy centroid offsets and the energy RMS distance from each center. A cut of $`E/q`$ corrected for the fixed uniform compensator checks each signed ball sum. Exact preimage counts on both rays and four triangulations check degree. In F, the initial H5 uses the fixed origin and the later peak scans all centers.
 
