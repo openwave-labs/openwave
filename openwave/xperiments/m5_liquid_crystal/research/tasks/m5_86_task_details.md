@@ -44,9 +44,9 @@ E=\sum_{i\lt j}2c_4\lvert F_{ij}\rvert^2+2\kappa\sum_i\lvert D_if\rvert^2+\tfrac
 
 For $`Q=ff^T-\tfrac13`$ with |f| = 1 the first two terms are those of the action, and the third gives the length of f the mass that the length of Q has there. `check86.py` puts one smooth state into both programs and compares. The control starts from a smooth random vector on every site, averaged over 1 a, mean square one, with its length left as it comes (the signed start of the action cuts it at its root mean square and squares it). It is cooled with the same friction, in a periodic box of the same size.
 
-**The reader.** A face of the grid is pierced by a half-turn line if the axis, carried round it with the connection, comes back with the other sign. Turning the frame of any site changes nothing in this. A line round which the axis makes a whole turn is read an even number of times in each layer, so it cannot pass for one half-turn line. A line of direction t meets $`\lvert t_d\rvert/h`$ faces of normal d on each unit of its length, so its length is the sum of $`h\lvert t_d\rvert`$ over its faces, with t from the faces within 2.5 a. Faces closer than 1.5 cells belong to one line; its width is the longest side of the box round it. Only lines at least 4 a wide are counted: the core of a charge is a spot of 1 to 2 a, and a ring narrower than 4 a is not counted either. Lines are read in the action two cells inside the faces, in the control in the whole box, and not before 8 a/c.
+**The reader.** A face of the grid is pierced by a half-turn line if the axis, carried round it with the connection, comes back with the other sign. Turning the frame of any site changes nothing in this. A line round which the axis makes a whole turn is read an even number of times in each layer, so it cannot pass for one half-turn line. A line of direction t meets $`\lvert t_d\rvert/h`$ faces of normal d on each unit of its length, so its length is the sum of $`h\lvert t_d\rvert`$ over its faces, with t from the faces within 2.5 a. Faces closer than 1.5 cells belong to one line; its width is the longest side of the box round it. Only lines at least 4 a wide are counted: the core of a charge is a spot of 1 to 2 a, and a ring narrower than 4 a is not counted either. Lines are read in the action two cells inside the faces, in the control in the whole box, and not before 8 a/c. In the control, faces are joined by their coordinates as they are, without the distance across the faces of the periodic box. A line that crosses such a face is cut there, and a piece narrower than 4 a is not counted.
 
-**The weight** is the energy at rest (the three parts of the action, without motion) of all field two cells inside the faces, over the length of the lines that are counted there, in one reading. Nothing is taken off for waves or for narrower pieces.
+**The weight** is the number that the record stores: the energy at rest of the whole box (the three parts of the action), times the share of all energy, motion included, that lies on the sites two cells inside the faces, over the length of the lines counted there. At 0.5 a these sites span 53 layers and the faces 52. Nothing is taken off for waves or for narrower pieces.
 
 **Melted** is a site of the action where the two upper lengths of Q differ by less than 0.2 (1 in the vacuum), and a site of the control where f is shorter than 0.45. The share is that of the whole box.
 
@@ -85,7 +85,7 @@ New, in [`../scripts/m5_86/`](../scripts/m5_86/), 1,049 lines. They use `eq17.c`
 | of the 18 readings of the six runs at 40, 44 and 48 a/c, those with over 10 a of line | at least four |
 | the weight (§ 2) in these readings, over the tension of the radial equation, 1.405: the median; the lightest | 1.04 ± 0.04; 1.00 ± 0.05 |
 
-What would falsify the claim: a run of the action without lines once it is ordered; a line left with another weight than the action's own; a half-turn line in the control once it is cooled.
+What would falsify the claim is: a mean length of 15 a or less in one of the three groups; 10 a of line or less at its time (24, 24 and 28 a/c) in more than two of the six runs, in one of the two finer runs, or in more than one of the three signed runs; a median or a lightest weight outside its bar; a counted line in the control from 16 a/c on. One empty run alone is no falsifier. The condition on single runs is new and part of MET. It is read from the lengths in the records. If it fails, the word is NOT MET, also where the reader prints MET.
 
 **What a record is held against.** Before any bar the reader holds each record against the settings that the integer draws, the readings that are due, and finite numbers. A record does not hold the digests of the programs or a date, and `run` does not repeat a job whose file is there. So the runs are made after the merge, with the files as pinned in § 3, into an empty folder. That this was done rests on the author's statement with the results.
 
@@ -108,7 +108,7 @@ Reserved: the integer. It draws all disorder. Integers already used by the autho
 | MET / NOT MET | every line inside its bar / any line outside, or a reader that stops, which it prints as a line |
 | NOT RUN | a record is missing, cut short, not readable, or belongs to another integer; the reader says which one it is and what it lacks |
 
-The output is complete when every job has written its file; the first complete output is scored, whichever machine made it. If a job stops for a cause of the machine (no memory, no space on the disk, no compiler that works, a process ended from outside), its message is kept, and the jobs whose files are missing are run again with the same integer. If a job stops with any other error, the word is NOT MET, also where the reader prints NOT RUN because of the record that is missing, and the integer is spent. A run made after a complete output exists is printed beside the first and is not scored.
+The output is complete when every job has written its file; the first complete output is scored, whichever machine made it. If a job stops for a cause of the machine (no memory, no space on the disk, no compiler that works, a process ended from outside), its message is kept, and the jobs whose files are missing are run again with the same integer. If a job stops with any other error, the word is NOT MET, also where the reader prints NOT RUN because of the record that is missing, and the integer is spent. A run whose numbers stop being finite is an outcome: the word is NOT MET and the integer is spent, also where the reader prints NOT RUN because of that record. A run made after a complete output exists is printed beside the first and is not scored.
 
 **Asked:** MET: ⚠️ for spin-½ statistics, the partial clause. NOT MET: the row stays.
 
@@ -139,3 +139,39 @@ Two points are for the review: whether this vector field is the polar control th
 | Review and merge, the integer | the maintainers | 1,049 lines |
 | The runs | the author, or a contributor | about ten minutes on two cores |
 | Results in a second pull request | the author | |
+
+## 10. Written in at the merge
+
+> Added by the maintainers at the merge of [pull request #879](https://github.com/openwave-labs/openwave/pull/879), on 2027-01-01 (UTC), before any registered run. The [review](https://github.com/openwave-labs/openwave/pull/879#pullrequestreview-6585135444) of the plan asked for four sentences where the page and the pinned programs differed, and put one question on the three runs with a signed start. The author gave the sentences and the answer in a [reply](https://github.com/openwave-labs/openwave/pull/879#issuecomment-8288586329) and asked that the sentences be written into the page. No program changed, and the digests of § 3 stand. Written by an AI agent working for the maintainers.
+
+| # | Place | What was written |
+| --- | --- | --- |
+| 1 | § 2, the weight | the author's two sentences in place of "**The weight** is the energy at rest (the three parts of the action, without motion) of all field two cells inside the faces, over the length of the lines that are counted there, in one reading." |
+| 2 | § 2, the reader | the author's two sentences on the lines of the control, added after "and not before 8 a/c." |
+| 3 | § 6, a run whose numbers stop being finite | the author's sentence, added after "and the integer is spent." |
+| 4 | § 4, what would falsify the claim | the author's two sentences in place of "What would falsify the claim: a run of the action without lines once it is ordered; a line left with another weight than the action's own; a half-turn line in the control once it is cooled.", and after them the three sentences of the reply on the condition on single runs |
+
+What the reply says that the results will print or show, in the author's words. None of it is a bar.
+
+| On | The author's words |
+| --- | --- |
+| the weight | "The results will print both numbers; the bar reads the stored one." The second number is the weight "with the energy at rest summed site by site instead" |
+| the lines of the control | "The results will print this second reading, too." The second reading is the one "with the distance across the faces" |
+| the weights | "The results will also print the weights run by run." |
+| the three runs with a signed start | "For each of the three the results will print the length, the melted share and the energy inside at every reading from 8 to 36 a/c." |
+| the starts of those three runs | "The results will show the three starts of the registered integer on grids two and four times as fine. The random vector is smooth over 1 a, so cubic splines carry it there. A line would keep its length on a finer grid. A spot where the vector is short shrinks with the spacing." |
+
+The reply also reports what the author saw on the integers 43 and 44, which were already used, "by a separate program that imports the pinned files. It is not scored, and it will come with the results." The three trials of § 8 pass the condition on single runs of § 4: the stored record shows one run at 10 a or less, one of the six with the integer 44.
+
+Six readings of the page by the maintainers go with these sentences. The author can object to one on the pull request before the first registered run, with a sentence on how that place is read. The page is the author's, so that sentence then holds for the place. The maintainers set it beside the programs, as they did the four, and say on the pull request what they find; the roadmap records it.
+
+| # | Reading |
+| --- | --- |
+| 1 | In the sentence on the weight, "the number that the record stores" is the energy: each reading of a record of the action holds the energy of the field inside (its fifth number) and the length of the counted lines (its third). The weight is that energy over that length; `read_all()` of `record86.py` forms it and puts it over the tension of the radial equation. § 2 is the definition of the weight: where the last point of § 7 has "all field in the box", § 2 holds |
+| 2 | In § 4 the list of falsifiers decides, in each of its three groups: 10 a of line or less in one of the two finer runs at 24 a/c is a falsifier. "One empty run alone is no falsifier" holds for the six runs and for the three with a signed start, and not for the two finer runs. The case that tells the two apart: finer runs with 0 a and 31 a. Their mean passes its line, the reader prints MET, and by this reading the word is NOT MET |
+| 3 | In § 6 the table of the words gives MET where every line is inside its bar. Where the condition on single runs of § 4 fails, § 4 governs: NOT MET. The table gives NOT RUN to a record that is not readable; for the record of a run whose numbers stopped being finite, the sentence written into § 6 governs: NOT MET. In § 8, "MET, 12 of 12 lines" is the word of the reader |
+| 4 | The condition on single runs is read from the files of the jobs, which hold the lengths as computed, so the results are read with those files. The review did not ask for them; this reading does. The reader prints the lengths rounded to whole a: a run with 10.4 a prints as "10" and holds over 10 a |
+| 5 | At the spacing 0.4 a, "at least 4 a wide" is ten cells. `lengths()` multiplies the coordinates by the spacing and compares the longest side of a piece with 4.0. For 4 of the 92 places that a side exactly ten cells long can take along an axis, that side reads just under 4.0, and a piece none of whose sides reads 4.0 or more is not counted. For such a piece the length is read as the program stores it. At 0.5 a there is no such place |
+| 6 | The word follows the rule of § 2, also where the second reading of the control, which the results print beside it, counts a line that the first does not: § 4 names "a counted line", § 2 says what is counted, and the reply has the second reading printed beside it |
+
+The two questions that § 6 put on record were answered in section 3 of the review, as readings of the maintainers for the M5 cell on this action, and the author accepted both in the reply. By the first, this vector field is a polar control in the sense of the sentence, as a run made for comparison. By the second, the clause "selected by the dynamics" is read on runs whose start is built without a half-turn line, which in this plan are the three with a signed start. Neither says that a mark is given: the mark of the row is read at the review of the results.
