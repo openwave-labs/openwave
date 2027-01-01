@@ -1,0 +1,418 @@
+{
+ "seed": 1997471665,
+ "words": {
+  "E": "MET",
+  "Q": "MET"
+ },
+ "not_whole": [],
+ "lines": [
+  {
+   "row": "E",
+   "what": "one charge: density of energy wrong at the start by over 0.25",
+   "value": "(0.58)",
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   64 a/c later, mean at 10 a over 2 c4/r^4, box to infinity",
+   "value": 1.015004663238394,
+   "wanted": 1.0124688425615684,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "      in the box of 28 a",
+   "value": 1.0150135864705958,
+   "wanted": 1.0124688425615684,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   64 a/c later, mean at 12 a over 2 c4/r^4, box to infinity",
+   "value": 1.0033385193947522,
+   "wanted": 1.0017546765927652,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "      in the box of 28 a",
+   "value": 1.0033797912057363,
+   "wanted": 1.0017546765927652,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   64 a/c later, mean at 14 a over 2 c4/r^4, box to infinity",
+   "value": 1.0013087506469607,
+   "wanted": 1.0002309875222961,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "      in the box of 28 a",
+   "value": 1.0014741106893061,
+   "wanted": 1.0002309875222961,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "      spacing 0.5 a over 0.4 a",
+   "value": 1.0009034982068663,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   its energy in four boxes, with Maxwell's outside: the spread over the mean",
+   "value": 1.642387894166902e-06,
+   "wanted": 0.0,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   its energy over that of a charge started right",
+   "value": 1.0000004358579817,
+   "wanted": 1.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pairs: interaction wrong at the start by over three times itself",
+   "value": "(14.5)",
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "all: field off the cores wrong at the start by over 0.4",
+   "value": "(0.59)",
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair1, opposite, h5 at 16.8 a: interaction over Maxwell's",
+   "value": 0.9975050260174955,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair1, equal, h5 at 20.9 a: interaction over Maxwell's",
+   "value": 1.0018998150172396,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, opposite, h5 at 19.1 a: interaction over Maxwell's",
+   "value": 0.9968225179432748,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, opposite, h4 at 19.1 a: interaction over Maxwell's",
+   "value": 0.9972637880243078,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, opposite, wide at 18.7 a: interaction over Maxwell's",
+   "value": 0.9947753089268181,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, equal, h5 at 23.5 a: interaction over Maxwell's",
+   "value": 1.0015518364384801,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, equal, h4 at 23.5 a: interaction over Maxwell's",
+   "value": 1.001686603032216,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair2, equal, wide at 23.4 a: interaction over Maxwell's",
+   "value": 1.001191722751302,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair3, opposite, h5 at 21.1 a: interaction over Maxwell's",
+   "value": 0.9972653201490614,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pair3, equal, h5 at 23.8 a: interaction over Maxwell's",
+   "value": 1.0024002371645149,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   opposite, middle distance: box less the wider box",
+   "value": 0.002047209016456719,
+   "wanted": 0.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   opposite, middle distance: spacing 0.5 a less 0.4 a",
+   "value": -0.00044127008103300724,
+   "wanted": 0.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   equal, middle distance: box less the wider box",
+   "value": 0.00036011368717803194,
+   "wanted": 0.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   equal, middle distance: spacing 0.5 a less 0.4 a",
+   "value": -0.00013476659373590216,
+   "wanted": 0.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "interaction ~ d^p, both signs, three distances: p",
+   "value": -0.9852782837345312,
+   "wanted": -1.0,
+   "bar": 0.1,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "all: size of the field off the cores over Maxwell's",
+   "value": 0.9931729305865432,
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "   what is left over, largest",
+   "value": 0.03161069845220358,
+   "wanted": 0.0,
+   "bar": 0.07,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "pairs at the end: energy of motion over that of the field",
+   "value": 0.0004610679876941029,
+   "wanted": 0.0,
+   "bar": 0.002,
+   "ok": true
+  },
+  {
+   "row": "E",
+   "what": "the degree of the box: 2 for equal, 0 for opposite charges",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "ring of 3.5 a at the fine spacing, box of 16 a over 20 a",
+   "value": 0.9999889058564413,
+   "wanted": 1.0,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   spacing 0.5 a over 0.4 a",
+   "value": 1.0041213917964542,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   over 2 pi T a + 4 pi^2 c4/a",
+   "value": 1.0108896933560227,
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "ring of 5.2 a at the fine spacing, box of 16 a over 20 a",
+   "value": 0.9999594740349206,
+   "wanted": 1.0,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   spacing 0.5 a over 0.4 a",
+   "value": 0.9998778146086233,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   over 2 pi T a + 4 pi^2 c4/a",
+   "value": 1.0090961213333312,
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "ring of 7.1 a at the fine spacing, box of 16 a over 20 a",
+   "value": 0.999887996834842,
+   "wanted": 1.0,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   spacing 0.5 a over 0.4 a",
+   "value": 1.0009975246843943,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   over 2 pi T a + 4 pi^2 c4/a",
+   "value": 1.0059570050253785,
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "ring of 8.9 a at the fine spacing, box of 16 a over 20 a",
+   "value": 0.9997441831566146,
+   "wanted": 1.0,
+   "bar": 0.0015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   spacing 0.5 a over 0.4 a",
+   "value": 1.00041443721762,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   over 2 pi T a + 4 pi^2 c4/a",
+   "value": 1.0042448957976673,
+   "wanted": 1.0,
+   "bar": 0.015,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "the cost per unit of radius rises towards 2 pi T",
+   "value": "(0.76 0.87 0.93)",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "surfaces inside every ring read 0, outside 1",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "exit1: every surface reads 1, is cut by the core, reads 0",
+   "value": "(11 of 11 surfaces, 170 readings)",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   never two melted regions, none at the end",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   40 a/c later: energy in the box over that at the start",
+   "value": 1.5909465907418898e-06,
+   "wanted": 0.0,
+   "bar": 0.02,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "exit2: every surface reads 1, is cut by the core, reads 0",
+   "value": "(13 of 13 surfaces, 335 readings)",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   never two melted regions, none at the end",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   40 a/c later: energy in the box over that at the start",
+   "value": 1.5773940784177303e-05,
+   "wanted": 0.0,
+   "bar": 0.02,
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "exit3: every surface reads 1, is cut by the core, reads 0",
+   "value": "(12 of 12 surfaces, 110 readings)",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   never two melted regions, none at the end",
+   "value": "",
+   "ok": true
+  },
+  {
+   "row": "Q",
+   "what": "   40 a/c later: energy in the box over that at the start",
+   "value": 2.1204890739270234e-08,
+   "wanted": 0.0,
+   "bar": 0.02,
+   "ok": true
+  }
+ ]
+}
