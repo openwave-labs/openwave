@@ -1,0 +1,138 @@
+1. THE RECORD AGAINST ITSELF AND AGAINST THE PLAN
+
+PASS  receipt: every digest holds, and no file of the outputs folder is unlisted: 31 of 31 digests, 31 files
+PASS     the same test on an altered copy fails
+PASS  the five programs: the files equal the digests of section 3 of the plan and of the receipt
+PASS  the integer: the first eight hexadecimal digits of the merge commit of the plan: 1997471665
+PASS  order: the run starts after the merge of the plan (2027-01-01T01:14:09Z), by the stored clock: 2027-01-01T02:13:50 to 2027-01-01T02:22:38
+PASS  settings: the 22 records are the jobs that our own draw of the integer gives: 22 records
+PASS  every number of every record is finite
+
+2. OUR ROUTES, EACH ON A QUANTITY KNOWN BEFOREHAND
+
+PASS  the sum over images settles: 6, 9 and 12 cells each way: 0.046015949 0.046015934 0.046015931
+PASS     the places exchanged; the potential on a face
+PASS     its mean over a sphere with no charge inside is its value at the middle
+PASS     round the charge: the mean is 1/2 less the term of its own images
+PASS  the Coulomb field of a unit charge outside a cube of half side L: 20.890 c4/L: 20.8901
+PASS  the radial equation: its energy is that of the run's balls taken to zero spacing: 32.0448 against 32.0450
+
+3. THE 54 LINES, BY OUR OWN READER
+
+   line                                               ours   wanted     bar  how
+E  tail wrong at the start                          0.5848           > 0.25  read
+E  shell 10 a, box to infinity                      1.0150   1.0125    0.01  our fit and solve
+E  shell 10 a, box of 28 a                          1.0150   1.0125    0.01  our solve
+E  shell 12 a, box to infinity                      1.0033   1.0018    0.01  our fit and solve
+E  shell 12 a, box of 28 a                          1.0034   1.0018    0.01  our solve
+E  shell 14 a, box to infinity                      1.0013   1.0002    0.01  our fit and solve
+E  shell 14 a, box of 28 a                          1.0015   1.0002    0.01  our solve
+E  tail, 0.5 a over 0.4 a                           1.0009   1.0000    0.01  ratio of stored
+E  rest energy in four boxes, spread                0.0000   0.0000  0.0015  our images
+E  energy over a charge started right               1.0000   1.0000   0.001  ratio
+E  interaction wrong at the start                  14.4908              > 3  our images
+E  field off the cores wrong at the start           0.5869            > 0.4  read
+E  pair1_opposite_h5 at 16.8 a                      0.9975   1.0000   0.012  our images
+E  pair1_equal_h5 at 20.9 a                         1.0019   1.0000   0.012  our images
+E  pair2_opposite_h5 at 19.1 a                      0.9968   1.0000   0.012  our images
+E  pair2_opposite_h4 at 19.1 a                      0.9973   1.0000   0.012  our images
+E  pair2_opposite_wide at 18.7 a                    0.9948   1.0000   0.012  our images
+E  pair2_equal_h5 at 23.5 a                         1.0016   1.0000   0.012  our images
+E  pair2_equal_h4 at 23.5 a                         1.0017   1.0000   0.012  our images
+E  pair2_equal_wide at 23.4 a                       1.0012   1.0000   0.012  our images
+E  pair3_opposite_h5 at 21.1 a                      0.9973   1.0000   0.012  our images
+E  pair3_equal_h5 at 23.8 a                         1.0024   1.0000   0.012  our images
+E  opposite: box less the wider box                 0.0020   0.0000    0.01  ours
+E  opposite: 0.5 a less 0.4 a                      -0.0004   0.0000    0.01  ours
+E  equal: box less the wider box                    0.0004   0.0000    0.01  ours
+E  equal: 0.5 a less 0.4 a                         -0.0001   0.0000    0.01  ours
+E  power of the distance                           -0.9853  -1.0000     0.1  our fit
+E  size of the field over Maxwell's                 0.9932   1.0000   0.015  read
+E  left over, largest                               0.0316   0.0000    0.07  read
+E  energy of motion over that of the field          0.0005   0.0000   0.002  ratio
+E  degree of the box                                  True           2 or 0  read
+Q  ring 3.5 a, box 16 over 20                       1.0000   1.0000  0.0015  ratio
+Q  ring 3.5 a, 0.5 a over 0.4 a                     1.0041   1.0000    0.01  ratio
+Q  ring 3.5 a, over the closed form                 1.0109   1.0000   0.015  ours
+Q  ring 5.2 a, box 16 over 20                       1.0000   1.0000  0.0015  ratio
+Q  ring 5.2 a, 0.5 a over 0.4 a                     0.9999   1.0000    0.01  ratio
+Q  ring 5.2 a, over the closed form                 1.0091   1.0000   0.015  ours
+Q  ring 7.1 a, box 16 over 20                       0.9999   1.0000  0.0015  ratio
+Q  ring 7.1 a, 0.5 a over 0.4 a                     1.0010   1.0000    0.01  ratio
+Q  ring 7.1 a, over the closed form                 1.0060   1.0000   0.015  ours
+Q  ring 8.9 a, box 16 over 20                       0.9997   1.0000  0.0015  ratio
+Q  ring 8.9 a, 0.5 a over 0.4 a                     1.0004   1.0000    0.01  ratio
+Q  ring 8.9 a, over the closed form                 1.0042   1.0000   0.015  ours
+Q  cost per unit of radius rises                      True              yes  differences
+Q  surfaces inside every ring 0, outside 1            True              yes  read
+Q  exit1: 11 of 11 surfaces, 170 readings             True              all  our match
+Q  exit1: never two regions, none at the end          True              yes  read
+Q  exit1: energy 40 a/c later                       0.0000   0.0000    0.02  ratio
+Q  exit2: 13 of 13 surfaces, 335 readings             True              all  our match
+Q  exit2: never two regions, none at the end          True              yes  read
+Q  exit2: energy 40 a/c later                       0.0000   0.0000    0.02  ratio
+Q  exit3: 12 of 12 surfaces, 110 readings             True              all  our match
+Q  exit3: never two regions, none at the end          True              yes  read
+Q  exit3: energy 40 a/c later                       0.0000   0.0000    0.02  ratio
+
+PASS  our reader: every line inside its bar: E 31 of 31, Q 23 of 23
+PASS  against the author's lines.json: the same 54 verdicts, the values and wanted values equal: 42 lines with a value, largest difference 2.2e-05; 12 with a word
+PASS     the same comparison on a record altered by one part in 1,000 of one energy fails: 0.9577 against 0.9968
+
+4. THE FINDINGS PAGE AGAINST THE STORED LINES AND RECORDS
+
+PASS  section 4 of the findings: 54 rows, each value, wanted value, bar and share as stored: largest share 72.6 % of a bar
+PASS  section 5 of the findings: the runs of letters of the 36 surfaces as stored
+
+5. WHAT THE RECORDS HOLD BEYOND THE SCORED LINES (no verdict; for the review)
+
+the radial equation, our solve: 1.0125 1.0018 1.0002; energy of the wrong start over the right one, less 1: 4.4e-07
+rest energies in the four boxes: 31.95298 31.95295 31.95292 31.95295; energies in the boxes alone: 30.5804 30.8549 31.0379 31.1686
+
+pairs at the end. cube: Maxwell's interaction in the cube over 16 pi c4/d. direct: the
+interaction with the images' part taken off, over 16 pi c4/d. above: energy above Maxwell's,
+in c4/a. left: what is left over of the field. move: energy of motion over the interaction.
+speed: change of the distance over the last 8 a/c, in c. moved: distance at the end less start.
+pair                      d   ratio   cube  direct    above   left   move   speed  moved
+pair1_opposite_h5     16.77  0.9975  0.378  0.9991  +0.0028  0.031  0.008  -0.032  -1.53
+pair1_equal_h5        20.88  1.0019  0.270  1.0005  +0.0012  0.018  0.026  +0.047  +2.58
+pair2_opposite_h5     19.07  0.9968  0.339  0.9989  +0.0028  0.024  0.005  -0.022  -1.03
+pair2_opposite_h4     19.06  0.9973  0.339  0.9991  +0.0024  0.023  0.005  -0.022  -1.04
+pair2_opposite_wide   18.65  0.9948  0.430  0.9978  +0.0060  0.032  0.007  -0.031  -1.45
+pair2_equal_h5        23.47  1.0016  0.237  1.0004  +0.0008  0.016  0.021  +0.037  +3.37
+pair2_equal_h4        23.47  1.0017  0.236  1.0004  +0.0009  0.015  0.021  +0.037  +3.37
+pair2_equal_wide      23.45  1.0012  0.319  1.0004  +0.0008  0.015  0.013  +0.033  +3.35
+pair3_opposite_h5     21.14  0.9973  0.330  0.9991  +0.0021  0.020  0.003  -0.017  -0.86
+pair3_equal_h5        23.75  1.0024  0.273  1.0007  +0.0014  0.016  0.017  +0.036  +1.75
+power of the distance, six pairs at 0.5 a: of the interaction itself -2.15; of the direct part -0.995
+   the scored power, fitted on the three opposite pairs alone: -1.001
+   the scored power, fitted on the three equal pairs alone: -0.999
+
+ratio to Maxwell's at 0, 8, ..., 64 a/c
+pair1_opposite_h5    -16.3721  -0.6779   0.6575   0.9134   0.9830   0.9952   0.9967   0.9971   0.9975
+pair1_equal_h5        15.4908   2.7009   1.2971   1.0688   1.0143   1.0050   1.0031   1.0016   1.0019
+pair2_opposite_h5    -22.2271  -1.3998   0.5185   0.8845   0.9744   0.9927   0.9960   0.9967   0.9968
+pair2_opposite_h4    -22.4966  -1.4162   0.5138   0.8840   0.9749   0.9932   0.9964   0.9971   0.9973
+pair2_opposite_wide  -17.5958  -1.0825   0.6453   0.8993   0.9746   0.9894   0.9933   0.9945   0.9948
+pair2_equal_h5        27.9249   4.5508   1.6710   1.1698   1.0390   1.0078   1.0033   1.0010   1.0016
+pair2_equal_h4        28.3316   4.5974   1.6799   1.1718   1.0394   1.0083   1.0033   1.0014   1.0017
+pair2_equal_wide      22.9215   4.2317   1.5534   1.1298   1.0294   1.0091   1.0030   1.0012   1.0012
+pair3_opposite_h5    -17.6899  -1.0797   0.6266   0.9052   0.9795   0.9930   0.9965   0.9970   0.9973
+pair3_equal_h5        23.1499   3.5190   1.4873   1.1135   1.0236   1.0055   1.0021   1.0023   1.0024
+
+field at the start (size, left over), ten pairs: (1.017, 0.787) (0.994, 0.587) (1.012, 0.812) (0.999, 0.821) (0.980, 0.802) (0.992, 0.850) (1.000, 0.856) (0.991, 0.835) (1.008, 0.697) (1.002, 0.671)
+
+rings at 0.4 a, box of 16 a over 20 a: with the closed form (scored); the energy in the box
+alone (closed form 20.8901/L taken off); the cost above the ball (field 'over')
+   ring 3.5 a: 0.99999  0.99371  0.99996
+   ring 5.2 a: 0.99996  0.99503  0.99990
+   ring 7.1 a: 0.99989  0.99602  0.99979
+   ring 8.9 a: 0.99974  0.99657  0.99959
+
+exits. A reading of C on a surface of a path either has a surface farther out that still
+reads 1 at that time, or has none.
+   exit1: letters on all surfaces at all readings '01C'; C with a 1 farther out 311, without 69; readings after the last 1 anywhere: 11; most surfaces at C at once 9 of 15; energy at the last reading over the start 0.18
+   exit2: letters on all surfaces at all readings '01C'; C with a 1 farther out 679, without 64; readings after the last 1 anywhere: 10; most surfaces at C at once 9 of 17; energy at the last reading over the start 0.24
+   exit3: letters on all surfaces at all readings '01C'; C with a 1 farther out 218, without 77; readings after the last 1 anywhere: 10; most surfaces at C at once 11 of 17; energy at the last reading over the start 0.19
+
+18 checks, 0 fail

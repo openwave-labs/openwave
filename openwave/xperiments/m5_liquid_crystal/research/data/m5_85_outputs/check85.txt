@@ -1,0 +1,38 @@
+PASS  the series against a sum over images: 0.0315154 (0.0315157 +- 2e-05)
+PASS     the same with the places exchanged: 0.0315154 (0.0315154 +- 1e-09)
+PASS     nothing on a face: 1.0515e-08 (0 +- 1e-06)
+PASS  a charge and its own images, from the series round it: 0.125467 (0.125465 +- 1e-05)
+PASS  the field against the slope of the potential: 1.62472e-07 (0 +- 2e-05)
+PASS  the slope of the energy against the force of the images: 1.5507e-06 (0 +- 0.001)
+PASS  opposite charges at the start: degree of the box: 0
+PASS     squeezed or spread: field against Maxwell's: 0.730947 (0.8 +- 0.35)
+PASS  equal charges at the start: degree of the box: 2
+PASS     squeezed or spread: field against Maxwell's: 0.586207 (0.8 +- 0.35)
+PASS  equal charges, right field at the start: degree of the box: 2
+PASS     the exact lines without a box: field against Maxwell's in one: 0.310267 (0.35 +- 0.2)
+PASS  the factor 1 leaves the lines as they are: 1.33227e-15 (0 +- 1e-09)
+PASS  the factor 2 does not move the line of the charges: 3.70881e-15 (0 +- 1e-09)
+PASS     and doubles what is across: 2 (2 +- 1e-09)
+PASS  free faces lie at L: rest energies from boxes of 9 and 12 a: 0.999891 (1 +- 0.0007)
+PASS     and the field in the box is Maxwell's in a grounded cube: 0.0147954 (0 +- 0.03)
+PASS     its size: 0.992439 (1 +- 0.012)
+PASS  a shell, solved charge: 1.96067 (1.94418 +- 0.03)
+PASS  flux density of the solved charge over 1/r^2: 0.99821 (1 +- 0.01)
+PASS  a charge: outer surfaces, surfaces through the core, inner ones: 11111CCCCC00
+PASS     and a spot melted by hand at 6 a: no surface through either is read: 111B1BBBBB00
+PASS     and the axis turned by hand in a spot: True
+PASS  a ring of 3 a: every surface through it: 111111111BBB
+PASS  a straight half-turn line: BBBBBBBBBBBB
+PASS  four corners round half a turn have no sign: False
+PASS     four corners close to one axis have: True
+PASS  words for a path: [True, False, False, False, False, True]
+PASS  a charge that leaves a small box: surfaces, all read 1, cut, 0: (8, True)
+PASS     the surfaces that are not round the core at the start read no charge: True
+PASS  a made pair with Maxwell's energy, sign -1: read as: 1 (1 +- 1e-06)
+PASS     at the distance: 16 (16 +- 1e-09)
+PASS  a made pair with Maxwell's energy, sign +1: read as: 1 (1 +- 1e-06)
+PASS     at the distance: 16 (16 +- 1e-09)
+PASS  a made tail in four boxes: its limit: 1.002 (1.002 +- 1e-06)
+PASS  another integer draws other settings: False
+PASS  the same integer the same: True
+37 lines, 0 fail
