@@ -1,0 +1,248 @@
+{
+ "lines": [
+  {
+   "what": "the series against a sum over images",
+   "value": 0.03151539665669175,
+   "wanted": 0.031515655938781195,
+   "bar": 2e-05,
+   "ok": true
+  },
+  {
+   "what": "   the same with the places exchanged",
+   "value": 0.03151539665669175,
+   "wanted": 0.03151539665669175,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "   nothing on a face",
+   "value": 1.051495190117183e-08,
+   "wanted": 0.0,
+   "bar": 1e-06,
+   "ok": true
+  },
+  {
+   "what": "a charge and its own images, from the series round it",
+   "value": 0.1254666966238868,
+   "wanted": 0.12546539351996455,
+   "bar": 1e-05,
+   "ok": true
+  },
+  {
+   "what": "the field against the slope of the potential",
+   "value": 1.6247164086671817e-07,
+   "wanted": 0.0,
+   "bar": 2e-05,
+   "ok": true
+  },
+  {
+   "what": "the slope of the energy against the force of the images",
+   "value": 1.5507008170878578e-06,
+   "wanted": 0.0,
+   "bar": 0.001,
+   "ok": true
+  },
+  {
+   "what": "opposite charges at the start: degree of the box",
+   "value": "0",
+   "wanted": "0",
+   "ok": true
+  },
+  {
+   "what": "   squeezed or spread: field against Maxwell's",
+   "value": 0.7309471522739904,
+   "wanted": 0.8,
+   "bar": 0.35,
+   "ok": true
+  },
+  {
+   "what": "equal charges at the start: degree of the box",
+   "value": "2",
+   "wanted": "2",
+   "ok": true
+  },
+  {
+   "what": "   squeezed or spread: field against Maxwell's",
+   "value": 0.5862074660272596,
+   "wanted": 0.8,
+   "bar": 0.35,
+   "ok": true
+  },
+  {
+   "what": "equal charges, right field at the start: degree of the box",
+   "value": "2",
+   "wanted": "2",
+   "ok": true
+  },
+  {
+   "what": "   the exact lines without a box: field against Maxwell's in one",
+   "value": 0.3102669183078944,
+   "wanted": 0.35,
+   "bar": 0.2,
+   "ok": true
+  },
+  {
+   "what": "the factor 1 leaves the lines as they are",
+   "value": 1.3322676295501878e-15,
+   "wanted": 0.0,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "the factor 2 does not move the line of the charges",
+   "value": 3.708812188781906e-15,
+   "wanted": 0.0,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "   and doubles what is across",
+   "value": 2.0,
+   "wanted": 2.0,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "free faces lie at L: rest energies from boxes of 9 and 12 a",
+   "value": 0.9998912591456045,
+   "wanted": 1.0,
+   "bar": 0.0007,
+   "ok": true
+  },
+  {
+   "what": "   and the field in the box is Maxwell's in a grounded cube",
+   "value": 0.0147953642952796,
+   "wanted": 0.0,
+   "bar": 0.03,
+   "ok": true
+  },
+  {
+   "what": "   its size",
+   "value": 0.9924392044652391,
+   "wanted": 1.0,
+   "bar": 0.012,
+   "ok": true
+  },
+  {
+   "what": "a shell, solved charge",
+   "value": 1.9606650935759138,
+   "wanted": 1.9441839271281571,
+   "bar": 0.03,
+   "ok": true
+  },
+  {
+   "what": "flux density of the solved charge over 1/r^2",
+   "value": 0.9982099436737578,
+   "wanted": 1.0,
+   "bar": 0.01,
+   "ok": true
+  },
+  {
+   "what": "a charge: outer surfaces, surfaces through the core, inner ones",
+   "value": "11111CCCCC00",
+   "wanted": "11111CCCCC00",
+   "ok": true
+  },
+  {
+   "what": "   and a spot melted by hand at 6 a: no surface through either is read",
+   "value": "111B1BBBBB00",
+   "wanted": "111B1BBBBB00",
+   "ok": true
+  },
+  {
+   "what": "   and the axis turned by hand in a spot",
+   "value": "True",
+   "wanted": "True",
+   "ok": true
+  },
+  {
+   "what": "a ring of 3 a: every surface through it",
+   "value": "111111111BBB",
+   "wanted": "111111111BBB",
+   "ok": true
+  },
+  {
+   "what": "a straight half-turn line",
+   "value": "BBBBBBBBBBBB",
+   "wanted": "BBBBBBBBBBBB",
+   "ok": true
+  },
+  {
+   "what": "four corners round half a turn have no sign",
+   "value": "False",
+   "wanted": "False",
+   "ok": true
+  },
+  {
+   "what": "   four corners close to one axis have",
+   "value": "True",
+   "wanted": "True",
+   "ok": true
+  },
+  {
+   "what": "words for a path",
+   "value": "[True, False, False, False, False, True]",
+   "wanted": "[True, False, False, False, False, True]",
+   "ok": true
+  },
+  {
+   "what": "a charge that leaves a small box: surfaces, all read 1, cut, 0",
+   "value": "(8, True)",
+   "wanted": "(8, True)",
+   "ok": true
+  },
+  {
+   "what": "   the surfaces that are not round the core at the start read no charge",
+   "value": "True",
+   "wanted": "True",
+   "ok": true
+  },
+  {
+   "what": "a made pair with Maxwell's energy, sign -1: read as",
+   "value": 1.0000000000000007,
+   "wanted": 1.0,
+   "bar": 1e-06,
+   "ok": true
+  },
+  {
+   "what": "   at the distance",
+   "value": 16.0,
+   "wanted": 16.0,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "a made pair with Maxwell's energy, sign +1: read as",
+   "value": 1.0000000000000007,
+   "wanted": 1.0,
+   "bar": 1e-06,
+   "ok": true
+  },
+  {
+   "what": "   at the distance",
+   "value": 16.0,
+   "wanted": 16.0,
+   "bar": 1e-09,
+   "ok": true
+  },
+  {
+   "what": "a made tail in four boxes: its limit",
+   "value": 1.002,
+   "wanted": 1.002,
+   "bar": 1e-06,
+   "ok": true
+  },
+  {
+   "what": "another integer draws other settings",
+   "value": "False",
+   "wanted": "False",
+   "ok": true
+  },
+  {
+   "what": "the same integer the same",
+   "value": "True",
+   "wanted": "True",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+/mnt/user-data/folders/Claude/LdGS/work/m585_registered/m5_85/record85.py:238: RuntimeWarning: invalid value encountered in log
+  y = np.log([v / d for n, (d, v) in g.items() if n.endswith("h5.json")])
+/mnt/user-data/folders/Claude/LdGS/work/m585_registered/m5_85/far85.py:32: RuntimeWarning: overflow encountered in exp
+  g *= (1 - np.exp(-2 * k * lo)) * (1 - np.exp(-2 * k * (a - hi))) / (1 - np.exp(-2 * k * a))
+/mnt/user-data/folders/Claude/LdGS/work/m585_registered/m5_85/far85.py:32: RuntimeWarning: overflow encountered in multiply
+  g *= (1 - np.exp(-2 * k * lo)) * (1 - np.exp(-2 * k * (a - hi))) / (1 - np.exp(-2 * k * a))
+/mnt/user-data/folders/Claude/LdGS/work/m585_registered/m5_85/far85.py:32: RuntimeWarning: invalid value encountered in multiply
+  g *= (1 - np.exp(-2 * k * lo)) * (1 - np.exp(-2 * k * (a - hi))) / (1 - np.exp(-2 * k * a))
+E: 31 of 31 lines failed at least once in 1060 changes
+Q: 23 of 23 lines failed at least once in 3164 changes
+
+54 lines, 0 never fail
+613 records that are not whole, 0 not noticed

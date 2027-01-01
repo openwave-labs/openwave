@@ -1,0 +1,52 @@
+integer 1997471665
+  one charge: field wrong by 2.072 across [-0.7741, -0.6073, 0.1786]
+  opposite charges 18.3 a apart, wrong by 0.442 across [0.8336, -0.0982, 0.5436], box 21
+  equal charges 18.3 a apart, wrong by 0.494 across [-0.3553, -0.7894, 0.5006], box 21
+  opposite charges 20.1 a apart, wrong by 0.419 across [0.7373, -0.6001, -0.3102], box 22
+  equal charges 20.1 a apart, wrong by 2.391 across [-0.3567, 0.6648, -0.6563], box 22
+  opposite charges 22.0 a apart, wrong by 0.474 across [0.5077, -0.8011, -0.3172], box 24
+  equal charges 22.0 a apart, wrong by 0.444 across [-0.6568, -0.7497, -0.081], box 24
+  rings of 3.5 5.2 7.1 8.9 a
+  a charge at [2.2, 1.0, 0.6] in the box of 9 a, spacing 0.5 a
+  a charge at [2.1, 1.5, 0.6] in the box of 10 a, spacing 0.5 a
+  a charge at [1.9, 1.3, 0.4] in the box of 8 a, spacing 0.4 a
+== E: one_h5_L16.json, 5 s
+== E: one_h5_L20.json, 10 s
+== E: one_h5_L24.json, 18 s
+== E: one_h5_L28.json, 29 s
+== E: one_h4_L20.json, 24 s
+== E: one_right.json, 10 s
+== E: pair1_opposite_h5.json, 14 s
+== E: pair1_equal_h5.json, 14 s
+== E: pair2_opposite_h5.json, 16 s
+== E: pair2_opposite_h4.json, 36 s
+== E: pair2_opposite_wide.json, 25 s
+== E: pair2_equal_h5.json, 15 s
+== E: pair2_equal_h4.json, 35 s
+== E: pair2_equal_wide.json, 25 s
+== E: pair3_opposite_h5.json, 20 s
+== E: pair3_equal_h5.json, 19 s
+ball 31.9860 316s
+ring 3.5: E 42.638, above the ball 10.652, surfaces inside 000 outside 111111111111111111111111111, thinnest gaps at radius 3.49 |z| 0.00 24 a/c 322s
+ring 5.2: E 53.985, above the ball 21.999, surfaces inside 00000 outside 11111111111111111111111, thinnest gaps at radius 5.20 |z| 0.00 24 a/c 328s
+ring 7.1: E 68.641, above the ball 36.655, surfaces inside 00000000 outside 111111111111111111, thinnest gaps at radius 7.10 |z| 0.00 24 a/c 333s
+ring 8.9: E 83.340, above the ball 51.354, surfaces inside 00000000000 outside 1111111111111, thinnest gaps at radius 8.88 |z| 0.00 24 a/c 339s
+T 1.4051, 2 pi T 8.8285; slopes [6.674 7.714 8.166] over 2 pi T [0.756 0.874 0.925]
+== Q: ladder_h4_L16.json, 25 s
+ball 31.9860 344s
+ring 3.5: E 42.639, above the ball 10.652, surfaces inside 000 outside 1111111111111111111111111111111111111, thinnest gaps at radius 3.49 |z| 0.00 24 a/c 358s
+ring 5.2: E 53.987, above the ball 22.001, surfaces inside 00000 outside 111111111111111111111111111111111, thinnest gaps at radius 5.20 |z| 0.00 24 a/c 370s
+ring 7.1: E 68.649, above the ball 36.663, surfaces inside 00000000 outside 1111111111111111111111111111, thinnest gaps at radius 7.10 |z| 0.00 24 a/c 383s
+ring 8.9: E 83.362, above the ball 51.376, surfaces inside 00000000000 outside 11111111111111111111111, thinnest gaps at radius 8.88 |z| 0.00 24 a/c 395s
+T 1.4051, 2 pi T 8.8285; slopes [6.675 7.717 8.174] over 2 pi T [0.756 0.874 0.926]
+== Q: ladder_h4_L20.json, 56 s
+ball 31.9528 397s
+ring 3.5: E 42.814, above the ball 10.861, surfaces inside 00 outside 11111111111111111111111111111, thinnest gaps at radius 3.52 |z| 0.00 24 a/c 402s
+ring 5.2: E 53.980, above the ball 22.027, surfaces inside 0000 outside 11111111111111111111111111, thinnest gaps at radius 5.20 |z| 0.00 24 a/c 407s
+ring 7.1: E 68.717, above the ball 36.765, surfaces inside 000000 outside 1111111111111111111111, thinnest gaps at radius 7.09 |z| 0.00 24 a/c 412s
+ring 8.9: E 83.396, above the ball 51.443, surfaces inside 00000000 outside 1111111111111111111, thinnest gaps at radius 8.89 |z| 0.00 24 a/c 416s
+T 1.4051, 2 pi T 8.8285; slopes [6.568 7.757 8.155] over 2 pi T [0.744 0.879 0.924]
+== Q: ladder_h5_L20.json, 22 s
+== Q: exit1.json, 24 s
+== Q: exit2.json, 65 s
+== Q: exit3.json, 22 s
