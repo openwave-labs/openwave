@@ -1,0 +1,25 @@
+PASS  a straight half-turn line: one pierced face in each layer: 24
+PASS     and at its place, farthest: 0.180278 (0 +- 0.5)
+PASS     its length, of 24 cells: 12 (12 +- 0.05)
+PASS     the same with all frames turned at random: 24
+PASS     and the same energy: 1 (1 +- 1e-09)
+PASS  a line round which the axis makes a whole turn: an even number in each layer: 0
+PASS  a ring of 3.0 a: its length over that of the circle: 0.997939 (1 +- 0.03)
+PASS  a ring of 4.5 a: its length over that of the circle: 1.00605 (1 +- 0.03)
+PASS  a made line along (1,2,3), 20 cells long: its length: 9.75504 (10 +- 0.25)
+PASS  a charge: a spot, and no line: (True, 0.0)
+PASS  one axis everywhere: none: 0
+PASS  vector field: force on the field against its energy: 6.58156e-09 (0 +- 1e-06)
+PASS     force on the links against its energy: 7.92486e-09 (0 +- 1e-06)
+PASS     the same energy with all frames turned at random: 1 (1 +- 1e-12)
+PASS  control and action on one smooth state: curvature: 1.00005 (1 +- 0.02)
+PASS     stiffness: 1.00266 (1 +- 0.02)
+PASS     mass of the length, squared: 1 (1 +- 0.001)
+PASS  signed start: the smaller two lengths are equal, off by: 5.55112e-16 (0 +- 1e-09)
+PASS  start without a sign: mean square of Q over 2/3: 0.834634 (1 +- 0.3)
+PASS     the two starts differ: True
+PASS     and another number another start: True
+PASS  the integer draws the disorder: True
+PASS     another integer another one, and no two runs the same: (14, 0)
+23 lines, 0 fail
+exit code 0

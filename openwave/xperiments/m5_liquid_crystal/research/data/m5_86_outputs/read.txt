@@ -1,0 +1,30 @@
+integer 3507127025
+  tensor1  disorder 1899709871
+  tensor2  disorder 1207498040
+  tensor3  disorder 2139544132
+  tensor4  disorder 2121559513
+  tensor5  disorder 1053163880
+  tensor6  disorder 42998694
+  signed1  disorder 1375798649
+  signed2  disorder 355842349
+  signed3  disorder 1876221323
+  fine1    disorder 1118125117
+  fine2    disorder 675220126
+  polar1   disorder 702120077
+  polar2   disorder 1671338926
+  polar3   disorder 1502880676
+
+  PASS  disorder without a sign, six runs: over 15 a of half-turn line in the mean after 24 a/c (57 86 87 38 93 49)
+  PASS        and by then under 3 % of the sites are melted (0.002)
+  PASS     the same at the spacing 0.4 a, two runs: over 15 a of half-turn line in the mean after 24 a/c (62 48)
+  PASS        and by then under 3 % of the sites are melted (0.002)
+  PASS  an axis that has a sign at the start, three runs: over 15 a of half-turn line in the mean after 28 a/c (36 35 37)
+  PASS        and by then under 3 % of the sites are melted (0.001)
+  PASS  vector field, three runs: no line in any reading from 16 a/c on (0)
+  PASS        and by then under 3 % of the sites are melted (0.001)
+  PASS  the energy, with that of motion, falls at every step of every run 
+  PASS  six runs, from 40 a/c on: at least four readings with a line of over 10 a (38 34 31 28 23 17 53 51 50 64 54 44 26 26 26)
+  PASS     the energy of the line for each a, over the tension of the radial equation: median: 1.0258 (1.0400 +- 0.0400)
+  PASS     the lightest of these readings: 1.0100 (1.0000 +- 0.0500)
+  -> MET
+exit code 0
