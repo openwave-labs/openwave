@@ -32,12 +32,12 @@ Every file reference is an active link to the file in this repository (under `op
 
 **Column order:** models are sequenced by their validated + partial count (✅ + ⚠️), highest first; ties break toward more ✅ (validated), then fewer ❌ (honest negatives). The order updates as validations land, in two places only: this score-board and the matrix of [Summary Status](#summary-status). The per-model tables of [Results by Model](#results-by-model) and the list of models above keep the order of the model IDs, so that a change of rank moves two tables and no section. A ❌ is a result, not an embarrassment: documented negatives (with the scripts that produced them) are part of the platform's value.
 
-| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Emergence<br>(M13)](openwave/xperiments/m13_emergence/__M13_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) | [TorPhy<br>(M12)](openwave/xperiments/m12_torphy/__M12_model_briefing.md) |
+| **MODEL SCORE-BOARD** | [Liquid Crystal<br>(M5)](openwave/xperiments/m5_liquid_crystal/__M5_model_briefing.md) | [HydroBoros<br>(M7)](openwave/xperiments/m7_hydroboros/__M7_model_briefing.md) | [EWT<br>(M4)](openwave/xperiments/m4_ewt/__M4_model_briefing.md) | [Emergence<br>(M13)](openwave/xperiments/m13_emergence/__M13_model_briefing.md) | [Ouroboros<br>(M6)](openwave/xperiments/m6_ouroboros/__M6_model_briefing.md) | [TorPhy<br>(M12)](openwave/xperiments/m12_torphy/__M12_model_briefing.md) | [NSM<br>(M9)](openwave/xperiments/m9_emergent_gravity/__M9_model_briefing.md) | [OPH<br>(M10)](openwave/xperiments/m10_oph/__M10_model_briefing.md) | [MIT<br>(M8)](openwave/xperiments/m8_mit/__M8_model_briefing.md) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ✅ validated in-platform | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| ⚠️ partial / with caveats | 15 | 10 | 10 | 7 | 3 | 1 | 1 | 0 | 0 |
+| ✅ validated in-platform | 4 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
+| ⚠️ partial / with caveats | 15 | 10 | 10 | 7 | 3 | 0 | 1 | 1 | 0 |
 | ❌ honest negative | 2 | 0 | 3 | 0 | 3 | 0 | 0 | 0 | 0 |
-| 🚧 planned / not tested | 10 | 21 | 18 | 23 | 25 | 30 | 30 | 31 | 31 |
+| 🚧 planned / not tested | 10 | 21 | 18 | 23 | 25 | 30 | 30 | 30 | 31 |
 | **Total criteria** | **31** | **31** | **31** | **31** | **31** | **31** | **31** | **31** | **31** |
 
 ### Summary Status
@@ -52,13 +52,13 @@ Magnetism carries no standalone row by design: the magnetic force of currents is
 
 Each criterion's simplest passing test sits in its own companion table right below ([§ Simplest Test per Criterion](#simplest-test-per-criterion)), keeping this matrix to icons.
 
-| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M13](#emergence-m13) | [M6](#ouroboros-m6) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | [M12](#torphy-m12) | regime |
+| Criteria | [M5](#liquid-crystal-m5) | [M7](#hydroboros-m7) | [M4](#ewt-m4) | [M13](#emergence-m13) | [M6](#ouroboros-m6) | [M12](#torphy-m12) | [M9](#nsm-m9) | [M10](#oph-m10) | [M8](#mit-m8) | regime |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **PARTICLE - ELECTRON** | | | | | | | | | | |
 | Charge quantization | ⚠️ | ⚠️ | ❌ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | Electron rest energy (mass) | ⚠️ | ⚠️ | ⚠️ | 🚧 | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | de Broglie clock (Zitterbewegung) | ⚠️ | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
-| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | ✅ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | dynamic |
+| Particle stability (Derrick escape) | ✅ | ⚠️ | ⚠️ | ✅ | 🚧 | ✅ | 🚧 | ⚠️ | 🚧 | dynamic |
 | Magnetic moment μ (g ≈ 2, magnetostatics) | ❌ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Angular momentum J (spin ℏ/2) | ⚠️ | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Spin-½ statistics (720° double cover) | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
@@ -85,7 +85,7 @@ Each criterion's simplest passing test sits in its own companion table right bel
 | Weak force: muon decay | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Weak force: beta decay (n → p) | ❌ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | dynamic |
 | Gravity: Newton limit (GEM) | ⚠️ | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | both |
-| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | both |
+| Gravity: local metric phenomena | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | 🚧 | ⚠️ | 🚧 | 🚧 | both |
 | Cosmology: Λ / cosmic acceleration | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 | static |
 | | | | | | | | | | | |
 | **WAVES + QUANTUM EMERGENCE** | | | | | | | | | | |
@@ -473,7 +473,7 @@ One row is partial and the others are not yet tested. The column is scored on on
 
 Deep dive: [`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) (spec of record, the generator and the scoring rule) · [`m12_background.md`](openwave/xperiments/m12_torphy/research/m12_background.md) (the original onboarding evaluation) · [pre-v2 specification](openwave/xperiments/m12_torphy/research/m12_theory_canonical_pre_v2.md) (M12.1 and M12.2) · [`m12_roadmap.md`](openwave/xperiments/m12_torphy/research/m12_roadmap.md) (tasks and gates) · [model briefing](openwave/xperiments/m12_torphy/__M12_model_briefing.md)
 
-Every row is at 🚧. The active candidate is [TorPhy v2](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2), a unit texture with tangent momentum and oriented link pairs. The [canonical](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) gives the generator, inputs and targets. The two closed tasks apply only to the earlier system. The application's closed formulas, exponential clock metric and standalone potentials remain outside the candidate.
+One row is at ✅, particle stability, earned on TorPhy v2 by the author-run M12.3; the others are at 🚧. The active candidate is [TorPhy v2](https://github.com/fiedorowiczsz-eng/torus-physics/tree/34a0142595295b6cef38762e62ab3faedf780d79/openwave/m12_v2), a unit texture with tangent momentum and oriented link pairs. The [canonical](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) gives the generator, inputs and targets. M12.1 and M12.2 apply only to the earlier system. The application's closed formulas, exponential clock metric and standalone potentials remain outside the candidate.
 
 | Criteria | Status + result summary |
 | --- | --- |
@@ -481,7 +481,7 @@ Every row is at 🚧. The active candidate is [TorPhy v2](https://github.com/fie
 | Charge quantization | 🚧 [not yet tested]<br>The source uses the texture degree with a uniform compensator. The coupling q is supplied. No physical unit of charge has been derived.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | Electron rest energy (mass) | 🚧 [not yet tested]<br>A prepared unit texture has no established electron identification or physical mass scale. The application's mass ratios remain outside this candidate.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | de Broglie clock (Zitterbewegung) | 🚧 [not yet tested]<br>No particle clock has been established on the unit texture.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
-| Particle stability (Derrick escape) | 🚧 [not yet tested]<br>A unit-degree texture with quadratic and quartic costs is proposed. It must retain a localized core with finite size and excess energy in free evolution, after perturbations and as the box grows. Degree alone cannot establish this.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
+| Particle stability (Derrick escape) | ✅ [validated in-platform, 2027-01-01]<br>On TorPhy v2 a unit-degree texture keeps its core in free evolution after two 2% kicks, sides 18 and 24, two crossing times: radius 5 holds at least 47% of the energy (author-run). Supplied: couplings, rest states, comparison, charge source, and a stabilizer chosen to resist collapse, knowing this row's criterion, before earlier evolutions on these boxes (author's statement). Core weaker on side 24<br>[`m12_3_method_note.md`](openwave/xperiments/m12_torphy/research/findings/m12_3_method_note.md), [`m12_3_maintainer_review.md`](openwave/xperiments/m12_torphy/research/findings/m12_3_maintainer_review.md), [`m12_3_maintainer_recompute.py`](openwave/xperiments/m12_torphy/research/scripts/m12_3_maintainer_recompute.py)<br>→ moves down with: on the pinned system and an otherwise valid suite, an inequality of the M12.3 plan missed after launch for the same case and stored time at both step sizes; or a record showing that the stabilizer, the comparison or the charge source was chosen from what persisted in runs in time |
 | Magnetic moment μ (g ≈ 2, magnetostatics) | 🚧 [not yet tested]<br>No magnetic moment of an identified particle has been computed.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | Angular momentum J (spin ℏ/2) | 🚧 [not yet tested]<br>The quaternion field supplies a configuration space. No particle spin has been returned by the dynamics.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
 | Spin-½ statistics (720° double cover) | 🚧 [not yet tested]<br>No particle statistics have been obtained from a texture.<br>[`m12_theory_canonical.md`](openwave/xperiments/m12_torphy/research/m12_theory_canonical.md) |
