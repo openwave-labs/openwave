@@ -47,6 +47,8 @@ The table quotes how the bar, cells and one review have worded it, each for its 
 | A property that every field of the declared kind has | "A class that every field of degree one has is fixed by the declared field, and relaxing a charge cannot change it" | the approval of #870, on M5's spin-½ row |
 | A declared law, not run in-platform | "The Maxwell stencil is declared, so the row is inherited from the installed equations and is not an emergence claim" | M10, EM waves, not yet tested |
 | The wave of a declared term, returned by a registered run | "a registered run that returns the wave of a declared term reads partial"; in the cell: "Maxwell is run, not recovered: the connection and the square of its curvature are declared" | the approval of #870; M5, EM waves, partial |
+| The same declared term, on a row whose test does not ask that the law come out | Asked whether the declared connection and the square of its curvature count as "something still supplied": "Our reading, for the M5 cell on this action: they do not count." | the [review of the plan of M5.85](https://github.com/openwave-labs/openwave/pull/876#pullrequestreview-6580033625), section 3; M5, electric force |
+| A declared integer, on a row whose line says what the process has to show | "Our reading: for this column the test asks nothing beyond what the M5 line names, and no clause is added to that line." | the same review, section 3; M5, charge quantization |
 
 Whether a result is declared or returned is not always plain before a run (§ 7). The closest author-facing texts on what a model puts in are [`ONBOARDING_MODELS.md` § 1.1 and § 1.2](../ONBOARDING_MODELS.md#11-the-one-question-that-matters-prediction-or-post-fit): prediction or post-fit, the ledger of inputs, calibration targets and predictions, and [the parameter-count test](../ONBOARDING_MODELS.md#the-parameter-count-test). A plan that carries that ledger for the row shows a review what is set and what is to come out.
 
@@ -56,7 +58,7 @@ Whether a result is declared or returned is not always plain before a run (§ 7)
 | --- | --- |
 | Validated: "the property comes out of that process and meets the row's test" | State which clauses of the test the run reads. Some tests offer alternatives with "or". The antimatter test names a "follow-on", which the task that wrote the tests records as "confirmed secondary" ([T1](tasks/t1_task_details.md)) |
 | Partial: "with part of the row open" | State which clauses the run leaves unread, so that the result is not read as more. The place for it on a results page is the scope line of [Gate C, C9](PR_REVIEW_STANDARDS.md#5-gate-c-claim-to-artifact), "naming what the result licenses and what it does not" |
-| Partial: "with something still supplied" | The bar does not list what counts. Cells have named, each for its own row: "J being supplied" (M5, de Broglie clock); "its value is source-set" (M7, charge quantization); "N_c = 3 and three meson anchors are supplied" (M13, baryons bound state). State what the run is given |
+| Partial: "with something still supplied" | The bar does not list what counts. Cells have named, each for its own row: "J being supplied" (M5, de Broglie clock); "its value is source-set" (M7, charge quantization); "N_c = 3 and three meson anchors are supplied" (M13, baryons bound state). One reading says what does not count, for one cell (§ 7). State what the run is given |
 | "a value the model is calibrated to earns nothing by itself" | Name every value that is set. The rest-energy test asks for "one anchor" and "a second quantity fixed by that anchor"; other tests do not say how many |
 | Negative: "❌ is a result. It merges on the same evidence bar as a positive" | A run that shows a row is not met is a contribution, on the same footing |
 
@@ -136,13 +138,18 @@ The tests are short, one line each. The table does not repeat them: read the tes
 
 ## 7. What the texts leave open
 
-The texts do not decide every case before a run, and no text says that a question put in a plan is answered at the review of the plan. An author can still put it there, so that it is on the record before the run. Gate E says of a question that the texts do not decide, and on which the mark does not turn, that it "is named as open in the review and listed with its commitments".
+The texts do not decide every case before a run, and no text says that a question put in a plan is answered at the review of the plan. An author can still put it there, so that it is on the record before the run. Gate E says of a question that the texts do not decide, and on which the mark does not turn, that it "is named as open in the review and listed with its commitments". A review of a plan can answer such a question: it then says what the row asks, as a reading of the maintainers stated in the open, and it promises no mark.
 
 | Open | Where it is recorded |
 | --- | --- |
-| Electric force: whether a declared connection and the square of its curvature count as "something still supplied" once the starting state no longer carries the field | the approval of #870, section 6: "It is read when such a result arrives" |
-| Charge quantization: what else the row's test asks once both clauses of the M5 cell's line are delivered, where the unit is declared | the same section, in the same words |
-| Where "declared" ends and "returned" begins, in general; what a declared law earns on a row whose test does not ask that the law be recovered; when a property put into the starting state counts as returned; whether a mark needs a plan fixed before the run; which governs where a cell's line asks more than the row's test | [T16](tasks/t16_task_details.md), § 2, findings A2, A3, A4, A5 and A9 |
+| Where "declared" ends and "returned" begins, in general; what a declared law earns on a row whose test does not ask that the law be recovered, beyond the one cell read below; when a property put into the starting state counts as returned; whether a mark needs a plan fixed before the run; which governs where a cell's line asks more than the row's test | [T16](tasks/t16_task_details.md), § 2, findings A2, A3, A4, A5 and A9 |
+
+Two questions were left open at the approval of #870, section 6, each with "It is read when such a result arrives". The plan of M5.85 put both on record before its runs, and the [review of that plan](https://github.com/openwave-labs/openwave/pull/876#pullrequestreview-6580033625), section 3, answered them. Each reading is made for one cell and moves no other.
+
+| Question, in the words of #870 | The reading | Its scope |
+| --- | --- | --- |
+| "whether the declared connection and the square of its curvature count as "something still supplied" under the bar once the start no longer carries the field" | "Our reading, for the M5 cell on this action: they do not count." They stay recorded in the cell, and the strength stays the credit that the row's test keeps apart. It rests on the words of the tests: the test of EM waves says "Maxwell recovered", and the test of the electric force names no such clause | "The reading is made for the M5 cell on this action, where the charges are states of the model's own field. It moves no other cell, and each other cell of the row keeps the reason that it states" |
+| "what else the row's test asks once both clauses are delivered, since the unit is declared here and the test says that a split is impossible" | "Our reading: for this column the test asks nothing beyond what the M5 line names, and no clause is added to that line." The integer stays recorded as declared. On a split the review repeats #870: "a split by another way is not read" | "This is a reading of the M5 line. It reads no other column's line, and those stand as written." |
 
 ## See also
 
