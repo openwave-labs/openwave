@@ -1,0 +1,291 @@
+{
+ "what": "M5.87, trials of the author before the plan was merged, with the files pinned in the plan; not a registered run",
+ "trials": [
+  {
+   "seed": 1,
+   "word": {
+    "S": "MET",
+    "T": "MET",
+    "P": "MET"
+   },
+   "lines": [
+    {
+     "group": "S",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.751 to -0.729 in 24 runs (-0.80 to -0.68)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the same from both starts, 4 cells",
+     "value": "-0.7356 and -0.7382 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the same from both starts, 6 cells",
+     "value": "-0.7469 and -0.7454 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "no start had the sign",
+     "value": "mean sign of a face at the start -0.047 to 1.000",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "full turn, every state on 6 cells",
+     "value": "-1.0000 to -1.0000 in 32 states (below -0.99)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "S^2, every state on 6 cells",
+     "value": "0.7500 to 0.7500 (0.745 to 0.755)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "full turn on 4 cells",
+     "value": "below -0.9 in 63 of 64 states (three quarters)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 3.4e-12 (1e-6)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.257 to -0.219 in 24 runs (-0.35 to -0.15)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the same from both starts, 4 cells",
+     "value": "-0.2439 and -0.2398 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the same from both starts, 6 cells",
+     "value": "-0.2237 and -0.2266 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "no state on 6 cells has a half turn",
+     "value": "full turn -0.070 to 0.498 in 32 states (above -0.6)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "hardly one on 4 cells",
+     "value": "below -0.9 in 0 of 64 states (a tenth)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 1.6e-12 (1e-6)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.002 to 0.013 in 18 runs (-0.05 to 0.05)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the same from both starts, 4 cells",
+     "value": "0.0052 and 0.0050 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the same from both starts, 6 cells",
+     "value": "0.0075 and 0.0088 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "no state on 6 cells has a half turn",
+     "value": "full turn -0.073 to 0.192 in 8 states (above -0.6)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "hardly one on 4 cells",
+     "value": "below -0.9 in 0 of 64 states (a tenth)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 1.1e-11 (1e-6)",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "seed": 2,
+   "word": {
+    "S": "MET",
+    "T": "MET",
+    "P": "MET"
+   },
+   "lines": [
+    {
+     "group": "S",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.750 to -0.729 in 24 runs (-0.80 to -0.68)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the same from both starts, 4 cells",
+     "value": "-0.7407 and -0.7385 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the same from both starts, 6 cells",
+     "value": "-0.7465 and -0.7487 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "no start had the sign",
+     "value": "mean sign of a face at the start -0.036 to 1.000",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "full turn, every state on 6 cells",
+     "value": "-1.0000 to -1.0000 in 32 states (below -0.99)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "S^2, every state on 6 cells",
+     "value": "0.7500 to 0.7500 (0.745 to 0.755)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "full turn on 4 cells",
+     "value": "below -0.9 in 63 of 64 states (three quarters)",
+     "ok": true
+    },
+    {
+     "group": "S",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 1.5e-12 (1e-6)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.253 to -0.223 in 24 runs (-0.35 to -0.15)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the same from both starts, 4 cells",
+     "value": "-0.2404 and -0.2464 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the same from both starts, 6 cells",
+     "value": "-0.2266 and -0.2258 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "no state on 6 cells has a half turn",
+     "value": "full turn -0.125 to 0.760 in 32 states (above -0.6)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "hardly one on 4 cells",
+     "value": "below -0.9 in 0 of 64 states (a tenth)",
+     "ok": true
+    },
+    {
+     "group": "T",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 7.9e-12 (1e-6)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "mean sign round a face, last third of each run",
+     "value": "-0.000 to 0.013 in 18 runs (-0.05 to 0.05)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the same from both starts, 4 cells",
+     "value": "0.0059 and 0.0074 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the same from both starts, 6 cells",
+     "value": "0.0046 and 0.0019 (0.02)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "no state on 6 cells has a half turn",
+     "value": "full turn -0.114 to 0.381 in 8 states (above -0.6)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "hardly one on 4 cells",
+     "value": "below -0.9 in 0 of 64 states (a tenth)",
+     "ok": true
+    },
+    {
+     "group": "P",
+     "what": "the determinant kept step by step is the determinant",
+     "value": "largest difference of its logarithm in a sweep 7.8e-12 (1e-6)",
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "mutate_programs": [
+  "clean: 15 lines, 0 outside",
+  "noticed  the change of the determinant has the wrong sign:  (the program stopped)",
+  "noticed  the inverse is changed by half:  (the program stopped)",
+  "noticed  the inverse is changed by a thousandth too much: determinant kept over a sweep, kind -",
+  "noticed  half the number of waves: mean sign of a face, 2^4 cells, one wave, steps and direct sum; mean sign of a face, 2^4 cells, two waves, steps and the sum with one weighed again",
+  "noticed  one face of a link is forgotten: mean sign of a face, 2^4 cells, one wave, steps and direct sum; mean sign of a face, 2^4 cells, two waves, steps and the sum with one weighed again; faces kept over a sweep, kind -; faces kept over a sweep, kind +; mean sign of a face, 2^4 cells, kind +, steps and direct sum",
+  "noticed  waves of kind + in the numerator: mean sign of a face, 2^4 cells, kind +, steps and direct sum",
+  "noticed  a wrong term in the inverse of kind +: determinant kept over a sweep, kind +; mean sign of a face, 2^4 cells, kind +, steps and direct sum",
+  "noticed  a step longer than a half: mean of (det T)^2 over all signs, 2^4 cells; kind -",
+  "noticed  the step back has the same sign in kind -: kind -; full turn in perfect order, 4 cells; full turn in perfect order, 6 cells (the program stopped)",
+  "noticed  the step back has the opposite sign in kind +: determinant kept over a sweep, kind +; mean sign of a face, 2^4 cells, kind +, steps and direct sum; kind +",
+  "noticed  a face that does not close:  (the program stopped)",
+  "noticed  the order has no half turn: full turn in perfect order, 4 cells; full turn in perfect order, 6 cells; sixteen lowest waves stand apart in order only; the sign of the wave in a cell is free",
+  "noticed  the sign of the box without its weight:  (the program stopped)",
+  "noticed  a spin twice as large: full turn in perfect order, 4 cells; full turn in perfect order, 6 cells",
+  "noticed  a turn by half a circle: full turn in perfect order, 4 cells; full turn in perfect order, 6 cells",
+  "noticed  the copies are taken off with the wrong matrices:  (the program stopped)",
+  "noticed  two free signs for each cell: the count",
+  "17 of 17 places noticed; lines that never turned red: none"
+ ],
+ "mutate_reader": [
+  "as made: 20 lines, 0 outside, S MET, T MET, P MET",
+  "20 of 20 lines turned red; never: none",
+  "168 of 168 records that are not whole were refused"
+ ]
+}
