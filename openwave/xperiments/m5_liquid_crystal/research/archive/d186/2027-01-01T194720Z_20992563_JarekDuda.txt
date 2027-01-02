@@ -1,0 +1,47 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20992563
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20992563
+author: JarekDuda
+posted: 2027-01-01T19:47:20Z
+version: as first posted
+sha256: 93f78adb812f2d1642d6638935290c5825cbbd85e18d253202232c7f9dd18efc
+archived: 2027-01-02
+==== verbatim text below this line ====
+## 14.0, two kinds of ⚠️, and 29 parameters from one length
+
+Two papers. Zenodo gives only a 502 error this evening and will get them in the morning; until then please use ResearchGate:
+- **From a grandparent SO(4) field to neutron stars**, version 14.0: [ResearchGate](https://www.researchgate.net/publication/419545213_From_a_grandparent_SO4_field_to_neutron_stars), [Zenodo](https://doi.org/10.5281/zenodo.25397022)
+- **Deriving 29 Standard Model parameters from one (or zero) in LdGS**, version 2.0, new here: [ResearchGate](https://www.researchgate.net/publication/420237121_Deriving_29_Standard_Model_parameters_from_one_or_zero_in_LdGS), [Zenodo](https://doi.org/10.5281/zenodo.25867382)
+
+Nothing below asks for a mark. The next registered step is M5.86 (#879).
+
+### 1. New in 14.0
+
+**Spin ½ out of a sum over histories** (Sec. 10.3; our runs, not registered). Waves without any spin on a 4D grid, free signs on the links, −1 for each closed line, colour switched on. With three families of light matter the signs order by themselves, with two they do not. The response to a small twist then gives the spin, with nothing fitted: S² = 0.7500 in each of eight states with three families (¾ is spin ½; the four copies of each wave taken apart), 0.19 to 0.35 with two, as for random signs. Three AI sessions repeated three against two with their own programs.
+
+J stays ⚠️ in the paper: the −1 is put in, it is not shown that such a wave is the charge of M5.82's action, and in a stored field of ten lines (quarks and leptons in one field) a random start has not ordered yet.
+
+**A proton from three such waves** in those fields: m_p/m_ρ = 1.40(8), measured 1.21. In ten of twelve runs the three are held together as in free SU(3), in two hardly. The quarks do not act back.
+
+### 2. A suggestion: mechanism ⚠️, partial ⚠️⚠️
+
+Today ⚠️ covers two different things. Would it help to tell them apart, in every column?
+
+> ⚠️ **mechanism**: the model's own process shows how the property comes about, but returns no measured number and no law of the row yet.
+>
+> ⚠️⚠️ **partial**: it returns a measured number of the row within 25 %, or a law of the row with no free number. Neither was put in, but something else is still supplied, or part of the row is open.
+
+For example, Klein–Gordon in M5 might be ⚠️⚠️ (in the vacuum six branches follow ω² = k² + m² within 0.16 %; the time part is supplied), and muon decay would stay ⚠️ (the decay runs, a rate is missing). That is yours to judge. ✅ and its tests would not change, and the score-board could go on counting both as partial. The 25 % is only a proposal, and one grade is fine with us, too.
+
+### 3. 29 parameters from one length
+
+[FIRST PAGE HERE]
+
+One length, δ = 0.102 Planck lengths, returns the 29 numbers that the Standard Model with gravity and massive neutrinos takes from experiment (a dark doublet's mass enters, too, but only through a logarithm). Of the 24 measured ones, 23 agree within 1.5 errors of data and calculation. θ₂₃ of the neutrinos does not: it comes out above 45°. With 1/δ² = 96, the number of matter states of three families, nothing would be left to adjust; this is a hint and no proof.
+
+The page marks which rules follow from the Lagrangian (8), which follow once five others have fixed a matrix (10), and which were read off the data or used for that (11). So it is a hypothesis with tests, not yet a derivation from the field's equations. Where do you see its weakest rule?
+
+Written with AI assistants.
+
+<img width="1737" height="2456" alt="poster_29_from_one_v2 0" src="https://github.com/user-attachments/assets/6cef3760-80d3-4862-b9b3-ac0217819401" />
