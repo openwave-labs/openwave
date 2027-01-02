@@ -1,0 +1,193 @@
+M5.86, the runs of the integer 3507127025 built again in NumPy.
+Each reading: our number over the stored one, minus one (the melted share: minus it).
+
+tensor1   0  energy -3.2e-15  inside -3.4e-15  melted +0.0e+00  faces 12409  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.964, sites under a tenth 0.011
+tensor1   4  energy -2.1e-15  inside -3.3e-15  melted +0.0e+00  faces  6573  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.290, sites under a tenth 0.148
+tensor1   8  energy +1.6e-15  inside +1.3e-15  melted +0.0e+00  faces  3134  line 717.564 (stored 717.564)  |  Q^2 over the vacuum's 0.209, sites under a tenth 0.357
+tensor1  12  energy -3.8e-15  inside -3.8e-15  melted +0.0e+00  faces   700  line 181.951 (stored 181.951)  pieces: 12.4 a in 3.2 x 7.0 x 5.2, 16.9 a in 8.2 x 7.5 x 4.5, 23.8 a in 9.2 x 5.0 x 5.0, 34.8 a in 7.5 x 8.8 x 15.5, 79.6 a in 13.2 x 16.0 x 23.2, 14.5 a in 9.5 x 5.8 x 3.0  |  Q^2 over the vacuum's 0.508, sites under a tenth 0.177
+tensor1  16  energy +8.9e-16  inside +2.7e-15  melted +0.0e+00  faces   318  line 105.668 (stored 105.668)  pieces: 12.2 a in 6.2 x 4.8 x 4.5, 25.0 a in 4.0 x 6.8 x 17.8, 28.4 a in 12.8 x 8.5 x 18.8, 40.1 a in 10.8 x 14.8 x 9.5  |  Q^2 over the vacuum's 0.911, sites under a tenth 0.008
+tensor1  20  energy +2.9e-15  inside +4.9e-15  melted +0.0e+00  faces   242  line  75.499 (stored  75.499)  pieces: 21.8 a in 2.5 x 6.2 x 15.8, 26.0 a in 12.5 x 8.2 x 18.8, 16.2 a in 10.8 x 6.8 x 1.5, 11.5 a in 1.0 x 4.0 x 3.5  |  Q^2 over the vacuum's 0.929, sites under a tenth 0.001
+tensor1  24  energy +0.0e+00  inside -3.9e-15  melted +0.0e+00  faces   171  line  56.941 (stored  56.941)  pieces: 17.8 a in 3.0 x 4.8 x 13.8, 24.4 a in 11.2 x 7.0 x 17.8, 14.7 a in 11.0 x 6.2 x 1.5  |  Q^2 over the vacuum's 0.964, sites under a tenth 0.000
+tensor1  28  energy -2.0e-15  inside -1.6e-15  melted +0.0e+00  faces   130  line  46.711 (stored  46.711)  pieces: 24.1 a in 14.2 x 3.0 x 13.8, 22.6 a in 10.8 x 5.5 x 16.2  |  Q^2 over the vacuum's 0.967, sites under a tenth 0.000
+tensor1  32  energy +4.0e-15  inside +4.9e-15  melted +0.0e+00  faces   122  line  43.730 (stored  43.730)  pieces: 22.6 a in 13.8 x 2.5 x 13.2, 21.2 a in 10.2 x 4.0 x 15.2  |  Q^2 over the vacuum's 0.971, sites under a tenth 0.000
+tensor1  36  energy +7.8e-15  inside +8.4e-15  melted +0.0e+00  faces   111  line  40.532 (stored  40.532)  pieces: 21.1 a in 13.2 x 1.5 x 13.2, 19.4 a in 9.8 x 3.0 x 13.8  |  Q^2 over the vacuum's 0.973, sites under a tenth 0.000
+tensor1  40  energy +7.1e-15  inside +7.3e-15  melted +0.0e+00  faces   104  line  37.502 (stored  37.502)  pieces: 19.8 a in 13.0 x 1.5 x 12.5, 17.7 a in 9.2 x 2.0 x 12.8  |  Q^2 over the vacuum's 0.975, sites under a tenth 0.000
+tensor1  44  energy +2.2e-16  inside +1.1e-15  melted +0.0e+00  faces    92  line  34.266 (stored  34.266)  pieces: 18.2 a in 11.2 x 0.5 x 11.8, 16.0 a in 8.8 x 1.5 x 11.2  |  Q^2 over the vacuum's 0.977, sites under a tenth 0.000
+tensor1  48  energy -4.2e-15  inside -2.6e-15  melted +0.0e+00  faces    82  line  30.806 (stored  30.806)  pieces: 16.6 a in 10.2 x 0.5 x 10.8, 14.2 a in 8.2 x 0.5 x 9.8  |  Q^2 over the vacuum's 0.979, sites under a tenth 0.000
+
+tensor2   0  energy -3.1e-15  inside -3.1e-15  melted +0.0e+00  faces 12734  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.961, sites under a tenth 0.010
+tensor2   4  energy -1.3e-15  inside -2.7e-15  melted +0.0e+00  faces  6800  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.274, sites under a tenth 0.147
+tensor2   8  energy -2.8e-15  inside -4.7e-15  melted +0.0e+00  faces  3052  line 681.464 (stored 681.464)  |  Q^2 over the vacuum's 0.176, sites under a tenth 0.386
+tensor2  12  energy +2.7e-15  inside +1.1e-15  melted +0.0e+00  faces   523  line 150.500 (stored 150.500)  pieces: 17.7 a in 7.8 x 1.5 x 10.0, 15.4 a in 7.2 x 0.5 x 8.8, 25.2 a in 13.8 x 8.0 x 6.5, 42.7 a in 3.5 x 19.8 x 15.8, 26.3 a in 15.0 x 4.2 x 9.2, 23.2 a in 14.8 x 8.2 x 6.5  |  Q^2 over the vacuum's 0.475, sites under a tenth 0.154
+tensor2  16  energy -1.1e-16  inside +8.9e-16  melted +0.0e+00  faces   375  line 128.414 (stored 128.414)  pieces: 14.0 a in 7.2 x 1.0 x 8.8, 20.0 a in 12.5 x 7.0 x 5.8, 13.9 a in 7.8 x 0.5 x 7.8, 36.9 a in 3.5 x 18.2 x 15.8, 22.3 a in 14.8 x 8.0 x 5.5, 21.4 a in 14.2 x 4.8 x 10.5  |  Q^2 over the vacuum's 0.949, sites under a tenth 0.004
+tensor2  20  energy +1.3e-15  inside +1.1e-15  melted +0.0e+00  faces   316  line 110.128 (stored 110.128)  pieces: 12.4 a in 7.2 x 0.0 x 7.8, 34.7 a in 8.2 x 14.0 x 15.2, 15.9 a in 9.0 x 6.0 x 5.0, 27.4 a in 18.5 x 4.5 x 8.0, 19.8 a in 14.0 x 3.8 x 9.8  |  Q^2 over the vacuum's 0.900, sites under a tenth 0.001
+tensor2  24  energy +4.4e-15  inside +4.4e-15  melted +0.0e+00  faces   239  line  85.939 (stored  85.939)  pieces: 10.6 a in 6.2 x 0.0 x 7.2, 29.8 a in 8.2 x 13.0 x 13.8, 21.0 a in 17.8 x 2.0 x 7.2, 9.2 a in 5.8 x 3.5 x 2.5, 15.4 a in 9.5 x 3.2 x 8.8  |  Q^2 over the vacuum's 0.940, sites under a tenth 0.000
+tensor2  28  energy -2.6e-15  inside -3.4e-15  melted +0.0e+00  faces   176  line  62.972 (stored  62.972)  pieces: 8.2 a in 5.2 x 0.0 x 5.2, 24.8 a in 8.2 x 12.5 x 11.8, 19.1 a in 15.8 x 2.5 x 6.8, 11.0 a in 5.5 x 3.2 x 7.8  |  Q^2 over the vacuum's 0.963, sites under a tenth 0.000
+tensor2  32  energy +4.4e-16  inside +8.9e-16  melted +0.0e+00  faces   137  line  44.551 (stored  44.551)  pieces: 21.3 a in 8.2 x 11.0 x 11.2, 16.8 a in 13.2 x 1.5 x 6.2, 6.5 a in 1.5 x 2.8 x 4.8  |  Q^2 over the vacuum's 0.961, sites under a tenth 0.000
+tensor2  36  energy +5.3e-15  inside +6.4e-15  melted +0.0e+00  faces   100  line  32.880 (stored  32.880)  pieces: 18.4 a in 8.2 x 8.5 x 11.2, 14.4 a in 11.2 x 1.0 x 6.2  |  Q^2 over the vacuum's 0.978, sites under a tenth 0.000
+tensor2  40  energy +1.6e-15  inside +8.9e-16  melted +0.0e+00  faces    80  line  27.788 (stored  27.788)  pieces: 15.8 a in 8.2 x 5.5 x 10.2, 11.9 a in 8.8 x 0.5 x 5.8  |  Q^2 over the vacuum's 0.980, sites under a tenth 0.000
+tensor2  44  energy +0.0e+00  inside -1.9e-15  melted +0.0e+00  faces    63  line  22.595 (stored  22.595)  pieces: 13.3 a in 7.2 x 3.0 x 8.8, 9.3 a in 6.2 x 0.0 x 5.2  |  Q^2 over the vacuum's 0.985, sites under a tenth 0.000
+tensor2  48  energy -1.1e-14  inside -1.2e-14  melted +0.0e+00  faces    47  line  17.377 (stored  17.377)  pieces: 10.9 a in 6.2 x 1.0 x 7.2, 6.5 a in 3.8 x 0.0 x 4.2  |  Q^2 over the vacuum's 0.987, sites under a tenth 0.000
+
+tensor3   0  energy -5.1e-15  inside -4.6e-15  melted +0.0e+00  faces 12209  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.962, sites under a tenth 0.010
+tensor3   4  energy -7.1e-15  inside -2.4e-15  melted +0.0e+00  faces  6105  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.291, sites under a tenth 0.137
+tensor3   8  energy +2.0e-15  inside +1.8e-15  melted +0.0e+00  faces  2665  line 608.083 (stored 608.083)  |  Q^2 over the vacuum's 0.228, sites under a tenth 0.290
+tensor3  12  energy -1.8e-15  inside -3.2e-15  melted +0.0e+00  faces   739  line 197.040 (stored 197.040)  pieces: 12.1 a in 5.8 x 7.8 x 4.0, 91.1 a in 18.8 x 25.8 x 10.0, 35.7 a in 12.0 x 20.5 x 10.2, 58.0 a in 7.8 x 6.8 x 14.0  |  Q^2 over the vacuum's 0.626, sites under a tenth 0.128
+tensor3  16  energy +4.4e-16  inside +0.0e+00  melted +0.0e+00  faces   394  line 133.925 (stored 133.925)  pieces: 11.1 a in 5.8 x 7.2 x 4.5, 29.6 a in 11.2 x 13.0 x 10.0, 40.6 a in 14.0 x 25.5 x 6.5, 36.9 a in 13.5 x 25.5 x 8.0, 15.7 a in 5.5 x 5.2 x 9.8  |  Q^2 over the vacuum's 0.894, sites under a tenth 0.013
+tensor3  20  energy +2.4e-15  inside +3.3e-15  melted +0.0e+00  faces   336  line 117.417 (stored 117.417)  pieces: 26.9 a in 9.8 x 11.0 x 9.5, 8.2 a in 4.2 x 5.2 x 1.5, 34.4 a in 12.5 x 25.5 x 3.5, 32.9 a in 13.0 x 25.5 x 6.0, 15.1 a in 4.5 x 4.8 x 9.8  |  Q^2 over the vacuum's 0.920, sites under a tenth 0.000
+tensor3  24  energy +1.8e-15  inside +2.9e-15  melted +0.0e+00  faces   274  line  86.760 (stored  86.760)  pieces: 23.1 a in 7.8 x 9.5 x 9.0, 29.4 a in 10.5 x 25.5 x 1.5, 34.3 a in 11.5 x 21.2 x 10.8  |  Q^2 over the vacuum's 0.927, sites under a tenth 0.000
+tensor3  28  energy +7.5e-15  inside +8.9e-15  melted +0.0e+00  faces   214  line  78.001 (stored  78.001)  pieces: 18.5 a in 6.2 x 7.5 x 7.5, 27.6 a in 7.5 x 25.5 x 1.5, 31.9 a in 11.0 x 20.8 x 10.8  |  Q^2 over the vacuum's 0.955, sites under a tenth 0.000
+tensor3  32  energy -3.1e-15  inside -3.1e-15  melted +0.0e+00  faces   188  line  69.470 (stored  69.470)  pieces: 12.4 a in 3.8 x 6.0 x 5.5, 26.9 a in 5.5 x 25.5 x 0.5, 30.2 a in 10.0 x 20.8 x 10.8  |  Q^2 over the vacuum's 0.952, sites under a tenth 0.000
+tensor3  36  energy -8.3e-15  inside -9.1e-15  melted +0.0e+00  faces   152  line  55.147 (stored  55.147)  pieces: 26.7 a in 5.0 x 25.5 x 1.0, 28.4 a in 9.0 x 20.8 x 10.8  |  Q^2 over the vacuum's 0.963, sites under a tenth 0.000
+tensor3  40  energy +2.4e-15  inside +2.9e-15  melted +0.0e+00  faces   139  line  53.014 (stored  53.014)  pieces: 26.5 a in 7.5 x 19.2 x 10.8, 26.5 a in 4.5 x 25.5 x 0.5  |  Q^2 over the vacuum's 0.965, sites under a tenth 0.000
+tensor3  44  energy +2.2e-16  inside +4.4e-16  melted +0.0e+00  faces   132  line  51.244 (stored  51.244)  pieces: 25.0 a in 6.5 x 18.2 x 10.8, 26.3 a in 3.5 x 25.5 x 0.5  |  Q^2 over the vacuum's 0.967, sites under a tenth 0.000
+tensor3  48  energy +4.2e-15  inside +5.6e-15  melted +0.0e+00  faces   125  line  49.526 (stored  49.526)  pieces: 23.2 a in 5.0 x 16.8 x 10.8, 26.3 a in 3.0 x 25.5 x 0.5  |  Q^2 over the vacuum's 0.967, sites under a tenth 0.000
+
+tensor4   0  energy -6.3e-15  inside -6.4e-15  melted +0.0e+00  faces 12009  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.964, sites under a tenth 0.009
+tensor4   4  energy -6.7e-16  inside +5.3e-15  melted +0.0e+00  faces  6533  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.293, sites under a tenth 0.135
+tensor4   8  energy -3.3e-15  inside -4.1e-15  melted +0.0e+00  faces  2100  line 481.762 (stored 481.762)  |  Q^2 over the vacuum's 0.249, sites under a tenth 0.285
+tensor4  12  energy +1.8e-15  inside +2.9e-15  melted +0.0e+00  faces   388  line 118.393 (stored 118.393)  pieces: 25.4 a in 6.2 x 7.0 x 9.0, 29.2 a in 9.2 x 13.2 x 11.5, 34.0 a in 14.0 x 14.5 x 8.2, 10.0 a in 5.5 x 2.8 x 3.5, 7.5 a in 4.2 x 2.5 x 4.0, 12.2 a in 4.8 x 6.5 x 7.8  |  Q^2 over the vacuum's 0.685, sites under a tenth 0.080
+tensor4  16  energy -1.4e-15  inside -1.2e-15  melted +0.0e+00  faces   220  line  74.629 (stored  74.629)  pieces: 14.0 a in 4.2 x 4.8 x 9.0, 17.9 a in 7.8 x 9.8 x 6.0, 33.5 a in 11.5 x 14.0 x 10.2, 9.2 a in 4.2 x 4.0 x 6.2  |  Q^2 over the vacuum's 0.939, sites under a tenth 0.001
+tensor4  20  energy -2.9e-15  inside -2.6e-15  melted +0.0e+00  faces   173  line  60.407 (stored  60.407)  pieces: 9.9 a in 2.8 x 2.5 x 7.8, 14.4 a in 7.2 x 8.8 x 3.5, 30.1 a in 10.0 x 13.0 x 9.8, 6.0 a in 3.2 x 1.0 x 4.2  |  Q^2 over the vacuum's 0.956, sites under a tenth 0.000
+tensor4  24  energy -1.1e-15  inside -3.3e-15  melted +0.0e+00  faces   130  line  37.828 (stored  37.828)  pieces: 12.2 a in 6.8 x 8.2 x 2.0, 25.6 a in 9.0 x 11.5 x 8.2  |  Q^2 over the vacuum's 0.961, sites under a tenth 0.000
+tensor4  28  energy -2.8e-15  inside -2.8e-15  melted +0.0e+00  faces    89  line  30.417 (stored  30.417)  pieces: 20.4 a in 7.5 x 9.5 x 6.8, 10.0 a in 6.2 x 6.8 x 0.0  |  Q^2 over the vacuum's 0.983, sites under a tenth 0.000
+tensor4  32  energy +0.0e+00  inside -2.2e-16  melted +0.0e+00  faces    64  line  21.805 (stored  21.805)  pieces: 14.8 a in 6.0 x 8.0 x 4.2, 7.0 a in 4.2 x 4.2 x 0.0  |  Q^2 over the vacuum's 0.983, sites under a tenth 0.000
+tensor4  36  energy +7.1e-15  inside +7.8e-15  melted +0.0e+00  faces    30  line   6.640 (stored   6.640)  pieces: 6.6 a in 3.0 x 4.0 x 1.8  |  Q^2 over the vacuum's 0.993, sites under a tenth 0.000
+tensor4  40  energy +1.1e-14  inside +2.4e-14  melted +0.0e+00  faces     0  line   0.000 (stored   0.000)  pieces:   |  Q^2 over the vacuum's 1.004, sites under a tenth 0.000
+tensor4  44  energy +3.2e-14  inside +6.3e-14  melted +0.0e+00  faces     0  line   0.000 (stored   0.000)  pieces:   |  Q^2 over the vacuum's 0.998, sites under a tenth 0.000
+tensor4  48  energy +2.2e-13  inside +3.8e-13  melted +0.0e+00  faces     0  line   0.000 (stored   0.000)  pieces:   |  Q^2 over the vacuum's 1.000, sites under a tenth 0.000
+
+tensor5   0  energy -1.0e-15  inside -8.9e-16  melted +0.0e+00  faces 12128  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.964, sites under a tenth 0.011
+tensor5   4  energy -5.7e-15  inside -6.6e-15  melted +0.0e+00  faces  6092  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.307, sites under a tenth 0.145
+tensor5   8  energy -6.2e-15  inside -6.9e-15  melted +0.0e+00  faces  2469  line 519.786 (stored 519.786)  |  Q^2 over the vacuum's 0.261, sites under a tenth 0.279
+tensor5  12  energy -3.2e-15  inside -4.7e-15  melted +0.0e+00  faces   511  line 150.772 (stored 150.772)  pieces: 56.5 a in 21.5 x 25.2 x 7.0, 46.8 a in 10.8 x 20.8 x 14.8, 39.2 a in 11.5 x 25.5 x 9.0, 8.2 a in 0.5 x 3.8 x 4.8  |  Q^2 over the vacuum's 0.650, sites under a tenth 0.078
+tensor5  16  energy +1.3e-15  inside +3.3e-15  melted +0.0e+00  faces   370  line 119.987 (stored 119.987)  pieces: 31.0 a in 10.2 x 17.5 x 6.5, 9.6 a in 1.0 x 2.8 x 7.2, 16.9 a in 11.8 x 5.5 x 5.2, 34.8 a in 11.5 x 25.8 x 6.8, 27.7 a in 5.8 x 25.8 x 4.0  |  Q^2 over the vacuum's 0.932, sites under a tenth 0.001
+tensor5  20  energy +3.1e-15  inside +4.2e-15  melted +0.0e+00  faces   308  line 109.508 (stored 109.508)  pieces: 29.1 a in 9.8 x 17.5 x 5.0, 7.0 a in 0.0 x 3.0 x 5.5, 15.3 a in 11.2 x 3.5 x 5.2, 31.0 a in 10.5 x 25.5 x 4.0, 27.1 a in 5.0 x 25.5 x 2.5  |  Q^2 over the vacuum's 0.908, sites under a tenth 0.001
+tensor5  24  energy +4.0e-15  inside +4.0e-15  melted +0.0e+00  faces   272  line  92.978 (stored  92.978)  pieces: 21.1 a in 13.2 x 8.2 x 4.5, 31.4 a in 20.8 x 12.8 x 3.0, 13.5 a in 10.8 x 2.0 x 5.2, 26.9 a in 5.0 x 25.5 x 2.5  |  Q^2 over the vacuum's 0.932, sites under a tenth 0.000
+tensor5  28  energy -1.3e-15  inside -2.0e-15  melted +0.0e+00  faces   228  line  86.147 (stored  86.147)  pieces: 28.1 a in 19.8 x 11.2 x 2.5, 18.2 a in 12.8 x 6.8 x 3.0, 12.5 a in 9.8 x 1.0 x 4.8, 27.3 a in 4.2 x 25.8 x 3.0  |  Q^2 over the vacuum's 0.945, sites under a tenth 0.000
+tensor5  32  energy +2.0e-15  inside +2.0e-15  melted +0.0e+00  faces   205  line  78.852 (stored  78.852)  pieces: 15.5 a in 12.0 x 6.5 x 2.5, 10.9 a in 8.8 x 1.0 x 4.2, 25.5 a in 18.8 x 9.8 x 2.0, 27.0 a in 3.5 x 25.5 x 2.5  |  Q^2 over the vacuum's 0.945, sites under a tenth 0.000
+tensor5  36  energy -1.8e-15  inside -2.2e-15  melted +0.0e+00  faces   183  line  71.964 (stored  71.964)  pieces: 8.8 a in 7.0 x 0.0 x 4.0, 13.3 a in 10.2 x 6.2 x 1.5, 23.3 a in 17.8 x 9.2 x 2.0, 26.5 a in 3.0 x 25.5 x 2.0  |  Q^2 over the vacuum's 0.952, sites under a tenth 0.000
+tensor5  40  energy +1.6e-15  inside +1.3e-15  melted +0.0e+00  faces   160  line  64.427 (stored  64.427)  pieces: 5.7 a in 4.2 x 0.0 x 2.8, 10.9 a in 7.8 x 5.8 x 0.5, 21.5 a in 16.8 x 9.8 x 1.0, 26.3 a in 1.8 x 25.8 x 1.5  |  Q^2 over the vacuum's 0.956, sites under a tenth 0.000
+tensor5  44  energy +4.9e-15  inside +2.4e-15  melted +0.0e+00  faces   134  line  54.490 (stored  54.490)  pieces: 19.8 a in 15.2 x 9.2 x 1.0, 26.2 a in 1.0 x 25.5 x 1.0, 8.5 a in 5.8 x 4.8 x 0.0  |  Q^2 over the vacuum's 0.962, sites under a tenth 0.000
+tensor5  48  energy +1.1e-15  inside +4.2e-15  melted +0.0e+00  faces   117  line  44.180 (stored  44.180)  pieces: 18.0 a in 13.2 x 9.2 x 0.5, 26.2 a in 1.0 x 25.5 x 1.0  |  Q^2 over the vacuum's 0.967, sites under a tenth 0.000
+
+tensor6   0  energy +1.3e-15  inside +1.3e-15  melted +0.0e+00  faces 12577  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.964, sites under a tenth 0.010
+tensor6   4  energy +2.2e-16  inside +4.9e-15  melted +0.0e+00  faces  6288  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.301, sites under a tenth 0.136
+tensor6   8  energy +1.6e-15  inside +3.1e-15  melted +0.0e+00  faces  3065  line 721.811 (stored 721.811)  |  Q^2 over the vacuum's 0.191, sites under a tenth 0.380
+tensor6  12  energy -1.8e-15  inside -3.0e-15  melted +0.0e+00  faces   825  line 235.381 (stored 235.381)  |  Q^2 over the vacuum's 0.453, sites under a tenth 0.217
+tensor6  16  energy -9.1e-15  inside -8.7e-15  melted +0.0e+00  faces   268  line  91.449 (stored  91.449)  |  Q^2 over the vacuum's 0.873, sites under a tenth 0.021
+tensor6  20  energy -5.7e-15  inside -5.4e-15  melted +0.0e+00  faces   167  line  60.830 (stored  60.830)  pieces: 16.4 a in 7.0 x 8.2 x 7.2, 10.6 a in 5.8 x 6.8 x 1.0, 26.6 a in 25.5 x 1.5 x 4.0, 7.2 a in 0.0 x 2.8 x 5.8  |  Q^2 over the vacuum's 0.954, sites under a tenth 0.000
+tensor6  24  energy +2.0e-15  inside +8.9e-16  melted +0.0e+00  faces   138  line  48.988 (stored  48.988)  pieces: 8.5 a in 5.2 x 5.8 x 0.5, 13.9 a in 5.0 x 7.8 x 7.2, 26.6 a in 25.5 x 1.0 x 4.0  |  Q^2 over the vacuum's 0.953, sites under a tenth 0.000
+tensor6  28  energy +1.6e-15  inside +2.2e-15  melted +0.0e+00  faces   108  line  37.452 (stored  37.452)  pieces: 26.3 a in 25.5 x 0.5 x 3.0, 11.1 a in 2.0 x 7.2 x 6.8  |  Q^2 over the vacuum's 0.974, sites under a tenth 0.000
+tensor6  32  energy -3.1e-15  inside -3.6e-15  melted +0.0e+00  faces    81  line  34.943 (stored  34.943)  pieces: 26.3 a in 25.5 x 0.0 x 3.0, 8.7 a in 0.0 x 5.8 x 5.2  |  Q^2 over the vacuum's 0.974, sites under a tenth 0.000
+tensor6  36  energy +8.2e-15  inside +8.9e-15  melted +0.0e+00  faces    72  line  26.196 (stored  26.196)  pieces: 26.2 a in 25.5 x 0.0 x 2.0  |  Q^2 over the vacuum's 0.977, sites under a tenth 0.000
+tensor6  40  energy -4.4e-16  inside -7.8e-16  melted +0.0e+00  faces    59  line  26.200 (stored  26.200)  pieces: 26.2 a in 25.5 x 0.0 x 2.0  |  Q^2 over the vacuum's 0.982, sites under a tenth 0.000
+tensor6  44  energy +3.1e-15  inside +2.9e-15  melted +0.0e+00  faces    56  line  26.199 (stored  26.199)  pieces: 26.2 a in 25.5 x 0.0 x 2.0  |  Q^2 over the vacuum's 0.982, sites under a tenth 0.000
+tensor6  48  energy -4.3e-15  inside -4.2e-15  melted +0.0e+00  faces    54  line  26.100 (stored  26.100)  pieces: 26.1 a in 25.5 x 0.0 x 1.0  |  Q^2 over the vacuum's 0.983, sites under a tenth 0.000
+
+signed1   0  energy -4.3e-15  inside -3.8e-15  melted +0.0e+00  faces  8823  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.557, sites under a tenth 0.203
+signed1   4  energy +4.7e-15  inside +1.1e-15  melted +0.0e+00  faces 23284  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.083, sites under a tenth 0.718
+signed1   8  energy -3.9e-15  inside -3.6e-15  melted +0.0e+00  faces 14820  line not formed here (stored 3085.500)  |  Q^2 over the vacuum's 0.043, sites under a tenth 0.929
+signed1  12  energy -1.1e-15  inside -4.4e-16  melted +0.0e+00  faces  2641  line 425.336 (stored 425.336)  |  Q^2 over the vacuum's 0.107, sites under a tenth 0.744
+signed1  16  energy -2.2e-16  inside +2.2e-16  melted +0.0e+00  faces   320  line  71.370 (stored  71.370)  pieces: 39.1 a in 7.5 x 12.8 x 15.5, 18.5 a in 6.0 x 9.2 x 7.2, 13.8 a in 7.0 x 3.0 x 8.8  |  Q^2 over the vacuum's 0.476, sites under a tenth 0.309
+signed1  20  energy +3.6e-15  inside +4.0e-15  melted +0.0e+00  faces   137  line  46.444 (stored  46.444)  pieces: 21.2 a in 4.5 x 10.8 x 14.8, 13.6 a in 2.5 x 8.8 x 7.8, 11.7 a in 6.2 x 1.5 x 8.2  |  Q^2 over the vacuum's 0.893, sites under a tenth 0.024
+signed1  24  energy -3.3e-15  inside -2.8e-15  melted +0.0e+00  faces   119  line  41.501 (stored  41.501)  pieces: 20.1 a in 3.2 x 9.8 x 15.0, 10.1 a in 5.8 x 1.5 x 6.8, 11.2 a in 1.0 x 7.2 x 6.8  |  Q^2 over the vacuum's 0.959, sites under a tenth 0.000
+signed1  28  energy +3.3e-15  inside +5.1e-15  melted +0.0e+00  faces   101  line  35.967 (stored  35.967)  pieces: 18.7 a in 2.5 x 10.0 x 13.5, 9.2 a in 0.5 x 5.8 x 5.8, 8.1 a in 4.8 x 0.5 x 5.2  |  Q^2 over the vacuum's 0.972, sites under a tenth 0.000
+signed1  32  energy +8.7e-15  inside +9.5e-15  melted +0.0e+00  faces    79  line  16.980 (stored  16.980)  pieces: 17.0 a in 2.0 x 9.5 x 12.0  |  Q^2 over the vacuum's 0.976, sites under a tenth 0.000
+signed1  36  energy +5.3e-15  inside +6.2e-15  melted +0.0e+00  faces    48  line  14.999 (stored  14.999)  pieces: 15.0 a in 1.0 x 8.5 x 10.5  |  Q^2 over the vacuum's 0.987, sites under a tenth 0.000
+
+signed2   0  energy -4.3e-15  inside -3.8e-15  melted +0.0e+00  faces  8477  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.562, sites under a tenth 0.198
+signed2   4  energy +3.8e-15  inside +5.3e-15  melted +0.0e+00  faces 23642  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.085, sites under a tenth 0.706
+signed2   8  energy +5.1e-15  inside +7.1e-15  melted +0.0e+00  faces 16450  line not formed here (stored 3607.886)  |  Q^2 over the vacuum's 0.046, sites under a tenth 0.916
+signed2  12  energy +3.3e-15  inside +4.4e-15  melted +0.0e+00  faces  6203  line not formed here (stored 1312.937)  |  Q^2 over the vacuum's 0.119, sites under a tenth 0.771
+signed2  16  energy -2.8e-15  inside -3.4e-15  melted +0.0e+00  faces  1055  line 170.716 (stored 170.716)  pieces: 14.4 a in 8.8 x 1.0 x 7.2, 36.2 a in 7.0 x 5.0 x 6.8, 10.1 a in 1.5 x 4.0 x 1.5, 89.2 a in 11.5 x 15.0 x 23.0, 20.8 a in 2.5 x 3.5 x 6.5  |  Q^2 over the vacuum's 0.393, sites under a tenth 0.439
+signed2  20  energy -2.9e-15  inside -3.6e-15  melted +0.0e+00  faces   217  line  67.214 (stored  67.214)  pieces: 11.4 a in 7.8 x 1.0 x 5.2, 40.1 a in 4.0 x 6.5 x 25.8, 15.7 a in 7.5 x 3.2 x 4.2  |  Q^2 over the vacuum's 0.749, sites under a tenth 0.156
+signed2  24  energy +1.3e-15  inside +6.7e-16  melted +0.0e+00  faces    99  line  36.960 (stored  36.960)  pieces: 10.1 a in 7.8 x 1.5 x 4.2, 26.9 a in 2.0 x 5.0 x 25.5  |  Q^2 over the vacuum's 0.923, sites under a tenth 0.020
+signed2  28  energy +2.0e-15  inside +2.2e-15  melted +0.0e+00  faces    90  line  35.420 (stored  35.420)  pieces: 8.7 a in 7.2 x 1.5 x 3.2, 26.7 a in 2.0 x 4.0 x 25.5  |  Q^2 over the vacuum's 0.980, sites under a tenth 0.000
+signed2  32  energy +8.9e-15  inside +8.2e-15  melted +0.0e+00  faces    76  line  26.400 (stored  26.400)  pieces: 26.4 a in 1.0 x 3.5 x 25.5  |  Q^2 over the vacuum's 0.973, sites under a tenth 0.000
+signed2  36  energy +5.8e-15  inside +6.7e-15  melted +0.0e+00  faces    59  line  26.255 (stored  26.255)  pieces: 26.3 a in 0.0 x 3.5 x 25.5  |  Q^2 over the vacuum's 0.983, sites under a tenth 0.000
+
+signed3   0  energy +6.4e-15  inside +6.2e-15  melted +0.0e+00  faces  8532  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.551, sites under a tenth 0.210
+signed3   4  energy +2.7e-15  inside +2.4e-15  melted +0.0e+00  faces 23272  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.082, sites under a tenth 0.728
+signed3   8  energy -1.1e-15  inside -2.1e-15  melted +0.0e+00  faces 16703  line not formed here (stored 3824.215)  |  Q^2 over the vacuum's 0.035, sites under a tenth 0.960
+signed3  12  energy -2.2e-15  inside -1.9e-15  melted +0.0e+00  faces  4285  line not formed here (stored 672.165)  |  Q^2 over the vacuum's 0.056, sites under a tenth 0.861
+signed3  16  energy +8.9e-16  inside +1.1e-15  melted +0.0e+00  faces   581  line  91.510 (stored  91.510)  pieces: 91.5 a in 20.2 x 11.5 x 23.0  |  Q^2 over the vacuum's 0.289, sites under a tenth 0.482
+signed3  20  energy -1.9e-15  inside -4.0e-15  melted +0.0e+00  faces   118  line  40.094 (stored  40.094)  pieces: 40.1 a in 18.8 x 10.5 x 19.5  |  Q^2 over the vacuum's 0.768, sites under a tenth 0.144
+signed3  24  energy +8.0e-15  inside +9.1e-15  melted +0.0e+00  faces   106  line  37.814 (stored  37.814)  pieces: 37.8 a in 18.8 x 11.0 x 18.2  |  Q^2 over the vacuum's 0.908, sites under a tenth 0.036
+signed3  28  energy +3.3e-15  inside +5.6e-15  melted +0.0e+00  faces   105  line  36.738 (stored  36.738)  pieces: 36.7 a in 19.8 x 11.8 x 17.5  |  Q^2 over the vacuum's 0.980, sites under a tenth 0.000
+signed3  32  energy +1.3e-15  inside +1.3e-15  melted +0.0e+00  faces    98  line  35.150 (stored  35.150)  pieces: 35.1 a in 19.2 x 12.0 x 16.8  |  Q^2 over the vacuum's 0.969, sites under a tenth 0.000
+signed3  36  energy +6.7e-15  inside +6.4e-15  melted +0.0e+00  faces    98  line  33.571 (stored  33.571)  pieces: 33.6 a in 19.8 x 11.5 x 16.8  |  Q^2 over the vacuum's 0.979, sites under a tenth 0.000
+
+fine1     0  energy -2.7e-15  inside -2.9e-15  melted +0.0e+00  faces 10309  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.976, sites under a tenth 0.010
+fine1     4  energy +9.1e-15  inside +1.5e-14  melted +0.0e+00  faces  5367  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.291, sites under a tenth 0.156
+fine1     8  energy +8.9e-16  inside +2.0e-15  melted +0.0e+00  faces  1861  line 296.821 (stored 296.821)  |  Q^2 over the vacuum's 0.227, sites under a tenth 0.312
+fine1    12  energy -9.5e-15  inside -1.0e-14  melted +0.0e+00  faces   629  line 143.394 (stored 143.394)  pieces: 35.8 a in 12.2 x 14.6 x 12.4, 32.6 a in 6.8 x 22.2 x 6.6, 31.2 a in 14.8 x 6.6 x 17.8, 11.9 a in 3.6 x 7.0 x 7.4, 18.5 a in 8.2 x 7.6 x 10.4, 13.4 a in 6.4 x 5.8 x 2.2  |  Q^2 over the vacuum's 0.523, sites under a tenth 0.138
+fine1    16  energy +8.9e-16  inside +2.2e-16  melted +0.0e+00  faces   359  line  94.657 (stored  94.657)  pieces: 22.0 a in 6.2 x 12.6 x 7.2, 33.4 a in 14.0 x 22.0 x 10.0, 12.4 a in 3.0 x 6.6 x 8.4, 18.4 a in 8.0 x 7.4 x 10.2, 8.5 a in 4.6 x 5.4 x 1.2  |  Q^2 over the vacuum's 0.873, sites under a tenth 0.007
+fine1    20  energy +2.7e-15  inside +5.6e-15  melted +0.0e+00  faces   301  line  80.616 (stored  80.616)  pieces: 17.5 a in 5.0 x 11.4 x 6.4, 29.6 a in 11.6 x 22.0 x 8.8, 10.8 a in 1.6 x 5.8 x 7.4, 16.1 a in 7.0 x 5.2 x 10.0, 6.6 a in 4.4 x 4.0 x 0.8  |  Q^2 over the vacuum's 0.912, sites under a tenth 0.000
+fine1    24  energy -1.4e-15  inside -6.7e-16  melted +0.0e+00  faces   235  line  62.289 (stored  62.289)  pieces: 14.4 a in 4.6 x 11.0 x 4.8, 25.5 a in 8.4 x 22.0 x 6.0, 8.4 a in 0.0 x 5.0 x 5.8, 14.0 a in 7.4 x 3.6 x 9.0  |  Q^2 over the vacuum's 0.920, sites under a tenth 0.000
+
+fine2     0  energy -3.7e-15  inside -3.7e-15  melted +0.0e+00  faces 10287  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.976, sites under a tenth 0.010
+fine2     4  energy -6.7e-16  inside +8.9e-16  melted +0.0e+00  faces  5338  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.303, sites under a tenth 0.146
+fine2     8  energy -3.7e-15  inside -5.0e-15  melted +0.0e+00  faces  2966  line 509.121 (stored 509.121)  |  Q^2 over the vacuum's 0.190, sites under a tenth 0.385
+fine2    12  energy -1.0e-15  inside +2.0e-15  melted +0.0e+00  faces   684  line 159.374 (stored 159.374)  |  Q^2 over the vacuum's 0.467, sites under a tenth 0.219
+fine2    16  energy +1.1e-15  inside +1.8e-15  melted +0.0e+00  faces   277  line  70.004 (stored  70.004)  pieces: 10.0 a in 2.4 x 6.2 x 5.4, 24.0 a in 22.0 x 3.6 x 3.2, 36.0 a in 8.4 x 19.6 x 11.4  |  Q^2 over the vacuum's 0.853, sites under a tenth 0.045
+fine2    20  energy +4.4e-16  inside +2.9e-15  melted +0.0e+00  faces   212  line  60.104 (stored  60.104)  pieces: 23.3 a in 22.0 x 1.6 x 3.6, 7.9 a in 2.0 x 4.6 x 4.6, 28.9 a in 6.8 x 16.6 x 11.0  |  Q^2 over the vacuum's 0.929, sites under a tenth 0.000
+fine2    24  energy +1.6e-15  inside +1.6e-15  melted +0.0e+00  faces   174  line  48.089 (stored  48.089)  pieces: 26.4 a in 12.2 x 13.4 x 8.0, 21.7 a in 8.2 x 2.0 x 14.6  |  Q^2 over the vacuum's 0.932, sites under a tenth 0.001
+
+polar1    0  energy +2.2e-16  melted +0.0e+00  faces 10302  pieces not formed here  (stored line 0.000)  |  f^2 1.000
+polar1    4  energy +2.2e-16  melted +0.0e+00  faces  5796  pieces not formed here  (stored line 0.000)  |  f^2 0.240
+polar1    8  energy +4.4e-16  melted +0.0e+00  faces   312  pieces  22, widest 5.5 a, at least 4 a wide 1  (stored line 15.819)  |  f^2 0.689
+polar1   12  energy -1.8e-15  melted +0.0e+00  faces    50  pieces   6, widest 2.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.931
+polar1   16  energy -2.3e-15  melted +0.0e+00  faces    32  pieces   6, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 1.022
+polar1   20  energy +9.8e-15  melted +0.0e+00  faces    26  pieces   6, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.948
+polar1   24  energy -2.7e-14  melted +0.0e+00  faces    26  pieces   5, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.996
+
+polar2    0  energy +2.2e-16  melted +0.0e+00  faces 10238  pieces not formed here  (stored line 0.000)  |  f^2 1.000
+polar2    4  energy -2.2e-16  melted +0.0e+00  faces  5446  pieces not formed here  (stored line 0.000)  |  f^2 0.234
+polar2    8  energy -1.1e-15  melted +0.0e+00  faces   592  pieces  36, widest 7.0 a, at least 4 a wide 2  (stored line 37.403)  |  f^2 0.622
+polar2   12  energy -5.1e-15  melted +0.0e+00  faces    26  pieces   4, widest 1.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.960
+polar2   16  energy -1.1e-14  melted +0.0e+00  faces    10  pieces   2, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 1.003
+polar2   20  energy -1.6e-14  melted +0.0e+00  faces    12  pieces   2, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.973
+polar2   24  energy -3.8e-14  melted +0.0e+00  faces    10  pieces   2, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 1.003
+
+polar3    0  energy +2.2e-16  melted +0.0e+00  faces 10056  pieces not formed here  (stored line 0.000)  |  f^2 1.000
+polar3    4  energy +2.2e-16  melted +0.0e+00  faces  4730  pieces not formed here  (stored line 0.000)  |  f^2 0.257
+polar3    8  energy -4.4e-16  melted +0.0e+00  faces    80  pieces  14, widest 2.0 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.866
+polar3   12  energy -2.8e-15  melted +0.0e+00  faces    38  pieces  11, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.883
+polar3   16  energy -7.1e-15  melted +0.0e+00  faces    38  pieces   9, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 1.037
+polar3   20  energy -1.6e-14  melted +0.0e+00  faces    20  pieces   5, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.951
+polar3   24  energy -1.5e-14  melted +0.0e+00  faces    18  pieces   4, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.994
+
+PASS  the energy with that of motion: 143 readings within 1e-9 of the stored one (largest difference 2.2e-13)
+PASS  the energy inside, 122 readings of the action: within 1e-9 of the stored one (largest difference 3.8e-13)
+PASS  the share of melted sites: within 1e-9 of the stored one (largest difference 0.0e+00)
+PASS  the length of the counted lines, 95 readings with under 4,000 faces: within 0.01 a (largest difference 0.0000 a)
+PASS  the control: no piece at least 4 a wide in any reading from 16 a/c on
+14 run(s), 143 reading(s), 0 line(s) failed
+
+M5.86, the runs of the integer 3507127025 built again in NumPy.
+WITH THE FRICTION 0.31 IN PLACE OF 0.3: the lines on the energies, the melted share and the lengths must fail.
+Each reading: our number over the stored one, minus one (the melted share: minus it).
+
+fine2     0  energy -3.7e-15  inside -3.7e-15  melted +0.0e+00  faces 10287  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.976, sites under a tenth 0.010
+fine2     4  energy -3.1e-02  inside -2.4e-02  melted +8.2e-03  faces  5358  line not formed here (stored   0.000)  |  Q^2 over the vacuum's 0.294, sites under a tenth 0.156
+fine2     8  energy -3.9e-02  inside -2.6e-02  melted +3.8e-03  faces  2845  line 480.324 (stored 509.121)  |  Q^2 over the vacuum's 0.188, sites under a tenth 0.397
+fine2    12  energy -3.5e-02  inside -2.0e-02  melted +1.1e-03  faces   682  line 156.762 (stored 159.374)  |  Q^2 over the vacuum's 0.470, sites under a tenth 0.218
+fine2    16  energy -3.1e-02  inside -1.3e-02  melted +0.0e+00  faces   281  line  70.894 (stored  70.004)  pieces: 60.0 a in 22.0 x 19.4 x 15.4, 10.8 a in 2.8 x 6.2 x 6.6  |  Q^2 over the vacuum's 0.850, sites under a tenth 0.045
+fine2    20  energy -2.6e-02  inside -1.1e-02  melted -1.1e-04  faces   211  line  60.932 (stored  60.104)  pieces: 23.4 a in 22.0 x 1.6 x 3.6, 9.2 a in 2.0 x 5.0 x 5.8, 28.3 a in 6.4 x 16.2 x 11.0  |  Q^2 over the vacuum's 0.929, sites under a tenth 0.000
+fine2    24  energy -8.6e-04  inside +2.3e-02  melted +1.5e-04  faces   185  line  54.989 (stored  48.089)  pieces: 26.4 a in 12.2 x 13.4 x 8.0, 6.4 a in 1.2 x 3.8 x 4.2, 22.1 a in 8.6 x 2.4 x 14.6  |  Q^2 over the vacuum's 0.932, sites under a tenth 0.001
+
+polar3    0  energy +2.2e-16  melted +0.0e+00  faces 10056  pieces not formed here  (stored line 0.000)  |  f^2 1.000
+polar3    4  energy -2.6e-02  melted +7.1e-03  faces  4658  pieces not formed here  (stored line 0.000)  |  f^2 0.253
+polar3    8  energy -5.0e-02  melted -2.4e-03  faces    90  pieces  13, widest 2.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.876
+polar3   12  energy -7.1e-02  melted +6.3e-05  faces    40  pieces  11, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.883
+polar3   16  energy -7.2e-02  melted +2.8e-05  faces    34  pieces   9, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 1.035
+polar3   20  energy -7.8e-02  melted -3.4e-05  faces    22  pieces   5, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.957
+polar3   24  energy -3.5e-02  melted -1.7e-05  faces    22  pieces   5, widest 0.5 a, at least 4 a wide 0  (stored line 0.000)  |  f^2 0.991
+
+FAIL  the energy with that of motion: 14 readings within 1e-9 of the stored one (largest difference 7.8e-02)
+FAIL  the energy inside, 7 readings of the action: within 1e-9 of the stored one (largest difference 2.6e-02)
+FAIL  the share of melted sites: within 1e-9 of the stored one (largest difference 8.2e-03)
+FAIL  the length of the counted lines, 5 readings with under 4,000 faces: within 0.01 a (largest difference 28.7968 a)
+PASS  the control: no piece at least 4 a wide in any reading from 16 a/c on
+2 run(s), 14 reading(s), 4 line(s) failed

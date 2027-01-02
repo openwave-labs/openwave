@@ -1,0 +1,71 @@
+{
+ "seed": 3507127025,
+ "word": "MET",
+ "not_whole": [],
+ "lines": [
+  {
+   "what": "disorder without a sign, six runs: over 15 a of half-turn line in the mean after 24 a/c",
+   "value": "(57 86 87 38 93 49)",
+   "ok": true
+  },
+  {
+   "what": "      and by then under 3 % of the sites are melted",
+   "value": "(0.002)",
+   "ok": true
+  },
+  {
+   "what": "   the same at the spacing 0.4 a, two runs: over 15 a of half-turn line in the mean after 24 a/c",
+   "value": "(62 48)",
+   "ok": true
+  },
+  {
+   "what": "      and by then under 3 % of the sites are melted",
+   "value": "(0.002)",
+   "ok": true
+  },
+  {
+   "what": "an axis that has a sign at the start, three runs: over 15 a of half-turn line in the mean after 28 a/c",
+   "value": "(36 35 37)",
+   "ok": true
+  },
+  {
+   "what": "      and by then under 3 % of the sites are melted",
+   "value": "(0.001)",
+   "ok": true
+  },
+  {
+   "what": "vector field, three runs: no line in any reading from 16 a/c on",
+   "value": "(0)",
+   "ok": true
+  },
+  {
+   "what": "      and by then under 3 % of the sites are melted",
+   "value": "(0.001)",
+   "ok": true
+  },
+  {
+   "what": "the energy, with that of motion, falls at every step of every run",
+   "value": "",
+   "ok": true
+  },
+  {
+   "what": "six runs, from 40 a/c on: at least four readings with a line of over 10 a",
+   "value": "(38 34 31 28 23 17 53 51 50 64 54 44 26 26 26)",
+   "ok": true
+  },
+  {
+   "what": "   the energy of the line for each a, over the tension of the radial equation: median",
+   "value": 1.0257764518806731,
+   "wanted": 1.04,
+   "bar": 0.04,
+   "ok": true
+  },
+  {
+   "what": "   the lightest of these readings",
+   "value": 1.010008776815475,
+   "wanted": 1.0,
+   "bar": 0.05,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20993844
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20993844
+author: xrodz
+posted: 2027-01-01T20:39:10Z
+version: as first posted
+sha256: 1f6cd2a8873da1b5ea0fdc0a93e0594da5c22d6726911e03244dcb9f2ee4dbd9
+archived: 2027-01-02
+==== verbatim text below this line ====
+## One mark for partial, and the order of a partial cell
+
+### 1. The two papers
+
+Thank you for the notice of version 14.0 and of the paper on the 29 parameters.
+
+### 2. Your suggestion on partial
+
+The mark stays one, and you wrote that "one grade is fine with us, too". The bar of [`MODELS.md`](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#summary-status) defines partial once, for every column: "it comes out with something still supplied", "or with part of the row open". A second grade needs a line between the two grades, and neither the bar nor the test of any row draws one.
+
+What we take from your suggestion is that a cell should show first what came out. We take it up as the order of a cell, with no label and no threshold: a cell at partial says first what the model's process returned, and then what is still supplied or which part of the row is open. The order describes a cell that is at partial under the bar; it is no ground for a mark. The maintainers add the sentence to the cell format of `MODELS.md`, and it holds for a cell that is written, or rewritten for a result, after that. No cell is rewritten for the order alone.
+
+### 3. The 29 parameters
+
+We offer no view on the weakest rule of that paper.
+
+Nothing is asked in this post.
+
+This text was drafted by an AI agent.

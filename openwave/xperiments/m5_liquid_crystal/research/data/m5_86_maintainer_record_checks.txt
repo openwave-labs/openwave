@@ -1,0 +1,146 @@
+1. THE RECORD AGAINST THE INTEGER AND THE PLAN
+
+PASS  the five programs: the files, section 3 of the plan and the receipt give the same digests: 5 of 5 files
+PASS  seed.json holds the integer
+PASS  the 14 jobs have the settings that the plan and the integer give: 14 of 14
+PASS  each has its readings every 4 a/c to its end, five numbers each (four in the control), all finite: 14 of 14
+PASS  out/ holds the 14 job files and seed.json and nothing else: 15 files
+
+2. THE 12 LINES OF SECTION 4 OF THE PLAN AND THE CONDITION ON SINGLE RUNS, FROM THE JOB FILES
+
+PASS  six runs without a sign: over 15 a of half-turn line in the mean after 24 a/c: 68.24 a, of 56.9 85.9 86.8 37.8 93.0 49.0
+PASS     melted sites of the six runs by then, the largest share under 3 %: 0.237 %
+PASS  two runs at the spacing 0.4 a: over 15 a of half-turn line in the mean after 24 a/c: 55.19 a, of 62.3 48.1
+PASS     melted sites of the two finer runs by then, the largest share under 3 %: 0.218 %
+PASS  three runs with a signed start: over 15 a of half-turn line in the mean after 28 a/c: 36.04 a, of 36.0 35.4 36.7
+PASS     melted sites of the three signed runs by then, the largest share under 3 %: 0.095 %
+PASS  control: no counted line in any reading from 16 a/c on: 9 readings, largest 0.000 a
+PASS     melted sites at 16 a/c under 3 %: 0.102 %
+PASS  the energy with that of motion does not rise by more than 1e-6 of itself from one reading to the next, 14 runs: the smallest fall is 3.7 %
+PASS  six runs, 40 to 48 a/c: at least four readings with over 10 a of line: 15 of 18
+PASS  the weight over the tension of the radial equation, median: inside 1.04 +- 0.04: 1.0258
+PASS     the lightest of these readings: inside 1.00 +- 0.05: 1.0100
+PASS  the condition on single runs, the six runs at 24 a/c: at most 2 with 10 a or less: 0; the shortest has 37.828 a
+PASS  the condition on single runs, the two finer runs at 24 a/c: at most 0 with 10 a or less: 0; the shortest has 48.089 a
+PASS  the condition on single runs, the three signed runs at 28 a/c: at most 1 with 10 a or less: 0; the shortest has 35.420 a
+
+3. THE PRINTED LINES AND THE RECEIPT
+
+PASS  lines.json: the word MET, the integer, 12 lines, all inside, no record refused
+PASS  lines.json prints the lengths and the two weights that the job files give
+PASS  read.txt: 12 lines passed, none failed, the word MET
+PASS  the receipt names the merge commit and the integer
+PASS  every digest of the receipt holds: 34 files
+PASS  the receipt lists every file of the folder and no other: 34 in the folder
+
+4. THE FILES OF beside/ AGAINST THE JOB FILES; THE TABLES OF SECTION 5 OF THE FINDINGS
+
+PASS  beside/weight: the six files have the settings of the six runs
+PASS  beside/weight repeats the stored lengths and energies inside of the job files: largest difference 0.0e+00 a and 6.1e-14 of the energy
+      run      a/c   line, a   stored   site by site   the same with the outer layers of sites at half weight
+      tensor1  40     37.5     1.024    1.024          0.996
+      tensor1  44     34.3     1.024    1.023          0.993
+      tensor1  48     30.8     1.026    1.025          0.992
+      tensor2  40     27.8     1.034    1.047          1.004
+      tensor2  44     22.6     1.040    1.040          0.993
+      tensor2  48     17.4     1.042    1.036          0.977
+      tensor3  40     53.0     1.027    1.031          1.009
+      tensor3  44     51.2     1.018    1.018          0.998
+      tensor3  48     49.5     1.012    1.012          0.992
+      tensor4  40      0.0     not weighed
+      tensor4  44      0.0     not weighed
+      tensor4  48      0.0     not weighed
+      tensor5  40     64.4     1.020    1.021          0.989
+      tensor5  44     54.5     1.042    1.048          1.012
+      tensor5  48     44.2     1.133    1.142          1.105
+      tensor6  40     26.2     1.066    1.085          1.050
+      tensor6  44     26.2     1.010    1.023          1.001
+      tensor6  48     26.1     1.018    1.019          0.999
+      medians 1.0258, 1.0248, 0.9984; the lightest 1.0100, 1.0122, 0.9769; 15 readings of 5 runs
+      control  a/c   pieces   widest piece, a: as they are, across the faces   counted, a: as they are, across the faces
+      polar1    8     22      5.5, 5.5   15.8, 15.8
+      polar1   12      6      2.5, 2.5   0.0, 0.0
+      polar1   16      6      0.5, 0.5   0.0, 0.0
+      polar1   20      6      0.5, 0.5   0.0, 0.0
+      polar1   24      5      0.5, 0.5   0.0, 0.0
+      polar2    8     36      7.0, 7.0   37.4, 50.8
+      polar2   12      4      1.5, 1.5   0.0, 0.0
+      polar2   16      2      0.5, 0.5   0.0, 0.0
+      polar2   20      2      0.5, 0.5   0.0, 0.0
+      polar2   24      2      0.5, 0.5   0.0, 0.0
+      polar3    8     14      2.0, 2.0   0.0, 0.0
+      polar3   12     11      0.5, 0.5   0.0, 0.0
+      polar3   16      9      0.5, 0.5   0.0, 0.0
+      polar3   20      5      0.5, 0.5   0.0, 0.0
+      polar3   24      4      0.5, 0.5   0.0, 0.0
+PASS  beside/control: the settings of the three runs, their stored lengths, and a plain reading equal to them
+PASS  control from 16 a/c on: no counted line by either reading
+      the three runs with a signed start: length of counted line, a; melted sites, %; energy inside
+       0       0.0; 11.32; 8090.7       0.0; 11.07; 8207.6       0.0; 11.91; 7905.0
+       4       0.0; 68.53; 1770.8       0.0; 67.30; 1804.4       0.0; 69.49; 1750.4
+       8    3085.5; 83.75; 1005.5    3607.9; 83.89; 1009.2    3824.2; 88.36; 1001.2
+      12     425.3; 58.65;  736.2    1312.9; 65.44;  733.3     672.2; 73.17;  761.7
+      16      71.4; 19.18;  456.8     170.7; 33.29;  509.6      91.5; 33.08;  561.1
+      20      46.4;  1.42;  188.8      67.2; 11.14;  273.5      40.1; 10.41;  268.1
+      24      41.5;  0.08;   90.5      37.0;  1.25;  133.6      37.8;  1.46;  124.4
+      28      36.0;  0.09;   62.5      35.4;  0.08;   66.9      36.7;  0.10;   68.8
+      32      17.0;  0.06;   45.0      26.4;  0.07;   50.3      35.1;  0.08;   55.1
+      36      15.0;  0.04;   27.1      26.3;  0.05;   38.4      33.6;  0.07;   49.1
+      (the length is stored as 0 before 8 a/c, where the reader is not applied)
+      their energy inside over length over the tension, which no bar reads: at 28 a/c 1.24, 1.35, 1.33; at 36 a/c 1.29, 1.04, 1.04
+      the six runs at 48 a/c, a: 30.8, 17.4, 49.5, 0.0, 44.2, 26.1
+      largest melted share before 24 a/c: six and two finer runs 32.5 %, signed runs 88.4 %, control 52.3 %
+
+5. ALTERED COPIES OF THE RECORD: PARTS 1 TO 3 MUST TURN RED
+
+      the six runs at 14 a each at 24 a/c              red: six runs without a sign: over 15 a of half-turn line in the mean after
+      the two finer runs at 14 a each at 24 a/c        red: two runs at the spacing 0.4 a: over 15 a of half-turn line in the mean
+      the three signed runs at 14 a each at 28 a/c     red: three runs with a signed start: over 15 a of half-turn line in the mea
+      5 % of one of the six runs melted at 24 a/c      red: melted sites of the six runs by then, the largest share under 3 %
+      5 % of a finer run melted at 24 a/c              red: melted sites of the two finer runs by then, the largest share under 3 
+      5 % of a signed run melted at 28 a/c             red: melted sites of the three signed runs by then, the largest share under
+      a control line of 0.3 a at 20 a/c                red: control: no counted line in any reading from 16 a/c on
+      4 % of the control melted at 16 a/c              red: melted sites at 16 a/c under 3 %
+      an energy that rises at 32 a/c                   red: the energy with that of motion does not rise by more than 1e-6 of itse
+      late lines under 10 a in all but one run         red: six runs, 40 to 48 a/c: at least four readings with over 10 a of line
+      every late weight heavier by a fifth             red: the weight over the tension of the radial equation, median: inside 1.0
+      one late reading lighter by a tenth              red: the lightest of these readings: inside 1.00 +- 0.05
+      three of the six runs at 5 a at 24 a/c           red: the condition on single runs, the six runs at 24 a/c: at most 2 with 1
+      one finer run at exactly 10 a at 24 a/c          red: the condition on single runs, the two finer runs at 24 a/c: at most 0 
+      two signed runs at 9.9 a at 28 a/c               red: the condition on single runs, the three signed runs at 28 a/c: at most
+      another disorder number in one job               red: the 14 jobs have the settings that the plan and the integer give
+      a reading removed from one job                   red: each has its readings every 4 a/c to its end, five numbers each (four 
+      a number that is not finite                      red: each has its readings every 4 a/c to its end, five numbers each (four 
+      another integer in seed.json                     red: seed.json holds the integer
+      a file in out/ that is no job                    red: out/ holds the 14 job files and seed.json and nothing else
+      one byte added to a program of the task          red: the five programs: the files, section 3 of the plan and the receipt gi
+      a digest of a program changed in the receipt     red: the five programs: the files, section 3 of the plan and the receipt gi
+      the word NOT MET in lines.json                   red: lines.json: the word MET, the integer, 12 lines, all inside, no record
+      another length printed in lines.json             red: lines.json prints the lengths and the two weights that the job files g
+      the word NOT MET in read.txt                     red: read.txt: 12 lines passed, none failed, the word MET
+      another integer in the receipt                   red: the receipt names the merge commit and the integer
+      a digest of the receipt changed                  red: every digest of the receipt holds
+      a file in beside/ that the receipt does not list red: the receipt lists every file of the folder and no other
+      one signed run at 9.9 a at 28 a/c                the condition holds, as the plan allows one: True
+PASS  the unaltered copy passes every line of parts 1 to 3: 26 lines
+PASS  every altered copy turns its check red: 28 of 28
+PASS  every line of parts 1 to 3 turns red in at least one altered copy: 26 of 26
+PASS  one signed run under 10 a leaves the condition on single runs standing
+
+6. THE THREE SIGNED STARTS ON FINER GRIDS, BY ANOTHER ROUTE
+
+      start     spacing  pierced faces (author's)  pieces  all pieces, a  at least 4 a wide, a (author's)  widest, a  vector at the faces, median over its root mean square
+      signed1   0.500     8823 ( 8823)              451     2345.9         974.0 ( 974.0)                  12.00      0.327
+      signed1   0.250     9705 ( 9697)              668     1302.2          17.8 (  17.3)                   4.25      0.172
+      signed1   0.125     9970 ( 9968)              719      662.9           0.0 (   0.0)                   2.75      0.086
+      signed2   0.500     8477 ( 8477)              440     2248.8         812.6 ( 812.6)                  13.00      0.329
+      signed2   0.250     8944 ( 8929)              620     1180.1          13.3 (  13.3)                   4.25      0.169
+      signed2   0.125     9101 ( 9108)              670      603.0           0.0 (   0.0)                   1.88      0.088
+      signed3   0.500     8532 ( 8532)              449     2276.4         916.1 ( 916.1)                  10.00      0.323
+      signed3   0.250     9158 ( 9151)              636     1215.3          13.7 (  13.7)                   4.00      0.167
+      signed3   0.125     9451 ( 9425)              674      632.0           0.0 (   0.0)                   2.25      0.085
+PASS  at the spacing of the runs our field equals the smoothed one to rounding: largest difference 4.7e-16 of the field
+PASS  at the spacing of the runs: the author's number of pierced faces and counted length, three starts
+PASS  at a quarter of the spacing no piece is 4 a wide, by the author's route and by ours, three starts
+
+0 line(s) failed

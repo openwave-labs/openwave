@@ -1,0 +1,2 @@
+12 lines, 0 never fail, 2944 changes
+280 records that are not whole, 0 not noticed

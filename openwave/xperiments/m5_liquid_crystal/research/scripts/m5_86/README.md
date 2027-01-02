@@ -18,5 +18,6 @@ python3 mutate86.py reader OUT
 | `record86.py` | 235 | what the integer draws, the runs, the reader with its bars |
 | `check86.py` | 220 | the programs against other routes to the same numbers |
 | `mutate86.py` | 393 | spoils the programs and the records and asks for a red line |
+| `beside86.py` | 205 | not pinned and not scored, added with the results: what the review of the plan asked to see beside the bars |
 
 Lengths in a, times in a/c, energies in c4/a, as in M5.82. They need a C compiler, NumPy 2 and SciPy.
